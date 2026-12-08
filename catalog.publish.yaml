@@ -1,0 +1,37 @@
+# What publishes, and where.
+#
+# Everything under publish_dir is synced 1:1 to write_prefix. Data files are
+# never placed under publish_dir, so they cannot be published by accident.
+#
+# This file and the root `self` link are the only places the Source
+# Cooperative account appears. Moving the catalog to another account (for
+# example an OpenDataPhilly organization) means copying the objects, changing
+# these two values and that link, and republishing with --force.
+
+# The S3 URI uploads are written to, through the Source Cooperative data proxy.
+# Set AWS_ENDPOINT_URL_S3=https://data.source.coop when publishing. A regional
+# bucket URI rejects proxy credentials (see the sourcecoop skill).
+write_prefix: s3://rcheetham/odp-portolan
+
+# The public base URL that serves write_prefix. Every href in the catalog is
+# built from this, so it goes in the STAC JSON and write_prefix does not.
+public_base: https://data.source.coop/rcheetham/odp-portolan
+
+region: us-west-2
+
+# The named AWS profile the publisher uses. Optional. Leave it commented out
+# to use the default boto3 session. Source Cooperative issues per-account
+# credentials, so set the profile name you stored them under.
+# profile: my-source-coop-profile
+
+# The directory that IS the published catalog, synced 1:1 to write_prefix.
+# Nothing outside it is ever uploaded.
+publish_dir: catalog
+
+# The staging directory that holds data files, read by tools/upload_data.py.
+# Optional. Leave it commented out if you stage no data. tools/publish.py
+# never reads this key, so setting it does not widen the publish boundary.
+# Data files are too large for git, so keep this directory out of the
+# repository or ignored by it. Only the suffixes in PUBLISHABLE_SUFFIXES
+# upload. See the allow-list in tools/upload_data.py.
+# data_dir: ../catalog-staging

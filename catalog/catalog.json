@@ -1,0 +1,44 @@
+{
+  "type": "Catalog",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+  ],
+  "id": "odp-portolan",
+  "title": "OpenDataPhilly in Portolan",
+  "description": "Cloud-native copies of widely used [OpenDataPhilly](https://opendataphilly.org/) datasets: property, zoning, licenses and inspections, public safety, 311, boundaries, census geography, elections, transportation, and environment. The data is published by the City of Philadelphia and other agencies. This catalog is a mirror that a scheduled job refreshes when the source changes. Read the [AGENTS.md](AGENTS.md) agent guide before you query.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "./catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "https://data.source.coop/rcheetham/odp-portolan/catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Catalog README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Catalog agent guide"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/rcheetham/ODP-Portolan",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/rcheetham/ODP-Portolan/issues",
+      "title": "Issue tracker"
+    }
+  ]
+}
