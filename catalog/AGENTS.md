@@ -1,35 +1,198 @@
 # AGENTS.md — OpenDataPhilly in Portolan
 
-Guidance for AI agents and automated clients working with this catalog.
+Guidance for AI agents and LLMs working with this catalog.
 
 **One rule survives every edit to this file.** Every claim here is either quoted
 from a source or measured from the data. If you cannot point at where a fact
-came from, it does not belong in this file. An agent acting on an invented join
-key or an invented column name produces a confident wrong answer, and nothing
-downstream catches it.
+came from, it does not belong in this file.
 
-## What this catalog holds
+## Overview
 
-Mirrors of OpenDataPhilly datasets, grouped into subcatalogs by topic. The
-public root is `https://data.source.coop/opendataphilly/odp-portolan/catalog.json`.
-Collections are added in stages. Walk the `child` links from the root for the
-current set.
+Mirrors of [OpenDataPhilly](https://opendataphilly.org/) datasets, grouped
+into topic subcatalogs. The public root is
+`https://data.source.coop/opendataphilly/odp-portolan/catalog.json`.
+Collections are added in stages, so walk the `child` links from the root for
+the current set. The collections below describe property, zoning, vacancy,
+and council districts. Together they answer questions about what exists on a
+parcel, what the code permits there, and whether the city believes it is
+empty.
 
-## How to read it
+Every collection is GeoParquet in CRS84 (longitude, latitude) with a PMTiles
+rendering alongside it. One collection, `zoning_descriptions`, is a lookup
+table with no geometry.
 
-Each collection's `AGENTS.md` gives queries that were run against its published
-files. Read the current data at the collection asset named after the
-collection, and earlier versions at its `version-<version>` assets.
+## Collections
 
-## Join keys
+| Collection | Path | Geometry | What it answers |
+|---|---|---|---|
+| `dor_parcel` | `property/dor_parcel` | Polygon | Where are the property boundaries? |
+| `li_building_footprints` | `property/li_building_footprints` | Polygon | Where are the buildings, and how tall? |
+| `vacant_indicators_land` | `property/vacant_indicators_land` | Polygon | Which lots look empty? |
+| `vacant_indicators_bldg` | `property/vacant_indicators_bldg` | Polygon | Which buildings look empty? |
+| `land_use` | `land_use_zoning/land_use` | Polygon | What is happening on this land? |
+| `zoning_basedistricts` | `land_use_zoning/zoning_basedistricts` | Polygon | What does the code permit here? |
+| `zoning_overlays` | `land_use_zoning/zoning_overlays` | Polygon | What extra rules apply here? |
+| `zoning_descriptions` | `land_use_zoning/zoning_descriptions` | None | What does this zoning code mean? |
+| `council_districts_2024` | `boundaries/council_districts_2024` | Polygon | Who represents this area? |
 
-Each collection's `AGENTS.md` names the keys that join it to other collections.
+A collection's files sit under its path: `<path>/<collection>.parquet`.
 
-## Quirks that produce silently wrong answers
+Each collection has its own `AGENTS.md` with schema notes and worked queries.
 
-Each collection's `AGENTS.md` lists the quirks of its data.
+## Data access patterns
 
-## Structure
+Read any collection directly over HTTP with DuckDB. Use `data.source.coop` for
+byte fetches; `source.coop` serves the human-readable pages.
 
-Assets and structural links resolve relative to the object that carries them.
-The root catalog carries an absolute `self` link to its published URL.
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+
+SELECT count(*)
+FROM read_parquet(
+  'https://data.source.coop/opendataphilly/odp-portolan/'
+  || 'land_use_zoning/zoning_basedistricts/zoning_basedistricts.parquet'
+);
+```
+
+### Geometry
+
+DuckDB's spatial extension reads the `geometry` column natively. Do not wrap it
+in `ST_GeomFromWKB`, which fails with a binder error because the column is
+already a `GEOMETRY`:
+
+```sql
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+-- correct: areas over 1,000 square feet
+SELECT count(*) FROM read_parquet(getvariable('base') || '/land_use_zoning/land_use/land_use.parquet')
+WHERE ST_Area(ST_Transform(geometry, 'OGC:CRS84', 'EPSG:2272')) > 1000;
+```
+
+Coordinates are degrees, so `ST_Area(geometry)` returns square degrees. A
+threshold in square metres or square feet on that value silently matches
+nothing. Reproject to
+EPSG:2272 (Pennsylvania South, US survey feet) before you measure. Name the
+source as `'OGC:CRS84'` so DuckDB reads the axes as longitude, latitude.
+
+The `Shape__Area` and `Shape__Length` columns are a different case. The
+publisher computed them in its own Web Mercator CRS, so they are metres that
+run about 1.7x larger than ground truth at Philadelphia's latitude.
+
+### Joining collections
+
+Two joins are attested and verified against the published data.
+
+**Zoning codes to their meanings.** Every base district row finds its
+description:
+
+```sql
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT z.long_code, d.code_description, count(*) AS polygons
+FROM read_parquet(getvariable('base') || '/land_use_zoning/zoning_basedistricts/zoning_basedistricts.parquet') z
+JOIN read_parquet(getvariable('base') || '/land_use_zoning/zoning_descriptions/zoning_descriptions.parquet') d
+  ON z.long_code = d.new_code
+GROUP BY 1, 2 ORDER BY 3 DESC;
+```
+
+**Vacancy to parcels, by address.** Most vacancy rows find a parcel by
+normalized address. Some addresses match more than one parcel, so the join
+below can return more rows than there are vacancy rows:
+
+```sql
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT v.address, v.land_rank, p.basereg
+FROM read_parquet(getvariable('base') || '/property/vacant_indicators_land/vacant_indicators_land.parquet') v
+JOIN read_parquet(getvariable('base') || '/property/dor_parcel/dor_parcel.parquet') p
+  ON upper(trim(v.address)) = upper(trim(p.addr_std));
+```
+
+Identifier columns do **not** join across collections, which is worth stating
+plainly because their names suggest otherwise. `opa_id` in the vacancy
+collections is an Office of Property Assessment account number and matches
+nothing in `dor_parcel.pin`, a Department of Records parcel identifier: the
+join returns zero rows. `parcel_id_num` in `li_building_footprints` holds Water
+Department (`PWD`) and Department of Records (`DOR`) identifiers, and it
+rarely matches `dor_parcel.basereg`. Join on normalized address, or join spatially.
+
+**Spatially**, when no shared key exists. Intersect a centroid against the
+containing polygon rather than polygon-to-polygon, which is both faster and
+free of edge-touching false positives:
+
+```sql
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT c.district, count(*) AS vacant_parcels
+FROM read_parquet(getvariable('base') || '/property/vacant_indicators_land/vacant_indicators_land.parquet') v
+JOIN read_parquet(getvariable('base') || '/boundaries/council_districts_2024/council_districts_2024.parquet') c
+  ON ST_Intersects(c.geometry, ST_Centroid(v.geometry))
+GROUP BY 1 ORDER BY 2 DESC;
+```
+
+This returns a real result. Vacant land concentrates in a few districts, and
+some districts hold very little of it.
+
+The vacancy collections also carry `councildistrict` and `zoningbasedistrict`
+as plain columns, so aggregating them by district needs no spatial join at all.
+
+## Cross-collection questions
+
+**Where is vacant land zoned for housing?** This query counts vacant land use
+parcels by the zoning group beneath them:
+
+```sql
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT z.zoninggroup, count(*) AS vacant_parcels
+FROM read_parquet(getvariable('base') || '/land_use_zoning/land_use/land_use.parquet') l
+JOIN read_parquet(getvariable('base') || '/land_use_zoning/zoning_basedistricts/zoning_basedistricts.parquet') z
+  ON ST_Intersects(z.geometry, ST_Centroid(l.geometry))
+WHERE l.c_dig1 = 9
+GROUP BY 1 ORDER BY 2 DESC;
+```
+
+## Versions
+
+The catalog keeps every extract, one file each:
+
+- `<path>/<coll>.parquet` is the current version. Its URL never changes.
+- `<path>/versions/<version>.parquet` is each earlier version. The file never
+  changes. The version is the UTC date of the extract.
+
+`collection.json` lists them all. The asset named after the collection is the
+current version. Each earlier version is an asset named `version-<version>`
+with the role `archive`. Every version asset carries `version`, `created`
+(when this catalog extracted the rows), `odp:source_updated` (when the
+publisher last edited them), `table:row_count`, and `file:checksum`. Read an
+earlier version like any other file, at the `href` of its `version-<version>`
+asset.
+
+## Traps worth knowing
+
+Three quirks account for most wrong answers against these collections.
+
+**Land use descriptions are mostly unusable.** Most rows store a bare digit in
+`c_dig1desc` rather than a label. Read the numeric code
+columns and map them yourself; see `land_use/AGENTS.md`.
+
+**Vacancy ranks are repeating decimals.** The stored values are `0.5`,
+`0.6666666700000001`, `0.8333333300000001`, and `1.0`. Comparing with `= 0.67`
+silently matches nothing. Use ranges.
+
+**Null geometry exists.** Some parcels have attributes but no geometry, and they sort to the end of the file.
+
+## License
+
+Data is published by the City of Philadelphia under the City of Philadelphia
+License, which reserves rights rather than granting them. The terms state the
+city "reserves all rights in the database and any data contained therein" and
+that use "does not constitute a transfer of, nor does the end user receive, any
+title or interest in the database". Data is offered "as is" and without
+warranty of any kind.
+
+No SPDX identifier applies, and no explicit redistribution grant accompanies
+the datasets. Read the
+[city's terms](https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/)
+before redistributing or using this data commercially.

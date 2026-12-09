@@ -12,13 +12,47 @@ documentation live here; the data lives in the bucket. The design follows
 [nlebovits/phl-housing-demo](https://github.com/nlebovits/phl-housing-demo);
 read its `docs/refresh.md` before changing the refresh.
 
-### Publishing
+### One publisher: the scheduled refresh
 
-Publish on merge: a workflow will run `tools/publish.py --confirm` when a
-change to `catalog/` lands on `main`, and a scheduled refresh will be the only
-writer of data. Until those workflows land, nothing publishes automatically.
-Never run `portolan push` on this catalog; it does not archive the version it
-replaces.
+The refresh workflow is the only tool that writes data to the bucket. See
+[docs/refresh.md](docs/refresh.md).
+
+- `tools/refresh.py` probes each source in `tools/sources.json` and extracts
+  what changed. It stages the archive of the outgoing version and the new
+  current files, then records the new version in `collection.json`.
+- `tools/upload_data.py` uploads the staged data. Archives under `versions/`
+  go first, and it refuses to replace one that is already in the bucket.
+- `tools/publish.py` uploads everything under `catalog/`.
+- `.github/workflows/publish.yml` runs `tools/publish.py` when a change to
+  `catalog/` lands on `main`. It uploads metadata only.
+
+Never run `portolan push` on this catalog. It rewrites the current file
+without archiving the version it replaces. Never edit the version assets in
+`collection.json` by hand. Each names an archived file and its checksum.
+
+Run the refresh only from `main`. When a run publishes and then fails to
+commit, git falls behind the bucket, and the next run stops. Commit the run's
+`refreshed-metadata` artifact first.
+
+### Topic subcatalogs
+
+Each collection lives at `catalog/<topic>/<coll>/`, and the bucket mirrors
+that path. `stac_versions.rel` finds a collection's folder, so no tool
+hard-codes the topic. A new collection needs a `child` link in its topic
+`catalog.json`, and a new topic needs one in the root `catalog.json`.
+`stac_versions.stamp_catalog` keeps `updated` on every Catalog.
+
+### Every documented query has to run
+
+`tests/test_queries.py` runs every SQL block in the `AGENTS.md` files under
+`catalog/` against the published bucket. Set `QUERY_CHECK_REMOTE=0` to skip
+the network.
+
+### Styles are verified against the data
+
+Every `match` branch and `step` boundary in `catalog/**/styles/*.json` must
+hold rows. `tools/check_styles.py` checks this on every refresh, and a refresh
+that breaks a legend is held back.
 
 ### The publish boundary
 

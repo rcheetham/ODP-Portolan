@@ -1,0 +1,61 @@
+{
+  "type": "Catalog",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+  ],
+  "id": "property",
+  "title": "Property",
+  "description": "Parcel boundaries, building footprints, and the city's vacancy indicators for land and buildings. Mirrored from [Real Estate / Land Records](https://opendataphilly.org/categories/real-estate-land-records/) on OpenDataPhilly. Read the [AGENTS.md](AGENTS.md) agent guide before you query.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Property README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Property agent guide"
+    },
+    {
+      "rel": "child",
+      "href": "./dor_parcel/collection.json",
+      "type": "application/json",
+      "title": "Property Parcels"
+    },
+    {
+      "rel": "child",
+      "href": "./li_building_footprints/collection.json",
+      "type": "application/json",
+      "title": "Building Footprints"
+    },
+    {
+      "rel": "child",
+      "href": "./vacant_indicators_bldg/collection.json",
+      "type": "application/json",
+      "title": "Vacant Property Indicators — Buildings"
+    },
+    {
+      "rel": "child",
+      "href": "./vacant_indicators_land/collection.json",
+      "type": "application/json",
+      "title": "Vacant Property Indicators — Land"
+    }
+  ],
+  "updated": "2026-12-04T15:40:12Z"
+}

@@ -1,0 +1,10 @@
+# AGENTS.md — Land Use and Zoning
+
+This subcatalog groups the collections below. Each collection's `AGENTS.md` gives its columns, join keys, quirks, and queries that were run against the published files. The [catalog guide](../AGENTS.md) covers joins across collections and the version layout.
+
+| Collection | Id | Agent guide |
+|---|---|---|
+| [Land Use](land_use/README.md) | `land_use` | [AGENTS.md](land_use/AGENTS.md) |
+| [Zoning Base Districts](zoning_basedistricts/README.md) | `zoning_basedistricts` | [AGENTS.md](zoning_basedistricts/AGENTS.md) |
+| [Zoning Descriptions](zoning_descriptions/README.md) | `zoning_descriptions` | [AGENTS.md](zoning_descriptions/AGENTS.md) |
+| [Zoning Overlays](zoning_overlays/README.md) | `zoning_overlays` | [AGENTS.md](zoning_overlays/AGENTS.md) |

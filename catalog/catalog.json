@@ -39,6 +39,25 @@
       "rel": "issues",
       "href": "https://github.com/rcheetham/ODP-Portolan/issues",
       "title": "Issue tracker"
+    },
+    {
+      "rel": "child",
+      "href": "./property/catalog.json",
+      "type": "application/json",
+      "title": "Property"
+    },
+    {
+      "rel": "child",
+      "href": "./land_use_zoning/catalog.json",
+      "type": "application/json",
+      "title": "Land Use and Zoning"
+    },
+    {
+      "rel": "child",
+      "href": "./boundaries/catalog.json",
+      "type": "application/json",
+      "title": "Boundaries"
     }
-  ]
+  ],
+  "updated": "2026-12-04T15:40:12Z"
 }

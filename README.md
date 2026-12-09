@@ -24,9 +24,11 @@ Everything outside it never is. The data itself never enters git.
 
 ## Status
 
-Foundations are in place. Collections are added in phases: ArcGIS layers
-first, then Carto tables, then the large event tables (311, crime, transfers,
-violations, permits) partitioned by year, then static files.
+Phase 1 holds nine ArcGIS collections in three topic subcatalogs: property,
+land use and zoning, and boundaries. The scheduled refresh in
+[docs/refresh.md](docs/refresh.md) extracts and versions them. Later phases add
+the other ArcGIS layers, then Carto tables, then the large event tables (311,
+crime, transfers, violations, permits) partitioned by year, then static files.
 
 ## Running the gates
 

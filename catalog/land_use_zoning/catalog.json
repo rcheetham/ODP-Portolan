@@ -1,0 +1,61 @@
+{
+  "type": "Catalog",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+  ],
+  "id": "land_use_zoning",
+  "title": "Land Use and Zoning",
+  "description": "Land use, zoning base districts, zoning overlays, and the lookup table that decodes zoning codes. Mirrored from [Planning & Zoning](https://opendataphilly.org/categories/planning-zoning/) on OpenDataPhilly. Read the [AGENTS.md](AGENTS.md) agent guide before you query.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Land Use and Zoning README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Land Use and Zoning agent guide"
+    },
+    {
+      "rel": "child",
+      "href": "./land_use/collection.json",
+      "type": "application/json",
+      "title": "Land Use"
+    },
+    {
+      "rel": "child",
+      "href": "./zoning_basedistricts/collection.json",
+      "type": "application/json",
+      "title": "Zoning Base Districts"
+    },
+    {
+      "rel": "child",
+      "href": "./zoning_descriptions/collection.json",
+      "type": "application/json",
+      "title": "Zoning Descriptions"
+    },
+    {
+      "rel": "child",
+      "href": "./zoning_overlays/collection.json",
+      "type": "application/json",
+      "title": "Zoning Overlays"
+    }
+  ],
+  "updated": "2026-12-04T15:40:12Z"
+}

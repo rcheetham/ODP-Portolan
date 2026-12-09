@@ -14,6 +14,7 @@ No network, no AWS, no credentials.
 Run: python3 tests/test_upload_data.py
 """
 import io
+import os
 import sys
 import tempfile
 from contextlib import redirect_stderr, redirect_stdout
@@ -25,9 +26,12 @@ sys.path.insert(0, str(ROOT / "tools"))
 import upload_data  # noqa: E402
 from upload_data import (  # noqa: E402
     PUBLISHABLE_SUFFIXES,
+    Upload,
     collect_data_uploads,
     data_root,
     is_data_publishable,
+    is_archive,
+    overwritten_archives,
     unedited_sentinels,
 )
 
@@ -150,24 +154,24 @@ with tempfile.TemporaryDirectory() as tmp:
         "a data_dir that does not exist says so",
     )
 
-# --- a config with no data_dir exits cleanly ---------------------------
-# main() must report the missing key instead of raising a traceback. Stub
-# the config rather than read the repository's own: a catalog that stages
-# data sets data_dir, and this check has to hold for that catalog too.
+# --- the unedited template exits cleanly -------------------------------
+# The shipped catalog.publish.yaml sets no data_dir, so main() must report
+# that instead of raising a traceback. The refresh workflow sets
+# PUBLISH_DATA_DIR for every step, and load_config() applies it. The check
+# removes the overrides so that main() reads the template alone.
 argv = sys.argv
 sys.argv = ["upload_data.py"]
-real_load = upload_data.load_config
-upload_data.load_config = lambda *a, **k: {
-    "write_prefix": "s3://a-bucket/a/prefix",
-    "public_base": "https://example.org/a/prefix",
-    "publish_dir": "catalog",
-}
+saved = {k: os.environ.pop(k, None)
+         for k in ("PUBLISH_WRITE_PREFIX", "PUBLISH_DATA_DIR")}
 try:
     message = exit_message(upload_data.main)
 finally:
-    upload_data.load_config = real_load
     sys.argv = argv
-check("data_dir" in message, f"a config with no data_dir exits on it: {message!r}")
+    for key, value in saved.items():
+        os.environ.pop(key, None)
+        if value is not None:
+            os.environ[key] = value
+check("data_dir" in message, f"the template exits on data_dir: {message!r}")
 
 # --- the sentinel guard ------------------------------------------------
 check(
@@ -203,6 +207,30 @@ with tempfile.TemporaryDirectory() as tmp:
         "EXAMPLE-BUCKET" in out.getvalue(),
         "the guard names the sentinel it found",
     )
+
+# --- an archived version is never replaced -----------------------------
+def upload(key: str) -> Upload:
+    return Upload(Path("x"), key, "application/vnd.apache.parquet")
+
+
+pending = [
+    upload("p/land_use/versions/2026-08-26.parquet"),
+    upload("p/land_use/versions/2026-10-06.parquet"),
+    upload("p/land_use/land_use.parquet"),
+]
+listing = {
+    "p/land_use/versions/2026-08-26.parquet": (1, "e"),
+    "p/land_use/land_use.parquet": (1, "e"),
+}
+check(
+    overwritten_archives(pending, listing)
+    == ["p/land_use/versions/2026-08-26.parquet"],
+    "an existing archive is refused, a new one and the current file pass",
+)
+check(overwritten_archives(pending, {}) == [],
+      "an empty listing refuses nothing")
+check(is_archive("p/land_use/versions/2026-08-26.parquet"), "versions/ is an archive")
+check(not is_archive("p/land_use/land_use.parquet"), "the current file is not")
 
 if errors:
     print("\n".join(f"error  {e}" for e in errors))
