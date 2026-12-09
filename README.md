@@ -3,7 +3,7 @@
 Metadata and refresh pipeline for a [Portolan](https://www.portolan-sdi.org/)
 catalog of widely used [OpenDataPhilly](https://opendataphilly.org/) datasets,
 published to Source Cooperative at
-[rcheetham/odp-portolan](https://source.coop/rcheetham/odp-portolan).
+[opendataphilly/odp-portolan](https://source.coop/opendataphilly/odp-portolan).
 
 Each dataset becomes a collection: GeoParquet for analysis, PMTiles for maps,
 and STAC metadata with column descriptions, provenance, and a version history.

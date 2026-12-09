@@ -11,7 +11,7 @@ downstream catches it.
 ## What this catalog holds
 
 Mirrors of OpenDataPhilly datasets, grouped into subcatalogs by topic. The
-public root is `https://data.source.coop/rcheetham/odp-portolan/catalog.json`.
+public root is `https://data.source.coop/opendataphilly/odp-portolan/catalog.json`.
 Collections are added in stages. Walk the `child` links from the root for the
 current set.
 

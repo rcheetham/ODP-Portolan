@@ -15,7 +15,7 @@
     },
     {
       "rel": "self",
-      "href": "https://data.source.coop/rcheetham/odp-portolan/catalog.json",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/catalog.json",
       "type": "application/json"
     },
     {

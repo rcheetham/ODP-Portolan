@@ -4,18 +4,18 @@
 # never placed under publish_dir, so they cannot be published by accident.
 #
 # This file and the root `self` link are the only places the Source
-# Cooperative account appears. Moving the catalog to another account (for
-# example an OpenDataPhilly organization) means copying the objects, changing
-# these two values and that link, and republishing with --force.
+# Cooperative product appears. Moving the catalog to another product means
+# copying the objects, changing these two values and that link, and
+# republishing with --force.
 
 # The S3 URI uploads are written to, through the Source Cooperative data proxy.
 # Set AWS_ENDPOINT_URL_S3=https://data.source.coop when publishing. A regional
 # bucket URI rejects proxy credentials (see the sourcecoop skill).
-write_prefix: s3://rcheetham/odp-portolan
+write_prefix: s3://opendataphilly/odp-portolan
 
 # The public base URL that serves write_prefix. Every href in the catalog is
 # built from this, so it goes in the STAC JSON and write_prefix does not.
-public_base: https://data.source.coop/rcheetham/odp-portolan
+public_base: https://data.source.coop/opendataphilly/odp-portolan
 
 region: us-west-2
 

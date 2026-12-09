@@ -7,7 +7,7 @@ This file is about working on the repository. For working with the data, read
 
 The metadata and refresh pipeline for the OpenDataPhilly Portolan catalog. It
 mirrors OpenDataPhilly datasets as GeoParquet and PMTiles on Source
-Cooperative at `rcheetham/odp-portolan`. STAC JSON, styles, thumbnails, and
+Cooperative at `opendataphilly/odp-portolan`. STAC JSON, styles, thumbnails, and
 documentation live here; the data lives in the bucket. The design follows
 [nlebovits/phl-housing-demo](https://github.com/nlebovits/phl-housing-demo);
 read its `docs/refresh.md` before changing the refresh.
