@@ -208,8 +208,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
         run: |
-          rsync -a refreshed/catalog/ catalog/
-          if [ -d refreshed/state ]; then rsync -a refreshed/state/ state/; fi
+          rsync -a --checksum refreshed/catalog/ catalog/
+          if [ -d refreshed/state ]; then rsync -a --checksum refreshed/state/ state/; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add catalog state
