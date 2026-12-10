@@ -326,8 +326,8 @@
     "thumbnail": {
       "href": "./dor_parcel.thumb.jpg",
       "type": "image/jpeg",
-      "file:size": 258773,
-      "file:checksum": "12200623e7eb9747c4b478ae119d2908211f250f17f740b43b752a243e7c5e5aa9e5",
+      "file:size": 418698,
+      "file:checksum": "12208e028714fa378021ebe8e7b4082610d2cbb8373a5a9eb938170ee8a5f2ff22c7",
       "roles": [
         "thumbnail"
       ]

@@ -17,7 +17,7 @@
       "source-layer": "landmark_points",
       "paint": {
         "circle-color": "#c2185b",
-        "circle-radius": 3,
+        "circle-radius": 4.5,
         "circle-stroke-color": "#ffffff",
         "circle-stroke-width": 0.5
       }

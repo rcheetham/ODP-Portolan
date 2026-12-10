@@ -222,8 +222,8 @@
     "thumbnail": {
       "href": "./li_building_footprints.thumb.jpg",
       "type": "image/jpeg",
-      "file:size": 302107,
-      "file:checksum": "1220e10ea42483d755dfeaa93e08bf343898d31a8edebac8412ce8d9d78c9d3208cb",
+      "file:size": 264539,
+      "file:checksum": "122076fa9f13a4cbae0e5e2607345a44fe6c73247c09250e984a8ee7b45e83f2d55f",
       "roles": [
         "thumbnail"
       ]

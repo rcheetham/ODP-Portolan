@@ -222,8 +222,8 @@
     "thumbnail": {
       "href": "./vacant_indicators_land.thumb.jpg",
       "type": "image/jpeg",
-      "file:size": 209518,
-      "file:checksum": "12208c007662184e2539f37d070ee733d1fa46569e92f863438e8d5901f2bec2c268",
+      "file:size": 211520,
+      "file:checksum": "12205eefd5108c033c1a43d44c3706d41f2463307a64dcda48073ad1faff9e16deda",
       "roles": [
         "thumbnail"
       ]
