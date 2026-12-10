@@ -20,6 +20,29 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+- `Route_Name` — the line, such as `Paoli/Thorndale` or `Airport`.
+- `Miles` — the length SEPTA recorded.
+
+## Data quality & usage notes
+
+The lines run outside Philadelphia, into Delaware and New Jersey.
+
+## Example queries
+
+SEPTA's length beside the computed length:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT Route_Name, round(Miles, 1) AS septa_miles, round(sum(ST_Length(ST_Transform(geometry, 'OGC:CRS84', 'EPSG:2272', true))) / 5280, 1) AS computed_miles
+FROM read_parquet(getvariable('base') || '/transportation/septa_regional_rail_lines/septa_regional_rail_lines.parquet')
+GROUP BY ALL ORDER BY septa_miles DESC;
+```
+
 ## Versions
 
 `septa_regional_rail_lines.parquet` is always the current extract. Each earlier extract stays at

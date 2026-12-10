@@ -20,6 +20,30 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+- `Route` — `B`, `L` or `M`, the same codes as `septa_highspeed_stations`.
+- `Miles` — the length SEPTA recorded.
+
+## Data quality & usage notes
+
+The transit routes layer also has a route `B`, with no geometry. Use this layer for the line shape.
+
+## Example queries
+
+Stations on each line, with its length:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT l.Route, round(l.Miles, 1) AS miles, count(s.Station) AS stations
+FROM read_parquet(getvariable('base') || '/transportation/septa_highspeed_lines/septa_highspeed_lines.parquet') l
+JOIN read_parquet(getvariable('base') || '/transportation/septa_highspeed_stations/septa_highspeed_stations.parquet') s USING (Route)
+GROUP BY ALL ORDER BY 1;
+```
+
 ## Versions
 
 `septa_highspeed_lines.parquet` is always the current extract. Each earlier extract stays at

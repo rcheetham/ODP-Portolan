@@ -20,6 +20,30 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+- `Route` — `B`, `L` or `M`, the code of the high-speed line.
+- `Station` — the station name. Five names appear on two lines, such as `Girard` on `B` and on `L`.
+- `Latitude`, `Longitude` — the station position, as numbers.
+
+## Data quality & usage notes
+
+The two rows of a shared name sit at different positions. They are separate stations on separate lines. Use `Route` and `Station` together as the key.
+
+## Example queries
+
+Stations per line:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT Route, count(*) AS stations
+FROM read_parquet(getvariable('base') || '/transportation/septa_highspeed_stations/septa_highspeed_stations.parquet')
+GROUP BY 1 ORDER BY 1;
+```
+
 ## Versions
 
 `septa_highspeed_stations.parquet` is always the current extract. Each earlier extract stays at

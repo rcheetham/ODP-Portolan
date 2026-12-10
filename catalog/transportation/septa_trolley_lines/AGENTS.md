@@ -20,6 +20,31 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+- `Route` — the route code, such as `D1` or `T5`.
+- `Route_Name` — the termini, such as `Media to 69th St TC`.
+- `District_1` — `Elmwood`, `Callowhill` or `Victory`.
+- `Revenue` — `City` or `Suburban`.
+
+## Data quality & usage notes
+
+`septa_trolley_stations` has stations for every route except `G1`. Its `LineAbbr` can list several routes.
+
+## Example queries
+
+Length of each line in miles:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT Route, Route_Name, round(sum(ST_Length(ST_Transform(geometry, 'OGC:CRS84', 'EPSG:2272', true))) / 5280, 1) AS miles
+FROM read_parquet(getvariable('base') || '/transportation/septa_trolley_lines/septa_trolley_lines.parquet')
+GROUP BY ALL ORDER BY 1;
+```
+
 ## Versions
 
 `septa_trolley_lines.parquet` is always the current extract. Each earlier extract stays at

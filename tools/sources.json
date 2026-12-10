@@ -297,7 +297,10 @@
       "update_frequency": "every six months",
       "frequency_source": "https://opendataphilly.org/datasets/septa-ridership-statistics/",
       "min_days": 7,
-      "org_url": "https://services2.arcgis.com/9U43PSoL47wawX5S/arcgis/rest/services"
+      "org_url": "https://services2.arcgis.com/9U43PSoL47wawX5S/arcgis/rest/services",
+      "thumbnail": {
+        "extent": true
+      }
     },
     "septa_regional_rail_stations": {
       "service": "SEPTA_-_Regional_Rail_Stations",

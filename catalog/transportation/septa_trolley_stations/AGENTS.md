@@ -20,6 +20,30 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+- `StopName` — the station name. `Providence Road` and `Springfield Road` each appear twice.
+- `LineAbbr` — the route code, or a comma-separated list for a shared station, such as `D1, D2`.
+- `Lon`, `Lat` — the station position, as numbers.
+
+## Data quality & usage notes
+
+Split `LineAbbr` on `', '` to get one row per route.
+
+## Example queries
+
+Stations per route:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT trim(r) AS route, count(*) AS stations
+FROM read_parquet(getvariable('base') || '/transportation/septa_trolley_stations/septa_trolley_stations.parquet'), unnest(string_split(LineAbbr, ',')) AS u(r)
+GROUP BY 1 ORDER BY 1;
+```
+
 ## Versions
 
 `septa_trolley_stations.parquet` is always the current extract. Each earlier extract stays at
