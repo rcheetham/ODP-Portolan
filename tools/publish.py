@@ -50,6 +50,7 @@ import hashlib
 import os
 import sys
 import threading
+import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import dataclass
 from pathlib import Path
@@ -296,12 +297,21 @@ def upload_all(session, bucket: str, uploads: list[Upload]) -> list[str]:
         return thread_state.client
 
     def put(upload: Upload) -> None:
-        client().upload_file(
-            str(upload.local),
-            bucket,
-            upload.key,
-            ExtraArgs={"ContentType": upload.content_type},
-        )
+        # Source Cooperative sometimes answers 409 Conflict to one PutObject.
+        # The same request succeeds a moment later, so try three times.
+        for attempt in range(3):
+            try:
+                client().upload_file(
+                    str(upload.local),
+                    bucket,
+                    upload.key,
+                    ExtraArgs={"ContentType": upload.content_type},
+                )
+                return
+            except Exception:
+                if attempt == 2:
+                    raise
+                time.sleep(5 * (attempt + 1))
 
     failures: list[str] = []
     done = 0
