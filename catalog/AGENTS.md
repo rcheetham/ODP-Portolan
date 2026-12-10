@@ -59,6 +59,17 @@ below are tables with no geometry and no PMTiles.
 | `real_estate_tax_balances_zip_code` | `property/real_estate_tax_balances_zip_code` | None | How much real estate tax is owed per ZIP code? |
 | `bike_network` | `transportation/bike_network` | Line | Where are the bike lanes? |
 | `street_centerline` | `transportation/street_centerline` | Line | Where are the streets, and what are they called? |
+| `septa_transit_stops` | `transportation/septa_transit_stops` | Point | Where does SEPTA stop, and which routes serve each stop? |
+| `septa_transit_routes` | `transportation/septa_transit_routes` | Line | Where does each SEPTA route run? |
+| `septa_regional_rail_stations` | `transportation/septa_regional_rail_stations` | Point | Where are the Regional Rail stations? |
+| `septa_regional_rail_lines` | `transportation/septa_regional_rail_lines` | Line | Where do the Regional Rail lines run? |
+| `septa_trolley_stations` | `transportation/septa_trolley_stations` | Point | Where are the trolley stations? |
+| `septa_trolley_lines` | `transportation/septa_trolley_lines` | Line | Where do the trolley lines run? |
+| `septa_highspeed_stations` | `transportation/septa_highspeed_stations` | Point | Where are the subway and elevated stations? |
+| `septa_highspeed_lines` | `transportation/septa_highspeed_lines` | Line | Where do the subway and elevated lines run? |
+| `septa_regional_rail_station_summary` | `transportation/septa_regional_rail_station_summary` | Point | How many riders board and leave each Regional Rail station, by year? |
+| `septa_ridership_by_mode` | `transportation/septa_ridership_by_mode` | None | How many weekday trips does each mode carry per month? |
+| `septa_ridership_by_route` | `transportation/septa_ridership_by_route` | None | How many weekday trips does each bus or trolley route carry per month? |
 
 A collection's files sit under its path: `<path>/<collection>.parquet`.
 

@@ -69,7 +69,8 @@ jobs:
 
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
         with:
-          node-version: "22"
+          # chiitiler, which renders new thumbnails, needs Node 24.22 or newer.
+          node-version: "24"
           package-manager-cache: false
 
       - name: Install the refresh tools
@@ -112,6 +113,25 @@ jobs:
                   else r["detail"].splitlines()[0]
               print(f"| {name} | {r['status']} | {first} |")
           EOF
+
+      # A new collection needs a thumbnail before the conformance gate checks
+      # it (PTL-VIZ-001). The PMTiles only exist after its first extract, so
+      # the thumbnail is drawn here, from the staged file.
+      - name: Render missing thumbnails
+        run: |
+          todo=$(python tools/thumbnails.py --list)
+          if [ -z "$todo" ]; then echo "every layer collection has a thumbnail"; exit 0; fi
+          CHIITILER_PORT=13579 CHIITILER_CACHE_METHOD=none \
+            npx --yes chiitiler@2.0.6 > "$RUNNER_TEMP/chiitiler.log" 2>&1 &
+          for _ in $(seq 1 90); do
+            curl -sf -o /dev/null http://127.0.0.1:13579/health && break
+            sleep 1
+          done
+          python tools/thumbnails.py || { tail -20 "$RUNNER_TEMP/chiitiler.log"; exit 1; }
+          {
+            echo "### New thumbnails to review"
+            echo "$todo" | sed 's/^/- /'
+          } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Look for changes
         id: changes

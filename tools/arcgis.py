@@ -49,7 +49,9 @@ def load_sources(path: Path = SOURCES) -> dict:
 
 def layer_url(sources: dict, collection: str) -> str:
     entry = sources["collections"][collection]
-    return f"{sources['org_url']}/{entry['service']}/FeatureServer/0"
+    # An entry from another publisher, such as SEPTA, names its own org_url.
+    org = entry.get("org_url", sources["org_url"])
+    return f"{org}/{entry['service']}/FeatureServer/0"
 
 
 def get_json(url: str, params: dict[str, str] | None = None) -> dict:

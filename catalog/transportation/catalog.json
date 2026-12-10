@@ -6,7 +6,7 @@
   ],
   "id": "transportation",
   "title": "Transportation",
-  "description": "Street centerlines and the bike network. Mirrored from [Transportation](https://opendataphilly.org/categories/transportation/) on OpenDataPhilly. Read the [AGENTS.md](AGENTS.md) agent guide before you query.",
+  "description": "Street centerlines, the bike network, and SEPTA routes, stations, stops and ridership. Mirrored from [Transportation](https://opendataphilly.org/categories/transportation/) on OpenDataPhilly. Read the [AGENTS.md](AGENTS.md) agent guide before you query.",
   "links": [
     {
       "rel": "root",
@@ -43,6 +43,72 @@
       "href": "./bike_network/collection.json",
       "type": "application/json",
       "title": "Bike Network"
+    },
+    {
+      "rel": "child",
+      "href": "./septa_transit_stops/collection.json",
+      "type": "application/json",
+      "title": "SEPTA Transit Stops"
+    },
+    {
+      "rel": "child",
+      "href": "./septa_transit_routes/collection.json",
+      "type": "application/json",
+      "title": "SEPTA Transit Routes"
+    },
+    {
+      "rel": "child",
+      "href": "./septa_regional_rail_stations/collection.json",
+      "type": "application/json",
+      "title": "SEPTA Regional Rail Stations"
+    },
+    {
+      "rel": "child",
+      "href": "./septa_regional_rail_lines/collection.json",
+      "type": "application/json",
+      "title": "SEPTA Regional Rail Lines"
+    },
+    {
+      "rel": "child",
+      "href": "./septa_trolley_stations/collection.json",
+      "type": "application/json",
+      "title": "SEPTA Trolley Stations"
+    },
+    {
+      "rel": "child",
+      "href": "./septa_trolley_lines/collection.json",
+      "type": "application/json",
+      "title": "SEPTA Trolley Lines"
+    },
+    {
+      "rel": "child",
+      "href": "./septa_highspeed_stations/collection.json",
+      "type": "application/json",
+      "title": "SEPTA High-Speed Stations"
+    },
+    {
+      "rel": "child",
+      "href": "./septa_highspeed_lines/collection.json",
+      "type": "application/json",
+      "title": "SEPTA High-Speed Lines"
+    },
+    {
+      "rel": "child",
+      "href": "./septa_regional_rail_station_summary/collection.json",
+      "type": "application/json",
+      "title": "SEPTA Regional Rail Station Summary"
+    },
+    {
+      "rel": "child",
+      "href": "./septa_ridership_by_mode/collection.json",
+      "type": "application/json",
+      "title": "SEPTA Average Daily Ridership by Mode"
+    },
+    {
+      "rel": "child",
+      "href": "./septa_ridership_by_route/collection.json",
+      "type": "application/json",
+      "title": "SEPTA Average Daily Ridership by Route"
     }
   ],
   "updated": "2026-12-10T18:51:51Z"

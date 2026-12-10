@@ -1,0 +1,26 @@
+{
+  "version": 8,
+  "name": "Simple Style",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../septa_regional_rail_station_summary.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 14
+    }
+  },
+  "layers": [
+    {
+      "id": "septa_regional_rail_station_summary-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "septa_regional_rail_station_summary",
+      "paint": {
+        "circle-color": "#b15928",
+        "circle-radius": 4.5,
+        "circle-stroke-color": "#ffffff",
+        "circle-stroke-width": 0.5
+      }
+    }
+  ]
+}

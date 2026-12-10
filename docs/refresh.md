@@ -57,11 +57,17 @@ between 11:00 and 23:00 UTC, so a run sees the full previous day.
    - The new `<coll>.parquet` and `<coll>.pmtiles`.
 6. `tools/stac_versions.py` moves the old version to a `version-<version>`
    asset and records the new one as the current asset of `collection.json`.
-7. The workflow runs the catalog gates. `tools/upload_data.py` uploads every
+7. `tools/thumbnails.py` draws a thumbnail for each layer collection that
+   has data but no thumbnail. This happens on the first extract of a new
+   collection. The tool renders the default style over the staged PMTiles
+   with chiitiler on `127.0.0.1`. The job summary lists each new image. A
+   person must look at each one. The automatic probe finds an empty frame,
+   not a bad one.
+8. The workflow runs the catalog gates. `tools/upload_data.py` uploads every
    archive before it replaces any current file. `tools/publish.py` uploads
    the metadata. The workflow then runs every documented query against the
    bucket.
-8. A second job commits the published `catalog/` and `state/` to `main`.
+9. A second job commits the published `catalog/` and `state/` to `main`.
 
 A collection that fails at any step is rolled back. Its `catalog/` folder
 and its staged files return to their state before the run. The other
@@ -102,6 +108,19 @@ history shows a better one.
 | `odp:update_frequency` | Collection | The publisher's stated cadence, or `unstated` |
 | `extent.temporal` | Collection | First to newest version |
 | `updated` | Root and topic `catalog.json` | The newest Collection `updated` below it |
+
+## Adding a collection
+
+1. Write a JSON spec and run `python3 tools/new_collection.py spec.json`.
+   The docstring lists the keys. The tool writes the collection folder, the
+   topic links and tables, and the `tools/sources.json` entry.
+2. Commit the change with `[skip ci]`. The conformance gate fails until the
+   first refresh adds `updated` and the thumbnail.
+3. Run the Refresh workflow with `only` set to the new ids.
+4. Review each new thumbnail. To change the frame, add a `thumbnail` entry to
+   `tools/sources.json` and run `tools/thumbnails.py --force --only <id>`.
+5. Run `python3 tools/profile.py <id>`. Write the field notes, the quirks,
+   and the example queries into the new `AGENTS.md` from that output.
 
 ## Numbers and dates in the documentation
 

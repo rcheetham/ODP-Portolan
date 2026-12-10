@@ -1,0 +1,143 @@
+{
+  "type": "Collection",
+  "id": "septa_transit_stops",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "SEPTA Transit Stops",
+  "description": "SEPTA bus, trolley and rail stops. SEPTA describes the layer as \"Transit stops for Fall 2026 signup\".\n\nSource: [SEPTA Transit Stops](https://opendataphilly.org/datasets/septa-routes-stops-locations/) on OpenDataPhilly.",
+  "keywords": [
+    "Transportation"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "SEPTA",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://wwww.septa.org/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Transportation"
+    },
+    {
+      "rel": "license",
+      "href": "https://wwww.septa.org/license-agreement/",
+      "title": "SEPTA license agreement"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://services2.arcgis.com/9U43PSoL47wawX5S/arcgis/rest/services/Transit_Stops_(Spring_2025)/FeatureServer/0",
+      "type": "text/html",
+      "title": "Source ArcGIS layer: Transit_Stops_(Spring_2025)"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/septa-routes-stops-locations/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_transit_stops/septa_transit_stops.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "septa_transit_stops"
+      ]
+    }
+  ],
+  "assets": {
+    "septa_transit_stops": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_transit_stops/septa_transit_stops.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "SEPTA Transit Stops",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "septa_transit_stops-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_transit_stops/septa_transit_stops.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "septa_transit_stops (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "septa_transit_stops"
+  ]
+}

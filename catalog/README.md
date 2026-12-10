@@ -25,6 +25,13 @@ terms](https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/)
 before you redistribute the data or use it commercially. A collection whose
 source states a different license says so in its own README.
 
+The SEPTA collections in `transportation` come from SEPTA under the [SEPTA
+license agreement](https://wwww.septa.org/license-agreement/). It grants "a
+non-exclusive, non-assignable, non-transferable, limited and revocable right
+to use, reproduce and redistribute the datasets". SEPTA can revoke that right.
+The copyright notice on the same page limits website materials to
+non-commercial use.
+
 ## Provenance
 
 This catalog is a mirror. The producer of each dataset, usually a City of

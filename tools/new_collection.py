@@ -1,0 +1,328 @@
+#!/usr/bin/env python3
+"""Add ArcGIS collections to the catalog from a JSON spec.
+
+For each entry in the spec, this writes:
+
+- ``catalog/<topic>/<id>/collection.json``, ``README.md``, ``AGENTS.md`` and,
+  for a layer, ``styles/default.json``
+- a ``child`` link in the topic catalog, and the topic catalog itself (with a
+  ``child`` link from the root) when the topic is new
+- the rows of the collection tables in the topic ``README.md``/``AGENTS.md``
+  and in ``catalog/AGENTS.md``
+- the entry in ``tools/sources.json``
+
+The first refresh then extracts the data, records the first version and draws
+the thumbnail. After it, profile the data with ``tools/profile.py`` and write
+the field notes, data quality notes and example queries into the new
+``AGENTS.md``. Every claim there is quoted from a source or measured.
+
+    python3 tools/new_collection.py spec.json [--dry-run]
+
+A spec is a JSON list. Required keys per entry:
+
+    id, topic, service, kind ("layer" or "table"), title, description,
+    source_page, categories, update_frequency, min_days, question
+
+and ``geometry`` ("polygon", "line" or "point") for a layer. Optional keys:
+
+    org_url        another ArcGIS org's REST services URL
+    producer       {"name": ..., "url": ...}; default the City of Philadelphia
+    license        {"href": ..., "title": ...}; default the City's terms of use
+    license_note   one sentence for the README License section
+    citation       the citation line; default built from producer and title
+    color          the style colour
+    topic_title, topic_lead, topic_category, topic_category_slug
+                   required when the topic is new
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+CAT = ROOT / "catalog"
+SOURCES = Path(__file__).resolve().parent / "sources.json"
+BASE = "https://data.source.coop/opendataphilly/odp-portolan"
+CITY = {"name": "City of Philadelphia", "url": "https://www.phila.gov/"}
+CITY_TERMS = {"href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+              "title": "City of Philadelphia terms of use"}
+COLORS = {"polygon": "#4c78a8", "line": "#e45756", "point": "#2a9d8f"}
+EXT = ["https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+       "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+       "https://stac-extensions.github.io/file/v2.1.0/schema.json"]
+REQUIRED = ("id", "topic", "service", "kind", "title", "description", "source_page",
+            "categories", "update_frequency", "min_days", "question")
+
+
+def write(path: Path, text: str) -> None:
+    """UTF-8 with LF endings on every platform, so CI reads what was written."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("w", encoding="utf-8", newline="\n") as handle:
+        handle.write(text)
+
+
+def write_json(path: Path, doc: dict) -> None:
+    write(path, json.dumps(doc, indent=2, ensure_ascii=False) + "\n")
+
+
+def read_json(path: Path) -> dict:
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def style(s: dict) -> dict:
+    cid, geom = s["id"], s["geometry"]
+    color = s.get("color", COLORS[geom])
+    common = {"source": "data", "source-layer": cid}
+    if geom == "polygon":
+        layers = [{"id": f"{cid}-fill", "type": "fill", **common,
+                   "paint": {"fill-color": color, "fill-opacity": 0.45}},
+                  {"id": f"{cid}-line", "type": "line", **common,
+                   "paint": {"line-color": "#023047", "line-width": 1}}]
+    elif geom == "line":
+        layers = [{"id": f"{cid}-line", "type": "line", **common,
+                   "paint": {"line-color": color, "line-width": 1.5}}]
+    else:
+        layers = [{"id": f"{cid}-circle", "type": "circle", **common,
+                   "paint": {"circle-color": color, "circle-radius": 4.5,
+                             "circle-stroke-color": "#ffffff", "circle-stroke-width": 0.5}}]
+    return {"version": 8, "name": "Simple Style",
+            "sources": {"data": {"type": "vector", "url": f"pmtiles://../{cid}.pmtiles",
+                                 "minzoom": 0, "maxzoom": 14}},
+            "layers": layers}
+
+
+def layer_url(s: dict, default_org: str) -> str:
+    return f"{s.get('org_url', default_org)}/{s['service']}/FeatureServer/0"
+
+
+def collection(s: dict, topic_title: str, default_org: str) -> dict:
+    cid, folder = s["id"], f"{s['topic']}/{s['id']}"
+    producer, lic = s.get("producer", CITY), s.get("license", CITY_TERMS)
+    name = s["title"].split(" (")[0]
+    links = [
+        {"rel": "root", "href": "../../catalog.json", "type": "application/json", "title": "OpenDataPhilly in Portolan"},
+        {"rel": "parent", "href": "../catalog.json", "type": "application/json", "title": topic_title},
+        {"rel": "license", "href": lic["href"], "title": lic["title"]},
+        {"rel": "agents", "href": "./AGENTS.md", "type": "text/markdown", "title": "Agent/LLM usage guide"},
+        {"rel": "describedby", "href": "./README.md", "type": "text/markdown", "title": "Human-readable documentation"},
+        {"rel": "via", "href": layer_url(s, default_org), "type": "text/html",
+         "title": f"Source ArcGIS {s['kind']}: {s['service']}"},
+        {"rel": "via", "href": s["source_page"], "type": "text/html", "title": "Original source"},
+    ]
+    doc = {
+        "type": "Collection", "id": cid, "stac_version": "1.1.0", "stac_extensions": list(EXT),
+        "title": s["title"],
+        "description": f"{s['description']}\n\nSource: [{name}]({s['source_page']}) on OpenDataPhilly.",
+        "keywords": s["categories"], "license": "other",
+        "providers": [{"name": producer["name"], "roles": ["producer", "licensor"], "url": producer["url"]},
+                      {"name": "Source Cooperative", "roles": ["host"], "url": "https://source.coop/"}],
+        # The first refresh replaces this placeholder with the data's own bbox.
+        "extent": {"spatial": {"bbox": [[-75.2803, 39.8670, -74.9558, 40.1380]]},
+                   "temporal": {"interval": [[None, None]]}},
+        "links": links,
+        "assets": {cid: {"href": f"{BASE}/{folder}/{cid}.parquet", "type": "application/vnd.apache.parquet",
+                         "title": s["title"], "roles": ["data"]}},
+    }
+    if s["kind"] == "layer":
+        pm = f"{BASE}/{folder}/{cid}.pmtiles"
+        doc["stac_extensions"].append("https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json")
+        links.append({"rel": "pmtiles", "href": pm, "type": "application/vnd.pmtiles", "pmtiles:layers": [cid]})
+        doc["table:primary_geometry"] = "geometry"
+        doc["pmtiles:layers"] = [cid]
+        doc["assets"]["styles/default"] = {"href": "./styles/default.json", "type": "application/vnd.mapbox.style+json",
+                                           "title": "Simple Style", "roles": ["style", "default"]}
+        doc["assets"][f"{cid}-tiles"] = {"href": pm, "type": "application/vnd.pmtiles",
+                                         "title": f"{cid} (vector tiles)", "roles": ["visual"]}
+    doc["assets"]["documentation"] = {"href": "./README.md", "type": "text/markdown", "roles": ["documentation"]}
+    return doc
+
+
+def readme(s: dict) -> str:
+    producer, lic = s.get("producer", CITY), s.get("license", CITY_TERMS)
+    name = s["title"].split(" (")[0]
+    note = s.get("license_note", f"{producer['name']} publishes this data under its [terms]({lic['href']}).")
+    citation = s.get("citation", f"{producer['name']}. {s['title']}. Retrieved from [OpenDataPhilly]({s['source_page']}).")
+    steps = (" It reprojects the geometry to longitude and latitude (CRS84), repairs invalid geometries, "
+             "sorts the rows along a Hilbert curve, and builds vector tiles.") if s["kind"] == "layer" else ""
+    return f"""# {s['title']}
+
+{s['description']}
+
+Source: [{name}]({s['source_page']}) on OpenDataPhilly. OpenDataPhilly lists it under: {', '.join(s['categories'])}.
+
+## Versions
+
+- `{s['id']}.parquet` is the current extract. `collection.json` names its version in `version`.
+- Each earlier version stays at `versions/<version>.parquet` and never changes. `collection.json` lists every version with its dates and checksum.
+
+`collection.json` lists the columns in `table:columns`. [AGENTS.md](AGENTS.md) describes them and gives queries.
+
+## Processing Notes
+
+The scheduled refresh extracts each version from the {s['service']} ArcGIS {'FeatureServer' if s['kind'] == 'layer' else 'table'}.{steps}
+
+## License
+
+{note}
+
+## Citation
+
+{citation} Mirrored on Source Cooperative at [opendataphilly/odp-portolan](https://source.coop/opendataphilly/odp-portolan).
+"""
+
+
+def agents(s: dict) -> str:
+    url = f"{BASE}/{s['topic']}/{s['id']}/{s['id']}.parquet"
+    if s["kind"] == "layer":
+        load = "INSTALL spatial; LOAD spatial;\n"
+        geo = ("Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads\n"
+               "`geometry` natively, so do not wrap it in `ST_GeomFromWKB`.")
+    else:
+        load, geo = "", "This is a table without geometry."
+    return f"""# AGENTS.md — {s['title']}
+
+Guidance for AI agents and LLMs working with this collection.
+
+## Overview
+
+{s['description']}
+
+## Accessing the data
+
+```sql
+{load}INSTALL httpfs; LOAD httpfs;
+
+SELECT * FROM read_parquet(
+  '{url}'
+) LIMIT 5;
+```
+
+{geo}
+
+## Versions
+
+`{s['id']}.parquet` is always the current extract. Each earlier extract stays at
+`versions/<version>.parquet` and never changes. `collection.json` lists every
+version, with its checksum and the date the publisher last edited the rows.
+The update frequency is {s['update_frequency']} ([source]({s['source_page']})). The catalog
+checks the source daily and records a new version at most every {s['min_days']} days,
+and only when the rows changed. See "Versions" in the [catalog guide](../../AGENTS.md).
+"""
+
+
+def topic_tables(topic: str) -> None:
+    """Rewrite the collection table in the topic README.md and AGENTS.md."""
+    doc = read_json(CAT / topic / "catalog.json")
+    rows = [f"| [{l['title']}]({l['href'].split('/')[1]}/README.md) | `{l['href'].split('/')[1]}` "
+            f"| [AGENTS.md]({l['href'].split('/')[1]}/AGENTS.md) |"
+            for l in doc["links"] if l["rel"] == "child"]
+    table = "| Collection | Id | Agent guide |\n|---|---|---|\n" + "\n".join(rows) + "\n"
+    for name in ("README.md", "AGENTS.md"):
+        path = CAT / topic / name
+        text = path.read_text(encoding="utf-8")
+        start = text.index("| Collection | Id | Agent guide |")
+        end = text.index("\n\n", start) + 1 if "\n\n" in text[start:] else len(text)
+        write(path, text[:start] + table + text[end:])
+
+
+def new_topic(s: dict) -> None:
+    topic, title = s["topic"], s["topic_title"]
+    cat, slug, lead = s["topic_category"], s["topic_category_slug"], s["topic_lead"]
+    page = f"https://opendataphilly.org/categories/{slug}/"
+    write_json(CAT / topic / "catalog.json", {
+        "type": "Catalog", "stac_version": "1.1.0", "stac_extensions": [EXT[0]],
+        "id": topic, "title": title,
+        "description": f"{lead} Mirrored from [{cat}]({page}) on OpenDataPhilly. "
+                       "Read the [AGENTS.md](AGENTS.md) agent guide before you query.",
+        "links": [
+            {"rel": "root", "href": "../catalog.json", "type": "application/json", "title": "OpenDataPhilly in Portolan"},
+            {"rel": "parent", "href": "../catalog.json", "type": "application/json", "title": "OpenDataPhilly in Portolan"},
+            {"rel": "describedby", "href": "./README.md", "type": "text/markdown", "title": f"{title} README"},
+            {"rel": "agents", "href": "./AGENTS.md", "type": "text/markdown", "title": f"{title} agent guide"}]})
+    table = "| Collection | Id | Agent guide |\n|---|---|---|\n"
+    write(CAT / topic / "README.md",
+          f"# {title}\n\n{lead} The datasets are listed under [{cat}]({page}) on OpenDataPhilly. "
+          "Several also appear under other OpenDataPhilly categories, which each collection lists in its "
+          f"`keywords`.\n\n{table}\nEach collection's README gives its source, license, and a query. "
+          "The [catalog README](../README.md) covers the catalog as a whole.\n")
+    write(CAT / topic / "AGENTS.md",
+          f"# AGENTS.md — {title}\n\nThis subcatalog groups the collections below. Each collection's "
+          "`AGENTS.md` gives its columns, join keys, quirks, and queries that were run against the "
+          "published files. The [catalog guide](../AGENTS.md) covers joins across collections and the "
+          f"version layout.\n\n{table}")
+    root = read_json(CAT / "catalog.json")
+    root["links"].append({"rel": "child", "href": f"./{topic}/catalog.json",
+                          "type": "application/json", "title": title})
+    write_json(CAT / "catalog.json", root)
+
+
+def guide_row(s: dict) -> None:
+    """Add the collection to the table in catalog/AGENTS.md."""
+    path = CAT / "AGENTS.md"
+    lines = path.read_text(encoding="utf-8").split("\n")
+    start = lines.index("## Collections")
+    last = max(i for i, line in enumerate(lines) if i > start and line.startswith("| `"))
+    geom = {"polygon": "Polygon", "line": "Line", "point": "Point"}.get(s.get("geometry"), "None")
+    lines.insert(last + 1, f"| `{s['id']}` | `{s['topic']}/{s['id']}` | {geom} | {s['question']} |")
+    write(path, "\n".join(lines))
+
+
+def check(spec: list[dict], sources: dict) -> None:
+    for s in spec:
+        missing = [k for k in REQUIRED if k not in s]
+        if s.get("kind") == "layer" and s.get("geometry") not in COLORS:
+            missing.append("geometry")
+        if missing:
+            sys.exit(f"{s.get('id', '?')}: missing {', '.join(missing)}")
+        if s["id"] in sources["collections"]:
+            sys.exit(f"{s['id']}: already in tools/sources.json")
+        if not (CAT / s["topic"] / "catalog.json").exists():
+            gaps = [k for k in ("topic_title", "topic_lead", "topic_category", "topic_category_slug") if k not in s]
+            if gaps:
+                sys.exit(f"{s['id']}: topic {s['topic']} is new and needs {', '.join(gaps)}")
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("spec", type=Path)
+    parser.add_argument("--dry-run", action="store_true", help="check the spec and stop")
+    args = parser.parse_args()
+
+    spec = json.loads(args.spec.read_text(encoding="utf-8"))
+    sources = read_json(SOURCES)
+    check(spec, sources)
+    if args.dry_run:
+        print(f"OK: {len(spec)} entries")
+        return 0
+
+    for s in spec:
+        if not (CAT / s["topic"] / "catalog.json").exists():
+            new_topic(s)
+        topic = read_json(CAT / s["topic"] / "catalog.json")
+        folder = CAT / s["topic"] / s["id"]
+        write_json(folder / "collection.json", collection(s, topic["title"], sources["org_url"]))
+        write(folder / "README.md", readme(s))
+        write(folder / "AGENTS.md", agents(s))
+        if s["kind"] == "layer":
+            write_json(folder / "styles" / "default.json", style(s))
+        topic["links"].append({"rel": "child", "href": f"./{s['id']}/collection.json",
+                               "type": "application/json", "title": s["title"]})
+        write_json(CAT / s["topic"] / "catalog.json", topic)
+        topic_tables(s["topic"])
+        guide_row(s)
+        entry = {"service": s["service"], "kind": s["kind"], "update_frequency": s["update_frequency"],
+                 "frequency_source": s["source_page"], "min_days": s["min_days"]}
+        if "org_url" in s:
+            entry["org_url"] = s["org_url"]
+        sources["collections"][s["id"]] = entry
+        print(f"added {s['topic']}/{s['id']}")
+
+    sources["collections"] = dict(sorted(sources["collections"].items()))
+    write_json(SOURCES, sources)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

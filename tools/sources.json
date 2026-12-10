@@ -6,7 +6,14 @@
       "kind": "layer",
       "update_frequency": "as needed",
       "frequency_source": "https://opendataphilly.org/datasets/bike-network/",
-      "min_days": 7
+      "min_days": 7,
+      "thumbnail": {
+        "center": [
+          -75.165,
+          39.955
+        ],
+        "zoom": 12
+      }
     },
     "census_block_groups_1990": {
       "service": "Census_Block_Groups_1990",
@@ -34,14 +41,28 @@
       "kind": "layer",
       "update_frequency": "when the Census changes boundaries",
       "frequency_source": "https://opendataphilly.org/datasets/census-blocks/",
-      "min_days": 7
+      "min_days": 7,
+      "thumbnail": {
+        "center": [
+          -75.075,
+          40.04
+        ],
+        "zoom": 14
+      }
     },
     "census_blocks_2010": {
       "service": "Census_Blocks_2010",
       "kind": "layer",
       "update_frequency": "when the Census changes boundaries",
       "frequency_source": "https://opendataphilly.org/datasets/census-blocks/",
-      "min_days": 7
+      "min_days": 7,
+      "thumbnail": {
+        "center": [
+          -75.15,
+          39.99
+        ],
+        "zoom": 14
+      }
     },
     "census_tracts_1990": {
       "service": "Census_Tracts_1990",
@@ -104,7 +125,14 @@
       "kind": "layer",
       "update_frequency": "weekly",
       "frequency_source": "https://opendataphilly.org/datasets/department-of-records-property-parcels/",
-      "min_days": 7
+      "min_days": 7,
+      "thumbnail": {
+        "center": [
+          -75.155,
+          39.935
+        ],
+        "zoom": 16
+      }
     },
     "historic_streams_arc": {
       "service": "HistoricStreams_Arc",
@@ -125,7 +153,14 @@
       "kind": "layer",
       "update_frequency": "unstated",
       "frequency_source": "https://opendataphilly.org/datasets/land-use/",
-      "min_days": 7
+      "min_days": 7,
+      "thumbnail": {
+        "center": [
+          -75.135,
+          39.975
+        ],
+        "zoom": 15
+      }
     },
     "landmark_alias": {
       "service": "Landmark_Alias",
@@ -139,14 +174,28 @@
       "kind": "layer",
       "update_frequency": "unstated",
       "frequency_source": "https://opendataphilly.org/datasets/city-landmarks/",
-      "min_days": 7
+      "min_days": 7,
+      "thumbnail": {
+        "center": [
+          -75.163,
+          39.952
+        ],
+        "zoom": 14
+      }
     },
     "landmark_poly": {
       "service": "Landmark_Poly",
       "kind": "layer",
       "update_frequency": "unstated",
       "frequency_source": "https://opendataphilly.org/datasets/city-landmarks/",
-      "min_days": 7
+      "min_days": 7,
+      "thumbnail": {
+        "center": [
+          -75.195,
+          39.975
+        ],
+        "zoom": 14
+      }
     },
     "lhhp_lead_certifications": {
       "service": "lhhp_lead_certifications",
@@ -160,7 +209,14 @@
       "kind": "layer",
       "update_frequency": "weekly",
       "frequency_source": "https://opendataphilly.org/datasets/building-footprints/",
-      "min_days": 7
+      "min_days": 7,
+      "thumbnail": {
+        "center": [
+          -75.175,
+          40.035
+        ],
+        "zoom": 16
+      }
     },
     "political_divisions": {
       "service": "Political_Divisions",
@@ -181,7 +237,14 @@
       "kind": "layer",
       "update_frequency": "yearly",
       "frequency_source": "https://opendataphilly.org/datasets/philadelphia-tree-inventory/",
-      "min_days": 7
+      "min_days": 7,
+      "thumbnail": {
+        "center": [
+          -75.213,
+          39.952
+        ],
+        "zoom": 15
+      }
     },
     "real_estate_tax_balances_census_tract": {
       "service": "real_estate_tax_balances_census_tract",
@@ -204,33 +267,149 @@
       "frequency_source": "https://opendataphilly.org/datasets/real-estate-tax-balances/",
       "min_days": 7
     },
+    "septa_highspeed_lines": {
+      "service": "SEPTA_-_Highspeed_Lines",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/septa-routes-stops-locations/",
+      "min_days": 7,
+      "org_url": "https://services2.arcgis.com/9U43PSoL47wawX5S/arcgis/rest/services"
+    },
+    "septa_highspeed_stations": {
+      "service": "SEPTA_-_Highspeed_Stations",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/septa-routes-stops-locations/",
+      "min_days": 7,
+      "org_url": "https://services2.arcgis.com/9U43PSoL47wawX5S/arcgis/rest/services"
+    },
+    "septa_regional_rail_lines": {
+      "service": "Regional_Rail_Lines",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/septa-routes-stops-locations/",
+      "min_days": 7,
+      "org_url": "https://services2.arcgis.com/9U43PSoL47wawX5S/arcgis/rest/services"
+    },
+    "septa_regional_rail_station_summary": {
+      "service": "Regional_Rail_Station_Summary",
+      "kind": "layer",
+      "update_frequency": "every six months",
+      "frequency_source": "https://opendataphilly.org/datasets/septa-ridership-statistics/",
+      "min_days": 7,
+      "org_url": "https://services2.arcgis.com/9U43PSoL47wawX5S/arcgis/rest/services"
+    },
+    "septa_regional_rail_stations": {
+      "service": "SEPTA_-_Regional_Rail_Stations",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/septa-routes-stops-locations/",
+      "min_days": 7,
+      "org_url": "https://services2.arcgis.com/9U43PSoL47wawX5S/arcgis/rest/services"
+    },
+    "septa_ridership_by_mode": {
+      "service": "Average_Daily_Ridership_By_Mode",
+      "kind": "table",
+      "update_frequency": "every six months",
+      "frequency_source": "https://opendataphilly.org/datasets/septa-ridership-statistics/",
+      "min_days": 7,
+      "org_url": "https://services2.arcgis.com/9U43PSoL47wawX5S/arcgis/rest/services"
+    },
+    "septa_ridership_by_route": {
+      "service": "Average_Daily_Ridership_By_Route",
+      "kind": "table",
+      "update_frequency": "every six months",
+      "frequency_source": "https://opendataphilly.org/datasets/septa-ridership-statistics/",
+      "min_days": 7,
+      "org_url": "https://services2.arcgis.com/9U43PSoL47wawX5S/arcgis/rest/services"
+    },
+    "septa_transit_routes": {
+      "service": "Transit_Routes_(Spring_2025)",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/septa-routes-stops-locations/",
+      "min_days": 7,
+      "org_url": "https://services2.arcgis.com/9U43PSoL47wawX5S/arcgis/rest/services"
+    },
+    "septa_transit_stops": {
+      "service": "Transit_Stops_(Spring_2025)",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/septa-routes-stops-locations/",
+      "min_days": 7,
+      "org_url": "https://services2.arcgis.com/9U43PSoL47wawX5S/arcgis/rest/services"
+    },
+    "septa_trolley_lines": {
+      "service": "SEPTA_-_Trolley_Routes",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/septa-routes-stops-locations/",
+      "min_days": 7,
+      "org_url": "https://services2.arcgis.com/9U43PSoL47wawX5S/arcgis/rest/services"
+    },
+    "septa_trolley_stations": {
+      "service": "Trolley_Stations_June01",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/septa-routes-stops-locations/",
+      "min_days": 7,
+      "org_url": "https://services2.arcgis.com/9U43PSoL47wawX5S/arcgis/rest/services"
+    },
     "street_centerline": {
       "service": "Street_Centerline",
       "kind": "layer",
       "update_frequency": "unstated",
       "frequency_source": "https://opendataphilly.org/datasets/street-centerlines/",
-      "min_days": 7
+      "min_days": 7,
+      "thumbnail": {
+        "center": [
+          -75.17,
+          39.928
+        ],
+        "zoom": 14
+      }
     },
     "vacant_indicators_bldg": {
       "service": "Vacant_Indicators_Bldg",
       "kind": "layer",
       "update_frequency": "unstated",
       "frequency_source": "https://opendataphilly.org/datasets/vacant-property-indicators/",
-      "min_days": 7
+      "min_days": 7,
+      "thumbnail": {
+        "center": [
+          -75.14,
+          40.005
+        ],
+        "zoom": 15
+      }
     },
     "vacant_indicators_land": {
       "service": "Vacant_Indicators_Land",
       "kind": "layer",
       "update_frequency": "unstated",
       "frequency_source": "https://opendataphilly.org/datasets/vacant-property-indicators/",
-      "min_days": 7
+      "min_days": 7,
+      "thumbnail": {
+        "center": [
+          -75.18,
+          39.985
+        ],
+        "zoom": 15
+      }
     },
     "zoning_basedistricts": {
       "service": "Zoning_BaseDistricts",
       "kind": "layer",
       "update_frequency": "unstated",
       "frequency_source": "https://opendataphilly.org/datasets/zoning-base-districts/",
-      "min_days": 7
+      "min_days": 7,
+      "thumbnail": {
+        "center": [
+          -75.16,
+          39.95
+        ],
+        "zoom": 14
+      }
     },
     "zoning_descriptions": {
       "service": "zoning_descriptions",

@@ -1,0 +1,24 @@
+{
+  "version": 8,
+  "name": "Simple Style",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../septa_transit_routes.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 14
+    }
+  },
+  "layers": [
+    {
+      "id": "septa_transit_routes-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "septa_transit_routes",
+      "paint": {
+        "line-color": "#e31a1c",
+        "line-width": 1.5
+      }
+    }
+  ]
+}

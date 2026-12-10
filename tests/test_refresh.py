@@ -230,6 +230,17 @@ with tempfile.TemporaryDirectory() as tmp:
     check(json.loads((catalog / "topic" / "catalog.json").read_text()).get("updated")
           == "2026-10-08T07:00:00Z", "a topic Catalog takes its newest Collection's updated")
 
+# --- An entry with its own org_url overrides the catalog default ----------
+import arcgis  # noqa: E402
+
+two = {"org_url": "https://a/rest/services",
+       "collections": {"x": {"service": "X"},
+                       "y": {"service": "Y", "org_url": "https://b/rest/services"}}}
+if arcgis.layer_url(two, "x") != "https://a/rest/services/X/FeatureServer/0":
+    errors.append(f"default org_url: {arcgis.layer_url(two, 'x')}")
+if arcgis.layer_url(two, "y") != "https://b/rest/services/Y/FeatureServer/0":
+    errors.append(f"entry org_url: {arcgis.layer_url(two, 'y')}")
+
 if errors:
     print("\n".join(f"error  {e}" for e in errors))
     raise SystemExit(1)

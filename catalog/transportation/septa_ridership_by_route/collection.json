@@ -1,0 +1,113 @@
+{
+  "type": "Collection",
+  "id": "septa_ridership_by_route",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "title": "SEPTA Average Daily Ridership by Route",
+  "description": "Average daily weekday unlinked passenger trips for each SEPTA route, by month. SEPTA states that it \"does not include Regional Rail, Heavy Rail (BSL, MFL, NHSL), or CCT data\".\n\nSource: [SEPTA Average Daily Ridership by Route](https://opendataphilly.org/datasets/septa-ridership-statistics/) on OpenDataPhilly.",
+  "keywords": [
+    "Transportation"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "SEPTA",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://wwww.septa.org/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Transportation"
+    },
+    {
+      "rel": "license",
+      "href": "https://wwww.septa.org/license-agreement/",
+      "title": "SEPTA license agreement"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://services2.arcgis.com/9U43PSoL47wawX5S/arcgis/rest/services/Average_Daily_Ridership_By_Route/FeatureServer/0",
+      "type": "text/html",
+      "title": "Source ArcGIS table: Average_Daily_Ridership_By_Route"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/septa-ridership-statistics/",
+      "type": "text/html",
+      "title": "Original source"
+    }
+  ],
+  "assets": {
+    "septa_ridership_by_route": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_ridership_by_route/septa_ridership_by_route.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "SEPTA Average Daily Ridership by Route",
+      "roles": [
+        "data"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  }
+}
