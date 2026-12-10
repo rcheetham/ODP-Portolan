@@ -1,0 +1,26 @@
+{
+  "version": 8,
+  "name": "Simple Style",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../ppr_tree_inventory.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 14
+    }
+  },
+  "layers": [
+    {
+      "id": "ppr_tree_inventory-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "ppr_tree_inventory",
+      "paint": {
+        "circle-color": "#2a9d8f",
+        "circle-radius": 3,
+        "circle-stroke-color": "#ffffff",
+        "circle-stroke-width": 0.5
+      }
+    }
+  ]
+}

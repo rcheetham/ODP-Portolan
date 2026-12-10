@@ -1,0 +1,143 @@
+{
+  "type": "Collection",
+  "id": "historic_streams_arc",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "Historic Streams (lines)",
+  "description": "Philadelphia streams as mapped by Charles Ellet in 1842, and a previous study of historic streams by the Philadelphia Water Department. This collection holds the stream lines.\n\nSource: [Historic Streams](https://opendataphilly.org/datasets/historic-streams/) on OpenDataPhilly.",
+  "keywords": [
+    "Environment"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Environment"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/HistoricStreams_Arc/FeatureServer/0",
+      "type": "text/html",
+      "title": "Source ArcGIS layer: HistoricStreams_Arc"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/historic-streams/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/historic_streams_arc/historic_streams_arc.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "historic_streams_arc"
+      ]
+    }
+  ],
+  "assets": {
+    "historic_streams_arc": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/historic_streams_arc/historic_streams_arc.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Historic Streams (lines)",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "historic_streams_arc-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/historic_streams_arc/historic_streams_arc.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "historic_streams_arc (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "historic_streams_arc"
+  ]
+}

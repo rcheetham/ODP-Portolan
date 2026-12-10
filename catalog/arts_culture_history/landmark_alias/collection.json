@@ -1,0 +1,114 @@
+{
+  "type": "Collection",
+  "id": "landmark_alias",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "title": "City Landmarks (aliases)",
+  "description": "Other names for the City landmarks, such as vanity names. A table without geometry.\n\nSource: [City Landmarks](https://opendataphilly.org/datasets/city-landmarks/) on OpenDataPhilly.",
+  "keywords": [
+    "Arts / Culture / History",
+    "Parks / Recreation"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Arts, Culture and History"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Landmark_Alias/FeatureServer/0",
+      "type": "text/html",
+      "title": "Source ArcGIS table: Landmark_Alias"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/city-landmarks/",
+      "type": "text/html",
+      "title": "Original source"
+    }
+  ],
+  "assets": {
+    "landmark_alias": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/landmark_alias/landmark_alias.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "City Landmarks (aliases)",
+      "roles": [
+        "data"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  }
+}

@@ -9,9 +9,9 @@ Every collection mirrors layer 0 of one FeatureServer, listed in
   edit does not trigger a re-extract.
 - ``returnCountOnly``: the row count the extract must reproduce.
 
-``zoning_descriptions`` is a table, not a layer. ``portolan extract arcgis``
-reports "0/0 layers" for it (portolan-cli#812), so ``fetch_table`` pages the
-query endpoint here instead.
+A collection with ``kind: table`` has no geometry. ``portolan extract arcgis``
+reports "0/0 layers" for a table (portolan-cli#812), so ``fetch_table`` pages
+the query endpoint here instead.
 
 Standard library only, apart from pyarrow in ``fetch_table``.
 """
@@ -104,6 +104,8 @@ ESRI_TO_ARROW = {
     "esriFieldTypeGUID": "string",
     "esriFieldTypeGlobalID": "string",
     "esriFieldTypeDate": "timestamp_ms",
+    "esriFieldTypeBigInteger": "int64",
+    "esriFieldTypeDateOnly": "date32",
 }
 
 
@@ -145,6 +147,9 @@ def fetch_table(url: str, out: Path) -> int:
         values = [row.get(field["name"]) for row in rows]
         if kind == "timestamp_ms":
             columns[field["name"]] = pa.array(values, pa.timestamp("ms", "UTC"))
+        elif kind == "date32":
+            # The service returns a DateOnly value as an ISO "YYYY-MM-DD" string.
+            columns[field["name"]] = pa.array(values, pa.string()).cast(pa.date32())
         else:
             columns[field["name"]] = pa.array(values, getattr(pa, kind)())
     out.parent.mkdir(parents=True, exist_ok=True)

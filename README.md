@@ -24,11 +24,12 @@ Everything outside it never is. The data itself never enters git.
 
 ## Status
 
-Phase 1 holds nine ArcGIS collections in three topic subcatalogs: property,
-land use and zoning, and boundaries. The scheduled refresh in
+The catalog holds the City's ArcGIS layers and tables in topic subcatalogs
+named after OpenDataPhilly categories. Each collection lists all of its
+OpenDataPhilly categories in `keywords`. The scheduled refresh in
 [docs/refresh.md](docs/refresh.md) extracts and versions them. Later phases add
-the other ArcGIS layers, then Carto tables, then the large event tables (311,
-crime, transfers, violations, permits) partitioned by year, then static files.
+SEPTA, the Carto tables, the large tables (311, crime, transfers, violations,
+permits, election results) partitioned by year, and then static files.
 
 ## Running the gates
 

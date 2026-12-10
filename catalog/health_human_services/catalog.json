@@ -1,0 +1,42 @@
+{
+  "type": "Catalog",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+  ],
+  "id": "health_human_services",
+  "title": "Health and Human Services",
+  "description": "Lead paint certifications for rental properties. Mirrored from [Health / Human Services](https://opendataphilly.org/categories/health-human-services/) on OpenDataPhilly. Read the [AGENTS.md](AGENTS.md) agent guide before you query.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Health and Human Services README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Health and Human Services agent guide"
+    },
+    {
+      "rel": "child",
+      "href": "./lhhp_lead_certifications/collection.json",
+      "type": "application/json",
+      "title": "Lead Paint Certifications"
+    }
+  ]
+}

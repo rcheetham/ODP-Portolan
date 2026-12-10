@@ -1,0 +1,54 @@
+{
+  "type": "Catalog",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+  ],
+  "id": "environment",
+  "title": "Environment",
+  "description": "Historic streams and the street tree inventory. Mirrored from [Environment](https://opendataphilly.org/categories/environment/) on OpenDataPhilly. Read the [AGENTS.md](AGENTS.md) agent guide before you query.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Environment README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Environment agent guide"
+    },
+    {
+      "rel": "child",
+      "href": "./historic_streams_arc/collection.json",
+      "type": "application/json",
+      "title": "Historic Streams (lines)"
+    },
+    {
+      "rel": "child",
+      "href": "./historic_streams_poly/collection.json",
+      "type": "application/json",
+      "title": "Historic Streams (areas)"
+    },
+    {
+      "rel": "child",
+      "href": "./ppr_tree_inventory/collection.json",
+      "type": "application/json",
+      "title": "Tree Inventory (latest year)"
+    }
+  ]
+}

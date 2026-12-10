@@ -13,13 +13,12 @@ into topic subcatalogs. The public root is
 `https://data.source.coop/opendataphilly/odp-portolan/catalog.json`.
 Collections are added in stages, so walk the `child` links from the root for
 the current set. The collections below describe property, zoning, vacancy,
-and council districts. Together they answer questions about what exists on a
-parcel, what the code permits there, and whether the city believes it is
-empty.
+boundaries, census geography, streets, trees, landmarks, lead certification,
+and tax balances.
 
 Every collection is GeoParquet in CRS84 (longitude, latitude) with a PMTiles
-rendering alongside it. One collection, `zoning_descriptions`, is a lookup
-table with no geometry.
+rendering alongside it. The collections with `None` in the Geometry column
+below are tables with no geometry and no PMTiles.
 
 ## Collections
 
@@ -34,6 +33,32 @@ table with no geometry.
 | `zoning_overlays` | `land_use_zoning/zoning_overlays` | Polygon | What extra rules apply here? |
 | `zoning_descriptions` | `land_use_zoning/zoning_descriptions` | None | What does this zoning code mean? |
 | `council_districts_2024` | `boundaries/council_districts_2024` | Polygon | Who represents this area? |
+| `landmark_alias` | `arts_culture_history/landmark_alias` | None | What other names does a landmark have? |
+| `landmark_points` | `arts_culture_history/landmark_points` | Point | Where are the named landmarks? |
+| `landmark_poly` | `arts_culture_history/landmark_poly` | Polygon | What area does a landmark cover? |
+| `census_block_groups_1990` | `boundaries/census_block_groups_1990` | Polygon | Census block group geography for the 1990 census |
+| `census_block_groups_2000` | `boundaries/census_block_groups_2000` | Polygon | Census block group geography for the 2000 census |
+| `census_block_groups_2010` | `boundaries/census_block_groups_2010` | Polygon | Census block group geography for the 2010 census |
+| `census_blocks_2000` | `boundaries/census_blocks_2000` | Polygon | Census block geography for the 2000 census |
+| `census_blocks_2010` | `boundaries/census_blocks_2010` | Polygon | Census block geography for the 2010 census |
+| `census_tracts_1990` | `boundaries/census_tracts_1990` | Polygon | Census tract geography for the 1990 census |
+| `census_tracts_2000` | `boundaries/census_tracts_2000` | Polygon | Census tract geography for the 2000 census |
+| `census_tracts_2010` | `boundaries/census_tracts_2010` | Polygon | Census tract geography for the 2010 census |
+| `city_limits` | `boundaries/city_limits` | Polygon | Where is the city boundary? |
+| `council_districts_1990` | `boundaries/council_districts_1990` | Polygon | Who represented this area from 1990? |
+| `council_districts_2000` | `boundaries/council_districts_2000` | Polygon | Who represented this area from 2000? |
+| `council_districts_2016` | `boundaries/council_districts_2016` | Polygon | Who represented this area from 2016? |
+| `political_divisions` | `boundaries/political_divisions` | Polygon | Which ward division (precinct) is this? |
+| `political_wards` | `boundaries/political_wards` | Polygon | Which ward is this? |
+| `historic_streams_arc` | `environment/historic_streams_arc` | Line | Where did the historic streams run? |
+| `historic_streams_poly` | `environment/historic_streams_poly` | Polygon | Where were the historic stream areas? |
+| `ppr_tree_inventory` | `environment/ppr_tree_inventory` | Point | Where are the trees? |
+| `lhhp_lead_certifications` | `health_human_services/lhhp_lead_certifications` | None | Is this rental property certified lead safe? |
+| `real_estate_tax_balances_census_tract` | `property/real_estate_tax_balances_census_tract` | None | How much real estate tax is owed per tract? |
+| `real_estate_tax_balances_council_district` | `property/real_estate_tax_balances_council_district` | None | How much real estate tax is owed per council district? |
+| `real_estate_tax_balances_zip_code` | `property/real_estate_tax_balances_zip_code` | None | How much real estate tax is owed per ZIP code? |
+| `bike_network` | `transportation/bike_network` | Line | Where are the bike lanes? |
+| `street_centerline` | `transportation/street_centerline` | Line | Where are the streets, and what are they called? |
 
 A collection's files sit under its path: `<path>/<collection>.parquet`.
 

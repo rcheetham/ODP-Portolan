@@ -1,0 +1,9 @@
+# AGENTS.md — Arts, Culture and History
+
+This subcatalog groups the collections below. Each collection's `AGENTS.md` gives its columns, join keys, quirks, and queries that were run against the published files. The [catalog guide](../AGENTS.md) covers joins across collections and the version layout.
+
+| Collection | Id | Agent guide |
+|---|---|---|
+| [City Landmarks (points)](landmark_points/README.md) | `landmark_points` | [AGENTS.md](landmark_points/AGENTS.md) |
+| [City Landmarks (areas)](landmark_poly/README.md) | `landmark_poly` | [AGENTS.md](landmark_poly/AGENTS.md) |
+| [City Landmarks (aliases)](landmark_alias/README.md) | `landmark_alias` | [AGENTS.md](landmark_alias/AGENTS.md) |

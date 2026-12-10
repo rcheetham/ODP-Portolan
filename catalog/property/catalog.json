@@ -6,7 +6,7 @@
   ],
   "id": "property",
   "title": "Property",
-  "description": "Parcel boundaries, building footprints, and the city's vacancy indicators for land and buildings. Mirrored from [Real Estate / Land Records](https://opendataphilly.org/categories/real-estate-land-records/) on OpenDataPhilly. Read the [AGENTS.md](AGENTS.md) agent guide before you query.",
+  "description": "Parcel boundaries, building footprints, the city's vacancy indicators for land and buildings, and real estate tax balances. Mirrored from [Real Estate / Land Records](https://opendataphilly.org/categories/real-estate-land-records/) on OpenDataPhilly. Read the [AGENTS.md](AGENTS.md) agent guide before you query.",
   "links": [
     {
       "rel": "root",
@@ -55,6 +55,24 @@
       "href": "./vacant_indicators_land/collection.json",
       "type": "application/json",
       "title": "Vacant Property Indicators — Land"
+    },
+    {
+      "rel": "child",
+      "href": "./real_estate_tax_balances_census_tract/collection.json",
+      "type": "application/json",
+      "title": "Real Estate Tax Balances by Census Tract"
+    },
+    {
+      "rel": "child",
+      "href": "./real_estate_tax_balances_council_district/collection.json",
+      "type": "application/json",
+      "title": "Real Estate Tax Balances by Council District"
+    },
+    {
+      "rel": "child",
+      "href": "./real_estate_tax_balances_zip_code/collection.json",
+      "type": "application/json",
+      "title": "Real Estate Tax Balances by ZIP Code"
     }
   ],
   "updated": "2026-12-10T05:41:27Z"

@@ -1,0 +1,34 @@
+{
+  "version": 8,
+  "name": "Simple Style",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../historic_streams_poly.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 14
+    }
+  },
+  "layers": [
+    {
+      "id": "historic_streams_poly-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "historic_streams_poly",
+      "paint": {
+        "fill-color": "#4c78a8",
+        "fill-opacity": 0.35
+      }
+    },
+    {
+      "id": "historic_streams_poly-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "historic_streams_poly",
+      "paint": {
+        "line-color": "#023047",
+        "line-width": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "type": "Catalog",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+  ],
+  "id": "transportation",
+  "title": "Transportation",
+  "description": "Street centerlines and the bike network. Mirrored from [Transportation](https://opendataphilly.org/categories/transportation/) on OpenDataPhilly. Read the [AGENTS.md](AGENTS.md) agent guide before you query.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Transportation README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Transportation agent guide"
+    },
+    {
+      "rel": "child",
+      "href": "./street_centerline/collection.json",
+      "type": "application/json",
+      "title": "Street Centerlines"
+    },
+    {
+      "rel": "child",
+      "href": "./bike_network/collection.json",
+      "type": "application/json",
+      "title": "Bike Network"
+    }
+  ]
+}

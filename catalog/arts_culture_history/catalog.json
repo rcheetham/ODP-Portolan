@@ -1,0 +1,54 @@
+{
+  "type": "Catalog",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+  ],
+  "id": "arts_culture_history",
+  "title": "Arts, Culture and History",
+  "description": "The City's inventory of cultural landmarks. Mirrored from [Arts / Culture / History](https://opendataphilly.org/categories/arts-culture-history/) on OpenDataPhilly. Read the [AGENTS.md](AGENTS.md) agent guide before you query.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Arts, Culture and History README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Arts, Culture and History agent guide"
+    },
+    {
+      "rel": "child",
+      "href": "./landmark_points/collection.json",
+      "type": "application/json",
+      "title": "City Landmarks (points)"
+    },
+    {
+      "rel": "child",
+      "href": "./landmark_poly/collection.json",
+      "type": "application/json",
+      "title": "City Landmarks (areas)"
+    },
+    {
+      "rel": "child",
+      "href": "./landmark_alias/collection.json",
+      "type": "application/json",
+      "title": "City Landmarks (aliases)"
+    }
+  ]
+}

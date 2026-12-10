@@ -1,0 +1,144 @@
+{
+  "type": "Collection",
+  "id": "landmark_poly",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "City Landmarks (areas)",
+  "description": "An inventory of cultural landmarks within Philadelphia, used to populate the City's basemap. This collection holds the landmark areas.\n\nSource: [City Landmarks](https://opendataphilly.org/datasets/city-landmarks/) on OpenDataPhilly.",
+  "keywords": [
+    "Arts / Culture / History",
+    "Parks / Recreation"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Arts, Culture and History"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Landmark_Poly/FeatureServer/0",
+      "type": "text/html",
+      "title": "Source ArcGIS layer: Landmark_Poly"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/city-landmarks/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/landmark_poly/landmark_poly.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "landmark_poly"
+      ]
+    }
+  ],
+  "assets": {
+    "landmark_poly": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/landmark_poly/landmark_poly.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "City Landmarks (areas)",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "landmark_poly-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/landmark_poly/landmark_poly.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "landmark_poly (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "landmark_poly"
+  ]
+}

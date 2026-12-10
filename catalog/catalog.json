@@ -57,6 +57,30 @@
       "href": "./boundaries/catalog.json",
       "type": "application/json",
       "title": "Boundaries"
+    },
+    {
+      "rel": "child",
+      "href": "./transportation/catalog.json",
+      "type": "application/json",
+      "title": "Transportation"
+    },
+    {
+      "rel": "child",
+      "href": "./environment/catalog.json",
+      "type": "application/json",
+      "title": "Environment"
+    },
+    {
+      "rel": "child",
+      "href": "./arts_culture_history/catalog.json",
+      "type": "application/json",
+      "title": "Arts, Culture and History"
+    },
+    {
+      "rel": "child",
+      "href": "./health_human_services/catalog.json",
+      "type": "application/json",
+      "title": "Health and Human Services"
     }
   ],
   "updated": "2026-12-10T05:41:27Z"

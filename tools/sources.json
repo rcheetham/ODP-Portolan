@@ -1,6 +1,97 @@
 {
   "org_url": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services",
   "collections": {
+    "bike_network": {
+      "service": "Bike_Network",
+      "kind": "layer",
+      "update_frequency": "as needed",
+      "frequency_source": "https://opendataphilly.org/datasets/bike-network/",
+      "min_days": 7
+    },
+    "census_block_groups_1990": {
+      "service": "Census_Block_Groups_1990",
+      "kind": "layer",
+      "update_frequency": "when the Census changes boundaries",
+      "frequency_source": "https://opendataphilly.org/datasets/census-block-groups/",
+      "min_days": 7
+    },
+    "census_block_groups_2000": {
+      "service": "Census_Block_Groups_2000",
+      "kind": "layer",
+      "update_frequency": "when the Census changes boundaries",
+      "frequency_source": "https://opendataphilly.org/datasets/census-block-groups/",
+      "min_days": 7
+    },
+    "census_block_groups_2010": {
+      "service": "Census_Block_Groups_2010",
+      "kind": "layer",
+      "update_frequency": "when the Census changes boundaries",
+      "frequency_source": "https://opendataphilly.org/datasets/census-block-groups/",
+      "min_days": 7
+    },
+    "census_blocks_2000": {
+      "service": "Census_Blocks_2000",
+      "kind": "layer",
+      "update_frequency": "when the Census changes boundaries",
+      "frequency_source": "https://opendataphilly.org/datasets/census-blocks/",
+      "min_days": 7
+    },
+    "census_blocks_2010": {
+      "service": "Census_Blocks_2010",
+      "kind": "layer",
+      "update_frequency": "when the Census changes boundaries",
+      "frequency_source": "https://opendataphilly.org/datasets/census-blocks/",
+      "min_days": 7
+    },
+    "census_tracts_1990": {
+      "service": "Census_Tracts_1990",
+      "kind": "layer",
+      "update_frequency": "when the Census changes boundaries",
+      "frequency_source": "https://opendataphilly.org/datasets/census-tracts/",
+      "min_days": 7
+    },
+    "census_tracts_2000": {
+      "service": "Census_Tracts_2000",
+      "kind": "layer",
+      "update_frequency": "when the Census changes boundaries",
+      "frequency_source": "https://opendataphilly.org/datasets/census-tracts/",
+      "min_days": 7
+    },
+    "census_tracts_2010": {
+      "service": "Census_Tracts_2010",
+      "kind": "layer",
+      "update_frequency": "when the Census changes boundaries",
+      "frequency_source": "https://opendataphilly.org/datasets/census-tracts/",
+      "min_days": 7
+    },
+    "city_limits": {
+      "service": "City_Limits",
+      "kind": "layer",
+      "update_frequency": "as needed",
+      "frequency_source": "https://opendataphilly.org/datasets/city-limits/",
+      "min_days": 7
+    },
+    "council_districts_1990": {
+      "service": "Council_Districts_1990",
+      "kind": "layer",
+      "update_frequency": "as needed",
+      "frequency_source": "https://opendataphilly.org/datasets/city-council-districts/",
+      "min_days": 7
+    },
+    "council_districts_2000": {
+      "service": "Council_Districts_2000",
+      "kind": "layer",
+      "update_frequency": "as needed",
+      "frequency_source": "https://opendataphilly.org/datasets/city-council-districts/",
+      "min_days": 7
+    },
+    "council_districts_2016": {
+      "service": "Council_Districts_2016",
+      "kind": "layer",
+      "update_frequency": "as needed",
+      "frequency_source": "https://opendataphilly.org/datasets/city-council-districts/",
+      "min_days": 7
+    },
     "council_districts_2024": {
       "service": "Council_Districts_2024",
       "kind": "layer",
@@ -15,6 +106,20 @@
       "frequency_source": "https://opendataphilly.org/datasets/department-of-records-property-parcels/",
       "min_days": 7
     },
+    "historic_streams_arc": {
+      "service": "HistoricStreams_Arc",
+      "kind": "layer",
+      "update_frequency": "unstated",
+      "frequency_source": "https://opendataphilly.org/datasets/historic-streams/",
+      "min_days": 7
+    },
+    "historic_streams_poly": {
+      "service": "HistoricStreams_Poly",
+      "kind": "layer",
+      "update_frequency": "unstated",
+      "frequency_source": "https://opendataphilly.org/datasets/historic-streams/",
+      "min_days": 7
+    },
     "land_use": {
       "service": "Land_Use",
       "kind": "layer",
@@ -22,11 +127,88 @@
       "frequency_source": "https://opendataphilly.org/datasets/land-use/",
       "min_days": 7
     },
+    "landmark_alias": {
+      "service": "Landmark_Alias",
+      "kind": "table",
+      "update_frequency": "unstated",
+      "frequency_source": "https://opendataphilly.org/datasets/city-landmarks/",
+      "min_days": 7
+    },
+    "landmark_points": {
+      "service": "Landmark_Points",
+      "kind": "layer",
+      "update_frequency": "unstated",
+      "frequency_source": "https://opendataphilly.org/datasets/city-landmarks/",
+      "min_days": 7
+    },
+    "landmark_poly": {
+      "service": "Landmark_Poly",
+      "kind": "layer",
+      "update_frequency": "unstated",
+      "frequency_source": "https://opendataphilly.org/datasets/city-landmarks/",
+      "min_days": 7
+    },
+    "lhhp_lead_certifications": {
+      "service": "lhhp_lead_certifications",
+      "kind": "table",
+      "update_frequency": "unstated",
+      "frequency_source": "https://opendataphilly.org/datasets/lead-paint-certs/",
+      "min_days": 7
+    },
     "li_building_footprints": {
       "service": "LI_BUILDING_FOOTPRINTS",
       "kind": "layer",
       "update_frequency": "weekly",
       "frequency_source": "https://opendataphilly.org/datasets/building-footprints/",
+      "min_days": 7
+    },
+    "political_divisions": {
+      "service": "Political_Divisions",
+      "kind": "layer",
+      "update_frequency": "unstated",
+      "frequency_source": "https://opendataphilly.org/datasets/political-ward-divisions/",
+      "min_days": 7
+    },
+    "political_wards": {
+      "service": "Political_Wards",
+      "kind": "layer",
+      "update_frequency": "unstated",
+      "frequency_source": "https://opendataphilly.org/datasets/political-wards/",
+      "min_days": 7
+    },
+    "ppr_tree_inventory": {
+      "service": "ppr_tree_inventory_2026",
+      "kind": "layer",
+      "update_frequency": "yearly",
+      "frequency_source": "https://opendataphilly.org/datasets/philadelphia-tree-inventory/",
+      "min_days": 7
+    },
+    "real_estate_tax_balances_census_tract": {
+      "service": "real_estate_tax_balances_census_tract",
+      "kind": "table",
+      "update_frequency": "unstated",
+      "frequency_source": "https://opendataphilly.org/datasets/real-estate-tax-balances/",
+      "min_days": 7
+    },
+    "real_estate_tax_balances_council_district": {
+      "service": "real_estate_tax_balances_council_district",
+      "kind": "table",
+      "update_frequency": "unstated",
+      "frequency_source": "https://opendataphilly.org/datasets/real-estate-tax-balances/",
+      "min_days": 7
+    },
+    "real_estate_tax_balances_zip_code": {
+      "service": "real_estate_tax_balances_zip_code",
+      "kind": "table",
+      "update_frequency": "unstated",
+      "frequency_source": "https://opendataphilly.org/datasets/real-estate-tax-balances/",
+      "min_days": 7
+    },
+    "street_centerline": {
+      "service": "Street_Centerline",
+      "kind": "layer",
+      "update_frequency": "unstated",
+      "frequency_source": "https://opendataphilly.org/datasets/street-centerlines/",
       "min_days": 7
     },
     "vacant_indicators_bldg": {

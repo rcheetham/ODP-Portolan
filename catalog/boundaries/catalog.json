@@ -6,7 +6,7 @@
   ],
   "id": "boundaries",
   "title": "Boundaries",
-  "description": "Political and administrative boundaries, starting with the 2024 City Council districts. Mirrored from [Boundaries](https://opendataphilly.org/categories/boundaries/) on OpenDataPhilly. Read the [AGENTS.md](AGENTS.md) agent guide before you query.",
+  "description": "Political, administrative and census boundaries: city limits, council districts in every published vintage, wards and divisions, and census tracts, block groups and blocks. Mirrored from [Boundaries](https://opendataphilly.org/categories/boundaries/) on OpenDataPhilly. Read the [AGENTS.md](AGENTS.md) agent guide before you query.",
   "links": [
     {
       "rel": "root",
@@ -37,6 +37,90 @@
       "href": "./council_districts_2024/collection.json",
       "type": "application/json",
       "title": "City Council Districts (2024)"
+    },
+    {
+      "rel": "child",
+      "href": "./council_districts_2016/collection.json",
+      "type": "application/json",
+      "title": "City Council Districts (2016)"
+    },
+    {
+      "rel": "child",
+      "href": "./council_districts_2000/collection.json",
+      "type": "application/json",
+      "title": "City Council Districts (2000)"
+    },
+    {
+      "rel": "child",
+      "href": "./council_districts_1990/collection.json",
+      "type": "application/json",
+      "title": "City Council Districts (1990)"
+    },
+    {
+      "rel": "child",
+      "href": "./city_limits/collection.json",
+      "type": "application/json",
+      "title": "City Limits"
+    },
+    {
+      "rel": "child",
+      "href": "./political_wards/collection.json",
+      "type": "application/json",
+      "title": "Political Wards"
+    },
+    {
+      "rel": "child",
+      "href": "./political_divisions/collection.json",
+      "type": "application/json",
+      "title": "Political Ward Divisions"
+    },
+    {
+      "rel": "child",
+      "href": "./census_tracts_2010/collection.json",
+      "type": "application/json",
+      "title": "Census Tracts (2010)"
+    },
+    {
+      "rel": "child",
+      "href": "./census_tracts_2000/collection.json",
+      "type": "application/json",
+      "title": "Census Tracts (2000)"
+    },
+    {
+      "rel": "child",
+      "href": "./census_tracts_1990/collection.json",
+      "type": "application/json",
+      "title": "Census Tracts (1990)"
+    },
+    {
+      "rel": "child",
+      "href": "./census_block_groups_2010/collection.json",
+      "type": "application/json",
+      "title": "Census Block Groups (2010)"
+    },
+    {
+      "rel": "child",
+      "href": "./census_block_groups_2000/collection.json",
+      "type": "application/json",
+      "title": "Census Block Groups (2000)"
+    },
+    {
+      "rel": "child",
+      "href": "./census_block_groups_1990/collection.json",
+      "type": "application/json",
+      "title": "Census Block Groups (1990)"
+    },
+    {
+      "rel": "child",
+      "href": "./census_blocks_2010/collection.json",
+      "type": "application/json",
+      "title": "Census Blocks (2010)"
+    },
+    {
+      "rel": "child",
+      "href": "./census_blocks_2000/collection.json",
+      "type": "application/json",
+      "title": "Census Blocks (2000)"
     }
   ],
   "updated": "2026-12-10T05:41:27Z"
