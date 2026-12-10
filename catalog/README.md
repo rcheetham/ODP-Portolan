@@ -34,6 +34,10 @@ source and publishes a new version when the data changes. Earlier versions stay
 readable. The tooling is at
 [rcheetham/ODP-Portolan](https://github.com/rcheetham/ODP-Portolan).
 
+The collection thumbnails draw each default style over the Esri World Light
+Gray Canvas basemap. Basemap: Esri, HERE, Garmin, © OpenStreetMap
+contributors, and the GIS user community.
+
 ## Access
 
 Each collection's README gives a query that reads its data over HTTP with
