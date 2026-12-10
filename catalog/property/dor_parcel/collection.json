@@ -57,13 +57,18 @@
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "geoparquet:geometry_type": "MultiPolygon",
-  "geoparquet:feature_count": 608185,
-  "table:row_count": 608185,
+  "geoparquet:feature_count": 608191,
+  "table:row_count": 608191,
   "table:primary_geometry": "geometry",
   "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
     {
       "name": "recsub",
       "type": "string"
@@ -227,13 +232,9 @@
     {
       "name": "bbox",
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
-    },
-    {
-      "name": "geometry",
-      "type": "binary"
     }
   ],
-  "updated": "2026-12-04T15:40:12Z",
+  "updated": "2026-12-10T05:41:27Z",
   "pmtiles:min_zoom": 0,
   "pmtiles:max_zoom": 13,
   "pmtiles:tile_type": "mvt",
@@ -260,8 +261,8 @@
     "temporal": {
       "interval": [
         [
-          "2026-08-26T12:27:17Z",
-          "2026-12-04T12:32:12Z"
+          "2026-12-09T12:34:13Z",
+          "2026-12-09T12:34:13Z"
         ]
       ]
     }
@@ -290,7 +291,16 @@
       "type": "application/vnd.apache.parquet",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-10",
+      "created": "2026-12-10T05:41:27Z",
+      "odp:source_updated": "2026-12-09T12:34:13Z",
+      "table:row_count": 608191,
+      "odp:content_hash": "5615175512131322950311935:608191",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 37,
+      "file:size": 69341108,
+      "file:checksum": "12205f9b27b8079bd3cbaebf9a8820b8711fadd029e9285b772c4334b6293d215a62"
     },
     "dor_parcel-tiles": {
       "href": "https://data.source.coop/opendataphilly/odp-portolan/property/dor_parcel/dor_parcel.pmtiles",
@@ -298,7 +308,9 @@
       "title": "dor_parcel (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 152809462,
+      "file:checksum": "122029c12965f550c0c2fbfca620c4ccd59339054bfecdc765b1f94fbb600be9ef6d"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -339,5 +351,9 @@
         "style"
       ]
     }
-  }
+  },
+  "version": "2026-12-10",
+  "odp:source_updated": "2026-12-09T12:34:13Z",
+  "odp:update_frequency": "weekly",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/department-of-records-property-parcels/"
 }

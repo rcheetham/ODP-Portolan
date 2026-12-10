@@ -63,13 +63,18 @@
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "geoparquet:geometry_type": "Polygon",
   "geoparquet:feature_count": 10,
   "table:row_count": 10,
   "table:primary_geometry": "geometry",
   "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
     {
       "name": "objectid",
       "type": "int64"
@@ -97,13 +102,9 @@
     {
       "name": "bbox",
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
-    },
-    {
-      "name": "geometry",
-      "type": "binary"
     }
   ],
-  "updated": "2026-08-26T12:27:17Z",
+  "updated": "2026-12-10T05:41:27Z",
   "pmtiles:min_zoom": 0,
   "pmtiles:max_zoom": 11,
   "pmtiles:tile_type": "mvt",
@@ -130,8 +131,8 @@
     "temporal": {
       "interval": [
         [
-          "2026-08-26T12:27:17Z",
-          "2026-08-26T12:27:17Z"
+          "2025-09-29T17:38:01Z",
+          "2025-09-29T17:38:01Z"
         ]
       ]
     }
@@ -160,7 +161,16 @@
       "type": "application/vnd.apache.parquet",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-10",
+      "created": "2026-12-10T05:41:27Z",
+      "odp:source_updated": "2025-09-29T17:38:01Z",
+      "table:row_count": 10,
+      "odp:content_hash": "102334907720905423008:10",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 115863,
+      "file:checksum": "12202a01d5409d141282049aa92971a886bed3c8b0366297cdb620329c80eb741b36"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -179,7 +189,9 @@
       "title": "council_districts_2024 (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 31719,
+      "file:checksum": "12207d8fcbf4d6d479e6c40c48ec79e840f62de2fd96c4f8fddb4d8592b32f9ed80d"
     },
     "thumbnail": {
       "href": "./council_districts_2024.thumb.jpg",
@@ -199,5 +211,9 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-10",
+  "odp:source_updated": "2025-09-29T17:38:01Z",
+  "odp:update_frequency": "as needed",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/city-council-districts/"
 }

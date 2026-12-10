@@ -57,13 +57,18 @@
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "geoparquet:geometry_type": "MultiPolygon",
-  "geoparquet:feature_count": 546310,
-  "table:row_count": 546310,
+  "geoparquet:feature_count": 546314,
+  "table:row_count": 546314,
   "table:primary_geometry": "geometry",
   "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
     {
       "name": "objectid",
       "type": "int64"
@@ -123,13 +128,9 @@
     {
       "name": "bbox",
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
-    },
-    {
-      "name": "geometry",
-      "type": "binary"
     }
   ],
-  "updated": "2026-12-04T15:40:12Z",
+  "updated": "2026-12-10T05:41:27Z",
   "pmtiles:min_zoom": 0,
   "pmtiles:max_zoom": 15,
   "pmtiles:tile_type": "mvt",
@@ -156,8 +157,8 @@
     "temporal": {
       "interval": [
         [
-          "2026-08-26T12:27:17Z",
-          "2026-12-03T22:54:33Z"
+          "2026-12-10T05:28:14Z",
+          "2026-12-10T05:28:14Z"
         ]
       ]
     }
@@ -186,7 +187,16 @@
       "type": "application/vnd.apache.parquet",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-10",
+      "created": "2026-12-10T05:41:27Z",
+      "odp:source_updated": "2026-12-10T05:28:14Z",
+      "table:row_count": 546314,
+      "odp:content_hash": "5040778278800322879487877:546314",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 103098112,
+      "file:checksum": "12207cf56d3606f6fd7e97dbd27434423cbcfe42683d6d9c2f2791a997c77e09089c"
     },
     "li_building_footprints-tiles": {
       "href": "https://data.source.coop/opendataphilly/odp-portolan/property/li_building_footprints/li_building_footprints.pmtiles",
@@ -194,7 +204,9 @@
       "title": "li_building_footprints (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 218393725,
+      "file:checksum": "122062a59f53dc9bf64c3219db1ccebf32f2333e9b8c55a67adb75fbfc32290bd4e0"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -235,5 +247,9 @@
         "style"
       ]
     }
-  }
+  },
+  "version": "2026-12-10",
+  "odp:source_updated": "2026-12-10T05:28:14Z",
+  "odp:update_frequency": "weekly",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/building-footprints/"
 }

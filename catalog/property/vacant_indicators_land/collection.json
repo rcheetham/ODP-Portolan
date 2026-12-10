@@ -57,13 +57,18 @@
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "geoparquet:geometry_type": "MultiPolygon",
   "geoparquet:feature_count": 28684,
   "table:row_count": 28684,
   "table:primary_geometry": "geometry",
   "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
     {
       "name": "objectid",
       "type": "int64"
@@ -123,13 +128,9 @@
     {
       "name": "bbox",
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
-    },
-    {
-      "name": "geometry",
-      "type": "binary"
     }
   ],
-  "updated": "2026-12-04T15:40:12Z",
+  "updated": "2026-12-10T05:41:27Z",
   "pmtiles:min_zoom": 0,
   "pmtiles:max_zoom": 13,
   "pmtiles:tile_type": "mvt",
@@ -156,7 +157,7 @@
     "temporal": {
       "interval": [
         [
-          "2026-08-26T12:27:17Z",
+          "2026-11-22T16:23:31Z",
           "2026-11-22T16:23:31Z"
         ]
       ]
@@ -186,7 +187,16 @@
       "type": "application/vnd.apache.parquet",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-10",
+      "created": "2026-12-10T05:41:27Z",
+      "odp:source_updated": "2026-11-22T16:23:31Z",
+      "table:row_count": 28684,
+      "odp:content_hash": "263580170750210299148316:28684",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 3516909,
+      "file:checksum": "122095e4d8f95435b6921e0f42122fc82805c4ae2614b6050848d3d13efbe962900a"
     },
     "vacant_indicators_land-tiles": {
       "href": "https://data.source.coop/opendataphilly/odp-portolan/property/vacant_indicators_land/vacant_indicators_land.pmtiles",
@@ -194,7 +204,9 @@
       "title": "vacant_indicators_land (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 6925241,
+      "file:checksum": "12208c2874a6cca8f6d47723f6e4cf0ada2cd07f7179e4f53c026942366dc4cb7d4d"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -235,5 +247,9 @@
         "style"
       ]
     }
-  }
+  },
+  "version": "2026-12-10",
+  "odp:source_updated": "2026-11-22T16:23:31Z",
+  "odp:update_frequency": "unstated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/vacant-property-indicators/"
 }

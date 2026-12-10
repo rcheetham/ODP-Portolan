@@ -57,13 +57,18 @@
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "geoparquet:geometry_type": "MultiPolygon",
-  "geoparquet:feature_count": 9474,
-  "table:row_count": 9474,
+  "geoparquet:feature_count": 9460,
+  "table:row_count": 9460,
   "table:primary_geometry": "geometry",
   "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
     {
       "name": "objectid",
       "type": "int64"
@@ -123,13 +128,9 @@
     {
       "name": "bbox",
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
-    },
-    {
-      "name": "geometry",
-      "type": "binary"
     }
   ],
-  "updated": "2026-12-04T15:40:12Z",
+  "updated": "2026-12-10T05:41:27Z",
   "pmtiles:min_zoom": 0,
   "pmtiles:max_zoom": 13,
   "pmtiles:tile_type": "mvt",
@@ -156,8 +157,8 @@
     "temporal": {
       "interval": [
         [
-          "2026-08-26T12:27:17Z",
-          "2026-11-29T16:22:45Z"
+          "2026-12-06T16:22:55Z",
+          "2026-12-06T16:22:55Z"
         ]
       ]
     }
@@ -186,7 +187,16 @@
       "type": "application/vnd.apache.parquet",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-10",
+      "created": "2026-12-10T05:41:27Z",
+      "odp:source_updated": "2026-12-06T16:22:55Z",
+      "table:row_count": 9460,
+      "odp:content_hash": "86983450557563212014565:9460",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 1433091,
+      "file:checksum": "122026e42035ab158645ad62a1390657292470f2a9f11fc40c0f0e4105a0ad61d68b"
     },
     "vacant_indicators_bldg-tiles": {
       "href": "https://data.source.coop/opendataphilly/odp-portolan/property/vacant_indicators_bldg/vacant_indicators_bldg.pmtiles",
@@ -194,7 +204,9 @@
       "title": "vacant_indicators_bldg (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 2842971,
+      "file:checksum": "1220f42dd3316ed97e11537e5bbbe1b56e094f4a0d002fed12b892f942525c2d3a91"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -235,5 +247,9 @@
         "style"
       ]
     }
-  }
+  },
+  "version": "2026-12-10",
+  "odp:source_updated": "2026-12-06T16:22:55Z",
+  "odp:update_frequency": "unstated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/vacant-property-indicators/"
 }
