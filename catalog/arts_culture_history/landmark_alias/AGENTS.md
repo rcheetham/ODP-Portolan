@@ -1,4 +1,4 @@
-# AGENTS.md — City Landmarks (aliases)
+# AGENTS.md â€” City Landmarks (aliases)
 
 Guidance for AI agents and LLMs working with this collection.
 

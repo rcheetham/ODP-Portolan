@@ -16,8 +16,8 @@
       "source": "data",
       "source-layer": "council_districts_1990",
       "paint": {
-        "fill-color": "#4c78a8",
-        "fill-opacity": 0.35
+        "fill-color": "#9c755f",
+        "fill-opacity": 0.45
       }
     },
     {

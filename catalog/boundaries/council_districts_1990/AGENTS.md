@@ -1,4 +1,4 @@
-# AGENTS.md — City Council Districts (1990)
+# AGENTS.md â€” City Council Districts (1990)
 
 Guidance for AI agents and LLMs working with this collection.
 

@@ -1,4 +1,4 @@
-# AGENTS.md — City Council Districts (2016)
+# AGENTS.md â€” City Council Districts (2016)
 
 Guidance for AI agents and LLMs working with this collection.
 

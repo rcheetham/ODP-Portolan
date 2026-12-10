@@ -16,7 +16,7 @@
       "source": "data",
       "source-layer": "street_centerline",
       "paint": {
-        "line-color": "#e45756",
+        "line-color": "#555555",
         "line-width": 1.5
       }
     }

@@ -1,4 +1,4 @@
-# AGENTS.md — Lead Paint Certifications
+# AGENTS.md â€” Lead Paint Certifications
 
 Guidance for AI agents and LLMs working with this collection.
 

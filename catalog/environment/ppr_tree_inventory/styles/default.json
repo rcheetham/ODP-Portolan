@@ -16,7 +16,7 @@
       "source": "data",
       "source-layer": "ppr_tree_inventory",
       "paint": {
-        "circle-color": "#2a9d8f",
+        "circle-color": "#2e7d32",
         "circle-radius": 3,
         "circle-stroke-color": "#ffffff",
         "circle-stroke-width": 0.5

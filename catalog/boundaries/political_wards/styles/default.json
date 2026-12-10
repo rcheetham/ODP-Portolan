@@ -16,8 +16,8 @@
       "source": "data",
       "source-layer": "political_wards",
       "paint": {
-        "fill-color": "#4c78a8",
-        "fill-opacity": 0.35
+        "fill-color": "#e15759",
+        "fill-opacity": 0.45
       }
     },
     {

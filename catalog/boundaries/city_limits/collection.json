@@ -134,6 +134,16 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./city_limits.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "City Limits thumbnail",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 26227,
+      "file:checksum": "1220b08941537b24197e9ff2c6673150b7b43110ed7d7ae83cf4a382c300bff04b30"
     }
   },
   "table:primary_geometry": "geometry",

@@ -1,4 +1,4 @@
-# AGENTS.md — Census Block Groups (1990)
+# AGENTS.md â€” Census Block Groups (1990)
 
 Guidance for AI agents and LLMs working with this collection.
 

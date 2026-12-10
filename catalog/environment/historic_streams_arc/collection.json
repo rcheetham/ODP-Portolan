@@ -134,6 +134,16 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./historic_streams_arc.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Historic Streams (lines) thumbnail",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 91334,
+      "file:checksum": "12206d6bb2f5b0047b07ce638dbb1ea1131acf0766a55588679b31a601fb17426fd7"
     }
   },
   "table:primary_geometry": "geometry",

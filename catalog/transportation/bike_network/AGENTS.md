@@ -1,4 +1,4 @@
-# AGENTS.md — Bike Network
+# AGENTS.md â€” Bike Network
 
 Guidance for AI agents and LLMs working with this collection.
 

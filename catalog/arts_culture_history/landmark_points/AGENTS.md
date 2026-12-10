@@ -1,4 +1,4 @@
-# AGENTS.md — City Landmarks (points)
+# AGENTS.md â€” City Landmarks (points)
 
 Guidance for AI agents and LLMs working with this collection.
 

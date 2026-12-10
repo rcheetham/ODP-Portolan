@@ -16,8 +16,8 @@
       "source": "data",
       "source-layer": "landmark_poly",
       "paint": {
-        "fill-color": "#4c78a8",
-        "fill-opacity": 0.35
+        "fill-color": "#ad6a3c",
+        "fill-opacity": 0.45
       }
     },
     {

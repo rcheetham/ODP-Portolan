@@ -136,6 +136,16 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./street_centerline.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Street Centerlines thumbnail",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 208600,
+      "file:checksum": "1220851532778c4d93188cdbd7d6240ce824f061328bd3258b0beb259c97f40f46d9"
     }
   },
   "table:primary_geometry": "geometry",

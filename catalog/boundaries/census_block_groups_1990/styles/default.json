@@ -16,8 +16,8 @@
       "source": "data",
       "source-layer": "census_block_groups_1990",
       "paint": {
-        "fill-color": "#4c78a8",
-        "fill-opacity": 0.35
+        "fill-color": "#bab0ac",
+        "fill-opacity": 0.45
       }
     },
     {

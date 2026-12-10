@@ -1,4 +1,4 @@
-# AGENTS.md — Street Centerlines
+# AGENTS.md â€” Street Centerlines
 
 Guidance for AI agents and LLMs working with this collection.
 

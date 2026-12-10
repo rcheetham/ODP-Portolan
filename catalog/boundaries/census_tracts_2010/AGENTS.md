@@ -1,4 +1,4 @@
-# AGENTS.md — Census Tracts (2010)
+# AGENTS.md â€” Census Tracts (2010)
 
 Guidance for AI agents and LLMs working with this collection.
 

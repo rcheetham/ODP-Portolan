@@ -1,4 +1,4 @@
-# AGENTS.md — Political Wards
+# AGENTS.md â€” Political Wards
 
 Guidance for AI agents and LLMs working with this collection.
 

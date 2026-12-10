@@ -138,6 +138,16 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./census_tracts_1990.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Census Tracts (1990) thumbnail",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 86991,
+      "file:checksum": "1220c27ba7be72ed5d8821b67e10e7822177aa61042038f2b43cbc2f58e6b05e12e1"
     }
   },
   "table:primary_geometry": "geometry",

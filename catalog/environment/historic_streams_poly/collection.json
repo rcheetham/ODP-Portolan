@@ -134,6 +134,16 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./historic_streams_poly.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Historic Streams (areas) thumbnail",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 29224,
+      "file:checksum": "12202506127036d6df78ae44fde85f7109405dbfafa3ac2b5a36cfcdf22712ef1525"
     }
   },
   "table:primary_geometry": "geometry",

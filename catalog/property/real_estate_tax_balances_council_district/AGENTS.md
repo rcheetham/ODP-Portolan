@@ -1,4 +1,4 @@
-# AGENTS.md — Real Estate Tax Balances by Council District
+# AGENTS.md â€” Real Estate Tax Balances by Council District
 
 Guidance for AI agents and LLMs working with this collection.
 

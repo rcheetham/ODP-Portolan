@@ -140,6 +140,16 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./census_block_groups_1990.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Census Block Groups (1990) thumbnail",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 108862,
+      "file:checksum": "122054244326caaf0d39bd8a8b4f96abe6238b03e9c0b31bb9576d99e65a24584c01"
     }
   },
   "table:primary_geometry": "geometry",

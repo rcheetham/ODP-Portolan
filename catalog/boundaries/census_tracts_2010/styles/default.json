@@ -16,8 +16,8 @@
       "source": "data",
       "source-layer": "census_tracts_2010",
       "paint": {
-        "fill-color": "#4c78a8",
-        "fill-opacity": 0.35
+        "fill-color": "#2a7f7a",
+        "fill-opacity": 0.45
       }
     },
     {

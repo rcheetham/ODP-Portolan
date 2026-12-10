@@ -1,4 +1,4 @@
-# AGENTS.md — Real Estate Tax Balances by ZIP Code
+# AGENTS.md â€” Real Estate Tax Balances by ZIP Code
 
 Guidance for AI agents and LLMs working with this collection.
 

@@ -1,4 +1,4 @@
-# AGENTS.md — Historic Streams (lines)
+# AGENTS.md â€” Historic Streams (lines)
 
 Guidance for AI agents and LLMs working with this collection.
 

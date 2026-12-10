@@ -135,6 +135,16 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./council_districts_1990.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "City Council Districts (1990) thumbnail",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 43347,
+      "file:checksum": "1220f46d1e3d702ad6e3da9b87b135d5ac8a9a8636dd8f5a23dc6b3158cfebacd63b"
     }
   },
   "table:primary_geometry": "geometry",

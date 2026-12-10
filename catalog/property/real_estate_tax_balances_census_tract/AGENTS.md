@@ -1,4 +1,4 @@
-# AGENTS.md — Real Estate Tax Balances by Census Tract
+# AGENTS.md â€” Real Estate Tax Balances by Census Tract
 
 Guidance for AI agents and LLMs working with this collection.
 

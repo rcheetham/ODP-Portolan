@@ -135,6 +135,16 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./landmark_points.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "City Landmarks (points) thumbnail",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 54849,
+      "file:checksum": "1220edea5f96c9f2b92e57778989e377b1cf5feef08ed654dfe7509995c21b32a9b0"
     }
   },
   "table:primary_geometry": "geometry",

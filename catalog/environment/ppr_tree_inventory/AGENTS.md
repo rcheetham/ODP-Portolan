@@ -1,4 +1,4 @@
-# AGENTS.md — Tree Inventory (latest year)
+# AGENTS.md â€” Tree Inventory (latest year)
 
 Guidance for AI agents and LLMs working with this collection.
 

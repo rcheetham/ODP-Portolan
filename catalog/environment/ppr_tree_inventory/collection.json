@@ -135,6 +135,16 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./ppr_tree_inventory.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Tree Inventory (latest year) thumbnail",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 240652,
+      "file:checksum": "12208c1c4f408c66d9b081939893183dcad43d0ba0031d74a4357780970639fae928"
     }
   },
   "table:primary_geometry": "geometry",

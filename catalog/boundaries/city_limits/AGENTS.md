@@ -1,4 +1,4 @@
-# AGENTS.md — City Limits
+# AGENTS.md â€” City Limits
 
 Guidance for AI agents and LLMs working with this collection.
 

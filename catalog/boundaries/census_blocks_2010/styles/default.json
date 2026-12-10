@@ -16,8 +16,8 @@
       "source": "data",
       "source-layer": "census_blocks_2010",
       "paint": {
-        "fill-color": "#4c78a8",
-        "fill-opacity": 0.35
+        "fill-color": "#d4a017",
+        "fill-opacity": 0.45
       }
     },
     {

@@ -135,6 +135,16 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./council_districts_2016.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "City Council Districts (2016) thumbnail",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 40516,
+      "file:checksum": "1220ef058b3f57257a670990f3abd9542b08efe6e52e3cc75c08e7276e4d03245c49"
     }
   },
   "table:primary_geometry": "geometry",

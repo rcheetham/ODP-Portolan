@@ -138,6 +138,16 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./census_tracts_2000.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Census Tracts (2000) thumbnail",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 85650,
+      "file:checksum": "122074b7081f856c241898283777a75eed5346e9c3d1d81b3722e415b408fd11bcb2"
     }
   },
   "table:primary_geometry": "geometry",

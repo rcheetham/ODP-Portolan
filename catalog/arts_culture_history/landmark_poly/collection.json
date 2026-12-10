@@ -135,6 +135,16 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./landmark_poly.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "City Landmarks (areas) thumbnail",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 186564,
+      "file:checksum": "1220fbe1350a13006274e8bcb44804565a7a3f255fbf0380b312abcdf15363b2d298"
     }
   },
   "table:primary_geometry": "geometry",

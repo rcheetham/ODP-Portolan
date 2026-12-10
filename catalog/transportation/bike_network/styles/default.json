@@ -16,7 +16,7 @@
       "source": "data",
       "source-layer": "bike_network",
       "paint": {
-        "line-color": "#e45756",
+        "line-color": "#1f9e4a",
         "line-width": 1.5
       }
     }

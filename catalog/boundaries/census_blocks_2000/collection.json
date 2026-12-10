@@ -140,6 +140,16 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./census_blocks_2000.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Census Blocks (2000) thumbnail",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 369184,
+      "file:checksum": "1220696601b7dc1174cecd7d647febb2d8b06fa2738075e5b4392321b5378b3d2840"
     }
   },
   "table:primary_geometry": "geometry",

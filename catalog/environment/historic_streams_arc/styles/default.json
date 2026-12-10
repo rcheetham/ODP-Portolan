@@ -16,7 +16,7 @@
       "source": "data",
       "source-layer": "historic_streams_arc",
       "paint": {
-        "line-color": "#e45756",
+        "line-color": "#1f6fb4",
         "line-width": 1.5
       }
     }
