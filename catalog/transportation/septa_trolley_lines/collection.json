@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "SEPTA Trolley Lines",
   "description": "SEPTA trolley lines.\n\nSource: [SEPTA Trolley Lines](https://opendataphilly.org/datasets/septa-routes-stops-locations/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.393985,
+          39.898633,
+          -75.0991819999,
+          39.9885169979
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-04-01T16:04:25Z",
+          "2026-04-01T16:04:25Z"
         ]
       ]
     }
@@ -109,7 +110,16 @@
       "title": "SEPTA Trolley Lines",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-10",
+      "created": "2026-12-10T22:39:39Z",
+      "odp:source_updated": "2026-04-01T16:04:25Z",
+      "table:row_count": 8,
+      "odp:content_hash": "57240908321894694245:8",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 28484,
+      "file:checksum": "1220ea51563b116f1fa3be8d8581be03062b33d965726a2f3275752b07f6d3c8fca0"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +136,9 @@
       "title": "septa_trolley_lines (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 15440,
+      "file:checksum": "12202f55731011ea363a9763700f7e20ad1bd1a5a65ff59ee7e3b121b894ae0f18e1"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +146,56 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./septa_trolley_lines.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 76158,
+      "file:checksum": "1220a9d95e558a204329b394f82c09c82a9d1c95f55598110899fa8917bae12471fe",
+      "title": "SEPTA Trolley Lines thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "septa_trolley_lines"
+  ],
+  "version": "2026-12-10",
+  "updated": "2026-12-10T22:39:39Z",
+  "odp:source_updated": "2026-04-01T16:04:25Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/septa-routes-stops-locations/",
+  "table:row_count": 8,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "FID",
+      "type": "int64"
+    },
+    {
+      "name": "Route",
+      "type": "string"
+    },
+    {
+      "name": "Route_Name",
+      "type": "string"
+    },
+    {
+      "name": "District_1",
+      "type": "string"
+    },
+    {
+      "name": "Revenue",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
   ]
 }

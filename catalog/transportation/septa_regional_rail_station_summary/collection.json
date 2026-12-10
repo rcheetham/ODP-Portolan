@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "SEPTA Regional Rail Station Summary",
   "description": "SEPTA describes this file as \"a snapshot of Regional Rail ridership across various stations from 2017 to 2024\". SEPTA's Traffic Department counts riders by hand every other year, on one representative weekday, Saturday and Sunday. SEPTA collected no data in 2020 or 2021. The 2024 figures are estimates from the 2023 census, adjusted with 2024 revenue trends.\n\nSource: [SEPTA Regional Rail Station Summary](https://opendataphilly.org/datasets/septa-ridership-statistics/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.76270437,
+          39.67018255,
+          -74.75398983,
+          40.30619961
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-07-11T15:17:26Z",
+          "2025-07-11T15:17:26Z"
         ]
       ]
     }
@@ -109,7 +110,16 @@
       "title": "SEPTA Regional Rail Station Summary",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-10",
+      "created": "2026-12-10T22:39:39Z",
+      "odp:source_updated": "2025-07-11T15:17:26Z",
+      "table:row_count": 5235,
+      "odp:content_hash": "47618018042301618210807:5235",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 48720,
+      "file:checksum": "122010eae873f6a711eca9a3f61278b13c6159d0cc59eff13db68b20060da1512bcf"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +136,9 @@
       "title": "septa_regional_rail_station_summary (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 145370,
+      "file:checksum": "12204ce7a78ae10a7eadb333ff6e6b23bbad1905337725855d8578d050a5abad83f5"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +146,84 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./septa_regional_rail_station_summary.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 81260,
+      "file:checksum": "12206116da663782b79c628a85f1dcb4511a6a32139df420d0b619edd0fbeb2f5b69",
+      "title": "SEPTA Regional Rail Station Summary thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "septa_regional_rail_station_summary"
+  ],
+  "version": "2026-12-10",
+  "updated": "2026-12-10T22:39:39Z",
+  "odp:source_updated": "2025-07-11T15:17:26Z",
+  "odp:update_frequency": "every six months",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/septa-ridership-statistics/",
+  "table:row_count": 5235,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "FID",
+      "type": "int64"
+    },
+    {
+      "name": "Source",
+      "type": "string"
+    },
+    {
+      "name": "Year",
+      "type": "string"
+    },
+    {
+      "name": "Line",
+      "type": "string"
+    },
+    {
+      "name": "Station",
+      "type": "string"
+    },
+    {
+      "name": "Service_Ty",
+      "type": "string"
+    },
+    {
+      "name": "Direction",
+      "type": "string"
+    },
+    {
+      "name": "Boards",
+      "type": "int32"
+    },
+    {
+      "name": "Leaves",
+      "type": "int32"
+    },
+    {
+      "name": "Stop_ID",
+      "type": "int32"
+    },
+    {
+      "name": "Latitude",
+      "type": "double"
+    },
+    {
+      "name": "Longitude",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
   ]
 }

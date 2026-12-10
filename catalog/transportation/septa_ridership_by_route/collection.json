@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "SEPTA Average Daily Ridership by Route",
   "description": "Average daily weekday unlinked passenger trips for each SEPTA route, by month. SEPTA states that it \"does not include Regional Rail, Heavy Rail (BSL, MFL, NHSL), or CCT data\".\n\nSource: [SEPTA Average Daily Ridership by Route](https://opendataphilly.org/datasets/septa-ridership-statistics/) on OpenDataPhilly.",
@@ -44,8 +45,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-11-17T16:58:08Z",
+          "2026-11-17T16:58:08Z"
         ]
       ]
     }
@@ -100,7 +101,16 @@
       "title": "SEPTA Average Daily Ridership by Route",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-10",
+      "created": "2026-12-10T22:39:39Z",
+      "odp:source_updated": "2026-11-17T16:58:08Z",
+      "table:row_count": 12778,
+      "odp:content_hash": "117561930592586083176836:12778",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 90634,
+      "file:checksum": "12203932f8003a0446b39716cf38168598105d7c76df9e67c4fe195827e88a2fa1e1"
     },
     "documentation": {
       "href": "./README.md",
@@ -109,5 +119,37 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-10",
+  "updated": "2026-12-10T22:39:39Z",
+  "odp:source_updated": "2026-11-17T16:58:08Z",
+  "odp:update_frequency": "every six months",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/septa-ridership-statistics/",
+  "table:row_count": 12778,
+  "table:columns": [
+    {
+      "name": "Calendar_Year",
+      "type": "string"
+    },
+    {
+      "name": "Calendar_Month",
+      "type": "int32"
+    },
+    {
+      "name": "Route",
+      "type": "string"
+    },
+    {
+      "name": "Average_Daily_Ridership",
+      "type": "int32"
+    },
+    {
+      "name": "Source",
+      "type": "string"
+    },
+    {
+      "name": "ObjectId",
+      "type": "int32"
+    }
+  ]
 }

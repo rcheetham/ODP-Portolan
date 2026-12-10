@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "SEPTA Regional Rail Lines",
   "description": "SEPTA Regional Rail lines.\n\nSource: [SEPTA Regional Rail Lines](https://opendataphilly.org/datasets/septa-routes-stops-locations/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.7627043656,
+          39.6700056227,
+          -74.7538690323,
+          40.306407811
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2022-10-06T13:17:31Z",
+          "2022-10-06T13:17:31Z"
         ]
       ]
     }
@@ -109,7 +110,16 @@
       "title": "SEPTA Regional Rail Lines",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-10",
+      "created": "2026-12-10T22:39:39Z",
+      "odp:source_updated": "2022-10-06T13:17:31Z",
+      "table:row_count": 13,
+      "odp:content_hash": "110777637938766773965:13",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 121256,
+      "file:checksum": "1220b4cb62a9b92ec22663f1b1c382baa5b0f9c5b516b898a536ea4f221cfa22512e"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +136,9 @@
       "title": "septa_regional_rail_lines (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 32690,
+      "file:checksum": "1220b9cd1fbd58dee7890d6c0a5db8b3c94103148c8b25e821fd1aa5309e56d91b82"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +146,48 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./septa_regional_rail_lines.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 60357,
+      "file:checksum": "1220ca750747eec177fe17f02ba097278cf1a900a9715a79120afc8978fed9a71628",
+      "title": "SEPTA Regional Rail Lines thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "septa_regional_rail_lines"
+  ],
+  "version": "2026-12-10",
+  "updated": "2026-12-10T22:39:39Z",
+  "odp:source_updated": "2022-10-06T13:17:31Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/septa-routes-stops-locations/",
+  "table:row_count": 13,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "FID",
+      "type": "int64"
+    },
+    {
+      "name": "Route_Name",
+      "type": "string"
+    },
+    {
+      "name": "Miles",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
   ]
 }

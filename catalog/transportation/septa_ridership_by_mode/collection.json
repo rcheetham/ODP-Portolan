@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "SEPTA Average Daily Ridership by Mode",
   "description": "Average daily weekday unlinked passenger trips for each SEPTA mode, by month. SEPTA counts a passenger \"every time they board a bus, trolley, or train\". SEPTA states that the data \"supplement – but do not replace – data provided for official financial or legal reporting requirements\".\n\nSource: [SEPTA Average Daily Ridership by Mode](https://opendataphilly.org/datasets/septa-ridership-statistics/) on OpenDataPhilly.",
@@ -44,8 +45,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-11-17T17:08:48Z",
+          "2026-11-17T17:08:48Z"
         ]
       ]
     }
@@ -100,7 +101,16 @@
       "title": "SEPTA Average Daily Ridership by Mode",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-10",
+      "created": "2026-12-10T22:39:39Z",
+      "odp:source_updated": "2026-11-17T17:08:48Z",
+      "table:row_count": 564,
+      "odp:content_hash": "4947834961056830335415:564",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 6303,
+      "file:checksum": "122064bf6d25e245a100b80716c440179a3898617888523188bd316a0c1a391d9045"
     },
     "documentation": {
       "href": "./README.md",
@@ -109,5 +119,37 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-10",
+  "updated": "2026-12-10T22:39:39Z",
+  "odp:source_updated": "2026-11-17T17:08:48Z",
+  "odp:update_frequency": "every six months",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/septa-ridership-statistics/",
+  "table:row_count": 564,
+  "table:columns": [
+    {
+      "name": "Calendar_Year",
+      "type": "string"
+    },
+    {
+      "name": "Calendar_Month",
+      "type": "int32"
+    },
+    {
+      "name": "Mode",
+      "type": "string"
+    },
+    {
+      "name": "Average_Daily_Ridership",
+      "type": "int32"
+    },
+    {
+      "name": "Source",
+      "type": "string"
+    },
+    {
+      "name": "ObjectId",
+      "type": "int32"
+    }
+  ]
 }

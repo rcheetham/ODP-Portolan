@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "SEPTA High-Speed Lines",
   "description": "SEPTA high-speed (subway and elevated) lines.\n\nSource: [SEPTA High-Speed Lines](https://opendataphilly.org/datasets/septa-routes-stops-locations/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.353684993,
+          39.9054341351,
+          -75.0760417842,
+          40.113520033
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-04-01T15:38:49Z",
+          "2026-04-01T15:38:49Z"
         ]
       ]
     }
@@ -109,7 +110,16 @@
       "title": "SEPTA High-Speed Lines",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-10",
+      "created": "2026-12-10T22:39:39Z",
+      "odp:source_updated": "2026-04-01T15:38:49Z",
+      "table:row_count": 3,
+      "odp:content_hash": "23842092241854726670:3",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 17891,
+      "file:checksum": "12205d0d7aac3568bfb308177e5936f00926848ed626912ed2b41329853bda8ca661"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +136,9 @@
       "title": "septa_highspeed_lines (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 5339,
+      "file:checksum": "1220597b490954e6efb8ff26d9701c5213de28b4c48490cefa3c9dead48b3272ffbe"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +146,48 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./septa_highspeed_lines.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 79658,
+      "file:checksum": "12203a5b77b0992a601b5fd9a1e83c7fa6c73f044245fbb31cde525a77f85c6549b4",
+      "title": "SEPTA High-Speed Lines thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "septa_highspeed_lines"
+  ],
+  "version": "2026-12-10",
+  "updated": "2026-12-10T22:39:39Z",
+  "odp:source_updated": "2026-04-01T15:38:49Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/septa-routes-stops-locations/",
+  "table:row_count": 3,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "FID",
+      "type": "int64"
+    },
+    {
+      "name": "Route",
+      "type": "string"
+    },
+    {
+      "name": "Miles",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
   ]
 }
