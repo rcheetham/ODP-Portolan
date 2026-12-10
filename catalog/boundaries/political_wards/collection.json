@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Political Wards",
   "description": "Boundaries of the wards (political units) of Philadelphia, developed by the Office of the City Commissioners. Each ward contains no fewer than 10 and no more than 50 divisions.\n\nSource: [Political Wards](https://opendataphilly.org/datasets/political-wards/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.280306754,
+          39.8674808914,
+          -74.9557424319,
+          40.1379348402
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-09-12T17:13:53Z",
+          "2025-09-12T17:13:53Z"
         ]
       ]
     }
@@ -110,7 +111,16 @@
       "title": "Political Wards",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-10",
+      "created": "2026-12-10T18:51:51Z",
+      "odp:source_updated": "2025-09-12T17:13:53Z",
+      "table:row_count": 66,
+      "odp:content_hash": "631468776506315298608:66",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 204672,
+      "file:checksum": "12204152cdf85b293845a1a5d5fbe7b5d34f6563a425b9a89e2d57963405bb6d7840"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +137,9 @@
       "title": "political_wards (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 64012,
+      "file:checksum": "1220b0fe939a920dbb31c9845188ef19b7f038ad5273f2a015210367673688d016e6"
     },
     "documentation": {
       "href": "./README.md",
@@ -150,5 +162,37 @@
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "political_wards"
+  ],
+  "version": "2026-12-10",
+  "updated": "2026-12-10T18:51:51Z",
+  "odp:source_updated": "2025-09-12T17:13:53Z",
+  "odp:update_frequency": "unstated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/political-wards/",
+  "table:row_count": 66,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "ward_num",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
   ]
 }

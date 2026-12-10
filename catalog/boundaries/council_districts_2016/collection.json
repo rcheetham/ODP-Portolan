@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "City Council Districts (2016)",
   "description": "Philadelphia City Council district boundaries as the city publishes them for 2016. The current districts are in `council_districts_2024`.\n\nSource: [City Council Districts](https://opendataphilly.org/datasets/city-council-districts/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.280306754,
+          39.8674718625,
+          -74.9557485624,
+          40.1379348401
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2018-01-29T21:21:55Z",
+          "2018-01-29T21:21:55Z"
         ]
       ]
     }
@@ -110,7 +111,16 @@
       "title": "City Council Districts (2016)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-10",
+      "created": "2026-12-10T18:51:51Z",
+      "odp:source_updated": "2018-01-29T21:21:55Z",
+      "table:row_count": 10,
+      "odp:content_hash": "98757099035982792169:10",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 72159,
+      "file:checksum": "1220d3ffbe17e651b766fe64bebe290344fa2c26abe15027c60d4f2c0cd57469325e"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +137,9 @@
       "title": "council_districts_2016 (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 17816,
+      "file:checksum": "12201ef0435373f1ad33b26948d5610b66bc4b956aee57c69b095d6ab5207d7fbde1"
     },
     "documentation": {
       "href": "./README.md",
@@ -150,5 +162,33 @@
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "council_districts_2016"
+  ],
+  "version": "2026-12-10",
+  "updated": "2026-12-10T18:51:51Z",
+  "odp:source_updated": "2018-01-29T21:21:55Z",
+  "odp:update_frequency": "as needed",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/city-council-districts/",
+  "table:row_count": 10,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "ID",
+      "type": "int32"
+    },
+    {
+      "name": "DISTRICT",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
   ]
 }

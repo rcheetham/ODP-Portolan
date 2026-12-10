@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Census Blocks (2000)",
   "description": "U.S. Census Bureau census blocks for the 2000 decennial census within Philadelphia, for matching census and American Community Survey data to geography. The publisher altered this block map to align with the City's street centerline. These boundaries can change every ten years when the decennial census is conducted.\n\nSource: [Census Blocks](https://opendataphilly.org/datasets/census-blocks/) on OpenDataPhilly.",
@@ -41,18 +42,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.280306754,
+          39.8674718625,
+          -74.9557485624,
+          40.1379348402
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2016-12-08T15:32:31Z",
+          "2016-12-08T15:32:31Z"
         ]
       ]
     }
@@ -115,7 +116,16 @@
       "title": "Census Blocks (2000)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-10",
+      "created": "2026-12-10T18:51:51Z",
+      "odp:source_updated": "2016-12-08T15:32:31Z",
+      "table:row_count": 17315,
+      "odp:content_hash": "160450819664189934568882:17315",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 2469511,
+      "file:checksum": "1220c71efd1682911885e0abef14c42cf15aa1f8f09a68f5944e3c7da65d58b5d023"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -132,7 +142,9 @@
       "title": "census_blocks_2000 (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 6823359,
+      "file:checksum": "122005df5131bf66fbaef1cf39566d2ed974a61d6d80fc55812c624b84cf511a14bf"
     },
     "documentation": {
       "href": "./README.md",
@@ -155,5 +167,61 @@
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "census_blocks_2000"
+  ],
+  "version": "2026-12-10",
+  "updated": "2026-12-10T18:51:51Z",
+  "odp:source_updated": "2016-12-08T15:32:31Z",
+  "odp:update_frequency": "when the Census changes boundaries",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/census-blocks/",
+  "table:row_count": 17315,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "AREA",
+      "type": "double"
+    },
+    {
+      "name": "PERIMETER",
+      "type": "double"
+    },
+    {
+      "name": "CBLK00_",
+      "type": "int32"
+    },
+    {
+      "name": "CBLK00_ID",
+      "type": "int32"
+    },
+    {
+      "name": "ID",
+      "type": "int32"
+    },
+    {
+      "name": "FIPSSTCO",
+      "type": "string"
+    },
+    {
+      "name": "TRACT2000",
+      "type": "string"
+    },
+    {
+      "name": "BLOCK2000",
+      "type": "string"
+    },
+    {
+      "name": "STFID",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
   ]
 }

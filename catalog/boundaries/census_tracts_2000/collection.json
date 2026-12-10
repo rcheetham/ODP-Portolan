@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Census Tracts (2000)",
   "description": "U.S. Census Bureau census tracts for the 2000 decennial census within Philadelphia, for matching census and American Community Survey data to geography. The publisher adjusted them to the City's Standard Boundary Format. These boundaries can change every ten years when the decennial census is conducted.\n\nSource: [Census Tracts](https://opendataphilly.org/datasets/census-tracts/) on OpenDataPhilly.",
@@ -39,18 +40,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.280306754,
+          39.8674718625,
+          -74.9557485624,
+          40.1379348402
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2016-12-08T15:32:46Z",
+          "2016-12-08T15:32:46Z"
         ]
       ]
     }
@@ -113,7 +114,16 @@
       "title": "Census Tracts (2000)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-10",
+      "created": "2026-12-10T18:51:51Z",
+      "odp:source_updated": "2016-12-08T15:32:46Z",
+      "table:row_count": 381,
+      "odp:content_hash": "3543343141999779975098:381",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 356331,
+      "file:checksum": "122092aece98abdfde601b644bfebef85aab652ef5eccf9f6490c28c3bb8eaebc610"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -130,7 +140,9 @@
       "title": "census_tracts_2000 (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 226310,
+      "file:checksum": "122095fb9c932d27d193bdd371d4bac27801b4abc71bedb7442e62d359fe91a78b78"
     },
     "documentation": {
       "href": "./README.md",
@@ -153,5 +165,49 @@
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "census_tracts_2000"
+  ],
+  "version": "2026-12-10",
+  "updated": "2026-12-10T18:51:51Z",
+  "odp:source_updated": "2016-12-08T15:32:46Z",
+  "odp:update_frequency": "when the Census changes boundaries",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/census-tracts/",
+  "table:row_count": 381,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "ID",
+      "type": "double"
+    },
+    {
+      "name": "FIPSSTCO",
+      "type": "string"
+    },
+    {
+      "name": "TRACT",
+      "type": "string"
+    },
+    {
+      "name": "STFID",
+      "type": "string"
+    },
+    {
+      "name": "TEXTNUM",
+      "type": "string"
+    },
+    {
+      "name": "LOGRECNO",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
   ]
 }

@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Census Blocks (2010)",
   "description": "U.S. Census Bureau census blocks for the 2010 decennial census within Philadelphia, for matching census and American Community Survey data to geography. The publisher altered this block map to align with the City's street centerline. These boundaries can change every ten years when the decennial census is conducted.\n\nSource: [Census Blocks](https://opendataphilly.org/datasets/census-blocks/) on OpenDataPhilly.",
@@ -41,18 +42,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2803082849,
+          39.8674718625,
+          -74.9557485624,
+          40.1379348402
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2017-08-09T18:48:50Z",
+          "2017-08-09T18:48:50Z"
         ]
       ]
     }
@@ -115,7 +116,16 @@
       "title": "Census Blocks (2010)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-10",
+      "created": "2026-12-10T18:51:51Z",
+      "odp:source_updated": "2017-08-09T18:48:50Z",
+      "table:row_count": 18872,
+      "odp:content_hash": "174626730504240634759603:18872",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 3028676,
+      "file:checksum": "12204135e62b3fafd130fac7acfd2326dcc48b3763c278567c8649e5eecb41318425"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -132,7 +142,9 @@
       "title": "census_blocks_2010 (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 7870377,
+      "file:checksum": "12208db2d639516a5efd393a7c6f1496af42b4328b08f38b3d40fe99d8df0151d976"
     },
     "documentation": {
       "href": "./README.md",
@@ -155,5 +167,93 @@
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "census_blocks_2010"
+  ],
+  "version": "2026-12-10",
+  "updated": "2026-12-10T18:51:51Z",
+  "odp:source_updated": "2017-08-09T18:48:50Z",
+  "odp:update_frequency": "when the Census changes boundaries",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/census-blocks/",
+  "table:row_count": 18872,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "STATEFP10",
+      "type": "string"
+    },
+    {
+      "name": "COUNTYFP10",
+      "type": "string"
+    },
+    {
+      "name": "TRACTCE10",
+      "type": "string"
+    },
+    {
+      "name": "BLOCKCE10",
+      "type": "string"
+    },
+    {
+      "name": "GEOID10",
+      "type": "string"
+    },
+    {
+      "name": "NAME10",
+      "type": "string"
+    },
+    {
+      "name": "MTFCC10",
+      "type": "string"
+    },
+    {
+      "name": "UR10",
+      "type": "string"
+    },
+    {
+      "name": "UACE10",
+      "type": "string"
+    },
+    {
+      "name": "FUNCSTAT10",
+      "type": "string"
+    },
+    {
+      "name": "ALAND10",
+      "type": "double"
+    },
+    {
+      "name": "AWATER10",
+      "type": "double"
+    },
+    {
+      "name": "INTPTLAT10",
+      "type": "string"
+    },
+    {
+      "name": "INTPTLON10",
+      "type": "string"
+    },
+    {
+      "name": "SHAPE_LENG",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
   ]
 }

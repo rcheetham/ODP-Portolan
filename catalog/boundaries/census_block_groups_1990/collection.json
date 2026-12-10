@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Census Block Groups (1990)",
   "description": "U.S. Census Bureau census block groups for the 1990 decennial census within Philadelphia, for matching census and American Community Survey data to geography. These boundaries can change every ten years when the decennial census is conducted.\n\nSource: [Census Block Groups](https://opendataphilly.org/datasets/census-block-groups/) on OpenDataPhilly.",
@@ -41,18 +42,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2803196313,
+          39.867238628,
+          -74.9557390722,
+          40.1379146677
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2016-12-08T15:32:16Z",
+          "2016-12-08T15:32:16Z"
         ]
       ]
     }
@@ -115,7 +116,16 @@
       "title": "Census Block Groups (1990)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-10",
+      "created": "2026-12-10T18:51:51Z",
+      "odp:source_updated": "2016-12-08T15:32:16Z",
+      "table:row_count": 1799,
+      "odp:content_hash": "16467774403070859246748:1799",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 352690,
+      "file:checksum": "12200e0c3b2e58d5c0d5a9a26c895ec996e8899c87d092334880baeb41100a9d0a06"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -132,7 +142,9 @@
       "title": "census_block_groups_1990 (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 377203,
+      "file:checksum": "12200c98f48e3cfa4ac318204e8e242e36db92789e4ea38a835fc8d82fc469c9f5f6"
     },
     "documentation": {
       "href": "./README.md",
@@ -155,5 +167,49 @@
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "census_block_groups_1990"
+  ],
+  "version": "2026-12-10",
+  "updated": "2026-12-10T18:51:51Z",
+  "odp:source_updated": "2016-12-08T15:32:16Z",
+  "odp:update_frequency": "when the Census changes boundaries",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/census-block-groups/",
+  "table:row_count": 1799,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "STATE",
+      "type": "double"
+    },
+    {
+      "name": "COUNTY",
+      "type": "double"
+    },
+    {
+      "name": "TRACT",
+      "type": "string"
+    },
+    {
+      "name": "BLKGRP",
+      "type": "string"
+    },
+    {
+      "name": "TRCT_BG_KE",
+      "type": "string"
+    },
+    {
+      "name": "CTBGRP",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
   ]
 }

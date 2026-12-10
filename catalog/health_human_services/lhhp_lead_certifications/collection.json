@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Lead Paint Certifications",
   "description": "The current lead certification status of each property in the city by OPA account number, from the Lead and Healthy Homes Program. Owners of property built before 1978 must certify it lead free or lead safe before they rent it. A table without geometry.\n\nSource: [Lead Paint Certifications](https://opendataphilly.org/datasets/lead-paint-certs/) on OpenDataPhilly.",
@@ -45,8 +46,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-10T12:52:49Z",
+          "2026-12-10T12:52:49Z"
         ]
       ]
     }
@@ -101,7 +102,16 @@
       "title": "Lead Paint Certifications",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-10",
+      "created": "2026-12-10T18:51:51Z",
+      "odp:source_updated": "2026-12-10T12:52:49Z",
+      "table:row_count": 585726,
+      "odp:content_hash": "5402705733847418915913146:585726",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 15888033,
+      "file:checksum": "12203e1156019660bfc7ccfcf8cec321de33c5d282bcdbf3e77676e7697a951975ee"
     },
     "documentation": {
       "href": "./README.md",
@@ -110,5 +120,157 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-10",
+  "updated": "2026-12-10T18:51:51Z",
+  "odp:source_updated": "2026-12-10T12:52:49Z",
+  "odp:update_frequency": "unstated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/lead-paint-certs/",
+  "table:row_count": 585726,
+  "table:columns": [
+    {
+      "name": "opa_account",
+      "type": "string"
+    },
+    {
+      "name": "retired_opa_flag",
+      "type": "int16"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "zip_code",
+      "type": "string"
+    },
+    {
+      "name": "lhhp_property_type",
+      "type": "string"
+    },
+    {
+      "name": "lhhp_certification_status",
+      "type": "string"
+    },
+    {
+      "name": "lhhp_status_type",
+      "type": "string"
+    },
+    {
+      "name": "lhhp_cert_date",
+      "type": "timestamp[ms, tz=UTC]"
+    },
+    {
+      "name": "lhhp_cert_expiration_date",
+      "type": "timestamp[ms, tz=UTC]"
+    },
+    {
+      "name": "lhhp_certified_units",
+      "type": "int32"
+    },
+    {
+      "name": "lhhp_status_details",
+      "type": "string"
+    },
+    {
+      "name": "status_details_type",
+      "type": "string"
+    },
+    {
+      "name": "li_license_status",
+      "type": "string"
+    },
+    {
+      "name": "li_license_status_desc",
+      "type": "string"
+    },
+    {
+      "name": "opa_year_built",
+      "type": "string"
+    },
+    {
+      "name": "opa_owner_1",
+      "type": "string"
+    },
+    {
+      "name": "opa_owner_2",
+      "type": "string"
+    },
+    {
+      "name": "opa_building_code_description",
+      "type": "string"
+    },
+    {
+      "name": "opa_building_category",
+      "type": "string"
+    },
+    {
+      "name": "opa_land_use_category",
+      "type": "string"
+    },
+    {
+      "name": "li_rl_status",
+      "type": "string"
+    },
+    {
+      "name": "li_rl_license",
+      "type": "string"
+    },
+    {
+      "name": "li_rl_category",
+      "type": "string"
+    },
+    {
+      "name": "li_rl_units",
+      "type": "double"
+    },
+    {
+      "name": "li_rl_owner_occupied",
+      "type": "string"
+    },
+    {
+      "name": "li_rl_init_issue_date",
+      "type": "date32[day]"
+    },
+    {
+      "name": "li_rl_mrec_issue_date",
+      "type": "date32[day]"
+    },
+    {
+      "name": "li_rl_expiration_date",
+      "type": "date32[day]"
+    },
+    {
+      "name": "active_rental_license_count",
+      "type": "int64"
+    },
+    {
+      "name": "active_rental_licensee_count",
+      "type": "int64"
+    },
+    {
+      "name": "li_cc_status",
+      "type": "string"
+    },
+    {
+      "name": "li_cc_license",
+      "type": "string"
+    },
+    {
+      "name": "li_cc_init_issue_date",
+      "type": "date32[day]"
+    },
+    {
+      "name": "li_cc_mrec_issue_date",
+      "type": "date32[day]"
+    },
+    {
+      "name": "li_cc_expiration_date",
+      "type": "date32[day]"
+    },
+    {
+      "name": "objectid",
+      "type": "int32"
+    }
+  ]
 }

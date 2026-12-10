@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "City Council Districts (1990)",
   "description": "Philadelphia City Council district boundaries as the city publishes them for 1990. The current districts are in `council_districts_2024`.\n\nSource: [City Council Districts](https://opendataphilly.org/datasets/city-council-districts/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.280306754,
+          39.8674718625,
+          -74.9557424319,
+          40.1379348402
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-05-07T20:19:18Z",
+          "2025-05-07T20:19:18Z"
         ]
       ]
     }
@@ -110,7 +111,16 @@
       "title": "City Council Districts (1990)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-10",
+      "created": "2026-12-10T18:51:51Z",
+      "odp:source_updated": "2025-05-07T20:19:18Z",
+      "table:row_count": 10,
+      "odp:content_hash": "95875537206351358466:10",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 122246,
+      "file:checksum": "12202253acaf912ebf06564d2d4ee3a1db6f291d6691bbe7fc599fda641da66039cd"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +137,9 @@
       "title": "council_districts_1990 (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 36482,
+      "file:checksum": "12207edebd59aaf5da8dc88ea799f7d0098635b8b3648f4bb0c2e03f44516867ec17"
     },
     "documentation": {
       "href": "./README.md",
@@ -150,5 +162,57 @@
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "council_districts_1990"
+  ],
+  "version": "2026-12-10",
+  "updated": "2026-12-10T18:51:51Z",
+  "odp:source_updated": "2025-05-07T20:19:18Z",
+  "odp:update_frequency": "as needed",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/city-council-districts/",
+  "table:row_count": 10,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "gis_planning_council_districts_",
+      "type": "double"
+    },
+    {
+      "name": "perimeter",
+      "type": "double"
+    },
+    {
+      "name": "cnclcur_",
+      "type": "int32"
+    },
+    {
+      "name": "cnclcur_id",
+      "type": "int32"
+    },
+    {
+      "name": "district",
+      "type": "int16"
+    },
+    {
+      "name": "area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
   ]
 }

@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Real Estate Tax Balances by Census Tract",
   "description": "Real estate accounts with tax balances, aggregated by census tract. The totals include overdue balances in the current tax year and delinquencies from previous tax years. A table without geometry.\n\nSource: [Real Estate Tax Balances by Census Tract](https://opendataphilly.org/datasets/real-estate-tax-balances/) on OpenDataPhilly.",
@@ -46,8 +47,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-10T15:47:44Z",
+          "2026-12-10T15:47:44Z"
         ]
       ]
     }
@@ -102,7 +103,16 @@
       "title": "Real Estate Tax Balances by Census Tract",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-10",
+      "created": "2026-12-10T18:51:51Z",
+      "odp:source_updated": "2026-12-10T15:47:44Z",
+      "table:row_count": 403,
+      "odp:content_hash": "3856124423377026803584:403",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 22380,
+      "file:checksum": "12206ea837ac0b0e678b931b40c67318f2a0759460257c9751b287ce67742f83d5d2"
     },
     "documentation": {
       "href": "./README.md",
@@ -111,5 +121,57 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-10",
+  "updated": "2026-12-10T18:51:51Z",
+  "odp:source_updated": "2026-12-10T15:47:44Z",
+  "odp:update_frequency": "unstated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/real-estate-tax-balances/",
+  "table:row_count": 403,
+  "table:columns": [
+    {
+      "name": "objectid",
+      "type": "int32"
+    },
+    {
+      "name": "census_tract",
+      "type": "string"
+    },
+    {
+      "name": "num_props",
+      "type": "int64"
+    },
+    {
+      "name": "min_period",
+      "type": "int16"
+    },
+    {
+      "name": "max_period",
+      "type": "int16"
+    },
+    {
+      "name": "principal",
+      "type": "double"
+    },
+    {
+      "name": "interest",
+      "type": "double"
+    },
+    {
+      "name": "penalty",
+      "type": "double"
+    },
+    {
+      "name": "other",
+      "type": "double"
+    },
+    {
+      "name": "balance",
+      "type": "double"
+    },
+    {
+      "name": "avg_balance",
+      "type": "double"
+    }
+  ]
 }

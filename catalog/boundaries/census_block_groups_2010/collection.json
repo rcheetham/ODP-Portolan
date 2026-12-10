@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Census Block Groups (2010)",
   "description": "U.S. Census Bureau census block groups for the 2010 decennial census within Philadelphia, for matching census and American Community Survey data to geography. These boundaries can change every ten years when the decennial census is conducted.\n\nSource: [Census Block Groups](https://opendataphilly.org/datasets/census-block-groups/) on OpenDataPhilly.",
@@ -41,18 +42,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.280308284,
+          39.8674718624,
+          -74.9557485621,
+          40.137934841
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2020-05-21T21:02:34Z",
+          "2020-05-21T21:02:34Z"
         ]
       ]
     }
@@ -115,7 +116,16 @@
       "title": "Census Block Groups (2010)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-10",
+      "created": "2026-12-10T18:51:51Z",
+      "odp:source_updated": "2020-05-21T21:02:34Z",
+      "table:row_count": 1336,
+      "odp:content_hash": "12347671930012982348153:1336",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 522592,
+      "file:checksum": "1220c50e4d04f919e00ade26b3744c6e9156ee6d531f608bed8cd446c61679af6a1e"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -132,7 +142,9 @@
       "title": "census_block_groups_2010 (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 825880,
+      "file:checksum": "12200d77798fae8317ce2e8d822d351630e16099ff2f3c9a5e99afd234b27099e64a"
     },
     "documentation": {
       "href": "./README.md",
@@ -155,5 +167,81 @@
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "census_block_groups_2010"
+  ],
+  "version": "2026-12-10",
+  "updated": "2026-12-10T18:51:51Z",
+  "odp:source_updated": "2020-05-21T21:02:34Z",
+  "odp:update_frequency": "when the Census changes boundaries",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/census-block-groups/",
+  "table:row_count": 1336,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "STATEFP10",
+      "type": "string"
+    },
+    {
+      "name": "COUNTYFP10",
+      "type": "string"
+    },
+    {
+      "name": "TRACTCE10",
+      "type": "string"
+    },
+    {
+      "name": "BLKGRPCE10",
+      "type": "string"
+    },
+    {
+      "name": "GEOID10",
+      "type": "string"
+    },
+    {
+      "name": "NAMELSAD10",
+      "type": "string"
+    },
+    {
+      "name": "MTFCC10",
+      "type": "string"
+    },
+    {
+      "name": "FUNCSTAT10",
+      "type": "string"
+    },
+    {
+      "name": "ALAND10",
+      "type": "double"
+    },
+    {
+      "name": "AWATER10",
+      "type": "double"
+    },
+    {
+      "name": "INTPTLAT10",
+      "type": "string"
+    },
+    {
+      "name": "INTPTLON10",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
   ]
 }

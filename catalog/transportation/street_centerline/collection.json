@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Street Centerlines",
   "description": "The Streets Department's street centerline, used citywide as a base layer. It is for reference only and does not represent exact engineering specifications.\n\nSource: [Street Centerlines](https://opendataphilly.org/datasets/street-centerlines/) on OpenDataPhilly.",
@@ -37,18 +38,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2811297736,
+          39.8578708966,
+          -74.9575234887,
+          40.1384671762
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-09-21T13:55:01Z",
+          "2026-09-21T13:55:01Z"
         ]
       ]
     }
@@ -111,7 +112,16 @@
       "title": "Street Centerlines",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-10",
+      "created": "2026-12-10T18:51:51Z",
+      "odp:source_updated": "2026-09-21T13:55:01Z",
+      "table:row_count": 41252,
+      "odp:content_hash": "381732220663648902297006:41252",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 3619590,
+      "file:checksum": "1220258bdf84255a7dd53643075e8694a00cad64c5f87ab09ca6c443469b842586e7"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -128,7 +138,9 @@
       "title": "street_centerline (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 15556305,
+      "file:checksum": "1220ab5e0b8fa0d3a673bc3510c5accdceb8b2c414207bcd66aa2ae920689d70f5d8"
     },
     "documentation": {
       "href": "./README.md",
@@ -151,5 +163,145 @@
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "street_centerline"
+  ],
+  "version": "2026-12-10",
+  "updated": "2026-12-10T18:51:51Z",
+  "odp:source_updated": "2026-09-21T13:55:01Z",
+  "odp:update_frequency": "unstated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/street-centerlines/",
+  "table:row_count": 41252,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "fnode_",
+      "type": "int32"
+    },
+    {
+      "name": "tnode_",
+      "type": "int32"
+    },
+    {
+      "name": "lpoly_",
+      "type": "int32"
+    },
+    {
+      "name": "rpoly_",
+      "type": "int32"
+    },
+    {
+      "name": "length",
+      "type": "double"
+    },
+    {
+      "name": "stcl2_",
+      "type": "int32"
+    },
+    {
+      "name": "stcl2_id",
+      "type": "int32"
+    },
+    {
+      "name": "pre_dir",
+      "type": "string"
+    },
+    {
+      "name": "st_name",
+      "type": "string"
+    },
+    {
+      "name": "st_type",
+      "type": "string"
+    },
+    {
+      "name": "suf_dir",
+      "type": "string"
+    },
+    {
+      "name": "zip_left",
+      "type": "int32"
+    },
+    {
+      "name": "zip_right",
+      "type": "int32"
+    },
+    {
+      "name": "l_f_add",
+      "type": "int32"
+    },
+    {
+      "name": "l_t_add",
+      "type": "int32"
+    },
+    {
+      "name": "r_f_add",
+      "type": "int32"
+    },
+    {
+      "name": "r_t_add",
+      "type": "int32"
+    },
+    {
+      "name": "st_code",
+      "type": "int32"
+    },
+    {
+      "name": "l_hundred",
+      "type": "int32"
+    },
+    {
+      "name": "r_hundred",
+      "type": "int32"
+    },
+    {
+      "name": "seg_id",
+      "type": "int32"
+    },
+    {
+      "name": "oneway",
+      "type": "string"
+    },
+    {
+      "name": "class",
+      "type": "int16"
+    },
+    {
+      "name": "responsibl",
+      "type": "string"
+    },
+    {
+      "name": "update_",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "newsegdate",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "multi_rep",
+      "type": "int16"
+    },
+    {
+      "name": "streetlabe",
+      "type": "string"
+    },
+    {
+      "name": "stname",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
   ]
 }

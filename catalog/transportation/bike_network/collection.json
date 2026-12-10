@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Bike Network",
   "description": "The network of streets with bike lanes and streets considered bicycle-friendly, from the Streets Department.\n\nSource: [Bike Network](https://opendataphilly.org/datasets/bike-network/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2692722132,
+          39.8752794127,
+          -74.9657249272,
+          40.1239996676
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-11-25T14:50:52Z",
+          "2026-11-25T14:50:52Z"
         ]
       ]
     }
@@ -110,7 +111,16 @@
       "title": "Bike Network",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-10",
+      "created": "2026-12-10T18:51:51Z",
+      "odp:source_updated": "2026-11-25T14:50:52Z",
+      "table:row_count": 5284,
+      "odp:content_hash": "48277845184227865860935:5284",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 3,
+      "file:size": 397847,
+      "file:checksum": "12208874c7fbd0daea408b9833f85aed9cc9514a45e012bbe60d5070d04c2e815460"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +137,9 @@
       "title": "bike_network (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 1394594,
+      "file:checksum": "12207253feda90d1f2fff94a4fea8a8bfdbdd65f2d3bc83e6a5bc2e41597bc9a0d3a"
     },
     "documentation": {
       "href": "./README.md",
@@ -150,5 +162,109 @@
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "bike_network"
+  ],
+  "version": "2026-12-10",
+  "updated": "2026-12-10T18:51:51Z",
+  "odp:source_updated": "2026-11-25T14:50:52Z",
+  "odp:update_frequency": "as needed",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/bike-network/",
+  "table:row_count": 5284,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "st_name",
+      "type": "string"
+    },
+    {
+      "name": "st_type",
+      "type": "string"
+    },
+    {
+      "name": "seg_id",
+      "type": "int32"
+    },
+    {
+      "name": "oneway",
+      "type": "string"
+    },
+    {
+      "name": "class",
+      "type": "int32"
+    },
+    {
+      "name": "responsibl",
+      "type": "string"
+    },
+    {
+      "name": "pavingyear",
+      "type": "string"
+    },
+    {
+      "name": "change",
+      "type": "string"
+    },
+    {
+      "name": "priortype",
+      "type": "string"
+    },
+    {
+      "name": "bikewaytyp",
+      "type": "string"
+    },
+    {
+      "name": "facityp",
+      "type": "string"
+    },
+    {
+      "name": "grouping",
+      "type": "string"
+    },
+    {
+      "name": "faccode",
+      "type": "string"
+    },
+    {
+      "name": "bikeflow",
+      "type": "string"
+    },
+    {
+      "name": "bikeside",
+      "type": "string"
+    },
+    {
+      "name": "nbikeway",
+      "type": "string"
+    },
+    {
+      "name": "loc",
+      "type": "string"
+    },
+    {
+      "name": "hqbn",
+      "type": "string"
+    },
+    {
+      "name": "bikewayid",
+      "type": "string"
+    },
+    {
+      "name": "shape_leng",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
   ]
 }

@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Real Estate Tax Balances by ZIP Code",
   "description": "Real estate accounts with tax balances, aggregated by ZIP code. The totals include overdue balances in the current tax year and delinquencies from previous tax years. A table without geometry.\n\nSource: [Real Estate Tax Balances by ZIP Code](https://opendataphilly.org/datasets/real-estate-tax-balances/) on OpenDataPhilly.",
@@ -46,8 +47,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-10T15:47:57Z",
+          "2026-12-10T15:47:57Z"
         ]
       ]
     }
@@ -102,7 +103,16 @@
       "title": "Real Estate Tax Balances by ZIP Code",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-10",
+      "created": "2026-12-10T18:51:51Z",
+      "odp:source_updated": "2026-12-10T15:47:57Z",
+      "table:row_count": 48,
+      "odp:content_hash": "408146809277353277310:48",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 6409,
+      "file:checksum": "12201f5dc087d6a55979988a0051a861c1fe1e45465b4890708b35af497c419a993b"
     },
     "documentation": {
       "href": "./README.md",
@@ -111,5 +121,57 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-10",
+  "updated": "2026-12-10T18:51:51Z",
+  "odp:source_updated": "2026-12-10T15:47:57Z",
+  "odp:update_frequency": "unstated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/real-estate-tax-balances/",
+  "table:row_count": 48,
+  "table:columns": [
+    {
+      "name": "objectid",
+      "type": "int32"
+    },
+    {
+      "name": "zip_code",
+      "type": "string"
+    },
+    {
+      "name": "num_props",
+      "type": "int64"
+    },
+    {
+      "name": "min_period",
+      "type": "int16"
+    },
+    {
+      "name": "max_period",
+      "type": "int16"
+    },
+    {
+      "name": "principal",
+      "type": "double"
+    },
+    {
+      "name": "interest",
+      "type": "double"
+    },
+    {
+      "name": "penalty",
+      "type": "double"
+    },
+    {
+      "name": "other",
+      "type": "double"
+    },
+    {
+      "name": "balance",
+      "type": "double"
+    },
+    {
+      "name": "avg_balance",
+      "type": "double"
+    }
+  ]
 }

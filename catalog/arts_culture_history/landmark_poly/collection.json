@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "City Landmarks (areas)",
   "description": "An inventory of cultural landmarks within Philadelphia, used to populate the City's basemap. This collection holds the landmark areas.\n\nSource: [City Landmarks](https://opendataphilly.org/datasets/city-landmarks/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2836787745,
+          39.8585451709,
+          -74.9566508036,
+          40.1342324442
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2023-03-07T20:42:38Z",
+          "2023-03-07T20:42:38Z"
         ]
       ]
     }
@@ -110,7 +111,16 @@
       "title": "City Landmarks (areas)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-10",
+      "created": "2026-12-10T18:51:51Z",
+      "odp:source_updated": "2023-03-07T20:42:38Z",
+      "table:row_count": 9202,
+      "odp:content_hash": "84220859272693226345213:9202",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 4261236,
+      "file:checksum": "1220eaee4c082ef74e91c5715189f4a1ad39974f4a7f9b73e5265e1145ec53eeea89"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +137,9 @@
       "title": "landmark_poly (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 6616836,
+      "file:checksum": "1220d20abc17733adb9e3c3f035eebd8d2339b22c3ce76a5f5c91db6dbcd7ea43886"
     },
     "documentation": {
       "href": "./README.md",
@@ -150,5 +162,93 @@
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "landmark_poly"
+  ],
+  "version": "2026-12-10",
+  "updated": "2026-12-10T18:51:51Z",
+  "odp:source_updated": "2023-03-07T20:42:38Z",
+  "odp:update_frequency": "unstated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/city-landmarks/",
+  "table:row_count": 9202,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "NAME",
+      "type": "string"
+    },
+    {
+      "name": "TYPE",
+      "type": "int16"
+    },
+    {
+      "name": "SUBTYPE",
+      "type": "string"
+    },
+    {
+      "name": "ADDRESS",
+      "type": "string"
+    },
+    {
+      "name": "BIN",
+      "type": "string"
+    },
+    {
+      "name": "ACREAGE",
+      "type": "double"
+    },
+    {
+      "name": "PARENT_NAME",
+      "type": "string"
+    },
+    {
+      "name": "PARENT_SUBTYPE",
+      "type": "string"
+    },
+    {
+      "name": "PARENT_ACREAGE",
+      "type": "double"
+    },
+    {
+      "name": "SOURCE",
+      "type": "string"
+    },
+    {
+      "name": "PUBLIC_",
+      "type": "string"
+    },
+    {
+      "name": "ARCHIVE_DATE",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "ARCHIVE_REASON",
+      "type": "string"
+    },
+    {
+      "name": "GLOBALID",
+      "type": "string"
+    },
+    {
+      "name": "LABEL",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
   ]
 }

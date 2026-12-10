@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Tree Inventory (latest year)",
   "description": "An inventory of the trees within the City of Philadelphia, from Philadelphia Parks and Recreation. The publisher releases a new snapshot each year. This collection mirrors the latest year only.\n\nSource: [Tree Inventory](https://opendataphilly.org/datasets/philadelphia-tree-inventory/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2827187112,
+          39.8749752251,
+          -74.9587793127,
+          40.1374589964
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-11-03T21:45:56Z",
+          "2026-11-03T21:45:56Z"
         ]
       ]
     }
@@ -110,7 +111,16 @@
       "title": "Tree Inventory (latest year)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-10",
+      "created": "2026-12-10T18:51:51Z",
+      "odp:source_updated": "2026-11-03T21:45:56Z",
+      "table:row_count": 152413,
+      "odp:content_hash": "1407076461834951747857251:152413",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 8688378,
+      "file:checksum": "12208fa272e3efed44f6d87cf5a0b3578f36d36959de381157ef761b4f007832f3de"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +137,9 @@
       "title": "ppr_tree_inventory (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 8515133,
+      "file:checksum": "1220206d103aa330fd5eb68c3f642f04e01130afb93633dfcfa33de4a1d5004a8486"
     },
     "documentation": {
       "href": "./README.md",
@@ -150,5 +162,45 @@
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "ppr_tree_inventory"
+  ],
+  "version": "2026-12-10",
+  "updated": "2026-12-10T18:51:51Z",
+  "odp:source_updated": "2026-11-03T21:45:56Z",
+  "odp:update_frequency": "yearly",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/philadelphia-tree-inventory/",
+  "table:row_count": 152413,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "tree_name",
+      "type": "string"
+    },
+    {
+      "name": "tree_dbh",
+      "type": "double"
+    },
+    {
+      "name": "year",
+      "type": "string"
+    },
+    {
+      "name": "loc_y",
+      "type": "double"
+    },
+    {
+      "name": "loc_x",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
   ]
 }

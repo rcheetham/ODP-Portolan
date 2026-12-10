@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "City Landmarks (aliases)",
   "description": "Other names for the City landmarks, such as vanity names. A table without geometry.\n\nSource: [City Landmarks](https://opendataphilly.org/datasets/city-landmarks/) on OpenDataPhilly.",
@@ -45,8 +46,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2019-04-23T15:02:22Z",
+          "2019-04-23T15:02:22Z"
         ]
       ]
     }
@@ -101,7 +102,16 @@
       "title": "City Landmarks (aliases)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-10",
+      "created": "2026-12-10T18:51:51Z",
+      "odp:source_updated": "2019-04-23T15:02:22Z",
+      "table:row_count": 345,
+      "odp:content_hash": "3163016731919280260260:345",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 22443,
+      "file:checksum": "1220b72cc2a5a983393432b4288a8d38cddfcaedceccb8a8e4be38655904fc56826b"
     },
     "documentation": {
       "href": "./README.md",
@@ -110,5 +120,41 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-10",
+  "updated": "2026-12-10T18:51:51Z",
+  "odp:source_updated": "2019-04-23T15:02:22Z",
+  "odp:update_frequency": "unstated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/city-landmarks/",
+  "table:row_count": 345,
+  "table:columns": [
+    {
+      "name": "OBJECTID",
+      "type": "int32"
+    },
+    {
+      "name": "ALIAS",
+      "type": "string"
+    },
+    {
+      "name": "ALIAS_TYPE",
+      "type": "string"
+    },
+    {
+      "name": "SOURCE",
+      "type": "string"
+    },
+    {
+      "name": "PUBLIC_",
+      "type": "string"
+    },
+    {
+      "name": "FOREIGN_KEY",
+      "type": "string"
+    },
+    {
+      "name": "GLOBALID",
+      "type": "string"
+    }
+  ]
 }

@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Historic Streams (areas)",
   "description": "Philadelphia streams as mapped by Charles Ellet in 1842, and a previous study of historic streams by the Philadelphia Water Department. This collection holds the stream areas.\n\nSource: [Historic Streams](https://opendataphilly.org/datasets/historic-streams/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2677744987,
+          39.845363201,
+          -74.9167405863,
+          40.0782285437
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-05-16T19:09:58Z",
+          "2025-05-16T19:09:58Z"
         ]
       ]
     }
@@ -109,7 +110,16 @@
       "title": "Historic Streams (areas)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-10",
+      "created": "2026-12-10T18:51:51Z",
+      "odp:source_updated": "2025-05-16T19:09:58Z",
+      "table:row_count": 1,
+      "odp:content_hash": "1842146639497344712:1",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 112925,
+      "file:checksum": "1220e7a79d01f2018003de31a27c3f28465744e7456fd0a2d4afc6dbb0d32480380b"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +136,9 @@
       "title": "historic_streams_poly (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 31161,
+      "file:checksum": "1220659483770c2cb9b4937f29b6aaf51127fa418cb9d50735c08a3167ff5ee5f527"
     },
     "documentation": {
       "href": "./README.md",
@@ -149,5 +161,41 @@
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "historic_streams_poly"
+  ],
+  "version": "2026-12-10",
+  "updated": "2026-12-10T18:51:51Z",
+  "odp:source_updated": "2025-05-16T19:09:58Z",
+  "odp:update_frequency": "unstated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/historic-streams/",
+  "table:row_count": 1,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "name",
+      "type": "string"
+    },
+    {
+      "name": "source",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
   ]
 }

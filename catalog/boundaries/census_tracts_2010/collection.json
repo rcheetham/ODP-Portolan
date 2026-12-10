@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Census Tracts (2010)",
   "description": "U.S. Census Bureau census tracts for the 2010 decennial census within Philadelphia, for matching census and American Community Survey data to geography. The publisher adjusted them to the City's Standard Boundary Format. These boundaries can change every ten years when the decennial census is conducted.\n\nSource: [Census Tracts](https://opendataphilly.org/datasets/census-tracts/) on OpenDataPhilly.",
@@ -39,18 +40,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.280306754,
+          39.8674718625,
+          -74.9557485624,
+          40.1379348402
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2018-07-26T15:58:25Z",
+          "2018-07-26T15:58:25Z"
         ]
       ]
     }
@@ -113,7 +114,16 @@
       "title": "Census Tracts (2010)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-10",
+      "created": "2026-12-10T18:51:51Z",
+      "odp:source_updated": "2018-07-26T15:58:25Z",
+      "table:row_count": 384,
+      "odp:content_hash": "3489668412520473737630:384",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 306478,
+      "file:checksum": "122011b34dd8a17fe1bee4f7099ab43b95a550e66beba5a723382447641e8fba3bd1"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -130,7 +140,9 @@
       "title": "census_tracts_2010 (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 324299,
+      "file:checksum": "1220418e5eb995eef7b79c0674fd28f16263b530fd2f293ca168456bdb2e9dff011f"
     },
     "documentation": {
       "href": "./README.md",
@@ -153,5 +165,77 @@
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "census_tracts_2010"
+  ],
+  "version": "2026-12-10",
+  "updated": "2026-12-10T18:51:51Z",
+  "odp:source_updated": "2018-07-26T15:58:25Z",
+  "odp:update_frequency": "when the Census changes boundaries",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/census-tracts/",
+  "table:row_count": 384,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "STATEFP10",
+      "type": "string"
+    },
+    {
+      "name": "COUNTYFP10",
+      "type": "string"
+    },
+    {
+      "name": "TRACTCE10",
+      "type": "string"
+    },
+    {
+      "name": "GEOID10",
+      "type": "string"
+    },
+    {
+      "name": "NAME10",
+      "type": "string"
+    },
+    {
+      "name": "NAMELSAD10",
+      "type": "string"
+    },
+    {
+      "name": "MTFCC10",
+      "type": "string"
+    },
+    {
+      "name": "FUNCSTAT10",
+      "type": "string"
+    },
+    {
+      "name": "ALAND10",
+      "type": "double"
+    },
+    {
+      "name": "AWATER10",
+      "type": "double"
+    },
+    {
+      "name": "INTPTLAT10",
+      "type": "string"
+    },
+    {
+      "name": "INTPTLON10",
+      "type": "string"
+    },
+    {
+      "name": "LOGRECNO",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
   ]
 }
