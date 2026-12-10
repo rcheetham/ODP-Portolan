@@ -82,11 +82,12 @@ dataset with no stated cadence gets 7.
 | `dor_parcel` | Weekly | 7 |
 | `li_building_footprints` | Weekly | 7 |
 | `council_districts_2024` | As needed | 1 |
-| The other six | Not stated | 7 |
+| Every other collection | As needed, yearly, when the Census changes boundaries, or not stated | 7 |
 
 The stated cadences come from the "Update Frequency" field on each
-OpenDataPhilly dataset page. The six pages without the field, and their
-ArcGIS item descriptions, state no cadence. The version history records the
+OpenDataPhilly dataset page, or from the page's description when the field is
+absent. `odp:update_frequency` in each `collection.json` records the value.
+Several pages state no cadence. The version history records the
 real cadence over time. Change a value in `tools/sources.json` when the
 history shows a better one.
 

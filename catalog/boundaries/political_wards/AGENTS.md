@@ -20,6 +20,31 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+- `ward_num` — the ward number as a **string** without a leading zero, `"1"` through `"66"`. Cast it to an integer to sort.
+- `Shape__Area`, `Shape__Length` — computed by the publisher in Web Mercator, so they run about 1.7x larger than ground truth at Philadelphia's latitude. Measure from `geometry` instead.
+
+## Data quality & usage notes
+
+Ward divisions nest inside wards. The first two digits of `political_divisions.division_num` are the ward, zero-padded.
+
+## Example queries
+
+Divisions per ward:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT w.ward_num::INT AS ward, count(*) AS divisions
+FROM read_parquet(getvariable('base') || '/boundaries/political_wards/political_wards.parquet') w
+JOIN read_parquet(getvariable('base') || '/boundaries/political_divisions/political_divisions.parquet') d
+  ON lpad(w.ward_num, 2, '0') = left(d.division_num, 2)
+GROUP BY 1 ORDER BY 1;
+```
+
 ## Versions
 
 `political_wards.parquet` is always the current extract. Each earlier extract stays at

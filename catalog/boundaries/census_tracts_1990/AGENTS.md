@@ -20,6 +20,32 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+- `TRACT` — a 4-digit tract code such as `"0044"`. It is not the 6-digit form later vintages use.
+- `TRACT_NUM`, `TRACT1` — the same tract number as an integer.
+- `TRACTNUM`, `NUMBER_` — the same number as padded strings.
+- `AREA`, `PERIMETER`, `H2O`, `DATE_` — from the publisher's source coverage. Their units and meaning are not documented.
+- `STATE`, `COUNTY` — integers, `42` and `101`.
+- `Shape__Area`, `Shape__Length` — computed by the publisher in Web Mercator, so they run about 1.7x larger than ground truth at Philadelphia's latitude. Measure from `geometry` instead.
+
+## Data quality & usage notes
+
+The 1990 tract codes do not carry the state and county prefix that later vintages use.
+
+## Example queries
+
+Tracts in order:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT TRACT, TRACT_NUM FROM read_parquet(getvariable('base') || '/boundaries/census_tracts_1990/census_tracts_1990.parquet')
+ORDER BY TRACT_NUM LIMIT 10;
+```
+
 ## Versions
 
 `census_tracts_1990.parquet` is always the current extract. Each earlier extract stays at

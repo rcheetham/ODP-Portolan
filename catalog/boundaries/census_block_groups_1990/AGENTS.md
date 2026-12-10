@@ -20,6 +20,32 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+- `TRACT` — the tract code, mostly 4 digits such as `"0074"`, but not always padded.
+- `BLKGRP` — the block group digit.
+- `CTBGRP` — tract and block group together. It is unique per row.
+- `TRCT_BG_KE` — a similar key that is **not** unique. Use `CTBGRP`.
+- `STATE`, `COUNTY` — stored as doubles, `42.0` and `101.0`.
+
+## Data quality & usage notes
+
+Block groups nest inside the 1990 tracts.
+
+## Example queries
+
+Block groups per 1990 tract:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT TRACT, count(*) AS block_groups
+FROM read_parquet(getvariable('base') || '/boundaries/census_block_groups_1990/census_block_groups_1990.parquet')
+GROUP BY 1 ORDER BY 2 DESC LIMIT 5;
+```
+
 ## Versions
 
 `census_block_groups_1990.parquet` is always the current extract. Each earlier extract stays at

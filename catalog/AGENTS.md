@@ -91,14 +91,16 @@ SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
 
 -- correct: areas over 1,000 square feet
 SELECT count(*) FROM read_parquet(getvariable('base') || '/land_use_zoning/land_use/land_use.parquet')
-WHERE ST_Area(ST_Transform(geometry, 'OGC:CRS84', 'EPSG:2272')) > 1000;
+WHERE ST_Area(ST_Transform(geometry, 'OGC:CRS84', 'EPSG:2272', true)) > 1000;
 ```
 
 Coordinates are degrees, so `ST_Area(geometry)` returns square degrees. A
 threshold in square metres or square feet on that value silently matches
 nothing. Reproject to
 EPSG:2272 (Pennsylvania South, US survey feet) before you measure. Name the
-source as `'OGC:CRS84'` so DuckDB reads the axes as longitude, latitude.
+source as `'OGC:CRS84'` and pass `true` as the fourth argument, so DuckDB
+reads the axes as longitude, latitude. DuckDB 2.0 refuses `ST_Transform`
+without that argument unless you `SET geometry_always_xy = true`.
 
 The `Shape__Area` and `Shape__Length` columns are a different case. The
 publisher computed them in its own Web Mercator CRS, so they are metres that

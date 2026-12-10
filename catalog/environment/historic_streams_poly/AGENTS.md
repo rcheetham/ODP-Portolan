@@ -20,6 +20,28 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+- `name` — `"Delaware River, Schuylkill River"`.
+- `source` — `"1843 Ellet section 1 2 3 4 6"`, as the publisher wrote it.
+
+## Data quality & usage notes
+
+One polygon: the 1840s river areas. The stream lines are in `historic_streams_arc`.
+
+## Example queries
+
+The river area in square miles:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT round(ST_Area(ST_Transform(geometry, 'OGC:CRS84', 'EPSG:2272', true)) / 27878400, 2) AS sq_mi
+FROM read_parquet(getvariable('base') || '/environment/historic_streams_poly/historic_streams_poly.parquet');
+```
+
 ## Versions
 
 `historic_streams_poly.parquet` is always the current extract. Each earlier extract stays at
