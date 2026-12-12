@@ -104,7 +104,7 @@
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
     }
   ],
-  "updated": "2026-12-10T05:41:27Z",
+  "updated": "2026-12-12T22:58:35Z",
   "pmtiles:min_zoom": 0,
   "pmtiles:max_zoom": 11,
   "pmtiles:tile_type": "mvt",
@@ -132,7 +132,7 @@
       "interval": [
         [
           "2025-09-29T17:38:01Z",
-          "2025-09-29T17:38:01Z"
+          "2026-12-12T01:57:15Z"
         ]
       ]
     }
@@ -162,15 +162,15 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-10",
-      "created": "2026-12-10T05:41:27Z",
-      "odp:source_updated": "2025-09-29T17:38:01Z",
+      "version": "2026-12-12",
+      "created": "2026-12-12T22:58:35Z",
+      "odp:source_updated": "2026-12-12T01:57:15Z",
       "table:row_count": 10,
-      "odp:content_hash": "102334907720905423008:10",
+      "odp:content_hash": "92107645613185599350:10",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 0,
       "file:size": 115863,
-      "file:checksum": "12202a01d5409d141282049aa92971a886bed3c8b0366297cdb620329c80eb741b36"
+      "file:checksum": "122055365642919cc01ce77abe089b672fc22ca9fe93cc390f8c2351c1155bfe12f8"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -190,8 +190,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 31719,
-      "file:checksum": "12207d8fcbf4d6d479e6c40c48ec79e840f62de2fd96c4f8fddb4d8592b32f9ed80d"
+      "file:size": 31710,
+      "file:checksum": "1220af278ac5a0c2f1edf77e0d19c9790965d6e946f49ca25b78ab101bdc0ddc9a8b"
     },
     "thumbnail": {
       "href": "./council_districts_2024.thumb.jpg",
@@ -210,10 +210,27 @@
       "roles": [
         "documentation"
       ]
+    },
+    "version-2026-12-10": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/boundaries/council_districts_2024/versions/2026-12-10.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "council_districts_2024 as extracted on 2026-12-10",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-10",
+      "created": "2026-12-10T05:41:27Z",
+      "odp:source_updated": "2025-09-29T17:38:01Z",
+      "table:row_count": 10,
+      "odp:content_hash": "102334907720905423008:10",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 115863,
+      "file:checksum": "12202a01d5409d141282049aa92971a886bed3c8b0366297cdb620329c80eb741b36"
     }
   },
-  "version": "2026-12-10",
-  "odp:source_updated": "2025-09-29T17:38:01Z",
+  "version": "2026-12-12",
+  "odp:source_updated": "2026-12-12T01:57:15Z",
   "odp:update_frequency": "as needed",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/city-council-districts/"
 }
