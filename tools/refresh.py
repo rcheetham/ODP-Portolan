@@ -278,7 +278,14 @@ def main() -> int:
     state = load_state()
     report: dict[str, dict] = {}
     for name in names:
-        probe = arcgis.probe(sources, name)
+        # A source that is down fails only its own collection. The others
+        # still run, and the report still gets written.
+        try:
+            probe = arcgis.probe(sources, name)
+        except Exception as exc:  # noqa: BLE001 - report, do not abort
+            report[name] = {"status": "error", "detail": f"probe failed: {exc!r}"}
+            print(f"FAIL {name:24} probe failed: {exc}", flush=True)
+            continue
         due, why = decide(name, sources["collections"][name], probe,
                           stac.current(ctx.catalog, name), state, ctx.now)
         if args.force:

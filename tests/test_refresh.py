@@ -241,6 +241,39 @@ if arcgis.layer_url(two, "x") != "https://a/rest/services/X/FeatureServer/0":
 if arcgis.layer_url(two, "y") != "https://b/rest/services/Y/FeatureServer/0":
     errors.append(f"entry org_url: {arcgis.layer_url(two, 'y')}")
 
+# --- A probe that fails fails only its own collection ----------------------
+import os  # noqa: E402
+
+import refresh  # noqa: E402
+
+names = list(arcgis.load_sources()["collections"])[:2]
+real_probe = refresh.arcgis.probe
+
+
+def flaky_probe(sources, name):
+    if name == names[0]:
+        raise OSError("HTTP Error 504: Gateway Timeout")
+    return SourceState(name, "u", "2000-01-01T00:00:00Z", 1)
+
+
+with tempfile.TemporaryDirectory() as tmp:
+    report_path = Path(tmp) / "report.json"
+    old_argv, old_env = sys.argv, os.environ.get("PUBLISH_DATA_DIR")
+    sys.argv = ["refresh.py", "--dry-run", "--only", ",".join(names), "--report", str(report_path)]
+    os.environ["PUBLISH_DATA_DIR"] = tmp
+    refresh.arcgis.probe = flaky_probe
+    try:
+        code = refresh.main()
+    finally:
+        refresh.arcgis.probe, sys.argv = real_probe, old_argv
+        if old_env is None:
+            os.environ.pop("PUBLISH_DATA_DIR")
+        else:
+            os.environ["PUBLISH_DATA_DIR"] = old_env
+    got = json.loads(report_path.read_text()) if report_path.exists() else {}
+    if code != 1 or got.get(names[0], {}).get("status") != "error" or names[1] not in got:
+        errors.append(f"failed probe: exit {code}, report {got}")
+
 if errors:
     print("\n".join(f"error  {e}" for e in errors))
     raise SystemExit(1)
