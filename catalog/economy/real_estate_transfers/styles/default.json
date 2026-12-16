@@ -1,0 +1,26 @@
+{
+  "version": 8,
+  "name": "Simple Style",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../real_estate_transfers.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 14
+    }
+  },
+  "layers": [
+    {
+      "id": "real_estate_transfers-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "real_estate_transfers",
+      "paint": {
+        "circle-color": "#bcbd22",
+        "circle-radius": 4.5,
+        "circle-stroke-color": "#ffffff",
+        "circle-stroke-width": 0.5
+      }
+    }
+  ]
+}

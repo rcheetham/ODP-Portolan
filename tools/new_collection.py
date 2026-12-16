@@ -30,6 +30,9 @@ and ``geometry`` ("polygon", "line" or "point") for a layer. Optional keys:
                    Carto table name. Default "arcgis".
     edit_col       for a Carto table, a timestamp column whose newest value
                    shows new rows. Without it the table is due every min_days.
+    mode           "yearly" for a large Carto table: one file per year of
+                   ``date_col``, versioned year by year (docs/refresh.md)
+    date_col       for a yearly table, the timestamp column that sets the year
     producer       {"name": ..., "url": ...}; default the City of Philadelphia
     license        {"href": ..., "title": ...}; default the City's terms of use
     license_note   one sentence for the README License section
@@ -56,6 +59,13 @@ COLORS = {"polygon": "#4c78a8", "line": "#e45756", "point": "#2a9d8f"}
 EXT = ["https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
        "https://stac-extensions.github.io/table/v1.2.0/schema.json",
        "https://stac-extensions.github.io/file/v2.1.0/schema.json"]
+S3_PREFIX = "s3://opendataphilly/odp-portolan"
+PARTITION_EXT = "https://schemas.portolan-sdi.org/incubating/partition/v1.0.0/schema.json"
+STORAGE_EXT = "https://stac-extensions.github.io/storage/v2.0.0/schema.json"
+# Clients list a partitioned collection through S3. Source Cooperative serves
+# the bucket through an S3-compatible proxy, so name it (formats.md).
+SCHEMES = {"sourcecoop": {"type": "custom-s3", "platform": "https://data.source.coop",
+                          "bucket": "opendataphilly", "region": "us-west-2"}}
 REQUIRED = ("id", "topic", "service", "kind", "title", "description", "source_page",
             "categories", "update_frequency", "min_days", "question")
 
@@ -132,6 +142,16 @@ def collection(s: dict, topic_title: str, default_org: str) -> dict:
         "assets": {cid: {"href": f"{BASE}/{folder}/{cid}.parquet", "type": "application/vnd.apache.parquet",
                          "title": s["title"], "roles": ["data"]}},
     }
+    if s.get("mode") == "yearly":
+        glob = f"{S3_PREFIX}/{folder}/year=*/{cid}.parquet"
+        del doc["assets"][cid]
+        doc["stac_extensions"] += [PARTITION_EXT, STORAGE_EXT]
+        doc["description"] += (f"\n\nOne GeoParquet file per year of `{s['date_col']}`. "
+                               f"Read every year at once with the glob `{glob}`.")
+        doc.update({"partition:scheme": "hive", "partition:strategy": "temporal",
+                    "partition:keys": [{"name": "year", "type": "int32",
+                                        "description": f"Year of `{s['date_col']}`. Null for rows without one."}],
+                    "partition:glob": glob, "storage:schemes": SCHEMES})
     if s["kind"] == "layer":
         pm = f"{BASE}/{folder}/{cid}.pmtiles"
         doc["stac_extensions"].append("https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json")
@@ -144,6 +164,19 @@ def collection(s: dict, topic_title: str, default_org: str) -> dict:
                                          "title": f"{cid} (vector tiles)", "roles": ["visual"]}
     doc["assets"]["documentation"] = {"href": "./README.md", "type": "text/markdown", "roles": ["documentation"]}
     return doc
+
+
+def versions_md(s: dict) -> str:
+    if s.get("mode") != "yearly":
+        return (f"- `{s['id']}.parquet` is the current extract. `collection.json` names its version in `version`.\n"
+                "- Each earlier version stays at `versions/<version>.parquet` and never changes. "
+                "`collection.json` lists every version with its dates and checksum.")
+    return (f"- `year=<YYYY>/{s['id']}.parquet` holds the rows whose `{s['date_col']}` falls in that year. "
+            f"Rows without a `{s['date_col']}` are in `year=__HIVE_DEFAULT_PARTITION__/`.\n"
+            "- The refresh extracts a year again only when it changed. The outgoing file of that year stays at "
+            "`versions/<YYYY>/<version>.parquet` and never changes. `collection.json` lists every year "
+            "and every version with its dates and checksum.\n"
+            "- The vector tiles show the newest year only.")
 
 
 def readme(s: dict) -> str:
@@ -163,8 +196,7 @@ Source: [{name}]({s['source_page']}) on OpenDataPhilly. OpenDataPhilly lists it 
 
 ## Versions
 
-- `{s['id']}.parquet` is the current extract. `collection.json` names its version in `version`.
-- Each earlier version stays at `versions/<version>.parquet` and never changes. `collection.json` lists every version with its dates and checksum.
+{versions_md(s)}
 
 `collection.json` lists the columns in `table:columns`. [AGENTS.md](AGENTS.md) describes them and gives queries.
 
@@ -183,6 +215,8 @@ The scheduled refresh extracts each version from the {origin}.{steps}
 
 
 def agents(s: dict) -> str:
+    if s.get("mode") == "yearly":
+        return agents_yearly(s)
     url = f"{BASE}/{s['topic']}/{s['id']}/{s['id']}.parquet"
     if s["kind"] == "layer":
         load = "INSTALL spatial; LOAD spatial;\n"
@@ -215,6 +249,62 @@ SELECT * FROM read_parquet(
 `{s['id']}.parquet` is always the current extract. Each earlier extract stays at
 `versions/<version>.parquet` and never changes. `collection.json` lists every
 version, with its checksum and the date the publisher last edited the rows.
+The update frequency is {s['update_frequency']} ([source]({s['source_page']})). The catalog
+checks the source daily and records a new version at most every {s['min_days']} days,
+and only when the rows changed. See "Versions" in the [catalog guide](../../AGENTS.md).
+"""
+
+
+def agents_yearly(s: dict) -> str:
+    folder, cid = f"{s['topic']}/{s['id']}", s["id"]
+    return f"""# AGENTS.md — {s['title']}
+
+Guidance for AI agents and LLMs working with this collection.
+
+## Overview
+
+{s['description']}
+
+## Accessing the data
+
+The rows are split into one GeoParquet file per year of `{s['date_col']}`, at
+`year=<YYYY>/{cid}.parquet`. Read one year over HTTPS:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+
+SELECT * FROM read_parquet(
+  '{BASE}/{folder}/year=2025/{cid}.parquet'
+) LIMIT 5;
+```
+
+Read every year at once through Source Cooperative's S3 endpoint. HTTPS
+cannot list files, so a glob needs S3. No credentials are needed.
+
+```sql
+INSTALL httpfs; LOAD httpfs;
+CREATE SECRET sourcecoop (TYPE s3, ENDPOINT 'data.source.coop', URL_STYLE 'path',
+                          REGION 'us-west-2', KEY_ID '', SECRET '');
+
+SELECT year, count(*) AS n
+FROM read_parquet('{S3_PREFIX}/{folder}/year=*/{cid}.parquet', hive_partitioning = true)
+GROUP BY year ORDER BY year;
+```
+
+`year` comes from the directory name, not from a column in the file. A filter
+on `year` reads only the files of that year. Rows without a `{s['date_col']}`
+have a null `year`.
+
+Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
+`geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
+
+## Versions
+
+Each year is versioned on its own. A refresh extracts a year again only when
+its row count or edit time changed, and keeps the outgoing file of that year
+at `versions/<YYYY>/<version>.parquet`. `collection.json` lists each year as an
+asset named `{cid}-<YYYY>`, and each earlier file as an `archive` asset.
 The update frequency is {s['update_frequency']} ([source]({s['source_page']})). The catalog
 checks the source daily and records a new version at most every {s['min_days']} days,
 and only when the rows changed. See "Versions" in the [catalog guide](../../AGENTS.md).
@@ -283,6 +373,8 @@ def check(spec: list[dict], sources: dict) -> None:
         missing = [k for k in REQUIRED if k not in s]
         if s.get("kind") == "layer" and s.get("geometry") not in COLORS:
             missing.append("geometry")
+        if s.get("mode") == "yearly" and not (s.get("date_col") and s.get("source") == "carto"):
+            missing.append("date_col (yearly needs a Carto table and a date_col)")
         if missing:
             sys.exit(f"{s.get('id', '?')}: missing {', '.join(missing)}")
         if s["id"] in sources["collections"]:
@@ -327,8 +419,9 @@ def main() -> int:
             entry["org_url"] = s["org_url"]
         if s.get("source") == "carto":
             entry.update(source="carto", table=entry.pop("service"))
-            if "edit_col" in s:
-                entry["edit_col"] = s["edit_col"]
+            for key in ("edit_col", "mode", "date_col"):
+                if key in s:
+                    entry[key] = s[key]
         sources["collections"][s["id"]] = entry
         print(f"added {s['topic']}/{s['id']}")
 

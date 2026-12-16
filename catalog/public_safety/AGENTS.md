@@ -11,3 +11,5 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [Complaints Against Police: History](ppd_complaints_history/README.md) | `ppd_complaints_history` | [AGENTS.md](ppd_complaints_history/AGENTS.md) |
 | [L&I Unsafe Buildings](li_unsafe/README.md) | `li_unsafe` | [AGENTS.md](li_unsafe/AGENTS.md) |
 | [L&I Imminently Dangerous Buildings](li_imm_dang/README.md) | `li_imm_dang` | [AGENTS.md](li_imm_dang/AGENTS.md) |
+| [Crime Incidents](crime_incidents/README.md) | `crime_incidents` | [AGENTS.md](crime_incidents/AGENTS.md) |
+| [L&I Code Violations](li_violations/README.md) | `li_violations` | [AGENTS.md](li_violations/AGENTS.md) |

@@ -315,6 +315,81 @@ due, why = decide("x", WEEKLY, SourceState("x", "u", "2026-10-20T07:00:00Z", 5),
 if due:
     errors.append(f"min_days did not run from the last check: {why}")
 
+# --- yearly collections ---------------------------------------------------
+yearly_sources = {"collections": {"y": {"source": "carto", "table": "t", "mode": "yearly",
+                                        "date_col": "d", "edit_col": "e", "min_days": 1}}}
+arcgis.get_json = lambda url, params: {"rows": [
+    {"y": 2025, "n": 4, "edited": "2025-12-30T00:00:00Z"},
+    {"y": 2026, "n": 2, "edited": "2026-12-15T05:00:00-05:00"},
+    {"y": None, "n": 1, "edited": None}]}
+try:
+    got = arcgis.probe(yearly_sources, "y")
+finally:
+    arcgis.get_json = real_get_json
+if got.count != 7 or got.data_last_edit != "2026-12-15T10:00:00Z" or \
+        got.years[stac.NULL_YEAR] != {"count": 1, "edited": None}:
+    errors.append(f"yearly probe: {got}")
+
+import extract as extractor  # noqa: E402
+
+if extractor.year_filter("d", "2025") != "d >= '2025-01-01' AND d < '2026-01-01'" or \
+        extractor.year_filter("d", stac.NULL_YEAR) != "d IS NULL":
+    errors.append("year_filter")
+
+with tempfile.TemporaryDirectory() as tmp:
+    tmp = Path(tmp)
+    # One year with no values in a column, one with whole numbers only:
+    # both come out with the same columns, order and types.
+    path = tmp / "a.parquet"
+    pq.write_table(pa.table({"geometry": pa.array([b"x"]), "n": pa.array([1]),
+                             "s": pa.nulls(1)}).replace_schema_metadata({"geo": "{}"}), path)
+    types = {"s": pa.string(), "n": pa.float64(), "t": pa.timestamp("us", "UTC")}
+    extractor.cast_columns(path, types)
+    schema = pq.read_schema(path)
+    check(schema.names == ["s", "n", "t", "geometry"], "cast keeps the source column order")
+    check([schema.field(n).type for n in types] == list(types.values()), "cast sets the source types")
+    check(schema.metadata.get(b"geo") == b"{}", "cast keeps the GeoParquet metadata")
+
+    catalog = tmp / "catalog"
+    (catalog / "y").mkdir(parents=True)
+    (catalog / "y" / "collection.json").write_text(json.dumps({
+        "type": "Collection", "id": "y", "title": "Y", "stac_extensions": [], "links": [],
+        "extent": {"spatial": {"bbox": [[0, 0, 1, 1]]}, "temporal": {"interval": [[None, None]]}},
+        "assets": {}, "partition:file_count": 0}))
+    for label, year, ids in [("2026-12-01", "2025", [1, 2]), ("2026-12-01", "2026", [3]),
+                             ("2026-12-08", "2026", [3, 4])]:
+        f = tmp / f"{label}-{year}.parquet"
+        pq.write_table(pa.table({"id": ids}), f)
+        stac.add_version(catalog=catalog, collection="y", version=label, year=year, parquet=f,
+                         pmtiles=None, public_base=BASE, source_updated=None,
+                         created=f"{label}T07:00:00Z", extra={"odp:content_hash": f"h{ids}"},
+                         update_frequency="daily", frequency_source="s")
+    coll = json.loads((catalog / "y" / "collection.json").read_text())
+    years = stac.years(catalog, "y")
+    check(sorted(years) == ["2025", "2026"], "each year is one asset")
+    check(years["2026"]["href"] == f"{BASE}/y/year=2026/y.parquet", "a year sits in its Hive folder")
+    check(years["2025"]["version"] == "2026-12-01", "an unchanged year keeps its version")
+    old = coll["assets"].get("version-2026-2026-12-01", {})
+    check(old.get("href") == f"{BASE}/y/versions/2026/2026-12-01.parquet"
+          and old.get("roles") == ["archive"], "a changed year archives under versions/<year>/")
+    check(coll["table:row_count"] == 4 and coll["partition:file_count"] == 2,
+          "the collection counts the rows and files of every year")
+    check(stac.versions(catalog, "y") == ["2026-12-01", "2026-12-08"], "versions lists each label once")
+    check(stac.newest_data(coll, "y")["href"].endswith("year=2026/y.parquet"), "newest_data is the newest year")
+
+    probe_y = SourceState("y", "u", "x", 5, {"2025": {"count": 2, "edited": None},
+                                             "2026": {"count": 3, "edited": None},
+                                             "2024": {"count": 1, "edited": None}})
+    due = refresh.due_years(probe_y, years, {})
+    check(due == {"2024": "new year", "2025": "recent year",
+                  "2026": "row count changed from 2 to 3"}, f"due_years: {due}")
+    years["2023"] = {"table:row_count": 1}
+    check(refresh.due_years(probe_y, years, {}).get("2023") == refresh.GONE,
+          "a year missing from the source is reported")
+    edited = SourceState("y", "u", "x", 4, {"2025": {"count": 2, "edited": "2026-12-10T00:00:00Z"}})
+    check(refresh.due_years(edited, {"2025": years["2025"]}, {"2025": "2026-12-10T00:00:00Z"}) == {},
+          "an edit already checked is not due again")
+
 if errors:
     print("\n".join(f"error  {e}" for e in errors))
     raise SystemExit(1)

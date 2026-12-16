@@ -28,6 +28,8 @@ import urllib.parse
 import urllib.request
 from dataclasses import dataclass
 from datetime import datetime, timezone
+
+from stac_versions import NULL_YEAR
 from pathlib import Path
 
 SOURCES = Path(__file__).resolve().parent / "sources.json"
@@ -47,6 +49,8 @@ class SourceState:
     layer_url: str
     data_last_edit: str
     count: int
+    # For a yearly collection: {year: {"count": n, "edited": iso or None}}.
+    years: dict | None = None
 
 
 def load_sources(path: Path = SOURCES) -> dict:
@@ -100,14 +104,27 @@ def carto_probe(sources: dict, collection: str) -> SourceState:
     entry = sources["collections"][collection]
     col = entry.get("edit_col")
     newest = f", max({col}) AS edited" if col else ""
-    body = get_json(CARTO_SQL, {"q": f"SELECT count(*) AS n{newest} FROM {entry['table']}"})
-    row = body["rows"][0]
-    if row.get("edited"):
-        moment = datetime.fromisoformat(row["edited"].replace("Z", "+00:00"))
-        edited = moment.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    else:
-        edited = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    return SourceState(collection, layer_url(sources, collection), edited, int(row["n"]))
+    url = layer_url(sources, collection)
+    now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    if entry.get("mode") == "yearly":
+        body = get_json(CARTO_SQL, {"q": (
+            f"SELECT extract(year FROM {entry['date_col']})::int AS y, count(*) AS n"
+            f"{newest} FROM {entry['table']} GROUP BY 1")})
+        years = {NULL_YEAR if r["y"] is None else str(r["y"]):
+                 {"count": int(r["n"]), "edited": utc(r.get("edited"))} for r in body["rows"]}
+        edits = [y["edited"] for y in years.values() if y["edited"]]
+        return SourceState(collection, url, max(edits, default=now),
+                           sum(y["count"] for y in years.values()), years)
+    row = get_json(CARTO_SQL, {"q": f"SELECT count(*) AS n{newest} FROM {entry['table']}"})["rows"][0]
+    return SourceState(collection, url, utc(row.get("edited")) or now, int(row["n"]))
+
+
+def utc(value: str | None) -> str | None:
+    """A Carto timestamp as UTC ISO 8601, or None."""
+    if not value:
+        return None
+    moment = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    return moment.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
 def probe(sources: dict, collection: str) -> SourceState:

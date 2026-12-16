@@ -81,6 +81,11 @@ below are tables with no geometry and no PMTiles.
 | `li_business_licenses` | `economy/li_business_licenses` | Point | Which businesses hold which licenses, at which property? |
 | `polling_places` | `elections_politics/polling_places` | Point | Where does each division vote? |
 | `opa_properties_public` | `property/opa_properties_public` | Point | What are each property's characteristics, owner and assessed value? |
+| `service_requests_311` | `environment/service_requests_311` | Point | What did residents ask the City to fix, where, and how fast was it closed? |
+| `crime_incidents` | `public_safety/crime_incidents` | Point | Where and when did the police record each kind of crime? |
+| `real_estate_transfers` | `economy/real_estate_transfers` | Point | Which properties changed hands or were mortgaged, when, and for how much? |
+| `li_violations` | `public_safety/li_violations` | Point | Which properties received code violations, for what, and were they resolved? |
+| `li_permits` | `land_use_zoning/li_permits` | Point | Where did L&I permit construction, demolition, or a change of use, and when? |
 
 A collection's files sit under its path: `<path>/<collection>.parquet`.
 

@@ -44,7 +44,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from stac_versions import file_fields, rel, write_json  # noqa: E402
+from stac_versions import file_fields, newest_data, rel, write_json  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 CATALOG = ROOT / "catalog"
@@ -238,8 +238,9 @@ def render(collection: str, entry: dict, staged: Path | None, server: str,
         link = next(l for l in doc["links"] if l["rel"] == "pmtiles")
         local = workdir / f"{collection}.pmtiles"
         urllib.request.urlretrieve(link["href"], local)
-    parquet = staged / folder / f"{collection}.parquet" if staged else None
-    parquet = str(parquet) if parquet and parquet.exists() else doc["assets"][collection]["href"]
+    href = newest_data(doc, collection)["href"]
+    parquet = staged / folder / href.split(f"/{folder}/", 1)[1] if staged else None
+    parquet = str(parquet) if parquet and parquet.exists() else href
 
     override = entry.get("thumbnail", {})
     if "center" in override:

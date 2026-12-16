@@ -120,6 +120,16 @@
       "frequency_source": "https://opendataphilly.org/datasets/city-council-districts/",
       "min_days": 1
     },
+    "crime_incidents": {
+      "kind": "layer",
+      "update_frequency": "daily",
+      "frequency_source": "https://opendataphilly.org/datasets/crime-incidents/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "incidents_part1_part2",
+      "mode": "yearly",
+      "date_col": "dispatch_date_time"
+    },
     "dor_parcel": {
       "service": "DOR_Parcel",
       "kind": "layer",
@@ -242,6 +252,17 @@
       "source": "carto",
       "table": "imm_dang"
     },
+    "li_permits": {
+      "kind": "layer",
+      "update_frequency": "daily",
+      "frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-building-and-zoning-permits/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "permits",
+      "edit_col": "mostrecentinsp",
+      "mode": "yearly",
+      "date_col": "permitissuedate"
+    },
     "li_unsafe": {
       "kind": "layer",
       "update_frequency": "daily",
@@ -249,6 +270,17 @@
       "min_days": 7,
       "source": "carto",
       "table": "unsafe"
+    },
+    "li_violations": {
+      "kind": "layer",
+      "update_frequency": "daily",
+      "frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-code-violations/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "violations",
+      "edit_col": "mostrecentinvestigation",
+      "mode": "yearly",
+      "date_col": "violationdate"
     },
     "opa_properties_public": {
       "kind": "layer",
@@ -351,6 +383,16 @@
       "frequency_source": "https://opendataphilly.org/datasets/real-estate-tax-balances/",
       "min_days": 7
     },
+    "real_estate_transfers": {
+      "kind": "layer",
+      "update_frequency": "daily",
+      "frequency_source": "https://opendataphilly.org/datasets/real-estate-transfers/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "rtt_summary",
+      "mode": "yearly",
+      "date_col": "recording_date"
+    },
     "septa_highspeed_lines": {
       "service": "SEPTA_-_Highspeed_Lines",
       "kind": "layer",
@@ -441,6 +483,17 @@
       "frequency_source": "https://opendataphilly.org/datasets/septa-routes-stops-locations/",
       "min_days": 7,
       "org_url": "https://services2.arcgis.com/9U43PSoL47wawX5S/arcgis/rest/services"
+    },
+    "service_requests_311": {
+      "kind": "layer",
+      "update_frequency": "daily",
+      "frequency_source": "https://opendataphilly.org/datasets/311-service-and-information-requests/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "public_cases_fc",
+      "edit_col": "updated_datetime",
+      "mode": "yearly",
+      "date_col": "requested_datetime"
     },
     "shooting_victims": {
       "kind": "layer",

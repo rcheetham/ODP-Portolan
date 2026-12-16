@@ -73,6 +73,18 @@
       "href": "./li_imm_dang/collection.json",
       "type": "application/json",
       "title": "L&I Imminently Dangerous Buildings"
+    },
+    {
+      "rel": "child",
+      "href": "./crime_incidents/collection.json",
+      "type": "application/json",
+      "title": "Crime Incidents"
+    },
+    {
+      "rel": "child",
+      "href": "./li_violations/collection.json",
+      "type": "application/json",
+      "title": "L&I Code Violations"
     }
   ],
   "updated": "2026-12-16T04:14:50Z"

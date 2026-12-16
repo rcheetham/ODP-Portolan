@@ -49,6 +49,12 @@
       "href": "./ppr_tree_inventory/collection.json",
       "type": "application/json",
       "title": "Tree Inventory (latest year)"
+    },
+    {
+      "rel": "child",
+      "href": "./service_requests_311/collection.json",
+      "type": "application/json",
+      "title": "311 Service and Information Requests"
     }
   ],
   "updated": "2026-12-10T18:51:51Z"

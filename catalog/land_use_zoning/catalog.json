@@ -55,6 +55,12 @@
       "href": "./zoning_overlays/collection.json",
       "type": "application/json",
       "title": "Zoning Overlays"
+    },
+    {
+      "rel": "child",
+      "href": "./li_permits/collection.json",
+      "type": "application/json",
+      "title": "L&I Building and Zoning Permits"
     }
   ],
   "updated": "2026-12-10T05:41:27Z"

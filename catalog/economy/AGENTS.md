@@ -6,3 +6,4 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 |---|---|---|
 | [Building Demolitions](li_demolitions/README.md) | `li_demolitions` | [AGENTS.md](li_demolitions/AGENTS.md) |
 | [L&I Business Licenses](li_business_licenses/README.md) | `li_business_licenses` | [AGENTS.md](li_business_licenses/AGENTS.md) |
+| [Real Estate Transfers](real_estate_transfers/README.md) | `real_estate_transfers` | [AGENTS.md](real_estate_transfers/AGENTS.md) |

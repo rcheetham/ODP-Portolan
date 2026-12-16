@@ -18,6 +18,11 @@ For each collection in ``tools/sources.json``:
    - the new ``<coll>/<coll>.parquet`` and ``<coll>/<coll>.pmtiles``
 6. Record the new version in ``collection.json`` (``tools/stac_versions.py``).
 
+A yearly collection runs the same steps for each year that changed: a new
+year, a changed row count, or a newer edit time. With no edit column, the
+newest two years are extracted every ``min_days`` and the hash decides.
+The vector tiles hold the newest year only.
+
 After the last collection, the root ``catalog.json`` takes the ``updated``
 of the newest Collection.
 
@@ -98,6 +103,52 @@ def decide(collection: str, entry: dict, probe: arcgis.SourceState,
     return True, f"source edited {probe.data_last_edit}"
 
 
+GONE = "gone from the source"
+
+
+def due_years(probe: arcgis.SourceState, years: dict, known: dict) -> dict[str, str]:
+    """Each year of a yearly collection to extract again, with the reason.
+
+    ``years`` holds the current asset of each year. ``known`` holds edit
+    times that an earlier run checked and found no change in the rows.
+    """
+    recent = sorted(y for y in probe.years if y != stac.NULL_YEAR)[-2:]
+    due = {}
+    for year, now in probe.years.items():
+        asset = years.get(year)
+        seen = max(filter(None, [asset and asset.get("odp:source_updated"), known.get(year)]),
+                   default=None)
+        if asset is None:
+            due[year] = "new year"
+        elif now["count"] != asset["table:row_count"]:
+            due[year] = f"row count changed from {asset['table:row_count']} to {now['count']}"
+        elif now["edited"] and (seen is None or now["edited"] > seen):
+            due[year] = f"edited {now['edited']}"
+        elif not now["edited"] and year in recent:
+            # shortcut: an older year with no edit column reopens only when its count changes.
+            due[year] = "recent year"
+    for year in years.keys() - probe.years.keys():
+        due[year] = GONE
+    return due
+
+
+def decide_yearly(collection: str, entry: dict, probe: arcgis.SourceState,
+                  years: dict, state: dict, now: datetime) -> tuple[bool, str]:
+    if not years:
+        return True, "no version yet"
+    mine = state.get(collection, {})
+    due = due_years(probe, years, mine.get("years", {}))
+    if not due:
+        return False, "no year changed"
+    created = max(parse(a["created"]) for a in years.values())
+    last = max(created, parse(mine["checked"])) if mine.get("checked") else created
+    when = last + timedelta(days=entry["min_days"])
+    why = "; ".join(f"{y}: {r}" for y, r in sorted(due.items()))
+    if now < when:
+        return False, f"{why}; next due {when:%Y-%m-%d}"
+    return True, why
+
+
 def download(url: str, out: Path) -> None:
     """Fetch a public object. data.source.coop answers 403 to urllib's
     default User-Agent, so the request names this tool."""
@@ -167,14 +218,15 @@ def assert_in_sync(ctx: Context, collection: str) -> None:
         )
 
 
-def archive_current(ctx: Context, collection: str, asset: dict) -> Path:
+def archive_current(ctx: Context, collection: str, asset: dict,
+                    year: str | None = None) -> Path:
     """Stage the outgoing current file as ``versions/<version>.parquet``.
 
     The bytes come from the public URL and must match the checksum the
     Collection records, so the archive is exactly what readers had.
     """
     label = asset["version"]
-    out = stac.archive_path(ctx.data, stac.rel(ctx.catalog, collection), label)
+    out = stac.archive_path(ctx.data, stac.rel(ctx.catalog, collection), label, year)
     if not out.exists():
         download(asset["href"], out)
     if stac.multihash(out) != asset["file:checksum"]:
@@ -232,6 +284,68 @@ def refresh_one(ctx: Context, collection: str, probe: arcgis.SourceState,
     return f"version {label}: {result.rows} rows"
 
 
+def refresh_years(ctx: Context, collection: str, probe: arcgis.SourceState,
+                  state: dict) -> str:
+    """refresh_one for a yearly collection: one file per changed year."""
+    entry = ctx.sources["collections"][collection]
+    assert_in_sync(ctx, collection)
+    folder = stac.rel(ctx.catalog, collection)
+    years = stac.years(ctx.catalog, collection)
+    mine = state.setdefault(collection, {})
+    known = mine.setdefault("years", {})
+    newest = max(y for y in probe.years if y != stac.NULL_YEAR)
+    due = due_years(probe, years, known) if years else dict.fromkeys(probe.years, "new year")
+    due = due or {newest: "forced"}
+    gone = sorted(y for y, r in due.items() if r == GONE)
+    if gone:
+        raise RuntimeError(f"{collection}: year(s) {', '.join(gone)} are gone from the "
+                           "source. Decide by hand what the archive does with them.")
+    label = stac.next_version(ctx.catalog, collection, ctx.stamp[:10])
+    columns = stac.load(ctx.catalog, collection).get("table:columns") if years else None
+    changed = []
+    for year in sorted(due):
+        old = years.get(year)
+        with tempfile.TemporaryDirectory(prefix=f"refresh-{collection}-{year}-") as tmp:
+            new = Path(tmp) / f"{collection}.parquet"
+            result = extractor.extract(collection, new, ctx.sources, year=year)
+            if old and result.content_hash == old.get("odp:content_hash"):
+                known[year] = probe.years[year]["edited"] or ctx.stamp
+                continue
+            if columns and stac.parquet_facts(new)["columns"] != columns:
+                raise RuntimeError(f"{collection}: the columns of {year} differ from the "
+                                   "other years; every partition needs one schema")
+            if year == newest:
+                href = stac.year_href(ctx.public_base, folder, year) if old else None
+                problems = check_styles.check(collection, str(new), href, ctx.catalog)
+                if problems:
+                    raise StyleError(problems)
+            if old:
+                archive_current(ctx, collection, old, year)
+            current = stac.year_path(ctx.data, folder, year)
+            current.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(new, current)
+        pmtiles = None
+        if year == newest and entry["kind"] == "layer":
+            pmtiles = ctx.data / folder / f"{collection}.pmtiles"
+            make_pmtiles(current, pmtiles, collection)
+        stac.add_version(
+            catalog=ctx.catalog, collection=collection, version=label, year=year,
+            parquet=current, pmtiles=pmtiles, public_base=ctx.public_base,
+            source_updated=probe.years[year]["edited"], created=ctx.stamp,
+            extra={"odp:content_hash": result.content_hash,
+                   "odp:repaired_geometries": result.repaired,
+                   "odp:null_geometries": result.null_geometries},
+            update_frequency=entry["update_frequency"],
+            frequency_source=entry["frequency_source"],
+        )
+        known.pop(year, None)
+        changed.append(year)
+    mine["checked"] = ctx.stamp
+    if not changed:
+        return f"rows unchanged in {', '.join(sorted(due))}"
+    return f"version {label}: {', '.join(changed)}"
+
+
 class StyleError(Exception):
     def __init__(self, problems: list[str]):
         super().__init__("\n".join(problems))
@@ -249,7 +363,8 @@ def guarded(ctx: Context, collection: str, probe, state: dict) -> dict:
         if staged.exists():
             shutil.copytree(staged, saved_data)
         try:
-            return {"status": "ok", "detail": refresh_one(ctx, collection, probe, state)}
+            run = refresh_years if probe.years is not None else refresh_one
+            return {"status": "ok", "detail": run(ctx, collection, probe, state)}
         except Exception as exc:  # noqa: BLE001 - report, roll back, go on
             shutil.rmtree(folder)
             shutil.copytree(saved_catalog, folder)
@@ -293,8 +408,12 @@ def main() -> int:
             report[name] = {"status": "error", "detail": f"probe failed: {exc!r}"}
             print(f"FAIL {name:24} probe failed: {exc}", flush=True)
             continue
-        due, why = decide(name, sources["collections"][name], probe,
-                          stac.current(ctx.catalog, name), state, ctx.now)
+        if probe.years is not None:
+            due, why = decide_yearly(name, sources["collections"][name], probe,
+                                     stac.years(ctx.catalog, name), state, ctx.now)
+        else:
+            due, why = decide(name, sources["collections"][name], probe,
+                              stac.current(ctx.catalog, name), state, ctx.now)
         if args.force:
             due, why = True, f"forced; {why}"
         print(f"{'DUE ' if due else 'skip'} {name:24} {why}", flush=True)

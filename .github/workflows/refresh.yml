@@ -47,7 +47,7 @@ jobs:
     # another branch would carry that branch's commits with it.
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 300  # the first run of a yearly collection extracts every year
     # The Source Cooperative service account trusts this environment, not a
     # branch. A pull request job never runs in it, so it never gets write
     # credentials.

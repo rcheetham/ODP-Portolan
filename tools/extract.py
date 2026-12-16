@@ -36,7 +36,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from arcgis import CARTO_SQL, fetch_table, layer_url, load_sources, probe  # noqa: E402
+from arcgis import CARTO_SQL, fetch_table, get_json, layer_url, load_sources, probe  # noqa: E402
+from stac_versions import NULL_YEAR  # noqa: E402
 
 
 EXTRACT_ATTEMPTS = 3
@@ -178,12 +179,74 @@ def row_count(path: Path) -> int:
     return pq.ParquetFile(path).metadata.num_rows
 
 
-def extract(collection: str, out: Path, sources: dict | None = None) -> ExtractResult:
-    """Extract, repair, sort and check one collection, writing ``out``."""
+def year_filter(date_col: str, year: str) -> str:
+    """The SQL condition for one year. It compares in the Carto session's time
+    zone, as the probe's ``extract(year ...)`` does, so the counts agree."""
+    if year == NULL_YEAR:
+        return f"{date_col} IS NULL"
+    return f"{date_col} >= '{year}-01-01' AND {date_col} < '{int(year) + 1}-01-01'"
+
+
+def carto_count(table: str, where: str) -> int:
+    return int(get_json(CARTO_SQL, {"q": f"SELECT count(*) AS n FROM {table} WHERE {where}"})["rows"][0]["n"])
+
+
+def carto_types(table: str) -> dict:
+    """The Arrow type of each column, from its Postgres type on Carto."""
+    import pyarrow as pa
+
+    pg = {"integer": pa.int32(), "bigint": pa.int64(), "smallint": pa.int16(),
+          "numeric": pa.float64(), "double precision": pa.float64(), "real": pa.float32(),
+          "boolean": pa.bool_(), "date": pa.date32(),
+          "timestamp with time zone": pa.timestamp("us", "UTC"),
+          "timestamp without time zone": pa.timestamp("us")}
+    names = list(get_json(CARTO_SQL, {"q": f"SELECT * FROM {table} LIMIT 0"})["fields"])
+    row = get_json(CARTO_SQL, {"q": "SELECT " + ", ".join(
+        f"pg_typeof({n})::text AS {n}" for n in names) + f" FROM {table} LIMIT 1"})["rows"][0]
+    # gpio turns the_geom into geometry and drops the Web Mercator copy.
+    return {n: pg.get(row[n], pa.string()) for n in names if row[n] != "geometry"}
+
+
+def cast_columns(path: Path, types: dict) -> None:
+    """Give the file the same columns, order and types as every other year.
+
+    gpio infers each column's type from the GeoJSON of one year, so a column
+    with no values in one year would otherwise differ between partitions.
+    """
+    import pyarrow as pa
+    import pyarrow.compute as pc
+    import pyarrow.parquet as pq
+
+    table = pq.read_table(path)
+    columns, fields = [], []
+    for name, kind in types.items():
+        column = (pc.cast(table.column(name), kind) if name in table.column_names
+                  else pa.nulls(table.num_rows, kind))
+        columns.append(column)
+        fields.append(pa.field(name, kind))
+    for name in table.column_names:
+        if name not in types:
+            columns.append(table.column(name))
+            fields.append(table.schema.field(name))
+    schema = pa.schema(fields, metadata=table.schema.metadata)
+    pq.write_table(pa.Table.from_arrays(columns, schema=schema), path, compression="zstd")
+
+
+def extract(collection: str, out: Path, sources: dict | None = None,
+            year: str | None = None) -> ExtractResult:
+    """Extract, repair, sort and check one collection, writing ``out``.
+
+    With ``year``, extract only that year of a yearly Carto collection.
+    """
     sources = sources or load_sources()
     entry = sources["collections"][collection]
     url = layer_url(sources, collection)
-    before = probe(sources, collection).count
+    where = year_filter(entry["date_col"], year) if year else None
+
+    def count() -> int:
+        return carto_count(entry["table"], where) if where else probe(sources, collection).count
+
+    before = count()
     out.parent.mkdir(parents=True, exist_ok=True)
 
     with tempfile.TemporaryDirectory(prefix=f"extract-{collection}-") as tmp:
@@ -192,7 +255,10 @@ def extract(collection: str, out: Path, sources: dict | None = None) -> ExtractR
             raw = workdir / "raw.parquet"
             shape = "--geometry" if entry["kind"] == "layer" else "--no-geometry"
             run([tool("gpio"), "extract", "carto", CARTO_SQL, entry["table"], str(raw),
-                 shape, "--skip-hilbert", "--timeout", "600"])
+                 shape, "--skip-hilbert", "--timeout", "1800",
+                 *(["--where", where] if where else [])])
+            if where:
+                cast_columns(raw, carto_types(entry["table"]))
             if entry["kind"] == "layer":
                 repaired, nulls = repair_geometries(raw)
                 hilbert_sort(raw, out)
@@ -207,7 +273,7 @@ def extract(collection: str, out: Path, sources: dict | None = None) -> ExtractR
             repaired, nulls = repair_geometries(raw)
             hilbert_sort(raw, out)
 
-    after = probe(sources, collection).count
+    after = count()
     rows = row_count(out)
     if not (before == after == rows):
         raise RuntimeError(
@@ -223,7 +289,8 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("collection")
     parser.add_argument("out", type=Path)
+    parser.add_argument("--year", help="one year of a yearly collection")
     args = parser.parse_args()
-    result = extract(args.collection, args.out)
+    result = extract(args.collection, args.out, year=args.year)
     print(f"{args.collection}: {result.rows} rows, {result.repaired} repaired, "
           f"{result.null_geometries} null geometries, hash {result.content_hash}")

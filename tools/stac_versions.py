@@ -24,6 +24,18 @@ collection is the current version. Each earlier version is an asset named
 
 The Collection's ``version`` names the current version (STAC version
 extension, PORTO-CORE-008).
+
+A yearly collection (``"mode": "yearly"`` in ``tools/sources.json``) has
+one file per year instead of one current file:
+
+- ``<topic>/<coll>/year=<YYYY>/<coll>.parquet`` holds the rows of one year,
+  as a Hive partition. Rows with no date go to
+  ``year=__HIVE_DEFAULT_PARTITION__``, which DuckDB reads as a null year.
+- Each year is an asset named ``<coll>-<YYYY>`` with its own version fields.
+  A changed year archives its outgoing file at
+  ``versions/<YYYY>/<version>.parquet``, as asset
+  ``version-<YYYY>-<version>``.
+- The Collection's row count is the sum over the years.
 """
 from __future__ import annotations
 
@@ -34,6 +46,7 @@ from pathlib import Path
 VERSION_EXT = "https://stac-extensions.github.io/version/v1.2.0/schema.json"
 PARQUET = "application/vnd.apache.parquet"
 ARCHIVE_PREFIX = "version-"
+NULL_YEAR = "__HIVE_DEFAULT_PARTITION__"  # the Hive directory name for a null year
 VERSION_FIELDS = ("version", "created", "odp:source_updated", "table:row_count",
                   "odp:content_hash", "odp:repaired_geometries",
                   "odp:null_geometries", "file:size", "file:checksum")
@@ -87,13 +100,22 @@ def current_href(public_base: str, folder: str) -> str:
     return f"{public_base}/{folder}/{folder.rsplit('/', 1)[-1]}.parquet"
 
 
-def archive_href(public_base: str, folder: str, version: str) -> str:
-    return f"{public_base}/{folder}/versions/{version}.parquet"
+def year_href(public_base: str, folder: str, year: str) -> str:
+    return f"{public_base}/{folder}/year={year}/{folder.rsplit('/', 1)[-1]}.parquet"
 
 
-def archive_path(data_dir: Path, folder: str, version: str) -> Path:
+def year_path(data_dir: Path, folder: str, year: str) -> Path:
+    return data_dir / folder / f"year={year}" / f"{folder.rsplit('/', 1)[-1]}.parquet"
+
+
+def archive_href(public_base: str, folder: str, version: str, year: str | None = None) -> str:
+    sub = f"{year}/" if year else ""
+    return f"{public_base}/{folder}/versions/{sub}{version}.parquet"
+
+
+def archive_path(data_dir: Path, folder: str, version: str, year: str | None = None) -> Path:
     """Where the staging directory holds an archived version for upload."""
-    return data_dir / folder / "versions" / f"{version}.parquet"
+    return data_dir / folder / "versions" / (year or "") / f"{version}.parquet"
 
 
 def load(catalog: Path, collection: str) -> dict:
@@ -106,12 +128,28 @@ def current(catalog: Path, collection: str) -> dict | None:
     return asset if "version" in asset else None
 
 
+def years(catalog: Path, collection: str) -> dict[str, dict]:
+    """The current asset of each year of a yearly collection, by year."""
+    return years_of(load(catalog, collection)["assets"], collection)
+
+
+def newest_data(doc: dict, collection: str) -> dict:
+    """The current data asset, or for a yearly collection the newest year's."""
+    if collection in doc["assets"]:
+        return doc["assets"][collection]
+    prefix = f"{collection}-"
+    dated = sorted(k for k, a in doc["assets"].items() if k.startswith(prefix)
+                   and a.get("roles") == ["data"] and not k.endswith(NULL_YEAR))
+    return doc["assets"][dated[-1]]
+
+
 def versions(catalog: Path, collection: str) -> list[str]:
-    """Every version, oldest first. Versions sort as dates."""
+    """Every version, oldest first. Versions sort as dates.
+
+    A yearly collection gives one version label to every year a run changed.
+    """
     assets = load(catalog, collection)["assets"]
-    found = [a["version"] for key, a in assets.items()
-             if key.startswith(ARCHIVE_PREFIX) or (key == collection and "version" in a)]
-    return sorted(found)
+    return sorted({a["version"] for a in assets.values() if "version" in a})
 
 
 def next_version(catalog: Path, collection: str, day: str) -> str:
@@ -137,8 +175,11 @@ def add_version(
     extra: dict,
     update_frequency: str,
     frequency_source: str,
+    year: str | None = None,
 ) -> None:
     """Make ``parquet`` the current version and archive the one before.
+
+    With ``year``, ``parquet`` is the new file of that year only.
 
     The outgoing current asset becomes ``version-<its version>`` at
     ``versions/<its version>.parquet``, with its size and checksum unchanged,
@@ -150,12 +191,17 @@ def add_version(
     assets = doc["assets"]
     facts = parquet_facts(parquet)
 
-    old = assets[collection]
+    key = f"{collection}-{year}" if year else collection
+    if key not in assets:
+        span = "rows with no date" if year == NULL_YEAR else year
+        assets[key] = {"type": PARQUET, "title": f"{doc['title']}, {span}", "roles": ["data"]}
+    old = assets[key]
     if "version" in old:
-        assets[f"{ARCHIVE_PREFIX}{old['version']}"] = {
-            "href": archive_href(public_base, folder, old["version"]),
+        archive = f"{year}-{old['version']}" if year else old["version"]
+        assets[f"{ARCHIVE_PREFIX}{archive}"] = {
+            "href": archive_href(public_base, folder, old["version"], year),
             "type": PARQUET,
-            "title": f"{collection} as extracted on {old['version']}",
+            "title": f"{key} as extracted on {old['version']}",
             "roles": ["archive"],
             **{k: old[k] for k in VERSION_FIELDS if k in old},
         }
@@ -163,7 +209,7 @@ def add_version(
     for key in VERSION_FIELDS:
         old.pop(key, None)
     old.update({
-        "href": current_href(public_base, folder),
+        "href": year_href(public_base, folder, year) if year else current_href(public_base, folder),
         "version": version,
         "created": created,
         "odp:source_updated": source_updated,
@@ -181,18 +227,34 @@ def add_version(
     doc["odp:source_updated"] = source_updated
     doc["odp:update_frequency"] = update_frequency
     doc["odp:update_frequency_source"] = frequency_source
-    doc["table:row_count"] = facts["rows"]
+    rows, bbox = facts["rows"], facts["bbox"]
+    if year:
+        held = years_of(assets, collection)
+        rows = sum(a["table:row_count"] for a in held.values())
+        doc["partition:file_count"] = len(held)
+        # shortcut: the bbox only grows; a year that shrinks leaves it wide, harmless for a city.
+        if bbox and doc.get("table:row_count"):
+            was = doc["extent"]["spatial"]["bbox"][0]
+            bbox = [min(was[0], bbox[0]), min(was[1], bbox[1]),
+                    max(was[2], bbox[2]), max(was[3], bbox[3])]
+    doc["table:row_count"] = rows
     doc["table:columns"] = facts["columns"]
     if "geoparquet:feature_count" in doc:
-        doc["geoparquet:feature_count"] = facts["rows"]
-    if facts["bbox"]:
-        doc["extent"]["spatial"]["bbox"] = [facts["bbox"]]
-    times = [a.get("odp:source_updated") or a["created"] for key, a in assets.items()
-             if key.startswith(ARCHIVE_PREFIX) or key == collection]
+        doc["geoparquet:feature_count"] = rows
+    if bbox:
+        doc["extent"]["spatial"]["bbox"] = [bbox]
+    times = [a.get("odp:source_updated") or a["created"] for a in assets.values()
+             if "version" in a]
     doc["extent"]["temporal"]["interval"] = [[min(times), max(times)]]
     doc["links"] = [l for l in doc["links"]
                     if l["rel"] not in ("item", "latest-version")]
     write_json(path, doc)
+
+
+def years_of(assets: dict, collection: str) -> dict[str, dict]:
+    prefix = f"{collection}-"
+    return {k[len(prefix):]: a for k, a in assets.items()
+            if k.startswith(prefix) and a.get("roles") == ["data"] and "version" in a}
 
 
 def newest_update(catalog: Path) -> str | None:

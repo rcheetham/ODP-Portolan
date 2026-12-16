@@ -8,3 +8,4 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [Zoning Base Districts](zoning_basedistricts/README.md) | `zoning_basedistricts` | [AGENTS.md](zoning_basedistricts/AGENTS.md) |
 | [Zoning Descriptions](zoning_descriptions/README.md) | `zoning_descriptions` | [AGENTS.md](zoning_descriptions/AGENTS.md) |
 | [Zoning Overlays](zoning_overlays/README.md) | `zoning_overlays` | [AGENTS.md](zoning_overlays/AGENTS.md) |
+| [L&I Building and Zoning Permits](li_permits/README.md) | `li_permits` | [AGENTS.md](li_permits/AGENTS.md) |

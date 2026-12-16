@@ -32,6 +32,45 @@ Read an earlier version at `<topic>/<coll>/versions/<version>.parquet`. In
 version, and each `version-<version>` asset (role `archive`) is an earlier
 one.
 
+### Yearly collections
+
+A Carto table too large to extract in one request has `"mode": "yearly"`
+and a `date_col` in `tools/sources.json`. It has one file per year of
+`date_col`, as Hive partitions, per the partitioned collection rules of the
+Portolan formats spec:
+
+| Path | Content | Changes |
+|---|---|---|
+| `<topic>/<coll>/year=<YYYY>/<coll>.parquet` | The rows of one year | When that year changes |
+| `<topic>/<coll>/year=__HIVE_DEFAULT_PARTITION__/<coll>.parquet` | Rows with no `date_col` | When those rows change |
+| `<topic>/<coll>/<coll>.pmtiles` | Tiles for the newest year only | When the newest year changes |
+| `<topic>/<coll>/versions/<YYYY>/<version>.parquet` | An earlier file of one year | Never |
+
+- The probe sends one `GROUP BY` query and gets the row count of each year,
+  and the newest `edit_col` value of each year when the entry has one.
+- A year is due when it is new, when its row count changed, or when its
+  newest edit is later than the version holds. Without an `edit_col`, the
+  newest two years are due every `min_days`, and the row hash decides.
+- An older year without an `edit_col` reopens only when its count changes.
+- Each year is extracted with `gpio extract carto --where`. The columns are
+  then cast to the Postgres types that Carto reports, so every year has the
+  same schema. The refresh stops a collection whose new year has different
+  columns from the others.
+- In `collection.json`, each year is an asset named `<coll>-<YYYY>`, and each
+  earlier file of a year is an asset named `version-<YYYY>-<version>`. The
+  Collection carries `partition:glob` and a `custom-s3` storage scheme for
+  the Source Cooperative endpoint.
+
+Read every year at once through S3, because HTTPS cannot list files:
+
+```sql
+CREATE SECRET sourcecoop (TYPE s3, ENDPOINT 'data.source.coop', URL_STYLE 'path',
+                          REGION 'us-west-2', KEY_ID '', SECRET '');
+SELECT year, count(*) FROM read_parquet(
+  's3://opendataphilly/odp-portolan/public_safety/crime_incidents/year=*/crime_incidents.parquet',
+  hive_partitioning = true) GROUP BY year;
+```
+
 ## What a run does
 
 The workflow starts at 07:00 UTC every day. The observed source edits fall
@@ -158,20 +197,32 @@ concurrency group with the refresh, so the two never run at once.
 
 ## Why there is no Iceberg table
 
+The yearly collections are laid out so that a static Apache Iceberg table can
+index them later without a copy. Each year is one immutable file, and every
+year has the same schema. The incubating Portolan Iceberg convention
+(`specs/incubating/iceberg.md`, portolan-spec#201) describes this case. It
+registers the published GeoParquet files with `add_files` and adds an
+`iceberg` asset with the role `metadata`.
+
+No tool writes that table today:
+
+- Iceberg format v2 has no geometry type. Format v3 has one, and the
+  convention requires it.
+- pyiceberg 0.12 cannot write format v3 (apache/iceberg-python#1551).
+- `gpio convert iceberg` writes a v3 table, but only on the geoparquet-io
+  `main` branch. It copies the rows into a new table, reads one input file,
+  and cannot append.
+- `portolan-cli --backend iceberg` needs a catalog server and keeps a second
+  copy of the rows. Its static mode is not built.
+
 The pipeline this one copies, [phl-housing-demo](https://github.com/nlebovits/phl-housing-demo),
-first kept a static Apache Iceberg table per collection. It removed the table
-for three reasons:
+removed its Iceberg tables for the first two reasons.
 
-- Iceberg format v2 has no geometry type. DuckDB `iceberg_scan` with the
-  spatial extension then fails on the geometry column, with "Column
-  'geometry' does not have a field-id" in DuckDB 1.4.1 and "failed to cast
-  column geometry from type GEOMETRY to BLOB" in 1.5.6.
-- pyiceberg 0.12 cannot write format v3, which has a geometry type
-  (apache/iceberg-python#1551).
-- pyiceberg 0.12 cannot read a table from an `https` URL.
-
-Revisit it when pyiceberg writes v3. The archive layout above already holds
-one immutable file per version, which is what an Iceberg table would index.
+Revisit it when pyiceberg writes v3, or when portolan-cli ships the static
+mode. The new step then runs after the publish. It writes
+`<coll>/iceberg/metadata/`, adds the `iceberg` asset and the `iceberg:*`
+fields, and checks that the table row count equals the GeoParquet row count.
+It adds no data files.
 
 ## Credentials
 

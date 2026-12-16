@@ -43,6 +43,12 @@
       "href": "./li_business_licenses/collection.json",
       "type": "application/json",
       "title": "L&I Business Licenses"
+    },
+    {
+      "rel": "child",
+      "href": "./real_estate_transfers/collection.json",
+      "type": "application/json",
+      "title": "Real Estate Transfers"
     }
   ],
   "updated": "2026-12-16T04:14:50Z"
