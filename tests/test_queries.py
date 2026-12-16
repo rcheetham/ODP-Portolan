@@ -22,6 +22,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CATALOG = ROOT / "catalog"
 REMOTE_PREFIX = "https://data.source.coop/"
+REMOTE_S3 = "s3://opendataphilly/"  # the same bucket, listed through the S3 endpoint
 
 SETUP = "INSTALL spatial; LOAD spatial;\nINSTALL httpfs; LOAD httpfs;\n"
 TIMEOUT = 900
@@ -39,7 +40,7 @@ def sql_blocks():
             if sql.upper().startswith("WHERE"):
                 continue
             label = f"{md.parent.name}/{md.name}#{i}"
-            yield label, sql, REMOTE_PREFIX in sql
+            yield label, sql, REMOTE_PREFIX in sql or REMOTE_S3 in sql
 
 
 def main():

@@ -279,7 +279,7 @@ def needs_thumbnail(collection: str) -> bool:
     doc = json.loads((coll_dir / "collection.json").read_text(encoding="utf-8"))
     asset = doc["assets"].get("thumbnail")
     has_tiles = any(l["rel"] == "pmtiles" for l in doc["links"])
-    has_data = "version" in doc["assets"].get(collection, {})
+    has_data = "version" in newest_data(doc, collection)
     return has_tiles and has_data and (asset is None or not (coll_dir / asset["href"]).exists())
 
 

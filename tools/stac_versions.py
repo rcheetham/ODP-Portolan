@@ -140,7 +140,7 @@ def newest_data(doc: dict, collection: str) -> dict:
     prefix = f"{collection}-"
     dated = sorted(k for k, a in doc["assets"].items() if k.startswith(prefix)
                    and a.get("roles") == ["data"] and not k.endswith(NULL_YEAR))
-    return doc["assets"][dated[-1]]
+    return doc["assets"][dated[-1]] if dated else {}
 
 
 def versions(catalog: Path, collection: str) -> list[str]:
