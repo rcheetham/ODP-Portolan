@@ -138,7 +138,7 @@ def dense_window(parquet: str, geometry: str) -> tuple[list[float], float, int]:
         cell = span_for_zoom(z) / 111319.49
         n, lon, lat = con.execute(f"""
             WITH c AS (SELECT (bbox.xmin + bbox.xmax) / 2 AS x, (bbox.ymin + bbox.ymax) / 2 AS y
-                       FROM read_parquet(?) WHERE bbox IS NOT NULL),
+                       FROM read_parquet(?) WHERE bbox.xmin IS NOT NULL AND bbox.ymin IS NOT NULL),
             g AS (SELECT floor(x / {cell}) gx, floor(y / {cell}) gy, count(*) n FROM c GROUP BY 1, 2),
             top AS (SELECT gx, gy FROM g ORDER BY n DESC, gx, gy LIMIT 1)
             SELECT count(*), avg(x), avg(y) FROM c, top
