@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Complaints Against Police: Complainant Demographics",
   "description": "PPD describes the four Complaints Against Police datasets: \"The Complaints Against Police (CAP) dataset documents the civilian complaints alleging police misconduct; the CAP Findings dataset provides demographic details of the police officer involved, the allegations, and the status of the PPD's Internal Affairs Division's investigation of and findings (if available) about the allegation; the Complainant Demographics dataset shows the race, sex, and age of each person who filed a complaint against a police officer by complaint number, and CAP History dataset details the timeline by which PPD released the complaint, concluded the investigation, and determined any resulting discipline.\" The source \"Includes data from the past five years\", so older complaints leave the source. The versions of this collection keep them.\n\nSource: [Complaints Against Police: Complainant Demographics](https://opendataphilly.org/datasets/complaints-against-police/) on OpenDataPhilly.",
@@ -44,8 +45,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-16T04:24:16Z",
+          "2026-12-16T04:24:16Z"
         ]
       ]
     }
@@ -100,7 +101,16 @@
       "title": "Complaints Against Police: Complainant Demographics",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-16",
+      "created": "2026-12-16T04:14:50Z",
+      "odp:source_updated": "2026-12-16T04:24:16Z",
+      "table:row_count": 3613,
+      "odp:content_hash": "33162943217220593458572:3613",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 38216,
+      "file:checksum": "12200224c483a9774f689f83336fb5a9cb36dcfabfb47522f4f90c1bedccbe575357"
     },
     "documentation": {
       "href": "./README.md",
@@ -109,5 +119,45 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-16",
+  "updated": "2026-12-16T04:14:50Z",
+  "odp:source_updated": "2026-12-16T04:24:16Z",
+  "odp:update_frequency": "monthly",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/complaints-against-police/",
+  "table:row_count": 3613,
+  "table:columns": [
+    {
+      "name": "the_geom",
+      "type": "string"
+    },
+    {
+      "name": "cartodb_id",
+      "type": "int64"
+    },
+    {
+      "name": "the_geom_webmercator",
+      "type": "string"
+    },
+    {
+      "name": "complaint_id",
+      "type": "string"
+    },
+    {
+      "name": "complainant_sex",
+      "type": "string"
+    },
+    {
+      "name": "complainant_race",
+      "type": "string"
+    },
+    {
+      "name": "complainant_age",
+      "type": "int64"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    }
+  ]
 }

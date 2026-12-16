@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Building Demolitions",
   "description": "\"Inventory of building demolitions occurring within the City of Philadelphia. This includes both demolitions performed by private owners/contractors and by the Department of Licenses and Inspections due to dangerous building conditions.\"\n\nSource: [Building Demolitions](https://opendataphilly.org/datasets/building-demolitions/) on OpenDataPhilly.",
@@ -37,18 +38,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.271683,
+          39.880338,
+          -74.964167,
+          40.135412
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-16T04:18:04Z",
+          "2026-12-16T04:18:04Z"
         ]
       ]
     }
@@ -111,7 +112,16 @@
       "title": "Building Demolitions",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-16",
+      "created": "2026-12-16T04:14:50Z",
+      "odp:source_updated": "2026-12-16T04:18:04Z",
+      "table:row_count": 14398,
+      "odp:content_hash": "133166130850171105115523:14398",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 51,
+      "file:size": 1634877,
+      "file:checksum": "1220a24edbb77794552a01b7f591dcf30728890297dba4fb0bbe36a79c6989f76747"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -128,7 +138,9 @@
       "title": "li_demolitions (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 2908672,
+      "file:checksum": "122062bb5597581f80eb76151b237c28f5e0d06cc56b9bcb73edae4dd6d0aa8fa60f"
     },
     "documentation": {
       "href": "./README.md",
@@ -136,10 +148,176 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./li_demolitions.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 158791,
+      "file:checksum": "12205eb7d9f270240b03a66b0c563ff6e058df4e7b250a89e5f468c5be6165a0c220",
+      "title": "Building Demolitions thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "li_demolitions"
+  ],
+  "version": "2026-12-16",
+  "updated": "2026-12-16T04:14:50Z",
+  "odp:source_updated": "2026-12-16T04:18:04Z",
+  "odp:update_frequency": "daily",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/building-demolitions/",
+  "table:row_count": 14398,
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "addressobjectid",
+      "type": "string"
+    },
+    {
+      "name": "parcel_id_num",
+      "type": "string"
+    },
+    {
+      "name": "opa_account_num",
+      "type": "string"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "unit_type",
+      "type": "string"
+    },
+    {
+      "name": "unit_num",
+      "type": "string"
+    },
+    {
+      "name": "zip",
+      "type": "string"
+    },
+    {
+      "name": "censustract",
+      "type": "string"
+    },
+    {
+      "name": "opa_owner",
+      "type": "string"
+    },
+    {
+      "name": "caseorpermitnumber",
+      "type": "string"
+    },
+    {
+      "name": "record_type",
+      "type": "string"
+    },
+    {
+      "name": "typeofwork",
+      "type": "string"
+    },
+    {
+      "name": "typeofworkdescription",
+      "type": "string"
+    },
+    {
+      "name": "city_demo",
+      "type": "string"
+    },
+    {
+      "name": "start_date",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "completed_date",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "status",
+      "type": "string"
+    },
+    {
+      "name": "applicanttype",
+      "type": "string"
+    },
+    {
+      "name": "applicantname",
+      "type": "string"
+    },
+    {
+      "name": "contractorname",
+      "type": "string"
+    },
+    {
+      "name": "contractortype",
+      "type": "string"
+    },
+    {
+      "name": "contractoraddress1",
+      "type": "string"
+    },
+    {
+      "name": "contractoraddress2",
+      "type": "string"
+    },
+    {
+      "name": "contractorcity",
+      "type": "string"
+    },
+    {
+      "name": "contractorstate",
+      "type": "string"
+    },
+    {
+      "name": "contractorzip",
+      "type": "string"
+    },
+    {
+      "name": "mostrecentinsp",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "systemofrecord",
+      "type": "string"
+    },
+    {
+      "name": "geocode_x",
+      "type": "double"
+    },
+    {
+      "name": "geocode_y",
+      "type": "double"
+    },
+    {
+      "name": "council_district",
+      "type": "string"
+    },
+    {
+      "name": "posse_jobid",
+      "type": "string"
+    },
+    {
+      "name": "gdb_geomattr_data",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int32"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
   ]
 }

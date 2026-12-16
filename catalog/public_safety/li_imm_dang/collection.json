@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "L&I Imminently Dangerous Buildings",
   "description": "Buildings that the Department of Licenses and Inspections cited as imminently dangerous. The City publishes them with the code violations dataset.\n\nSource: [L&I Imminently Dangerous Buildings](https://opendataphilly.org/datasets/licenses-and-inspections-code-violations/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.245222,
+          39.914422,
+          -75.026983,
+          40.118615
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-16T04:18:14Z",
+          "2026-12-16T04:18:14Z"
         ]
       ]
     }
@@ -110,7 +111,16 @@
       "title": "L&I Imminently Dangerous Buildings",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-16",
+      "created": "2026-12-16T04:14:50Z",
+      "odp:source_updated": "2026-12-16T04:18:14Z",
+      "table:row_count": 119,
+      "odp:content_hash": "1114779949480777664166:119",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 22616,
+      "file:checksum": "122071f3af7923bceaa5cc58a08c6f0161a5db95dc57d48e857e37a2004b59f4ef99"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +137,9 @@
       "title": "li_imm_dang (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 53107,
+      "file:checksum": "122059ac15276b21de1c20b09d28765e1e67d22bf4edf87be0efe6b4d9bf0b41e85a"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +147,152 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./li_imm_dang.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 82603,
+      "file:checksum": "12206d1a4698c3e3362806448d460bb88f1c4d42ede68590c4b75a3f9762ca6223e3",
+      "title": "L&I Imminently Dangerous Buildings thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "li_imm_dang"
+  ],
+  "version": "2026-12-16",
+  "updated": "2026-12-16T04:14:50Z",
+  "odp:source_updated": "2026-12-16T04:18:14Z",
+  "odp:update_frequency": "daily",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-code-violations/",
+  "table:row_count": 119,
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "addressobjectid",
+      "type": "string"
+    },
+    {
+      "name": "parcel_id_num",
+      "type": "string"
+    },
+    {
+      "name": "casenumber",
+      "type": "string"
+    },
+    {
+      "name": "casecreateddate",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "casecompleteddate",
+      "type": "string"
+    },
+    {
+      "name": "violationnumber",
+      "type": "string"
+    },
+    {
+      "name": "violationdate",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "violationcode",
+      "type": "string"
+    },
+    {
+      "name": "violationcodetitle",
+      "type": "string"
+    },
+    {
+      "name": "violationresolutiondate",
+      "type": "string"
+    },
+    {
+      "name": "violationresolutioncode",
+      "type": "string"
+    },
+    {
+      "name": "mostrecentinvestigation",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "novinitialreinvestigationdate",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "finalnovissuedate",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "opa_account_num",
+      "type": "string"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "unit_type",
+      "type": "string"
+    },
+    {
+      "name": "unit_num",
+      "type": "string"
+    },
+    {
+      "name": "zip",
+      "type": "string"
+    },
+    {
+      "name": "censustract",
+      "type": "string"
+    },
+    {
+      "name": "opa_owner",
+      "type": "string"
+    },
+    {
+      "name": "systemofrecord",
+      "type": "string"
+    },
+    {
+      "name": "geocode_x",
+      "type": "double"
+    },
+    {
+      "name": "geocode_y",
+      "type": "double"
+    },
+    {
+      "name": "council_district",
+      "type": "string"
+    },
+    {
+      "name": "posse_jobid",
+      "type": "string"
+    },
+    {
+      "name": "gdb_geomattr_data",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int32"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
   ]
 }

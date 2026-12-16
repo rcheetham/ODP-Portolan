@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "OPA Properties",
   "description": "Property characteristics and assessments \"from the Office of Property Assessment for all properties in Philadelphia\". OPA notes that some values \"may not yet reflect the data used to calculate the most recent tax year's property value.\"\n\nSource: [OPA Properties](https://opendataphilly.org/datasets/philadelphia-properties-and-assessment-history/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.27439,
+          39.875128,
+          -74.95819,
+          40.137705
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-16T04:18:24Z",
+          "2026-12-16T04:18:24Z"
         ]
       ]
     }
@@ -109,7 +110,16 @@
       "title": "OPA Properties",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-16",
+      "created": "2026-12-16T04:14:50Z",
+      "odp:source_updated": "2026-12-16T04:18:24Z",
+      "table:row_count": 583755,
+      "odp:content_hash": "5379246772890125712651013:583755",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 119,
+      "file:size": 61050308,
+      "file:checksum": "1220cbfade279b1fe48582e74ae87d0852510d61a091d8f305a40ee3ca1f7755ce0b"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +136,9 @@
       "title": "opa_properties_public (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 127722869,
+      "file:checksum": "1220314df0b2ab93ee9b44f5abbe657ae34328b3bc7b177438b405b45d1e7c707343"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +146,356 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./opa_properties_public.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 434766,
+      "file:checksum": "12206029c91a5890dcf22e50cb4dbc4710babc973844d5c37a2be817606f13bb01cd",
+      "title": "OPA Properties thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "opa_properties_public"
+  ],
+  "version": "2026-12-16",
+  "updated": "2026-12-16T04:14:50Z",
+  "odp:source_updated": "2026-12-16T04:18:24Z",
+  "odp:update_frequency": "daily",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/philadelphia-properties-and-assessment-history/",
+  "table:row_count": 583755,
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "assessment_date",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "basements",
+      "type": "string"
+    },
+    {
+      "name": "beginning_point",
+      "type": "string"
+    },
+    {
+      "name": "book_and_page",
+      "type": "string"
+    },
+    {
+      "name": "building_code",
+      "type": "string"
+    },
+    {
+      "name": "building_code_description",
+      "type": "string"
+    },
+    {
+      "name": "category_code",
+      "type": "string"
+    },
+    {
+      "name": "category_code_description",
+      "type": "string"
+    },
+    {
+      "name": "census_tract",
+      "type": "string"
+    },
+    {
+      "name": "central_air",
+      "type": "string"
+    },
+    {
+      "name": "cross_reference",
+      "type": "string"
+    },
+    {
+      "name": "date_exterior_condition",
+      "type": "string"
+    },
+    {
+      "name": "depth",
+      "type": "int32"
+    },
+    {
+      "name": "exempt_building",
+      "type": "double"
+    },
+    {
+      "name": "exempt_land",
+      "type": "double"
+    },
+    {
+      "name": "exterior_condition",
+      "type": "string"
+    },
+    {
+      "name": "fireplaces",
+      "type": "int32"
+    },
+    {
+      "name": "frontage",
+      "type": "double"
+    },
+    {
+      "name": "fuel",
+      "type": "string"
+    },
+    {
+      "name": "garage_spaces",
+      "type": "int32"
+    },
+    {
+      "name": "garage_type",
+      "type": "string"
+    },
+    {
+      "name": "general_construction",
+      "type": "string"
+    },
+    {
+      "name": "geographic_ward",
+      "type": "string"
+    },
+    {
+      "name": "homestead_exemption",
+      "type": "int32"
+    },
+    {
+      "name": "house_extension",
+      "type": "string"
+    },
+    {
+      "name": "house_number",
+      "type": "string"
+    },
+    {
+      "name": "interior_condition",
+      "type": "string"
+    },
+    {
+      "name": "location",
+      "type": "string"
+    },
+    {
+      "name": "mailing_address_1",
+      "type": "string"
+    },
+    {
+      "name": "mailing_address_2",
+      "type": "string"
+    },
+    {
+      "name": "mailing_care_of",
+      "type": "string"
+    },
+    {
+      "name": "mailing_city_state",
+      "type": "string"
+    },
+    {
+      "name": "mailing_street",
+      "type": "string"
+    },
+    {
+      "name": "mailing_zip",
+      "type": "string"
+    },
+    {
+      "name": "market_value",
+      "type": "int32"
+    },
+    {
+      "name": "market_value_date",
+      "type": "string"
+    },
+    {
+      "name": "number_of_bathrooms",
+      "type": "int32"
+    },
+    {
+      "name": "number_of_bedrooms",
+      "type": "int32"
+    },
+    {
+      "name": "number_of_rooms",
+      "type": "int32"
+    },
+    {
+      "name": "number_stories",
+      "type": "int32"
+    },
+    {
+      "name": "off_street_open",
+      "type": "int32"
+    },
+    {
+      "name": "other_building",
+      "type": "string"
+    },
+    {
+      "name": "owner_1",
+      "type": "string"
+    },
+    {
+      "name": "owner_2",
+      "type": "string"
+    },
+    {
+      "name": "parcel_number",
+      "type": "string"
+    },
+    {
+      "name": "parcel_shape",
+      "type": "string"
+    },
+    {
+      "name": "quality_grade",
+      "type": "string"
+    },
+    {
+      "name": "recording_date",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "registry_number",
+      "type": "string"
+    },
+    {
+      "name": "sale_date",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "sale_price",
+      "type": "int32"
+    },
+    {
+      "name": "separate_utilities",
+      "type": "string"
+    },
+    {
+      "name": "sewer",
+      "type": "string"
+    },
+    {
+      "name": "site_type",
+      "type": "string"
+    },
+    {
+      "name": "state_code",
+      "type": "string"
+    },
+    {
+      "name": "street_code",
+      "type": "string"
+    },
+    {
+      "name": "street_designation",
+      "type": "string"
+    },
+    {
+      "name": "street_direction",
+      "type": "string"
+    },
+    {
+      "name": "street_name",
+      "type": "string"
+    },
+    {
+      "name": "suffix",
+      "type": "string"
+    },
+    {
+      "name": "taxable_building",
+      "type": "double"
+    },
+    {
+      "name": "taxable_land",
+      "type": "double"
+    },
+    {
+      "name": "topography",
+      "type": "string"
+    },
+    {
+      "name": "total_area",
+      "type": "int32"
+    },
+    {
+      "name": "total_livable_area",
+      "type": "int32"
+    },
+    {
+      "name": "type_heater",
+      "type": "string"
+    },
+    {
+      "name": "unfinished",
+      "type": "string"
+    },
+    {
+      "name": "unit",
+      "type": "string"
+    },
+    {
+      "name": "utility",
+      "type": "string"
+    },
+    {
+      "name": "view_type",
+      "type": "string"
+    },
+    {
+      "name": "year_built",
+      "type": "string"
+    },
+    {
+      "name": "year_built_estimate",
+      "type": "string"
+    },
+    {
+      "name": "zip_code",
+      "type": "string"
+    },
+    {
+      "name": "zoning",
+      "type": "string"
+    },
+    {
+      "name": "pin",
+      "type": "int32"
+    },
+    {
+      "name": "building_code_new",
+      "type": "string"
+    },
+    {
+      "name": "building_code_description_new",
+      "type": "string"
+    },
+    {
+      "name": "gdb_geomattr_data",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int32"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
   ]
 }

@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Shooting Victims",
   "description": "The Philadelphia Police Department publishes \"City-wide shooting victims, including Police Officer-involved shootings\".\n\nSource: [Shooting Victims](https://opendataphilly.org/datasets/shooting-victims/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.273618,
+          39.877991,
+          -74.959364,
+          40.132085
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-16T04:24:26Z",
+          "2026-12-16T04:24:26Z"
         ]
       ]
     }
@@ -109,7 +110,16 @@
       "title": "Shooting Victims",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-16",
+      "created": "2026-12-16T04:14:50Z",
+      "odp:source_updated": "2026-12-16T04:24:26Z",
+      "table:row_count": 18124,
+      "odp:content_hash": "166039214647269848193115:18124",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 30,
+      "file:size": 961565,
+      "file:checksum": "1220dbd1a4ffe5b6c4d9c3fde161ff008f04336a187e102149c22e78ee29b03193e9"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +136,9 @@
       "title": "shooting_victims (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 1810769,
+      "file:checksum": "12203fecfe0e208cdb91566abb1f39f425a0a96193c9c422292a38120bd411645381"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +146,128 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./shooting_victims.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 140510,
+      "file:checksum": "122099cc7250aa0005e1e61d07ca324587cdc42c3bc29fdb489b70aaaf6165b3cfd4",
+      "title": "Shooting Victims thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "shooting_victims"
+  ],
+  "version": "2026-12-16",
+  "updated": "2026-12-16T04:14:50Z",
+  "odp:source_updated": "2026-12-16T04:24:26Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/shooting-victims/",
+  "table:row_count": 18124,
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "year",
+      "type": "string"
+    },
+    {
+      "name": "dist",
+      "type": "string"
+    },
+    {
+      "name": "dc_key",
+      "type": "int64"
+    },
+    {
+      "name": "code",
+      "type": "string"
+    },
+    {
+      "name": "date_",
+      "type": "date32[day]"
+    },
+    {
+      "name": "time",
+      "type": "time64[us]"
+    },
+    {
+      "name": "race",
+      "type": "string"
+    },
+    {
+      "name": "sex",
+      "type": "string"
+    },
+    {
+      "name": "latino",
+      "type": "string"
+    },
+    {
+      "name": "age",
+      "type": "int32"
+    },
+    {
+      "name": "wound",
+      "type": "string"
+    },
+    {
+      "name": "inside",
+      "type": "string"
+    },
+    {
+      "name": "outside",
+      "type": "string"
+    },
+    {
+      "name": "fatal",
+      "type": "string"
+    },
+    {
+      "name": "officer_involved",
+      "type": "string"
+    },
+    {
+      "name": "offender_injured",
+      "type": "string"
+    },
+    {
+      "name": "offender_deceased",
+      "type": "string"
+    },
+    {
+      "name": "location",
+      "type": "string"
+    },
+    {
+      "name": "point_x",
+      "type": "double"
+    },
+    {
+      "name": "point_y",
+      "type": "double"
+    },
+    {
+      "name": "gdb_geomattr_data",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int32"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
   ]
 }

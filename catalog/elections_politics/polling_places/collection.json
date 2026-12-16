@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Polling Places",
   "description": "\"The locations of polling places in Philadelphia, along with parking code and building accessibility code attribute markers. Data is originally provided by the Philadelphia City Commissioners.\"\n\nSource: [Polling Places](https://opendataphilly.org/datasets/polling-places/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.267885,
+          39.897867,
+          -74.966734,
+          40.129766
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-16T04:24:11Z",
+          "2026-12-16T04:24:11Z"
         ]
       ]
     }
@@ -109,7 +110,16 @@
       "title": "Polling Places",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-16",
+      "created": "2026-12-16T04:14:50Z",
+      "odp:source_updated": "2026-12-16T04:24:11Z",
+      "table:row_count": 1703,
+      "odp:content_hash": "15662876780924426519673:1703",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 75798,
+      "file:checksum": "1220eab8666e3ee87046411be5f4e1700a52397069456551b6ded6ad81cf977718bb"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +136,9 @@
       "title": "polling_places (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 364709,
+      "file:checksum": "12200faf99ac1454b08d53012ffa45545035eeb0c18ffd73dc4169949641b91714c0"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +146,80 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./polling_places.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 102890,
+      "file:checksum": "1220ad52ced06acf1d2bde9231e3bb7bf81f9eb1695a0b107134114849c4715e9e3a",
+      "title": "Polling Places thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "polling_places"
+  ],
+  "version": "2026-12-16",
+  "updated": "2026-12-16T04:14:50Z",
+  "odp:source_updated": "2026-12-16T04:24:11Z",
+  "odp:update_frequency": "continuously updated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/polling-places/",
+  "table:row_count": 1703,
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "ward",
+      "type": "int32"
+    },
+    {
+      "name": "division",
+      "type": "int32"
+    },
+    {
+      "name": "precinct",
+      "type": "string"
+    },
+    {
+      "name": "placename",
+      "type": "string"
+    },
+    {
+      "name": "street_address",
+      "type": "string"
+    },
+    {
+      "name": "zip_code",
+      "type": "string"
+    },
+    {
+      "name": "accessibility_code",
+      "type": "string"
+    },
+    {
+      "name": "parking_code",
+      "type": "string"
+    },
+    {
+      "name": "gdb_geomattr_data",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int32"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
   ]
 }
