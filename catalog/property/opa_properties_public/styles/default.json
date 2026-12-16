@@ -1,0 +1,26 @@
+{
+  "version": 8,
+  "name": "Simple Style",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../opa_properties_public.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 14
+    }
+  },
+  "layers": [
+    {
+      "id": "opa_properties_public-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "opa_properties_public",
+      "paint": {
+        "circle-color": "#2ca02c",
+        "circle-radius": 4.5,
+        "circle-stroke-color": "#ffffff",
+        "circle-stroke-width": 0.5
+      }
+    }
+  ]
+}

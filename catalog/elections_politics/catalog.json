@@ -1,0 +1,42 @@
+{
+  "type": "Catalog",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+  ],
+  "id": "elections_politics",
+  "title": "Elections / Politics",
+  "description": "Polling places. Mirrored from [Elections / Politics](https://opendataphilly.org/categories/elections-politics/) on OpenDataPhilly. Read the [AGENTS.md](AGENTS.md) agent guide before you query.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Elections / Politics README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Elections / Politics agent guide"
+    },
+    {
+      "rel": "child",
+      "href": "./polling_places/collection.json",
+      "type": "application/json",
+      "title": "Polling Places"
+    }
+  ]
+}

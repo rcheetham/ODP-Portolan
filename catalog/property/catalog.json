@@ -73,6 +73,12 @@
       "href": "./real_estate_tax_balances_zip_code/collection.json",
       "type": "application/json",
       "title": "Real Estate Tax Balances by ZIP Code"
+    },
+    {
+      "rel": "child",
+      "href": "./opa_properties_public/collection.json",
+      "type": "application/json",
+      "title": "OPA Properties"
     }
   ],
   "updated": "2026-12-10T18:51:51Z"

@@ -11,5 +11,6 @@ Parcel boundaries, building footprints, the city's vacancy indicators for land a
 | [Real Estate Tax Balances by Census Tract](real_estate_tax_balances_census_tract/README.md) | `real_estate_tax_balances_census_tract` | [AGENTS.md](real_estate_tax_balances_census_tract/AGENTS.md) |
 | [Real Estate Tax Balances by Council District](real_estate_tax_balances_council_district/README.md) | `real_estate_tax_balances_council_district` | [AGENTS.md](real_estate_tax_balances_council_district/AGENTS.md) |
 | [Real Estate Tax Balances by ZIP Code](real_estate_tax_balances_zip_code/README.md) | `real_estate_tax_balances_zip_code` | [AGENTS.md](real_estate_tax_balances_zip_code/AGENTS.md) |
+| [OPA Properties](opa_properties_public/README.md) | `opa_properties_public` | [AGENTS.md](opa_properties_public/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

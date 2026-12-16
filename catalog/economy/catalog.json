@@ -1,0 +1,48 @@
+{
+  "type": "Catalog",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+  ],
+  "id": "economy",
+  "title": "Economy",
+  "description": "Building demolitions and business licenses. Mirrored from [Economy](https://opendataphilly.org/categories/economy/) on OpenDataPhilly. Read the [AGENTS.md](AGENTS.md) agent guide before you query.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Economy README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Economy agent guide"
+    },
+    {
+      "rel": "child",
+      "href": "./li_demolitions/collection.json",
+      "type": "application/json",
+      "title": "Building Demolitions"
+    },
+    {
+      "rel": "child",
+      "href": "./li_business_licenses/collection.json",
+      "type": "application/json",
+      "title": "L&I Business Licenses"
+    }
+  ]
+}

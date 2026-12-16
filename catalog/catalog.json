@@ -81,6 +81,24 @@
       "href": "./health_human_services/catalog.json",
       "type": "application/json",
       "title": "Health and Human Services"
+    },
+    {
+      "rel": "child",
+      "href": "./public_safety/catalog.json",
+      "type": "application/json",
+      "title": "Public Safety"
+    },
+    {
+      "rel": "child",
+      "href": "./economy/catalog.json",
+      "type": "application/json",
+      "title": "Economy"
+    },
+    {
+      "rel": "child",
+      "href": "./elections_politics/catalog.json",
+      "type": "application/json",
+      "title": "Elections / Politics"
     }
   ],
   "updated": "2026-12-12T22:58:35Z"

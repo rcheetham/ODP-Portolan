@@ -1,0 +1,78 @@
+{
+  "type": "Catalog",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+  ],
+  "id": "public_safety",
+  "title": "Public Safety",
+  "description": "Shooting victims, complaints against police, and the buildings the City declared unsafe or imminently dangerous. Mirrored from [Public Safety](https://opendataphilly.org/categories/public-safety/) on OpenDataPhilly. Read the [AGENTS.md](AGENTS.md) agent guide before you query.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Public Safety README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Public Safety agent guide"
+    },
+    {
+      "rel": "child",
+      "href": "./shooting_victims/collection.json",
+      "type": "application/json",
+      "title": "Shooting Victims"
+    },
+    {
+      "rel": "child",
+      "href": "./ppd_complaints/collection.json",
+      "type": "application/json",
+      "title": "Complaints Against Police"
+    },
+    {
+      "rel": "child",
+      "href": "./ppd_complaint_disciplines/collection.json",
+      "type": "application/json",
+      "title": "Complaints Against Police: Findings"
+    },
+    {
+      "rel": "child",
+      "href": "./ppd_complainant_demographics/collection.json",
+      "type": "application/json",
+      "title": "Complaints Against Police: Complainant Demographics"
+    },
+    {
+      "rel": "child",
+      "href": "./ppd_complaints_history/collection.json",
+      "type": "application/json",
+      "title": "Complaints Against Police: History"
+    },
+    {
+      "rel": "child",
+      "href": "./li_unsafe/collection.json",
+      "type": "application/json",
+      "title": "L&I Unsafe Buildings"
+    },
+    {
+      "rel": "child",
+      "href": "./li_imm_dang/collection.json",
+      "type": "application/json",
+      "title": "L&I Imminently Dangerous Buildings"
+    }
+  ]
+}

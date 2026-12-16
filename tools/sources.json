@@ -218,6 +218,46 @@
         "zoom": 16
       }
     },
+    "li_business_licenses": {
+      "kind": "layer",
+      "update_frequency": "daily",
+      "frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-business-licenses/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "business_licenses"
+    },
+    "li_demolitions": {
+      "kind": "layer",
+      "update_frequency": "daily",
+      "frequency_source": "https://opendataphilly.org/datasets/building-demolitions/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "demolitions"
+    },
+    "li_imm_dang": {
+      "kind": "layer",
+      "update_frequency": "daily",
+      "frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-code-violations/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "imm_dang"
+    },
+    "li_unsafe": {
+      "kind": "layer",
+      "update_frequency": "daily",
+      "frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-code-violations/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "unsafe"
+    },
+    "opa_properties_public": {
+      "kind": "layer",
+      "update_frequency": "daily",
+      "frequency_source": "https://opendataphilly.org/datasets/philadelphia-properties-and-assessment-history/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "opa_properties_public"
+    },
     "political_divisions": {
       "service": "Political_Divisions",
       "kind": "layer",
@@ -231,6 +271,47 @@
       "update_frequency": "unstated",
       "frequency_source": "https://opendataphilly.org/datasets/political-wards/",
       "min_days": 7
+    },
+    "polling_places": {
+      "kind": "layer",
+      "update_frequency": "continuously updated",
+      "frequency_source": "https://opendataphilly.org/datasets/polling-places/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "polling_places"
+    },
+    "ppd_complainant_demographics": {
+      "kind": "table",
+      "update_frequency": "monthly",
+      "frequency_source": "https://opendataphilly.org/datasets/complaints-against-police/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "ppd_complainant_demographics"
+    },
+    "ppd_complaint_disciplines": {
+      "kind": "table",
+      "update_frequency": "monthly",
+      "frequency_source": "https://opendataphilly.org/datasets/complaints-against-police/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "ppd_complaint_disciplines"
+    },
+    "ppd_complaints": {
+      "kind": "table",
+      "update_frequency": "monthly",
+      "frequency_source": "https://opendataphilly.org/datasets/complaints-against-police/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "ppd_complaints",
+      "edit_col": "date_received"
+    },
+    "ppd_complaints_history": {
+      "kind": "table",
+      "update_frequency": "monthly",
+      "frequency_source": "https://opendataphilly.org/datasets/complaints-against-police/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "ppd_complaints_history"
     },
     "ppr_tree_inventory": {
       "service": "ppr_tree_inventory_2026",
@@ -357,6 +438,14 @@
       "frequency_source": "https://opendataphilly.org/datasets/septa-routes-stops-locations/",
       "min_days": 7,
       "org_url": "https://services2.arcgis.com/9U43PSoL47wawX5S/arcgis/rest/services"
+    },
+    "shooting_victims": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/shooting-victims/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "shootings"
     },
     "street_centerline": {
       "service": "Street_Centerline",

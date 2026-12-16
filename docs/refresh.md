@@ -88,6 +88,7 @@ dataset with no stated cadence gets 7.
 | `dor_parcel` | Weekly | 7 |
 | `li_building_footprints` | Weekly | 7 |
 | `council_districts_2024` | As needed | 1 |
+| Collections the City updates daily (OPA, business licenses, demolitions, unsafe and imminently dangerous buildings) | Daily | 7 |
 | Every other collection | As needed, yearly, when the Census changes boundaries, or not stated | 7 |
 
 The stated cadences come from the "Update Frequency" field on each

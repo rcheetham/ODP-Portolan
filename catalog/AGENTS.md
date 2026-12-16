@@ -70,6 +70,17 @@ below are tables with no geometry and no PMTiles.
 | `septa_regional_rail_station_summary` | `transportation/septa_regional_rail_station_summary` | Point | How many riders board and leave each Regional Rail station, by year? |
 | `septa_ridership_by_mode` | `transportation/septa_ridership_by_mode` | None | How many weekday trips does each mode carry per month? |
 | `septa_ridership_by_route` | `transportation/septa_ridership_by_route` | None | How many weekday trips does each bus or trolley route carry per month? |
+| `shooting_victims` | `public_safety/shooting_victims` | Point | Where and when were people shot? |
+| `ppd_complaints` | `public_safety/ppd_complaints` | None | Which civilian complaints against police were filed, and what did they allege? |
+| `ppd_complaint_disciplines` | `public_safety/ppd_complaint_disciplines` | None | What did Internal Affairs find for each allegation, and about which officer? |
+| `ppd_complainant_demographics` | `public_safety/ppd_complainant_demographics` | None | What is the race, sex and age of each complainant? |
+| `ppd_complaints_history` | `public_safety/ppd_complaints_history` | None | When was each complaint released, investigated and closed? |
+| `li_unsafe` | `public_safety/li_unsafe` | Point | Which buildings did L&I cite as unsafe? |
+| `li_imm_dang` | `public_safety/li_imm_dang` | Point | Which buildings did L&I cite as imminently dangerous? |
+| `li_demolitions` | `economy/li_demolitions` | Point | Where were buildings demolished, by whom, and when? |
+| `li_business_licenses` | `economy/li_business_licenses` | Point | Which businesses hold which licenses, at which property? |
+| `polling_places` | `elections_politics/polling_places` | Point | Where does each division vote? |
+| `opa_properties_public` | `property/opa_properties_public` | Point | What are each property's characteristics, owner and assessed value? |
 
 A collection's files sit under its path: `<path>/<collection>.parquet`.
 
