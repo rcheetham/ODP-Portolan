@@ -18,6 +18,30 @@ SELECT * FROM read_parquet(
 
 This is a table without geometry.
 
+## Schema & field notes
+
+- `complaint_id` — the complaint. Every value matches `ppd_complaints`. A complaint with several complainants has several rows.
+- `complainant_sex`, `complainant_race`, `complainant_age` — the complainant.
+- `the_geom`, `the_geom_webmercator` — empty text columns that the Carto table carries. The table has no geometry.
+- `cartodb_id`, `objectid` — row ids from the Carto table. They are not stable across versions.
+
+## Data quality & usage notes
+
+`complainant_age` is `0` on many rows and above 100 on one. Treat both as unknown.
+
+## Example queries
+
+Complainants by race and sex:
+
+```sql
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT complainant_race, complainant_sex, count(*) AS complainants
+FROM read_parquet(getvariable('base') || '/public_safety/ppd_complainant_demographics/ppd_complainant_demographics.parquet')
+GROUP BY ALL ORDER BY 3 DESC;
+```
+
 ## Versions
 
 `ppd_complainant_demographics.parquet` is always the current extract. Each earlier extract stays at

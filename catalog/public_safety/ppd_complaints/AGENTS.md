@@ -18,6 +18,36 @@ SELECT * FROM read_parquet(
 
 This is a table without geometry.
 
+## Schema & field notes
+
+- `complaint_id` — the complaint, unique per row, such as `21-0001`. On all but one row, the first two digits are the year PPD received the complaint. The other three complaint tables join on it.
+- `date_received` — when PPD received the complaint.
+- `incident_date_extract`, `incident_time_extract` — when the incident happened, extracted from the summary. Some are null, and a few are later than `date_received`.
+- `district_occurrence` — the police district, as four digits such as `0900`.
+- `general_cap_classification` — the allegation type in upper case, such as `LACK OF SERVICE`.
+- `summary` — the complaint narrative, written by PPD.
+- `the_geom`, `the_geom_webmercator` — empty text columns that the Carto table carries. The table has no geometry.
+- `cartodb_id`, `objectid` — row ids from the Carto table. They are not stable across versions.
+
+## Data quality & usage notes
+
+The source keeps five years of complaints. The versions of this collection keep the complaints that leave it.
+
+`ppd_complaints_history` has a row for almost every complaint. A few recent complaints have no row there yet.
+
+## Example queries
+
+Complaints per year by type:
+
+```sql
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT year(date_received) AS year, general_cap_classification, count(*) AS complaints
+FROM read_parquet(getvariable('base') || '/public_safety/ppd_complaints/ppd_complaints.parquet')
+GROUP BY ALL ORDER BY 1, 3 DESC;
+```
+
 ## Versions
 
 `ppd_complaints.parquet` is always the current extract. Each earlier extract stays at

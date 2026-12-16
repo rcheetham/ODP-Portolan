@@ -18,6 +18,32 @@ SELECT * FROM read_parquet(
 
 This is a table without geometry.
 
+## Schema & field notes
+
+- `complaint_id` — the complaint, unique per row. Every value matches `ppd_complaints`.
+- `uploaded`, `investigation_complete`, `discipline_complete` — the month of each step, as text such as `2025-09`. `UNKNOWN` when PPD does not know it. Null on some rows.
+- `the_geom`, `the_geom_webmercator` — empty text columns that the Carto table carries. The table has no geometry.
+- `cartodb_id`, `objectid` — row ids from the Carto table. They are not stable across versions.
+
+## Data quality & usage notes
+
+Filter out `UNKNOWN` before you compare months. A month sorts correctly as text.
+
+## Example queries
+
+Months from upload to completed investigation:
+
+```sql
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT complaint_id,
+  date_diff('month', strptime(uploaded, '%Y-%m'), strptime(investigation_complete, '%Y-%m')) AS months
+FROM read_parquet(getvariable('base') || '/public_safety/ppd_complaints_history/ppd_complaints_history.parquet')
+WHERE uploaded <> 'UNKNOWN' AND investigation_complete <> 'UNKNOWN'
+ORDER BY 2 DESC LIMIT 10;
+```
+
 ## Versions
 
 `ppd_complaints_history.parquet` is always the current extract. Each earlier extract stays at

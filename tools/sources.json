@@ -278,7 +278,10 @@
       "frequency_source": "https://opendataphilly.org/datasets/polling-places/",
       "min_days": 7,
       "source": "carto",
-      "table": "polling_places"
+      "table": "polling_places",
+      "thumbnail": {
+        "extent": true
+      }
     },
     "ppd_complainant_demographics": {
       "kind": "table",
