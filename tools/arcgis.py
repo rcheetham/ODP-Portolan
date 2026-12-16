@@ -9,6 +9,11 @@ Every collection mirrors layer 0 of one FeatureServer, listed in
   edit does not trigger a re-extract.
 - ``returnCountOnly``: the row count the extract must reproduce.
 
+An entry with ``"source": "carto"`` is a table on the City's Carto SQL API.
+``carto_probe`` reads its row count and, when the entry names an
+``edit_col``, the newest value in that column. Carto records no edit time of
+its own. ``gpio extract carto`` extracts it (see ``extract.py``).
+
 A collection with ``kind: table`` has no geometry. ``portolan extract arcgis``
 reports "0/0 layers" for a table (portolan-cli#812), so ``fetch_table`` pages
 the query endpoint here instead.
@@ -31,6 +36,7 @@ SOURCES = Path(__file__).resolve().parent / "sources.json"
 # transient 5xx and timeout responses seen from services.arcgis.com.
 RETRIES = 3
 TIMEOUT = 60
+CARTO_SQL = "https://phl.carto.com/api/v2/sql"
 
 
 @dataclass(frozen=True)
@@ -49,6 +55,8 @@ def load_sources(path: Path = SOURCES) -> dict:
 
 def layer_url(sources: dict, collection: str) -> str:
     entry = sources["collections"][collection]
+    if entry.get("source") == "carto":
+        return f"{CARTO_SQL}?q=SELECT%20*%20FROM%20{entry['table']}"
     # An entry from another publisher, such as SEPTA, names its own org_url.
     org = entry.get("org_url", sources["org_url"])
     return f"{org}/{entry['service']}/FeatureServer/0"
@@ -82,8 +90,30 @@ def iso_from_ms(ms: int) -> str:
     return moment.strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+def carto_probe(sources: dict, collection: str) -> SourceState:
+    """The row count of a Carto table, and the newest value of its edit_col.
+
+    A table with no ``edit_col`` reports the current time as its edit time,
+    so it is due every ``min_days``. The row hash then decides whether a new
+    version is published.
+    """
+    entry = sources["collections"][collection]
+    col = entry.get("edit_col")
+    newest = f", max({col}) AS edited" if col else ""
+    body = get_json(CARTO_SQL, {"q": f"SELECT count(*) AS n{newest} FROM {entry['table']}"})
+    row = body["rows"][0]
+    if row.get("edited"):
+        moment = datetime.fromisoformat(row["edited"].replace("Z", "+00:00"))
+        edited = moment.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    else:
+        edited = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    return SourceState(collection, layer_url(sources, collection), edited, int(row["n"]))
+
+
 def probe(sources: dict, collection: str) -> SourceState:
     """The service's data edit time and row count for one collection."""
+    if sources["collections"][collection].get("source") == "carto":
+        return carto_probe(sources, collection)
     url = layer_url(sources, collection)
     info = get_json(url)
     editing = info.get("editingInfo") or {}

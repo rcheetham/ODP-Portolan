@@ -274,6 +274,47 @@ with tempfile.TemporaryDirectory() as tmp:
     if code != 1 or got.get(names[0], {}).get("status") != "error" or names[1] not in got:
         errors.append(f"failed probe: exit {code}, report {got}")
 
+# --- Carto: the probe, a changed row count, and min_days from the last check --
+carto_sources = {"org_url": "https://a/rest/services", "collections": {
+    "c": {"source": "carto", "table": "imm_dang", "edit_col": "mostrecentinvestigation", "min_days": 7},
+    "n": {"source": "carto", "table": "shootings", "min_days": 7}}}
+asked = []
+real_get_json = arcgis.get_json
+
+
+def canned(url, params=None):
+    asked.append(params["q"])
+    row = {"n": 121}
+    if "max(" in params["q"]:
+        row["edited"] = "2026-12-01T05:00:00Z"
+    return {"rows": [row]}
+
+
+arcgis.get_json = canned
+try:
+    got = arcgis.probe(carto_sources, "c")
+    bare = arcgis.probe(carto_sources, "n")
+finally:
+    arcgis.get_json = real_get_json
+if asked[0] != "SELECT count(*) AS n, max(mostrecentinvestigation) AS edited FROM imm_dang":
+    errors.append(f"carto probe query: {asked[0]}")
+if (got.count, got.data_last_edit) != (121, "2026-12-01T05:00:00Z"):
+    errors.append(f"carto probe: {got}")
+if not bare.layer_url.endswith("FROM%20shootings") or bare.data_last_edit < "2026-12-01":
+    errors.append(f"carto probe without edit_col: {bare}")
+
+counted = dict(summary, **{"table:row_count": 5})
+due, why = decide("x", WEEKLY, SourceState("x", "u", "2026-10-09T12:00:00Z", 6), counted, {}, NOW)
+if not due or "row count" not in why:
+    errors.append(f"changed row count not due: {why}")
+due, _ = decide("x", WEEKLY, SourceState("x", "u", "2026-10-09T12:00:00Z", 5), counted, {}, NOW)
+if due:
+    errors.append("unchanged row count and edit time were due")
+recently = {"x": {"source_updated": "2026-10-09T12:00:00Z", "checked": "2026-10-18T07:00:00Z"}}
+due, why = decide("x", WEEKLY, SourceState("x", "u", "2026-10-20T07:00:00Z", 5), counted, recently, NOW)
+if due:
+    errors.append(f"min_days did not run from the last check: {why}")
+
 if errors:
     print("\n".join(f"error  {e}" for e in errors))
     raise SystemExit(1)

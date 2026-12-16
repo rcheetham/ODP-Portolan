@@ -26,6 +26,10 @@ A spec is a JSON list. Required keys per entry:
 and ``geometry`` ("polygon", "line" or "point") for a layer. Optional keys:
 
     org_url        another ArcGIS org's REST services URL
+    source         "carto" for a Carto table. ``service`` is then the
+                   Carto table name. Default "arcgis".
+    edit_col       for a Carto table, a timestamp column whose newest value
+                   shows new rows. Without it the table is due every min_days.
     producer       {"name": ..., "url": ...}; default the City of Philadelphia
     license        {"href": ..., "title": ...}; default the City's terms of use
     license_note   one sentence for the README License section
@@ -94,6 +98,8 @@ def style(s: dict) -> dict:
 
 
 def layer_url(s: dict, default_org: str) -> str:
+    if s.get("source") == "carto":
+        return f"https://phl.carto.com/api/v2/sql?q=SELECT%20*%20FROM%20{s['service']}"
     return f"{s.get('org_url', default_org)}/{s['service']}/FeatureServer/0"
 
 
@@ -108,7 +114,8 @@ def collection(s: dict, topic_title: str, default_org: str) -> dict:
         {"rel": "agents", "href": "./AGENTS.md", "type": "text/markdown", "title": "Agent/LLM usage guide"},
         {"rel": "describedby", "href": "./README.md", "type": "text/markdown", "title": "Human-readable documentation"},
         {"rel": "via", "href": layer_url(s, default_org), "type": "text/html",
-         "title": f"Source ArcGIS {s['kind']}: {s['service']}"},
+         "title": (f"Source Carto table: {s['service']}" if s.get("source") == "carto"
+                   else f"Source ArcGIS {s['kind']}: {s['service']}")},
         {"rel": "via", "href": s["source_page"], "type": "text/html", "title": "Original source"},
     ]
     doc = {
@@ -144,6 +151,8 @@ def readme(s: dict) -> str:
     name = s["title"].split(" (")[0]
     note = s.get("license_note", f"{producer['name']} publishes this data under its [terms]({lic['href']}).")
     citation = s.get("citation", f"{producer['name']}. {s['title']}. Retrieved from [OpenDataPhilly]({s['source_page']}).")
+    origin = (f"`{s['service']}` table on the City's Carto SQL API" if s.get("source") == "carto"
+              else f"{s['service']} ArcGIS {'FeatureServer' if s['kind'] == 'layer' else 'table'}")
     steps = (" It reprojects the geometry to longitude and latitude (CRS84), repairs invalid geometries, "
              "sorts the rows along a Hilbert curve, and builds vector tiles.") if s["kind"] == "layer" else ""
     return f"""# {s['title']}
@@ -161,7 +170,7 @@ Source: [{name}]({s['source_page']}) on OpenDataPhilly. OpenDataPhilly lists it 
 
 ## Processing Notes
 
-The scheduled refresh extracts each version from the {s['service']} ArcGIS {'FeatureServer' if s['kind'] == 'layer' else 'table'}.{steps}
+The scheduled refresh extracts each version from the {origin}.{steps}
 
 ## License
 
@@ -316,6 +325,10 @@ def main() -> int:
                  "frequency_source": s["source_page"], "min_days": s["min_days"]}
         if "org_url" in s:
             entry["org_url"] = s["org_url"]
+        if s.get("source") == "carto":
+            entry.update(source="carto", table=entry.pop("service"))
+            if "edit_col" in s:
+                entry["edit_col"] = s["edit_col"]
         sources["collections"][s["id"]] = entry
         print(f"added {s['topic']}/{s['id']}")
 

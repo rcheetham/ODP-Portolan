@@ -81,13 +81,20 @@ def decide(collection: str, entry: dict, probe: arcgis.SourceState,
         current.get("odp:source_updated"),
         state.get(collection, {}).get("source_updated"),
     ]), default=None)
-    if known and probe.data_last_edit <= known:
+    # Carto records no edit time, so a changed row count is also an edit.
+    old_count = current.get("table:row_count", probe.count)
+    if known and probe.data_last_edit <= known and probe.count == old_count:
         return False, f"source unchanged since {known}"
-    last = parse(current["created"])
+    # min_days runs from the last check, so a source that always reports a
+    # new edit time is extracted once per min_days, not daily.
+    checked = state.get(collection, {}).get("checked")
+    last = max(parse(current["created"]), parse(checked)) if checked else parse(current["created"])
     due = last + timedelta(days=entry["min_days"])
     if now < due:
         return False, (f"source edited {probe.data_last_edit}, but the current "
                        f"version is {last:%Y-%m-%d}; next due {due:%Y-%m-%d}")
+    if probe.count != old_count:
+        return True, f"row count changed from {old_count} to {probe.count}"
     return True, f"source edited {probe.data_last_edit}"
 
 

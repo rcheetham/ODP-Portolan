@@ -4,7 +4,8 @@
 The steps repeat the processing the catalog first shipped with, so a refresh
 produces the same shape of file:
 
-1. ``portolan extract arcgis --raw --output-crs EPSG:4326``. The published
+1. ``portolan extract arcgis --raw --output-crs EPSG:4326``, or
+   ``gpio extract carto`` for an entry with ``"source": "carto"``. The published
    files are CRS84, so the refresh writes CRS84 too. The table service goes
    through ``arcgis.fetch_table`` instead (portolan-cli#812).
 2. Repair invalid geometries with ``shapely.make_valid`` and its default
@@ -35,7 +36,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from arcgis import fetch_table, layer_url, load_sources, probe  # noqa: E402
+from arcgis import CARTO_SQL, fetch_table, layer_url, load_sources, probe  # noqa: E402
 
 
 EXTRACT_ATTEMPTS = 3
@@ -187,7 +188,18 @@ def extract(collection: str, out: Path, sources: dict | None = None) -> ExtractR
 
     with tempfile.TemporaryDirectory(prefix=f"extract-{collection}-") as tmp:
         workdir = Path(tmp)
-        if entry["kind"] == "table":
+        if entry.get("source") == "carto":
+            raw = workdir / "raw.parquet"
+            shape = "--geometry" if entry["kind"] == "layer" else "--no-geometry"
+            run([tool("gpio"), "extract", "carto", CARTO_SQL, entry["table"], str(raw),
+                 shape, "--skip-hilbert", "--timeout", "600"])
+            if entry["kind"] == "layer":
+                repaired, nulls = repair_geometries(raw)
+                hilbert_sort(raw, out)
+            else:
+                shutil.move(raw, out)
+                repaired = nulls = 0
+        elif entry["kind"] == "table":
             fetch_table(url, out)
             repaired = nulls = 0
         else:
