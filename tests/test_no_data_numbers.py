@@ -54,7 +54,9 @@ def recorded_counts() -> set[int]:
 
     for doc in collections():
         walk(doc)
-    return {c for c in counts if c >= SMALLEST}
+    # shortcut: a count from 1900 to 2100 reads as a year ("since 2014"), so it is not
+    # matched. A copied count in that range passes. Review those by hand.
+    return {c for c in counts if c >= SMALLEST and not 1900 <= c <= 2100}
 
 
 def count_pattern(counts: set[int]) -> re.Pattern:
