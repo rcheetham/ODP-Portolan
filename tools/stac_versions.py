@@ -269,6 +269,22 @@ def retire_year(*, catalog: Path, collection: str, year: str, public_base: str,
     return f"{folder}/year={year}/{collection}.parquet"
 
 
+def note_bbox(*, catalog: Path, collection: str, year: str, parquet: Path) -> None:
+    """Record ``odp:bbox`` on a year whose rows did not change, and recompute the totals.
+
+    A year recorded before ``odp:bbox`` existed has none, and the collection
+    bbox cannot shrink until every year has one.
+    """
+    bbox = parquet_facts(parquet)["bbox"]
+    if not bbox:
+        return
+    path = catalog / rel(catalog, collection) / "collection.json"
+    doc = json.loads(path.read_text())
+    doc["assets"][f"{collection}-{year}"]["odp:bbox"] = bbox
+    year_totals(doc, collection)
+    write_json(path, doc)
+
+
 def year_totals(doc: dict, collection: str) -> None:
     """Row count, file count and bbox of a yearly collection, from its years."""
     held = years_of(doc["assets"], collection)

@@ -238,6 +238,7 @@ class Context:
         self.sources = sources
         self.now = now
         self.stamp = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+        self.force = False
 
 
 def assert_in_sync(ctx: Context, collection: str) -> None:
@@ -334,7 +335,8 @@ def refresh_years(ctx: Context, collection: str, probe: arcgis.SourceState,
     known = mine.setdefault("years", {})
     newest = max(y for y in probe.years if y != stac.NULL_YEAR)
     due = due_years(probe, years, known) if years else dict.fromkeys(probe.years, "new year")
-    due = due or dict.fromkeys(probe.years, "forced")  # a forced run checks every year
+    if ctx.force or not due:  # a forced run checks every year
+        due = {**dict.fromkeys(probe.years, "forced"), **due}
     gone = sorted(y for y, r in due.items() if r == GONE)
     unlisted = [y for y in gone if y not in entry.get("retire_years", [])]
     if unlisted:
@@ -363,6 +365,10 @@ def refresh_years(ctx: Context, collection: str, probe: arcgis.SourceState,
             result = extractor.extract(collection, new, ctx.sources, year=year)
             if old and result.content_hash == old.get("odp:content_hash"):
                 known[year] = probe.years[year]["edited"] or ctx.stamp
+                if "odp:bbox" not in old:
+                    # Same rows, so the same bbox: record it without a new version.
+                    stac.note_bbox(catalog=ctx.catalog, collection=collection, year=year,
+                                   parquet=new)
                 continue
             if columns and stac.parquet_facts(new)["columns"] != columns:
                 raise RuntimeError(f"{collection}: the columns of {year} differ from the "
@@ -480,6 +486,7 @@ def main() -> int:
     config = load_config()
     sources = arcgis.load_sources()
     ctx = Context(config, sources, datetime.now(timezone.utc))
+    ctx.force = args.force
     names = sorted(sources["collections"])
     if args.only:
         names = [n.strip() for n in args.only.split(",")]

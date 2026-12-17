@@ -410,6 +410,19 @@ with tempfile.TemporaryDirectory() as tmp:
     check(z["assets"].get("version-2025-2026-12-01", {}).get("href")
           == f"{BASE}/z/versions/2025/2026-12-01.parquet", "a retired year is archived")
 
+    # A year without odp:bbox gets one from an unchanged extract.
+    z["assets"]["z-2024"].pop("odp:bbox")
+    z["extent"]["spatial"]["bbox"] = [[-80.5, 0, 0, 42.2]]
+    (catalog / "z" / "collection.json").write_text(json.dumps(z))
+    f = tmp / "z-same.parquet"
+    geo = json.dumps({"columns": {"geometry": {"bbox": [-75.3, 39.9, -75.0, 40.1]}}})
+    pq.write_table(pa.table({"id": [1]}).replace_schema_metadata({"geo": geo}), f)
+    stac.note_bbox(catalog=catalog, collection="z", year="2024", parquet=f)
+    z = json.loads((catalog / "z" / "collection.json").read_text())
+    check(z["extent"]["spatial"]["bbox"] == [[-75.3, 39.9, -75.0, 40.1]]
+          and z["assets"]["z-2024"]["version"] == "2026-12-08",
+          f"note_bbox shrinks the bbox and keeps the version: {z['extent']['spatial']['bbox']}")
+
     probe_y = SourceState("y", "u", "x", 5, {"2025": {"count": 2, "edited": None},
                                              "2026": {"count": 3, "edited": None},
                                              "2024": {"count": 1, "edited": None}})

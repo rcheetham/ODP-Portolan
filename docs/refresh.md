@@ -305,7 +305,8 @@ when the rows are unchanged.
 On a yearly collection, `--force` re-extracts every year. A year with
 unchanged rows records no version. Use it after a change to the extract,
 such as a new `envelope`. Each year asset records its own `odp:bbox`, and
-the collection bbox is the union of them.
+the collection bbox is the union of them. A year with unchanged rows and no
+`odp:bbox` gets one from the new extract, with no new version.
 
 An upload of a large collection takes minutes on a home connection. The
 first refresh moved 1.0 GB at about 0.5 to 1.8 MB/s. Run it in the
