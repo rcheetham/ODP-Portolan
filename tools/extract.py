@@ -27,6 +27,7 @@ a different order, which is how the refresh skips a no-op version.
 """
 from __future__ import annotations
 
+import json
 import shutil
 import subprocess
 import sys
@@ -154,6 +155,16 @@ def repair_geometries(path: Path, envelope: list[float] | None = None) -> tuple[
             fixed = pa.StructArray.from_arrays(columns, names, mask=pa.array(missing))
             index = table.schema.get_field_index("bbox")
             table = table.set_column(index, table.schema.field(index), fixed)
+        meta = dict(table.schema.metadata or {})
+        if b"geo" in meta:
+            # The file bbox is the collection extent's source, so it shrinks too.
+            geo = json.loads(meta[b"geo"])
+            kept = shapely.bounds(geoms[~missing])
+            geo["columns"]["geometry"]["bbox"] = (
+                [float(kept[:, 0].min()), float(kept[:, 1].min()),
+                 float(kept[:, 2].max()), float(kept[:, 3].max())] if len(kept) else [])
+            meta[b"geo"] = json.dumps(geo).encode()
+            table = table.replace_schema_metadata(meta)
         pq.write_table(table, path, compression="zstd")
     return count, nulls, emptied
 

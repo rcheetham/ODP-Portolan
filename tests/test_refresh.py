@@ -450,7 +450,8 @@ with tempfile.TemporaryDirectory() as tmp:
     path = Path(tmp) / "g.parquet"
     pq.write_table(pa.table({"point_x": [-75.16, 0.0, -80.5, None],
                              "geometry": [None if g is None else shapely.to_wkb(g) for g in pts],
-                             "bbox": bbox}), path)
+                             "bbox": bbox}).replace_schema_metadata(
+        {"geo": json.dumps({"columns": {"geometry": {"bbox": [-80.5, 0, 0, 42.2]}}})}), path)
     got = repair_geometries(path, [-75.30, 39.85, -74.94, 40.15])
     check(got == (0, 1, 2), f"repair counts (repaired, nulls, emptied): {got}")
     t = pq.read_table(path)
@@ -459,6 +460,8 @@ with tempfile.TemporaryDirectory() as tmp:
           "0,0 and out-of-envelope geometries become null, with their bbox")
     check(t.column("point_x").to_pylist() == [-75.16, 0.0, -80.5, None],
           "repair keeps the source coordinate columns")
+    geo_bbox = json.loads(t.schema.metadata[b"geo"])["columns"]["geometry"]["bbox"]
+    check(geo_bbox == [-75.16, 39.95, -75.16, 39.95], f"repair shrinks the file bbox: {geo_bbox}")
     check(repair_geometries(path) == (0, 3, 0), "a second repair changes nothing")
 
 # Point layers keep their points at city zoom; other layers keep the defaults.

@@ -365,8 +365,9 @@ def refresh_years(ctx: Context, collection: str, probe: arcgis.SourceState,
             result = extractor.extract(collection, new, ctx.sources, year=year)
             if old and result.content_hash == old.get("odp:content_hash"):
                 known[year] = probe.years[year]["edited"] or ctx.stamp
-                if "odp:bbox" not in old:
-                    # Same rows, so the same bbox: record it without a new version.
+                if old.get("odp:bbox") != stac.parquet_facts(new)["bbox"]:
+                    # Same rows, so no new version. The bbox can still differ:
+                    # a year recorded before odp:bbox, or before the geo bbox was fixed.
                     stac.note_bbox(catalog=ctx.catalog, collection=collection, year=year,
                                    parquet=new)
                 continue
