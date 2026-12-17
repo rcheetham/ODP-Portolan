@@ -40,6 +40,62 @@ have a null `year`.
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+- `permitissuedate` — when L&I issued the permit. It sets the year file.
+- `permitnumber` — the permit, such as `ZP-2025-011189`. It is unique. `posse_jobid` is unique too. `parentjobid` — the job that a permit belongs to, on some rows.
+- `permittype`, `permitdescription` — the kind, such as `Plumbing` and `Plumbing Permit`.
+- `typeofwork` — such as `New Construction`. Similar values have different spellings, such as `Addition and/or Alteration` and `Addition and/or Alterations`.
+- `approvedscopeofwork` — free text, with line breaks and tabs.
+- `status` — such as `Completed`, `Issued` or `Expired`. `permitcompleteddate` — null on permits not complete.
+- `commercialorresidential` — `Commercial` or `Residential`. `applicanttype` — such as `Professional / Tradesperson`.
+- `contractorname` — the contractor. `contractoraddress1` holds the name and the full address on several lines. `contractoraddress2`, `contractorcity`, `contractorstate`, `contractorzip` are null on every 2025 row.
+- `mostrecentinsp` — the last inspection. The refresh uses it to find changed years.
+- `usecategories`, `occupancytype`, `typeofstructure`, `numberofunits`, `numberofstories`, `areaofdisturbance` — building facts, null on most rows. `numberofstories` has implausible values, such as `21000`.
+- `certificateofoccupancyrequired`, `certificateofoccupancydate`, `certificateofoccupancylink`, `denialdate`, `denialdocumentlink`, `zoningpermitjobid` — on few rows.
+- `opa_account_num` — the OPA account. It joins to `parcel_number` in `opa_properties_public`. `opa_owner` — the owner, as OPA records it.
+- `address`, `unit_type`, `unit_num`, `zip` — the address. `addressobjectid`, `parcel_id_num` — City ids. `censustract` — six-digit text. `council_district` — text.
+- `geocode_x`, `geocode_y` — projected coordinates, not longitude and latitude. Use `geometry` for maps and joins.
+- `systemofrecord` — `ECLIPSE` on every 2025 row. `gdb_geomattr_data` — null on every row.
+- `cartodb_id`, `objectid` — row ids from the Carto table. They are not stable across versions.
+
+## Data quality & usage notes
+
+A year file holds one calendar year in UTC, not in Philadelphia time. So the 2025 file starts with rows from the evening of 31 December 2024, local time. Filter on the timestamp column itself when the local day matters.
+
+Permits with no `permitissuedate` are in the no-date file. Some 2025 permits have a
+`permitcompleteddate` years before `permitissuedate`. For 2025, nearly every row
+with an `opa_account_num` matches a `parcel_number` in `opa_properties_public`.
+
+## Example queries
+
+New construction permits per year, from 2015, through S3:
+
+```sql
+INSTALL httpfs; LOAD httpfs;
+CREATE SECRET sourcecoop (TYPE s3, ENDPOINT 'data.source.coop', URL_STYLE 'path',
+                          REGION 'us-west-2', KEY_ID '', SECRET '');
+
+SELECT year, commercialorresidential, count(*) AS permits
+FROM read_parquet('s3://opendataphilly/odp-portolan/land_use_zoning/li_permits/year=*/li_permits.parquet', hive_partitioning = true)
+WHERE year >= 2015 AND typeofwork ILIKE 'New Construction%'
+GROUP BY 1, 2 ORDER BY 1, 2;
+```
+
+2025 permits with the property's OPA category:
+
+```sql
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT o.category_code_description, p.permittype, count(*) AS permits
+FROM read_parquet(getvariable('base') || '/land_use_zoning/li_permits/year=2025/li_permits.parquet') p
+JOIN read_parquet(getvariable('base') || '/property/opa_properties_public/opa_properties_public.parquet') o
+  ON o.parcel_number = p.opa_account_num
+GROUP BY 1, 2 ORDER BY 3 DESC
+LIMIT 20;
+```
+
 ## Versions
 
 Each year is versioned on its own. A refresh extracts a year again only when

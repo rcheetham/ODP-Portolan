@@ -40,6 +40,61 @@ have a null `year`.
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+- `service_request_id` — the Philly311 request number. It is unique.
+- `requested_datetime` — when the request came in. It sets the year file.
+- `updated_datetime` — the last change to the request. The refresh uses it to find changed years.
+- `expected_datetime`, `closed_datetime` — the target date and the close date. Both are null on open requests, and `expected_datetime` is null on many closed ones.
+- `status` — `Open` or `Closed`. `status_notes` — a short outcome, such as `Question Answered`.
+- `service_name` — the request type, such as `Information Request` or `Illegal Dumping`. `service_type` is a finer type. `service_code` is a code such as `SR-ST02`, and it is null on some rows.
+- `agency_responsible` — the department, such as `Streets Department`. `service_notice` — the promised time, such as `5 Business Days`.
+- `address`, `zipcode` — as the requester gave them. Some values are placeholders, such as `.`, `-` or `Philadelphia`, and some ZIP codes are outside Philadelphia.
+- `lat`, `lon` — the point. The geometry holds the same point. `media_url` — a photo link, on few rows.
+- `subject`, `gdb_geomattr_data` — null on every 2025 row.
+- `cartodb_id`, `objectid` — row ids from the Carto table. They are not stable across versions.
+
+## Data quality & usage notes
+
+A year file holds one calendar year in UTC, not in Philadelphia time. So the 2025 file starts with rows from the evening of 31 December 2024, local time. Filter on the timestamp column itself when the local day matters.
+
+More than half of the 2025 rows have no location, most of them information requests.
+They stay in the files with a null geometry. Five points sit far outside the city, one
+near El Paso, TX. From the next version, the refresh empties geometries outside
+Philadelphia and keeps `lat` and `lon` as published.
+
+The files start in 2014, and the City's table holds no row dated 2015. So there is no
+`year=2015` file. This is a gap in the source.
+
+## Example queries
+
+Requests per year and type, from 2020, through S3:
+
+```sql
+INSTALL httpfs; LOAD httpfs;
+CREATE SECRET sourcecoop (TYPE s3, ENDPOINT 'data.source.coop', URL_STYLE 'path',
+                          REGION 'us-west-2', KEY_ID '', SECRET '');
+
+SELECT year, service_name, count(*) AS requests
+FROM read_parquet('s3://opendataphilly/odp-portolan/environment/service_requests_311/year=*/service_requests_311.parquet', hive_partitioning = true)
+WHERE year >= 2020
+GROUP BY 1, 2 ORDER BY 1, 3 DESC;
+```
+
+Median days to close per department, for requests made in 2025:
+
+```sql
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT agency_responsible,
+       count(*) AS closed,
+       median(date_diff('day', requested_datetime, closed_datetime)) AS median_days
+FROM read_parquet(getvariable('base') || '/environment/service_requests_311/year=2025/service_requests_311.parquet')
+WHERE status = 'Closed'
+GROUP BY 1 ORDER BY 2 DESC;
+```
+
 ## Versions
 
 Each year is versioned on its own. A refresh extracts a year again only when

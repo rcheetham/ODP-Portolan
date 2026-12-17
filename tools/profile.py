@@ -8,6 +8,7 @@ source or measured, and this is the measurement.
 
     python3 tools/profile.py bike_network street_centerline
     python3 tools/profile.py --top 10 ppr_tree_inventory
+    python3 tools/profile.py --year 2025 crime_incidents
 
 Reads the published files over HTTP with DuckDB.
 """
@@ -25,9 +26,10 @@ CATALOG = Path(__file__).resolve().parent.parent / "catalog"
 BASE = "https://data.source.coop/opendataphilly/odp-portolan"
 
 
-def profile(con, collection: str, top: int) -> None:
+def profile(con, collection: str, top: int, year: str | None = None) -> None:
     folder = rel(CATALOG, collection)
-    url = f"{BASE}/{folder}/{collection}.parquet"
+    part = f"year={year}/" if year else ""
+    url = f"{BASE}/{folder}/{part}{collection}.parquet"
     con.execute(f"CREATE OR REPLACE TEMP TABLE t AS SELECT * FROM read_parquet('{url}')")
     print(f"\n## {collection}  rows={con.execute('SELECT count(*) FROM t').fetchone()[0]}")
     for name, kind in con.execute("SELECT column_name, column_type FROM (DESCRIBE t)").fetchall():
@@ -55,11 +57,12 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("collections", nargs="+")
     parser.add_argument("--top", type=int, default=6, help="most common values to show")
+    parser.add_argument("--year", help="profile one year file of a yearly collection")
     args = parser.parse_args()
     con = duckdb.connect()
     con.execute("INSTALL httpfs; LOAD httpfs; INSTALL spatial; LOAD spatial;")
     for collection in args.collections:
-        profile(con, collection, args.top)
+        profile(con, collection, args.top, args.year)
     return 0
 
 
