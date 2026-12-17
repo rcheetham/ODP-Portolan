@@ -49,7 +49,7 @@ ARCHIVE_PREFIX = "version-"
 NULL_YEAR = "__HIVE_DEFAULT_PARTITION__"  # the Hive directory name for a null year
 VERSION_FIELDS = ("version", "created", "odp:source_updated", "table:row_count",
                   "odp:content_hash", "odp:repaired_geometries",
-                  "odp:null_geometries", "file:size", "file:checksum")
+                  "odp:null_geometries", "odp:emptied_geometries", "odp:bbox", "file:size", "file:checksum")
 
 
 def multihash(path: Path) -> str:
@@ -214,6 +214,7 @@ def add_version(
         "created": created,
         "odp:source_updated": source_updated,
         "table:row_count": facts["rows"],
+        **({"odp:bbox": facts["bbox"]} if year and facts["bbox"] else {}),
         **extra,
         **file_fields(parquet),
     })
@@ -232,11 +233,14 @@ def add_version(
         held = years_of(assets, collection)
         rows = sum(a["table:row_count"] for a in held.values())
         doc["partition:file_count"] = len(held)
-        # shortcut: the bbox only grows; a year that shrinks leaves it wide, harmless for a city.
-        if bbox and doc.get("table:row_count"):
-            was = doc["extent"]["spatial"]["bbox"][0]
-            bbox = [min(was[0], bbox[0]), min(was[1], bbox[1]),
-                    max(was[2], bbox[2]), max(was[3], bbox[3])]
+        # The union of the year bboxes. A year recorded before odp:bbox
+        # existed keeps the old extent in the union until it is re-extracted.
+        boxes = [a["odp:bbox"] for a in held.values() if a.get("odp:bbox")]
+        if any("odp:bbox" not in a for a in held.values()) and doc.get("table:row_count"):
+            boxes.append(doc["extent"]["spatial"]["bbox"][0])
+        if boxes:
+            bbox = [min(b[0] for b in boxes), min(b[1] for b in boxes),
+                    max(b[2] for b in boxes), max(b[3] for b in boxes)]
     doc["table:row_count"] = rows
     doc["table:columns"] = facts["columns"]
     if "geoparquet:feature_count" in doc:

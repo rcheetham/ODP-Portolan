@@ -128,7 +128,13 @@
       "source": "carto",
       "table": "incidents_part1_part2",
       "mode": "yearly",
-      "date_col": "dispatch_date_time"
+      "date_col": "dispatch_date_time",
+      "envelope": [
+        -75.3,
+        39.85,
+        -74.94,
+        40.15
+      ]
     },
     "dor_parcel": {
       "service": "DOR_Parcel",
@@ -493,7 +499,13 @@
       "table": "public_cases_fc",
       "edit_col": "updated_datetime",
       "mode": "yearly",
-      "date_col": "requested_datetime"
+      "date_col": "requested_datetime",
+      "envelope": [
+        -75.3,
+        39.85,
+        -74.94,
+        40.15
+      ]
     },
     "shooting_victims": {
       "kind": "layer",

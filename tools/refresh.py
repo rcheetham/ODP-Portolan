@@ -276,7 +276,8 @@ def refresh_one(ctx: Context, collection: str, probe: arcgis.SourceState,
         source_updated=probe.data_last_edit, created=ctx.stamp,
         extra={"odp:content_hash": result.content_hash,
                "odp:repaired_geometries": result.repaired,
-               "odp:null_geometries": result.null_geometries},
+               "odp:null_geometries": result.null_geometries,
+               "odp:emptied_geometries": result.emptied_geometries},
         update_frequency=entry["update_frequency"],
         frequency_source=entry["frequency_source"],
     )
@@ -295,7 +296,7 @@ def refresh_years(ctx: Context, collection: str, probe: arcgis.SourceState,
     known = mine.setdefault("years", {})
     newest = max(y for y in probe.years if y != stac.NULL_YEAR)
     due = due_years(probe, years, known) if years else dict.fromkeys(probe.years, "new year")
-    due = due or {newest: "forced"}
+    due = due or dict.fromkeys(probe.years, "forced")  # a forced run checks every year
     gone = sorted(y for y, r in due.items() if r == GONE)
     if gone:
         raise RuntimeError(f"{collection}: year(s) {', '.join(gone)} are gone from the "
@@ -334,7 +335,8 @@ def refresh_years(ctx: Context, collection: str, probe: arcgis.SourceState,
             source_updated=probe.years[year]["edited"], created=ctx.stamp,
             extra={"odp:content_hash": result.content_hash,
                    "odp:repaired_geometries": result.repaired,
-                   "odp:null_geometries": result.null_geometries},
+                   "odp:null_geometries": result.null_geometries,
+                   "odp:emptied_geometries": result.emptied_geometries},
             update_frequency=entry["update_frequency"],
             frequency_source=entry["frequency_source"],
         )

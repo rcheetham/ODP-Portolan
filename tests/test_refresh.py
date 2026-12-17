@@ -377,6 +377,26 @@ with tempfile.TemporaryDirectory() as tmp:
     check(stac.versions(catalog, "y") == ["2026-12-01", "2026-12-08"], "versions lists each label once")
     check(stac.newest_data(coll, "y")["href"].endswith("year=2026/y.parquet"), "newest_data is the newest year")
 
+    # The collection bbox is the union of the year bboxes, so it shrinks.
+    (catalog / "z").mkdir()
+    (catalog / "z" / "collection.json").write_text(json.dumps({
+        "type": "Collection", "id": "z", "title": "Z", "stac_extensions": [], "links": [],
+        "extent": {"spatial": {"bbox": [[0, 0, 1, 1]]}, "temporal": {"interval": [[None, None]]}},
+        "assets": {}}))
+    for label, year, box in [("2026-12-01", "2024", [-80.5, 0, -75, 42.2]),
+                             ("2026-12-01", "2025", [-75.2, 39.9, -75.1, 40.0]),
+                             ("2026-12-08", "2024", [-75.3, 39.9, -75.0, 40.1])]:
+        f = tmp / f"z-{label}-{year}.parquet"
+        geo = json.dumps({"columns": {"geometry": {"bbox": box}}})
+        pq.write_table(pa.table({"id": [1]}).replace_schema_metadata({"geo": geo}), f)
+        stac.add_version(catalog=catalog, collection="z", version=label, year=year, parquet=f,
+                         pmtiles=None, public_base=BASE, source_updated=None,
+                         created=f"{label}T07:00:00Z", extra={}, update_frequency="daily",
+                         frequency_source="s")
+    z = json.loads((catalog / "z" / "collection.json").read_text())
+    check(z["extent"]["spatial"]["bbox"] == [[-75.3, 39.9, -75.0, 40.1]],
+          f"a re-extracted year shrinks the collection bbox: {z['extent']['spatial']['bbox']}")
+
     probe_y = SourceState("y", "u", "x", 5, {"2025": {"count": 2, "edited": None},
                                              "2026": {"count": 3, "edited": None},
                                              "2024": {"count": 1, "edited": None}})
@@ -389,6 +409,31 @@ with tempfile.TemporaryDirectory() as tmp:
     edited = SourceState("y", "u", "x", 4, {"2025": {"count": 2, "edited": "2026-12-10T00:00:00Z"}})
     check(refresh.due_years(edited, {"2025": years["2025"]}, {"2025": "2026-12-10T00:00:00Z"}) == {},
           "an edit already checked is not due again")
+
+# Repair empties a failed geocode and keeps the row.
+with tempfile.TemporaryDirectory() as tmp:
+    import pyarrow as pa
+    import pyarrow.parquet as pq
+    import shapely
+    from extract import repair_geometries
+    pts = [shapely.Point(-75.16, 39.95), shapely.Point(0, 0), shapely.Point(-80.5, 42.2), None]
+    b = [None if g is None else shapely.bounds(g) for g in pts]
+    bbox = pa.StructArray.from_arrays(
+        [pa.array([None if x is None else float(x[i]) for x in b]) for i in range(4)],
+        ["xmin", "ymin", "xmax", "ymax"], mask=pa.array([g is None for g in pts]))
+    path = Path(tmp) / "g.parquet"
+    pq.write_table(pa.table({"point_x": [-75.16, 0.0, -80.5, None],
+                             "geometry": [None if g is None else shapely.to_wkb(g) for g in pts],
+                             "bbox": bbox}), path)
+    got = repair_geometries(path, [-75.30, 39.85, -74.94, 40.15])
+    check(got == (0, 1, 2), f"repair counts (repaired, nulls, emptied): {got}")
+    t = pq.read_table(path)
+    check(t.num_rows == 4, "repair keeps every row")
+    check(t.column("geometry").null_count == 3 and t.column("bbox").null_count == 3,
+          "0,0 and out-of-envelope geometries become null, with their bbox")
+    check(t.column("point_x").to_pylist() == [-75.16, 0.0, -80.5, None],
+          "repair keeps the source coordinate columns")
+    check(repair_geometries(path) == (0, 3, 0), "a second repair changes nothing")
 
 if errors:
     print("\n".join(f"error  {e}" for e in errors))

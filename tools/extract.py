@@ -50,6 +50,7 @@ class ExtractResult:
     repaired: int
     null_geometries: int
     content_hash: str
+    emptied_geometries: int = 0
 
 
 def tool(name: str) -> str:
@@ -101,10 +102,16 @@ def extract_layer(url: str, workdir: Path) -> Path:
     return files[0]
 
 
-def repair_geometries(path: Path) -> tuple[int, int]:
-    """Make every invalid geometry valid, in place. Returns (repaired, nulls).
+def repair_geometries(path: Path, envelope: list[float] | None = None) -> tuple[int, int, int]:
+    """Make every invalid geometry valid, in place. Returns (repaired, nulls, emptied).
 
-    The bbox covering column is recomputed for repaired rows, because
+    A point at exactly 0,0, or a geometry outside ``envelope`` (the
+    collection's ``envelope`` in sources.json), is a failed geocode. Its
+    geometry becomes null and its attributes, the City's coordinate
+    columns included, stay as the City sent them. ``nulls`` counts the
+    source's own null geometries, before these are emptied.
+
+    The bbox covering column is recomputed for changed rows, because
     make_valid can drop a collapsed part and shrink the extent.
     """
     import numpy as np
@@ -115,10 +122,21 @@ def repair_geometries(path: Path) -> tuple[int, int]:
     table = pq.read_table(path)
     geoms = shapely.from_wkb(table.column("geometry").to_numpy(zero_copy_only=False))
     missing = shapely.is_missing(geoms)
+    nulls = int(np.asarray(missing).sum())
     invalid = ~missing & ~shapely.is_valid(geoms)
     count = int(invalid.sum())
-    if count:
+    bounds = shapely.bounds(geoms)
+    bad = ~missing & (bounds == 0).all(axis=1) & (shapely.get_type_id(geoms) == 0)
+    if envelope:
+        xmin, ymin, xmax, ymax = envelope
+        bad |= ~missing & ((bounds[:, 0] < xmin) | (bounds[:, 1] < ymin)
+                           | (bounds[:, 2] > xmax) | (bounds[:, 3] > ymax))
+    emptied = int(bad.sum())
+    if count or emptied:
         geoms[invalid] = shapely.make_valid(geoms[invalid])
+        geoms[bad] = None
+        missing = missing | bad
+        changed = invalid | bad
         wkb = shapely.to_wkb(geoms, flavor="iso")
         index = table.schema.get_field_index("geometry")
         table = table.set_column(
@@ -131,13 +149,13 @@ def repair_geometries(path: Path) -> tuple[int, int]:
             columns = []
             for i, name in enumerate(names):
                 values = old.field(name).to_numpy(zero_copy_only=False).copy()
-                values[invalid] = bounds[invalid, i]
+                values[changed] = bounds[changed, i]
                 columns.append(pa.array(values, pa.float64()))
             fixed = pa.StructArray.from_arrays(columns, names, mask=pa.array(missing))
             index = table.schema.get_field_index("bbox")
             table = table.set_column(index, table.schema.field(index), fixed)
         pq.write_table(table, path, compression="zstd")
-    return count, int(np.asarray(missing).sum())
+    return count, nulls, emptied
 
 
 def hilbert_sort(src: Path, dst: Path) -> None:
@@ -260,17 +278,17 @@ def extract(collection: str, out: Path, sources: dict | None = None,
             if where:
                 cast_columns(raw, carto_types(entry["table"]))
             if entry["kind"] == "layer":
-                repaired, nulls = repair_geometries(raw)
+                repaired, nulls, emptied = repair_geometries(raw, entry.get("envelope"))
                 hilbert_sort(raw, out)
             else:
                 shutil.move(raw, out)
-                repaired = nulls = 0
+                repaired = nulls = emptied = 0
         elif entry["kind"] == "table":
             fetch_table(url, out)
-            repaired = nulls = 0
+            repaired = nulls = emptied = 0
         else:
             raw = extract_layer(url, workdir)
-            repaired, nulls = repair_geometries(raw)
+            repaired, nulls, emptied = repair_geometries(raw, entry.get("envelope"))
             hilbert_sort(raw, out)
 
     after = count()
@@ -280,7 +298,7 @@ def extract(collection: str, out: Path, sources: dict | None = None,
             f"{collection}: wrote {rows} rows, service reported {before} "
             f"before and {after} after; the source changed mid-extract"
         )
-    return ExtractResult(rows, repaired, nulls, content_hash(out))
+    return ExtractResult(rows, repaired, nulls, content_hash(out), emptied)
 
 
 if __name__ == "__main__":

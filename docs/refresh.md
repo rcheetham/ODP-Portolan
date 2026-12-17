@@ -87,6 +87,16 @@ between 11:00 and 23:00 UTC, so a run sees the full previous day.
    row with the current version. Geometry is normalized before it is hashed,
    so two repairs of the same shape hash the same. Equal rows record the
    check in `state/checks.json` and publish nothing.
+
+   The repair also empties the geometry of a failed geocode:
+   - A point at exactly 0,0, in every collection.
+   - A geometry outside the collection's `envelope` in `sources.json`,
+     given as `[xmin, ymin, xmax, ymax]`. Crime incidents and 311 set one.
+
+   The row stays. Its attributes, the source's own coordinate columns
+   included, stay as the source sent them. The version records the count
+   as `odp:emptied_geometries`. `odp:null_geometries` counts only the
+   geometries that were null in the source.
 4. `tools/check_styles.py` checks every `match` branch and `step` class
    against the new rows. A failure holds that collection back.
 5. The tool stages the upload in `data_dir`:
@@ -265,6 +275,11 @@ export PUBLISH_DATA_DIR=../refresh-staging
 
 `--force` ignores `min_days` and the edit date. It still records no version
 when the rows are unchanged.
+
+On a yearly collection, `--force` re-extracts every year. A year with
+unchanged rows records no version. Use it after a change to the extract,
+such as a new `envelope`. Each year asset records its own `odp:bbox`, and
+the collection bbox is the union of them.
 
 An upload of a large collection takes minutes on a home connection. The
 first refresh moved 1.0 GB at about 0.5 to 1.8 MB/s. Run it in the

@@ -29,7 +29,8 @@ from doc_corpus import ROOT, collections, documents  # noqa: E402
 
 PATTERN = re.compile(r"(?<![\w.])\d{1,3}(?:,\d{3})+(?:\.\d+)?(?!\w)|\d+(?:\.\d+)?%")
 COUNT_KEYS = ("table:row_count", "geoparquet:feature_count",
-              "odp:repaired_geometries", "odp:null_geometries")
+              "odp:repaired_geometries", "odp:null_geometries",
+              "odp:emptied_geometries")
 SMALLEST = 100
 
 # Configuration and definitions, not measurements of the data.
