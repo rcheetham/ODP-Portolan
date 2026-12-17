@@ -8,7 +8,8 @@
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://schemas.portolan-sdi.org/incubating/partition/v1.0.0/schema.json",
     "https://stac-extensions.github.io/storage/v2.0.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Real Estate Transfers",
   "description": "The Department of Records publishes \"data for all documents recorded since December 06, 1999, including all real estate transfers in Philadelphia. Document type, grantor, and grantee information is presented by address for each transaction.\"\n\nSource: [Real Estate Transfers](https://opendataphilly.org/datasets/real-estate-transfers/) on OpenDataPhilly.\n\nOne GeoParquet file per year of `recording_date`. Read every year at once with the glob `s3://opendataphilly/odp-portolan/economy/real_estate_transfers/year=*/real_estate_transfers.parquet`.",
@@ -39,18 +40,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.300143,
+          39.849999,
+          -74.958062,
+          40.137716
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-17T14:00:59Z",
+          "2026-12-17T14:00:59Z"
         ]
       ]
     }
@@ -122,7 +123,9 @@
       "title": "real_estate_transfers (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 19624813,
+      "file:checksum": "12200bef0dcecdea99a112d68db9b916958c295939797a9c5d521c3804a2455e261a"
     },
     "documentation": {
       "href": "./README.md",
@@ -130,6 +133,934 @@
       "roles": [
         "documentation"
       ]
+    },
+    "real_estate_transfers-1974": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 1974",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1974/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 957,
+      "odp:content_hash": "8726329082766375950528:957",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 274,
+      "file:size": 86469,
+      "file:checksum": "1220352f3575d7d55eff23da0ecf73032ff777b2833c4c6cfd1885138c3681b3b6cd"
+    },
+    "real_estate_transfers-1975": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 1975",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1975/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 814,
+      "odp:content_hash": "7446722492487020103321:814",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 204,
+      "file:size": 83536,
+      "file:checksum": "12204532752a535b5421747f475d0ee00bf978c51cce98dbdfa0d89914d8dd682522"
+    },
+    "real_estate_transfers-1976": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 1976",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1976/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 1431,
+      "odp:content_hash": "13237313293108147869775:1431",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 556,
+      "file:size": 117575,
+      "file:checksum": "1220e9cd280f2eb8aaa34417041e7282a95f34d76dd534552a83ab7f99b97205037f"
+    },
+    "real_estate_transfers-1977": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 1977",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1977/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 1169,
+      "odp:content_hash": "10733042026398343219731:1169",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 274,
+      "file:size": 112809,
+      "file:checksum": "122033f45d35c5f13bec4bcc4fa087f739c77ccf9482f9ad6674d1ecfdc4a1efd8fe"
+    },
+    "real_estate_transfers-1978": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 1978",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1978/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 1504,
+      "odp:content_hash": "13661835981149771956800:1504",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 471,
+      "file:size": 131991,
+      "file:checksum": "122061e9becd4a05d6395eeb150ee7662b4cf88d2b280a716783b8bf3673ab41574d"
+    },
+    "real_estate_transfers-1979": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 1979",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1979/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 4583,
+      "odp:content_hash": "42958993234343611440729:4583",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 3163,
+      "file:size": 202014,
+      "file:checksum": "1220bbc29e1ba95cc90265336ec62f64346b2193a0db9037156a817cec4aa9eaad73"
+    },
+    "real_estate_transfers-1980": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 1980",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1980/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 1374,
+      "odp:content_hash": "12644706582259605903714:1374",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 467,
+      "file:size": 125449,
+      "file:checksum": "12202c006015c9567d60eaed5c07161a55b19eae266838f8d60ea10be57446220a61"
+    },
+    "real_estate_transfers-1981": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 1981",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1981/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 4153,
+      "odp:content_hash": "38378344589509806323725:4153",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 2701,
+      "file:size": 214311,
+      "file:checksum": "1220093458fd657ec5b1da51d48291670b5c1c4d47126ef71ad91ed8a83adc086ebc"
+    },
+    "real_estate_transfers-1982": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 1982",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1982/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 2647,
+      "odp:content_hash": "24990801049013860299257:2647",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 1361,
+      "file:size": 160999,
+      "file:checksum": "122091ae2a6aa0354479432ce2e78ced8ba9dbcd4a41f565dfd5c17b5b374948e891"
+    },
+    "real_estate_transfers-1983": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 1983",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1983/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 1927,
+      "odp:content_hash": "17684944743366953054015:1927",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 907,
+      "file:size": 132759,
+      "file:checksum": "122094be7c9690f1040796f07874c39acd029645a9203f7288f1de7553162ff7c72f"
+    },
+    "real_estate_transfers-1984": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 1984",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1984/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 2580,
+      "odp:content_hash": "23751821719925988415551:2580",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 1180,
+      "file:size": 196113,
+      "file:checksum": "122064948f1d7d609f73baeab976a4b6491027d6bade9faadec8774d7f0f69de1750"
+    },
+    "real_estate_transfers-1985": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 1985",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1985/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 4723,
+      "odp:content_hash": "43512708914263599478029:4723",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 2451,
+      "file:size": 330949,
+      "file:checksum": "1220b92403751a9910616fba375d5f6c0c9e245d445a16e2d1509c0ff0a237b43102"
+    },
+    "real_estate_transfers-1986": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 1986",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1986/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 2338,
+      "odp:content_hash": "21603409864609570557957:2338",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 1227,
+      "file:size": 147872,
+      "file:checksum": "122047d9d44f674c9d60983a8d38572e83a1a0fb107700527bbfc58f4a5555e9597f"
+    },
+    "real_estate_transfers-1987": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 1987",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1987/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 2014,
+      "odp:content_hash": "18523693340366198254889:2014",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 857,
+      "file:size": 138502,
+      "file:checksum": "1220fb78229ea04d834ab304a2888f26be2112ceb8e22dd3b9b1011c770eb94e565e"
+    },
+    "real_estate_transfers-1988": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 1988",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1988/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 2375,
+      "odp:content_hash": "21801513661498897346576:2375",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 1090,
+      "file:size": 161354,
+      "file:checksum": "1220dc28a53f3187bcb81e2dc245642f6c73a752e4b8737d03f10c78a6b3ce85c77c"
+    },
+    "real_estate_transfers-1989": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 1989",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1989/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 1925,
+      "odp:content_hash": "17996807394201624052870:1925",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 1168,
+      "file:size": 109373,
+      "file:checksum": "1220e192138d6befcf8272e9fbf5853aafd9a97940570a39a4ce2af22d468a238c5c"
+    },
+    "real_estate_transfers-1990": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 1990",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1990/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 1377,
+      "odp:content_hash": "12634835753963384641644:1377",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 634,
+      "file:size": 97660,
+      "file:checksum": "12209fd4e1621ef5d2b60ab1aab9da06be81986ccf28fe03939a510c3cc39002e5ea"
+    },
+    "real_estate_transfers-1991": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 1991",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1991/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 1988,
+      "odp:content_hash": "18351212442221685837358:1988",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 1281,
+      "file:size": 101328,
+      "file:checksum": "122024e5c6730e362d2e78340b312f8776b4ff598f9e149b3c07ea18d06359ee3e0f"
+    },
+    "real_estate_transfers-1992": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 1992",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1992/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 1156,
+      "odp:content_hash": "10660024468088575485650:1156",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 474,
+      "file:size": 85792,
+      "file:checksum": "1220bd249b4657844ff357fdfdcac47e67f59e9bec69da6c0e1fb67bf6d88db87379"
+    },
+    "real_estate_transfers-1993": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 1993",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1993/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 1061,
+      "odp:content_hash": "9822860749451785652889:1061",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 460,
+      "file:size": 83491,
+      "file:checksum": "122079227b60e8fc6444295c95a5f4689d9f9db10e8ab6bdfb3de0023f2cf55290f1"
+    },
+    "real_estate_transfers-1994": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 1994",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1994/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 1230,
+      "odp:content_hash": "11280012509384374231639:1230",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 463,
+      "file:size": 112149,
+      "file:checksum": "12208b5a9009a3ae51e2c8de46b6a60979db43096c7e911488cd3e96375359fee0aa"
+    },
+    "real_estate_transfers-1995": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 1995",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1995/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 1021,
+      "odp:content_hash": "9257870026989419219833:1021",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 213,
+      "file:size": 108314,
+      "file:checksum": "122050904209e2f07c2ad0d83150db4c5bba33ad0a5fc623dbc24c7c62d7389ef868"
+    },
+    "real_estate_transfers-1996": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 1996",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1996/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 1141,
+      "odp:content_hash": "10553687289145725254613:1141",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 218,
+      "file:size": 123481,
+      "file:checksum": "1220de8055ccef44eb4b634fd15fee0826e14f85a2cce4cfe8deb93f195f0959a339"
+    },
+    "real_estate_transfers-1997": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 1997",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1997/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 1482,
+      "odp:content_hash": "13954339726381549829854:1482",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 566,
+      "file:size": 131840,
+      "file:checksum": "1220851a3b27c767735053d1693a84fb65d66bd564327b0c829054ecd6653bf4ea66"
+    },
+    "real_estate_transfers-1998": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 1998",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1998/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 1757,
+      "odp:content_hash": "15922992018561104477786:1757",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 863,
+      "file:size": 131881,
+      "file:checksum": "1220c2016423e0885bbcbe77b8c65b06e598653d2487bc8a73f6c460b7cd3f23d844"
+    },
+    "real_estate_transfers-1999": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 1999",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1999/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 16217,
+      "odp:content_hash": "149996697650143082823620:16217",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 398,
+      "file:size": 1317776,
+      "file:checksum": "122010c0bbfc457b9381c3ed5d98525a3c82efbf136f3678a26a588f366bd383540b"
+    },
+    "real_estate_transfers-2000": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 2000",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2000/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 190281,
+      "odp:content_hash": "1755386071662808001313335:190281",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 589,
+      "file:size": 12988907,
+      "file:checksum": "12203173f9a58372368634535085c1d3e818a45989c30de6a901e98b296ccfed377b"
+    },
+    "real_estate_transfers-2001": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 2001",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2001/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 199311,
+      "odp:content_hash": "1841426564102880271129633:199311",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 269,
+      "file:size": 13590651,
+      "file:checksum": "12201ef00b5a1335744eec7ef975aadc82c4f4e17f49fca8220dd6d97a726e567dd9"
+    },
+    "real_estate_transfers-2002": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 2002",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2002/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 217525,
+      "odp:content_hash": "2007145728158160768146048:217525",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 205,
+      "file:size": 14581304,
+      "file:checksum": "1220daa5f9b1a1f3534aa69b94a1ddbb00215571f41c795a2e0c8b81b3e75d85f3ff"
+    },
+    "real_estate_transfers-2003": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 2003",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2003/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 262493,
+      "odp:content_hash": "2420461756973821652669314:262493",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 441,
+      "file:size": 17174018,
+      "file:checksum": "1220feeecb0131d20534786269090208788db949b685c227bdbcef2d335530e445e5"
+    },
+    "real_estate_transfers-2004": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 2004",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2004/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 272840,
+      "odp:content_hash": "2513497241970815753355143:272840",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 750,
+      "file:size": 17936769,
+      "file:checksum": "12207699073eae1de915dcc5814bba2109fb1f891f445a957500014d1ddba53c0176"
+    },
+    "real_estate_transfers-2005": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 2005",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2005/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 279334,
+      "odp:content_hash": "2571914042535946030001571:279334",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 1668,
+      "file:size": 18051047,
+      "file:checksum": "1220d95743dc3114f6e4e2a1eeddce288af72d3b088e4c61cfef41abd0396beab5e7"
+    },
+    "real_estate_transfers-2006": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 2006",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2006/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 277993,
+      "odp:content_hash": "2564420761201773307893268:277993",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 1247,
+      "file:size": 17623505,
+      "file:checksum": "122073c5d8ce36e5fc45bc6898d8d2ee4924d7516c64220a1a4fddbe0ae7a9ac9608"
+    },
+    "real_estate_transfers-2007": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 2007",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2007/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 253234,
+      "odp:content_hash": "2338791169445272667883284:253234",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 1269,
+      "file:size": 16194473,
+      "file:checksum": "1220bd9a7c5362efac5fbf8c50a51bf2ef43bdd8a546d756a7d9ba93db4117a10315"
+    },
+    "real_estate_transfers-2008": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 2008",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2008/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 193325,
+      "odp:content_hash": "1782771110074477630097493:193325",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 1077,
+      "file:size": 12611039,
+      "file:checksum": "12205ce8f6ab57ea935e706e6916afc9fa951931d02841a97a16df4143c3eeaa0f8e"
+    },
+    "real_estate_transfers-2009": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 2009",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2009/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 164655,
+      "odp:content_hash": "1521615739098391323649139:164655",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 1658,
+      "file:size": 11028512,
+      "file:checksum": "1220fa593495e2fba5ce855be48ede6fb2644222a0cf8db25302e7827503a492a101"
+    },
+    "real_estate_transfers-2010": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 2010",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2010/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 152372,
+      "odp:content_hash": "1404241557018280976526723:152372",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 978,
+      "file:size": 10270718,
+      "file:checksum": "1220b76f87b07c06a7ac5363dc625c7816dc871e00b6773412e297a43f2b736a4d2c"
+    },
+    "real_estate_transfers-2011": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 2011",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2011/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 143946,
+      "odp:content_hash": "1325859289713428741974350:143946",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 152,
+      "file:size": 9885854,
+      "file:checksum": "122036d2304b85814d38d2b567f0cca7e76607f7b053a04c2a231dbe1de203d60b21"
+    },
+    "real_estate_transfers-2012": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 2012",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2012/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 165654,
+      "odp:content_hash": "1528522378711427771600351:165654",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 421,
+      "file:size": 11448321,
+      "file:checksum": "122087dda1bf454a03a767fcb35e9e55e483cacf0de0c3fda5315570923118115f01"
+    },
+    "real_estate_transfers-2013": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 2013",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2013/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 170742,
+      "odp:content_hash": "1572241149365915139105430:170742",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 459,
+      "file:size": 11868097,
+      "file:checksum": "1220f6f63c5d551d67fe6f11ea2e0e3f344d0f5f05f91f354a732bf32113a0cdc18a"
+    },
+    "real_estate_transfers-2014": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 2014",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2014/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 145675,
+      "odp:content_hash": "1345223367764197633591340:145675",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 269,
+      "file:size": 10472085,
+      "file:checksum": "122011bae5e547d54227f88ff643b711f1548255a362cb0f4fe7f9092a1cb6ae9a5e"
+    },
+    "real_estate_transfers-2015": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 2015",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2015/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 153807,
+      "odp:content_hash": "1419648107927586544692927:153807",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 795,
+      "file:size": 11355779,
+      "file:checksum": "1220a10f64becd5adb83d070e004c20de9d235ad5e73c940e0ee31632c3c6942ab6f"
+    },
+    "real_estate_transfers-2016": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 2016",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2016/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 164726,
+      "odp:content_hash": "1517245582491820157892253:164726",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 616,
+      "file:size": 12637179,
+      "file:checksum": "1220e775f9d4fae7a60d4765497cd171b7c46566941f18e2c57cd8f56a97203da5ab"
+    },
+    "real_estate_transfers-2017": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 2017",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2017/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 169501,
+      "odp:content_hash": "1562248149464381080218947:169501",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 4815,
+      "file:size": 13845646,
+      "file:checksum": "1220583ca8f84f57b3421894a7aa0df3050452e2695a863f5e27ebef598988d03de8"
+    },
+    "real_estate_transfers-2018": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 2018",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2018/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 166074,
+      "odp:content_hash": "1533191111088182961866208:166074",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 8485,
+      "file:size": 14063058,
+      "file:checksum": "1220b92fb90a7daa5cf72578e4a92f0ec738c41ec82bcd6c8ace2c6ebe5177769d77"
+    },
+    "real_estate_transfers-2019": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 2019",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2019/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 180131,
+      "odp:content_hash": "1661000401899812672391596:180131",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 14207,
+      "file:size": 14370649,
+      "file:checksum": "12209b591262edec3545e3e911152ce603a5e822ea988bdd68803e40d3f3cfa48418"
+    },
+    "real_estate_transfers-2020": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 2020",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2020/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 184188,
+      "odp:content_hash": "1699026892933033027264482:184188",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 13827,
+      "file:size": 14583836,
+      "file:checksum": "12208d6dc986c9132bf6335042cebead031b7e249d3599e586119cd5920cf172d50a"
+    },
+    "real_estate_transfers-2021": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 2021",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2021/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 188583,
+      "odp:content_hash": "1737640150749233362554789:188583",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 15372,
+      "file:size": 14763647,
+      "file:checksum": "122055867a98f039ac4b79b5a9abcea0accbab319b9dd03155d7144676d748f86a34"
+    },
+    "real_estate_transfers-2022": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 2022",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2022/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 248187,
+      "odp:content_hash": "2287230087884518270600370:248187",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 17229,
+      "file:size": 18965438,
+      "file:checksum": "1220218e26181f6ecea745f60c43b9319f9e113b9f8bd30f2815bfe1b668f14b2140"
+    },
+    "real_estate_transfers-2023": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 2023",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2023/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 144116,
+      "odp:content_hash": "1328717050957398741040733:144116",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 9711,
+      "file:size": 11547483,
+      "file:checksum": "1220c1b35ce4702e563b77e80f0c30dcba0639df45b45ea9183c73555d7c9e37b235"
+    },
+    "real_estate_transfers-2024": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 2024",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2024/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 144391,
+      "odp:content_hash": "1329880306382124933182983:144391",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 9052,
+      "file:size": 11588246,
+      "file:checksum": "12201acc5c08cfb5ec095608d900605589b468dd3bdeffdd0bfc3193e8c2167793d6"
+    },
+    "real_estate_transfers-2025": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 2025",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2025/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 154472,
+      "odp:content_hash": "1427015796704320945536864:154472",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 10427,
+      "file:size": 12440983,
+      "file:checksum": "1220e47a5c212d73c30b76ffefee7c9dd197ee57f9d41ecd382833e84407bcbe198d"
+    },
+    "real_estate_transfers-2026": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, 2026",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2026/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 145290,
+      "odp:content_hash": "1341916820155411056972406:145290",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 20468,
+      "file:size": 10611106,
+      "file:checksum": "1220a4ca439b96d016bafa32bea0ee8b7515ac1f4d856c322280a5641ed4f2893b58"
+    },
+    "real_estate_transfers-__HIVE_DEFAULT_PARTITION__": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Real Estate Transfers, rows with no date",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=__HIVE_DEFAULT_PARTITION__/real_estate_transfers.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 3,
+      "odp:content_hash": "35153228875606611406:3",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 2,
+      "file:size": 7855,
+      "file:checksum": "1220b21b74f12493b2cfd1936ecdbb17b17f4e9a97d6ac03985110f0150a3b760e45"
+    },
+    "thumbnail": {
+      "href": "./real_estate_transfers.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 215000,
+      "file:checksum": "1220dedc3be60d6b116a94b77e01d11eaaffbcb4d4c484ae4dc07d45ebbab273e8aa",
+      "title": "Real Estate Transfers thumbnail"
     }
   },
   "partition:scheme": "hive",
@@ -153,5 +1084,218 @@
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "real_estate_transfers"
+  ],
+  "version": "2026-12-17",
+  "updated": "2026-12-17T14:00:59Z",
+  "odp:source_updated": null,
+  "odp:update_frequency": "daily",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/real-estate-transfers/",
+  "partition:file_count": 54,
+  "table:row_count": 5197793,
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int64"
+    },
+    {
+      "name": "document_id",
+      "type": "int64"
+    },
+    {
+      "name": "document_type",
+      "type": "string"
+    },
+    {
+      "name": "display_date",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "street_address",
+      "type": "string"
+    },
+    {
+      "name": "zip_code",
+      "type": "string"
+    },
+    {
+      "name": "ward",
+      "type": "string"
+    },
+    {
+      "name": "grantors",
+      "type": "string"
+    },
+    {
+      "name": "grantees",
+      "type": "string"
+    },
+    {
+      "name": "cash_consideration",
+      "type": "double"
+    },
+    {
+      "name": "other_consideration",
+      "type": "double"
+    },
+    {
+      "name": "total_consideration",
+      "type": "double"
+    },
+    {
+      "name": "assessed_value",
+      "type": "double"
+    },
+    {
+      "name": "common_level_ratio",
+      "type": "double"
+    },
+    {
+      "name": "fair_market_value",
+      "type": "double"
+    },
+    {
+      "name": "state_tax_amount",
+      "type": "double"
+    },
+    {
+      "name": "state_tax_percent",
+      "type": "double"
+    },
+    {
+      "name": "local_tax_amount",
+      "type": "double"
+    },
+    {
+      "name": "local_tax_percent",
+      "type": "double"
+    },
+    {
+      "name": "adjusted_cash_consideration",
+      "type": "double"
+    },
+    {
+      "name": "adjusted_other_consideration",
+      "type": "double"
+    },
+    {
+      "name": "adjusted_total_consideration",
+      "type": "double"
+    },
+    {
+      "name": "adjusted_assessed_value",
+      "type": "double"
+    },
+    {
+      "name": "adjusted_fair_market_value",
+      "type": "double"
+    },
+    {
+      "name": "adjusted_state_tax_amount",
+      "type": "double"
+    },
+    {
+      "name": "adjusted_local_tax_amount",
+      "type": "double"
+    },
+    {
+      "name": "receipt_num",
+      "type": "string"
+    },
+    {
+      "name": "receipt_date",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "recording_date",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "document_date",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "condo_name",
+      "type": "string"
+    },
+    {
+      "name": "unit_num",
+      "type": "string"
+    },
+    {
+      "name": "address_low",
+      "type": "int32"
+    },
+    {
+      "name": "address_low_suffix",
+      "type": "string"
+    },
+    {
+      "name": "address_low_frac",
+      "type": "string"
+    },
+    {
+      "name": "address_high",
+      "type": "int32"
+    },
+    {
+      "name": "street_predir",
+      "type": "string"
+    },
+    {
+      "name": "street_name",
+      "type": "string"
+    },
+    {
+      "name": "street_suffix",
+      "type": "string"
+    },
+    {
+      "name": "street_postdir",
+      "type": "string"
+    },
+    {
+      "name": "reg_map_id",
+      "type": "string"
+    },
+    {
+      "name": "matched_regmap",
+      "type": "string"
+    },
+    {
+      "name": "opa_account_num",
+      "type": "string"
+    },
+    {
+      "name": "legal_remarks",
+      "type": "string"
+    },
+    {
+      "name": "discrepancy",
+      "type": "string"
+    },
+    {
+      "name": "property_count",
+      "type": "double"
+    },
+    {
+      "name": "record_id",
+      "type": "string"
+    },
+    {
+      "name": "gdb_geomattr_data",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int32"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
   ]
 }

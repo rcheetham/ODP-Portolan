@@ -8,7 +8,8 @@
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://schemas.portolan-sdi.org/incubating/partition/v1.0.0/schema.json",
     "https://stac-extensions.github.io/storage/v2.0.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "311 Service and Information Requests",
   "description": "Philly311 publishes \"all service and information requests since December 8th, 2014 submitted to Philly311 via the 311 mobile application, calls, walk-ins, emails, the 311 website or social media.\"\n\nSource: [311 Service and Information Requests](https://opendataphilly.org/datasets/311-service-and-information-requests/) on OpenDataPhilly.\n\nOne GeoParquet file per year of `requested_datetime`. Read every year at once with the glob `s3://opendataphilly/odp-portolan/environment/service_requests_311/year=*/service_requests_311.parquet`.",
@@ -39,18 +40,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -106.401761,
+          31.798323,
+          -74.957954,
+          42.009524
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-07-01T03:20:01Z",
+          "2026-12-15T09:01:26Z"
         ]
       ]
     }
@@ -122,7 +123,9 @@
       "title": "service_requests_311 (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 22692129,
+      "file:checksum": "1220f378d4b73615e0bb92522056f7ee7075fb4844f15a3d70e9440376e7730b1475"
     },
     "documentation": {
       "href": "./README.md",
@@ -130,6 +133,220 @@
       "roles": [
         "documentation"
       ]
+    },
+    "service_requests_311-2014": {
+      "type": "application/vnd.apache.parquet",
+      "title": "311 Service and Information Requests, 2014",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/year=2014/service_requests_311.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-07-01T03:20:01Z",
+      "table:row_count": 87247,
+      "odp:content_hash": "803891620664892362399403:87247",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 4437,
+      "file:size": 5684334,
+      "file:checksum": "122008b361dc87320b1d8cff5666a1072ff696f879a6afcf8f4b9f098829814bfadf"
+    },
+    "service_requests_311-2016": {
+      "type": "application/vnd.apache.parquet",
+      "title": "311 Service and Information Requests, 2016",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/year=2016/service_requests_311.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-01T03:32:16Z",
+      "table:row_count": 574607,
+      "odp:content_hash": "5296739437733116026538757:574607",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 392109,
+      "file:size": 18627339,
+      "file:checksum": "12208279e217051ce02f5e18066ec0e7aac0a91d406b0c2ef74a481c5ca4ccc9c4bd"
+    },
+    "service_requests_311-2017": {
+      "type": "application/vnd.apache.parquet",
+      "title": "311 Service and Information Requests, 2017",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/year=2017/service_requests_311.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-14T17:39:43Z",
+      "table:row_count": 552697,
+      "odp:content_hash": "5098195880545416408772425:552697",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 358707,
+      "file:size": 19236302,
+      "file:checksum": "122047770db65b8c8574a1ccd29a5ca91582ebe5f3c3497f69eb3d16b9b4ceb0272b"
+    },
+    "service_requests_311-2018": {
+      "type": "application/vnd.apache.parquet",
+      "title": "311 Service and Information Requests, 2018",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/year=2018/service_requests_311.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-07T16:56:50Z",
+      "table:row_count": 535614,
+      "odp:content_hash": "4933101168872860628337746:535614",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 288884,
+      "file:size": 20998555,
+      "file:checksum": "1220fde48a27ed848d5173d4f6d0e8a7cc097a6eb4750a5da44d61a8e59ed9bfdc60"
+    },
+    "service_requests_311-2019": {
+      "type": "application/vnd.apache.parquet",
+      "title": "311 Service and Information Requests, 2019",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/year=2019/service_requests_311.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-14T18:01:15Z",
+      "table:row_count": 537899,
+      "odp:content_hash": "4961600559952620327079204:537899",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 281331,
+      "file:size": 21825834,
+      "file:checksum": "12206ea6ccc44efa5b2aaa0d2a0ff372cf351d5105743fbce14ea3e30c8ab0d12742"
+    },
+    "service_requests_311-2020": {
+      "type": "application/vnd.apache.parquet",
+      "title": "311 Service and Information Requests, 2020",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/year=2020/service_requests_311.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-14T21:43:39Z",
+      "table:row_count": 561236,
+      "odp:content_hash": "5168109877972888666722480:561236",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 309456,
+      "file:size": 21244890,
+      "file:checksum": "12206a63f1ef5d4adc8d88d44b6b57865ae7efa52959374bd9a2a453b3372a386962"
+    },
+    "service_requests_311-2021": {
+      "type": "application/vnd.apache.parquet",
+      "title": "311 Service and Information Requests, 2021",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/year=2021/service_requests_311.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-15T07:00:10Z",
+      "table:row_count": 562516,
+      "odp:content_hash": "5192207201689151197782318:562516",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 287695,
+      "file:size": 21817774,
+      "file:checksum": "12203dca25f1fda193fe9ad964105ea6617ffcd60bb52ca5aa6e084ecfb69746db44"
+    },
+    "service_requests_311-2022": {
+      "type": "application/vnd.apache.parquet",
+      "title": "311 Service and Information Requests, 2022",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/year=2022/service_requests_311.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-14T18:00:53Z",
+      "table:row_count": 560647,
+      "odp:content_hash": "5167499280144196472777770:560647",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 250773,
+      "file:size": 22098350,
+      "file:checksum": "1220ce5e45f8ed088b248c4e4a975a59cd923704f2bf61b835e4b2017a4e805d2a4c"
+    },
+    "service_requests_311-2023": {
+      "type": "application/vnd.apache.parquet",
+      "title": "311 Service and Information Requests, 2023",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/year=2023/service_requests_311.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-14T21:37:50Z",
+      "table:row_count": 528596,
+      "odp:content_hash": "4875353444556183681729855:528596",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 287714,
+      "file:size": 21458836,
+      "file:checksum": "122045bac9e46d39177b5e7f04605f8fa628f12932a80b7c235683a9a3a47b4af9d0"
+    },
+    "service_requests_311-2024": {
+      "type": "application/vnd.apache.parquet",
+      "title": "311 Service and Information Requests, 2024",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/year=2024/service_requests_311.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-15T07:00:10Z",
+      "table:row_count": 555892,
+      "odp:content_hash": "5133906490697241122674940:555892",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 314731,
+      "file:size": 20953420,
+      "file:checksum": "1220d2f782f00e240de6f7e0f68d31685e8fe6674aa29550f15c8bf78b21992b8cfb"
+    },
+    "service_requests_311-2025": {
+      "type": "application/vnd.apache.parquet",
+      "title": "311 Service and Information Requests, 2025",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/year=2025/service_requests_311.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-15T07:00:25Z",
+      "table:row_count": 518841,
+      "odp:content_hash": "4789301887027917448828913:518841",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 273033,
+      "file:size": 20499479,
+      "file:checksum": "12208cecdb86d22bebbcc0a0f5092946f56dc67e591217ed69cd88d672b362346d9c"
+    },
+    "service_requests_311-2026": {
+      "type": "application/vnd.apache.parquet",
+      "title": "311 Service and Information Requests, 2026",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/year=2026/service_requests_311.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-15T09:01:26Z",
+      "table:row_count": 462948,
+      "odp:content_hash": "4271126173603158125018081:462948",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 279726,
+      "file:size": 16373150,
+      "file:checksum": "12204560cfe415e50a00053475f757836ca81bea06c49499ed8370e0d6b983b3211c"
+    },
+    "thumbnail": {
+      "href": "./service_requests_311.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 282838,
+      "file:checksum": "1220eeeb35098d91f6b18c132f5cd35deb8f3db5a551cdb6cdee0734977c55ce1b8f",
+      "title": "311 Service and Information Requests thumbnail"
     }
   },
   "partition:scheme": "hive",
@@ -153,5 +370,106 @@
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "service_requests_311"
+  ],
+  "version": "2026-12-17",
+  "updated": "2026-12-17T14:00:59Z",
+  "odp:source_updated": "2026-12-15T09:01:26Z",
+  "odp:update_frequency": "daily",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/311-service-and-information-requests/",
+  "partition:file_count": 12,
+  "table:row_count": 6038740,
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int64"
+    },
+    {
+      "name": "objectid",
+      "type": "int32"
+    },
+    {
+      "name": "service_request_id",
+      "type": "int32"
+    },
+    {
+      "name": "status",
+      "type": "string"
+    },
+    {
+      "name": "status_notes",
+      "type": "string"
+    },
+    {
+      "name": "service_name",
+      "type": "string"
+    },
+    {
+      "name": "service_code",
+      "type": "string"
+    },
+    {
+      "name": "agency_responsible",
+      "type": "string"
+    },
+    {
+      "name": "service_notice",
+      "type": "string"
+    },
+    {
+      "name": "requested_datetime",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "updated_datetime",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "expected_datetime",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "zipcode",
+      "type": "string"
+    },
+    {
+      "name": "media_url",
+      "type": "string"
+    },
+    {
+      "name": "lat",
+      "type": "double"
+    },
+    {
+      "name": "lon",
+      "type": "double"
+    },
+    {
+      "name": "subject",
+      "type": "string"
+    },
+    {
+      "name": "closed_datetime",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "gdb_geomattr_data",
+      "type": "string"
+    },
+    {
+      "name": "service_type",
+      "type": "string"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
   ]
 }

@@ -1,1 +1,22 @@
-{}
+{
+  "crime_incidents": {
+    "checked": "2026-12-17T14:00:59Z",
+    "years": {}
+  },
+  "li_permits": {
+    "checked": "2026-12-17T14:00:59Z",
+    "years": {}
+  },
+  "li_violations": {
+    "checked": "2026-12-17T14:00:59Z",
+    "years": {}
+  },
+  "real_estate_transfers": {
+    "checked": "2026-12-17T14:00:59Z",
+    "years": {}
+  },
+  "service_requests_311": {
+    "checked": "2026-12-17T14:00:59Z",
+    "years": {}
+  }
+}

@@ -8,7 +8,8 @@
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://schemas.portolan-sdi.org/incubating/partition/v1.0.0/schema.json",
     "https://stac-extensions.github.io/storage/v2.0.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "L&I Code Violations",
   "description": "The Department of Licenses and Inspections publishes \"Violations issued by the Department of Licenses and Inspections in reference to the Philadelphia Building Construction and Occupancy Code.\"\n\nSource: [L&I Code Violations](https://opendataphilly.org/datasets/licenses-and-inspections-code-violations/) on OpenDataPhilly.\n\nOne GeoParquet file per year of `violationdate`. Read every year at once with the glob `s3://opendataphilly/odp-portolan/public_safety/li_violations/year=*/li_violations.parquet`.",
@@ -38,18 +39,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.274275,
+          39.875131,
+          -74.958785,
+          40.137402
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2020-03-04T14:24:00Z",
+          "2026-12-17T00:31:08Z"
         ]
       ]
     }
@@ -121,7 +122,9 @@
       "title": "li_violations (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 21073393,
+      "file:checksum": "1220e4a9a2f5e48371403b5e94a08d3faafe5f102ac6ed8accfbb537d77d608ab48b"
     },
     "documentation": {
       "href": "./README.md",
@@ -129,6 +132,373 @@
       "roles": [
         "documentation"
       ]
+    },
+    "li_violations-2007": {
+      "type": "application/vnd.apache.parquet",
+      "title": "L&I Code Violations, 2007",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2007/li_violations.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2020-03-04T14:24:00Z",
+      "table:row_count": 111714,
+      "odp:content_hash": "1028248460096787990464554:111714",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 64,
+      "file:size": 5000146,
+      "file:checksum": "1220035243350357af5accdeb51bb5734c60f0ca592894bf3cda412bd37f882ff896"
+    },
+    "li_violations-2008": {
+      "type": "application/vnd.apache.parquet",
+      "title": "L&I Code Violations, 2008",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2008/li_violations.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2020-03-11T17:32:00Z",
+      "table:row_count": 127022,
+      "odp:content_hash": "1171232220278346417049358:127022",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 90,
+      "file:size": 5761369,
+      "file:checksum": "12203b3b0ad82b67bb00c6f1c0d7ea86281f96c72866a4922fb5dc38a2f5d388dd85"
+    },
+    "li_violations-2009": {
+      "type": "application/vnd.apache.parquet",
+      "title": "L&I Code Violations, 2009",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2009/li_violations.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2020-03-04T19:46:00Z",
+      "table:row_count": 94297,
+      "odp:content_hash": "867946367329906186080499:94297",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 33,
+      "file:size": 4417031,
+      "file:checksum": "1220375ac59e4ee5071a9735bdc6b98688cc39cd79f23d1a77dddadd9862308c0a9f"
+    },
+    "li_violations-2010": {
+      "type": "application/vnd.apache.parquet",
+      "title": "L&I Code Violations, 2010",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2010/li_violations.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2020-03-04T16:13:00Z",
+      "table:row_count": 95723,
+      "odp:content_hash": "881676535914832598584612:95723",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 40,
+      "file:size": 4775608,
+      "file:checksum": "1220eda1593440d62372ec22eca9830504740a6803938894c96082c5e177c10bafa2"
+    },
+    "li_violations-2011": {
+      "type": "application/vnd.apache.parquet",
+      "title": "L&I Code Violations, 2011",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2011/li_violations.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2020-03-12T15:13:00Z",
+      "table:row_count": 104183,
+      "odp:content_hash": "959575084458714194432284:104183",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 17,
+      "file:size": 5539642,
+      "file:checksum": "122049ff18c2033b05672bd4e013a0c6527f890c2e1c5c13e7879f360526d6756590"
+    },
+    "li_violations-2012": {
+      "type": "application/vnd.apache.parquet",
+      "title": "L&I Code Violations, 2012",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2012/li_violations.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2022-03-05T20:13:55Z",
+      "table:row_count": 106080,
+      "odp:content_hash": "978733033449409119429947:106080",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 65,
+      "file:size": 5623987,
+      "file:checksum": "1220791ecec1f327da1c62ad141992f893fae9a0b4f8882a3df7e7b88d3773e3e6f8"
+    },
+    "li_violations-2013": {
+      "type": "application/vnd.apache.parquet",
+      "title": "L&I Code Violations, 2013",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2013/li_violations.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2020-03-12T18:13:00Z",
+      "table:row_count": 106712,
+      "odp:content_hash": "981962920023929424527424:106712",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 23,
+      "file:size": 5566359,
+      "file:checksum": "1220d0a660d109ed130a3684deb3332bb9b4e6dcbfaf34e253b14797b9bd25079dfb"
+    },
+    "li_violations-2014": {
+      "type": "application/vnd.apache.parquet",
+      "title": "L&I Code Violations, 2014",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2014/li_violations.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2020-06-06T00:18:01Z",
+      "table:row_count": 109433,
+      "odp:content_hash": "1010716401781320105156302:109433",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 22,
+      "file:size": 5561180,
+      "file:checksum": "1220083e7a3ceb803de85ba570299ee47fbf71d88ca03b9a38433832b3ee6c01dbc4"
+    },
+    "li_violations-2015": {
+      "type": "application/vnd.apache.parquet",
+      "title": "L&I Code Violations, 2015",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2015/li_violations.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2025-01-11T15:06:58Z",
+      "table:row_count": 107400,
+      "odp:content_hash": "993260225159883521191273:107400",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 35,
+      "file:size": 5545021,
+      "file:checksum": "1220c83a25d1cbec2c72d03ea3608e3e9204cf689719ac6f5dccfd9121417f305454"
+    },
+    "li_violations-2016": {
+      "type": "application/vnd.apache.parquet",
+      "title": "L&I Code Violations, 2016",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2016/li_violations.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2025-08-05T15:38:19Z",
+      "table:row_count": 111557,
+      "odp:content_hash": "1025675104140724618678043:111557",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 17,
+      "file:size": 5649454,
+      "file:checksum": "122015a579cfec37686ac76d34ce06a182a9082f4de03b496ea80ec20a31285fba8d"
+    },
+    "li_violations-2017": {
+      "type": "application/vnd.apache.parquet",
+      "title": "L&I Code Violations, 2017",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2017/li_violations.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-11T18:13:42Z",
+      "table:row_count": 106648,
+      "odp:content_hash": "981044898304198862503701:106648",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 62,
+      "file:size": 5680169,
+      "file:checksum": "12204d686ea53dc480192bd82bad127798b0a965897ad2916436f084640169462836"
+    },
+    "li_violations-2018": {
+      "type": "application/vnd.apache.parquet",
+      "title": "L&I Code Violations, 2018",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2018/li_violations.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-14T17:22:36Z",
+      "table:row_count": 115579,
+      "odp:content_hash": "1063373018805917805198690:115579",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 67,
+      "file:size": 6035329,
+      "file:checksum": "12207099914aee75fd9eb236967a7682a0c93e55c0eaf5516680fc31b496344379c9"
+    },
+    "li_violations-2019": {
+      "type": "application/vnd.apache.parquet",
+      "title": "L&I Code Violations, 2019",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2019/li_violations.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-16T16:56:52Z",
+      "table:row_count": 120631,
+      "odp:content_hash": "1116883119681859008854095:120631",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 255,
+      "file:size": 6351796,
+      "file:checksum": "1220dc06f0e413117f7e67329e6699aa2dc6d0640795171d6aeaeb11a69341507835"
+    },
+    "li_violations-2020": {
+      "type": "application/vnd.apache.parquet",
+      "title": "L&I Code Violations, 2020",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2020/li_violations.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-16T15:42:42Z",
+      "table:row_count": 66005,
+      "odp:content_hash": "609782114982625263917059:66005",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 1243,
+      "file:size": 4136757,
+      "file:checksum": "1220b5afe0e511653edff937b33fcafc55f3e6baa6971a1e3df3e2db59b4d301093f"
+    },
+    "li_violations-2021": {
+      "type": "application/vnd.apache.parquet",
+      "title": "L&I Code Violations, 2021",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2021/li_violations.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-16T18:44:38Z",
+      "table:row_count": 83365,
+      "odp:content_hash": "769573934843204790657467:83365",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 1201,
+      "file:size": 5269686,
+      "file:checksum": "122094394a5c15f55a3370f0e04fc37763a3f50a788f6919193bcef52b0534d99129"
+    },
+    "li_violations-2022": {
+      "type": "application/vnd.apache.parquet",
+      "title": "L&I Code Violations, 2022",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2022/li_violations.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-16T19:26:15Z",
+      "table:row_count": 92329,
+      "odp:content_hash": "852991705286975826865984:92329",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 1594,
+      "file:size": 5898936,
+      "file:checksum": "12204fb62da1c034bce7d91dcabf28ddc097febbf239d24fc00d7728f94435342193"
+    },
+    "li_violations-2023": {
+      "type": "application/vnd.apache.parquet",
+      "title": "L&I Code Violations, 2023",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2023/li_violations.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-16T21:12:30Z",
+      "table:row_count": 95874,
+      "odp:content_hash": "886595048261990447666390:95874",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 2076,
+      "file:size": 6382278,
+      "file:checksum": "12209fc382d322f6ff95ee77191844f48a3b7cb2b779801f1dbc07ff822516d21d82"
+    },
+    "li_violations-2024": {
+      "type": "application/vnd.apache.parquet",
+      "title": "L&I Code Violations, 2024",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2024/li_violations.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-16T22:50:48Z",
+      "table:row_count": 97935,
+      "odp:content_hash": "901767816406485472622430:97935",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 1798,
+      "file:size": 7578158,
+      "file:checksum": "1220034e95687c7b816a992b72c7973738fb8290c1066cdaa8172f3784539e1c3d62"
+    },
+    "li_violations-2025": {
+      "type": "application/vnd.apache.parquet",
+      "title": "L&I Code Violations, 2025",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2025/li_violations.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-16T22:42:20Z",
+      "table:row_count": 96586,
+      "odp:content_hash": "892268647029779879614165:96586",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 1818,
+      "file:size": 7989263,
+      "file:checksum": "122042b9079604cdd8cddab521b11a15202e6034d7fc7c0c5406b3da83425ff38dd8"
+    },
+    "li_violations-2026": {
+      "type": "application/vnd.apache.parquet",
+      "title": "L&I Code Violations, 2026",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2026/li_violations.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-17T00:31:08Z",
+      "table:row_count": 100159,
+      "odp:content_hash": "926674092353703829683500:100159",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 1622,
+      "file:size": 8645928,
+      "file:checksum": "1220a67509d5c96b2e32b3bf0333676e5136d6f8e08aa22872a23eb68eb501dd2116"
+    },
+    "li_violations-__HIVE_DEFAULT_PARTITION__": {
+      "type": "application/vnd.apache.parquet",
+      "title": "L&I Code Violations, rows with no date",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=__HIVE_DEFAULT_PARTITION__/li_violations.parquet",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-02-21T16:27:48Z",
+      "table:row_count": 1,
+      "odp:content_hash": "3448044964652459783:1",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 7162,
+      "file:checksum": "12204562f3459e8549611998a9be89ec054ae9b6c456340ee813e51a2ed358abd988"
+    },
+    "thumbnail": {
+      "href": "./li_violations.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 180608,
+      "file:checksum": "122082e4118c38fcc12de0d4705cb6855a6c95b43d118a13ceebc524b21c935e19cf",
+      "title": "L&I Code Violations thumbnail"
     }
   },
   "partition:scheme": "hive",
@@ -152,5 +522,158 @@
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "li_violations"
+  ],
+  "version": "2026-12-17",
+  "updated": "2026-12-17T14:00:59Z",
+  "odp:source_updated": "2026-02-21T16:27:48Z",
+  "odp:update_frequency": "daily",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-code-violations/",
+  "partition:file_count": 21,
+  "table:row_count": 2049233,
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int64"
+    },
+    {
+      "name": "objectid",
+      "type": "int32"
+    },
+    {
+      "name": "posse_jobid",
+      "type": "string"
+    },
+    {
+      "name": "addressobjectid",
+      "type": "string"
+    },
+    {
+      "name": "parcel_id_num",
+      "type": "string"
+    },
+    {
+      "name": "casenumber",
+      "type": "string"
+    },
+    {
+      "name": "casecreateddate",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "casecompleteddate",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "council_district",
+      "type": "string"
+    },
+    {
+      "name": "casetype",
+      "type": "string"
+    },
+    {
+      "name": "casestatus",
+      "type": "string"
+    },
+    {
+      "name": "caseresponsibility",
+      "type": "string"
+    },
+    {
+      "name": "caseprioritydesc",
+      "type": "string"
+    },
+    {
+      "name": "violationnumber",
+      "type": "string"
+    },
+    {
+      "name": "violationdate",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "violationcode",
+      "type": "string"
+    },
+    {
+      "name": "violationcodetitle",
+      "type": "string"
+    },
+    {
+      "name": "violationstatus",
+      "type": "string"
+    },
+    {
+      "name": "violationresolutiondate",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "violationresolutioncode",
+      "type": "string"
+    },
+    {
+      "name": "mostrecentinvestigation",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "publicnov",
+      "type": "string"
+    },
+    {
+      "name": "opa_account_num",
+      "type": "string"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "unit_type",
+      "type": "string"
+    },
+    {
+      "name": "unit_num",
+      "type": "string"
+    },
+    {
+      "name": "zip",
+      "type": "string"
+    },
+    {
+      "name": "censustract",
+      "type": "string"
+    },
+    {
+      "name": "opa_owner",
+      "type": "string"
+    },
+    {
+      "name": "systemofrecord",
+      "type": "string"
+    },
+    {
+      "name": "geocode_x",
+      "type": "double"
+    },
+    {
+      "name": "geocode_y",
+      "type": "double"
+    },
+    {
+      "name": "gdb_geomattr_data",
+      "type": "string"
+    },
+    {
+      "name": "underappeal",
+      "type": "string"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
   ]
 }

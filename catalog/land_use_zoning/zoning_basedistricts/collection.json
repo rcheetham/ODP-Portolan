@@ -61,8 +61,8 @@
     "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "geoparquet:geometry_type": "MultiPolygon",
-  "geoparquet:feature_count": 29210,
-  "table:row_count": 29210,
+  "geoparquet:feature_count": 29214,
+  "table:row_count": 29214,
   "table:primary_geometry": "geometry",
   "table:columns": [
     {
@@ -130,7 +130,7 @@
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
     }
   ],
-  "updated": "2026-12-10T05:41:27Z",
+  "updated": "2026-12-17T14:00:59Z",
   "pmtiles:min_zoom": 0,
   "pmtiles:max_zoom": 13,
   "pmtiles:tile_type": "mvt",
@@ -158,7 +158,7 @@
       "interval": [
         [
           "2026-12-09T12:24:35Z",
-          "2026-12-09T12:24:35Z"
+          "2026-12-17T12:23:56Z"
         ]
       ]
     }
@@ -188,15 +188,15 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-10",
-      "created": "2026-12-10T05:41:27Z",
-      "odp:source_updated": "2026-12-09T12:24:35Z",
-      "table:row_count": 29210,
-      "odp:content_hash": "269007112035122847771789:29210",
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-17T12:23:56Z",
+      "table:row_count": 29214,
+      "odp:content_hash": "269552300355869026462284:29214",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 0,
-      "file:size": 16313765,
-      "file:checksum": "1220982b54bd2ae886496a6f97094d67aa906101b076c61e7022a6fe23ce04648e7c"
+      "file:size": 16312498,
+      "file:checksum": "122030e99be643dbadc77396a30a22970fa50793bc54019a3b3c9d23b22cd7937faa"
     },
     "zoning_basedistricts-tiles": {
       "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/zoning_basedistricts/zoning_basedistricts.pmtiles",
@@ -205,8 +205,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 8206788,
-      "file:checksum": "1220fb73c4d677af0748411c7e43c1b900e27c89f5fd571ee65a446675788dccf41d"
+      "file:size": 8207411,
+      "file:checksum": "12205389a294d0f64c1fe4a1f8db02a428cb14e25f8ec1f5de0cb9e1c45795deae16"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -246,10 +246,27 @@
       "roles": [
         "style"
       ]
+    },
+    "version-2026-12-10": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/zoning_basedistricts/versions/2026-12-10.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "zoning_basedistricts as extracted on 2026-12-10",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-10",
+      "created": "2026-12-10T05:41:27Z",
+      "odp:source_updated": "2026-12-09T12:24:35Z",
+      "table:row_count": 29210,
+      "odp:content_hash": "269007112035122847771789:29210",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 16313765,
+      "file:checksum": "1220982b54bd2ae886496a6f97094d67aa906101b076c61e7022a6fe23ce04648e7c"
     }
   },
-  "version": "2026-12-10",
-  "odp:source_updated": "2026-12-09T12:24:35Z",
+  "version": "2026-12-17",
+  "odp:source_updated": "2026-12-17T12:23:56Z",
   "odp:update_frequency": "unstated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/zoning-base-districts/"
 }
