@@ -137,8 +137,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 1810769,
-      "file:checksum": "12203fecfe0e208cdb91566abb1f39f425a0a96193c9c422292a38120bd411645381"
+      "file:size": 10578740,
+      "file:checksum": "12207a60888ef8390cc5a2478645e075d973a8c9df3fa90ea8791e29c1c8fdaa4444"
     },
     "documentation": {
       "href": "./README.md",
@@ -163,7 +163,7 @@
     "shooting_victims"
   ],
   "version": "2026-12-16",
-  "updated": "2026-12-16T04:14:50Z",
+  "updated": "2026-12-17T18:43:51Z",
   "odp:source_updated": "2026-12-16T04:24:26Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/shooting-victims/",

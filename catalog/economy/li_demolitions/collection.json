@@ -139,8 +139,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 2908672,
-      "file:checksum": "122062bb5597581f80eb76151b237c28f5e0d06cc56b9bcb73edae4dd6d0aa8fa60f"
+      "file:size": 18170565,
+      "file:checksum": "1220b216a30826154787784b33282c515bea0d45c032ab82099f2115fbbdde69ce25"
     },
     "documentation": {
       "href": "./README.md",
@@ -165,7 +165,7 @@
     "li_demolitions"
   ],
   "version": "2026-12-16",
-  "updated": "2026-12-16T04:14:50Z",
+  "updated": "2026-12-17T18:43:51Z",
   "odp:source_updated": "2026-12-16T04:18:04Z",
   "odp:update_frequency": "daily",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/building-demolitions/",

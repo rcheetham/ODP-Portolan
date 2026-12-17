@@ -137,8 +137,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 1603397,
-      "file:checksum": "12204e9bb13ba350e86390bdb7c6435046f02d5fa451d87380da5f1240df8b88911e"
+      "file:size": 7796164,
+      "file:checksum": "1220890af8db49973e853a3ca273b91d137c3028ecc96fb71bb950e6a2b9adc277a0"
     },
     "documentation": {
       "href": "./README.md",
@@ -163,7 +163,7 @@
     "septa_transit_stops"
   ],
   "version": "2026-12-10",
-  "updated": "2026-12-10T22:39:39Z",
+  "updated": "2026-12-17T18:43:51Z",
   "odp:source_updated": "2026-09-22T13:24:26Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/septa-routes-stops-locations/",

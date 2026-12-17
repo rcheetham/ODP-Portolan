@@ -139,8 +139,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 99659730,
-      "file:checksum": "12208e7a88c8718daa58e4333cd856e193c496a0ca16905e481d33e3b4d95fba112a"
+      "file:size": 99659104,
+      "file:checksum": "122016feae70af527f95f91c9ee5b80b262011c9451b0e2d2a634ead6550b0902d49"
     },
     "documentation": {
       "href": "./README.md",
@@ -165,7 +165,7 @@
     "li_business_licenses"
   ],
   "version": "2026-12-16",
-  "updated": "2026-12-16T04:14:50Z",
+  "updated": "2026-12-17T18:43:51Z",
   "odp:source_updated": "2026-12-16T04:14:50Z",
   "odp:update_frequency": "daily",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-business-licenses/",

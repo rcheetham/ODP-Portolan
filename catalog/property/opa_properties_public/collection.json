@@ -137,8 +137,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 127722869,
-      "file:checksum": "1220314df0b2ab93ee9b44f5abbe657ae34328b3bc7b177438b405b45d1e7c707343"
+      "file:size": 199192994,
+      "file:checksum": "122033480a63420f1678c9a0925eaf4bb8cfdeff318d293882593f0def7b0427ab5e"
     },
     "documentation": {
       "href": "./README.md",
@@ -163,7 +163,7 @@
     "opa_properties_public"
   ],
   "version": "2026-12-16",
-  "updated": "2026-12-16T04:14:50Z",
+  "updated": "2026-12-17T18:43:51Z",
   "odp:source_updated": "2026-12-16T04:18:24Z",
   "odp:update_frequency": "daily",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/philadelphia-properties-and-assessment-history/",

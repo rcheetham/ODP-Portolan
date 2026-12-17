@@ -122,8 +122,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 13092232,
-      "file:checksum": "1220476b1f1c30619945d9c8221d4d5208632b1916c5a534faa59d940cb75acdd22f"
+      "file:size": 13026820,
+      "file:checksum": "1220d6a4032283886eff3e1b65cd24293e89816fe938da8a5c38b188249fdb0789c6"
     },
     "documentation": {
       "href": "./README.md",
@@ -540,7 +540,7 @@
     "crime_incidents"
   ],
   "version": "2026-12-17",
-  "updated": "2026-12-17T14:00:59Z",
+  "updated": "2026-12-17T18:43:51Z",
   "odp:source_updated": null,
   "odp:update_frequency": "daily",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/crime-incidents/",

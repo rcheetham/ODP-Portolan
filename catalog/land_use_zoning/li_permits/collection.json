@@ -123,8 +123,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 11585065,
-      "file:checksum": "122009a9a1d43df3591184cd95c0e2ec1341269ecc27fff206bed183a5aae4264eea"
+      "file:size": 63152696,
+      "file:checksum": "122074a932fc3ddb5e8d76d25b1b87514ae3c77f9fa8415eff3d1b6ca42deed86fb9"
     },
     "documentation": {
       "href": "./README.md",
@@ -524,7 +524,7 @@
     "li_permits"
   ],
   "version": "2026-12-17",
-  "updated": "2026-12-17T14:00:59Z",
+  "updated": "2026-12-17T18:43:51Z",
   "odp:source_updated": null,
   "odp:update_frequency": "daily",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-building-and-zoning-permits/",

@@ -137,8 +137,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 364709,
-      "file:checksum": "12200faf99ac1454b08d53012ffa45545035eeb0c18ffd73dc4169949641b91714c0"
+      "file:size": 1102802,
+      "file:checksum": "1220525456b6379c31535b60ccd94a972dd7b3fc6136679ce4ce0b83126f31d3b88a"
     },
     "documentation": {
       "href": "./README.md",
@@ -163,7 +163,7 @@
     "polling_places"
   ],
   "version": "2026-12-16",
-  "updated": "2026-12-16T04:14:50Z",
+  "updated": "2026-12-17T18:43:51Z",
   "odp:source_updated": "2026-12-16T04:24:11Z",
   "odp:update_frequency": "continuously updated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/polling-places/",

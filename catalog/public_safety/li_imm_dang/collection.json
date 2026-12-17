@@ -138,8 +138,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 53107,
-      "file:checksum": "122059ac15276b21de1c20b09d28765e1e67d22bf4edf87be0efe6b4d9bf0b41e85a"
+      "file:size": 220250,
+      "file:checksum": "12206ad9df7380a5e3e02438b05ba41f3bfc6c4cf09e707a4a475dc160aff3cf8356"
     },
     "documentation": {
       "href": "./README.md",
@@ -164,7 +164,7 @@
     "li_imm_dang"
   ],
   "version": "2026-12-16",
-  "updated": "2026-12-16T04:14:50Z",
+  "updated": "2026-12-17T18:43:51Z",
   "odp:source_updated": "2026-12-16T04:18:14Z",
   "odp:update_frequency": "daily",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-code-violations/",

@@ -138,8 +138,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 8515133,
-      "file:checksum": "1220206d103aa330fd5eb68c3f642f04e01130afb93633dfcfa33de4a1d5004a8486"
+      "file:size": 8515160,
+      "file:checksum": "1220993c237293fcaaf0402854b58936d7bb842d0d0a7a3a48ed2f0f79e7113551ab"
     },
     "documentation": {
       "href": "./README.md",
@@ -164,7 +164,7 @@
     "ppr_tree_inventory"
   ],
   "version": "2026-12-10",
-  "updated": "2026-12-10T18:51:51Z",
+  "updated": "2026-12-17T18:43:51Z",
   "odp:source_updated": "2026-11-03T21:45:56Z",
   "odp:update_frequency": "yearly",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/philadelphia-tree-inventory/",

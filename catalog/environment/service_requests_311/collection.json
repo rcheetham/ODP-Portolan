@@ -124,8 +124,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 22692129,
-      "file:checksum": "1220f378d4b73615e0bb92522056f7ee7075fb4844f15a3d70e9440376e7730b1475"
+      "file:size": 22615512,
+      "file:checksum": "12205d8c37a52ef72ab6edb14d4a959d59e8477bca4642e4413d69164be98ae69718"
     },
     "documentation": {
       "href": "./README.md",
@@ -372,7 +372,7 @@
     "service_requests_311"
   ],
   "version": "2026-12-17",
-  "updated": "2026-12-17T14:00:59Z",
+  "updated": "2026-12-17T18:43:51Z",
   "odp:source_updated": "2026-12-15T09:01:26Z",
   "odp:update_frequency": "daily",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/311-service-and-information-requests/",

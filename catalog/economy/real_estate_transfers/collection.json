@@ -124,8 +124,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 19624813,
-      "file:checksum": "12200bef0dcecdea99a112d68db9b916958c295939797a9c5d521c3804a2455e261a"
+      "file:size": 9222728,
+      "file:checksum": "1220ccea82ed7d09e350b1a6d1471484e1266eb3b9f1a4f2023d13c8858fb35ce149"
     },
     "documentation": {
       "href": "./README.md",
@@ -1086,7 +1086,7 @@
     "real_estate_transfers"
   ],
   "version": "2026-12-17",
-  "updated": "2026-12-17T14:00:59Z",
+  "updated": "2026-12-17T18:43:51Z",
   "odp:source_updated": null,
   "odp:update_frequency": "daily",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/real-estate-transfers/",

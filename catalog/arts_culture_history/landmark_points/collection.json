@@ -138,8 +138,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 166648,
-      "file:checksum": "122045b5ece597d1d5369629ba07ca65bef1bb1260c7a19b58b001456eb06f8d5059"
+      "file:size": 822761,
+      "file:checksum": "12202f90ab25e3d7940e2bb689ca6ea81e5ded28b113ee258d95fa43e7750842ed26"
     },
     "documentation": {
       "href": "./README.md",
@@ -164,7 +164,7 @@
     "landmark_points"
   ],
   "version": "2026-12-10",
-  "updated": "2026-12-10T18:51:51Z",
+  "updated": "2026-12-17T18:43:51Z",
   "odp:source_updated": "2026-11-16T18:52:19Z",
   "odp:update_frequency": "unstated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/city-landmarks/",

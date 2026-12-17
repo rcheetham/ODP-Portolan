@@ -137,8 +137,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 25058,
-      "file:checksum": "1220ee83192b5abcddae3f68b53c321bdca0952575273db3e637634be8f522867e4c"
+      "file:size": 69981,
+      "file:checksum": "12204016d272ea279fece20b62d2ce01f3a3d66e097e99f67be3190132f7be6be97c"
     },
     "documentation": {
       "href": "./README.md",
@@ -163,7 +163,7 @@
     "septa_regional_rail_stations"
   ],
   "version": "2026-12-10",
-  "updated": "2026-12-10T22:39:39Z",
+  "updated": "2026-12-17T18:43:51Z",
   "odp:source_updated": "2026-10-30T19:45:58Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/septa-routes-stops-locations/",

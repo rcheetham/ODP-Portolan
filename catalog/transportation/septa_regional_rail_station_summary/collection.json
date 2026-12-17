@@ -137,8 +137,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 145370,
-      "file:checksum": "12204ce7a78ae10a7eadb333ff6e6b23bbad1905337725855d8578d050a5abad83f5"
+      "file:size": 405734,
+      "file:checksum": "1220e2518f63a0fadc8a93043f186eb46566bf0d7315cfa19d6db9ef6043aa4d2992"
     },
     "documentation": {
       "href": "./README.md",
@@ -163,7 +163,7 @@
     "septa_regional_rail_station_summary"
   ],
   "version": "2026-12-10",
-  "updated": "2026-12-10T22:39:39Z",
+  "updated": "2026-12-17T18:43:51Z",
   "odp:source_updated": "2025-07-11T15:17:26Z",
   "odp:update_frequency": "every six months",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/septa-ridership-statistics/",

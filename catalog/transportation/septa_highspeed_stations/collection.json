@@ -137,8 +137,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 8597,
-      "file:checksum": "1220a34b02ce2bd72ea649cd126151a904fc3eb31d7ebf4dd6432073623419e5c687"
+      "file:size": 25924,
+      "file:checksum": "12209322a6e917e29e923ab0786946d47313a7eb68c238da371d425b781cbfa689dd"
     },
     "documentation": {
       "href": "./README.md",
@@ -163,7 +163,7 @@
     "septa_highspeed_stations"
   ],
   "version": "2026-12-10",
-  "updated": "2026-12-10T22:39:39Z",
+  "updated": "2026-12-17T18:43:51Z",
   "odp:source_updated": "2026-04-01T15:43:56Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/septa-routes-stops-locations/",

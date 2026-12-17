@@ -137,8 +137,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 7219,
-      "file:checksum": "1220833710024b3bf09c6be57ace69700712859194f2ff6472c3fd40276adb63cbf5"
+      "file:size": 21255,
+      "file:checksum": "12203b9671834ddedd7d624b5f84de86b97e15d51075d35e06f9100ab944e9024e33"
     },
     "documentation": {
       "href": "./README.md",
@@ -163,7 +163,7 @@
     "septa_trolley_stations"
   ],
   "version": "2026-12-10",
-  "updated": "2026-12-10T22:39:39Z",
+  "updated": "2026-12-17T18:43:51Z",
   "odp:source_updated": "2026-04-01T15:57:24Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/septa-routes-stops-locations/",
