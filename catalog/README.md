@@ -41,9 +41,11 @@ source and publishes a new version when the data changes. Earlier versions stay
 readable. The tooling is at
 [rcheetham/ODP-Portolan](https://github.com/rcheetham/ODP-Portolan).
 
-The collection thumbnails draw each default style over the Esri World Light
-Gray Canvas basemap. Basemap: Esri, HERE, Garmin, © OpenStreetMap
-contributors, and the GIS user community.
+The collection thumbnails draw each default style over the
+[Portolan light](https://tiles.portolan-sdi.org/basemaps/styles/portolan-light.json)
+basemap style, with tiles from the
+[Protomaps OpenStreetMap PMTiles](https://source.coop/protomaps/openstreetmap).
+Basemap: © OpenStreetMap contributors, Protomaps.
 
 ## Access
 

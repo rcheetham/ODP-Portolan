@@ -32,6 +32,10 @@ on:
         description: "Rebuild point layer tiles from the published data; no probe, no extract"
         type: boolean
         default: false
+      rethumb:
+        description: "Re-render every layer thumbnail, such as after a basemap change"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -124,8 +128,11 @@ jobs:
       # it (PTL-VIZ-001). The PMTiles only exist after its first extract, so
       # the thumbnail is drawn here, from the staged file.
       - name: Render missing thumbnails
+        env:
+          RETHUMB: ${{ inputs.rethumb }}
         run: |
-          todo=$(python tools/thumbnails.py --list)
+          force=""; [ "$RETHUMB" = "true" ] && force="--force"
+          todo=$(python tools/thumbnails.py --list $force)
           if [ -z "$todo" ]; then echo "every layer collection has a thumbnail"; exit 0; fi
           CHIITILER_PORT=13579 CHIITILER_CACHE_METHOD=none \
             npx --yes chiitiler@2.0.6 > "$RUNNER_TEMP/chiitiler.log" 2>&1 &
@@ -133,7 +140,7 @@ jobs:
             curl -sf -o /dev/null http://127.0.0.1:13579/health && break
             sleep 1
           done
-          python tools/thumbnails.py || { tail -20 "$RUNNER_TEMP/chiitiler.log"; exit 1; }
+          python tools/thumbnails.py $force || { tail -20 "$RUNNER_TEMP/chiitiler.log"; exit 1; }
           {
             echo "### New thumbnails to review"
             echo "$todo" | sed 's/^/- /'

@@ -32,7 +32,6 @@ Needs a chiitiler server (``npx chiitiler``, Node 24.22 or newer) on
 from __future__ import annotations
 
 import argparse
-import hashlib
 import json
 import math
 import os
@@ -58,11 +57,10 @@ TARGET_ASPECT, MARGIN, MAX_CONTEXT = 1.5, 0.05, 2.5
 BOUNDARY_WORDS = ("boundar", "border", "limit", "district", "ward", "division",
                   "precinct", "zone", "tract", "county", "city", "watershed",
                   "region", "block_group")
-BASEMAPS = (
-    "https://services.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
-    "https://services.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}",
-)
-BASEMAP_OPACITY = 0.55
+# The Portolan light style, drawn from the Protomaps OpenStreetMap PMTiles.
+BASEMAP_STYLE = "https://tiles.portolan-sdi.org/basemaps/styles/portolan-light.json"
+BASEMAP_PMTILES = "https://data.source.coop/protomaps/openstreetmap/v4.pmtiles"
+BASEMAP_MAXZOOM = 15
 USER_AGENT = "odp-portolan-thumbnails (+https://github.com/rcheetham/ODP-Portolan)"
 
 
@@ -159,8 +157,12 @@ def pmtiles_zooms(path: Path) -> tuple[int, int]:
     return head[100], head[101]
 
 
-def build_styles(style: dict, pmtiles: Path, basemap: str | None) -> dict:
-    """The render, probe and blank styles. Symbol layers need glyphs, so they go."""
+def build_styles(style: dict, pmtiles: Path, basemap: dict | None) -> dict:
+    """The render, probe and blank styles.
+
+    The collection's symbol layers go, because its style names no glyphs.
+    The basemap keeps its labels, because its style names its own glyphs.
+    """
     minz, maxz = pmtiles_zooms(pmtiles)
     url = pmtiles.resolve().as_posix()
 
@@ -174,36 +176,28 @@ def build_styles(style: dict, pmtiles: Path, basemap: str | None) -> dict:
     white = {"id": "background", "type": "background", "paint": {"background-color": "#ffffff"}}
     base = [white]
     render_sources = dict(sources)
+    extra = {}
     if basemap:
-        render_sources["basemap"] = {"type": "raster", "tiles": [basemap], "tileSize": 256}
-        base.append({"id": "basemap", "type": "raster", "source": "basemap",
-                     "paint": {"raster-opacity": BASEMAP_OPACITY}})
+        render_sources["basemap"] = {"type": "vector", "minzoom": 0, "maxzoom": BASEMAP_MAXZOOM,
+                                     "tiles": [f"pmtiles://{BASEMAP_PMTILES}/{{z}}/{{x}}/{{y}}"]}
+        base += [{**l, "id": f"basemap-{l['id']}", "source": "basemap"} if "source" in l
+                 else {**l, "id": f"basemap-{l['id']}"} for l in basemap["layers"]]
+        extra = {k: basemap[k] for k in ("glyphs", "sprite") if k in basemap}
     return {
-        "render": {**style, "sources": render_sources, "layers": base + layers},
+        "render": {**style, **extra, "sources": render_sources, "layers": base + layers},
         "probe": {**style, "sources": sources, "layers": [white] + layers},
         "blank": {"version": 8, "sources": {}, "layers": [white]},
     }
 
 
-def pick_basemap() -> str | None:
-    """The first basemap that serves two different tiles, or None for white.
-
-    A provider that moved behind an API key answers 200 with one placeholder
-    image for every tile. Two distant tiles that hash the same expose it.
-    """
-    for template in BASEMAPS:
-        digests = set()
-        for z, x, y in ((13, 4093, 2723), (13, 7276, 3225)):
-            url = template.replace("{z}", str(z)).replace("{x}", str(x)).replace("{y}", str(y))
-            try:
-                req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-                with urllib.request.urlopen(req, timeout=20) as r:
-                    digests.add(hashlib.sha256(r.read()).hexdigest())
-            except OSError:
-                break
-        if len(digests) == 2:
-            return template
-    return None
+def pick_basemap() -> dict | None:
+    """The basemap style, or None to render on white when it cannot be read."""
+    try:
+        req = urllib.request.Request(BASEMAP_STYLE, headers={"User-Agent": USER_AGENT})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            return json.load(r)
+    except (OSError, ValueError):
+        return None
 
 
 def clip(server: str, style: dict, bbox: list[float], size: int, ext: str, quality: int) -> bytes:
@@ -305,7 +299,7 @@ def main() -> int:
 
     server = os.environ.get("CHIITILER_URL", "http://127.0.0.1:13579")
     basemap = pick_basemap()
-    print(f"basemap: {basemap or 'none, rendering on white'}")
+    print(f"basemap: {BASEMAP_STYLE if basemap else 'none, rendering on white'}")
     failed = []
     with tempfile.TemporaryDirectory() as tmp:
         for name in todo:
