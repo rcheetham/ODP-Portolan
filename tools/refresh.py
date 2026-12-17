@@ -161,8 +161,36 @@ def download(url: str, out: Path) -> None:
         shutil.copyfileobj(response, fh)
 
 
+# A point layer up to this many rows keeps every point at every zoom.
+ALL_POINTS_MAX = 50_000
+# A larger point layer thins from this zoom up, not from its max zoom.
+POINT_BASE_ZOOM = 12
+
+
+def point_args(parquet: Path) -> list[str]:
+    """The tippecanoe flags that keep a point layer visible at city zoom.
+
+    tippecanoe thins points by 2.5x per zoom below its base zoom, which is
+    the max zoom (16 for a city layer). At zoom 10 that leaves well under
+    1 point in 100. Polygons and lines keep the defaults.
+    """
+    import pyarrow.parquet as pq
+
+    meta = pq.ParquetFile(parquet).metadata
+    geo = json.loads((meta.metadata or {}).get(b"geo", b"{}"))
+    kinds = set(geo.get("columns", {}).get("geometry", {}).get("geometry_types", []))
+    if not kinds or not kinds <= {"Point", "MultiPoint"}:
+        return []
+    if meta.num_rows <= ALL_POINTS_MAX:
+        return ["-r1"]
+    return [f"-B{POINT_BASE_ZOOM}"]
+
+
 def make_pmtiles(parquet: Path, out: Path, layer: str) -> None:
     """Build PMTiles the way ``portolan add --pmtiles`` built the originals.
+
+    Point layers also get ``point_args``. gpio has no option for them, so
+    they are appended to the tippecanoe command gpio builds.
 
     tippecanoe writes a progress line per tile to the inherited stderr, tens
     of kilobytes for one small layer. The output goes to a file and is shown
@@ -170,7 +198,14 @@ def make_pmtiles(parquet: Path, out: Path, layer: str) -> None:
     """
     import os
 
+    import geoparquet_io.core.pmtiles as gpio_pmtiles
     from geoparquet_io.api.ops import create_pmtiles
+
+    extra = point_args(parquet)
+    build = gpio_pmtiles._build_tippecanoe_command
+    # shortcut: wraps a private gpio function, pinned in requirements-refresh.txt.
+    # Replace it when gpio takes extra tippecanoe flags.
+    gpio_pmtiles._build_tippecanoe_command = lambda *a, **k: build(*a, **k) + extra
 
     with tempfile.TemporaryFile() as log:
         saved = os.dup(2), os.dup(1)
@@ -185,6 +220,7 @@ def make_pmtiles(parquet: Path, out: Path, layer: str) -> None:
             tail = log.read().decode(errors="replace")[-3000:]
             raise RuntimeError(f"PMTiles build failed: {exc}\n{tail}") from exc
         finally:
+            gpio_pmtiles._build_tippecanoe_command = build
             os.dup2(saved[0], 2)
             os.dup2(saved[1], 1)
             os.close(saved[0])
@@ -364,6 +400,39 @@ def refresh_years(ctx: Context, collection: str, probe: arcgis.SourceState,
     return "; ".join(retired + [f"version {label}: {', '.join(changed)}"])
 
 
+def retile(ctx: Context, collection: str) -> str:
+    """Build the tiles again from the published file, with no new data version.
+
+    For a yearly collection the tiles cover the newest year, as a refresh
+    builds them. The tiles asset records the new size and checksum.
+    """
+    doc = stac.load(ctx.catalog, collection)
+    tiles = doc["assets"].get(f"{collection}-tiles")
+    data = stac.newest_data(doc, collection)
+    if tiles is None or "href" not in data:
+        return "no tiles or no published data"
+    folder = stac.rel(ctx.catalog, collection)
+    with tempfile.TemporaryDirectory(prefix=f"retile-{collection}-") as tmp:
+        parquet = Path(tmp) / f"{collection}.parquet"
+        download(data["href"], parquet)
+        if stac.multihash(parquet) != data["file:checksum"]:
+            raise RuntimeError(f"{collection}: {data['href']} does not match its checksum")
+        flags = point_args(parquet)
+        if not flags:
+            return "not a point layer"
+        out = ctx.data / folder / f"{collection}.pmtiles"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        try:
+            make_pmtiles(parquet, out, collection)
+        except Exception:
+            out.unlink(missing_ok=True)  # never upload a partial archive
+            raise
+    tiles.update(stac.file_fields(out))
+    doc["updated"] = ctx.stamp
+    stac.write_json(ctx.catalog / folder / "collection.json", doc)
+    return f"tiles rebuilt with {' '.join(flags)}"
+
+
 class StyleError(Exception):
     def __init__(self, problems: list[str]):
         super().__init__("\n".join(problems))
@@ -401,6 +470,9 @@ def main() -> int:
                         help="ignore min_days and the source edit date")
     parser.add_argument("--dry-run", action="store_true",
                         help="print what is due and stop")
+    parser.add_argument("--retile", action="store_true",
+                        help="rebuild the tiles of point layers from the published data; "
+                             "no probe and no extract")
     parser.add_argument("--report", type=Path,
                         help="write the outcome per collection as JSON")
     args = parser.parse_args()
@@ -417,7 +489,17 @@ def main() -> int:
 
     state = load_state()
     report: dict[str, dict] = {}
-    for name in names:
+    for name in names if args.retile else []:
+        if sources["collections"][name]["kind"] != "layer":
+            continue
+        try:
+            detail = retile(ctx, name)
+            report[name] = {"status": "ok", "detail": detail}
+        except Exception:  # noqa: BLE001 - report, go on
+            report[name] = {"status": "error", "detail": traceback.format_exc()}
+        print(f"     {name:24} {report[name]['status']}: "
+              f"{report[name]['detail'].splitlines()[-1]}", flush=True)
+    for name in [] if args.retile else names:
         # A source that is down fails only its own collection. The others
         # still run, and the report still gets written.
         try:

@@ -448,6 +448,23 @@ with tempfile.TemporaryDirectory() as tmp:
           "repair keeps the source coordinate columns")
     check(repair_geometries(path) == (0, 3, 0), "a second repair changes nothing")
 
+# Point layers keep their points at city zoom; other layers keep the defaults.
+with tempfile.TemporaryDirectory() as tmp:
+    import pyarrow as pa
+    import pyarrow.parquet as pq
+
+    def geo_file(name, kinds, rows):
+        geo = json.dumps({"columns": {"geometry": {"geometry_types": kinds}}})
+        path = Path(tmp) / name
+        pq.write_table(pa.table({"id": range(rows)}).replace_schema_metadata({"geo": geo}), path)
+        return path
+
+    check(refresh.point_args(geo_file("a", ["Point"], 10)) == ["-r1"], "a small point layer keeps every point")
+    check(refresh.point_args(geo_file("b", ["Point"], refresh.ALL_POINTS_MAX + 1)) == ["-B12"],
+          "a large point layer thins from zoom 12")
+    check(refresh.point_args(geo_file("c", ["Polygon"], 10)) == [], "a polygon layer keeps the defaults")
+    check(refresh.point_args(geo_file("d", [], 10)) == [], "unknown geometry keeps the defaults")
+
 if errors:
     print("\n".join(f"error  {e}" for e in errors))
     raise SystemExit(1)

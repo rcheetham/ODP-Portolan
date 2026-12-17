@@ -28,6 +28,10 @@ on:
         description: "Print what is due and stop"
         type: boolean
         default: false
+      retile:
+        description: "Rebuild point layer tiles from the published data; no probe, no extract"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -92,12 +96,14 @@ jobs:
           ONLY: ${{ inputs.only }}
           FORCE: ${{ inputs.force }}
           DRY_RUN: ${{ inputs.dry_run }}
+          RETILE: ${{ inputs.retile }}
         run: |
           mkdir -p "$PUBLISH_DATA_DIR"
           args=(--report refresh-report.json)
           [ -n "$ONLY" ] && args+=(--only "$ONLY")
           [ "$FORCE" = "true" ] && args+=(--force)
           [ "$DRY_RUN" = "true" ] && args+=(--dry-run)
+          [ "$RETILE" = "true" ] && args+=(--retile)
           set +e
           python tools/refresh.py "${args[@]}"
           code=$?

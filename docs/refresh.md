@@ -285,6 +285,20 @@ export PUBLISH_DATA_DIR=../refresh-staging
 .venv/bin/python3 tools/refresh.py --only dor_parcel
 ```
 
+### Point layer tiles
+
+tippecanoe thins points by 2.5x per zoom below its base zoom. Its default base
+zoom is the max zoom, 16 for a city layer. At zoom 10, polling places kept
+10 of 1,703 points. `make_pmtiles` in `tools/refresh.py` adds flags for a
+point layer:
+
+- Up to `ALL_POINTS_MAX` rows (50,000): `-r1`. Every point shows at every zoom.
+- More rows: `-B12`. Points thin only below zoom 12.
+
+Polygon and line layers keep the defaults. `--retile` rebuilds the tiles of
+every point layer from the published GeoParquet. It sends no request to a
+source and records no data version. The workflow input `retile` runs it.
+
 `--force` ignores `min_days` and the edit date. It still records no version
 when the rows are unchanged.
 
