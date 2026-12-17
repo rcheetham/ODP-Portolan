@@ -141,15 +141,22 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/year=2014/service_requests_311.parquet",
-      "version": "2026-12-17",
-      "created": "2026-12-17T14:00:59Z",
+      "version": "2026-12-17-3",
+      "created": "2026-12-17T21:04:28Z",
       "odp:source_updated": "2026-07-01T03:20:01Z",
       "table:row_count": 87247,
-      "odp:content_hash": "803891620664892362399403:87247",
+      "odp:bbox": [
+        -97.426682,
+        39.48283,
+        -74.958342,
+        42.009524
+      ],
+      "odp:content_hash": "803900584376486408952883:87247",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 4437,
-      "file:size": 5684334,
-      "file:checksum": "122008b361dc87320b1d8cff5666a1072ff696f879a6afcf8f4b9f098829814bfadf"
+      "odp:emptied_geometries": 3,
+      "file:size": 5672846,
+      "file:checksum": "122016905486ca90961567e2297e4905da0c6661a33951a495c4681a13ab53bde5cb"
     },
     "service_requests_311-2016": {
       "type": "application/vnd.apache.parquet",
@@ -166,7 +173,13 @@
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 392109,
       "file:size": 18627339,
-      "file:checksum": "12208279e217051ce02f5e18066ec0e7aac0a91d406b0c2ef74a481c5ca4ccc9c4bd"
+      "file:checksum": "12208279e217051ce02f5e18066ec0e7aac0a91d406b0c2ef74a481c5ca4ccc9c4bd",
+      "odp:bbox": [
+        -75.278114,
+        39.875271,
+        -74.958866,
+        40.137867
+      ]
     },
     "service_requests_311-2017": {
       "type": "application/vnd.apache.parquet",
@@ -183,7 +196,13 @@
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 358707,
       "file:size": 19236302,
-      "file:checksum": "122047770db65b8c8574a1ccd29a5ca91582ebe5f3c3497f69eb3d16b9b4ceb0272b"
+      "file:checksum": "122047770db65b8c8574a1ccd29a5ca91582ebe5f3c3497f69eb3d16b9b4ceb0272b",
+      "odp:bbox": [
+        -75.274698,
+        39.882402,
+        -74.959417,
+        40.137101
+      ]
     },
     "service_requests_311-2018": {
       "type": "application/vnd.apache.parquet",
@@ -200,7 +219,13 @@
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 288884,
       "file:size": 20998555,
-      "file:checksum": "1220fde48a27ed848d5173d4f6d0e8a7cc097a6eb4750a5da44d61a8e59ed9bfdc60"
+      "file:checksum": "1220fde48a27ed848d5173d4f6d0e8a7cc097a6eb4750a5da44d61a8e59ed9bfdc60",
+      "odp:bbox": [
+        -75.275711,
+        39.874396,
+        -74.958259,
+        40.137459
+      ]
     },
     "service_requests_311-2019": {
       "type": "application/vnd.apache.parquet",
@@ -209,15 +234,22 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/year=2019/service_requests_311.parquet",
-      "version": "2026-12-17",
-      "created": "2026-12-17T14:00:59Z",
+      "version": "2026-12-17-3",
+      "created": "2026-12-17T21:04:28Z",
       "odp:source_updated": "2026-12-14T18:01:15Z",
       "table:row_count": 537899,
-      "odp:content_hash": "4961600559952620327079204:537899",
+      "odp:bbox": [
+        -106.401761,
+        31.798323,
+        -74.959341,
+        40.137508
+      ],
+      "odp:content_hash": "4961589249429139477740420:537899",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 281331,
-      "file:size": 21825834,
-      "file:checksum": "12206ea6ccc44efa5b2aaa0d2a0ff372cf351d5105743fbce14ea3e30c8ab0d12742"
+      "odp:emptied_geometries": 2,
+      "file:size": 21512138,
+      "file:checksum": "12203343d9a3deb3f00e19a2a976b6a69d9ff8ca703ae67ffcdf1bfe4517ee0f29a4"
     },
     "service_requests_311-2020": {
       "type": "application/vnd.apache.parquet",
@@ -515,6 +547,40 @@
       "odp:null_geometries": 279726,
       "file:size": 16373150,
       "file:checksum": "12204560cfe415e50a00053475f757836ca81bea06c49499ed8370e0d6b983b3211c"
+    },
+    "version-2014-2026-12-17": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/versions/2014/2026-12-17.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "service_requests_311-2014 as extracted on 2026-12-17",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-07-01T03:20:01Z",
+      "table:row_count": 87247,
+      "odp:content_hash": "803891620664892362399403:87247",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 4437,
+      "file:size": 5684334,
+      "file:checksum": "122008b361dc87320b1d8cff5666a1072ff696f879a6afcf8f4b9f098829814bfadf"
+    },
+    "version-2019-2026-12-17": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/versions/2019/2026-12-17.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "service_requests_311-2019 as extracted on 2026-12-17",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-14T18:01:15Z",
+      "table:row_count": 537899,
+      "odp:content_hash": "4961600559952620327079204:537899",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 281331,
+      "file:size": 21825834,
+      "file:checksum": "12206ea6ccc44efa5b2aaa0d2a0ff372cf351d5105743fbce14ea3e30c8ab0d12742"
     }
   },
   "partition:scheme": "hive",
@@ -539,9 +605,9 @@
   "pmtiles:layers": [
     "service_requests_311"
   ],
-  "version": "2026-12-17-2",
-  "updated": "2026-12-17T19:02:02Z",
-  "odp:source_updated": "2026-12-17T09:02:03Z",
+  "version": "2026-12-17-3",
+  "updated": "2026-12-17T21:04:28Z",
+  "odp:source_updated": "2026-12-14T18:01:15Z",
   "odp:update_frequency": "daily",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/311-service-and-information-requests/",
   "partition:file_count": 12,
