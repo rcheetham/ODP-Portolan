@@ -222,11 +222,12 @@
     "thumbnail": {
       "href": "./li_building_footprints.thumb.jpg",
       "type": "image/jpeg",
-      "file:size": 264539,
-      "file:checksum": "122076fa9f13a4cbae0e5e2607345a44fe6c73247c09250e984a8ee7b45e83f2d55f",
+      "file:size": 291104,
+      "file:checksum": "1220af06324d10e0f5fc69b19268296e2cfebb910caec88fa3de8f5793865f65199c",
       "roles": [
         "thumbnail"
-      ]
+      ],
+      "title": "Building Footprints thumbnail"
     },
     "documentation": {
       "href": "./README.md",

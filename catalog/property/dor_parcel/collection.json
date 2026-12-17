@@ -326,11 +326,12 @@
     "thumbnail": {
       "href": "./dor_parcel.thumb.jpg",
       "type": "image/jpeg",
-      "file:size": 418698,
-      "file:checksum": "12208e028714fa378021ebe8e7b4082610d2cbb8373a5a9eb938170ee8a5f2ff22c7",
+      "file:size": 434460,
+      "file:checksum": "122038eea2eb5e45c7d8dc7b8cde730b994d8acab5e4dbfefc858feb42d4a8d1556d",
       "roles": [
         "thumbnail"
-      ]
+      ],
+      "title": "Property Parcels thumbnail"
     },
     "documentation": {
       "href": "./README.md",

@@ -222,11 +222,12 @@
     "thumbnail": {
       "href": "./vacant_indicators_land.thumb.jpg",
       "type": "image/jpeg",
-      "file:size": 211520,
-      "file:checksum": "12205eefd5108c033c1a43d44c3706d41f2463307a64dcda48073ad1faff9e16deda",
+      "file:size": 249106,
+      "file:checksum": "1220a0acc4435ffd2e9f08aad779a96a23beed50547c005b0633797615d3bacd945f",
       "roles": [
         "thumbnail"
-      ]
+      ],
+      "title": "Vacant Property Indicators — Land thumbnail"
     },
     "documentation": {
       "href": "./README.md",

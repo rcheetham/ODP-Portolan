@@ -222,11 +222,12 @@
     "thumbnail": {
       "href": "./zoning_overlays.thumb.jpg",
       "type": "image/jpeg",
-      "file:size": 132203,
-      "file:checksum": "1220dfcca2b9d90228e805fa364b3ae75db067b84a0838841156ec26536e584418ce",
+      "file:size": 286855,
+      "file:checksum": "12203fb274fc2aa50bfa7709c26ce1aae8d3832230558b0b76b7b4835df2284231be",
       "roles": [
         "thumbnail"
-      ]
+      ],
+      "title": "Zoning Overlays thumbnail"
     },
     "documentation": {
       "href": "./README.md",

@@ -40,10 +40,10 @@
     "spatial": {
       "bbox": [
         [
-          -106.401761,
-          31.798323,
+          -75.281717,
+          39.874328,
           -74.957954,
-          42.009524
+          40.137887
         ]
       ]
     },
@@ -146,10 +146,10 @@
       "odp:source_updated": "2026-07-01T03:20:01Z",
       "table:row_count": 87247,
       "odp:bbox": [
-        -97.426682,
-        39.48283,
+        -75.281717,
+        39.875271,
         -74.958342,
-        42.009524
+        40.137244
       ],
       "odp:content_hash": "803900584376486408952883:87247",
       "odp:repaired_geometries": 0,
@@ -239,8 +239,8 @@
       "odp:source_updated": "2026-12-14T18:01:15Z",
       "table:row_count": 537899,
       "odp:bbox": [
-        -106.401761,
-        31.798323,
+        -75.275711,
+        39.875271,
         -74.959341,
         40.137508
       ],
@@ -425,8 +425,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 282838,
-      "file:checksum": "1220eeeb35098d91f6b18c132f5cd35deb8f3db5a551cdb6cdee0734977c55ce1b8f",
+      "file:size": 298856,
+      "file:checksum": "122052ec597d4c11b41ec7fa1180fe15f7234e75859ea3a3471fb5bacec26c6197f2",
       "title": "311 Service and Information Requests thumbnail"
     },
     "version-2020-2026-12-17": {

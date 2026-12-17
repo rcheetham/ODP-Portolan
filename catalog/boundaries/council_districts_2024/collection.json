@@ -196,11 +196,12 @@
     "thumbnail": {
       "href": "./council_districts_2024.thumb.jpg",
       "type": "image/jpeg",
-      "file:size": 83435,
-      "file:checksum": "122085281fa19e9e1d07a0472b56c3e732ef3748050978a55487b18a866bc6d2bccd",
+      "file:size": 248229,
+      "file:checksum": "12207e5989ead1401adbc727b60999fbbce69cd56fb8514c990f00de5631002188a5",
       "roles": [
         "thumbnail"
-      ]
+      ],
+      "title": "City Council Districts (2024) thumbnail"
     },
     "documentation": {
       "href": "./README.md",

@@ -222,11 +222,12 @@
     "thumbnail": {
       "href": "./vacant_indicators_bldg.thumb.jpg",
       "type": "image/jpeg",
-      "file:size": 181692,
-      "file:checksum": "12203460e1b6b79b2efdd375c163d49f9845573a856c61db7e1188a8af8202f54ca2",
+      "file:size": 216623,
+      "file:checksum": "12204efc27e5750340b5e1e0d40b6a4f5b732c8450dd267f68910bd6bf2566ca89af",
       "roles": [
         "thumbnail"
-      ]
+      ],
+      "title": "Vacant Property Indicators — Buildings thumbnail"
     },
     "documentation": {
       "href": "./README.md",

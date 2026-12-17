@@ -38,10 +38,10 @@
     "spatial": {
       "bbox": [
         [
-          -80.502372,
-          0.0,
-          0.0,
-          42.224336
+          -75.280307,
+          39.874649,
+          -74.957585,
+          40.137694
         ]
       ]
     },
@@ -576,10 +576,10 @@
       "odp:source_updated": null,
       "table:row_count": 160388,
       "odp:bbox": [
-        -80.502372,
+        -75.274361,
         39.876883,
         -74.957841,
-        42.224336
+        40.135456
       ],
       "odp:content_hash": "1480241101309294536407229:160388",
       "odp:repaired_geometries": 0,
@@ -601,8 +601,8 @@
       "table:row_count": 152555,
       "odp:bbox": [
         -75.274212,
-        0.0,
-        0.0,
+        39.876875,
+        -74.957585,
         40.137177
       ],
       "odp:content_hash": "1410762791847896539661771:152555",
@@ -625,8 +625,8 @@
       "table:row_count": 147369,
       "odp:bbox": [
         -75.274312,
-        0.0,
-        0.0,
+        39.875384,
+        -74.957585,
         40.136341
       ],
       "odp:content_hash": "1356285664996830895230173:147369",
@@ -642,8 +642,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 220431,
-      "file:checksum": "122072509465b088f522eb68847cb9bd1ed4d926af6ea58b4a9e1900fe3cca57dd85",
+      "file:size": 226981,
+      "file:checksum": "1220f6dd03f0e88c3cb594e3fae7960d1778efa721f23256b59eb0e7c608b810bdd1",
       "title": "Crime Incidents thumbnail"
     },
     "version-__HIVE_DEFAULT_PARTITION__-2026-12-17": {
