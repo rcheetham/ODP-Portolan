@@ -20,8 +20,14 @@ a message until you set that key.
 
 Two gates decide what uploads. The path gate admits only files under
 ``data_dir``. The extension gate admits only the suffixes in
-PUBLISHABLE_SUFFIXES. Both apply. It never deletes, exactly as ``publish.py``
-never deletes.
+PUBLISHABLE_SUFFIXES. Both apply.
+
+**It deletes only a retired year.** ``tools/refresh.py`` retires a year of
+a yearly collection that the source no longer holds, when ``retire_years``
+in ``sources.json`` lists it. It archives the year's file and writes the
+current key and the archive key to ``deletions.txt`` in the staged folder.
+This script deletes a listed key only when the key is a ``year=`` file and
+the archive key is already in the bucket. It deletes nothing else.
 
 **It never replaces an archived version.** A file under a ``versions/``
 folder that already exists in the bucket is refused, even with ``--force``,
@@ -43,6 +49,7 @@ every later run. Use ``--force`` to re-upload the data and clear that state.
 from __future__ import annotations
 
 import argparse
+import re
 import sys
 from pathlib import Path
 
@@ -57,6 +64,7 @@ from publish import (  # noqa: E402
     is_unchanged,
     load_config,
     remote_index,
+    s3_client,
     split_s3_uri,
     unedited_sentinels,
     upload_all,
@@ -132,6 +140,43 @@ def collect_data_uploads(
     return uploads
 
 
+DELETIONS = "deletions.txt"  # written by tools/refresh.py when it retires a year
+YEAR_FILE = re.compile(r"(^|/)year=[^/]+/[^/]+\.parquet$")
+
+
+def staged_deletions(base: Path, prefix: str) -> list[tuple[str, str]]:
+    """The (current key, archive key) pairs that the staged folders list.
+
+    A line that names anything but a ``year=`` file, or an archive outside
+    ``versions/``, stops the script.
+    """
+    pairs = []
+    for path in sorted(base.rglob(DELETIONS)):
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if not line.strip():
+                continue
+            current, archive = line.split()
+            if not YEAR_FILE.search(current) or not is_archive(archive):
+                sys.exit(f"{path}: refusing to delete {current} for archive {archive}")
+            pairs.append(tuple(f"{prefix}/{k}" if prefix else k for k in (current, archive)))
+    return pairs
+
+
+def delete_retired(session, bucket: str, pairs: list[tuple[str, str]]) -> int:
+    """Delete each retired current file whose archive is in the bucket."""
+    client = s3_client(session)
+    for current, archive in pairs:
+        try:
+            client.head_object(Bucket=bucket, Key=archive)
+        except Exception as exc:  # noqa: BLE001 - keep the current file
+            print(f"kept {current}: archive {archive} is not in the bucket ({exc})",
+                  file=sys.stderr)
+            return 1
+        client.delete_object(Bucket=bucket, Key=current)
+        print(f"deleted {current}; its archive is {archive}")
+    return 0
+
+
 def is_archive(key: str) -> bool:
     return "/versions/" in f"/{key}"
 
@@ -152,7 +197,7 @@ def overwritten_archives(
 def main() -> int:
     parser = argparse.ArgumentParser(
         description="Upload staged data files to the catalog's bucket prefix.",
-        epilog="Dry run by default. Never deletes.",
+        epilog="Dry run by default. Deletes only a retired year, after its archive.",
     )
     parser.add_argument(
         "--confirm", action="store_true", help="actually upload"
@@ -177,7 +222,8 @@ def main() -> int:
 
     bucket, prefix = split_s3_uri(config["write_prefix"])
     uploads = collect_data_uploads(config)
-    if not uploads:
+    deletions = staged_deletions(base, prefix)
+    if not uploads and not deletions:
         print(f"nothing under {base}/ to upload", file=sys.stderr)
         return 1
 
@@ -197,17 +243,19 @@ def main() -> int:
     print(f"aws profile: {config.get('profile') or '(default session)'}")
     print(f"suffixes:    {', '.join(sorted(PUBLISHABLE_SUFFIXES))}")
     print(f"{len(uploads)} file(s) staged, {len(changed)} to upload")
-    print("this never deletes; removing a file here does not unpublish it")
+    print("this deletes only retired years; removing a file here does not unpublish it")
 
     if not args.confirm:
         for upload in changed[:20]:
             print(f"  would upload  {upload.key}")
         if len(changed) > 20:
             print(f"  ... and {len(changed) - 20} more")
+        for current, archive in deletions:
+            print(f"  would delete  {current}, after {archive}")
         print("\ndry run. re-run with --confirm to upload.")
         return 0
 
-    if not changed:
+    if not changed and not deletions:
         print("nothing to upload")
         return 0
 
@@ -235,7 +283,7 @@ def main() -> int:
             print(f"  {key}", file=sys.stderr)
         return 1
     print(f"\nuploaded {len(changed)} file(s)")
-    return 0
+    return delete_retired(session, bucket, deletions) if deletions else 0
 
 
 if __name__ == "__main__":

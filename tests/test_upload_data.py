@@ -232,6 +232,27 @@ check(overwritten_archives(pending, {}) == [],
 check(is_archive("p/land_use/versions/2026-08-26.parquet"), "versions/ is an archive")
 check(not is_archive("p/land_use/land_use.parquet"), "the current file is not")
 
+# A retired year is deleted only when its line names a year file and an archive.
+with tempfile.TemporaryDirectory() as tmp:
+    base = Path(tmp)
+    (base / "t" / "c").mkdir(parents=True)
+    listed = base / "t" / "c" / upload_data.DELETIONS
+    listed.write_text("t/c/year=__HIVE_DEFAULT_PARTITION__/c.parquet "
+                      "t/c/versions/__HIVE_DEFAULT_PARTITION__/2026-12-17.parquet\n")
+    pairs = upload_data.staged_deletions(base, "p")
+    check(pairs == [("p/t/c/year=__HIVE_DEFAULT_PARTITION__/c.parquet",
+                     "p/t/c/versions/__HIVE_DEFAULT_PARTITION__/2026-12-17.parquet")],
+          f"staged deletions: {pairs}")
+    for bad in ("t/c/c.parquet t/c/versions/2026-12-17.parquet",
+                "t/c/year=2025/c.parquet t/c/year=2024/c.parquet"):
+        listed.write_text(bad + "\n")
+        try:
+            with redirect_stderr(io.StringIO()):
+                upload_data.staged_deletions(base, "p")
+            errors.append(f"a deletion outside the retire rule passed: {bad}")
+        except SystemExit:
+            pass
+
 if errors:
     print("\n".join(f"error  {e}" for e in errors))
     raise SystemExit(1)

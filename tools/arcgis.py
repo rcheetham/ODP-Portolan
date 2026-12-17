@@ -104,19 +104,35 @@ def carto_probe(sources: dict, collection: str) -> SourceState:
     entry = sources["collections"][collection]
     col = entry.get("edit_col")
     newest = f", max({col}) AS edited" if col else ""
+    where = f" WHERE {nonempty(entry['table'])}"
     url = layer_url(sources, collection)
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     if entry.get("mode") == "yearly":
         body = get_json(CARTO_SQL, {"q": (
             f"SELECT extract(year FROM {entry['date_col']})::int AS y, count(*) AS n"
-            f"{newest} FROM {entry['table']} GROUP BY 1")})
+            f"{newest} FROM {entry['table']}{where} GROUP BY 1")})
         years = {NULL_YEAR if r["y"] is None else str(r["y"]):
                  {"count": int(r["n"]), "edited": utc(r.get("edited"))} for r in body["rows"]}
         edits = [y["edited"] for y in years.values() if y["edited"]]
         return SourceState(collection, url, max(edits, default=now),
                            sum(y["count"] for y in years.values()), years)
-    row = get_json(CARTO_SQL, {"q": f"SELECT count(*) AS n{newest} FROM {entry['table']}"})["rows"][0]
+    row = get_json(CARTO_SQL, {"q": f"SELECT count(*) AS n{newest} FROM {entry['table']}{where}"})["rows"][0]
     return SourceState(collection, url, utc(row.get("edited")) or now, int(row["n"]))
+
+
+# Carto's row id and the source's object id fill even an empty row.
+ROW_IDS = {"cartodb_id", "objectid", "the_geom_webmercator"}
+
+
+def nonempty(table: str) -> str:
+    """The SQL condition that keeps a row with at least one value.
+
+    The City's tables hold a few rows with no value but their ids. The
+    mirror leaves them out, and the probe and the extract use the same
+    condition, so their counts agree.
+    """
+    names = get_json(CARTO_SQL, {"q": f"SELECT * FROM {table} LIMIT 0"})["fields"]
+    return "NOT (" + " AND ".join(f"{n} IS NULL" for n in names if n not in ROW_IDS) + ")"
 
 
 def utc(value: str | None) -> str | None:

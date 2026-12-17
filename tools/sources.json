@@ -134,6 +134,9 @@
         39.85,
         -74.94,
         40.15
+      ],
+      "retire_years": [
+        "__HIVE_DEFAULT_PARTITION__"
       ]
     },
     "dor_parcel": {

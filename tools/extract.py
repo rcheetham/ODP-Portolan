@@ -36,7 +36,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from arcgis import CARTO_SQL, fetch_table, get_json, layer_url, load_sources, probe  # noqa: E402
+from arcgis import CARTO_SQL, fetch_table, get_json, layer_url, load_sources, nonempty, probe  # noqa: E402
 from stac_versions import NULL_YEAR  # noqa: E402
 
 
@@ -259,7 +259,9 @@ def extract(collection: str, out: Path, sources: dict | None = None,
     sources = sources or load_sources()
     entry = sources["collections"][collection]
     url = layer_url(sources, collection)
-    where = year_filter(entry["date_col"], year) if year else None
+    where = nonempty(entry["table"]) if entry.get("source") == "carto" else None
+    if year:
+        where = f"({year_filter(entry['date_col'], year)}) AND {where}"
 
     def count() -> int:
         return carto_count(entry["table"], where) if where else probe(sources, collection).count
@@ -275,7 +277,7 @@ def extract(collection: str, out: Path, sources: dict | None = None,
             run([tool("gpio"), "extract", "carto", CARTO_SQL, entry["table"], str(raw),
                  shape, "--skip-hilbert", "--timeout", "1800",
                  *(["--where", where] if where else [])])
-            if where:
+            if year:
                 cast_columns(raw, carto_types(entry["table"]))
             if entry["kind"] == "layer":
                 repaired, nulls, emptied = repair_geometries(raw, entry.get("envelope"))

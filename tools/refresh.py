@@ -104,6 +104,8 @@ def decide(collection: str, entry: dict, probe: arcgis.SourceState,
 
 
 GONE = "gone from the source"
+# The bucket keys upload_data.py deletes, each after its archive is in the bucket.
+DELETIONS = "deletions.txt"
 
 
 def due_years(probe: arcgis.SourceState, years: dict, known: dict) -> dict[str, str]:
@@ -298,9 +300,23 @@ def refresh_years(ctx: Context, collection: str, probe: arcgis.SourceState,
     due = due_years(probe, years, known) if years else dict.fromkeys(probe.years, "new year")
     due = due or dict.fromkeys(probe.years, "forced")  # a forced run checks every year
     gone = sorted(y for y, r in due.items() if r == GONE)
-    if gone:
-        raise RuntimeError(f"{collection}: year(s) {', '.join(gone)} are gone from the "
-                           "source. Decide by hand what the archive does with them.")
+    unlisted = [y for y in gone if y not in entry.get("retire_years", [])]
+    if unlisted:
+        raise RuntimeError(f"{collection}: year(s) {', '.join(unlisted)} are gone from the "
+                           "source. Decide by hand what the archive does with them. To "
+                           "archive and remove them, list them in retire_years.")
+    retired = []
+    for year in gone:
+        archive_current(ctx, collection, years[year], year)
+        key = stac.retire_year(catalog=ctx.catalog, collection=collection, year=year,
+                               public_base=ctx.public_base, created=ctx.stamp)
+        # In the staged folder, so a rollback of the collection drops it too.
+        with (ctx.data / folder / DELETIONS).open("a", encoding="utf-8") as out:
+            out.write(f"{key} {folder}/versions/{year}/{years[year]['version']}.parquet\n")
+        known.pop(year, None)
+        retired.append(f"{year} retired")
+        del due[year]
+        del years[year]
     label = stac.next_version(ctx.catalog, collection, ctx.stamp[:10])
     columns = stac.load(ctx.catalog, collection).get("table:columns") if years else None
     changed = []
@@ -344,8 +360,8 @@ def refresh_years(ctx: Context, collection: str, probe: arcgis.SourceState,
         changed.append(year)
     mine["checked"] = ctx.stamp
     if not changed:
-        return f"rows unchanged in {', '.join(sorted(due))}"
-    return f"version {label}: {', '.join(changed)}"
+        return "; ".join(retired + [f"rows unchanged in {', '.join(sorted(due))}"] * bool(due))
+    return "; ".join(retired + [f"version {label}: {', '.join(changed)}"])
 
 
 class StyleError(Exception):

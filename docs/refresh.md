@@ -60,6 +60,18 @@ Portolan formats spec:
   earlier file of a year is an asset named `version-<YYYY>-<version>`. The
   Collection carries `partition:glob` and a `custom-s3` storage scheme for
   the Source Cooperative endpoint.
+- A year that the source no longer holds stops the collection. A person
+  decides what the archive does with it.
+- To remove such a year, list it in the entry's `retire_years`. The refresh
+  then archives the year's file under `versions/<YYYY>/` and removes the
+  year's asset. It writes the current key and the archive key to
+  `deletions.txt` in the staged folder. `tools/upload_data.py` deletes the
+  current file only after it finds the archive in the bucket.
+
+Every Carto probe and extract skips a row with no value except its ids
+(`cartodb_id`, `objectid`). The probe and the extract use the same SQL
+condition, so their row counts agree. Crime incidents held one such row,
+with no date. Its "no date" year is listed in `retire_years`.
 
 Read every year at once through S3, because HTTPS cannot list files:
 

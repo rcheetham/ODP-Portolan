@@ -283,6 +283,8 @@ real_get_json = arcgis.get_json
 
 
 def canned(url, params=None):
+    if params["q"].endswith("LIMIT 0"):
+        return {"fields": {"cartodb_id": {}, "the_geom": {}, "a": {}}}
     asked.append(params["q"])
     row = {"n": 121}
     if "max(" in params["q"]:
@@ -296,7 +298,8 @@ try:
     bare = arcgis.probe(carto_sources, "n")
 finally:
     arcgis.get_json = real_get_json
-if asked[0] != "SELECT count(*) AS n, max(mostrecentinvestigation) AS edited FROM imm_dang":
+if asked[0] != ("SELECT count(*) AS n, max(mostrecentinvestigation) AS edited FROM imm_dang"
+                " WHERE NOT (the_geom IS NULL AND a IS NULL)"):
     errors.append(f"carto probe query: {asked[0]}")
 if (got.count, got.data_last_edit) != (121, "2026-12-01T05:00:00Z"):
     errors.append(f"carto probe: {got}")
@@ -318,7 +321,7 @@ if due:
 # --- yearly collections ---------------------------------------------------
 yearly_sources = {"collections": {"y": {"source": "carto", "table": "t", "mode": "yearly",
                                         "date_col": "d", "edit_col": "e", "min_days": 1}}}
-arcgis.get_json = lambda url, params: {"rows": [
+arcgis.get_json = lambda url, params: {"fields": {"a": {}}} if params["q"].endswith("LIMIT 0") else {"rows": [
     {"y": 2025, "n": 4, "edited": "2025-12-30T00:00:00Z"},
     {"y": 2026, "n": 2, "edited": "2026-12-15T05:00:00-05:00"},
     {"y": None, "n": 1, "edited": None}]}
@@ -396,6 +399,16 @@ with tempfile.TemporaryDirectory() as tmp:
     z = json.loads((catalog / "z" / "collection.json").read_text())
     check(z["extent"]["spatial"]["bbox"] == [[-75.3, 39.9, -75.0, 40.1]],
           f"a re-extracted year shrinks the collection bbox: {z['extent']['spatial']['bbox']}")
+
+    # A retired year becomes an archive asset and leaves the totals.
+    key = stac.retire_year(catalog=catalog, collection="z", year="2025", public_base=BASE,
+                           created="2026-12-18T07:00:00Z")
+    z = json.loads((catalog / "z" / "collection.json").read_text())
+    check(key == "z/year=2025/z.parquet", f"retire_year key: {key}")
+    check("z-2025" not in z["assets"] and z["partition:file_count"] == 1
+          and z["table:row_count"] == 1, "a retired year leaves the current assets")
+    check(z["assets"].get("version-2025-2026-12-01", {}).get("href")
+          == f"{BASE}/z/versions/2025/2026-12-01.parquet", "a retired year is archived")
 
     probe_y = SourceState("y", "u", "x", 5, {"2025": {"count": 2, "edited": None},
                                              "2026": {"count": 3, "edited": None},

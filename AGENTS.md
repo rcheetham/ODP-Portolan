@@ -22,6 +22,8 @@ The refresh workflow is the only tool that writes data to the bucket. See
   current files, then records the new version in `collection.json`.
 - `tools/upload_data.py` uploads the staged data. Archives under `versions/`
   go first, and it refuses to replace one that is already in the bucket.
+  It deletes only a retired year of a yearly collection, after it finds
+  that year's archive in the bucket. See [docs/refresh.md](docs/refresh.md).
 - `tools/publish.py` uploads everything under `catalog/`.
 - `.github/workflows/publish.yml` runs `tools/publish.py` when a change to
   `catalog/` lands on `main`. It uploads metadata only.

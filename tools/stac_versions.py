@@ -197,14 +197,7 @@ def add_version(
         assets[key] = {"type": PARQUET, "title": f"{doc['title']}, {span}", "roles": ["data"]}
     old = assets[key]
     if "version" in old:
-        archive = f"{year}-{old['version']}" if year else old["version"]
-        assets[f"{ARCHIVE_PREFIX}{archive}"] = {
-            "href": archive_href(public_base, folder, old["version"], year),
-            "type": PARQUET,
-            "title": f"{key} as extracted on {old['version']}",
-            "roles": ["archive"],
-            **{k: old[k] for k in VERSION_FIELDS if k in old},
-        }
+        archive_asset(assets, key, public_base, folder, year)
 
     for key in VERSION_FIELDS:
         old.pop(key, None)
@@ -228,31 +221,79 @@ def add_version(
     doc["odp:source_updated"] = source_updated
     doc["odp:update_frequency"] = update_frequency
     doc["odp:update_frequency_source"] = frequency_source
-    rows, bbox = facts["rows"], facts["bbox"]
-    if year:
-        held = years_of(assets, collection)
-        rows = sum(a["table:row_count"] for a in held.values())
-        doc["partition:file_count"] = len(held)
-        # The union of the year bboxes. A year recorded before odp:bbox
-        # existed keeps the old extent in the union until it is re-extracted.
-        boxes = [a["odp:bbox"] for a in held.values() if a.get("odp:bbox")]
-        if any("odp:bbox" not in a for a in held.values()) and doc.get("table:row_count"):
-            boxes.append(doc["extent"]["spatial"]["bbox"][0])
-        if boxes:
-            bbox = [min(b[0] for b in boxes), min(b[1] for b in boxes),
-                    max(b[2] for b in boxes), max(b[3] for b in boxes)]
-    doc["table:row_count"] = rows
     doc["table:columns"] = facts["columns"]
+    if year:
+        year_totals(doc, collection)
+    else:
+        doc["table:row_count"] = facts["rows"]
+        if "geoparquet:feature_count" in doc:
+            doc["geoparquet:feature_count"] = facts["rows"]
+        if facts["bbox"]:
+            doc["extent"]["spatial"]["bbox"] = [facts["bbox"]]
+    finish(doc)
+    write_json(path, doc)
+
+
+def archive_asset(assets: dict, key: str, public_base: str, folder: str,
+                  year: str | None) -> None:
+    """Record the current asset ``key`` as an archive asset under versions/."""
+    old = assets[key]
+    archive = f"{year}-{old['version']}" if year else old["version"]
+    assets[f"{ARCHIVE_PREFIX}{archive}"] = {
+        "href": archive_href(public_base, folder, old["version"], year),
+        "type": PARQUET,
+        "title": f"{key} as extracted on {old['version']}",
+        "roles": ["archive"],
+        **{k: old[k] for k in VERSION_FIELDS if k in old},
+    }
+
+
+def retire_year(*, catalog: Path, collection: str, year: str, public_base: str,
+                created: str) -> str:
+    """Archive the current file of a year the source no longer holds.
+
+    The year's asset becomes an archive asset, and the current asset goes.
+    Returns the bucket key of the current file, for upload_data.py to delete
+    once the archive is in the bucket.
+    """
+    folder = rel(catalog, collection)
+    path = catalog / folder / "collection.json"
+    doc = json.loads(path.read_text())
+    key = f"{collection}-{year}"
+    archive_asset(doc["assets"], key, public_base, folder, year)
+    del doc["assets"][key]
+    doc["updated"] = created
+    year_totals(doc, collection)
+    finish(doc)
+    write_json(path, doc)
+    return f"{folder}/year={year}/{collection}.parquet"
+
+
+def year_totals(doc: dict, collection: str) -> None:
+    """Row count, file count and bbox of a yearly collection, from its years."""
+    held = years_of(doc["assets"], collection)
+    rows = sum(a["table:row_count"] for a in held.values())
+    doc["partition:file_count"] = len(held)
+    # The union of the year bboxes. A year recorded before odp:bbox
+    # existed keeps the old extent in the union until it is re-extracted.
+    boxes = [a["odp:bbox"] for a in held.values() if a.get("odp:bbox")]
+    if any("odp:bbox" not in a for a in held.values()) and doc.get("table:row_count"):
+        boxes.append(doc["extent"]["spatial"]["bbox"][0])
+    if boxes:
+        doc["extent"]["spatial"]["bbox"] = [[min(b[0] for b in boxes), min(b[1] for b in boxes),
+                                             max(b[2] for b in boxes), max(b[3] for b in boxes)]]
+    doc["table:row_count"] = rows
     if "geoparquet:feature_count" in doc:
         doc["geoparquet:feature_count"] = rows
-    if bbox:
-        doc["extent"]["spatial"]["bbox"] = [bbox]
-    times = [a.get("odp:source_updated") or a["created"] for a in assets.values()
+
+
+def finish(doc: dict) -> None:
+    """The temporal extent from every version, and no stale item links."""
+    times = [a.get("odp:source_updated") or a["created"] for a in doc["assets"].values()
              if "version" in a]
     doc["extent"]["temporal"]["interval"] = [[min(times), max(times)]]
     doc["links"] = [l for l in doc["links"]
                     if l["rel"] not in ("item", "latest-version")]
-    write_json(path, doc)
 
 
 def years_of(assets: dict, collection: str) -> dict[str, dict]:
