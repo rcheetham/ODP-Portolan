@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Center City District Police Boundary",
   "description": "The Center City District (CCD) is a business improvement district. The mission is to keep Center City clean, safe, and fun. This collection mirrors the `CCD_POLICE` service of the dataset.\n\nSource: [Center City District Police Boundary](https://opendataphilly.org/datasets/center-city-district-police-boundary/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.1790204659,
+          39.9445705114,
+          -75.1499263192,
+          39.9625964217
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2016-12-21T17:54:47Z",
+          "2016-12-21T17:54:47Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Center City District Police Boundary",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2016-12-21T17:54:47Z",
+      "table:row_count": 1,
+      "odp:content_hash": "586762937053460893:1",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 5251,
+      "file:checksum": "122011a58c7cd11257a05418d22bff236996de209674fefcf517e7c2abf55e1803d9"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "ccd_police (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 2472,
+      "file:checksum": "122050fc2b72e73294dd5d1be1c90b351358affea93a3f52496a208fe39a51b9eec8"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,52 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./ccd_police.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 201154,
+      "file:checksum": "1220d0079f67dac19bb2143006c555415677238c1f3572c93fbcc4398fb058a0abc4",
+      "title": "Center City District Police Boundary thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "ccd_police"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T15:45:53Z",
+  "odp:source_updated": "2016-12-21T17:54:47Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/center-city-district-police-boundary/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "NAME",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 1
 }

@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Certified for Rental Suitability",
   "description": "Properties that have applied and been approved as suitable for renting.\n\nSource: [Certified for Rental Suitability](https://opendataphilly.org/datasets/certified-for-rental-suitability/) on OpenDataPhilly.",
@@ -45,8 +46,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-18T06:24:47Z",
+          "2026-12-18T06:24:47Z"
         ]
       ]
     }
@@ -101,7 +102,17 @@
       "title": "Certified for Rental Suitability",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2026-12-18T06:24:47Z",
+      "table:row_count": 857890,
+      "odp:content_hash": "7910473399998413962057559:857890",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 10317904,
+      "file:checksum": "1220b0da39218d5bca6a470c1e9492b1306c1262656b0fa4c3eff03ef52deec1ddf5"
     },
     "documentation": {
       "href": "./README.md",
@@ -110,5 +121,41 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-18",
+  "updated": "2026-12-18T15:45:53Z",
+  "odp:source_updated": "2026-12-18T06:24:47Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/certified-for-rental-suitability/",
+  "table:columns": [
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "unit_type",
+      "type": "string"
+    },
+    {
+      "name": "unit_num",
+      "type": "string"
+    },
+    {
+      "name": "zip",
+      "type": "string"
+    },
+    {
+      "name": "licensenumber",
+      "type": "string"
+    },
+    {
+      "name": "crs_createddate",
+      "type": "timestamp[ms, tz=UTC]"
+    },
+    {
+      "name": "objectid",
+      "type": "int32"
+    }
+  ],
+  "table:row_count": 857890
 }

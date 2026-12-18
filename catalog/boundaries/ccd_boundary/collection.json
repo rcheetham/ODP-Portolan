@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Center City District Boundary",
   "description": "Center City District encompasses 120 blocks and more than 4500 individual properties. The mission is to keep Center City clean, safe, and fun.\n\nSource: [Center City District Boundary](https://opendataphilly.org/datasets/center-city-district-boundary-business-improvement-district/) on OpenDataPhilly.",
@@ -37,18 +38,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.1803005607,
+          39.9445956982,
+          -75.1499263192,
+          39.9625964231
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2016-12-08T15:32:11Z",
+          "2016-12-08T15:32:11Z"
         ]
       ]
     }
@@ -111,7 +112,17 @@
       "title": "Center City District Boundary",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2016-12-08T15:32:11Z",
+      "table:row_count": 1,
+      "odp:content_hash": "4584626239670630346:1",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 8768,
+      "file:checksum": "1220642072f509dd73303f47283fa264f8e5a9196e8af28e6b0cb633ecbf5c391d1d"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -128,7 +139,9 @@
       "title": "ccd_boundary (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 3831,
+      "file:checksum": "1220ecc8db4da6f9079e6feaba8a7e15b2d532042cb6d6b02dcd383b00f647ad844c"
     },
     "documentation": {
       "href": "./README.md",
@@ -136,10 +149,52 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./ccd_boundary.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 204729,
+      "file:checksum": "12208261b02d0dc408aee8f9a1027217803f1b8b21df0abf60301689faefdb2cde3a",
+      "title": "Center City District Boundary thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "ccd_boundary"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T15:45:53Z",
+  "odp:source_updated": "2016-12-08T15:32:11Z",
+  "odp:update_frequency": "as needed",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/center-city-district-boundary-business-improvement-district/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "NAME",
+      "type": "string"
+    },
+    {
+      "name": "SHAPE_STAREA__",
+      "type": "double"
+    },
+    {
+      "name": "SHAPE_STLENGTH__",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 1
 }

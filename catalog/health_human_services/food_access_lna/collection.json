@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "ARCHIVED: Philadelphia Food Access (low access areas)",
   "description": "The City archived this dataset and does not update it. The Neighborhood Food Retail dataset replaces it. This collection mirrors the `LNA_HP_Food_Access` service of the dataset.\n\nSource: [ARCHIVED: Philadelphia Food Access](https://opendataphilly.org/datasets/archived-philadelphia-food-access/) on OpenDataPhilly.",
@@ -37,18 +38,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2713391041,
+          39.9035830521,
+          -74.9641468016,
+          40.1332371069
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2018-10-09T19:27:58Z",
+          "2018-10-09T19:27:58Z"
         ]
       ]
     }
@@ -111,7 +112,17 @@
       "title": "ARCHIVED: Philadelphia Food Access (low access areas)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2018-10-09T19:27:58Z",
+      "table:row_count": 4016,
+      "odp:content_hash": "36996667516508337648148:4016",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 486447,
+      "file:checksum": "12201bedd8ad06d13eecfbdaa1c0f339a2cc6bd086366c5f1593c32dc92d12299fd7"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -128,7 +139,9 @@
       "title": "food_access_lna (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 877405,
+      "file:checksum": "122011bfaa14f0a81cdc4b129cbeb5b3377d123a817371c916513e4fccb68f6f26af"
     },
     "documentation": {
       "href": "./README.md",
@@ -136,10 +149,56 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./food_access_lna.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 273557,
+      "file:checksum": "1220c6d6365b7b182cd7e7aefeea3e5c27597905866f9d8dd664895205cd2e143d21",
+      "title": "ARCHIVED: Philadelphia Food Access (low access areas) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "food_access_lna"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T15:45:53Z",
+  "odp:source_updated": "2018-10-09T19:27:58Z",
+  "odp:update_frequency": "none, because the City archived it",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/archived-philadelphia-food-access/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "GEOID",
+      "type": "string"
+    },
+    {
+      "name": "ACCESS_",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 4016
 }

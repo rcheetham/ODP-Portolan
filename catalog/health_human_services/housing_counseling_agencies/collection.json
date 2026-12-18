@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Housing Counseling Agencies",
   "description": "DHCD has long supported neighborhood-based and citywide organizations offering housing counseling services to low- and moderate-income people. DHCD-funded services provided by these agencies include mortgage counseling, default and delinquency counseling, tenant support and housing consumer education.\n\nSource: [Housing Counseling Agencies](https://opendataphilly.org/datasets/housing-counseling-agencies/) on OpenDataPhilly.",
@@ -37,18 +38,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2390516709,
+          39.9232656562,
+          -75.0587408003,
+          40.0811102494
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-05-21T20:57:53Z",
+          "2025-05-21T20:57:53Z"
         ]
       ]
     }
@@ -111,7 +112,17 @@
       "title": "Housing Counseling Agencies",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2025-05-21T20:57:53Z",
+      "table:row_count": 28,
+      "odp:content_hash": "266124375963255978942:28",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 6015,
+      "file:checksum": "12205c114ffb0c83348ff8e99347dd584fcef092edf5d7e40107a8e185096d6a3f21"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -128,7 +139,9 @@
       "title": "housing_counseling_agencies (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 17548,
+      "file:checksum": "12200f2d4376ee48282946485c7c1789252f834f401ad77a32ba88c1e5a339da8610"
     },
     "documentation": {
       "href": "./README.md",
@@ -136,10 +149,80 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./housing_counseling_agencies.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 219832,
+      "file:checksum": "12204417be3188f3cb029dbbb3fdec7feaf942956ddbc0b2beaf481ad551592a7b80",
+      "title": "Housing Counseling Agencies thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "housing_counseling_agencies"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T15:45:53Z",
+  "odp:source_updated": "2025-05-21T20:57:53Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/housing-counseling-agencies/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "agency",
+      "type": "string"
+    },
+    {
+      "name": "field",
+      "type": "string"
+    },
+    {
+      "name": "street_address",
+      "type": "string"
+    },
+    {
+      "name": "zip_code",
+      "type": "string"
+    },
+    {
+      "name": "phone_number",
+      "type": "string"
+    },
+    {
+      "name": "website_url",
+      "type": "string"
+    },
+    {
+      "name": "foreclosure",
+      "type": "string"
+    },
+    {
+      "name": "pre_purchase",
+      "type": "string"
+    },
+    {
+      "name": "specialty",
+      "type": "string"
+    },
+    {
+      "name": "id",
+      "type": "int32"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 28
 }

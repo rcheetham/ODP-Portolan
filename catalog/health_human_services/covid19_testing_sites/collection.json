@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "COVID-19 Test Sites",
   "description": "A dataset of COVID-19 testing sites.\n\nSource: [COVID-19 Test Sites](https://opendataphilly.org/datasets/covid-19-test-sites/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2461112082,
+          39.925562621,
+          -75.0289603969,
+          40.1017266286
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-04-27T18:50:07Z",
+          "2026-04-27T18:50:07Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "COVID-19 Test Sites",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2026-04-27T18:50:07Z",
+      "table:row_count": 27,
+      "odp:content_hash": "264406255287474780239:27",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 13623,
+      "file:checksum": "1220b1e0f2c5afe0f562bfda37922e465752287a652d61830f39471b7dcc6bb19259"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "covid19_testing_sites (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 28817,
+      "file:checksum": "1220725767feeabdbd763a52facebf3754a39163f47af03800066bb435138b753a04"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,188 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./covid19_testing_sites.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 211918,
+      "file:checksum": "122078a66e7c6bef598716dbda0d4c1c078dae9c3b0bb6eee51ee35d4230a2d81bb0",
+      "title": "COVID-19 Test Sites thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "covid19_testing_sites"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T15:45:53Z",
+  "odp:source_updated": "2026-04-27T18:50:07Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/covid-19-test-sites/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "globalid",
+      "type": "string"
+    },
+    {
+      "name": "testing_location_nameoperator",
+      "type": "string"
+    },
+    {
+      "name": "contact_phone_number",
+      "type": "string"
+    },
+    {
+      "name": "testing_location_address",
+      "type": "string"
+    },
+    {
+      "name": "testing_restrictions",
+      "type": "string"
+    },
+    {
+      "name": "drive_thruwalk_up",
+      "type": "string"
+    },
+    {
+      "name": "facility_type",
+      "type": "string"
+    },
+    {
+      "name": "Status",
+      "type": "string"
+    },
+    {
+      "name": "ProviderURL",
+      "type": "string"
+    },
+    {
+      "name": "Visibility",
+      "type": "string"
+    },
+    {
+      "name": "Monday",
+      "type": "string"
+    },
+    {
+      "name": "Tuesday",
+      "type": "string"
+    },
+    {
+      "name": "Wednesday",
+      "type": "string"
+    },
+    {
+      "name": "Thursday",
+      "type": "string"
+    },
+    {
+      "name": "Friday",
+      "type": "string"
+    },
+    {
+      "name": "Saturday",
+      "type": "string"
+    },
+    {
+      "name": "Sunday",
+      "type": "string"
+    },
+    {
+      "name": "zipcode",
+      "type": "int32"
+    },
+    {
+      "name": "Neighborhood",
+      "type": "string"
+    },
+    {
+      "name": "Referral",
+      "type": "string"
+    },
+    {
+      "name": "City",
+      "type": "string"
+    },
+    {
+      "name": "TestingLocation2",
+      "type": "string"
+    },
+    {
+      "name": "Notes",
+      "type": "string"
+    },
+    {
+      "name": "Age",
+      "type": "string"
+    },
+    {
+      "name": "Symptoms",
+      "type": "string"
+    },
+    {
+      "name": "Language_Spoken",
+      "type": "string"
+    },
+    {
+      "name": "translation_services",
+      "type": "string"
+    },
+    {
+      "name": "rapid_testing",
+      "type": "string"
+    },
+    {
+      "name": "Monday_rapid_tests",
+      "type": "string"
+    },
+    {
+      "name": "Tuesday_rapid_tests",
+      "type": "string"
+    },
+    {
+      "name": "Wednesday_rapid_tests",
+      "type": "string"
+    },
+    {
+      "name": "Thursday_rapid_tests",
+      "type": "string"
+    },
+    {
+      "name": "Friday_rapid_tests",
+      "type": "string"
+    },
+    {
+      "name": "Saturday_rapid_tests",
+      "type": "string"
+    },
+    {
+      "name": "Sunday_rapid_tests",
+      "type": "string"
+    },
+    {
+      "name": "uninsured_free_testing",
+      "type": "string"
+    },
+    {
+      "name": "pcr_testing",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 27
 }

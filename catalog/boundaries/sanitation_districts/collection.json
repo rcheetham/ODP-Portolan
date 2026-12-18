@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Sanitation Districts",
   "description": "Boundaries of city sanitation districts. Collection areas are subdivisions of districts. This collection mirrors the `Sanitation_Districts` service of the dataset.\n\nSource: [Sanitation Districts](https://opendataphilly.org/datasets/sanitation-districts/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2803067527,
+          39.8670134442,
+          -74.9557485625,
+          40.137934842
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-08-20T21:11:28Z",
+          "2025-08-20T21:11:28Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Sanitation Districts",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2025-08-20T21:11:28Z",
+      "table:row_count": 13,
+      "odp:content_hash": "123892466598369488144:13",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 71385,
+      "file:checksum": "122095cfab3d6cd60223ad613982f3aa1a561a6c6ab676b7f9bbd9c63efc1784e8eb"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "sanitation_districts (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 19087,
+      "file:checksum": "122017c47ad7f2cad7cf714784014e9be0251eb0151ab3cbef423a05834dc1a631e6"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,52 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./sanitation_districts.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 252144,
+      "file:checksum": "12200112c45f18b7ac068a3b4c0286a8ff0a1b353269392fa8f5b743e1ffd80921f9",
+      "title": "Sanitation Districts thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "sanitation_districts"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T15:45:53Z",
+  "odp:source_updated": "2025-08-20T21:11:28Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/sanitation-districts/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "sandis",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 13
 }

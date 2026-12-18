@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Affordable Housing Production",
   "description": "The Division of Housing and Community Development (DHCD) provides funding to developers to build and maintain affordable housing units throughout the city. This dataset includes all DHCD-funded housing projects completed since 1994 for which there is data.\n\nSource: [Affordable Housing Production](https://opendataphilly.org/datasets/affordable-housing-production/) on OpenDataPhilly.",
@@ -37,18 +38,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2488964996,
+          39.900366,
+          -74.9821635003,
+          40.121685
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-12T05:01:12Z",
+          "2026-12-12T05:01:12Z"
         ]
       ]
     }
@@ -111,7 +112,17 @@
       "title": "Affordable Housing Production",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2026-12-12T05:01:12Z",
+      "table:row_count": 501,
+      "odp:content_hash": "4622961120183359142149:501",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 22,
+      "odp:emptied_geometries": 0,
+      "file:size": 36617,
+      "file:checksum": "12200d65b81bda2fe4f74f853f1ac8354327854ad260be7e6207a25f0b96ed633685"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -128,7 +139,9 @@
       "title": "affordable_housing_production (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 186607,
+      "file:checksum": "1220b68534b623e31d2f6d97b051d22606a7c87fe9e943c507364486fbe2e0d50eac"
     },
     "documentation": {
       "href": "./README.md",
@@ -136,10 +149,84 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./affordable_housing_production.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 253473,
+      "file:checksum": "122031bee016efbbbce81432d441a51b86130ed162368c13bd3260c178a693829ca4",
+      "title": "Affordable Housing Production thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "affordable_housing_production"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T15:45:53Z",
+  "odp:source_updated": "2026-12-12T05:01:12Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/affordable-housing-production/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "fiscal_year_complete",
+      "type": "int32"
+    },
+    {
+      "name": "project_name",
+      "type": "string"
+    },
+    {
+      "name": "developer_name",
+      "type": "string"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "project_type",
+      "type": "string"
+    },
+    {
+      "name": "total_units",
+      "type": "int32"
+    },
+    {
+      "name": "accessible_units",
+      "type": "int32"
+    },
+    {
+      "name": "sensory_units",
+      "type": "int32"
+    },
+    {
+      "name": "visitable_units",
+      "type": "int32"
+    },
+    {
+      "name": "development_type",
+      "type": "string"
+    },
+    {
+      "name": "status",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 501
 }

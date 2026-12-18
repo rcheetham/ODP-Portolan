@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Special Vending Districts",
   "description": "Districts with special sidewalk vending rules under Chapter 9 of The Philadelphia Code: Sidewalk Vendors in Center City, and Sidewalk Vendors in Neighborhood Business Districts.\n\nSource: [Special Vending Districts](https://opendataphilly.org/datasets/special-vending-districts/) on OpenDataPhilly.",
@@ -39,18 +40,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2256464557,
+          39.9025658283,
+          -75.1318045913,
+          40.0413427811
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-08-25T16:26:18Z",
+          "2025-08-25T16:26:18Z"
         ]
       ]
     }
@@ -113,7 +114,17 @@
       "title": "Special Vending Districts",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2025-08-25T16:26:18Z",
+      "table:row_count": 9,
+      "odp:content_hash": "59893405504007140662:9",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 11011,
+      "file:checksum": "1220f82ef0bda663de53d959dda4972ef58d5cb6c2d53216536ac2652538d050d57c"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -130,7 +141,9 @@
       "title": "vending_special_districts (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 11100,
+      "file:checksum": "122069ca423c93ec57f595648d25a70c9f9d7ea710a27c1fad3bca46d1547503e53f"
     },
     "documentation": {
       "href": "./README.md",
@@ -138,10 +151,64 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./vending_special_districts.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 226799,
+      "file:checksum": "1220ca75527faa34a5020ceeec69ded6709454aa0b5b5bf7ee33b3a0807181a4a640",
+      "title": "Special Vending Districts thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "vending_special_districts"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T15:45:53Z",
+  "odp:source_updated": "2025-08-25T16:26:18Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/special-vending-districts/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "neigh_busi",
+      "type": "string"
+    },
+    {
+      "name": "code_ref",
+      "type": "string"
+    },
+    {
+      "name": "location",
+      "type": "string"
+    },
+    {
+      "name": "code_section_link",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 9
 }

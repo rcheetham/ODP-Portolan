@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "H3 Hex Grid (resolution 10)",
   "description": "This is the H3 (https://h3geo.org/) hex grid covering Philadelphia. H3 indexes points and shapes into a hexagonal grid. This collection mirrors the `h3_hex_grid_r10` service of the dataset.\n\nSource: [H3 Hex Grid](https://opendataphilly.org/datasets/hex-grids/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.280859507,
+          39.8663699053,
+          -74.9540764215,
+          40.1382907305
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-06-23T21:13:43Z",
+          "2026-06-23T21:13:43Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "H3 Hex Grid (resolution 10)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2026-06-23T21:13:43Z",
+      "table:row_count": 25247,
+      "odp:content_hash": "231743517701595125080085:25247",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 1881953,
+      "file:checksum": "1220327cd615225f5be61bca7a368d2524a3fe39e8237550633a94c3b660655b43aa"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "h3_hex_grid_r10 (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 2781614,
+      "file:checksum": "12200848ec974d9d1a7563e48c4c0e039b974e0dafdf3a6667b3be937c8d57f9cad6"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,52 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./h3_hex_grid_r10.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 154003,
+      "file:checksum": "1220c1d8663548a94277a66c812a7da949912aa16c08ef48efa67777ef6b0b149c5f",
+      "title": "H3 Hex Grid (resolution 10) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "h3_hex_grid_r10"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T15:45:53Z",
+  "odp:source_updated": "2026-06-23T21:13:43Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/hex-grids/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "grid_id",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 25247
 }

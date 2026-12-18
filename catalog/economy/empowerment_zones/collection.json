@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Empowerment Zones",
   "description": "Data includes commercial and industrial zones, i.e. areas with specific federal-granted special amenities (tax incentives, loans/grants) meant to attract and support businesses in blighted areas.\n\nSource: [Empowerment Zones](https://opendataphilly.org/datasets/empowerment-zones/) on OpenDataPhilly.",
@@ -37,18 +38,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2301728977,
+          39.9586526354,
+          -75.1254935405,
+          39.9936681444
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2018-08-21T17:35:45Z",
+          "2018-08-21T17:35:45Z"
         ]
       ]
     }
@@ -111,7 +112,17 @@
       "title": "Empowerment Zones",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2018-08-21T17:35:45Z",
+      "table:row_count": 3,
+      "odp:content_hash": "30252968774410139407:3",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 8558,
+      "file:checksum": "122063078c2091773d53119de47d1c7f663d689db8eb7f771a98fefd5a2a00805ee4"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -128,7 +139,9 @@
       "title": "empowerment_zones (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 4895,
+      "file:checksum": "1220316db3240981646b67bd7d85193d72385d9974beb7a4524df4a9d89f5cb53699"
     },
     "documentation": {
       "href": "./README.md",
@@ -136,10 +149,60 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./empowerment_zones.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 216437,
+      "file:checksum": "1220e15e914d88a0419ea1fc39ea3c2d59f3e392d937aa3b00d43f77aa395fa273ca",
+      "title": "Empowerment Zones thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "empowerment_zones"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T15:45:53Z",
+  "odp:source_updated": "2018-08-21T17:35:45Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/empowerment-zones/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "PERIMETER",
+      "type": "double"
+    },
+    {
+      "name": "EMPZN_ID",
+      "type": "int32"
+    },
+    {
+      "name": "ZONE_NAME",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 3
 }

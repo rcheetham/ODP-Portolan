@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Licenses and Inspections Building Certifications",
   "description": "Certain buildings in the City of Philadelphia require periodic inspections. These inspections are performed by licensed inspection companies. This collection mirrors the `BUILDING_CERTS` service of the dataset.\n\nSource: [Licenses and Inspections Building Certifications](https://opendataphilly.org/datasets/licenses-and-inspections-building-certifications/) on OpenDataPhilly.",
@@ -45,8 +46,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-18T04:38:23Z",
+          "2026-12-18T04:38:23Z"
         ]
       ]
     }
@@ -101,7 +102,17 @@
       "title": "Licenses and Inspections Building Certifications",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2026-12-18T04:38:23Z",
+      "table:row_count": 132093,
+      "odp:content_hash": "1218604555219662213896472:132093",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 3781634,
+      "file:checksum": "1220b3250df9e27288df259553e611a8032f99d9a0edace21108d36caeb6c63be49c"
     },
     "documentation": {
       "href": "./README.md",
@@ -110,5 +121,73 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-18",
+  "updated": "2026-12-18T15:45:53Z",
+  "odp:source_updated": "2026-12-18T04:38:23Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-building-certifications/",
+  "table:columns": [
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "unit_type",
+      "type": "string"
+    },
+    {
+      "name": "unit_num",
+      "type": "string"
+    },
+    {
+      "name": "zip",
+      "type": "string"
+    },
+    {
+      "name": "buildingcertnumber",
+      "type": "string"
+    },
+    {
+      "name": "buildingcerttype",
+      "type": "string"
+    },
+    {
+      "name": "inspectiondate",
+      "type": "timestamp[ms, tz=UTC]"
+    },
+    {
+      "name": "inspectionresult",
+      "type": "string"
+    },
+    {
+      "name": "expirationdate",
+      "type": "timestamp[ms, tz=UTC]"
+    },
+    {
+      "name": "bin",
+      "type": "string"
+    },
+    {
+      "name": "contractorname",
+      "type": "string"
+    },
+    {
+      "name": "contractoraddress",
+      "type": "string"
+    },
+    {
+      "name": "council_district",
+      "type": "string"
+    },
+    {
+      "name": "posse_jobid",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int32"
+    }
+  ],
+  "table:row_count": 132093
 }

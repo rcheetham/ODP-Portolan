@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Licenses and Inspections Permit Documents",
   "description": "This dataset contains information about eCLIPSE permit documents of the three following types: certificates of occupancy, variances, and denials. The document link field takes users to the documents themselves.\n\nSource: [Licenses and Inspections Permit Documents](https://opendataphilly.org/datasets/licenses-and-inspections-permit-documents/) on OpenDataPhilly.",
@@ -37,18 +38,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2720273967,
+          39.8805776894,
+          -74.9613306951,
+          40.135442908
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-17T20:52:27Z",
+          "2026-12-17T20:52:27Z"
         ]
       ]
     }
@@ -111,7 +112,17 @@
       "title": "Licenses and Inspections Permit Documents",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2026-12-17T20:52:27Z",
+      "table:row_count": 16283,
+      "odp:content_hash": "150177930903106144232198:16283",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 133,
+      "odp:emptied_geometries": 0,
+      "file:size": 1927993,
+      "file:checksum": "1220774e42e586662b1eeb3df57c48760247ac05ea0261183b43f33cf9c2622c3e63"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -128,7 +139,9 @@
       "title": "li_permit_documents (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 23076121,
+      "file:checksum": "1220ef4f5b34b99b6b18d745f6e6f916a7f01ce89b1eaacd400afa5c49f03547a2b9"
     },
     "documentation": {
       "href": "./README.md",
@@ -136,10 +149,104 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./li_permit_documents.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 233155,
+      "file:checksum": "122034816d5c1b23d43c54c400b3fcd6cc14ea842c7ae01c7dd62a5172501ff4186a",
+      "title": "Licenses and Inspections Permit Documents thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "li_permit_documents"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T15:45:53Z",
+  "odp:source_updated": "2026-12-17T20:52:27Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-permit-documents/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "jobid",
+      "type": "string"
+    },
+    {
+      "name": "permitnumber",
+      "type": "string"
+    },
+    {
+      "name": "documenttype",
+      "type": "string"
+    },
+    {
+      "name": "documentdate",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "documentlink",
+      "type": "string"
+    },
+    {
+      "name": "specificlocation",
+      "type": "string"
+    },
+    {
+      "name": "addressobjectid",
+      "type": "string"
+    },
+    {
+      "name": "opa_account_num",
+      "type": "string"
+    },
+    {
+      "name": "opa_owner",
+      "type": "string"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "unit_num",
+      "type": "string"
+    },
+    {
+      "name": "unit_type",
+      "type": "string"
+    },
+    {
+      "name": "zip",
+      "type": "string"
+    },
+    {
+      "name": "geocode_x",
+      "type": "double"
+    },
+    {
+      "name": "geocode_y",
+      "type": "double"
+    },
+    {
+      "name": "permitstatus",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 16283
 }

@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Parks and Recreation Park Tree Districts",
   "description": "Polygon boundaries of PPR's Urban Forestry Park Tree district boundaries.\n\nSource: [Parks and Recreation Park Tree Districts](https://opendataphilly.org/datasets/ppr-tree-districts/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2837754248,
+          39.8670120462,
+          -74.9557458544,
+          40.138002022
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-08-05T15:31:55Z",
+          "2026-08-05T15:31:55Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Parks and Recreation Park Tree Districts",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2026-08-05T15:31:55Z",
+      "table:row_count": 3,
+      "odp:content_hash": "26653840403338293705:3",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 52254,
+      "file:checksum": "12203fad7a845c61b60d1f4246491dfc5b3231e2ed37601d95e296206952c59cbc46"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "ppr_parktree_districts (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 16665,
+      "file:checksum": "1220b6c10513779f07ec4b28f0761d5b89cf52e92c1dec528ca99612fbe0d58198d3"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,60 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./ppr_parktree_districts.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 246738,
+      "file:checksum": "122089cf02895888290a022367a43e836b200426d5ebda6f2c45acbd764d40686ae7",
+      "title": "Parks and Recreation Park Tree Districts thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "ppr_parktree_districts"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T15:45:53Z",
+  "odp:source_updated": "2026-08-05T15:31:55Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/ppr-tree-districts/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "ppr_pk_tree_district_id",
+      "type": "string"
+    },
+    {
+      "name": "ppr_pk_tree_district_name",
+      "type": "string"
+    },
+    {
+      "name": "comments",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 3
 }

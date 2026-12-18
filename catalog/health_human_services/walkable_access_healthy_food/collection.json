@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "ARCHIVED: Philadelphia Food Access (walkable access)",
   "description": "The City archived this dataset and does not update it. The Neighborhood Food Retail dataset replaces it. This collection mirrors the `Walkable_Access_Healthy_Food` service of the dataset.\n\nSource: [ARCHIVED: Philadelphia Food Access](https://opendataphilly.org/datasets/archived-philadelphia-food-access/) on OpenDataPhilly.",
@@ -37,18 +38,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.280308284,
+          39.8674718624,
+          -74.9557485621,
+          40.137934841
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2018-10-09T19:33:14Z",
+          "2018-10-09T19:33:14Z"
         ]
       ]
     }
@@ -111,7 +112,17 @@
       "title": "ARCHIVED: Philadelphia Food Access (walkable access)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2018-10-09T19:33:14Z",
+      "table:row_count": 18872,
+      "odp:content_hash": "173135977211265701640319:18872",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 2595128,
+      "file:checksum": "122030ecd03f594e71a7b250463523902f6df4a43e195ff9cd81c1e4ba8e29854b3a"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -128,7 +139,9 @@
       "title": "walkable_access_healthy_food (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 4362134,
+      "file:checksum": "1220542e09bc8024d82091af85287a765869b120194c4b9b007ce6c8a1455bd3c2a5"
     },
     "documentation": {
       "href": "./README.md",
@@ -136,10 +149,56 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./walkable_access_healthy_food.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 207934,
+      "file:checksum": "122080fa80b503cbcccd4937c0ed2980f14c8aedce498a0e8d218ac4eaff97d6a28e",
+      "title": "ARCHIVED: Philadelphia Food Access (walkable access) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "walkable_access_healthy_food"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T15:45:53Z",
+  "odp:source_updated": "2018-10-09T19:33:14Z",
+  "odp:update_frequency": "none, because the City archived it",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/archived-philadelphia-food-access/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "GEOID",
+      "type": "string"
+    },
+    {
+      "name": "ACCESS_",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 18872
 }

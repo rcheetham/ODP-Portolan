@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Neighborhood Advisory Committee (NAC) Offices",
   "description": "DHCD’s Neighborhood Advisory Committee (NAC) Program offers community-based non-profit organizations the opportunity to lead and engage neighborhood residents in activities that support the City’s core objectives.\n\nSource: [Neighborhood Advisory Committee](https://opendataphilly.org/datasets/neighborhood-advisory-committees-nacs/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2390880198,
+          39.9171434157,
+          -75.0836969488,
+          40.0321731286
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-10-21T14:54:26Z",
+          "2026-10-21T14:54:26Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Neighborhood Advisory Committee (NAC) Offices",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2026-10-21T14:54:26Z",
+      "table:row_count": 21,
+      "odp:content_hash": "212343228607713611229:21",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 5684,
+      "file:checksum": "1220cceb4c84567dbcc4bca56b3f85a30f9e26760cc0bf7082b23887747c1ef7e25c"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "nac_offices (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 16415,
+      "file:checksum": "122015ae29bae3356d9b565d10f15e0b0121030ecba3daa3e71385f119d3a6870f82"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,68 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./nac_offices.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 194611,
+      "file:checksum": "1220802e310adfbaf3c71562c8278596d3976b51f156097a0fff360df68a8f289c74",
+      "title": "Neighborhood Advisory Committee (NAC) Offices thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "nac_offices"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T15:45:53Z",
+  "odp:source_updated": "2026-10-21T14:54:26Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/neighborhood-advisory-committees-nacs/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "organization",
+      "type": "string"
+    },
+    {
+      "name": "street_address",
+      "type": "string"
+    },
+    {
+      "name": "zip_code",
+      "type": "string"
+    },
+    {
+      "name": "nac_coordinator",
+      "type": "string"
+    },
+    {
+      "name": "phone_number",
+      "type": "string"
+    },
+    {
+      "name": "email_address",
+      "type": "string"
+    },
+    {
+      "name": "website_url",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 21
 }

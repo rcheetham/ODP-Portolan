@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Licenses and Inspections BEE Case Investigations",
   "description": "This dataset contains details and locations related to investigations conducted by the Business Education and Enforcement (BEE) Program, a program run by the Department of Licenses and Inspections Quality of Life and the Commerce Department. The program educates businesses on the law, ensures the businesses have the proper licenses and permits, and tells the businesses to fix any issues that are not meeting the standards required in Philadelphia.\n\nSource: [Licenses and Inspections BEE Case Investigations](https://opendataphilly.org/datasets/licenses-and-inspections-bee-investigations/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2720273967,
+          39.8805776894,
+          -74.9675220664,
+          40.1319089276
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-17T19:12:58Z",
+          "2026-12-17T19:12:58Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Licenses and Inspections BEE Case Investigations",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2026-12-17T19:12:58Z",
+      "table:row_count": 5824,
+      "odp:content_hash": "53135456260769581720979:5824",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 159,
+      "odp:emptied_geometries": 0,
+      "file:size": 468536,
+      "file:checksum": "1220ef063fd3318802a640c1499e041e0a20b6f09dd0b469377c2c9ec2bbd1b0fef0"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "li_bee_investigations (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 4942619,
+      "file:checksum": "12200be11625a0db1751be6a25927f2ad965353b2fe1253004e674c8b2b0178a7322"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,116 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./li_bee_investigations.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 168975,
+      "file:checksum": "12209ba5d70401dae4884e53fc629e66da6343c8df00cab8eb8de47092ab8109e163",
+      "title": "Licenses and Inspections BEE Case Investigations thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "li_bee_investigations"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T15:45:53Z",
+  "odp:source_updated": "2026-12-17T19:12:58Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-bee-investigations/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "oid",
+      "type": "string"
+    },
+    {
+      "name": "jobid",
+      "type": "string"
+    },
+    {
+      "name": "casenumber",
+      "type": "string"
+    },
+    {
+      "name": "casefilecreateddate",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "casefilestatus",
+      "type": "string"
+    },
+    {
+      "name": "caseresponsibility",
+      "type": "string"
+    },
+    {
+      "name": "casepriority",
+      "type": "string"
+    },
+    {
+      "name": "casesource",
+      "type": "string"
+    },
+    {
+      "name": "programmedinspection",
+      "type": "string"
+    },
+    {
+      "name": "programmedinspectionnumber",
+      "type": "string"
+    },
+    {
+      "name": "mostrecentinv_createddate",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "mostrecentinv_datecompleted",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "mostrecentinv_outcome",
+      "type": "string"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "unit_type",
+      "type": "string"
+    },
+    {
+      "name": "unit_num",
+      "type": "string"
+    },
+    {
+      "name": "zip",
+      "type": "string"
+    },
+    {
+      "name": "geocode_x",
+      "type": "double"
+    },
+    {
+      "name": "geocode_y",
+      "type": "double"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 5824
 }

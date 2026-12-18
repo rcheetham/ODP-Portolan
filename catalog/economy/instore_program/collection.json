@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "InStore Forgivable Loan Program",
   "description": "Contains information about the applicant, business, project, and costs. Used for tracking completed projects; including tracking amounts paid.\n\nSource: [InStore Forgivable Loan Program](https://opendataphilly.org/datasets/instore-forgivable-loan-program/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2471436777,
+          39.9195222402,
+          -75.0419495178,
+          40.0796202151
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-18T01:04:50Z",
+          "2026-12-18T01:04:50Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "InStore Forgivable Loan Program",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2026-12-18T01:04:50Z",
+      "table:row_count": 96,
+      "odp:content_hash": "965425044885351904212:96",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 10864,
+      "file:checksum": "12205dc47bc6378e6d441bd3dbdb833c73f0a0d17d7d55964b135def9b6c4a770494"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "instore_program (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 55877,
+      "file:checksum": "1220f33e4cb7ae480fc8a5b5d301fd17dd46734bfa6ad4c3ba1e6549fae7e7ebdded"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,68 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./instore_program.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 225819,
+      "file:checksum": "1220c5c57f875066aae024a0a8a811a34bf89fff3dacffd91e10919b85434f71db4d",
+      "title": "InStore Forgivable Loan Program thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "instore_program"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T15:45:53Z",
+  "odp:source_updated": "2026-12-18T01:04:50Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/instore-forgivable-loan-program/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "user_business_name",
+      "type": "string"
+    },
+    {
+      "name": "user_business_address",
+      "type": "string"
+    },
+    {
+      "name": "user_project_cost",
+      "type": "double"
+    },
+    {
+      "name": "user_application_approval_date",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "user_grant_amount",
+      "type": "double"
+    },
+    {
+      "name": "zip_code",
+      "type": "int32"
+    },
+    {
+      "name": "fiscal_year",
+      "type": "int32"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 96
 }

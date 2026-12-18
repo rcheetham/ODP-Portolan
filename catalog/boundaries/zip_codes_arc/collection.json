@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Zip Codes (boundary lines)",
   "description": "The purpose of this dataset is to represent the Zip Code areas for the City of Philadelphia. The edges of Zip Codes are slightly modified for logical and cartographic purposes. This collection mirrors the `Zipcodes_Arc` service of the dataset.\n\nSource: [Zip Codes](https://opendataphilly.org/datasets/zip-codes/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.280306754,
+          39.8674718625,
+          -74.9557485624,
+          40.1379348402
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-08-25T19:16:58Z",
+          "2025-08-25T19:16:58Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Zip Codes (boundary lines)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2025-08-25T19:16:58Z",
+      "table:row_count": 1992,
+      "odp:content_hash": "18207127629672095739835:1992",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 201433,
+      "file:checksum": "1220d7530e3010cd68a92c4afc73a51c9dbaba26ca082aa59db126c4246bea93ac91"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "zip_codes_arc (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 447965,
+      "file:checksum": "122052b50266df0986a7d99f449741cdccc799e19966593e832debe7fdfeeb7e07a5"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,68 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./zip_codes_arc.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 187042,
+      "file:checksum": "1220d6ce797b962b7d6a446309e662987b28cfce6f7c3b2afcf8a16375a59da54d7c",
+      "title": "Zip Codes (boundary lines) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "zip_codes_arc"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T15:45:53Z",
+  "odp:source_updated": "2025-08-25T19:16:58Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/zip-codes/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "seg_id",
+      "type": "double"
+    },
+    {
+      "name": "bordertype",
+      "type": "string"
+    },
+    {
+      "name": "code",
+      "type": "int16"
+    },
+    {
+      "name": "f_name",
+      "type": "string"
+    },
+    {
+      "name": "zip_left",
+      "type": "int32"
+    },
+    {
+      "name": "zip_right",
+      "type": "int32"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 1992
 }

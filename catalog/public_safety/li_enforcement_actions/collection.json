@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "L&I Enforcement Actions",
   "description": "An enforcement action is L&I’s legally authorized intervention to stop unsafe or unlawful activity, require corrective action, and ensure compliance with city codes through notices, orders, fines, or operational restrictions. This datasets represents enforcement actions of the types listed in the metadata related to L&I cases where an investigation has been completed.\n\nSource: [L&I Enforcement Actions](https://opendataphilly.org/datasets/licenses-and-inspections-enforcement-actions/) on OpenDataPhilly.",
@@ -45,8 +46,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-17T11:38:10Z",
+          "2026-12-17T11:38:10Z"
         ]
       ]
     }
@@ -101,7 +102,17 @@
       "title": "L&I Enforcement Actions",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2026-12-17T11:38:10Z",
+      "table:row_count": 69053,
+      "odp:content_hash": "638999425071828273533086:69053",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 3774428,
+      "file:checksum": "1220a2298a2f0ea2712c5f4eeedd1cee6c4fdf3c8515558a77a787399686a85b2302"
     },
     "documentation": {
       "href": "./README.md",
@@ -110,5 +121,69 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-18",
+  "updated": "2026-12-18T15:45:53Z",
+  "odp:source_updated": "2026-12-17T11:38:10Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-enforcement-actions/",
+  "table:columns": [
+    {
+      "name": "objectid",
+      "type": "int32"
+    },
+    {
+      "name": "jobid",
+      "type": "int64"
+    },
+    {
+      "name": "parentjobid",
+      "type": "int64"
+    },
+    {
+      "name": "addressobjectid",
+      "type": "int64"
+    },
+    {
+      "name": "enforcementtype",
+      "type": "string"
+    },
+    {
+      "name": "enforcementactionnumber",
+      "type": "string"
+    },
+    {
+      "name": "statusdescription",
+      "type": "string"
+    },
+    {
+      "name": "createddate",
+      "type": "timestamp[ms, tz=UTC]"
+    },
+    {
+      "name": "completeddate",
+      "type": "timestamp[ms, tz=UTC]"
+    },
+    {
+      "name": "casenumber",
+      "type": "string"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "unit_type",
+      "type": "string"
+    },
+    {
+      "name": "unit_num",
+      "type": "string"
+    },
+    {
+      "name": "zip",
+      "type": "string"
+    }
+  ],
+  "table:row_count": 69053
 }

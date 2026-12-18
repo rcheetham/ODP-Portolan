@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Licenses and Inspections Districts (broad)",
   "description": "District Boundaries for the Department of Licenses & Inspections are pre 2014. Districts Broad refers to the five districts which contain their own district offices and are a method the department uses to assign and analyze work. This collection mirrors the `DISTRICTS_BROAD` service of the dataset.\n\nSource: [Licenses and Inspections Districts](https://opendataphilly.org/datasets/licenses-and-inspections-districts/) on OpenDataPhilly.",
@@ -37,18 +38,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.280306754,
+          39.8674718625,
+          -74.9557485624,
+          40.1379348402
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2018-12-19T15:45:31Z",
+          "2018-12-19T15:45:31Z"
         ]
       ]
     }
@@ -111,7 +112,17 @@
       "title": "Licenses and Inspections Districts (broad)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2018-12-19T15:45:31Z",
+      "table:row_count": 6,
+      "odp:content_hash": "44101645177461710399:6",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 76291,
+      "file:checksum": "1220478e7c7f8f34fdadbc402f272a4f5aedae55c2e0487a74fea83a6dae4e788019"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -128,7 +139,9 @@
       "title": "li_districts_broad (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 24189,
+      "file:checksum": "1220fef4e83bb66bcaafd45d0610f40e2680200f25e33021e4f4c6ebf3a72c4a0817"
     },
     "documentation": {
       "href": "./README.md",
@@ -136,10 +149,64 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./li_districts_broad.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 248943,
+      "file:checksum": "12206f854f0f0a77a44d5b19de16c2eb5c71b1930292fee653a188ee4ff5bc6b0f64",
+      "title": "Licenses and Inspections Districts (broad) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "li_districts_broad"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T15:45:53Z",
+  "odp:source_updated": "2018-12-19T15:45:31Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-districts/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "ID",
+      "type": "int32"
+    },
+    {
+      "name": "DISTRICT",
+      "type": "string"
+    },
+    {
+      "name": "PHONE",
+      "type": "string"
+    },
+    {
+      "name": "ADDRESS",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 6
 }

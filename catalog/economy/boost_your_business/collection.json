@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Boost Your Business Program",
   "description": "The City of Philadelphia is launching Boost Your Business, a fund for equitable business growth. Businesses owned by people of color face unique barriers in accessing resources and opportunities, which was only worsened by the COVID-19 pandemic.\n\nSource: [Boost Your Business Program](https://opendataphilly.org/datasets/boost-business/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.247257365,
+          39.912968038,
+          -75.0399250661,
+          40.0796202151
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-08-04T16:15:26Z",
+          "2025-08-04T16:15:26Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Boost Your Business Program",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2025-08-04T16:15:26Z",
+      "table:row_count": 42,
+      "odp:content_hash": "451987465418092871878:42",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 6425,
+      "file:checksum": "122051ad3d7e0f51858d7379ff319cf3b5c768fccef77ea6f26e45cbd32dc080d257"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "boost_your_business (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 17772,
+      "file:checksum": "1220a719368590f9bc9dba81985a14323c49b0b0979dd7cf2198276a33707c483eac"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,68 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./boost_your_business.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 209848,
+      "file:checksum": "12203860a97756f86362d5714ef77e3262d7d012edb0546779c1c20a485674b1d1e7",
+      "title": "Boost Your Business Program thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "boost_your_business"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T15:45:53Z",
+  "odp:source_updated": "2025-08-04T16:15:26Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/boost-business/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "user_business_name",
+      "type": "string"
+    },
+    {
+      "name": "user_business_address",
+      "type": "string"
+    },
+    {
+      "name": "user_zip_code",
+      "type": "double"
+    },
+    {
+      "name": "user_application_approval_date",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "user_grant_amount",
+      "type": "double"
+    },
+    {
+      "name": "user_fund_type",
+      "type": "string"
+    },
+    {
+      "name": "fiscal_year",
+      "type": "int32"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 42
 }

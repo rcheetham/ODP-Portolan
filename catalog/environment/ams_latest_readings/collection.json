@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "AMS Latest Air Quality Sensor Readings",
   "description": "The latest air quality sensor readings managed by the Air Management Systems (AMS) division of the Philadelphia Department of Public Health (PDPH).\n\nSource: [AMS Latest Air Quality Sensor Readings](https://opendataphilly.org/datasets/ams-latest-air-quality-sensor-readings/) on OpenDataPhilly.",
@@ -41,18 +42,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.207205,
+          39.922867,
+          -74.985166,
+          40.076389
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-18T15:37:38Z",
+          "2026-12-18T15:37:38Z"
         ]
       ]
     }
@@ -115,7 +116,17 @@
       "title": "AMS Latest Air Quality Sensor Readings",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2026-12-18T15:37:38Z",
+      "table:row_count": 8,
+      "odp:content_hash": "69676121755793147029:8",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 4286,
+      "file:checksum": "12209e2edf7e00bde6a27f9922c8c9c24172ffece63d5cc8a9e1bb7b3da842b19587"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -132,7 +143,9 @@
       "title": "ams_latest_readings (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 4608,
+      "file:checksum": "122088ed2b36bcb0007d5d4a280a670fd8b08d2562cec09d375bb783e327c2f7f509"
     },
     "documentation": {
       "href": "./README.md",
@@ -140,10 +153,88 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./ams_latest_readings.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 221318,
+      "file:checksum": "12203f6661250cd424b44c12e4ba35daca6e545ed16afb2b28ecd086563b9c67aac5",
+      "title": "AMS Latest Air Quality Sensor Readings thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "ams_latest_readings"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T15:45:53Z",
+  "odp:source_updated": "2026-12-18T15:37:38Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/ams-latest-air-quality-sensor-readings/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "site_name",
+      "type": "string"
+    },
+    {
+      "name": "site_id",
+      "type": "string"
+    },
+    {
+      "name": "site_type",
+      "type": "string"
+    },
+    {
+      "name": "site_address",
+      "type": "string"
+    },
+    {
+      "name": "carbon_monoxide_ppm",
+      "type": "double"
+    },
+    {
+      "name": "nitrogen_dioxide_ppm",
+      "type": "double"
+    },
+    {
+      "name": "ozone_ppb",
+      "type": "double"
+    },
+    {
+      "name": "pm10_ug_m3",
+      "type": "double"
+    },
+    {
+      "name": "pm25_ug_m3",
+      "type": "double"
+    },
+    {
+      "name": "sulfur_dioxide_ppb",
+      "type": "double"
+    },
+    {
+      "name": "sample_timestamp",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "sample_hour",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 8
 }

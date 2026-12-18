@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Licenses and Inspections Ease of Business",
   "description": "This table provides review times for L&I plan reviews. This does not reflect total permit review times, only L&I-specific review times.\n\nSource: [Licenses and Inspections Ease of Business](https://opendataphilly.org/datasets/licenses-and-inspections-ease-of-business/) on OpenDataPhilly.",
@@ -45,8 +46,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-17T12:16:14Z",
+          "2026-12-17T12:16:14Z"
         ]
       ]
     }
@@ -101,7 +102,17 @@
       "title": "Licenses and Inspections Ease of Business",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2026-12-17T12:16:14Z",
+      "table:row_count": 43148,
+      "odp:content_hash": "397488097392919514494438:43148",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 1377134,
+      "file:checksum": "122016c75dc44989bdcc8c8c068ace9910d62b4f54cd24e458a13192a179597c6db3"
     },
     "documentation": {
       "href": "./README.md",
@@ -110,5 +121,85 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-18",
+  "updated": "2026-12-18T15:45:53Z",
+  "odp:source_updated": "2026-12-17T12:16:14Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-ease-of-business/",
+  "table:columns": [
+    {
+      "name": "posse_jobid",
+      "type": "int32"
+    },
+    {
+      "name": "permitnumber",
+      "type": "string"
+    },
+    {
+      "name": "permittype",
+      "type": "string"
+    },
+    {
+      "name": "typeofwork",
+      "type": "string"
+    },
+    {
+      "name": "commercialorresidential",
+      "type": "string"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "occupancytype",
+      "type": "string"
+    },
+    {
+      "name": "number_of_reviews",
+      "type": "int32"
+    },
+    {
+      "name": "average_review_time",
+      "type": "double"
+    },
+    {
+      "name": "total_review_time",
+      "type": "double"
+    },
+    {
+      "name": "number_of_on_time_reviews",
+      "type": "int32"
+    },
+    {
+      "name": "total_time_to_approval",
+      "type": "int32"
+    },
+    {
+      "name": "last_review_date",
+      "type": "timestamp[ms, tz=UTC]"
+    },
+    {
+      "name": "submitted_date",
+      "type": "timestamp[ms, tz=UTC]"
+    },
+    {
+      "name": "permitissuedate",
+      "type": "timestamp[ms, tz=UTC]"
+    },
+    {
+      "name": "variance",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int32"
+    },
+    {
+      "name": "reviewtype",
+      "type": "string"
+    }
+  ],
+  "table:row_count": 43148
 }

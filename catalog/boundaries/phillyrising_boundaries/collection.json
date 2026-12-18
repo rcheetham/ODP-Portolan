@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PhillyRising Boundaries",
   "description": "The boundaries of the four designated pilot areas included in the Philly Rising program. Philly Rising focuses on areas with chronic quality of life concerns and works with residents and community groups to address neighborhood issues.\n\nSource: [PhillyRising Boundaries](https://opendataphilly.org/datasets/philly-rising-boundaries/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2556616442,
+          39.8931852686,
+          -75.0766987626,
+          40.0467250633
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2018-10-09T20:45:17Z",
+          "2018-10-09T20:45:17Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "PhillyRising Boundaries",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2018-10-09T20:45:17Z",
+      "table:row_count": 19,
+      "odp:content_hash": "193419009510847045838:19",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 11734,
+      "file:checksum": "122057c35b2f150f713e4b6d086a39d764ada60a592fd4a97d055e8d234e346d84ac"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "phillyrising_boundaries (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 19585,
+      "file:checksum": "122065b6276eb6f51987e538073dde529a584988c26a682de39fe4e132fb5e819768"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,84 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./phillyrising_boundaries.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 222216,
+      "file:checksum": "1220b8907dff08f9bf244d21a9f52bcb0bdc378249ed72bc30ace9aff340108f7aa8",
+      "title": "PhillyRising Boundaries thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "phillyrising_boundaries"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T15:45:53Z",
+  "odp:source_updated": "2018-10-09T20:45:17Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/philly-rising-boundaries/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID_12",
+      "type": "int64"
+    },
+    {
+      "name": "OBJECTID_1",
+      "type": "double"
+    },
+    {
+      "name": "ID",
+      "type": "int32"
+    },
+    {
+      "name": "DIVISION",
+      "type": "string"
+    },
+    {
+      "name": "DISTRICT",
+      "type": "string"
+    },
+    {
+      "name": "BOUNDARIES",
+      "type": "string"
+    },
+    {
+      "name": "DESIGNATED",
+      "type": "string"
+    },
+    {
+      "name": "SITE_NAME",
+      "type": "string"
+    },
+    {
+      "name": "DISTRICT_2",
+      "type": "string"
+    },
+    {
+      "name": "CATEGORY",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 19
 }

@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Language Services Usage",
   "description": "This dataset tracks usage of the City's language access services through contracts with external vendors for translation and interpretation.\n\nSource: [Language Services Usage](https://opendataphilly.org/datasets/language-services-usage/) on OpenDataPhilly.",
@@ -45,8 +46,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-11-20T17:56:29Z",
+          "2026-11-20T17:56:29Z"
         ]
       ]
     }
@@ -101,7 +102,17 @@
       "title": "Language Services Usage",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2026-11-20T17:56:29Z",
+      "table:row_count": 706086,
+      "odp:content_hash": "6505384354874958934885183:706086",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 7592902,
+      "file:checksum": "122062f91b68b41ea0a36ccd984a4a4b69d0fda66387cec3029919a43943f70843ae"
     },
     "documentation": {
       "href": "./README.md",
@@ -110,5 +121,105 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-18",
+  "updated": "2026-12-18T15:45:53Z",
+  "odp:source_updated": "2026-11-20T17:56:29Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/language-services-usage/",
+  "table:columns": [
+    {
+      "name": "objectid",
+      "type": "int32"
+    },
+    {
+      "name": "service_date",
+      "type": "timestamp[ms, tz=UTC]"
+    },
+    {
+      "name": "fiscal_year",
+      "type": "string"
+    },
+    {
+      "name": "quarter",
+      "type": "string"
+    },
+    {
+      "name": "month",
+      "type": "int16"
+    },
+    {
+      "name": "day",
+      "type": "int16"
+    },
+    {
+      "name": "transaction_id",
+      "type": "string"
+    },
+    {
+      "name": "vendor",
+      "type": "string"
+    },
+    {
+      "name": "service_type",
+      "type": "string"
+    },
+    {
+      "name": "service_detail",
+      "type": "string"
+    },
+    {
+      "name": "dept_number",
+      "type": "int16"
+    },
+    {
+      "name": "agency_name__from_code",
+      "type": "string"
+    },
+    {
+      "name": "language",
+      "type": "string"
+    },
+    {
+      "name": "transactions_count",
+      "type": "int32"
+    },
+    {
+      "name": "transaction_type",
+      "type": "string"
+    },
+    {
+      "name": "description",
+      "type": "string"
+    },
+    {
+      "name": "calendar_year",
+      "type": "string"
+    },
+    {
+      "name": "agency_code",
+      "type": "string"
+    },
+    {
+      "name": "vendor_language",
+      "type": "string"
+    },
+    {
+      "name": "client_name",
+      "type": "string"
+    },
+    {
+      "name": "total_charged",
+      "type": "float"
+    },
+    {
+      "name": "lang_group",
+      "type": "string"
+    },
+    {
+      "name": "lang_family",
+      "type": "string"
+    }
+  ],
+  "table:row_count": 706086
 }

@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Business Improvement Districts (BID)",
   "description": "This data set provides geographic boundaries and basic information for Philadelphia’s 15 Business Improvement Districts (BID) as well the University City District and Sports Complex District. More information available here This data set may be helpful to property owners, property purchasers or title companies seeking to know if a property exists within a BID.\n\nSource: [Business Improvement Districts](https://opendataphilly.org/datasets/business-improvement-districts/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2527106561,
+          39.8980249144,
+          -75.0332683841,
+          40.0815216587
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-10-14T19:55:57Z",
+          "2025-10-14T19:55:57Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Business Improvement Districts (BID)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2025-10-14T19:55:57Z",
+      "table:row_count": 17,
+      "odp:content_hash": "186442903609277123826:17",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 152312,
+      "file:checksum": "1220bb649be6bab3c732140fc98de85d9ea30e31f5a94cf46747f44af8b940d9697e"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "business_improvement_districts (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 102335,
+      "file:checksum": "122040f10e580305488e4327ba397aca4e0091978765018ddb8ca05fb1103b81e78a"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,88 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./business_improvement_districts.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 227033,
+      "file:checksum": "1220d0e48feb7a3687f1df10ba6f848bf9d54d9582bef5b6211cbf81125126958437",
+      "title": "Business Improvement Districts (BID) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "business_improvement_districts"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T15:45:53Z",
+  "odp:source_updated": "2025-10-14T19:55:57Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/business-improvement-districts/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "contact",
+      "type": "string"
+    },
+    {
+      "name": "notes",
+      "type": "string"
+    },
+    {
+      "name": "website",
+      "type": "string"
+    },
+    {
+      "name": "collections",
+      "type": "string"
+    },
+    {
+      "name": "phone",
+      "type": "string"
+    },
+    {
+      "name": "organization",
+      "type": "string"
+    },
+    {
+      "name": "bill_number",
+      "type": "int32"
+    },
+    {
+      "name": "expiration_date",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "update_date",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "ordination",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 17
 }

@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "CREAL Loan Program",
   "description": "Commercial Real Estate Acquisition Loan Program (CREAL) is a City of Philadelphia program administered through a CDFI, currently the Women's Opportunities Resource Center (WORC). This program is designed to assist undercapitalized business owners in securing loans to purchase commercial spaces for their operations.\n\nSource: [CREAL Loan Program](https://opendataphilly.org/datasets/creal-program/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2470465772,
+          39.9215429996,
+          -75.0612766483,
+          40.0705640526
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-18T01:37:44Z",
+          "2026-12-18T01:37:44Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "CREAL Loan Program",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2026-12-18T01:37:44Z",
+      "table:row_count": 17,
+      "odp:content_hash": "157203635118940615661:17",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 4189,
+      "file:checksum": "1220005dbccaded9056cf7ba767d2026e6415eb4d3e97a4fc9cbd3971dd5a8d811c4"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "creal_loans (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 11346,
+      "file:checksum": "1220bbc188b06d7e6944e7fd06c1d2b55879489571cf9b4f799b6fe3da44e5ca55ef"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,64 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./creal_loans.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 214825,
+      "file:checksum": "12205b38cfc2ed088233c3a375242c5bf9d74e3add12e86e9de51c9914e063f438bc",
+      "title": "CREAL Loan Program thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "creal_loans"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T15:45:53Z",
+  "odp:source_updated": "2026-12-18T01:37:44Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/creal-program/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "business_name",
+      "type": "string"
+    },
+    {
+      "name": "business_address",
+      "type": "string"
+    },
+    {
+      "name": "zip_code",
+      "type": "int32"
+    },
+    {
+      "name": "grant_amount",
+      "type": "float"
+    },
+    {
+      "name": "disbursement_date",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "fiscal_year",
+      "type": "int32"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 17
 }

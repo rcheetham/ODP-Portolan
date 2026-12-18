@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Vending Regulations",
   "description": "This dataset shows areas where vending activity is regulated by Chapter 9 of the Philadelphia Code: Street Vendors, Sidewalk Vendors in Center City, Sidewalk Sales, and Sidewalk Vendors in Neighborhood Business Districts. These regulations include information regarding the locations of vending prohibitions, exceptions to vending prohibitions, and neighborhood business districts (AKA special vending districts).\n\nSource: [Vending Regulations](https://opendataphilly.org/datasets/vending-regulations/) on OpenDataPhilly.",
@@ -39,18 +40,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2736416815,
+          39.8874010087,
+          -74.9557424319,
+          40.1379348402
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-06-26T14:29:07Z",
+          "2026-06-26T14:29:07Z"
         ]
       ]
     }
@@ -113,7 +114,17 @@
       "title": "Vending Regulations",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2026-06-26T14:29:07Z",
+      "table:row_count": 410,
+      "odp:content_hash": "3868074957047089260136:410",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 822469,
+      "file:checksum": "122031a187cf6ab775d0f352de202d8016aae1ad75aea8a68090508a5943368e26f6"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -130,7 +141,9 @@
       "title": "vending_regulations (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 481745,
+      "file:checksum": "1220997a5a02ab747e859ac86c3195c32de5b29e2521549fe0fc9b3c9d45c41883fe"
     },
     "documentation": {
       "href": "./README.md",
@@ -138,10 +151,100 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./vending_regulations.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 269314,
+      "file:checksum": "1220c10a27cd01b647759bcca0953c9288dc228e9aae3fa0dcab35a48ce88549d343",
+      "title": "Vending Regulations thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "vending_regulations"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T15:45:53Z",
+  "odp:source_updated": "2026-06-26T14:29:07Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/vending-regulations/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "code_ref",
+      "type": "string"
+    },
+    {
+      "name": "code_ref_link",
+      "type": "string"
+    },
+    {
+      "name": "code_topic",
+      "type": "string"
+    },
+    {
+      "name": "regulation_type",
+      "type": "string"
+    },
+    {
+      "name": "unmapped_exceptions",
+      "type": "string"
+    },
+    {
+      "name": "bill_link",
+      "type": "string"
+    },
+    {
+      "name": "globalid",
+      "type": "string"
+    },
+    {
+      "name": "effective_date",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "created_user",
+      "type": "string"
+    },
+    {
+      "name": "created_date",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "edit_user",
+      "type": "string"
+    },
+    {
+      "name": "edit_date",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "archive_date",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 410
 }

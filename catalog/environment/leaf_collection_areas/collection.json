@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Leaf Collection Areas",
   "description": "To identify boundaries for City Leaf Collection Services. This collection mirrors the `Leaf_Collection_Areas` service of the dataset.\n\nSource: [Leaf Collection Areas](https://opendataphilly.org/datasets/leaf-collection-areas/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.280306755,
+          39.8674718599,
+          -74.9557485615,
+          40.137934841
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-10-20T13:52:53Z",
+          "2026-10-20T13:52:53Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Leaf Collection Areas",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2026-10-20T13:52:53Z",
+      "table:row_count": 47,
+      "odp:content_hash": "441164878146237260791:47",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 96395,
+      "file:checksum": "122002ed41744c16e34438562dea8a1123cab31128f2da2677dc760865b663d31ff3"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "leaf_collection_areas (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 47318,
+      "file:checksum": "12200dd172c89e8b576a729570e4296235860437610a53b925d144980599372315c7"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,92 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./leaf_collection_areas.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 255067,
+      "file:checksum": "1220042117eb4c8bf5762fbee6f142878f5ce55b221a2214ba470e33a29f0450f0ae",
+      "title": "Leaf Collection Areas thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "leaf_collection_areas"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T15:45:53Z",
+  "odp:source_updated": "2026-10-20T13:52:53Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/leaf-collection-areas/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "fid_polygon",
+      "type": "int32"
+    },
+    {
+      "name": "leaf2005_",
+      "type": "int32"
+    },
+    {
+      "name": "leaf2005_i",
+      "type": "int32"
+    },
+    {
+      "name": "district",
+      "type": "int16"
+    },
+    {
+      "name": "weeknum",
+      "type": "int16"
+    },
+    {
+      "name": "schedule",
+      "type": "string"
+    },
+    {
+      "name": "sanarea",
+      "type": "int16"
+    },
+    {
+      "name": "w1",
+      "type": "string"
+    },
+    {
+      "name": "w2",
+      "type": "string"
+    },
+    {
+      "name": "w3",
+      "type": "string"
+    },
+    {
+      "name": "w4",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 47
 }

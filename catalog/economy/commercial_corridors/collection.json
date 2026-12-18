@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Commercial Corridors of Philadelphia",
   "description": "These are commercial corridors, centers, districts, and projects that provide consumer-oriented goods and services, including retail, food and beverage, and personal, professional, and business services.\n\nSource: [Commercial Corridors of Philadelphia](https://opendataphilly.org/datasets/commercial-corridors-of-philadelphia/) on OpenDataPhilly.",
@@ -37,18 +38,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2757220444,
+          39.8708614966,
+          -74.9557485614,
+          40.1349813536
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-05-07T20:17:27Z",
+          "2025-05-07T20:17:27Z"
         ]
       ]
     }
@@ -111,7 +112,17 @@
       "title": "Commercial Corridors of Philadelphia",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2025-05-07T20:17:27Z",
+      "table:row_count": 279,
+      "odp:content_hash": "2610200990852186890550:279",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 169552,
+      "file:checksum": "122003f55143afb7ff3cff1bcf5d2619450d6f60cc8f90c543831f00537df2f8a939"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -128,7 +139,9 @@
       "title": "commercial_corridors (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 320244,
+      "file:checksum": "1220eeba31bc24d98bcf8a2270bbcf11365e1846a329b1cd19b5724f07792c6d4f77"
     },
     "documentation": {
       "href": "./README.md",
@@ -136,10 +149,352 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./commercial_corridors.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 278750,
+      "file:checksum": "12204f7d88aa64499fe7d422cf761810b20426ea5664015c8fe6f943811eff82982a",
+      "title": "Commercial Corridors of Philadelphia thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "commercial_corridors"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T15:45:53Z",
+  "odp:source_updated": "2025-05-07T20:17:27Z",
+  "odp:update_frequency": "as needed",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/commercial-corridors-of-philadelphia/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "pcpc_num",
+      "type": "int16"
+    },
+    {
+      "name": "globalid",
+      "type": "string"
+    },
+    {
+      "name": "name",
+      "type": "string"
+    },
+    {
+      "name": "p_dist",
+      "type": "string"
+    },
+    {
+      "name": "st_ext",
+      "type": "string"
+    },
+    {
+      "name": "pt_add",
+      "type": "string"
+    },
+    {
+      "name": "zip",
+      "type": "int32"
+    },
+    {
+      "name": "survey_year",
+      "type": "int32"
+    },
+    {
+      "name": "gla",
+      "type": "string"
+    },
+    {
+      "name": "gla_2003",
+      "type": "string"
+    },
+    {
+      "name": "gla_1995",
+      "type": "string"
+    },
+    {
+      "name": "comm_count",
+      "type": "int32"
+    },
+    {
+      "name": "comm_count_2003",
+      "type": "int32"
+    },
+    {
+      "name": "comm_count_1995",
+      "type": "int32"
+    },
+    {
+      "name": "occ_count",
+      "type": "int32"
+    },
+    {
+      "name": "vac_count",
+      "type": "int32"
+    },
+    {
+      "name": "vac_rate",
+      "type": "string"
+    },
+    {
+      "name": "vac_rate_2003",
+      "type": "string"
+    },
+    {
+      "name": "vac_rate_1995",
+      "type": "string"
+    },
+    {
+      "name": "corridor_type",
+      "type": "int32"
+    },
+    {
+      "name": "phys_char",
+      "type": "int32"
+    },
+    {
+      "name": "age",
+      "type": "int32"
+    },
+    {
+      "name": "stage",
+      "type": "int32"
+    },
+    {
+      "name": "stage_2003",
+      "type": "int32"
+    },
+    {
+      "name": "stage_1995",
+      "type": "int32"
+    },
+    {
+      "name": "cond_pub",
+      "type": "int32"
+    },
+    {
+      "name": "cond_priv",
+      "type": "int32"
+    },
+    {
+      "name": "store_mix",
+      "type": "int32"
+    },
+    {
+      "name": "cond_sum",
+      "type": "int32"
+    },
+    {
+      "name": "cond_sum_2003",
+      "type": "int32"
+    },
+    {
+      "name": "cond_sum_1995",
+      "type": "string"
+    },
+    {
+      "name": "crm_org",
+      "type": "string"
+    },
+    {
+      "name": "ss_dist",
+      "type": "string"
+    },
+    {
+      "name": "cdc_tax_credit",
+      "type": "string"
+    },
+    {
+      "name": "e_zones",
+      "type": "string"
+    },
+    {
+      "name": "fy12_mgmt",
+      "type": "string"
+    },
+    {
+      "name": "fy12_mgmt_amount",
+      "type": "int32"
+    },
+    {
+      "name": "fy13_mgmt",
+      "type": "string"
+    },
+    {
+      "name": "fy13_mgmt_amount",
+      "type": "int32"
+    },
+    {
+      "name": "fy14_mgmt",
+      "type": "string"
+    },
+    {
+      "name": "fy14_mgmt_amount",
+      "type": "int32"
+    },
+    {
+      "name": "fy15_mgmt",
+      "type": "string"
+    },
+    {
+      "name": "fy15_mgmt_amount",
+      "type": "int32"
+    },
+    {
+      "name": "fy16_mgmt",
+      "type": "string"
+    },
+    {
+      "name": "fy16_mgmt_amounts",
+      "type": "int32"
+    },
+    {
+      "name": "fy12_cleaning",
+      "type": "string"
+    },
+    {
+      "name": "fy12_cleaning_amount",
+      "type": "int32"
+    },
+    {
+      "name": "fy13_cleaning",
+      "type": "string"
+    },
+    {
+      "name": "fy13_cleaning_amount",
+      "type": "int32"
+    },
+    {
+      "name": "fy14_cleaning",
+      "type": "string"
+    },
+    {
+      "name": "fy14_cleaning_amount",
+      "type": "int32"
+    },
+    {
+      "name": "fy15_cleaning",
+      "type": "string"
+    },
+    {
+      "name": "fy15_cleaning_amount",
+      "type": "int32"
+    },
+    {
+      "name": "fy11_sip",
+      "type": "int32"
+    },
+    {
+      "name": "fy11_sip_total",
+      "type": "int32"
+    },
+    {
+      "name": "fy12_sip",
+      "type": "int32"
+    },
+    {
+      "name": "fy12_sip_total",
+      "type": "int32"
+    },
+    {
+      "name": "fy13_sip",
+      "type": "int32"
+    },
+    {
+      "name": "fy13_sip_total",
+      "type": "int32"
+    },
+    {
+      "name": "fy14_sip",
+      "type": "int32"
+    },
+    {
+      "name": "fy14_sip_total",
+      "type": "int32"
+    },
+    {
+      "name": "fy15_sip",
+      "type": "int32"
+    },
+    {
+      "name": "fy15_sip_total",
+      "type": "int32"
+    },
+    {
+      "name": "fy14_is",
+      "type": "int32"
+    },
+    {
+      "name": "fy14_is_amount",
+      "type": "int32"
+    },
+    {
+      "name": "fy15_is",
+      "type": "int32"
+    },
+    {
+      "name": "fy15_is_amount",
+      "type": "int32"
+    },
+    {
+      "name": "fy08_11_sbp_city",
+      "type": "double"
+    },
+    {
+      "name": "fy08_11_sbp_total",
+      "type": "double"
+    },
+    {
+      "name": "fy12_15_sbp_city",
+      "type": "int32"
+    },
+    {
+      "name": "fy12_15_sbp_total",
+      "type": "double"
+    },
+    {
+      "name": "fy16_19_sbp_city",
+      "type": "int32"
+    },
+    {
+      "name": "fy16_19_sbp_total",
+      "type": "int32"
+    },
+    {
+      "name": "fy08_11_pd",
+      "type": "string"
+    },
+    {
+      "name": "fy12_15_pd",
+      "type": "string"
+    },
+    {
+      "name": "fy16_19_pd",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 279
 }

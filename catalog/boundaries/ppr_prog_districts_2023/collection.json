@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Parks and Recreation Program Districts (2023)",
   "description": "Polygon boundaries of PPR's program districts as established by PPR's GIS staff and reviewed, revised, and approved by PPR's executive staff. This collection mirrors the `PPR_Prog_Districts_2023` service of the dataset.\n\nSource: [Parks and Recreation Program Districts](https://opendataphilly.org/datasets/ppr-program-districts/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2835328439,
+          39.8674718596,
+          -74.9557485614,
+          40.1379348409
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2024-06-07T19:48:49Z",
+          "2024-06-07T19:48:49Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Parks and Recreation Program Districts (2023)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2024-06-07T19:48:49Z",
+      "table:row_count": 15,
+      "odp:content_hash": "163098991154426727069:15",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 99577,
+      "file:checksum": "1220a55830f3245c0a1c3bd94b5fad370188cccfa2d98443b0746c31441d2b05361c"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "ppr_prog_districts_2023 (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 32140,
+      "file:checksum": "1220f7ea5dde9d054089be17d0d6477ef2da41b916423b94d53e529f67eb1681d2f4"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,56 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./ppr_prog_districts_2023.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 254306,
+      "file:checksum": "1220c421f96195019cac235f326fa985816ae7168fa6db808fc40edb620ba686b17c",
+      "title": "Parks and Recreation Program Districts (2023) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "ppr_prog_districts_2023"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T15:45:53Z",
+  "odp:source_updated": "2024-06-07T19:48:49Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/ppr-program-districts/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "PPR_PROG_DISTRICT",
+      "type": "string"
+    },
+    {
+      "name": "COMMENTS",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 15
 }

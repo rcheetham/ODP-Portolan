@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Zip Codes",
   "description": "The purpose of this dataset is to represent the Zip Code areas for the City of Philadelphia. The edges of Zip Codes are slightly modified for logical and cartographic purposes. This collection mirrors the `Zipcodes_Poly` service of the dataset.\n\nSource: [Zip Codes](https://opendataphilly.org/datasets/zip-codes/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.280306754,
+          39.8674718625,
+          -74.9557485624,
+          40.1379348402
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-07T17:50:48Z",
+          "2026-12-07T17:50:48Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Zip Codes",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2026-12-07T17:50:48Z",
+      "table:row_count": 48,
+      "odp:content_hash": "402797803874979604838:48",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 127883,
+      "file:checksum": "1220eeef495cdebe58393bd306139fdd747895bf11c3388f98cfdeb6db63cf1de9fc"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "zip_codes (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 58153,
+      "file:checksum": "122024d3fe753d02d48ed34883294d318ae264ecff2cf998d2d6a58828f1aff15447"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,56 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./zip_codes.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 259950,
+      "file:checksum": "12209dd6c455964eb422e9d71c01424b23e5cde9a9e154676960085a10ee735dc65a",
+      "title": "Zip Codes thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "zip_codes"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T15:45:53Z",
+  "odp:source_updated": "2026-12-07T17:50:48Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/zip-codes/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "code",
+      "type": "string"
+    },
+    {
+      "name": "cod",
+      "type": "int32"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 48
 }

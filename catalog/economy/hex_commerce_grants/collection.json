@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Commerce Grants by Hex Bin",
   "description": "Count of Commerce grants aggregated using H3 resolution 9 hex bins for visualization for Philly Stat 360. Commerce grants include: -Philadelphia Business Lending Network Incentive Grant Program -Catalyst Fund -Quality Jobs Program -Fair Chance Hiring Initiative -Neighborhood Funding Stream Program Hex bin information: Average area: 1126125 sq feet (0.04 sq miles) Average side length: 659 feet Average diameter: 1317 feet.\n\nSource: [Commerce Grants by Hex Bin](https://opendataphilly.org/datasets/commerce-grants-by-hex-bin/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2518771605,
+          39.8856854578,
+          -74.9719446067,
+          40.1151333155
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-09-14T17:03:09Z",
+          "2026-09-14T17:03:09Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Commerce Grants by Hex Bin",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2026-09-14T17:03:09Z",
+      "table:row_count": 351,
+      "odp:content_hash": "3369774135788617289263:351",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 45291,
+      "file:checksum": "122037ad001f91ea072863cd516deaaa910547950b64d15c5f05c4dfd83ce4414442"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "hex_commerce_grants (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 53355,
+      "file:checksum": "122080643847cc68caa1f47242b17eb85a81b373a30e0e7278e2ec6d66232a82df0b"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,64 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./hex_commerce_grants.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 269574,
+      "file:checksum": "1220558a2344d58790daa7496368344617c9ab8e4d9b380c0e041d20dd8830351413",
+      "title": "Commerce Grants by Hex Bin thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "hex_commerce_grants"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T15:45:53Z",
+  "odp:source_updated": "2026-09-14T17:03:09Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/commerce-grants-by-hex-bin/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "starting_fiscal_year",
+      "type": "int32"
+    },
+    {
+      "name": "total_amount",
+      "type": "double"
+    },
+    {
+      "name": "total_grants",
+      "type": "int32"
+    },
+    {
+      "name": "grid_id",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 351
 }

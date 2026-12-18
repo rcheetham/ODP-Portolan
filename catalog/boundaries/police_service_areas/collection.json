@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Police Service Areas",
   "description": "There are currently 65 Police Service Areas (PSA) boundaries in Philadelphia with two to four per District. These boundaries replaced a much smaller boundary, Sectors in 2009.\n\nSource: [Police Service Areas](https://opendataphilly.org/datasets/police-service-areas/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2803066115,
+          39.8670134321,
+          -74.9557484166,
+          40.1379348249
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-04-30T20:01:05Z",
+          "2026-04-30T20:01:05Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Police Service Areas",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2026-04-30T20:01:05Z",
+      "table:row_count": 65,
+      "odp:content_hash": "619354938383088928963:65",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 139102,
+      "file:checksum": "122046f307b87aed4b33a14865326127c6435ce08fcf674f5ed105b6685e569f68f2"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "police_service_areas (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 70479,
+      "file:checksum": "1220be4a94de2d05799c255e167629dd78799bca66832efe69b9c07337acf2376073"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,64 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./police_service_areas.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 263185,
+      "file:checksum": "12202c9b49c5f59c0ed154c6704d8c43ac7b80c205557e4aa07656f020e89e5a7056",
+      "title": "Police Service Areas thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "police_service_areas"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T15:45:53Z",
+  "odp:source_updated": "2026-04-30T20:01:05Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/police-service-areas/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "psa_num",
+      "type": "string"
+    },
+    {
+      "name": "dist_numc",
+      "type": "string"
+    },
+    {
+      "name": "sect_code",
+      "type": "string"
+    },
+    {
+      "name": "div_code",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 65
 }

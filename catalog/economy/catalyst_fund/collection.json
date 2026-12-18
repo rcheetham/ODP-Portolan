@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Catalyst Fund Grants",
   "description": "The Philadelphia Small Business Catalyst Fund is a program aimed at accelerating the growth of small businesses and entrepreneurs through grants, as well as business support and advisory services to ensure long-term success. The data represents businesses that have been awarded the grant thus far.\n\nSource: [Catalyst Fund Grants](https://opendataphilly.org/datasets/catalyst-fund-grants/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2647994999,
+          39.9084054872,
+          -74.9690864996,
+          40.1054625241
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-18T03:42:32Z",
+          "2026-12-18T03:42:32Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Catalyst Fund Grants",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2026-12-18T03:42:32Z",
+      "table:row_count": 304,
+      "odp:content_hash": "2775176725155392977715:304",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 30368,
+      "file:checksum": "122085b8e5b56451077365f2a68ac7e1046f5058e8e810622403e378f3ca3b5b2cc7"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "catalyst_fund (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 172001,
+      "file:checksum": "12207b8bd3a269a1ddea34c114904c8213f9758b4c2df089fc1886c5594c633fb177"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,80 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./catalyst_fund.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 241321,
+      "file:checksum": "12203d586be844024d8b07126ebdb7650fd82ba170ce45a64c10c6c4cb0dd0d9b363",
+      "title": "Catalyst Fund Grants thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "catalyst_fund"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T15:45:53Z",
+  "odp:source_updated": "2026-12-18T03:42:32Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/catalyst-fund-grants/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "business_name",
+      "type": "string"
+    },
+    {
+      "name": "business_address",
+      "type": "string"
+    },
+    {
+      "name": "zip_code",
+      "type": "int32"
+    },
+    {
+      "name": "grant_amount",
+      "type": "double"
+    },
+    {
+      "name": "business_operating_model",
+      "type": "string"
+    },
+    {
+      "name": "business_entity_type",
+      "type": "string"
+    },
+    {
+      "name": "nacis_code",
+      "type": "int32"
+    },
+    {
+      "name": "nacis_code_description",
+      "type": "string"
+    },
+    {
+      "name": "application_approval_date",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "fiscal_year",
+      "type": "int32"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 304
 }
