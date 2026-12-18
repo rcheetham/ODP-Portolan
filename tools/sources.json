@@ -391,7 +391,10 @@
       "kind": "layer",
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/leaf-collection-areas/",
-      "min_days": 7
+      "min_days": 7,
+      "thumbnail": {
+        "extent": true
+      }
     },
     "lhhp_lead_certifications": {
       "service": "lhhp_lead_certifications",
@@ -717,7 +720,10 @@
       "kind": "layer",
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/sanitation-districts/",
-      "min_days": 7
+      "min_days": 7,
+      "thumbnail": {
+        "extent": true
+      }
     },
     "septa_highspeed_lines": {
       "service": "SEPTA_-_Highspeed_Lines",
@@ -911,7 +917,10 @@
       "kind": "layer",
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/zip-codes/",
-      "min_days": 7
+      "min_days": 7,
+      "thumbnail": {
+        "extent": true
+      }
     },
     "zoning_basedistricts": {
       "service": "Zoning_BaseDistricts",
