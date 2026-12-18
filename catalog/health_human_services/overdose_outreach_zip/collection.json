@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Overdose deaths and outreach by ZIP code",
   "description": "Overdose deaths and Opioid Response Unit canvasing by ZIP code. ZIP codes with 0 overdose deaths represent a value of less than 10 but are suppressed for privacy reasons.\n\nSource: [Overdose deaths and outreach by ZIP code](https://opendataphilly.org/datasets/phillystat360-overdose-deaths-by-zip/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.280306754,
+          39.8674718625,
+          -74.9557485624,
+          40.1379348402
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-11-05T05:42:59Z",
+          "2026-11-05T05:42:59Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Overdose deaths and outreach by ZIP code",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-11-05T05:42:59Z",
+      "table:row_count": 192,
+      "odp:content_hash": "1693070549218038631731:192",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 138080,
+      "file:checksum": "122061ef8fdbd53b7ced47e7f9d1940b560f0d2e105933c07268005532b69018c2d9"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "overdose_outreach_zip (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 88662,
+      "file:checksum": "12208f8427a4bcf81f1c8e863b2ff9eef8e25f280db7a94c02bad56c2ed5ddd73064"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,80 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./overdose_outreach_zip.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 239336,
+      "file:checksum": "12209afd5c24c9d86f56a1703269f1d106597aecdcfc4e0baa6e51061df3f942bc01",
+      "title": "Overdose deaths and outreach by ZIP code thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "overdose_outreach_zip"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-11-05T05:42:59Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/phillystat360-overdose-deaths-by-zip/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "calendar_year",
+      "type": "int32"
+    },
+    {
+      "name": "overdose_year",
+      "type": "string"
+    },
+    {
+      "name": "zipcode",
+      "type": "string"
+    },
+    {
+      "name": "overdose_deaths",
+      "type": "int32"
+    },
+    {
+      "name": "sum_engagement",
+      "type": "int32"
+    },
+    {
+      "name": "sum_fts",
+      "type": "int32"
+    },
+    {
+      "name": "sum_narcan",
+      "type": "int32"
+    },
+    {
+      "name": "total_count",
+      "type": "int32"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 192
 }

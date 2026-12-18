@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "911 Emergency Calls by Hex Bins",
   "description": "The number of 911 calls received categorized by priority and aggregated into hex bins.\n\nSource: [911 Emergency Calls by Hex Bins](https://opendataphilly.org/datasets/911-calls-by-hex-bin/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2850689203,
+          39.8636853389,
+          -74.944484903,
+          40.1421071956
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-18T21:52:23Z",
+          "2026-12-18T21:52:23Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "911 Emergency Calls by Hex Bins",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-12-18T21:52:23Z",
+      "table:row_count": 579,
+      "odp:content_hash": "5376804864421637393448:579",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 55657,
+      "file:checksum": "12205c18d9905fb5f2e69a23cdf2e9a728dc21cfcdf6790daa8e84f91765e062c8ac"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "hex_911_calls (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 118365,
+      "file:checksum": "12205317158fef2da2a6fa8588bb19382ad46d1a16725619c0752aa97a2b8a2125d1"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,68 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./hex_911_calls.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 295888,
+      "file:checksum": "12203abad1516ff934d7a4d169517fb49d742ce37d6129bec856b058e8522157c0db",
+      "title": "911 Emergency Calls by Hex Bins thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "hex_911_calls"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-12-18T21:52:23Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/911-calls-by-hex-bin/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "total_calls",
+      "type": "int32"
+    },
+    {
+      "name": "high_priority",
+      "type": "int32"
+    },
+    {
+      "name": "medium_priority",
+      "type": "int32"
+    },
+    {
+      "name": "low_priority",
+      "type": "int32"
+    },
+    {
+      "name": "gridid",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 579
 }

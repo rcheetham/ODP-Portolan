@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PPR Hydration Stations",
   "description": "Locations of hydration station and water fountains on or near Philadelphia Parks and Recreation (PPR) assets.\n\nSource: [PPR Hydration Stations](https://opendataphilly.org/datasets/ppr-hydration-stations/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.260482591,
+          39.9040733968,
+          -74.9694964868,
+          40.1144351283
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-11T21:07:32Z",
+          "2026-12-11T21:07:32Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "PPR Hydration Stations",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-12-11T21:07:32Z",
+      "table:row_count": 150,
+      "odp:content_hash": "1316276921543310652099:150",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 14623,
+      "file:checksum": "122082b60d7f837ca9d21060ced6a6bd503c537fa54be23f7ed0c531ae1329339d6d"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "ppr_hydration_stations (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 46623,
+      "file:checksum": "1220c870c58e858dc1e89a9b44f90129b282b1464f6559d6326c6940afe2f9cc509a"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,72 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./ppr_hydration_stations.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 240320,
+      "file:checksum": "1220c98b90fa0e6157dd10bc9dc725330dbc583677f8408c7e1317e461b4c32d07c1",
+      "title": "PPR Hydration Stations thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "ppr_hydration_stations"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-12-11T21:07:32Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/ppr-hydration-stations/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "amenity_name",
+      "type": "string"
+    },
+    {
+      "name": "park_name",
+      "type": "string"
+    },
+    {
+      "name": "display_label",
+      "type": "string"
+    },
+    {
+      "name": "station_type",
+      "type": "string"
+    },
+    {
+      "name": "location",
+      "type": "string"
+    },
+    {
+      "name": "display_type",
+      "type": "string"
+    },
+    {
+      "name": "comments",
+      "type": "string"
+    },
+    {
+      "name": "data_source",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 150
 }

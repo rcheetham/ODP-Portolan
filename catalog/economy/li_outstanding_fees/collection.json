@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Licenses and Inspections: Outstanding Fees and Fines",
   "description": "This dataset shows combined outstanding fee and fine totals for cases where an investigation has been completed and a balance is due. Records from this table can be joined to cases on jobid for more case details, including location.\n\nSource: [Licenses and Inspections: Outstanding Fees and Fines](https://opendataphilly.org/datasets/licenses-and-inspections-outstanding-fees-fines/) on OpenDataPhilly.",
@@ -45,8 +46,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-17T20:17:55Z",
+          "2026-12-17T20:17:55Z"
         ]
       ]
     }
@@ -101,7 +102,17 @@
       "title": "Licenses and Inspections: Outstanding Fees and Fines",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-12-17T20:17:55Z",
+      "table:row_count": 29457,
+      "odp:content_hash": "270972106142079804507434:29457",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 718444,
+      "file:checksum": "1220bc9712c94a82d89d01d00b6a7a9587d4cd230ddfdad5fe0ee0e6ea35a4560834"
     },
     "documentation": {
       "href": "./README.md",
@@ -110,5 +121,41 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-12-17T20:17:55Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-outstanding-fees-fines/",
+  "table:columns": [
+    {
+      "name": "objectid",
+      "type": "int32"
+    },
+    {
+      "name": "jobid",
+      "type": "string"
+    },
+    {
+      "name": "casenumber",
+      "type": "string"
+    },
+    {
+      "name": "addressobjectid",
+      "type": "string"
+    },
+    {
+      "name": "outstandingfees",
+      "type": "double"
+    },
+    {
+      "name": "feetypes",
+      "type": "string"
+    },
+    {
+      "name": "feeissueddate",
+      "type": "timestamp[ms, tz=UTC]"
+    }
+  ],
+  "table:row_count": 29457
 }

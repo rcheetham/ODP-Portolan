@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Correctional Facilities Locations (areas)",
   "description": "These layers illustrate 10 correctional facilities in the City, administered by the Philadelphia Prisons System. This collection mirrors the `Correctional_Facilities` service of the dataset.\n\nSource: [Correctional Facilities Locations](https://opendataphilly.org/datasets/correctional-facilities-locations/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.1994907522,
+          39.9436054317,
+          -75.0121914928,
+          40.037123595
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-05-07T20:20:07Z",
+          "2025-05-07T20:20:07Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Correctional Facilities Locations (areas)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2025-05-07T20:20:07Z",
+      "table:row_count": 10,
+      "odp:content_hash": "103952005827201777988:10",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 6301,
+      "file:checksum": "1220c4f09df50e74898348e2b1641a6e4d1eed352ef2bb1c6b4486e23e8db64cc1ee"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "correctional_facilities (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 8512,
+      "file:checksum": "1220edbe9edb4fa6c123d555adbd7769869562cd0f858178f0b7bb8c34aef0e02442"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,84 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./correctional_facilities.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 176252,
+      "file:checksum": "1220da86beab4a67bcccf49b45ab5377c200516ecd836b09d88d4c24298e669afe78",
+      "title": "Correctional Facilities Locations (areas) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "correctional_facilities"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2025-05-07T20:20:07Z",
+  "odp:update_frequency": "as needed",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/correctional-facilities-locations/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "facility1",
+      "type": "string"
+    },
+    {
+      "name": "facility2",
+      "type": "string"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "zip_code",
+      "type": "string"
+    },
+    {
+      "name": "warden_nam",
+      "type": "string"
+    },
+    {
+      "name": "warden_pho",
+      "type": "string"
+    },
+    {
+      "name": "inmate_typ",
+      "type": "string"
+    },
+    {
+      "name": "inmate_avg",
+      "type": "int16"
+    },
+    {
+      "name": "staff",
+      "type": "int16"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 10
 }

@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Highway Districts (boundary lines)",
   "description": "Please note that the dataset below is a snapshot of data captured at one time and does not receive regular updates. The Highway Districts dataset shows the boundaries of highway districts used for managing maintenance of roads. This collection mirrors the `Highway_Districts_arc` service of the dataset.\n\nSource: [Highway Districts](https://opendataphilly.org/datasets/highway-districts/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2803067528,
+          39.8670134443,
+          -74.9557485624,
+          40.137934842
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-03-03T18:26:52Z",
+          "2026-03-03T18:26:52Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Highway Districts (boundary lines)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-03-03T18:26:52Z",
+      "table:row_count": 776,
+      "odp:content_hash": "7114533666381067561696:776",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 94142,
+      "file:checksum": "12203d306013a14939d933ec66fc431aa015498abc58c55270c07ad45d633233c43e"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "highway_districts_arc (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 262124,
+      "file:checksum": "12205b5202aeeba3a8504604f98e211e5bc1615acd28eb77124106706afeac926159"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,76 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./highway_districts_arc.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 262922,
+      "file:checksum": "122098dc5eba0594fdfee8f22640fe030c3e37240f03a4ed21362427f853710dfb07",
+      "title": "Highway Districts (boundary lines) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "highway_districts_arc"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-03-03T18:26:52Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/highway-districts/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "fid_1",
+      "type": "int32"
+    },
+    {
+      "name": "f_name",
+      "type": "string"
+    },
+    {
+      "name": "st_code",
+      "type": "int32"
+    },
+    {
+      "name": "seg_id",
+      "type": "int32"
+    },
+    {
+      "name": "f_source",
+      "type": "string"
+    },
+    {
+      "name": "border",
+      "type": "int16"
+    },
+    {
+      "name": "district",
+      "type": "string"
+    },
+    {
+      "name": "shape_leng",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 776
 }

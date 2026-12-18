@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Highway Sections",
   "description": "This layer delineates the fifty-six sections of the Highway Division of the City of Philadelphia Streets Department. Sections can be aggregated into districts and subdivided into subsections.\n\nSource: [Highway Sections](https://opendataphilly.org/datasets/highway-sections/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.280306755,
+          39.8670134477,
+          -74.9557485615,
+          40.1379348411
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-05-16T18:10:41Z",
+          "2025-05-16T18:10:41Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Highway Sections",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2025-05-16T18:10:41Z",
+      "table:row_count": 56,
+      "odp:content_hash": "524147749585982971398:56",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 147433,
+      "file:checksum": "12200e1016b6106a3f9606be9a38ccb1137b020c1b589671f7220b2310f1bbc4a42c"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "highway_sections (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 60124,
+      "file:checksum": "1220d0d7b45bfa579b633f2fc15e498ab29fdcc3ae5f3e8e821b4e9d010f1b2e837c"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,56 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./highway_sections.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 261522,
+      "file:checksum": "12205affdc09002b6dc062fd0274f5bd751598630864dcf86b149687a0b6891255a1",
+      "title": "Highway Sections thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "highway_sections"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2025-05-16T18:10:41Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/highway-sections/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "distsec",
+      "type": "string"
+    },
+    {
+      "name": "distsect",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 56
 }

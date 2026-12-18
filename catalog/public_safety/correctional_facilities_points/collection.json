@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Correctional Facilities Locations (points)",
   "description": "These layers illustrate 10 correctional facilities in the City, administered by the Philadelphia Prisons System. This collection mirrors the `Correctional_Pts` service of the dataset.\n\nSource: [Correctional Facilities Locations](https://opendataphilly.org/datasets/correctional-facilities-locations/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.1981302097,
+          39.9440100377,
+          -75.0136331519,
+          40.0366876932
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-05-07T20:20:03Z",
+          "2025-05-07T20:20:03Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Correctional Facilities Locations (points)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2025-05-07T20:20:03Z",
+      "table:row_count": 12,
+      "odp:content_hash": "129918391132136614011:12",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 3493,
+      "file:checksum": "12203b50922acf2fbebf9dfeea933aea99b410fca304415a4a41cf8c87592d09c1fc"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "correctional_facilities_points (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 8415,
+      "file:checksum": "1220cdfb39adf25e70daf5ffc7306423f9f1a6c8fe702a754f479c1acc803eb9e36b"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,64 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./correctional_facilities_points.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 175541,
+      "file:checksum": "12202e36b251a7529d97e4be4e853057bc81fbf0b4d8213faa1dd26491c27c7be6c1",
+      "title": "Correctional Facilities Locations (points) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "correctional_facilities_points"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2025-05-07T20:20:03Z",
+  "odp:update_frequency": "as needed",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/correctional-facilities-locations/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "name",
+      "type": "string"
+    },
+    {
+      "name": "shortname",
+      "type": "string"
+    },
+    {
+      "name": "oncampus",
+      "type": "string"
+    },
+    {
+      "name": "housing",
+      "type": "string"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "telephone",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 12
 }

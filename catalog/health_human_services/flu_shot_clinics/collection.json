@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Flu Shot Clinic Schedule and Locations",
   "description": "Flu shot clinic schedule and locations for the City of Philadelphia. Locations include Philadelphia Department of Public Health District Health Centers, federally qualified health centers and community flu clinics.\n\nSource: [Flu Shot Clinic Schedule and Locations](https://opendataphilly.org/datasets/flu-shot-clinic-schedule-and-locations/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.3803851905,
+          39.9067902841,
+          -74.9373148543,
+          40.2750561993
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-05-16T18:05:26Z",
+          "2025-05-16T18:05:26Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Flu Shot Clinic Schedule and Locations",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2025-05-16T18:05:26Z",
+      "table:row_count": 70,
+      "odp:content_hash": "637231968419304061147:70",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 9547,
+      "file:checksum": "12201546237851f18c7fa312bcb91bb707a3c8ec3058d01bd0aa348f1f975e529c9c"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "flu_shot_clinics (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 37107,
+      "file:checksum": "1220efafb7cacff7b6d45bf1186211a1981b6af1eef54e7ea746026fd8dfb287942b"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,72 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./flu_shot_clinics.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 243289,
+      "file:checksum": "122009b8ec81ab75e88726f51ddfadbba2707fea7c87d6c0c029ee390c26e2d7da86",
+      "title": "Flu Shot Clinic Schedule and Locations thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "flu_shot_clinics"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2025-05-16T18:05:26Z",
+  "odp:update_frequency": "annually",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/flu-shot-clinic-schedule-and-locations/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "facility_name",
+      "type": "string"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "zip",
+      "type": "double"
+    },
+    {
+      "name": "phone",
+      "type": "string"
+    },
+    {
+      "name": "days",
+      "type": "string"
+    },
+    {
+      "name": "hours",
+      "type": "string"
+    },
+    {
+      "name": "facility",
+      "type": "string"
+    },
+    {
+      "name": "eligibility",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 70
 }

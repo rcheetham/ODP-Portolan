@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Philadelphia Vital Statistics - Social Determinants of Health (SDOH) (by planning district)",
   "description": "Social determinants of health metrics at the city and planning district levels of geography. Please refer to the metadata links below for variable definitions and this technical notes document to access detailed technical notes and variable definitions. This collection mirrors the `Vital_Social_Determinants_PD` service of the dataset.\n\nSource: [Philadelphia Vital Statistics - Social Determinants of Health](https://opendataphilly.org/datasets/philadelphia-vital-statistics-social-determinants-of-health-sdoh/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2803085628,
+          39.8674799092,
+          -74.955750276,
+          40.1379429477
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-10-27T14:32:12Z",
+          "2026-10-27T14:32:12Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Philadelphia Vital Statistics - Social Determinants of Health (SDOH) (by planning district)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-10-27T14:32:12Z",
+      "table:row_count": 1098,
+      "odp:content_hash": "10102848849263010241645:1098",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 167049,
+      "file:checksum": "122027c9242c44bce6d89c653ffc8209296bd029ee7d62465cc7021d61d7e638403e"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "vital_social_determinants_pd (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 409314,
+      "file:checksum": "1220194a4eb517a452ff260c84e02cf2ab031d08481b4e50b3830801fd58fd15f7a0"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,72 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./vital_social_determinants_pd.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 228346,
+      "file:checksum": "12208cd51600e23b9095d99ab432dedd8c19153ece48a21762ff669ff2405752b16d",
+      "title": "Philadelphia Vital Statistics - Social Determinants of Health (SDOH) (by planning district) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "vital_social_determinants_pd"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-10-27T14:32:12Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/philadelphia-vital-statistics-social-determinants-of-health-sdoh/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "geography_name",
+      "type": "string"
+    },
+    {
+      "name": "metric_name",
+      "type": "string"
+    },
+    {
+      "name": "year",
+      "type": "int32"
+    },
+    {
+      "name": "metric_value",
+      "type": "double"
+    },
+    {
+      "name": "source",
+      "type": "string"
+    },
+    {
+      "name": "geography",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 1098
 }

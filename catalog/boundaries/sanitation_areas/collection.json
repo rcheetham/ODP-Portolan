@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Sanitation Areas",
   "description": "Data includes the boundaries for city sanitation areas (which are aggregations of Sanitation Districts).\n\nSource: [Sanitation Areas](https://opendataphilly.org/datasets/sanitation-areas/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2803067527,
+          39.8670134443,
+          -74.9557485624,
+          40.137934842
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-08-20T21:01:48Z",
+          "2025-08-20T21:01:48Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Sanitation Areas",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2025-08-20T21:01:48Z",
+      "table:row_count": 6,
+      "odp:content_hash": "54358264133802454915:6",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 57254,
+      "file:checksum": "122093c518c1d1fec7dc45014d668bc7f2ee2c90c6f3ef214714d22e1e8d74acba95"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "sanitation_areas (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 18078,
+      "file:checksum": "1220d4986807747474f9a15b92f21ba59e99081543412d07c3cfce540d4d7b666e44"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,52 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./sanitation_areas.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 248045,
+      "file:checksum": "122089e37d4752a774832e4cc9942cce62b8c878b8f2f3804ed918ff842964539ae8",
+      "title": "Sanitation Areas thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "sanitation_areas"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2025-08-20T21:01:48Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/sanitation-areas/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "sanarea",
+      "type": "int16"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 6
 }

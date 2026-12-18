@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Outdoor Advertising",
   "description": "Locational and relevant attribute data pertaining to billboard and outdoor advertising locations throughout the City of Philadelphia.\n\nSource: [Outdoor Advertising](https://opendataphilly.org/datasets/outdoor-advertising/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2684,
+          39.88544,
+          -74.9707,
+          40.1314
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2018-10-09T20:12:14Z",
+          "2018-10-09T20:12:14Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Outdoor Advertising",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2018-10-09T20:12:14Z",
+      "table:row_count": 1528,
+      "odp:content_hash": "13873572024773757815862:1528",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 116441,
+      "file:checksum": "12204f14c7a1d5711ffcd55193a8ba97902adb7bd2d308f6e26c65da254122ce55f0"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "li_outdoor_advertising (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 1309312,
+      "file:checksum": "122007117cb326a769be7b2714a80f0fdf833118e8f4d18187d1963fafd21b76d069"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,112 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./li_outdoor_advertising.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 121317,
+      "file:checksum": "1220183b879c546b19cd347729c8fd5d5fa5b682dc07d6d23b70f5e27a8128c75d5f",
+      "title": "Outdoor Advertising thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "li_outdoor_advertising"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2018-10-09T20:12:14Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/outdoor-advertising/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "ADDRESS_UPDATED",
+      "type": "string"
+    },
+    {
+      "name": "LOCATION_DESCRIPTION",
+      "type": "string"
+    },
+    {
+      "name": "PROPERTY_LOCATION",
+      "type": "string"
+    },
+    {
+      "name": "LATITUDE",
+      "type": "double"
+    },
+    {
+      "name": "LONGITUDE",
+      "type": "double"
+    },
+    {
+      "name": "AD_TYPE",
+      "type": "string"
+    },
+    {
+      "name": "COLUMNS",
+      "type": "int32"
+    },
+    {
+      "name": "FACES",
+      "type": "int32"
+    },
+    {
+      "name": "AD_AREA",
+      "type": "int32"
+    },
+    {
+      "name": "FORMAT",
+      "type": "string"
+    },
+    {
+      "name": "HEIGHT",
+      "type": "string"
+    },
+    {
+      "name": "ZONING_PERMIT",
+      "type": "string"
+    },
+    {
+      "name": "BUILDING_PERMIT",
+      "type": "string"
+    },
+    {
+      "name": "LAST_INSP_DATE",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "GOOD_COND_INSP",
+      "type": "string"
+    },
+    {
+      "name": "GOOD_COND_OWNER",
+      "type": "string"
+    },
+    {
+      "name": "OWNER",
+      "type": "string"
+    },
+    {
+      "name": "GLOBALID",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 1528
 }

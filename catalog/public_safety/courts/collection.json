@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Courts",
   "description": "Point data of all First Judicial District of PA courts. Aside from the courts and locations, a main telephone number was added for each court.\n\nSource: [Courts](https://opendataphilly.org/datasets/courts/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.1710596675,
+          39.9508656429,
+          -75.1518336429,
+          39.9614000135
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2016-12-08T15:34:30Z",
+          "2016-12-08T15:34:30Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Courts",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2016-12-08T15:34:30Z",
+      "table:row_count": 7,
+      "odp:content_hash": "64485662253159903587:7",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 2609,
+      "file:checksum": "1220c5c2f40b7979c9f099600e98dce5a34de2339a784fcb78f44a2c627ed15bdb13"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "courts (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 5347,
+      "file:checksum": "1220b7816d2623cdf75d9a4cd58e783cfaefa5fca370e90b4030013292eb58ee4c9e"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,52 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./courts.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 166458,
+      "file:checksum": "1220f98fb20bf10af8b31b761190f15594422ba49d9ab1be8a502544c0f9689b4474",
+      "title": "Courts thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "courts"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2016-12-08T15:34:30Z",
+  "odp:update_frequency": "as needed",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/courts/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "NAME",
+      "type": "string"
+    },
+    {
+      "name": "TELEPHONE_",
+      "type": "string"
+    },
+    {
+      "name": "ADDRESS",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 7
 }

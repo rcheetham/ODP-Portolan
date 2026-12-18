@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Sanitation Collection Day Boundary",
   "description": "The data is used to determine the day of sanitation collection (rubbish and recycling) for a given location and set of households in the City of Philadelphia. The file is also used to aggregate data such as households, tonnage, and mileage. This collection mirrors the `Rubbish_Recyc_Coll_Bnd` service of the dataset.\n\nSource: [Sanitation Collection Day Boundary](https://opendataphilly.org/datasets/sanitation-collection-day-boundary/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.280306754,
+          39.8674718625,
+          -74.9557485624,
+          40.1379348401
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-12-29T18:44:37Z",
+          "2025-12-29T18:44:37Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Sanitation Collection Day Boundary",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2025-12-29T18:44:37Z",
+      "table:row_count": 67,
+      "odp:content_hash": "583703422060979500624:67",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 133382,
+      "file:checksum": "1220d104a0c96fbf501e4a80ea131b01f94b772c52b9d90bfc23e43dcd267517a116"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "collection_day_boundaries (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 57582,
+      "file:checksum": "1220dc91dcc856e0f0b98cd89c1d96385790669cf8a8184bdc2586d2e92d6648e85d"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,64 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./collection_day_boundaries.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 263212,
+      "file:checksum": "1220ef06071bae802af6ce18db43752d20c0c440107d08517195d35a45277890fd1d",
+      "title": "Sanitation Collection Day Boundary thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "collection_day_boundaries"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2025-12-29T18:44:37Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/sanitation-collection-day-boundary/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "disday",
+      "type": "string"
+    },
+    {
+      "name": "sandis",
+      "type": "string"
+    },
+    {
+      "name": "collday",
+      "type": "string"
+    },
+    {
+      "name": "secondary_rubbish_day",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 67
 }

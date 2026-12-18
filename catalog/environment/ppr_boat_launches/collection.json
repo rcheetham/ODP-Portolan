@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PPR Boat Launches",
   "description": "Boat launches across the city are places where boats (kayaks, canoes, and or motorboats) can be launched onto the Schuylkill River or Delaware River. This dataset identifies the boat launches/ramps located on PPR property or boat launches PPR administers directly.\n\nSource: [PPR Boat Launches](https://opendataphilly.org/datasets/ppr-boat-launches/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2081801885,
+          39.9333928275,
+          -74.9920097222,
+          40.0410530887
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-11T21:07:24Z",
+          "2026-12-11T21:07:24Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "PPR Boat Launches",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-12-11T21:07:24Z",
+      "table:row_count": 25,
+      "odp:content_hash": "250384236431559685478:25",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 5160,
+      "file:checksum": "1220c662dc6fe2eeedcf6e402912fe0f33401f9f52ece96f84efb2678b9a5fa9d045"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "ppr_boat_launches (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 20404,
+      "file:checksum": "12201af02f07b3e64982e6939b309df1606a835f02f0b194442f29134b3ae7e772e2"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,68 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./ppr_boat_launches.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 188245,
+      "file:checksum": "122059626ecdd7246cae65adb75b9b58b8a0c2e0111110586a9e0164373690ca2154",
+      "title": "PPR Boat Launches thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "ppr_boat_launches"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-12-11T21:07:24Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/ppr-boat-launches/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "amenity_name",
+      "type": "string"
+    },
+    {
+      "name": "parent_name",
+      "type": "string"
+    },
+    {
+      "name": "alias",
+      "type": "string"
+    },
+    {
+      "name": "ramp",
+      "type": "string"
+    },
+    {
+      "name": "dock",
+      "type": "string"
+    },
+    {
+      "name": "parking",
+      "type": "string"
+    },
+    {
+      "name": "comments",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 25
 }

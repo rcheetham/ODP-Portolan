@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Highway Subsections",
   "description": "The subsection layer was developed to aid the Highway Division in the planning, organizing, and maintaining of the streets within each of the fifty-six sections. Examples include: paving, snow removal, concrete maintenance, and the monitoring/repairing of ditches and potholes. This collection mirrors the `Highway_Subsections` service of the dataset.\n\nSource: [Highway Subsections](https://opendataphilly.org/datasets/highway-subsections/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2803067423,
+          39.8670134361,
+          -74.9557486658,
+          40.1379348593
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-05-16T18:10:53Z",
+          "2025-05-16T18:10:53Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Highway Subsections",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2025-05-16T18:10:53Z",
+      "table:row_count": 704,
+      "odp:content_hash": "6429738123840226683898:704",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 336168,
+      "file:checksum": "122013b4a6d824716ef7e6a789ea7dc2fb37debd50d482d8246b70141b78c99b676b"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "highway_subsections (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 431341,
+      "file:checksum": "1220d69ac1020653eccfde519a1488e45e09c618aa96e6da11c8b036b0e3834c38ba"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,92 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./highway_subsections.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 291560,
+      "file:checksum": "122069add151c39174f5ec745ed1744e352f938d19ab51ec3b82ff175f6488d95c80",
+      "title": "Highway Subsections thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "highway_subsections"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2025-05-16T18:10:53Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/highway-subsections/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "gis_streets_highway_subsections",
+      "type": "double"
+    },
+    {
+      "name": "perimeter",
+      "type": "double"
+    },
+    {
+      "name": "hwy_subsects_",
+      "type": "int32"
+    },
+    {
+      "name": "hwy_subsects_id",
+      "type": "int32"
+    },
+    {
+      "name": "district",
+      "type": "int16"
+    },
+    {
+      "name": "section",
+      "type": "string"
+    },
+    {
+      "name": "subsection",
+      "type": "int16"
+    },
+    {
+      "name": "distsectsub",
+      "type": "string"
+    },
+    {
+      "name": "distsect",
+      "type": "string"
+    },
+    {
+      "name": "sectsub",
+      "type": "string"
+    },
+    {
+      "name": "area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 704
 }

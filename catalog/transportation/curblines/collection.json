@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Curbs (lines)",
   "description": "This data includes curb edges with cartways and curb edges without cartways to represent travelways within the City of Philadelphia and it aids in placement of street centerline. This collection mirrors the `curblines` service of the dataset.\n\nSource: [Curbs](https://opendataphilly.org/datasets/curbs/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2811691214,
+          39.8578294478,
+          -74.957450848,
+          40.1385034419
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-03-19T21:22:43Z",
+          "2025-03-19T21:22:43Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Curbs (lines)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2025-03-19T21:22:43Z",
+      "table:row_count": 40242,
+      "odp:content_hash": "370519014522018977628874:40242",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 20910079,
+      "file:checksum": "1220a4fe94fa1dca9afac1c97292bd382a8547fa8fe302d75d2d298783dca0212fc1"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "curblines (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 13063688,
+      "file:checksum": "1220f6f6efe9aa49bd6d16559066ad32eab9206b422ca20fc81ef4562aa4d06529f9"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,92 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./curblines.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 264428,
+      "file:checksum": "12203ee696b0fd37eb096db6da039850fe70a610bb5314ce5953cdfd7966c331f9d6",
+      "title": "Curbs (lines) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "curblines"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2025-03-19T21:22:43Z",
+  "odp:update_frequency": "quarterly",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/curbs/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "FNODE_",
+      "type": "double"
+    },
+    {
+      "name": "TNODE_",
+      "type": "double"
+    },
+    {
+      "name": "LPOLY_",
+      "type": "double"
+    },
+    {
+      "name": "RPOLY_",
+      "type": "double"
+    },
+    {
+      "name": "LENGTH",
+      "type": "double"
+    },
+    {
+      "name": "CURBS_",
+      "type": "double"
+    },
+    {
+      "name": "CURBS_ID",
+      "type": "double"
+    },
+    {
+      "name": "FCODE",
+      "type": "double"
+    },
+    {
+      "name": "UPDATE_",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "ADD_DATE",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "CHG_SRC",
+      "type": "int16"
+    },
+    {
+      "name": "CL_ID",
+      "type": "int32"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 40242
 }

@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Police Athletic League (PAL) Centers",
   "description": "This data was developed for cartographic use -- specifically, as reference information for the Police Athletic League.\n\nSource: [Police Athletic League](https://opendataphilly.org/datasets/police-athletic-league-pal-centers/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.246741525,
+          39.9228981747,
+          -75.0354763903,
+          40.0557372368
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-05-29T21:26:15Z",
+          "2025-05-29T21:26:15Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Police Athletic League (PAL) Centers",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2025-05-29T21:26:15Z",
+      "table:row_count": 18,
+      "odp:content_hash": "150694624092224749290:18",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 4793,
+      "file:checksum": "122054ab6b160b6f503f9244275fcdd254005f2f6b03eb35c80b9eb720eedfe35e9f"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "pal_centers (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 10650,
+      "file:checksum": "12201814d43526edd34830d4fa75ae6153cc5e6ec25be36570c0a218cdf72328439e"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,84 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pal_centers.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 207543,
+      "file:checksum": "1220c9b2120e1c809f9a2565725d520883097f4e7ac04ac8794cd9e23d582d0f6355",
+      "title": "Police Athletic League (PAL) Centers thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pal_centers"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2025-05-29T21:26:15Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/police-athletic-league-pal-centers/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "id",
+      "type": "double"
+    },
+    {
+      "name": "center_nam",
+      "type": "string"
+    },
+    {
+      "name": "center_own",
+      "type": "string"
+    },
+    {
+      "name": "center_num",
+      "type": "double"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "telephone",
+      "type": "string"
+    },
+    {
+      "name": "director",
+      "type": "string"
+    },
+    {
+      "name": "x_coord",
+      "type": "double"
+    },
+    {
+      "name": "y_coord",
+      "type": "double"
+    },
+    {
+      "name": "district",
+      "type": "double"
+    },
+    {
+      "name": "division",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 18
 }

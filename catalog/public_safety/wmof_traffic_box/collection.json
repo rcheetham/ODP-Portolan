@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "World Meeting of Families Traffic Box",
   "description": "Traffic box for the 2015 World Meeting of Families in Philadelphia, PA. The boundaries and bordering streets were released during a press conference at City Hall on August 5th, 2015.\n\nSource: [World Meeting of Families Traffic Box](https://opendataphilly.org/datasets/world-meeting-of-families-traffic-box/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.1997752689,
+          39.9404904535,
+          -75.1367101816,
+          39.9755808822
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-12-29T17:33:51Z",
+          "2025-12-29T17:33:51Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "World Meeting of Families Traffic Box",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2025-12-29T17:33:51Z",
+      "table:row_count": 1,
+      "odp:content_hash": "4669217624037498788:1",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 3600,
+      "file:checksum": "1220f51a33546054ffe557b8f99803cc27342016c7d5bd72cd5edcd472a3ba03e0c3"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "wmof_traffic_box (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 1641,
+      "file:checksum": "1220e1c223b13a992ee5128b91b000c68e6879e46d44699bd5c821d9c398a3659bab"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,44 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./wmof_traffic_box.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 188939,
+      "file:checksum": "1220a8db37ce12cc105827b66a3f5d7ebdb8da9432ad39e818a6835fe7e13778bebd",
+      "title": "World Meeting of Families Traffic Box thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "wmof_traffic_box"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2025-12-29T17:33:51Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/world-meeting-of-families-traffic-box/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "NAME",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 1
 }

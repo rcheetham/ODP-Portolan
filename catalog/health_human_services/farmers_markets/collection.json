@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Farmers' Market Locations",
   "description": "This dataset includes information about farmers' markets in Philadelphia, including contact information, operating hours, and payment options. This information is pulled and compiled from Farmers' Market Managers and Operators and updated throughout the season.\n\nSource: [Farmers' Market Locations](https://opendataphilly.org/datasets/farmers-markets-locations/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.257230028,
+          39.922884963,
+          -75.020670914,
+          40.101093043
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-10-14T10:57:59Z",
+          "2026-10-14T10:57:59Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Farmers' Market Locations",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-10-14T10:57:59Z",
+      "table:row_count": 34,
+      "odp:content_hash": "303757936527144625585:34",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 20217,
+      "file:checksum": "1220c5068fd938be4dfd6efbf6bea9424341530eca610a8db5cc44b02baedcfa9095"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "farmers_markets (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 43662,
+      "file:checksum": "12203f29a2461b65f236f7671235cb920d32a40cfcef4583e7f3d010154a784a6381"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,244 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./farmers_markets.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 213075,
+      "file:checksum": "1220bd4df9a72ad71947d7ef81480e05f2bf5ef72418e97c5d09cc3c5bbf09704939",
+      "title": "Farmers' Market Locations thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "farmers_markets"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-10-14T10:57:59Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/farmers-markets-locations/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "editdate",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "name",
+      "type": "string"
+    },
+    {
+      "name": "operator",
+      "type": "string"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "zip",
+      "type": "string"
+    },
+    {
+      "name": "transit_parking",
+      "type": "string"
+    },
+    {
+      "name": "transit_bus",
+      "type": "string"
+    },
+    {
+      "name": "transit_subway",
+      "type": "string"
+    },
+    {
+      "name": "transit_regional_rail",
+      "type": "string"
+    },
+    {
+      "name": "contact_website",
+      "type": "string"
+    },
+    {
+      "name": "contact_phone",
+      "type": "string"
+    },
+    {
+      "name": "contact_email",
+      "type": "string"
+    },
+    {
+      "name": "contact_facebook",
+      "type": "string"
+    },
+    {
+      "name": "contact_instagram",
+      "type": "string"
+    },
+    {
+      "name": "contact_twitter",
+      "type": "string"
+    },
+    {
+      "name": "hours_mon_start",
+      "type": "string"
+    },
+    {
+      "name": "hours_mon_end",
+      "type": "string"
+    },
+    {
+      "name": "hours_mon_exceptions",
+      "type": "string"
+    },
+    {
+      "name": "hours_tues_start",
+      "type": "string"
+    },
+    {
+      "name": "hours_tues_end",
+      "type": "string"
+    },
+    {
+      "name": "hours_tues_exceptions",
+      "type": "string"
+    },
+    {
+      "name": "hours_wed_start",
+      "type": "string"
+    },
+    {
+      "name": "hours_wed_end",
+      "type": "string"
+    },
+    {
+      "name": "hours_wed_exceptions",
+      "type": "string"
+    },
+    {
+      "name": "hours_thurs_start",
+      "type": "string"
+    },
+    {
+      "name": "hours_thurs_end",
+      "type": "string"
+    },
+    {
+      "name": "hours_thurs_exceptions",
+      "type": "string"
+    },
+    {
+      "name": "hours_fri_start",
+      "type": "string"
+    },
+    {
+      "name": "hours_fri_end",
+      "type": "string"
+    },
+    {
+      "name": "hours_fri_exceptions",
+      "type": "string"
+    },
+    {
+      "name": "hours_sat_start",
+      "type": "string"
+    },
+    {
+      "name": "hours_sat_end",
+      "type": "string"
+    },
+    {
+      "name": "hours_sat_exceptions",
+      "type": "string"
+    },
+    {
+      "name": "hours_sun_start",
+      "type": "string"
+    },
+    {
+      "name": "hours_sun_end",
+      "type": "string"
+    },
+    {
+      "name": "hours_sun_exceptions",
+      "type": "string"
+    },
+    {
+      "name": "date_opening",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "date_closing",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "payment_credit",
+      "type": "string"
+    },
+    {
+      "name": "payment_snap",
+      "type": "string"
+    },
+    {
+      "name": "payment_fmnp",
+      "type": "string"
+    },
+    {
+      "name": "payment_philly_food_bucks",
+      "type": "string"
+    },
+    {
+      "name": "transit_trolley",
+      "type": "string"
+    },
+    {
+      "name": "season_year_round",
+      "type": "string"
+    },
+    {
+      "name": "season_opening_month",
+      "type": "string"
+    },
+    {
+      "name": "season_opening_day",
+      "type": "double"
+    },
+    {
+      "name": "season_closing_month",
+      "type": "string"
+    },
+    {
+      "name": "season_closing_day",
+      "type": "double"
+    },
+    {
+      "name": "payment_cash",
+      "type": "string"
+    },
+    {
+      "name": "payment_other_low_cost",
+      "type": "string"
+    },
+    {
+      "name": "payment_low_cost",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 34
 }

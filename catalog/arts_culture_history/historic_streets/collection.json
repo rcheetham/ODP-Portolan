@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Historic Streets (lines)",
   "description": "To map older streets with historical value in the City of Philadelphia. This collection mirrors the `Historic_Streets` service of the dataset.\n\nSource: [Historic Streets](https://opendataphilly.org/datasets/historic-streets/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2541389889,
+          39.9150994026,
+          -75.0626016259,
+          40.090334085
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-09-21T14:20:45Z",
+          "2026-09-21T14:20:45Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Historic Streets (lines)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-09-21T14:20:45Z",
+      "table:row_count": 489,
+      "odp:content_hash": "4640173504979732115812:489",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 44908,
+      "file:checksum": "1220c8a6612920eed08f612ff7cc2befbdd60108ab3e2bbe1538821919c4edc99c6a"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "historic_streets (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 139584,
+      "file:checksum": "122070b97dd505cd2cae57e816778b61f1857b07a0848faa7f30460e3fe7486dbf38"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,96 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./historic_streets.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 214153,
+      "file:checksum": "1220c79a433752790a4abcbf1060ccd01d0b9c808f1c08ef33bcf40dbcf592025475",
+      "title": "Historic Streets (lines) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "historic_streets"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-09-21T14:20:45Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/historic-streets/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "gis_street",
+      "type": "string"
+    },
+    {
+      "name": "on_street",
+      "type": "string"
+    },
+    {
+      "name": "from_stree",
+      "type": "string"
+    },
+    {
+      "name": "to_street",
+      "type": "string"
+    },
+    {
+      "name": "st_code",
+      "type": "int32"
+    },
+    {
+      "name": "seg_id",
+      "type": "int32"
+    },
+    {
+      "name": "oneway",
+      "type": "string"
+    },
+    {
+      "name": "class",
+      "type": "int32"
+    },
+    {
+      "name": "responsibl",
+      "type": "string"
+    },
+    {
+      "name": "l_hundred",
+      "type": "double"
+    },
+    {
+      "name": "r_hundred",
+      "type": "double"
+    },
+    {
+      "name": "blocknumbe",
+      "type": "double"
+    },
+    {
+      "name": "primaryroa",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 489
 }

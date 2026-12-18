@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Traffic Calming Devices",
   "description": "Point-based dataset showing the approximate locations where Traffic Calming Devices exist in the street to reduce speeding of motor vehicles. Traffic Calming Devices examples are speed cushions, speed humps, and speed tables.\n\nSource: [Traffic Calming Devices](https://opendataphilly.org/datasets/traffic-calming/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2548657514,
+          39.8940829322,
+          -74.9670011679,
+          40.1332054149
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-18T03:17:35Z",
+          "2026-12-18T03:17:35Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Traffic Calming Devices",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-12-18T03:17:35Z",
+      "table:row_count": 1886,
+      "odp:content_hash": "17494316284352937240054:1886",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 93493,
+      "file:checksum": "12201a536c96139210fa99633821e10b6f7830babd35f29358cea6ee03eb6a26ed46"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "traffic_calming_devices (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 318463,
+      "file:checksum": "12201a98783939f059b7032803742b6922e1b3c815005163a13fc930092a85cd7c69"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,52 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./traffic_calming_devices.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 138089,
+      "file:checksum": "1220bf25ef1df275ab1c9ae70eb52d85d4a3070a6fb90c3fa3ae98848382e780035e",
+      "title": "Traffic Calming Devices thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "traffic_calming_devices"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-12-18T03:17:35Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/traffic-calming/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "id",
+      "type": "string"
+    },
+    {
+      "name": "seg_id",
+      "type": "int32"
+    },
+    {
+      "name": "install_dt",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 1886
 }

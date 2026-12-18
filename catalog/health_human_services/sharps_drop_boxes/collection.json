@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Sharps Drop Boxes",
   "description": "This point layer contains the locations of sharps (needle) drop boxes in the City of Philadelphia.\n\nSource: [Sharps Drop Boxes](https://opendataphilly.org/datasets/sharps-drop-boxes/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.1668842462,
+          39.9204912651,
+          -75.0734128754,
+          40.019673176
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-03-03T21:35:12Z",
+          "2026-03-03T21:35:12Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Sharps Drop Boxes",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-03-03T21:35:12Z",
+      "table:row_count": 27,
+      "odp:content_hash": "234867876591222767589:27",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 5051,
+      "file:checksum": "12200057fefbcce441e2337a6d6acfafa480aca1282775da50ea24e6564daa09dae2"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "sharps_drop_boxes (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 13933,
+      "file:checksum": "12201a2813fac06897693f4aa40a69c233ddf5effedda4a65b4d160a3e6cf390895f"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,72 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./sharps_drop_boxes.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 181627,
+      "file:checksum": "12208df951c169dfa9c3321a855a49de6115a2ef665f1b28a2329819ae9b05a4736d",
+      "title": "Sharps Drop Boxes thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "sharps_drop_boxes"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-03-03T21:35:12Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/sharps-drop-boxes/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "service_pr",
+      "type": "string"
+    },
+    {
+      "name": "site_name",
+      "type": "string"
+    },
+    {
+      "name": "sub_name",
+      "type": "string"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "location_d",
+      "type": "string"
+    },
+    {
+      "name": "city",
+      "type": "string"
+    },
+    {
+      "name": "state",
+      "type": "string"
+    },
+    {
+      "name": "zip_code",
+      "type": "int32"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 27
 }

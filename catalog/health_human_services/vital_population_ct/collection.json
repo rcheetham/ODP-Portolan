@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Philadelphia Vital Statistics - Population Metrics (by census tract)",
   "description": "Population metrics are provided at the census tract, planning district, and citywide levels of geography. You can find related vital statistics tables that contain aggregate metrics on natality (births) and mortality (deaths) of Philadelphia residents as well as social determinants of health metrics at the city and planning district levels of geography. This collection mirrors the `Vital_Population_CT` service of the dataset.\n\nSource: [Philadelphia Vital Statistics - Population Metrics](https://opendataphilly.org/datasets/philadelphia-vital-statistics-population-metrics/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2803085628,
+          39.8674799092,
+          -74.955750276,
+          40.1379429477
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-10-01T16:58:17Z",
+          "2026-10-01T16:58:17Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Philadelphia Vital Statistics - Population Metrics (by census tract)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-10-01T16:58:17Z",
+      "table:row_count": 792,
+      "odp:content_hash": "7447694191648916696023:792",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 474489,
+      "file:checksum": "1220f3296eee15e6da0f5b1a0ce5cf38398bcf378606d30d5b8b418390f2738fd837"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "vital_population_ct (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 941324,
+      "file:checksum": "12201f76f6eaebe2f456261e14bce232bd30590038f663aa898a4d167a7c7a543e61"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,104 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./vital_population_ct.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 277893,
+      "file:checksum": "122037747c4c70b89ee575b4bfe05750bcf0540b3b17bee535926a1083c205e375ae",
+      "title": "Philadelphia Vital Statistics - Population Metrics (by census tract) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "vital_population_ct"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-10-01T16:58:17Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/philadelphia-vital-statistics-population-metrics/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "geography_name",
+      "type": "string"
+    },
+    {
+      "name": "year",
+      "type": "int32"
+    },
+    {
+      "name": "geography",
+      "type": "string"
+    },
+    {
+      "name": "count_all_races_ethnicities",
+      "type": "int32"
+    },
+    {
+      "name": "count_asian_pi_nh",
+      "type": "int32"
+    },
+    {
+      "name": "count_black_nh",
+      "type": "int32"
+    },
+    {
+      "name": "count_hispanic",
+      "type": "int32"
+    },
+    {
+      "name": "count_multiracial_nh",
+      "type": "int32"
+    },
+    {
+      "name": "count_white_nh",
+      "type": "int32"
+    },
+    {
+      "name": "percent_asian_pi_nh",
+      "type": "double"
+    },
+    {
+      "name": "percent_black_nh",
+      "type": "double"
+    },
+    {
+      "name": "percent_hispanic",
+      "type": "double"
+    },
+    {
+      "name": "percent_multiracial_nh",
+      "type": "double"
+    },
+    {
+      "name": "percent_white_nh",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 792
 }

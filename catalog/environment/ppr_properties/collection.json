@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PPR Properties",
   "description": "Locations and boundaries for properties that Philadelphia Parks and Recreation (PPR) has responsibility for or has a distinct role in the maintenance or management.\n\nSource: [PPR Properties](https://opendataphilly.org/datasets/ppr-properties/) on OpenDataPhilly.",
@@ -37,18 +38,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2835328439,
+          39.8710730265,
+          -74.9586541735,
+          40.1318627642
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-11-16T15:52:54Z",
+          "2026-11-16T15:52:54Z"
         ]
       ]
     }
@@ -111,7 +112,17 @@
       "title": "PPR Properties",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-11-16T15:52:54Z",
+      "table:row_count": 507,
+      "odp:content_hash": "4643553163809591341342:507",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 754012,
+      "file:checksum": "12207d5a2600e2a0f1a92a1982ab101ff4bc115c90ddd4b3d6863f04e8b17bf14568"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -128,7 +139,9 @@
       "title": "ppr_properties (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 795499,
+      "file:checksum": "1220c5f24a4735a4dbdca179a25351e22ba30def1afbdb2a309fd1371a5b2c36a623"
     },
     "documentation": {
       "href": "./README.md",
@@ -136,10 +149,136 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./ppr_properties.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 277549,
+      "file:checksum": "12208d82a80ce680e6108f928ba885b1f9bac70aabcc1d124de5ae04357cf0346565",
+      "title": "PPR Properties thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "ppr_properties"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-11-16T15:52:54Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/ppr-properties/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "nested",
+      "type": "string"
+    },
+    {
+      "name": "official_name",
+      "type": "string"
+    },
+    {
+      "name": "label",
+      "type": "string"
+    },
+    {
+      "name": "alias",
+      "type": "string"
+    },
+    {
+      "name": "address_911",
+      "type": "string"
+    },
+    {
+      "name": "zip_code",
+      "type": "string"
+    },
+    {
+      "name": "alias_address",
+      "type": "string"
+    },
+    {
+      "name": "acreage",
+      "type": "double"
+    },
+    {
+      "name": "property_classification",
+      "type": "string"
+    },
+    {
+      "name": "ppr_use",
+      "type": "string"
+    },
+    {
+      "name": "ppr_prog_district",
+      "type": "string"
+    },
+    {
+      "name": "ppr_ops_district",
+      "type": "string"
+    },
+    {
+      "name": "council_district",
+      "type": "string"
+    },
+    {
+      "name": "police_district",
+      "type": "string"
+    },
+    {
+      "name": "program_sites",
+      "type": "string"
+    },
+    {
+      "name": "comments",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "site_name",
+      "type": "string"
+    },
+    {
+      "name": "park_name",
+      "type": "string"
+    },
+    {
+      "name": "ppr_ranger_district",
+      "type": "string"
+    },
+    {
+      "name": "ppr_park_id",
+      "type": "string"
+    },
+    {
+      "name": "ppr_site_id",
+      "type": "string"
+    },
+    {
+      "name": "ppr_asset_id",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 507
 }

@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Arterial Streets",
   "description": "The Arterial layer was developed to aid various city agencies with planning, organizing, and maintaining the streets of the City of Philadelphia. These agencies include PWD, PCPC, Police, BRT, Health, etc.\n\nSource: [Arterial Streets](https://opendataphilly.org/datasets/arterial-streets/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2802809879,
+          39.8752187776,
+          -74.9586963288,
+          40.1384469907
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-09-21T14:23:30Z",
+          "2026-09-21T14:23:30Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Arterial Streets",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-09-21T14:23:30Z",
+      "table:row_count": 8997,
+      "odp:content_hash": "83563133793421907994799:8997",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 837871,
+      "file:checksum": "122008c61a1872b7084dc0fdc55442ded0c61db30ee3deafe0cec72a3764cceb0220"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "arterial_streets (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 3609942,
+      "file:checksum": "12200a095c8bd6ec0001914799f4931adccb4079cf9f0f19373117688a042959f44f"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,164 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./arterial_streets.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 223265,
+      "file:checksum": "12207df7395a41f0748338504b33b5b7c9b6c23ecc6bef2d6fdcd55084faf7d842b4",
+      "title": "Arterial Streets thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "arterial_streets"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-09-21T14:23:30Z",
+  "odp:update_frequency": "as needed",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/arterial-streets/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "length",
+      "type": "double"
+    },
+    {
+      "name": "streetcl_",
+      "type": "int32"
+    },
+    {
+      "name": "streetcl_id",
+      "type": "int32"
+    },
+    {
+      "name": "pre_dir",
+      "type": "string"
+    },
+    {
+      "name": "st_name",
+      "type": "string"
+    },
+    {
+      "name": "st_type",
+      "type": "string"
+    },
+    {
+      "name": "suf_dir",
+      "type": "string"
+    },
+    {
+      "name": "zip_left",
+      "type": "int32"
+    },
+    {
+      "name": "zip_right",
+      "type": "int32"
+    },
+    {
+      "name": "l_f_add",
+      "type": "int32"
+    },
+    {
+      "name": "l_t_add",
+      "type": "int32"
+    },
+    {
+      "name": "r_f_add",
+      "type": "int32"
+    },
+    {
+      "name": "r_t_add",
+      "type": "int32"
+    },
+    {
+      "name": "st_code",
+      "type": "int32"
+    },
+    {
+      "name": "l_hundred",
+      "type": "int32"
+    },
+    {
+      "name": "r_hundred",
+      "type": "int32"
+    },
+    {
+      "name": "seg_id",
+      "type": "int32"
+    },
+    {
+      "name": "oneway",
+      "type": "string"
+    },
+    {
+      "name": "class",
+      "type": "int16"
+    },
+    {
+      "name": "responsibility",
+      "type": "string"
+    },
+    {
+      "name": "update_",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "newsegdate",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "multi_rep",
+      "type": "int16"
+    },
+    {
+      "name": "addstcode",
+      "type": "string"
+    },
+    {
+      "name": "stname",
+      "type": "string"
+    },
+    {
+      "name": "facilityid",
+      "type": "string"
+    },
+    {
+      "name": "location",
+      "type": "string"
+    },
+    {
+      "name": "warrantydate",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "condition",
+      "type": "string"
+    },
+    {
+      "name": "conditiondate",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 8997
 }

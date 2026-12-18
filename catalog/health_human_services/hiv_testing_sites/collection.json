@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "HIV Testing Sites",
   "description": "This point layer contains the locations of HIV testing sites in the City of Philadelphia.\n\nSource: [HIV Testing Sites](https://opendataphilly.org/datasets/hiv-testing-sites/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2474996072,
+          39.9207811798,
+          -75.0276418731,
+          40.0814935753
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2018-12-21T20:10:26Z",
+          "2018-12-21T20:10:26Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "HIV Testing Sites",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2018-12-21T20:10:26Z",
+      "table:row_count": 37,
+      "odp:content_hash": "313686059273148755692:37",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 7544,
+      "file:checksum": "1220593580866907572bf5410b20b777efbe846dca4dc7a8c14afc335f618d948a90"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "hiv_testing_sites (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 22553,
+      "file:checksum": "122057ea6945c937860bda7d572409c228af7a3264237935d4ed28b98160a07994e9"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,84 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./hiv_testing_sites.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 222312,
+      "file:checksum": "1220ede9e01f50b3898d1c25faec27c113fa8b20a689c805c79c4cfc105f512c0b79",
+      "title": "HIV Testing Sites thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "hiv_testing_sites"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2018-12-21T20:10:26Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/hiv-testing-sites/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "SITE_NAME",
+      "type": "string"
+    },
+    {
+      "name": "SUB_NAME",
+      "type": "string"
+    },
+    {
+      "name": "ADDRESS",
+      "type": "string"
+    },
+    {
+      "name": "LOCATION_DETAIL",
+      "type": "string"
+    },
+    {
+      "name": "CITY",
+      "type": "string"
+    },
+    {
+      "name": "STATE",
+      "type": "string"
+    },
+    {
+      "name": "ZIP_CODE",
+      "type": "double"
+    },
+    {
+      "name": "PHONE",
+      "type": "string"
+    },
+    {
+      "name": "PHONE_EXTENSION",
+      "type": "string"
+    },
+    {
+      "name": "HOURS",
+      "type": "string"
+    },
+    {
+      "name": "ADDTL_INFO",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 37
 }

@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Street Lane Closures",
   "description": "Street lane closures for general public use. This is the master layer depicting the Lane Closures due to permitted road work.\n\nSource: [Street Lane Closures](https://opendataphilly.org/datasets/street-lane-closures/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2732930454,
+          39.8720995454,
+          -74.9628594868,
+          40.1352791956
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-18T00:22:41Z",
+          "2026-12-18T00:22:41Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Street Lane Closures",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-12-18T00:22:41Z",
+      "table:row_count": 6745,
+      "odp:content_hash": "61965005291048349718784:6745",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 459479,
+      "file:checksum": "1220ff6a451edceb702617ef33da24d25d401400962b49e106abdb082bff8a9b917b"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "lane_closures (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 1557915,
+      "file:checksum": "12207db2d6adc6bd472854962f3e389d304a0d817a96bfdcf2141b0e6612189accc1"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,88 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./lane_closures.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 215406,
+      "file:checksum": "1220fb9793ad7630941d2a2e1a41c5afd43927d625bbba66c447e68915296a358b0b",
+      "title": "Street Lane Closures thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "lane_closures"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-12-18T00:22:41Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/street-lane-closures/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "permittype",
+      "type": "string"
+    },
+    {
+      "name": "occupancytype",
+      "type": "string"
+    },
+    {
+      "name": "permitnumber",
+      "type": "string"
+    },
+    {
+      "name": "purpose",
+      "type": "string"
+    },
+    {
+      "name": "status",
+      "type": "string"
+    },
+    {
+      "name": "seg_id",
+      "type": "string"
+    },
+    {
+      "name": "type",
+      "type": "string"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "effectivedate",
+      "type": "date32[day]"
+    },
+    {
+      "name": "expirationdate",
+      "type": "date32[day]"
+    },
+    {
+      "name": "raindate",
+      "type": "date32[day]"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 6745
 }

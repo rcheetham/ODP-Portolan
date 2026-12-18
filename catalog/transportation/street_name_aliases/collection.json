@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Street Name Alias List",
   "description": "Table to display street names which have aliased street names associated with them.\n\nSource: [Street Name Alias List](https://opendataphilly.org/datasets/street-name-alias-list/) on OpenDataPhilly.",
@@ -45,8 +46,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-18T22:04:52Z",
+          "2026-12-18T22:04:52Z"
         ]
       ]
     }
@@ -101,7 +102,17 @@
       "title": "Street Name Alias List",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-12-18T22:04:52Z",
+      "table:row_count": 16045,
+      "odp:content_hash": "147670342782899319858669:16045",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 123638,
+      "file:checksum": "12204d29608a395589c7312171e22cb2f0876c795c22539e55f7d134ab55d6153142"
     },
     "documentation": {
       "href": "./README.md",
@@ -110,5 +121,37 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-12-18T22:04:52Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/street-name-alias-list/",
+  "table:columns": [
+    {
+      "name": "OBJECTID",
+      "type": "int32"
+    },
+    {
+      "name": "SEG_ID",
+      "type": "double"
+    },
+    {
+      "name": "PRE_DIR",
+      "type": "string"
+    },
+    {
+      "name": "NAME",
+      "type": "string"
+    },
+    {
+      "name": "TYPE",
+      "type": "string"
+    },
+    {
+      "name": "SUF_DIR",
+      "type": "string"
+    }
+  ],
+  "table:row_count": 16045
 }

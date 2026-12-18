@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Bus Shelters",
   "description": "This is a point dataset of bus transit shelters installed and maintained by the City of Philadelphia, in partnership with Intersection Media.\n\nSource: [Bus Shelters](https://opendataphilly.org/datasets/bus-shelters/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.270777025,
+          39.890733978,
+          -74.987805015,
+          40.119024979
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-01-15T19:16:57Z",
+          "2025-01-15T19:16:57Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Bus Shelters",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2025-01-15T19:16:57Z",
+      "table:row_count": 487,
+      "odp:content_hash": "4579190648118841405018:487",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 37582,
+      "file:checksum": "122007aa07e04a32d6f1be9fbc6b2d947b5ff2ac86e794611e40d805aa0ccd022474"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "bus_shelters (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 262302,
+      "file:checksum": "122074e51f1531b873c97b7c2d9131af8d37d14202419655a9182f2bee7bf93ef5f6"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,64 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./bus_shelters.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 254527,
+      "file:checksum": "1220f32386df165d59b00a3e180577d26e24815c605897864986aa95f841f20fbf7c",
+      "title": "Bus Shelters thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "bus_shelters"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2025-01-15T19:16:57Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/bus-shelters/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "site",
+      "type": "string"
+    },
+    {
+      "name": "siteid",
+      "type": "string"
+    },
+    {
+      "name": "stopid",
+      "type": "string"
+    },
+    {
+      "name": "lat",
+      "type": "double"
+    },
+    {
+      "name": "long",
+      "type": "double"
+    },
+    {
+      "name": "productgroup",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 487
 }

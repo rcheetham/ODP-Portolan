@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PWD Sewersheds",
   "description": "A sewershed is the area of land where all the sewers flow to a single end point, in most cases it is a regulator/permitted outfall, but in cases when the flow can be split between multiple regulators/permitted outfalls, the area above the point of split is treated as a separate sewershed.\n\nSource: [PWD Sewersheds](https://opendataphilly.org/datasets/pwd-sewersheds/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2791691325,
+          39.8985341706,
+          -75.0048177803,
+          40.0827148382
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-05-15T19:08:36Z",
+          "2025-05-15T19:08:36Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "PWD Sewersheds",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2025-05-15T19:08:36Z",
+      "table:row_count": 176,
+      "odp:content_hash": "1542547565631191919855:176",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 256686,
+      "file:checksum": "1220a8b6e77bf53ee460a099da02eab7595f7d450725135ff59b4fb30511aa4e55b6"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "pwd_sewersheds (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 148994,
+      "file:checksum": "122051ef6e71e4e4efb89c2b1e86c5c1194b3a1ea749f48a6548c7c902c80607ae05"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,52 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pwd_sewersheds.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 250792,
+      "file:checksum": "122074331039ad79ba939a4f385ae4852c46bfe508e0438bff35343472d46e77bb0f",
+      "title": "PWD Sewersheds thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pwd_sewersheds"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2025-05-15T19:08:36Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pwd-sewersheds/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "cso_outfalls",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 176
 }

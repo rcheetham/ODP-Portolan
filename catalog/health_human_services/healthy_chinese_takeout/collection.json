@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "ARCHIVED: Healthy Chinese Takeout",
   "description": "This is archived and no longer an ongoing PDPH program. Data available as a point in time snapshot in 2015.\n\nSource: [ARCHIVED: Healthy Chinese Takeout](https://opendataphilly.org/datasets/healthy-chinese-takeout/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2522901146,
+          39.9194887075,
+          -75.0703469034,
+          40.0800606541
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-05-16T18:07:43Z",
+          "2025-05-16T18:07:43Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "ARCHIVED: Healthy Chinese Takeout",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2025-05-16T18:07:43Z",
+      "table:row_count": 181,
+      "odp:content_hash": "1648706931045082070388:181",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 13328,
+      "file:checksum": "122043400b583d2789a1ace078907c8b43cd83bf203234b220cfd1f9b1c43a79edca"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "healthy_chinese_takeout (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 46486,
+      "file:checksum": "122073f6d2dbd9b878d7def63308c070b279af5443d968dfc1a561c625e8ad2eda60"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,52 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./healthy_chinese_takeout.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 230806,
+      "file:checksum": "12202bbb642889b21eb51c777aaa2a78d158082f52a4cff8fa1ff3f8bd905805cd5c",
+      "title": "ARCHIVED: Healthy Chinese Takeout thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "healthy_chinese_takeout"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2025-05-16T18:07:43Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/healthy-chinese-takeout/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "NAME",
+      "type": "string"
+    },
+    {
+      "name": "ADDRESS",
+      "type": "string"
+    },
+    {
+      "name": "ZIP",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 181
 }

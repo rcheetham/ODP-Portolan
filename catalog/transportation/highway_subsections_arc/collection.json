@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Highway Subsections (boundary lines)",
   "description": "The subsection layer was developed to aid the Highway Division in the planning, organizing, and maintaining of the streets within each of the fifty-six sections. Examples include: paving, snow removal, concrete maintenance, and the monitoring/repairing of ditches and potholes. This collection mirrors the `Highway_Subsections_arc` service of the dataset.\n\nSource: [Highway Subsections](https://opendataphilly.org/datasets/highway-subsections/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2803067423,
+          39.8670134361,
+          -74.9557486658,
+          40.1379348593
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-05-16T18:12:07Z",
+          "2025-05-16T18:12:07Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Highway Subsections (boundary lines)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2025-05-16T18:12:07Z",
+      "table:row_count": 9055,
+      "odp:content_hash": "83631541003089986035735:9055",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 819543,
+      "file:checksum": "122058aec7dad4fb0e1879edcf90a3abe6a551723cf762f8ebf1e9b4151789c851c6"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "highway_subsections_arc (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 2981606,
+      "file:checksum": "1220af85685c941a4cb88a5704512684870b40315618abc256761470991a94a50588"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,120 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./highway_subsections_arc.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 299975,
+      "file:checksum": "1220e7515137b427fa268dd3670604a3af28bfe45b426aeb675395d060d6d77159d1",
+      "title": "Highway Subsections (boundary lines) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "highway_subsections_arc"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2025-05-16T18:12:07Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/highway-subsections/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "FNODE_",
+      "type": "int32"
+    },
+    {
+      "name": "TNODE_",
+      "type": "int32"
+    },
+    {
+      "name": "LPOLY_",
+      "type": "int32"
+    },
+    {
+      "name": "RPOLY_",
+      "type": "int32"
+    },
+    {
+      "name": "LENGTH",
+      "type": "double"
+    },
+    {
+      "name": "HWY_SUBSECTS_",
+      "type": "int32"
+    },
+    {
+      "name": "HWY_SUBSECTS_ID",
+      "type": "int32"
+    },
+    {
+      "name": "F_NAME",
+      "type": "string"
+    },
+    {
+      "name": "ST_CODE",
+      "type": "int32"
+    },
+    {
+      "name": "SEG_ID",
+      "type": "int32"
+    },
+    {
+      "name": "F_SOURCE",
+      "type": "string"
+    },
+    {
+      "name": "DISTRICT",
+      "type": "int16"
+    },
+    {
+      "name": "SECTION",
+      "type": "string"
+    },
+    {
+      "name": "SUBSECTION",
+      "type": "int16"
+    },
+    {
+      "name": "BORDER",
+      "type": "int32"
+    },
+    {
+      "name": "HWY_BND",
+      "type": "int32"
+    },
+    {
+      "name": "DISTSECT",
+      "type": "string"
+    },
+    {
+      "name": "DISTSECTSUB",
+      "type": "string"
+    },
+    {
+      "name": "SECTSUB",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 9055
 }

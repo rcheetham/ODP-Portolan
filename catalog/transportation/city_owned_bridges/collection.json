@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "City Owned Bridges",
   "description": "This layer identifies the point locations of the city owned bridges that are maintained by the Bridge Division of the City of Philadelphia Streets Department.\n\nSource: [City Owned Bridges](https://opendataphilly.org/datasets/city-owned-bridges/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2802978913,
+          39.8984405019,
+          -74.9611757619,
+          40.1299256347
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-05-07T20:17:08Z",
+          "2025-05-07T20:17:08Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "City Owned Bridges",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2025-05-07T20:17:08Z",
+      "table:row_count": 249,
+      "odp:content_hash": "2245894591108011424010:249",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 25838,
+      "file:checksum": "1220eac2127bd3372576d6b8ecda1eedc83f4d1e52d2ef91bfea47f2041c0f65cc6c"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "city_owned_bridges (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 111848,
+      "file:checksum": "1220ce41d66e2a97a9005bff848e1ec0bd8354b77be3794450ed5714e31c1139ff5d"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,104 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./city_owned_bridges.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 253424,
+      "file:checksum": "12202e210b4c7cd00b4e4fb63b33178fd75f7a03b0886109974e942730314fab8e40",
+      "title": "City Owned Bridges thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "city_owned_bridges"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2025-05-07T20:17:08Z",
+  "odp:update_frequency": "as needed",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/city-owned-bridges/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "bridge_num",
+      "type": "string"
+    },
+    {
+      "name": "source",
+      "type": "string"
+    },
+    {
+      "name": "status",
+      "type": "string"
+    },
+    {
+      "name": "qaqc",
+      "type": "int32"
+    },
+    {
+      "name": "date_",
+      "type": "int32"
+    },
+    {
+      "name": "comments",
+      "type": "string"
+    },
+    {
+      "name": "indicator",
+      "type": "string"
+    },
+    {
+      "name": "carrying",
+      "type": "string"
+    },
+    {
+      "name": "location",
+      "type": "string"
+    },
+    {
+      "name": "max__posti",
+      "type": "string"
+    },
+    {
+      "name": "posting_re",
+      "type": "string"
+    },
+    {
+      "name": "minimum_cl",
+      "type": "string"
+    },
+    {
+      "name": "type",
+      "type": "string"
+    },
+    {
+      "name": "maintenanc",
+      "type": "string"
+    },
+    {
+      "name": "bridge_n_1",
+      "type": "string"
+    },
+    {
+      "name": "over_",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 249
 }

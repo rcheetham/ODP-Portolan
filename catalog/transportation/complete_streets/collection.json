@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Complete Streets",
   "description": "The Complete Streets Layer combines the Street Types developed by the City Planning Commission’s Pedestrian and Bicycle Plan, with the Complete Streets Handbook of the Mayor’s Office of Transportation and Utilities. It allows developers, planners, engineers and community groups to easily identify their street type and associated pedestrian, bicycle and other travel priorities to be included during the planning of new streets or large developments.\n\nSource: [Complete Streets](https://opendataphilly.org/datasets/complete-streets/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2811297736,
+          39.8750316413,
+          -74.9575234887,
+          40.1384671762
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-05-07T21:07:28Z",
+          "2025-05-07T21:07:28Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Complete Streets",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2025-05-07T21:07:28Z",
+      "table:row_count": 40659,
+      "odp:content_hash": "375334232314062274245405:40659",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 3493909,
+      "file:checksum": "1220adf0a5dee0e9a404fdae6ee29321615809ad4885b3451278dce17351638bda6b"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "complete_streets (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 17327758,
+      "file:checksum": "1220a9659d9bddb377fffd9c767830a2424f2ef1760036fd25cc1be4c0d2eac11248"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,148 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./complete_streets.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 284160,
+      "file:checksum": "1220695fee3139094e62f0f350295de86b4f09843f43b57b34d5d38378d98a00211b",
+      "title": "Complete Streets thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "complete_streets"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2025-05-07T21:07:28Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/complete-streets/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "fnode",
+      "type": "int32"
+    },
+    {
+      "name": "tnode",
+      "type": "int32"
+    },
+    {
+      "name": "length",
+      "type": "double"
+    },
+    {
+      "name": "stcl2",
+      "type": "int32"
+    },
+    {
+      "name": "stcl2_id",
+      "type": "int32"
+    },
+    {
+      "name": "pre_dir",
+      "type": "string"
+    },
+    {
+      "name": "st_name",
+      "type": "string"
+    },
+    {
+      "name": "st_type",
+      "type": "string"
+    },
+    {
+      "name": "seg_id",
+      "type": "int32"
+    },
+    {
+      "name": "oneway",
+      "type": "string"
+    },
+    {
+      "name": "class",
+      "type": "int32"
+    },
+    {
+      "name": "stname",
+      "type": "string"
+    },
+    {
+      "name": "class1",
+      "type": "string"
+    },
+    {
+      "name": "speedlim",
+      "type": "string"
+    },
+    {
+      "name": "recsign",
+      "type": "string"
+    },
+    {
+      "name": "surfawidth",
+      "type": "int32"
+    },
+    {
+      "name": "recfacil",
+      "type": "string"
+    },
+    {
+      "name": "parking",
+      "type": "string"
+    },
+    {
+      "name": "bikenetwor",
+      "type": "string"
+    },
+    {
+      "name": "length_mil",
+      "type": "double"
+    },
+    {
+      "name": "phase2_sid",
+      "type": "string"
+    },
+    {
+      "name": "sidewalk_i",
+      "type": "int32"
+    },
+    {
+      "name": "combined_s",
+      "type": "string"
+    },
+    {
+      "name": "street_typ",
+      "type": "string"
+    },
+    {
+      "name": "sidewlk_wd",
+      "type": "string"
+    },
+    {
+      "name": "wlk_zn",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 40659
 }

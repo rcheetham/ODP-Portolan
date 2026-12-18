@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Philadelphia Vital Statistics - Mortality (Deaths) (by planning district)",
   "description": "Vital Statistics tables that contain aggregate metrics on the mortality (deaths) of Philadelphia residents. Included in these datasets are mortality metrics by planning district or citywide. This collection mirrors the `Vital_Mortality_PD` service of the dataset.\n\nSource: [Philadelphia Vital Statistics - Mortality](https://opendataphilly.org/datasets/philadelphia-vital-statistics-mortality-deaths/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2803085628,
+          39.8674799092,
+          -74.955750276,
+          40.1379429477
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-10-01T17:02:32Z",
+          "2026-10-01T17:02:32Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Philadelphia Vital Statistics - Mortality (Deaths) (by planning district)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-10-01T17:02:32Z",
+      "table:row_count": 12240,
+      "odp:content_hash": "113071984641709531908043:12240",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 234603,
+      "file:checksum": "1220b16c2074a5bc9a1abd705f011c4d37274bccfe05ba80760ec5c4996d37f1abef"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "vital_mortality_pd (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 3267568,
+      "file:checksum": "122096b12d22cbfd678f49590f966c75609932c7fa19c4a5ccc774c90291aac2f670"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,92 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./vital_mortality_pd.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 11644,
+      "file:checksum": "1220f3e133f58a2d5b2a1e8f1cddbc2ba37b14dd29c787c19ca05fc146f295f6ff9d",
+      "title": "Philadelphia Vital Statistics - Mortality (Deaths) (by planning district) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "vital_mortality_pd"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-10-01T17:02:32Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/philadelphia-vital-statistics-mortality-deaths/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "geography_name",
+      "type": "string"
+    },
+    {
+      "name": "year",
+      "type": "int32"
+    },
+    {
+      "name": "geography",
+      "type": "string"
+    },
+    {
+      "name": "sex",
+      "type": "string"
+    },
+    {
+      "name": "race_ethnicity",
+      "type": "string"
+    },
+    {
+      "name": "age_category",
+      "type": "string"
+    },
+    {
+      "name": "leading_cause_death",
+      "type": "string"
+    },
+    {
+      "name": "metric_name",
+      "type": "string"
+    },
+    {
+      "name": "metric_value",
+      "type": "double"
+    },
+    {
+      "name": "quality_flag",
+      "type": "string"
+    },
+    {
+      "name": "estimate_type",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 12240
 }

@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Existing Trails",
   "description": "Contains an inventory of all know road bikeable trails in Philadelphia, as compiled for the 2013 Philadelphia Trail Master Plan. This feature class was used to create maps, graphics, and inform analysis as part of the Philadelphia Trail Master Plan, adopted by the Planning Commission in July 2013.\n\nSource: [Existing Trails](https://opendataphilly.org/datasets/existing-trails/) on OpenDataPhilly.",
@@ -37,18 +38,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2655047185,
+          39.8768560154,
+          -74.9641547267,
+          40.1175177219
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-06-24T14:32:30Z",
+          "2025-06-24T14:32:30Z"
         ]
       ]
     }
@@ -111,7 +112,17 @@
       "title": "Existing Trails",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2025-06-24T14:32:30Z",
+      "table:row_count": 69,
+      "odp:content_hash": "691810708013725249080:69",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 95487,
+      "file:checksum": "12206748cb49f8c38ecaff9f05eaa3fe38cfe1bf6c9741102945476cb9f1b5f170fd"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -128,7 +139,9 @@
       "title": "existing_trails (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 82978,
+      "file:checksum": "12206d5a9b82c8f678401f84c755f0c344439fadf55b47da56b166e2ad9b692d873b"
     },
     "documentation": {
       "href": "./README.md",
@@ -136,10 +149,84 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./existing_trails.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 251002,
+      "file:checksum": "1220151e5bcbcfa25968c76d8e1db6331f7e0008a39b8fed0ba04d16483457097b73",
+      "title": "Existing Trails thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "existing_trails"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2025-06-24T14:32:30Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/existing-trails/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "type",
+      "type": "string"
+    },
+    {
+      "name": "material",
+      "type": "string"
+    },
+    {
+      "name": "width",
+      "type": "int32"
+    },
+    {
+      "name": "limits",
+      "type": "string"
+    },
+    {
+      "name": "type2",
+      "type": "string"
+    },
+    {
+      "name": "name",
+      "type": "string"
+    },
+    {
+      "name": "entity_tra",
+      "type": "string"
+    },
+    {
+      "name": "type_3",
+      "type": "string"
+    },
+    {
+      "name": "paved",
+      "type": "string"
+    },
+    {
+      "name": "mileage",
+      "type": "double"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 69
 }

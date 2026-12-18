@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Commerce Safety and Emergency Grants by Hex Bin",
   "description": "A table showing the count and total dollars of Commerce Safety and Emergency Grants by R9 hex bin.\n\nSource: [Commerce Safety and Emergency Grants by Hex Bin](https://opendataphilly.org/datasets/community-safety-grants-hex/) on OpenDataPhilly.",
@@ -37,18 +38,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2706333375,
+          39.9103825392,
+          -75.0011943081,
+          40.120832992
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-18T03:52:12Z",
+          "2026-12-18T03:52:12Z"
         ]
       ]
     }
@@ -111,7 +112,17 @@
       "title": "Commerce Safety and Emergency Grants by Hex Bin",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-12-18T03:52:12Z",
+      "table:row_count": 496,
+      "odp:content_hash": "4511014746864723357445:496",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 58183,
+      "file:checksum": "12204651fbee467781463bd97b8e97c27de36e7d888f03212088908a1ef64c53f9dd"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -128,7 +139,9 @@
       "title": "hex_commerce_safety_grants (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 75387,
+      "file:checksum": "1220bd5081eb40cd45804fb5f3783d2cf8a8c85d074e7c3b4ec93a11c54c86bddb3c"
     },
     "documentation": {
       "href": "./README.md",
@@ -136,10 +149,64 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./hex_commerce_safety_grants.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 266531,
+      "file:checksum": "1220f01fb10b010f2d130a4a87b63866f2884d73ed4682fcdca7f9e321b029c51f2e",
+      "title": "Commerce Safety and Emergency Grants by Hex Bin thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "hex_commerce_safety_grants"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-12-18T03:52:12Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/community-safety-grants-hex/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "starting_fiscal_year",
+      "type": "int32"
+    },
+    {
+      "name": "total_amount",
+      "type": "double"
+    },
+    {
+      "name": "total_grants",
+      "type": "int32"
+    },
+    {
+      "name": "grid_id",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 496
 }

@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Licenses and Inspections Unsafe Property Complaints by Hex Bins",
   "description": "Count of completed unsafe property complaints aggregated using the H3 resolution 9 hex bins for visualization for Philly Stat 360. Hex bin information: - Average area: 1126125 square feet - Average side length: 659 feet - Average diameter: 1317 feet.\n\nSource: [Licenses and Inspections Unsafe Property Complaints by Hex Bins](https://opendataphilly.org/datasets/unsafe-property-by-hex-bin/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2748395372,
+          39.9014833372,
+          -74.9612458487,
+          40.1367059373
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-17T12:32:40Z",
+          "2026-12-17T12:32:40Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Licenses and Inspections Unsafe Property Complaints by Hex Bins",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-12-17T12:32:40Z",
+      "table:row_count": 1093,
+      "odp:content_hash": "10058906252016989818182:1093",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 107559,
+      "file:checksum": "122017145c2799d58d00dbd1dfe85b02a8a769bb2f47b3f48eb472d0cc12351d9467"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "hex_unsafe_complaints (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 143814,
+      "file:checksum": "122065e64c8564fad1fb44878ba9cfd96821bde71e775f9474a1ee7fe91170f2b356"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,60 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./hex_unsafe_complaints.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 291644,
+      "file:checksum": "1220e1bf7c00aff4b925ea8076dc82ba6588e9d74ffa31e649fc6adae7c663748606",
+      "title": "Licenses and Inspections Unsafe Property Complaints by Hex Bins thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "hex_unsafe_complaints"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-12-17T12:32:40Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/unsafe-property-by-hex-bin/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "count_",
+      "type": "int32"
+    },
+    {
+      "name": "avg_days",
+      "type": "double"
+    },
+    {
+      "name": "grid_id",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 1093
 }

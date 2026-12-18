@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Paving Plan",
   "description": "City of Philadelphia paving plan for 2015 that displays paving project funding, City - Local Funding, City - Federal Funding, and State Funding.\n\nSource: [Paving Plan](https://opendataphilly.org/datasets/paving-plan/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2692722132,
+          39.889769098,
+          -74.9709676013,
+          40.1335681993
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2016-12-08T15:48:28Z",
+          "2016-12-08T15:48:28Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Paving Plan",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2016-12-08T15:48:28Z",
+      "table:row_count": 2048,
+      "odp:content_hash": "18891861785846958432200:2048",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 125811,
+      "file:checksum": "1220572fc2d529a09af9544b9199382b52a02e5bf3b194a3aa722b070c596c729c1a"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "paving_plan_2015 (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 245529,
+      "file:checksum": "1220a0f00eb55e8ad65a3d0971af1b5cb8124031f02c5910c524c81a49d4c1a05ffa"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,72 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./paving_plan_2015.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 205251,
+      "file:checksum": "12201695f93eb5a1a308c392a97fcf44091d1a670d6f38a3eb7fa6824e7471923739",
+      "title": "Paving Plan thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "paving_plan_2015"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2016-12-08T15:48:28Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/paving-plan/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "PROJECTNUM",
+      "type": "string"
+    },
+    {
+      "name": "PROJECTNAM",
+      "type": "string"
+    },
+    {
+      "name": "PWDEXPORT",
+      "type": "string"
+    },
+    {
+      "name": "BIDNUMBER",
+      "type": "string"
+    },
+    {
+      "name": "FUNDING",
+      "type": "string"
+    },
+    {
+      "name": "SEG_ID",
+      "type": "string"
+    },
+    {
+      "name": "YEAR",
+      "type": "double"
+    },
+    {
+      "name": "ESRI_OID",
+      "type": "int16"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 2048
 }

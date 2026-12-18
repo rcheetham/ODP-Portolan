@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Philadelphia Hospitals",
   "description": "A list of hospitals and their location in Philadelphia.\n\nSource: [Philadelphia Hospitals](https://opendataphilly.org/datasets/philadelphia-hospitals/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2302651519,
+          39.9218478024,
+          -74.9814915179,
+          40.0790127839
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-05-21T21:16:41Z",
+          "2025-05-21T21:16:41Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Philadelphia Hospitals",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2025-05-21T21:16:41Z",
+      "table:row_count": 36,
+      "odp:content_hash": "347801413937897281313:36",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 5973,
+      "file:checksum": "12205b913fe0f587f36d7096474011adc0a54a5edd4d9bbfbaf1b97d014819d0720b"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "hospitals (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 16629,
+      "file:checksum": "1220be2dd8009e2f16c0bdd15102d893d3405239b86f68980e4772b01eb7d1f1e2ba"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,68 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./hospitals.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 224486,
+      "file:checksum": "122088c624fb3d7f833c4f1fa0c8cae0183abf2b73f0e9751153a9c3c61a5a4bf4c7",
+      "title": "Philadelphia Hospitals thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "hospitals"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2025-05-21T21:16:41Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/philadelphia-hospitals/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "hospital_name",
+      "type": "string"
+    },
+    {
+      "name": "street_address",
+      "type": "string"
+    },
+    {
+      "name": "city",
+      "type": "string"
+    },
+    {
+      "name": "state",
+      "type": "string"
+    },
+    {
+      "name": "zip_code",
+      "type": "double"
+    },
+    {
+      "name": "phone_number",
+      "type": "string"
+    },
+    {
+      "name": "hospital_type",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 36
 }

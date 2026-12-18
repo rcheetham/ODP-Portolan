@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Zoning Steep Slope Protected Area",
   "description": "Boundaries of the City's Steep Slope Overlay district enacted in the Zoning Code of December 2011 and made effective August 22, 2012. See code for further details.\n\nSource: [Zoning Steep Slope Protected Area](https://opendataphilly.org/datasets/zoning-steep-slope-protected-area/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2776433157,
+          39.9353611187,
+          -75.0129777552,
+          40.1051651166
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-08-25T20:18:18Z",
+          "2025-08-25T20:18:18Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Zoning Steep Slope Protected Area",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2025-08-25T20:18:18Z",
+      "table:row_count": 1,
+      "odp:content_hash": "1034472699552653160:1",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 99637,
+      "file:checksum": "1220ef97afd327614b1bf620f5a191509f5f428109b680787088bb424c5265c41177"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "zoning_steep_slope (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 31232,
+      "file:checksum": "122014b20e9279ee2b79c30755ec4f88fad7385386342edbb9fde6cd6f10627a65a1"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,72 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./zoning_steep_slope.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 222784,
+      "file:checksum": "12204d99e3c7cc8338d8f38ffc65456a705a70d5830fdb609591a5f324bde50d21d1",
+      "title": "Zoning Steep Slope Protected Area thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "zoning_steep_slope"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2025-08-25T20:18:18Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/zoning-steep-slope-protected-area/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "overlay_sy",
+      "type": "string"
+    },
+    {
+      "name": "overlay_na",
+      "type": "string"
+    },
+    {
+      "name": "code_secti",
+      "type": "string"
+    },
+    {
+      "name": "regulation",
+      "type": "string"
+    },
+    {
+      "name": "sunset_dat",
+      "type": "string"
+    },
+    {
+      "name": "code_sec_1",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 1
 }

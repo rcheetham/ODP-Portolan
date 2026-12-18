@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Health Centers",
   "description": "The location of primary care health centers.\n\nSource: [Health Centers](https://opendataphilly.org/datasets/health-centers/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2375122874,
+          39.9228564141,
+          -75.0613446453,
+          40.067320335
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-05-16T19:38:00Z",
+          "2025-05-16T19:38:00Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Health Centers",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2025-05-16T19:38:00Z",
+      "table:row_count": 55,
+      "odp:content_hash": "543103097043717831858:55",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 8465,
+      "file:checksum": "1220bb7b076b8ecf07617cac1bf4c53fc9f13c55fc467dc1b2091fab56cd37955bcb"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "health_centers (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 29654,
+      "file:checksum": "1220515fa18114f741ffa82af8caf251d16762890c2319bf9c5a27d8fb19be48916d"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,68 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./health_centers.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 215696,
+      "file:checksum": "122075fb726c7f1548519120f615fd15b11d7fbf8aba6f0ba5f973d7e3b8093c4fea",
+      "title": "Health Centers thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "health_centers"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2025-05-16T19:38:00Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/health-centers/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "name",
+      "type": "string"
+    },
+    {
+      "name": "organization",
+      "type": "string"
+    },
+    {
+      "name": "zip",
+      "type": "double"
+    },
+    {
+      "name": "phone",
+      "type": "string"
+    },
+    {
+      "name": "website",
+      "type": "string"
+    },
+    {
+      "name": "dental_phone",
+      "type": "string"
+    },
+    {
+      "name": "full_address",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 55
 }

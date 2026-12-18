@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Neighborhood Resources",
   "description": "Dataset with the contact information for Housing Counseling Agencies, Neighborhood Advisory Committees, and Neighborhood Energy Centers. .\n\nSource: [Neighborhood Resources](https://opendataphilly.org/datasets/neighborhood-resources/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2399553119,
+          39.9132975524,
+          -75.0419418654,
+          40.0811102494
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-18T12:23:50Z",
+          "2026-12-18T12:23:50Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Neighborhood Resources",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-12-18T12:23:50Z",
+      "table:row_count": 43,
+      "odp:content_hash": "422552599431710746304:43",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 10447,
+      "file:checksum": "1220a8b56ddcf0f6580aec4fc7575d9530bda0a623088286680731cabb9d552f014c"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "neighborhood_resources (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 37446,
+      "file:checksum": "12200f35988c320f8d8ba79fc28369161ddcc6acb07eb9a5e59e25348ebb32b46291"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,108 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./neighborhood_resources.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 209768,
+      "file:checksum": "1220d0b737b0a8e1c54affc34dbc293cf70878605043dfdf3749fd6561316eae9ec3",
+      "title": "Neighborhood Resources thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "neighborhood_resources"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-12-18T12:23:50Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/neighborhood-resources/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "agency",
+      "type": "string"
+    },
+    {
+      "name": "street_address",
+      "type": "string"
+    },
+    {
+      "name": "zip_code",
+      "type": "string"
+    },
+    {
+      "name": "phone_number",
+      "type": "string"
+    },
+    {
+      "name": "website_url",
+      "type": "string"
+    },
+    {
+      "name": "foreclosure",
+      "type": "string"
+    },
+    {
+      "name": "pre_purchase",
+      "type": "string"
+    },
+    {
+      "name": "specialty",
+      "type": "string"
+    },
+    {
+      "name": "nac_coordinator",
+      "type": "string"
+    },
+    {
+      "name": "email_address",
+      "type": "string"
+    },
+    {
+      "name": "nac",
+      "type": "string"
+    },
+    {
+      "name": "nec",
+      "type": "string"
+    },
+    {
+      "name": "hca",
+      "type": "string"
+    },
+    {
+      "name": "languages",
+      "type": "string"
+    },
+    {
+      "name": "accessibility",
+      "type": "string"
+    },
+    {
+      "name": "parking",
+      "type": "string"
+    },
+    {
+      "name": "programs",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 43
 }

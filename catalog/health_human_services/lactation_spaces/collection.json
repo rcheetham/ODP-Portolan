@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "City-Owned Public Lactation Spaces",
   "description": "An app and dataset of lactation spaces owned by the City of Philadelphia available to the public.\n\nSource: [City-Owned Public Lactation Spaces](https://opendataphilly.org/datasets/lactation-spaces/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.22932201,
+          39.8956531,
+          -75.11197627,
+          40.07191306
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-03T16:14:46Z",
+          "2026-12-03T16:14:46Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "City-Owned Public Lactation Spaces",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-12-03T16:14:46Z",
+      "table:row_count": 26,
+      "odp:content_hash": "227419376219513395380:26",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 11561,
+      "file:checksum": "1220a71079db38d70be5036f4952168a646907185e874b6e8ba8b6869971e3ec1a89"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "lactation_spaces (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 38838,
+      "file:checksum": "122002910e21758359b1c1c13b26347a5b0c2da624f9cb910b63a8ea0294ae02361f"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,164 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./lactation_spaces.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 249703,
+      "file:checksum": "122045eb960118cd5b014a85c96413a2f0a3e6c049b618a240854c360f0b3941ce25",
+      "title": "City-Owned Public Lactation Spaces thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "lactation_spaces"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-12-03T16:14:46Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/lactation-spaces/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "department_name",
+      "type": "string"
+    },
+    {
+      "name": "department_acronym",
+      "type": "string"
+    },
+    {
+      "name": "building_name",
+      "type": "string"
+    },
+    {
+      "name": "street_address",
+      "type": "string"
+    },
+    {
+      "name": "floor",
+      "type": "string"
+    },
+    {
+      "name": "room_number",
+      "type": "string"
+    },
+    {
+      "name": "city",
+      "type": "string"
+    },
+    {
+      "name": "state",
+      "type": "string"
+    },
+    {
+      "name": "zipcode",
+      "type": "string"
+    },
+    {
+      "name": "bin",
+      "type": "string"
+    },
+    {
+      "name": "dedicated_space",
+      "type": "string"
+    },
+    {
+      "name": "in_room_pump_machine",
+      "type": "string"
+    },
+    {
+      "name": "private_locked_room",
+      "type": "string"
+    },
+    {
+      "name": "in_use_signage",
+      "type": "string"
+    },
+    {
+      "name": "seating",
+      "type": "string"
+    },
+    {
+      "name": "surface",
+      "type": "string"
+    },
+    {
+      "name": "electrical_outlet",
+      "type": "string"
+    },
+    {
+      "name": "running_water",
+      "type": "string"
+    },
+    {
+      "name": "microwave",
+      "type": "string"
+    },
+    {
+      "name": "refrigerator",
+      "type": "string"
+    },
+    {
+      "name": "mirror",
+      "type": "string"
+    },
+    {
+      "name": "wipes_and_sanitizer",
+      "type": "string"
+    },
+    {
+      "name": "public_use",
+      "type": "string"
+    },
+    {
+      "name": "contact_name",
+      "type": "string"
+    },
+    {
+      "name": "contact_phone",
+      "type": "string"
+    },
+    {
+      "name": "contact_email",
+      "type": "string"
+    },
+    {
+      "name": "contact_person_title",
+      "type": "string"
+    },
+    {
+      "name": "building_management_entity",
+      "type": "string"
+    },
+    {
+      "name": "display_on_website",
+      "type": "string"
+    },
+    {
+      "name": "room_type",
+      "type": "string"
+    },
+    {
+      "name": "operating_hours",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 26
 }

@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Ryan White HIV Treatment Centers",
   "description": "Street location, contact information and hours of PDPH-funded HIV Treatment Centers.\n\nSource: [Ryan White HIV Treatment Centers](https://opendataphilly.org/datasets/ryan-white-hiv-treatment-centers/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2297370071,
+          39.9287999865,
+          -75.0615493948,
+          40.0481016442
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-08-20T20:56:22Z",
+          "2025-08-20T20:56:22Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Ryan White HIV Treatment Centers",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2025-08-20T20:56:22Z",
+      "table:row_count": 30,
+      "odp:content_hash": "319152711486938707801:30",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 6161,
+      "file:checksum": "12200ca6faa08fa0c0caa367afd22888ded18ae736e8797584b9eb84aa389826355e"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "ryan_white_hiv_treatment_centers (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 14684,
+      "file:checksum": "12206d87df10ba8c723c9d46cb938b9d9f259eb0b8e65d83ca6fa4c8f7c144929f66"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,80 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./ryan_white_hiv_treatment_centers.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 198478,
+      "file:checksum": "122033d8fb280b440be257b2fec4ed9a11858dd8426822e648a3ae54f036df7447ad",
+      "title": "Ryan White HIV Treatment Centers thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "ryan_white_hiv_treatment_centers"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2025-08-20T20:56:22Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/ryan-white-hiv-treatment-centers/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "site_name",
+      "type": "string"
+    },
+    {
+      "name": "sub_name",
+      "type": "string"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "location_detail",
+      "type": "string"
+    },
+    {
+      "name": "city",
+      "type": "string"
+    },
+    {
+      "name": "state",
+      "type": "string"
+    },
+    {
+      "name": "zip_code",
+      "type": "double"
+    },
+    {
+      "name": "phone",
+      "type": "string"
+    },
+    {
+      "name": "phone_extension",
+      "type": "string"
+    },
+    {
+      "name": "addtl_info",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 30
 }

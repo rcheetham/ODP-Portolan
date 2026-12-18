@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Free Wi-Fi Locations",
   "description": "These dataset, dashboard and app tools identify what city-owned sites have free public Wi-Fi available. Between 2025 and 2026, all of these sites are slated to receive fiber install and Meraki Wi-Fi routers that greatly increase the speed and quality of available Wi-Fi.\n\nSource: [Free Wi-Fi Locations](https://opendataphilly.org/datasets/free-wifi/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.264,
+          39.900116,
+          -74.9694,
+          40.12284
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-09-01T22:12:24Z",
+          "2026-09-01T22:12:24Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Free Wi-Fi Locations",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-09-01T22:12:24Z",
+      "table:row_count": 254,
+      "odp:content_hash": "2296933896471238599069:254",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 56440,
+      "file:checksum": "1220013673c6054bb6e95d28b90f36743f2d99b38fbfcc05333b268ee8a80710d79c"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "free_wifi_locations (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 398215,
+      "file:checksum": "122089cabeb0ff871c658cd2c53c8f1acb2b541960160157a7238235faa1bdd902b1"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,224 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./free_wifi_locations.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 253359,
+      "file:checksum": "12205cfeef8b80b8fe77b8beb971fe4042953ecd7c10bbef49c23ab51bb1af7049f0",
+      "title": "Free Wi-Fi Locations thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "free_wifi_locations"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-09-01T22:12:24Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/free-wifi/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "dpp_asset_id",
+      "type": "string"
+    },
+    {
+      "name": "site_name",
+      "type": "string"
+    },
+    {
+      "name": "to_display_site_dashboard",
+      "type": "string"
+    },
+    {
+      "name": "street_address",
+      "type": "string"
+    },
+    {
+      "name": "zip",
+      "type": "string"
+    },
+    {
+      "name": "x",
+      "type": "double"
+    },
+    {
+      "name": "y",
+      "type": "double"
+    },
+    {
+      "name": "council_district",
+      "type": "int32"
+    },
+    {
+      "name": "census_tract_id",
+      "type": "string"
+    },
+    {
+      "name": "url_text",
+      "type": "string"
+    },
+    {
+      "name": "url",
+      "type": "string"
+    },
+    {
+      "name": "email",
+      "type": "string"
+    },
+    {
+      "name": "phone_number",
+      "type": "string"
+    },
+    {
+      "name": "program_type",
+      "type": "string"
+    },
+    {
+      "name": "program_type_to_display",
+      "type": "string"
+    },
+    {
+      "name": "gym",
+      "type": "string"
+    },
+    {
+      "name": "total_computers",
+      "type": "double"
+    },
+    {
+      "name": "available_computers_to_display",
+      "type": "string"
+    },
+    {
+      "name": "total_new_computers_since_2025",
+      "type": "int32"
+    },
+    {
+      "name": "esports",
+      "type": "string"
+    },
+    {
+      "name": "general_afterschool_camp",
+      "type": "string"
+    },
+    {
+      "name": "computers_afterschool_camp_y_n",
+      "type": "string"
+    },
+    {
+      "name": "additional_computer_classes_y_n",
+      "type": "string"
+    },
+    {
+      "name": "computers_public_access_y_n",
+      "type": "string"
+    },
+    {
+      "name": "verizon_inet_fiber",
+      "type": "string"
+    },
+    {
+      "name": "meraki_wifi",
+      "type": "string"
+    },
+    {
+      "name": "public_wifi_available",
+      "type": "string"
+    },
+    {
+      "name": "current_internet_speed_mbps",
+      "type": "string"
+    },
+    {
+      "name": "total_annual_comp_sessions",
+      "type": "int32"
+    },
+    {
+      "name": "total_annual_wireless_sessions",
+      "type": "int32"
+    },
+    {
+      "name": "total_population_23",
+      "type": "int32"
+    },
+    {
+      "name": "median_hh_income_23",
+      "type": "int32"
+    },
+    {
+      "name": "pct_minority_racial_ethnic_23",
+      "type": "double"
+    },
+    {
+      "name": "pct_hh_no_internet_23",
+      "type": "double"
+    },
+    {
+      "name": "pct_hh_no_devices_23",
+      "type": "double"
+    },
+    {
+      "name": "pct_hh_bband_fiber_dsl_cable_23",
+      "type": "double"
+    },
+    {
+      "name": "total_population_22",
+      "type": "int32"
+    },
+    {
+      "name": "median_hh_income_22",
+      "type": "int32"
+    },
+    {
+      "name": "pct_minority_racial_ethnic_22",
+      "type": "double"
+    },
+    {
+      "name": "pct_hh_no_internet_22",
+      "type": "double"
+    },
+    {
+      "name": "pct_hh_no_devices_22",
+      "type": "double"
+    },
+    {
+      "name": "pct_hh_bband_fiber_dsl_cable_22",
+      "type": "double"
+    },
+    {
+      "name": "mayor_action_center",
+      "type": "string"
+    },
+    {
+      "name": "comp_lab_survey_25",
+      "type": "string"
+    },
+    {
+      "name": "number_ap",
+      "type": "string"
+    },
+    {
+      "name": "cable_expansion",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 254
 }

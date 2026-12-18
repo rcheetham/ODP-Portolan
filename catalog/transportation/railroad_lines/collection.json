@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Railroad Lines",
   "description": "This is one of the planimetric coverages developed as part of the aerial survey project of 1996 and updated using new aerial photography collected between 25 March 2004 and 23 April 2004.\n\nSource: [Railroad Lines](https://opendataphilly.org/datasets/railroad-lines/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.3361717253,
+          39.7969678794,
+          -74.9336892662,
+          40.228666836
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-08-20T17:48:38Z",
+          "2025-08-20T17:48:38Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Railroad Lines",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2025-08-20T17:48:38Z",
+      "table:row_count": 8113,
+      "odp:content_hash": "74057128647789367981879:8113",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 9,
+      "odp:emptied_geometries": 0,
+      "file:size": 1555487,
+      "file:checksum": "122009b19b3b91109f597d0003a2b238c62916dcf6e91035be5a22bc42a82017a485"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "railroad_lines (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 2943191,
+      "file:checksum": "122096ac79fbe4b5d2b631c3598c8b4c233fc3575e72c2d030c666fdaa22eda7c0a7"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,76 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./railroad_lines.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 194423,
+      "file:checksum": "122036652e086f3080f0a7fc06940e9248bde2a052e1f4e4cdcb5019e109da4bad78",
+      "title": "Railroad Lines thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "railroad_lines"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2025-08-20T17:48:38Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/railroad-lines/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "fnode_",
+      "type": "int32"
+    },
+    {
+      "name": "tnode_",
+      "type": "int32"
+    },
+    {
+      "name": "lpoly_",
+      "type": "int32"
+    },
+    {
+      "name": "rpoly_",
+      "type": "int32"
+    },
+    {
+      "name": "length",
+      "type": "double"
+    },
+    {
+      "name": "fcode",
+      "type": "int32"
+    },
+    {
+      "name": "source",
+      "type": "string"
+    },
+    {
+      "name": "date_updated",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 8113
 }

@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "OHS Point-in-Time (PIT) Zones",
   "description": "Office of Homeless Services (OHS) Point-in-Time (PIT) zones for the Point-in-Time count of the number of people experiencing homelessness.\n\nSource: [OHS Point-in-Time](https://opendataphilly.org/datasets/ohs-point-in-time-zones/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.280306755,
+          39.8559221705,
+          -74.9557485614,
+          40.137934841
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-10-20T18:38:04Z",
+          "2026-10-20T18:38:04Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "OHS Point-in-Time (PIT) Zones",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-10-20T18:38:04Z",
+      "table:row_count": 31,
+      "odp:content_hash": "289715917341554542674:31",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 80657,
+      "file:checksum": "12206c4db1220d52e5ad2c6d62e01b6269f2f113c953b1af007d08df3e478358edf2"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "ohs_pit_zones (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 29811,
+      "file:checksum": "12200c33feb190df7ce7529bacc23007f9b76c47538a08fc49d7f7b7c410990e8bed"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,52 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./ohs_pit_zones.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 257628,
+      "file:checksum": "1220d6b22ff07f63318c338a4ae146bf1d39df778dfc9ec203f1a5f264b19ba13875",
+      "title": "OHS Point-in-Time (PIT) Zones thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "ohs_pit_zones"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-10-20T18:38:04Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/ohs-point-in-time-zones/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "zone_name",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 31
 }

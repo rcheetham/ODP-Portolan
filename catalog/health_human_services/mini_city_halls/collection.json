@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Mini City Halls Locations",
   "description": "Facilitated by the Mayor's Office of Community Engagement, Mini City Halls are community spaces throughout the City - located in each of the 10 Council Districts, where constituents can receive assistance on a range of city services.\n\nSource: [Mini City Halls Locations](https://opendataphilly.org/datasets/mini-city-halls/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.246582723,
+          39.9275373502,
+          -75.0208361871,
+          40.0916683605
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-03-17T18:04:05Z",
+          "2026-03-17T18:04:05Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Mini City Halls Locations",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-03-17T18:04:05Z",
+      "table:row_count": 10,
+      "odp:content_hash": "58157377050808043138:10",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 3523,
+      "file:checksum": "1220ce217c11e8ff78112724b968bac97a5832da27c623d80b51781005198e366945"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "mini_city_halls (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 5663,
+      "file:checksum": "1220a34a15596441460ec23acba9c992068187f636d9ddb210f3dbaf402617bb230c"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,64 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./mini_city_halls.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 203390,
+      "file:checksum": "1220f5a72324948318283d0bf79b540b8fdcf5be3b70657311b26282860b5f6ceece",
+      "title": "Mini City Halls Locations thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "mini_city_halls"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-03-17T18:04:05Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/mini-city-halls/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "facility_name",
+      "type": "string"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "community_mgr",
+      "type": "string"
+    },
+    {
+      "name": "contact_email",
+      "type": "string"
+    },
+    {
+      "name": "ac_no",
+      "type": "int16"
+    },
+    {
+      "name": "contact_phone",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 10
 }

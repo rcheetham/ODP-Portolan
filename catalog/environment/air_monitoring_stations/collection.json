@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Air Monitoring Stations",
   "description": "Street location and types of pollutants sampled at each PDPH air monitoring station.\n\nSource: [Air Monitoring Stations](https://opendataphilly.org/datasets/air-monitoring-stations/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2369677323,
+          39.8850221012,
+          -74.9836817982,
+          40.0720807721
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-05-02T20:15:54Z",
+          "2025-05-02T20:15:54Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Air Monitoring Stations",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2025-05-02T20:15:54Z",
+      "table:row_count": 12,
+      "odp:content_hash": "96581281056232835680:12",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 6381,
+      "file:checksum": "1220e9e5ae487c02d573697680c4e4bc48e70b734623a48147dd6c0ff21b6ea90686"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "air_monitoring_stations (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 5985,
+      "file:checksum": "122072361d229f3d49f55189e37c2798fa0b57425bab40f38d31a7df8789e8226ae8"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,124 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./air_monitoring_stations.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 220848,
+      "file:checksum": "122053869097d1451d0f55bb2656a7b0c8b4fffe07e36859d13f0f6e1da2db97bc48",
+      "title": "Air Monitoring Stations thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "air_monitoring_stations"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2025-05-02T20:15:54Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/air-monitoring-stations/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "site_name",
+      "type": "string"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "black_carbon",
+      "type": "string"
+    },
+    {
+      "name": "ultrafine_particulate",
+      "type": "string"
+    },
+    {
+      "name": "co",
+      "type": "string"
+    },
+    {
+      "name": "so2",
+      "type": "string"
+    },
+    {
+      "name": "ozone",
+      "type": "string"
+    },
+    {
+      "name": "no2",
+      "type": "string"
+    },
+    {
+      "name": "noy_no",
+      "type": "string"
+    },
+    {
+      "name": "pm10",
+      "type": "string"
+    },
+    {
+      "name": "pm2_5",
+      "type": "string"
+    },
+    {
+      "name": "speciated_2_5",
+      "type": "string"
+    },
+    {
+      "name": "pm_course",
+      "type": "string"
+    },
+    {
+      "name": "carbonyls",
+      "type": "string"
+    },
+    {
+      "name": "pams_voc",
+      "type": "string"
+    },
+    {
+      "name": "tsp_11101",
+      "type": "string"
+    },
+    {
+      "name": "tsp_metals",
+      "type": "string"
+    },
+    {
+      "name": "tsp_lead",
+      "type": "string"
+    },
+    {
+      "name": "toxics_to15",
+      "type": "string"
+    },
+    {
+      "name": "met",
+      "type": "string"
+    },
+    {
+      "name": "community_air_toxics",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 12
 }

@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PPR Help Locators",
   "description": "Point representations of help locators that provide location information to use when calling for emergency services.\n\nSource: [PPR Help Locators](https://opendataphilly.org/datasets/ppr-help-locators/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.235581865,
+          39.9234067922,
+          -75.0079196277,
+          40.0897334133
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-12-12T21:27:11Z",
+          "2025-12-12T21:27:11Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "PPR Help Locators",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2025-12-12T21:27:11Z",
+      "table:row_count": 298,
+      "odp:content_hash": "2738821130793155520522:298",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 19512,
+      "file:checksum": "1220026ca9ef89002df3f4209a4d501b14c9705c60f11eb79fef6296cc83685b44d4"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "ppr_help_locators (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 79212,
+      "file:checksum": "1220944264c5add5389cb3e255d3a5da746f4500611e3abdb8c42e84260345a60de9"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,64 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./ppr_help_locators.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 214154,
+      "file:checksum": "12208e81df4d4bf4d916678b285ed6d59dc57e8ac0b9eb3bd5b95f86b11fff915012",
+      "title": "PPR Help Locators thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "ppr_help_locators"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2025-12-12T21:27:11Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/ppr-help-locators/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "locator_id",
+      "type": "string"
+    },
+    {
+      "name": "locator_status",
+      "type": "string"
+    },
+    {
+      "name": "address_911",
+      "type": "string"
+    },
+    {
+      "name": "access_address_911",
+      "type": "string"
+    },
+    {
+      "name": "trail_system",
+      "type": "string"
+    },
+    {
+      "name": "comments",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 298
 }

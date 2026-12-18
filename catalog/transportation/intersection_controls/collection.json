@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Intersection Controls",
   "description": "This layer identifies the active intersection controls for the Street Lighting and Traffic Engineering Divisions of the City of Philadelphia Streets Department.\n\nSource: [Intersection Controls](https://opendataphilly.org/datasets/intersection-controls/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2735747891,
+          39.8810770551,
+          -74.9598072426,
+          40.137688766
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-09-22T17:04:37Z",
+          "2026-09-22T17:04:37Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Intersection Controls",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-09-22T17:04:37Z",
+      "table:row_count": 16992,
+      "odp:content_hash": "155804032350162372099465:16992",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 725549,
+      "file:checksum": "1220300f1504808e127705b0187bf8ac3eb9df5804f29b869fa0067ff7552e7fc8b6"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "intersection_controls (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 2053206,
+      "file:checksum": "122054aa1a56947b7e538f138b20cfa87c9ac7344177b5b564eeaef060e61bb5cb3b"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,52 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./intersection_controls.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 189692,
+      "file:checksum": "1220b57284768ba5a5dec50df7f6029f97dfa0aae57562dc36353051d9ff74dee31e",
+      "title": "Intersection Controls thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "intersection_controls"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-09-22T17:04:37Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/intersection-controls/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "stoptype",
+      "type": "string"
+    },
+    {
+      "name": "node_id",
+      "type": "int32"
+    },
+    {
+      "name": "led_status",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 16992
 }

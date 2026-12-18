@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Vacant Property Indicators Percentage by Block (combined)",
   "description": "Block by block percentages across Philadelphia showing the percentages of properties (buildings and lots) in each block considered likely to be vacant by the city's Vacant Property Indicators Model. This collection mirrors the `Vacant_Block_Percent_Combined` service of the dataset.\n\nSource: [Vacant Property Indicators Percentage by Block](https://opendataphilly.org/datasets/vacant-property-indicators-percentage-by-block/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2802691309,
+          39.8717298988,
+          -74.9557605646,
+          40.1378591269
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-15T21:23:35Z",
+          "2026-12-15T21:23:35Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Vacant Property Indicators Percentage by Block (combined)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-12-15T21:23:35Z",
+      "table:row_count": 22616,
+      "odp:content_hash": "208117624249233647826929:22616",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 199,
+      "odp:emptied_geometries": 0,
+      "file:size": 3042737,
+      "file:checksum": "12207ade71fe03c431b4a78472de132ddd54ebe1b785ee242a6185d291fc72ddff6f"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "vacant_block_percent_combined (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 3873904,
+      "file:checksum": "12204295de137554fd855bd7ed6091df8c738d00c45bee65ed4fcaa688d77e4d9c77"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,64 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./vacant_block_percent_combined.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 346864,
+      "file:checksum": "122033672a64ba40d11c0eafda84e011a2016eec24095edfd1226fd04db6504be79a",
+      "title": "Vacant Property Indicators Percentage by Block (combined) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "vacant_block_percent_combined"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-12-15T21:23:35Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/vacant-property-indicators-percentage-by-block/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "parcelcount",
+      "type": "int16"
+    },
+    {
+      "name": "combinedvaccount",
+      "type": "int16"
+    },
+    {
+      "name": "combinedvacpercentage",
+      "type": "double"
+    },
+    {
+      "name": "date_update",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 22616
 }

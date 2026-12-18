@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "World Meeting of Families Secure Perimeter",
   "description": "Secure perimeter for the 2015 World Meeting of Families in Philadelphia, PA.\n\nSource: [World Meeting of Families Secure Perimeter](https://opendataphilly.org/datasets/world-meeting-of-families-secure-perimeter/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.1828807369,
+          39.9472930319,
+          -75.1470828728,
+          39.9668577795
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2016-12-08T15:39:19Z",
+          "2016-12-08T15:39:19Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "World Meeting of Families Secure Perimeter",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2016-12-08T15:39:19Z",
+      "table:row_count": 2,
+      "odp:content_hash": "10190430502362386219:2",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 3606,
+      "file:checksum": "1220fab1b35fd2124c11d1cfa8de0134bada5474f4f7195916673a2872d7b637613d"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "wmof_secure_perimeter (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 2334,
+      "file:checksum": "122019f343652dda1264fda56981df2850699fe3825f645fc76a88b994bb08880934"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,44 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./wmof_secure_perimeter.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 219053,
+      "file:checksum": "12202f8f9fcffd26d31355088fff278c6a99bda22eae472a614654cd352627662ab9",
+      "title": "World Meeting of Families Secure Perimeter thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "wmof_secure_perimeter"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2016-12-08T15:39:19Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/world-meeting-of-families-secure-perimeter/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID_1",
+      "type": "int64"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int32"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 2
 }

@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Street Legal Cards",
   "description": "Street Centerline Arcs with link to legal cards, which are a collection of cards containing the official record of the legal description and drawings of city streets.\n\nSource: [Street Legal Cards](https://opendataphilly.org/datasets/street-legal-cards/) on OpenDataPhilly.",
@@ -37,18 +38,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2739117482,
+          39.8810770551,
+          -74.9587628842,
+          40.1376937975
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-01-29T00:29:26Z",
+          "2026-01-29T00:29:26Z"
         ]
       ]
     }
@@ -111,7 +112,17 @@
       "title": "Street Legal Cards",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-01-29T00:29:26Z",
+      "table:row_count": 37510,
+      "odp:content_hash": "345334585899707893831972:37510",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 2250449,
+      "file:checksum": "12208512cf49491b52c399514388ba7cb8cfa08d07f3a016549b437e5f0e625151c9"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -128,7 +139,9 @@
       "title": "street_legal_cards (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 8750493,
+      "file:checksum": "1220d742fda2d68a2843c95ec08bfae9110c190926a55c24480d17a236e77eff47aa"
     },
     "documentation": {
       "href": "./README.md",
@@ -136,10 +149,76 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./street_legal_cards.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 247222,
+      "file:checksum": "1220789ffcc72bd0c40ec51f3e7287cf5f3be7c15815feccbeaf7b7d3476c6bbfdbf",
+      "title": "Street Legal Cards thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "street_legal_cards"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-01-29T00:29:26Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/street-legal-cards/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "link",
+      "type": "string"
+    },
+    {
+      "name": "st_name",
+      "type": "string"
+    },
+    {
+      "name": "image_",
+      "type": "string"
+    },
+    {
+      "name": "l_hundred",
+      "type": "int32"
+    },
+    {
+      "name": "r_hundred",
+      "type": "int32"
+    },
+    {
+      "name": "moddate",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "status",
+      "type": "string"
+    },
+    {
+      "name": "seg_id",
+      "type": "int32"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 37510
 }

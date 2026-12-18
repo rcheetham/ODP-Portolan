@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Philadelphia Vital Statistics - Natality (Births) (by planning district)",
   "description": "Vital Statistics tables that contain aggregate metrics on the natality (births) of Philadelphia residents. Included in these datasets are natality metrics by planning district or citywide. This collection mirrors the `Vital_Natality_PD` service of the dataset.\n\nSource: [Philadelphia Vital Statistics - Natality](https://opendataphilly.org/datasets/philadelphia-vital-statistics-natality-births/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2803085628,
+          39.8674799092,
+          -74.955750276,
+          40.1379429477
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-10-01T16:58:11Z",
+          "2026-10-01T16:58:11Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Philadelphia Vital Statistics - Natality (Births) (by planning district)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-10-01T16:58:11Z",
+      "table:row_count": 2772,
+      "odp:content_hash": "25710933573396170961484:2772",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 175548,
+      "file:checksum": "1220199eea5e58501efdf4ef8d3d6c8e7f02a5317ee1afe1f8f9f83347388b2fa510"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "vital_natality_pd (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 783860,
+      "file:checksum": "12205aa634e80a6cb06e0bb4a1c15a6d795a88c6c151591b802008e7228ad55ca434"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,88 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./vital_natality_pd.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 228415,
+      "file:checksum": "122010f89f41dacf5e29c0bfd0c0fc7f42fe62e4048537adbf17d89058db036f6b7c",
+      "title": "Philadelphia Vital Statistics - Natality (Births) (by planning district) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "vital_natality_pd"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-10-01T16:58:11Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/philadelphia-vital-statistics-natality-births/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "geography_name",
+      "type": "string"
+    },
+    {
+      "name": "year",
+      "type": "int32"
+    },
+    {
+      "name": "geography",
+      "type": "string"
+    },
+    {
+      "name": "sex",
+      "type": "string"
+    },
+    {
+      "name": "race_ethnicity",
+      "type": "string"
+    },
+    {
+      "name": "age_category",
+      "type": "string"
+    },
+    {
+      "name": "metric_name",
+      "type": "string"
+    },
+    {
+      "name": "metric_value",
+      "type": "double"
+    },
+    {
+      "name": "quality_flag",
+      "type": "string"
+    },
+    {
+      "name": "estimate_type",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 2772
 }

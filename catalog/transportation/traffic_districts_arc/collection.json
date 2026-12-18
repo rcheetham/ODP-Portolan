@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Traffic Districts (boundary lines)",
   "description": "This layer was developed to aid the Traffic Division in planning, organizing, and maintaining traffic flow within the City of Philadelphia. Examples include: the maintenance and placing of stop signs and signals and monitoring street travel direction. This collection mirrors the `Traffic_Districts_arc` service of the dataset.\n\nSource: [Traffic Districts](https://opendataphilly.org/datasets/traffic-districts/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2803049435,
+          39.8670053977,
+          -74.9557468487,
+          40.1379267346
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2016-12-08T15:34:51Z",
+          "2016-12-08T15:34:51Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Traffic Districts (boundary lines)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2016-12-08T15:34:51Z",
+      "table:row_count": 635,
+      "odp:content_hash": "5928089463229141541472:635",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 85409,
+      "file:checksum": "1220da700a76aa7c9c0b34fe1fa6f96f8e761ca53fec1588d552b753b96cf3af3917"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "traffic_districts_arc (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 226074,
+      "file:checksum": "122067ca6f356584293dc517bb7551af53ddbf84a2e8bb84506791588b5d5e5e1b70"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,68 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./traffic_districts_arc.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 262270,
+      "file:checksum": "12200c9e9ed02b395d432c4fb997511d29421a8dc122e65f826cefdcbb21d06f62ec",
+      "title": "Traffic Districts (boundary lines) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "traffic_districts_arc"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2016-12-08T15:34:51Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/traffic-districts/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "F_NAME",
+      "type": "string"
+    },
+    {
+      "name": "ST_CODE",
+      "type": "int32"
+    },
+    {
+      "name": "SEG_ID",
+      "type": "int32"
+    },
+    {
+      "name": "F_SOURCE",
+      "type": "string"
+    },
+    {
+      "name": "BORDER",
+      "type": "int16"
+    },
+    {
+      "name": "DISTRICT",
+      "type": "int32"
+    },
+    {
+      "name": "GlobalID",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 635
 }

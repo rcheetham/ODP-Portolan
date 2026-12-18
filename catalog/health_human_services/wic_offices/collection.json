@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Women, Infants & Children (WIC) Offices",
   "description": "The Special Supplemental Nutrition Program for Women, Infants, and Children (WIC) .\n\nSource: [Women, Infants & Children](https://opendataphilly.org/datasets/women-infants-children-wic-offices/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2345568219,
+          39.9362359734,
+          -75.0523032216,
+          40.0586982547
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-08-25T18:44:20Z",
+          "2025-08-25T18:44:20Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Women, Infants & Children (WIC) Offices",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2025-08-25T18:44:20Z",
+      "table:row_count": 10,
+      "odp:content_hash": "68232491845155075585:10",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 5472,
+      "file:checksum": "1220b532915a0c84b9b83a52c401b7659efcab2f4dfcf5136626c038d53fd474ce98"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "wic_offices (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 7301,
+      "file:checksum": "12200f69c3a1590dac9437d5d4a8aaf7d7178053de86221f5218e095c41d521dfb95"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,100 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./wic_offices.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 197984,
+      "file:checksum": "122090668e2cf1fef3fe14397126e52a0b01b473ab583df19e30238666c4699b820e",
+      "title": "Women, Infants & Children (WIC) Offices thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "wic_offices"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2025-08-25T18:44:20Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/women-infants-children-wic-offices/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "loc_name",
+      "type": "string"
+    },
+    {
+      "name": "status",
+      "type": "string"
+    },
+    {
+      "name": "score",
+      "type": "double"
+    },
+    {
+      "name": "match_type",
+      "type": "string"
+    },
+    {
+      "name": "match_addr",
+      "type": "string"
+    },
+    {
+      "name": "side",
+      "type": "string"
+    },
+    {
+      "name": "user_fld",
+      "type": "string"
+    },
+    {
+      "name": "addr_type",
+      "type": "string"
+    },
+    {
+      "name": "arc_street",
+      "type": "string"
+    },
+    {
+      "name": "arc_zip",
+      "type": "string"
+    },
+    {
+      "name": "name",
+      "type": "string"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "address_2",
+      "type": "string"
+    },
+    {
+      "name": "zip",
+      "type": "double"
+    },
+    {
+      "name": "phone_number",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 10
 }

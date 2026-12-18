@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Community Engagement Hex Bins",
   "description": "Locations of incidents and obfuscated constituent addresses processed through the Mayor's Office of Neighborhood and Community Engagement aggregated using the H3 resolution 9 hex bins for visualization for Philly Stat 360. Hex bin information: Average area: 1126125 square feet (about 0.04 sq miles) Average side length: 659 feet Average diameter: 1317 feet.\n\nSource: [Community Engagement Hex Bins](https://opendataphilly.org/datasets/community-engagement-by-hex-bin/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2829044995,
+          39.8663699053,
+          -74.952812243,
+          40.1394027788
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-03T08:22:44Z",
+          "2026-12-03T08:22:44Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Community Engagement Hex Bins",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-12-03T08:22:44Z",
+      "table:row_count": 3738,
+      "odp:content_hash": "34506775035966729943897:3738",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 309318,
+      "file:checksum": "12201b631467fa8f945642dfdabbca4d8190488bee84bbb79d1fc2ee624f44ded7ea"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "hex_community_engagement (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 464392,
+      "file:checksum": "122068a8fd09b799d61d136eda7975f72322f23e6267ed18359f29640a7af55b4f75"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,60 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./hex_community_engagement.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 323465,
+      "file:checksum": "1220c40f78c0db6b975a3d38b9c6e33ed103252ab5faa6490d8e60c4b649c2bf1790",
+      "title": "Community Engagement Hex Bins thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "hex_community_engagement"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-12-03T08:22:44Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/community-engagement-by-hex-bin/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "grid_id",
+      "type": "string"
+    },
+    {
+      "name": "constituents",
+      "type": "int32"
+    },
+    {
+      "name": "issues",
+      "type": "int32"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 3738
 }

@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Bridge Locations",
   "description": "This layer was developed to aid the Bridge Division in maintaining and referencing the bridges of the City of Philadelphia. Examples include: routing trucks with height and weight restrictions through out the city, maintenance, and obtaining bridge number.\n\nSource: [Bridge Locations](https://opendataphilly.org/datasets/bridge-locations/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2802978913,
+          39.8761712035,
+          -74.9587671698,
+          40.1329829552
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-05-05T19:55:37Z",
+          "2025-05-05T19:55:37Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Bridge Locations",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2025-05-05T19:55:37Z",
+      "table:row_count": 1597,
+      "odp:content_hash": "14370552332145430221510:1597",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 102389,
+      "file:checksum": "122041bdccbc7d2de3d5c35424a88131240f59749efc55bf2d90db4bb8152f41b5e9"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "bridge_locations (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 505506,
+      "file:checksum": "1220ad068e68df56deb88bfbe925df4ee63addf5fe05ab805598ae2b8fbb59d81bb6"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,56 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./bridge_locations.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 174968,
+      "file:checksum": "1220a008d9c7d1b2d69355c4c669c75376e11cfa6897f85e819af507bc89785c3b19",
+      "title": "Bridge Locations thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "bridge_locations"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2025-05-05T19:55:37Z",
+  "odp:update_frequency": "as needed",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/bridge-locations/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "location",
+      "type": "string"
+    },
+    {
+      "name": "carrying",
+      "type": "string"
+    },
+    {
+      "name": "over_",
+      "type": "string"
+    },
+    {
+      "name": "bridge_num",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 1597
 }

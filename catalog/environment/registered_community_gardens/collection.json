@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Registered Community Gardens",
   "description": "Locations of community gardens throughout the City of Philadelphia that are registered with the Philadelphia Parks and Recreation's Urban Agriculture Team.\n\nSource: [Registered Community Gardens](https://opendataphilly.org/datasets/registered-community-gardens/) on OpenDataPhilly.",
@@ -38,18 +39,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2577862687,
+          39.92377292,
+          -74.9704741591,
+          40.0794852456
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-05-15T20:42:47Z",
+          "2026-05-15T20:42:47Z"
         ]
       ]
     }
@@ -112,7 +113,17 @@
       "title": "Registered Community Gardens",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-05-15T20:42:47Z",
+      "table:row_count": 23,
+      "odp:content_hash": "219651303549207670140:23",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 10472,
+      "file:checksum": "1220875437a39b809718f8df918839cd4f78efcd7a0d99bdf6c667812466529d2778"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -129,7 +140,9 @@
       "title": "registered_community_gardens (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 24686,
+      "file:checksum": "12200fbbd123d89c8bbd04e5d49a06784cd5d92fb08b055d4102e4c664bf7f7ba9ca"
     },
     "documentation": {
       "href": "./README.md",
@@ -137,10 +150,124 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./registered_community_gardens.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 220918,
+      "file:checksum": "1220959fdef75694d957f17e1d12eed5e6af482fa843e19cd728ab048ebf19a1aa46",
+      "title": "Registered Community Gardens thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "registered_community_gardens"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-05-15T20:42:47Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/registered-community-gardens/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "garden_name",
+      "type": "string"
+    },
+    {
+      "name": "park_name",
+      "type": "string"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "city",
+      "type": "string"
+    },
+    {
+      "name": "state",
+      "type": "string"
+    },
+    {
+      "name": "zip_code",
+      "type": "string"
+    },
+    {
+      "name": "contact_email",
+      "type": "string"
+    },
+    {
+      "name": "contact_website",
+      "type": "string"
+    },
+    {
+      "name": "garden_alias",
+      "type": "string"
+    },
+    {
+      "name": "garden_description",
+      "type": "string"
+    },
+    {
+      "name": "hours_sunday",
+      "type": "string"
+    },
+    {
+      "name": "hours_monday",
+      "type": "string"
+    },
+    {
+      "name": "hours_tuesday",
+      "type": "string"
+    },
+    {
+      "name": "hours_wednesday",
+      "type": "string"
+    },
+    {
+      "name": "hours_thursday",
+      "type": "string"
+    },
+    {
+      "name": "hours_friday",
+      "type": "string"
+    },
+    {
+      "name": "hours_saturday",
+      "type": "string"
+    },
+    {
+      "name": "garden_status",
+      "type": "string"
+    },
+    {
+      "name": "ppr_land",
+      "type": "string"
+    },
+    {
+      "name": "council_district",
+      "type": "string"
+    },
+    {
+      "name": "comments",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 23
 }

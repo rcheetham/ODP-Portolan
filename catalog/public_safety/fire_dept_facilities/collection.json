@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Fire Department Facilities",
   "description": "Locations of Philadelphia Fire Department stations. Data originates from the City of Philadelphia Fire Department.\n\nSource: [Fire Department Facilities](https://opendataphilly.org/datasets/fire-department-facilities/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2469687654,
+          39.8668971945,
+          -74.9849954603,
+          40.1183564089
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-09-23T17:07:28Z",
+          "2026-09-23T17:07:28Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Fire Department Facilities",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-09-23T17:07:28Z",
+      "table:row_count": 69,
+      "odp:content_hash": "616602960784098751069:69",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 8104,
+      "file:checksum": "1220d53dafb56af9a78dc50de2bcd18264e44e362c5c3aef6a2e5a7e841cb3aa2950"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "fire_dept_facilities (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 18640,
+      "file:checksum": "122089460715106949e5d4175858f24608c4b3cc26c3f757e6964e916615fe6300da"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,84 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./fire_dept_facilities.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 251046,
+      "file:checksum": "1220a292dc54e67a26544538a89969d21e8d790062a9f35d35ab4e6ee3d2075cf525",
+      "title": "Fire Department Facilities thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "fire_dept_facilities"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-09-23T17:07:28Z",
+  "odp:update_frequency": "as needed",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/fire-department-facilities/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "firesta_",
+      "type": "int32"
+    },
+    {
+      "name": "eng",
+      "type": "int16"
+    },
+    {
+      "name": "lad",
+      "type": "int16"
+    },
+    {
+      "name": "bc",
+      "type": "int16"
+    },
+    {
+      "name": "med",
+      "type": "string"
+    },
+    {
+      "name": "spcl",
+      "type": "string"
+    },
+    {
+      "name": "spcl2",
+      "type": "string"
+    },
+    {
+      "name": "spcl3",
+      "type": "string"
+    },
+    {
+      "name": "location",
+      "type": "string"
+    },
+    {
+      "name": "rad",
+      "type": "string"
+    },
+    {
+      "name": "active",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 69
 }

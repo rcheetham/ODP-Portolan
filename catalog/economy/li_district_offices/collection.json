@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Licenses and Inspections District Offices",
   "description": "Location and contact information for the L&I district offices. For all L&I data related inquiries contact ligisteam@phila.gov.\n\nSource: [Licenses and Inspections District Offices](https://opendataphilly.org/datasets/licenses-and-inspections-district-offices/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.1799717289,
+          39.9329136717,
+          -75.0128852694,
+          40.0551287314
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2022-09-28T07:09:35Z",
+          "2022-09-28T07:09:35Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Licenses and Inspections District Offices",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2022-09-28T07:09:35Z",
+      "table:row_count": 16,
+      "odp:content_hash": "149199801177880909616:16",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 3606,
+      "file:checksum": "12204b51484f6a4e1cc4c155400771aad7016d8cbc33c49bf7dcf002fba88b794338"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "li_district_offices (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 6007,
+      "file:checksum": "1220be64d38a950403690195f60dc5d585213e05f429109f7c5cd71ec3463c7e1171"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,68 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./li_district_offices.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 196617,
+      "file:checksum": "1220408c46c02d566da290cbf34ef9b215ac959e7b013f70706980faf4ddf49a38fb",
+      "title": "Licenses and Inspections District Offices thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "li_district_offices"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2022-09-28T07:09:35Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-district-offices/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "INSPECTION_UNIT",
+      "type": "string"
+    },
+    {
+      "name": "DISTRICT",
+      "type": "string"
+    },
+    {
+      "name": "STREET_ADDRESS",
+      "type": "string"
+    },
+    {
+      "name": "UNIT",
+      "type": "string"
+    },
+    {
+      "name": "ZIP_CODE",
+      "type": "string"
+    },
+    {
+      "name": "PHONE_NUMBER",
+      "type": "string"
+    },
+    {
+      "name": "EMAIL",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 16
 }

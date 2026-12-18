@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Sanitation Collection Day Boundary (boundary lines)",
   "description": "The data is used to determine the day of sanitation collection (rubbish and recycling) for a given location and set of households in the City of Philadelphia. The file is also used to aggregate data such as households, tonnage, and mileage. This collection mirrors the `Rubbish_Recyc_Coll_Bnd_Arcs` service of the dataset.\n\nSource: [Sanitation Collection Day Boundary](https://opendataphilly.org/datasets/sanitation-collection-day-boundary/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.280306754,
+          39.8674718625,
+          -74.9557485624,
+          40.1379348401
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-08-20T20:31:21Z",
+          "2025-08-20T20:31:21Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Sanitation Collection Day Boundary (boundary lines)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2025-08-20T20:31:21Z",
+      "table:row_count": 3076,
+      "odp:content_hash": "28509687484235719112210:3076",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 255877,
+      "file:checksum": "1220dcae11d2ed942f462d2069f13e49528bf23d592cedf6e690b7d7415fab43b9e7"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "collection_day_boundaries_arc (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 551543,
+      "file:checksum": "12203e606b3690d9a665a7d4e3c21e0970bc13ea13555193f2c3f645c69717d7d8ab"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,80 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./collection_day_boundaries_arc.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 277345,
+      "file:checksum": "122059e957d8e086dd0e6c41d125d2054ce57e1aaf0435d89f7afba1d12a860b9020",
+      "title": "Sanitation Collection Day Boundary (boundary lines) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "collection_day_boundaries_arc"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2025-08-20T20:31:21Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/sanitation-collection-day-boundary/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "f_name",
+      "type": "string"
+    },
+    {
+      "name": "st_code",
+      "type": "int32"
+    },
+    {
+      "name": "seg_id",
+      "type": "int32"
+    },
+    {
+      "name": "f_source",
+      "type": "string"
+    },
+    {
+      "name": "border",
+      "type": "int16"
+    },
+    {
+      "name": "sanarea",
+      "type": "string"
+    },
+    {
+      "name": "sandis",
+      "type": "string"
+    },
+    {
+      "name": "collday",
+      "type": "string"
+    },
+    {
+      "name": "secondary_rubbish_day",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 3076
 }

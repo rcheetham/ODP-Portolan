@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "2009-2012 Police Advisory Commission Complaints",
   "description": "If looking for current information, please use the https://opendataphilly.org/datasets/complaints-against-police/. The datasets below show historical information about Complaints filed with the Police Advisory Commission, when it was in operation, against Philadelphia Police officers.\n\nSource: [2009-2012 Police Advisory Commission Complaints](https://opendataphilly.org/datasets/2009-2012-police-advisory-commission-complaints/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2637909999,
+          39.8947280001,
+          -74.9594299999,
+          40.0865130004
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2018-10-09T20:43:58Z",
+          "2018-10-09T20:43:58Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "2009-2012 Police Advisory Commission Complaints",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2018-10-09T20:43:58Z",
+      "table:row_count": 455,
+      "odp:content_hash": "4098146720443703359690:455",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 31194,
+      "file:checksum": "1220dc7e7119e8f6dde2e798eefb79571cc1f47257e98e8c60c6a2e0b78e87acb1b2"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "pac_complaints_2009_2012 (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 152214,
+      "file:checksum": "1220425bab3c19c516a8e6d39b22a5707d600bf7d9ab88017f9205c31360949e79e2"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,80 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pac_complaints_2009_2012.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 246688,
+      "file:checksum": "1220779ac28a65d36ff20224e7ae7914672e82ce7c63e495e9f7377fead907b5dcee",
+      "title": "2009-2012 Police Advisory Commission Complaints thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pac_complaints_2009_2012"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2018-10-09T20:43:58Z",
+  "odp:update_frequency": "never",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/2009-2012-police-advisory-commission-complaints/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID_1",
+      "type": "int64"
+    },
+    {
+      "name": "AGE",
+      "type": "double"
+    },
+    {
+      "name": "RACE",
+      "type": "string"
+    },
+    {
+      "name": "SEX",
+      "type": "string"
+    },
+    {
+      "name": "TYPE",
+      "type": "string"
+    },
+    {
+      "name": "DATE_",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "UNIT",
+      "type": "string"
+    },
+    {
+      "name": "ACTION",
+      "type": "string"
+    },
+    {
+      "name": "STATUS",
+      "type": "string"
+    },
+    {
+      "name": "LONG_",
+      "type": "double"
+    },
+    {
+      "name": "LAT",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 455
 }

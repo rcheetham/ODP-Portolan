@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Historic Streets (areas)",
   "description": "To map older streets with historical value in the City of Philadelphia. This collection mirrors the `Historic_Streets_Poly` service of the dataset.\n\nSource: [Historic Streets](https://opendataphilly.org/datasets/historic-streets/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2542104274,
+          39.9150452305,
+          -75.0625586025,
+          40.0903385569
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-05-21T20:40:35Z",
+          "2025-05-21T20:40:35Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Historic Streets (areas)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2025-05-21T20:40:35Z",
+      "table:row_count": 487,
+      "odp:content_hash": "4600116489582977991023:487",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 74011,
+      "file:checksum": "1220dc76581b142de74b1a7d1c957c3c82ec3d985c8e0f859cd6a5df02464460c3f8"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "historic_streets_poly (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 131049,
+      "file:checksum": "1220bb20e5f667988865820da77e6e0e1afaed47e6400db89b67c0ae16a8a92f7c92"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,108 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./historic_streets_poly.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 216195,
+      "file:checksum": "12203ba056f4dd91c831d46dffbc574bfdf1887d9b232cc9d015eed6d8483aaa4c17",
+      "title": "Historic Streets (areas) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "historic_streets_poly"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2025-05-21T20:40:35Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/historic-streets/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "gis_street",
+      "type": "string"
+    },
+    {
+      "name": "on_street",
+      "type": "string"
+    },
+    {
+      "name": "from_stree",
+      "type": "string"
+    },
+    {
+      "name": "to_street",
+      "type": "string"
+    },
+    {
+      "name": "st_code",
+      "type": "double"
+    },
+    {
+      "name": "seg_id",
+      "type": "double"
+    },
+    {
+      "name": "oneway",
+      "type": "string"
+    },
+    {
+      "name": "class",
+      "type": "int32"
+    },
+    {
+      "name": "responsibl",
+      "type": "string"
+    },
+    {
+      "name": "l_hundred",
+      "type": "double"
+    },
+    {
+      "name": "r_hundred",
+      "type": "double"
+    },
+    {
+      "name": "blocknumbe",
+      "type": "double"
+    },
+    {
+      "name": "primaryroa",
+      "type": "string"
+    },
+    {
+      "name": "buff_dist",
+      "type": "double"
+    },
+    {
+      "name": "orig_fid",
+      "type": "int32"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 487
 }

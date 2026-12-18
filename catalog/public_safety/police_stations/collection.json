@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Police Stations",
   "description": "Locations of Police Stations.\n\nSource: [Police Stations](https://opendataphilly.org/datasets/police-stations/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2409026219,
+          39.9240575842,
+          -74.9972936492,
+          40.090971624
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-09-04T00:34:21Z",
+          "2026-09-04T00:34:21Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Police Stations",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-09-04T00:34:21Z",
+      "table:row_count": 20,
+      "odp:content_hash": "203292494816712168292:20",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 3272,
+      "file:checksum": "122064b6678dc0f67cdfdc1ace04e222fbc22b362b7884ad7b928dd25e0a8cbd1987"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "police_stations (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 4920,
+      "file:checksum": "122065b5d84e7036538918e6bf35cb737762d4c8620a5f10461e8343443e51d9542d"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,52 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./police_stations.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 207019,
+      "file:checksum": "1220064104a4ff23cc178d25b024a752c84bbfad0cb0fd2bd5bc786c6e73f485e0c0",
+      "title": "Police Stations thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "police_stations"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-09-04T00:34:21Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/police-stations/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "dist_num",
+      "type": "double"
+    },
+    {
+      "name": "location",
+      "type": "string"
+    },
+    {
+      "name": "phone__",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 20
 }

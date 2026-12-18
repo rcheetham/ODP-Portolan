@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "OCF Assets Kensington",
   "description": "Office of Children and Families (OCF) assets are “brick-and-mortar” locations that offer OCF-funded services and resources. This includes Out-of-School Time, Truancy Intervention and Prevention Services, PHLpreK, and free meal sites as well as Juvenile Justice programs and Child Welfare Diversion services.\n\nSource: [OCF Assets Kensington](https://opendataphilly.org/datasets/ocf-assets-kensington/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.1308281496,
+          39.9895342596,
+          -75.1022342803,
+          40.0029792999
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-01-15T16:09:29Z",
+          "2026-01-15T16:09:29Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "OCF Assets Kensington",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-01-15T16:09:29Z",
+      "table:row_count": 24,
+      "odp:content_hash": "238790652710006893210:24",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 7632,
+      "file:checksum": "12203e1d6c68836bcff4fcb24fb9a496245a64ebb3b6a5dc6264c19b6fb1aa8bfaec"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "ocf_assets_kensington (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 19659,
+      "file:checksum": "1220b0ca5d7fcabe0a974e33401014968f639ce49d92fb023d1141b3030fa6889dbc"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,116 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./ocf_assets_kensington.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 158797,
+      "file:checksum": "1220d45325f0c9f6c738f9679b17c9bcfa5ab66f520af16fd6881e4f3e1ce7b571fe",
+      "title": "OCF Assets Kensington thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "ocf_assets_kensington"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-01-15T16:09:29Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/ocf-assets-kensington/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "site_name",
+      "type": "string"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "city",
+      "type": "string"
+    },
+    {
+      "name": "zip_code",
+      "type": "string"
+    },
+    {
+      "name": "council_di",
+      "type": "string"
+    },
+    {
+      "name": "cua",
+      "type": "int32"
+    },
+    {
+      "name": "police_dis",
+      "type": "string"
+    },
+    {
+      "name": "census_tra",
+      "type": "double"
+    },
+    {
+      "name": "lon",
+      "type": "double"
+    },
+    {
+      "name": "lat",
+      "type": "double"
+    },
+    {
+      "name": "adult_educ",
+      "type": "int32"
+    },
+    {
+      "name": "community_",
+      "type": "int32"
+    },
+    {
+      "name": "cwo_preven",
+      "type": "int32"
+    },
+    {
+      "name": "out_of_sch",
+      "type": "int32"
+    },
+    {
+      "name": "extended_d",
+      "type": "int32"
+    },
+    {
+      "name": "free_food_",
+      "type": "int32"
+    },
+    {
+      "name": "juvenile_j",
+      "type": "int32"
+    },
+    {
+      "name": "phlprek",
+      "type": "int32"
+    },
+    {
+      "name": "tips_early",
+      "type": "int32"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 24
 }

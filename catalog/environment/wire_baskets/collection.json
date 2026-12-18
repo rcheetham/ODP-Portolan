@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Wire Waste Baskets (Trash Bins)",
   "description": "Non Big Belly waste baskets maintained/collected by the City of Philadelphia.\n\nSource: [Wire Waste Baskets](https://opendataphilly.org/datasets/wire-waste-baskets-trash-bins/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2690178001,
+          39.9000862998,
+          -74.9795207127,
+          40.114499555
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-08-26T20:03:29Z",
+          "2025-08-26T20:03:29Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Wire Waste Baskets (Trash Bins)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2025-08-26T20:03:29Z",
+      "table:row_count": 1397,
+      "odp:content_hash": "12445529816692190014765:1397",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 72675,
+      "file:checksum": "12208fac51d1d8d5996eb542a622a2730ac10868f01ba7f9d6c844bd97851afa2342"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "wire_baskets (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 325877,
+      "file:checksum": "1220eaccd37b6ed1a2871ff521273622e7d4969e84b44327797d0c1227413bd4b5cf"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,48 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./wire_baskets.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 200162,
+      "file:checksum": "1220becedf61c2971ba8885da52d1e8b838eb1d4b9cf9429920e0fef23384b85dece",
+      "title": "Wire Waste Baskets (Trash Bins) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "wire_baskets"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2025-08-26T20:03:29Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/wire-waste-baskets-trash-bins/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "cornerside",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 1397
 }

@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Healthy Start Community Resource Centers",
   "description": "Street location, hours and contact information of PDPH-affiliated HealthyStart Community Resource Centers.\n\nSource: [Healthy Start Community Resource Centers](https://opendataphilly.org/datasets/healthy-start-community-resource-centers/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2326453801,
+          39.923253127,
+          -75.1667713195,
+          39.9831105633
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-05-16T18:08:19Z",
+          "2025-05-16T18:08:19Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Healthy Start Community Resource Centers",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2025-05-16T18:08:19Z",
+      "table:row_count": 4,
+      "odp:content_hash": "30198988111941715446:4",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 3172,
+      "file:checksum": "12200bde4954d03695cbed0a2fa6c808e7380ca6403df35687d893b41917ab9e3c1a"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "healthy_start_crcs (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 3629,
+      "file:checksum": "1220acfa59395bcd9d9318ba54445597d80527d89ba70f655ff25cb10a75b923748e"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,72 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./healthy_start_crcs.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 214260,
+      "file:checksum": "1220b48af38cc143921daeb2dd461b8c82182f05139f3f6176bdaf2a549408eedf75",
+      "title": "Healthy Start Community Resource Centers thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "healthy_start_crcs"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2025-05-16T18:08:19Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/healthy-start-community-resource-centers/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "facility_name",
+      "type": "string"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "city",
+      "type": "string"
+    },
+    {
+      "name": "state",
+      "type": "string"
+    },
+    {
+      "name": "zip",
+      "type": "double"
+    },
+    {
+      "name": "phone",
+      "type": "string"
+    },
+    {
+      "name": "days_open",
+      "type": "string"
+    },
+    {
+      "name": "hours",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 4
 }

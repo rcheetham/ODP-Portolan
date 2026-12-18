@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Choice Neighborhoods",
   "description": "The Choice Neighborhoods program is administered by the U.S. Department of Housing and Urban Development (HUD).\n\nSource: [Choice Neighborhoods](https://opendataphilly.org/datasets/choice-neighborhoods/) on OpenDataPhilly.",
@@ -37,18 +38,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2434300944,
+          39.9139825036,
+          -75.1425485114,
+          39.9894882397
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-04-22T20:34:44Z",
+          "2026-04-22T20:34:44Z"
         ]
       ]
     }
@@ -111,7 +112,17 @@
       "title": "Choice Neighborhoods",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-04-22T20:34:44Z",
+      "table:row_count": 5,
+      "odp:content_hash": "37125453976207196136:5",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 9944,
+      "file:checksum": "1220925c0d95095d53886d39f292b77da34b986c7a67676c9bb2948e135bda275fb4"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -128,7 +139,9 @@
       "title": "choice_neighborhoods (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 7078,
+      "file:checksum": "12207546640068f81320b24896de39b9ef3c51756b78520baa369d58c29a9c0e6e39"
     },
     "documentation": {
       "href": "./README.md",
@@ -136,10 +149,60 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./choice_neighborhoods.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 197280,
+      "file:checksum": "12207441f2f96d972b8606933a2a82290b34af536986970ced641e778e6466e5d4c9",
+      "title": "Choice Neighborhoods thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "choice_neighborhoods"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-04-22T20:34:44Z",
+  "odp:update_frequency": "as needed",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/choice-neighborhoods/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "name",
+      "type": "string"
+    },
+    {
+      "name": "type",
+      "type": "string"
+    },
+    {
+      "name": "status",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 5
 }

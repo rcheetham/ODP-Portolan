@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PrEP Providers",
   "description": "This point layer contains the locations of PrEP providers in the City of Philadelphia.\n\nSource: [PrEP Providers](https://opendataphilly.org/datasets/prep-providers/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2474996072,
+          39.9288003204,
+          -75.0613446453,
+          40.048558697
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2018-12-21T20:02:33Z",
+          "2018-12-21T20:02:33Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "PrEP Providers",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2018-12-21T20:02:33Z",
+      "table:row_count": 39,
+      "odp:content_hash": "415305946024578861404:39",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 6680,
+      "file:checksum": "1220c64f39f5001e46ab6b50ef10a4d103f861a0df3a9da53be4dfda4ecdab7ccc0d"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "prep_providers (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 19901,
+      "file:checksum": "122078c53106f1cd30256c8e9515ede4005e7c6f4780cc5d54c3f9906ee68414ee97"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,80 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./prep_providers.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 198972,
+      "file:checksum": "1220ffb1bf4d2778b55cafe9506ede53242f3fc1313717d9c2c2b59cb74a11bee27d",
+      "title": "PrEP Providers thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "prep_providers"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2018-12-21T20:02:33Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/prep-providers/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "SITE_NAME",
+      "type": "string"
+    },
+    {
+      "name": "SUB_NAME",
+      "type": "string"
+    },
+    {
+      "name": "ADDRESS",
+      "type": "string"
+    },
+    {
+      "name": "LOCATION_DETAIL",
+      "type": "string"
+    },
+    {
+      "name": "CITY",
+      "type": "string"
+    },
+    {
+      "name": "STATE",
+      "type": "string"
+    },
+    {
+      "name": "ZIP_CODE",
+      "type": "double"
+    },
+    {
+      "name": "PHONE",
+      "type": "string"
+    },
+    {
+      "name": "PHONE_EXTENSION",
+      "type": "string"
+    },
+    {
+      "name": "ADDTL_INFO",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 39
 }

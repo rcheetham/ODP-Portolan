@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Streets Composite Layer",
   "description": "The composite layer is an arc layer, consisting of street centerline arcs, city boundary arcs, generalized rail arcs, generalized hydrography arcs. This is a layer used by many departments to create boundaries.\n\nSource: [Streets Composite Layer](https://opendataphilly.org/datasets/streets-composite-layer/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2803082837,
+          39.8643450662,
+          -74.9557485624,
+          40.1384671762
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-09-28T19:51:16Z",
+          "2026-09-28T19:51:16Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Streets Composite Layer",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-09-28T19:51:16Z",
+      "table:row_count": 44282,
+      "odp:content_hash": "409981491156744094355918:44282",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 26,
+      "odp:emptied_geometries": 0,
+      "file:size": 2807736,
+      "file:checksum": "1220d0011fd8031971273e4fc91f4ceed19080bd28d5d79efbaafbb644018cfd4ede"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "streets_composite (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 8607022,
+      "file:checksum": "1220f3be93c2902fe90501aac52d4c2deec96863b1ac2d782f00ff3b07b9ae44ccb4"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,68 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./streets_composite.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 282417,
+      "file:checksum": "1220e1358e027ed27c89cdd97ee21d3ade99de4942cbee76387a50eba2b66ef1a8c6",
+      "title": "Streets Composite Layer thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "streets_composite"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-09-28T19:51:16Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/streets-composite-layer/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "target_fid",
+      "type": "int32"
+    },
+    {
+      "name": "f_name",
+      "type": "string"
+    },
+    {
+      "name": "seg_id",
+      "type": "int32"
+    },
+    {
+      "name": "st_code",
+      "type": "int32"
+    },
+    {
+      "name": "f_source",
+      "type": "string"
+    },
+    {
+      "name": "border",
+      "type": "int16"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 44282
 }

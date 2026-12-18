@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PWD Stream Sampling Locations",
   "description": "Locations where PWD has conducted surface water quality sampling and other types of stream assessments. Sampling activities may include water quality grab sampling, habitat assessment, and sampling of invertebrates, fish and algae from wadeable streams.\n\nSource: [PWD Stream Sampling Locations](https://opendataphilly.org/datasets/pwd-stream-sampling-locations/) on OpenDataPhilly.",
@@ -37,18 +38,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -76.2662113885,
+          39.8286449759,
+          -74.9071092266,
+          40.7137498431
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-08-22T16:00:54Z",
+          "2025-08-22T16:00:54Z"
         ]
       ]
     }
@@ -111,7 +112,17 @@
       "title": "PWD Stream Sampling Locations",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2025-08-22T16:00:54Z",
+      "table:row_count": 339,
+      "odp:content_hash": "3101142168987531257839:339",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 23833,
+      "file:checksum": "12203cc250c916ba89cac6fe16ebf80432e09b1c053c9dbc92322b5e1d1f4a8d6bc8"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -128,7 +139,9 @@
       "title": "pwd_stream_sampling_locations (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 108753,
+      "file:checksum": "12203775b21af5e198a63597053b75fbc84fe01627aa93f6d6c13b03c5110b503699"
     },
     "documentation": {
       "href": "./README.md",
@@ -136,10 +149,52 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pwd_stream_sampling_locations.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 158605,
+      "file:checksum": "1220ad97492ab545b7a4197b173a1234ab7d592fccd603ee0b3ddf19a60424b5e284",
+      "title": "PWD Stream Sampling Locations thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pwd_stream_sampling_locations"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2025-08-22T16:00:54Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pwd-stream-sampling-locations/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "site_id",
+      "type": "string"
+    },
+    {
+      "name": "loc_desc",
+      "type": "string"
+    },
+    {
+      "name": "creekname",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 339
 }

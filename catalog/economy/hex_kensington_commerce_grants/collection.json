@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Kensington Commerce Grants by Hex Bin",
   "description": "The dollar amount and count of three types of Commerce grants aggregated by resolution 9 hex bins in Kensington area, including storefront grants, business growth grants, and safety and emergency grants. The dataset is used for the 'Economic Opportunities' tab on the Kensington Dashboard.\n\nSource: [Kensington Commerce Grants by Hex Bin](https://opendataphilly.org/datasets/kensington-commerce-grants-by-hex/) on OpenDataPhilly.",
@@ -37,18 +38,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.13441742,
+          39.9822900621,
+          -75.0941727136,
+          40.0070134386
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-18T00:42:18Z",
+          "2026-12-18T00:42:18Z"
         ]
       ]
     }
@@ -111,7 +112,17 @@
       "title": "Kensington Commerce Grants by Hex Bin",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-12-18T00:42:18Z",
+      "table:row_count": 135,
+      "odp:content_hash": "1177301050794468739236:135",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 8817,
+      "file:checksum": "12202dbf724389fe478ae21f9a9ac9dc62ae79469abe6dbe5cbc4a629ad683ff37c4"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -128,7 +139,9 @@
       "title": "hex_kensington_commerce_grants (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 15544,
+      "file:checksum": "1220bdf7bbea832000612a00d4225a37b10482f7ef6c52209e37feaf8b2023215b65"
     },
     "documentation": {
       "href": "./README.md",
@@ -136,10 +149,72 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./hex_kensington_commerce_grants.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 179648,
+      "file:checksum": "12208111accebd7f4ad15b0ee4b15f7f9c733e6f895652975e804ce089c197baa3a1",
+      "title": "Kensington Commerce Grants by Hex Bin thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "hex_kensington_commerce_grants"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-12-18T00:42:18Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/kensington-commerce-grants-by-hex/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "period",
+      "type": "string"
+    },
+    {
+      "name": "periodstartdate",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "grant_type",
+      "type": "string"
+    },
+    {
+      "name": "total_grants",
+      "type": "int32"
+    },
+    {
+      "name": "total_amount",
+      "type": "double"
+    },
+    {
+      "name": "grid_id",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 135
 }

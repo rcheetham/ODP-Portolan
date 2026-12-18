@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Department of Records Easements",
   "description": "Polygon description of use rights for ingress/egress, driveways, alleyways, utilities, drainage and subsurface areas.\n\nSource: [Department of Records Easements](https://opendataphilly.org/datasets/department-of-records-easement/) on OpenDataPhilly.",
@@ -37,18 +38,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.274405822,
+          39.8755204129,
+          -74.9558063535,
+          40.1367578277
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-18T12:24:03Z",
+          "2026-12-18T12:24:03Z"
         ]
       ]
     }
@@ -111,7 +112,17 @@
       "title": "Department of Records Easements",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-12-18T12:24:03Z",
+      "table:row_count": 17610,
+      "odp:content_hash": "162455617985207699227598:17610",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 7653167,
+      "file:checksum": "122009fbe8b5a5fb03db95f926418d2a89ea7388045b80d88034667b89a52b6eb534"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -128,7 +139,9 @@
       "title": "dor_easements (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 4360933,
+      "file:checksum": "12208e56831738b6ceaba7c0b9c4608d2074db8601f999ec980aceda7d4f9e15d864"
     },
     "documentation": {
       "href": "./README.md",
@@ -136,10 +149,68 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./dor_easements.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 233220,
+      "file:checksum": "122081973c3ff577e5b4052cb4beca58beb4e3627f8db2f46236f7e01434470244ba",
+      "title": "Department of Records Easements thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "dor_easements"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-12-18T12:24:03Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/department-of-records-easement/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "easementtype",
+      "type": "int32"
+    },
+    {
+      "name": "recmap",
+      "type": "string"
+    },
+    {
+      "name": "geoid",
+      "type": "string"
+    },
+    {
+      "name": "comments",
+      "type": "string"
+    },
+    {
+      "name": "axiomaticid",
+      "type": "int32"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 17610
 }

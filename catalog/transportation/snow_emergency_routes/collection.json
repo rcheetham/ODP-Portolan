@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Snow Emergency Routes",
   "description": "From the Streets Department snow emergency route page When snow accumulations approach emergency status, the Managing Director may declare a snow emergency. Once emergency status is declared, the City's 110 miles of Snow Emergency Routes receive priority.\n\nSource: [Snow Emergency Routes](https://opendataphilly.org/datasets/snow-emergency-routes/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2811297736,
+          39.8810770551,
+          -74.9799436938,
+          40.1343627073
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-08-21T22:19:25Z",
+          "2025-08-21T22:19:25Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Snow Emergency Routes",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2025-08-21T22:19:25Z",
+      "table:row_count": 2101,
+      "odp:content_hash": "19289728482803236753433:2101",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 153842,
+      "file:checksum": "1220700d5b9d7644c06fb4fe886c7212b51faa867fff63aa6b7103d04cfa0de0995d"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "snow_emergency_routes (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 395120,
+      "file:checksum": "1220414f1cbfe5f75ce4a0c699bfe5b3615ed414b6d1e228675ffd9ac1214e95bfd8"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,72 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./snow_emergency_routes.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 192287,
+      "file:checksum": "1220adda664785cd88753c660cffe463b34961992b145c0b911f2809d5079c25c3b4",
+      "title": "Snow Emergency Routes thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "snow_emergency_routes"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2025-08-21T22:19:25Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/snow-emergency-routes/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "seg_id",
+      "type": "int32"
+    },
+    {
+      "name": "on_",
+      "type": "string"
+    },
+    {
+      "name": "from_",
+      "type": "string"
+    },
+    {
+      "name": "from_hundr",
+      "type": "string"
+    },
+    {
+      "name": "to_",
+      "type": "string"
+    },
+    {
+      "name": "to_hundred",
+      "type": "string"
+    },
+    {
+      "name": "stname",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 2101
 }

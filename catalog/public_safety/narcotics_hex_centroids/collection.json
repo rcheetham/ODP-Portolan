@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Narcotics Activity Hex Centroids",
   "description": "This dataset represents summarized police activity related to narcotics, including specific actions, values of narcotics seized, cash seized, guns seized, and arrests. Data is aggregated by hex grid and displayed as the centroid point for each grid cell.\n\nSource: [Narcotics Activity Hex Centroids](https://opendataphilly.org/datasets/narcotics-activity-hex-centroids/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2658512962,
+          39.8758465952,
+          -74.9706800283,
+          40.1002968039
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-10T11:37:22Z",
+          "2026-12-10T11:37:22Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Narcotics Activity Hex Centroids",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-12-10T11:37:22Z",
+      "table:row_count": 1159,
+      "odp:content_hash": "10800302220056089364173:1159",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 41048,
+      "file:checksum": "1220163536941139e3a70f6a6443218de552cd90c2da111d7637f0629c35527ef74f"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "narcotics_hex_centroids (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 213109,
+      "file:checksum": "122002d8bb3f851f3703a47a75a8381b1384c193f6228ccc5d22fc2f61e857026546"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,64 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./narcotics_hex_centroids.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 133194,
+      "file:checksum": "12202d2bcde7c3055a6519ae25ac1fd52d9220b0d7951c79c39cfe027be6046d5222",
+      "title": "Narcotics Activity Hex Centroids thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "narcotics_hex_centroids"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-12-10T11:37:22Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/narcotics-activity-hex-centroids/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "grid_id",
+      "type": "string"
+    },
+    {
+      "name": "month",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "arrests",
+      "type": "int32"
+    },
+    {
+      "name": "total_value",
+      "type": "int32"
+    },
+    {
+      "name": "guns",
+      "type": "int32"
+    },
+    {
+      "name": "cash",
+      "type": "int32"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 1159
 }

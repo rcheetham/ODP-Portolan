@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Traffic Preventative Maintenance Districts (boundary lines)",
   "description": "This layer was developed to aid the Traffic Division in planning, organizing, and maintaining traffic flow within the City of Philadelphia. Examples include: the maintenance and placing of stop signs and signals and monitoring street travel direction. This collection mirrors the `Traf_PM_Dist_arc` service of the dataset.\n\nSource: [Traffic Preventative Maintenance Districts](https://opendataphilly.org/datasets/traffic-preventative-maintenance-districts/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2803067528,
+          39.8670134443,
+          -74.9557485624,
+          40.137934842
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-08-22T20:27:32Z",
+          "2025-08-22T20:27:32Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Traffic Preventative Maintenance Districts (boundary lines)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2025-08-22T20:27:32Z",
+      "table:row_count": 635,
+      "odp:content_hash": "5908825963146835227893:635",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 77312,
+      "file:checksum": "1220a280551960dca3da983f7108c98f95827c0f5e9604149dd7eedb4ea3bb87cf39"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "traffic_pm_districts_arc (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 145636,
+      "file:checksum": "122072f40cbce3ac873f4ba649c4575952824ff5892d117758a6af22bd2bb57edd1d"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,68 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./traffic_pm_districts_arc.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 262156,
+      "file:checksum": "1220b63e7347071eea00a5a9b253b875e1dd2af21f7ba0d06757730d84a14ccc47b5",
+      "title": "Traffic Preventative Maintenance Districts (boundary lines) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "traffic_pm_districts_arc"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2025-08-22T20:27:32Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/traffic-preventative-maintenance-districts/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "f_name",
+      "type": "string"
+    },
+    {
+      "name": "st_code",
+      "type": "int32"
+    },
+    {
+      "name": "seg_id",
+      "type": "int32"
+    },
+    {
+      "name": "f_source",
+      "type": "string"
+    },
+    {
+      "name": "border",
+      "type": "int16"
+    },
+    {
+      "name": "district",
+      "type": "int32"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 635
 }

@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Market Value Assessment (MVA)",
   "description": "The Reinvestment Fund’s (TRF) Market Value Analysis (MVAs) is a tool residents and policymakers can use to identify and understand the elements of their local real estate markets. It is an objective, data driven tool built on local administrative data and validated with local experts.\n\nSource: [Market Value Assessment](https://opendataphilly.org/datasets/market-value-assessment/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2802678101,
+          39.8670120473,
+          -74.9557647142,
+          40.1380001077
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-09-23T16:09:44Z",
+          "2025-09-23T16:09:44Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Market Value Assessment (MVA)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2025-09-23T16:09:44Z",
+      "table:row_count": 1342,
+      "odp:content_hash": "12421886897843642741491:1342",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 650368,
+      "file:checksum": "12200cf1a39b68937cbb73eddac4b20f8af5a5d1ae95e91c1014371c06b0d0eea1b4"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "market_value_analysis (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 1834290,
+      "file:checksum": "122088d3fdb5db1a4284770bebf99b79f71cfb31227a0c09a9e26d881227d943f4c9"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,180 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./market_value_analysis.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 300907,
+      "file:checksum": "12205dcb3f52f0b36a412f165ae8bd24f15c84cc8a79f9fd3f81db8deebdde764eab",
+      "title": "Market Value Assessment (MVA) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "market_value_analysis"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2025-09-23T16:09:44Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/market-value-assessment/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "geoid",
+      "type": "string"
+    },
+    {
+      "name": "split",
+      "type": "int32"
+    },
+    {
+      "name": "clusterletter",
+      "type": "string"
+    },
+    {
+      "name": "csp2022",
+      "type": "int32"
+    },
+    {
+      "name": "msp2022",
+      "type": "double"
+    },
+    {
+      "name": "mspxcnd2022",
+      "type": "double"
+    },
+    {
+      "name": "msp2022cadj",
+      "type": "double"
+    },
+    {
+      "name": "cov2022",
+      "type": "double"
+    },
+    {
+      "name": "cpermmajor2022",
+      "type": "int32"
+    },
+    {
+      "name": "ppermmajor",
+      "type": "double"
+    },
+    {
+      "name": "cnconstr1822",
+      "type": "int32"
+    },
+    {
+      "name": "pnconstr1822",
+      "type": "double"
+    },
+    {
+      "name": "cvac_r1",
+      "type": "int32"
+    },
+    {
+      "name": "pvac_r1",
+      "type": "double"
+    },
+    {
+      "name": "allfcl",
+      "type": "int32"
+    },
+    {
+      "name": "pfclallfc1921",
+      "type": "double"
+    },
+    {
+      "name": "chhoo",
+      "type": "int32"
+    },
+    {
+      "name": "chh",
+      "type": "int32"
+    },
+    {
+      "name": "phhoo",
+      "type": "double"
+    },
+    {
+      "name": "csuballv3xeld",
+      "type": "double"
+    },
+    {
+      "name": "chhro",
+      "type": "int32"
+    },
+    {
+      "name": "psuballv3xeld",
+      "type": "double"
+    },
+    {
+      "name": "chu_all",
+      "type": "int32"
+    },
+    {
+      "name": "res_acres",
+      "type": "double"
+    },
+    {
+      "name": "tot_area_acres",
+      "type": "double"
+    },
+    {
+      "name": "presacres",
+      "type": "double"
+    },
+    {
+      "name": "clni_viols_nopha",
+      "type": "int32"
+    },
+    {
+      "name": "pcodeviol_nopha",
+      "type": "double"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "mvadrr",
+      "type": "string"
+    },
+    {
+      "name": "drr1819",
+      "type": "double"
+    },
+    {
+      "name": "drr2122",
+      "type": "double"
+    },
+    {
+      "name": "ddrr1822",
+      "type": "double"
+    },
+    {
+      "name": "shape_leng",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 1342
 }

@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Curbs (polygons without cartways)",
   "description": "This data includes curb edges with cartways and curb edges without cartways to represent travelways within the City of Philadelphia and it aids in placement of street centerline. This collection mirrors the `Curbs_No_Cartways` service of the dataset.\n\nSource: [Curbs](https://opendataphilly.org/datasets/curbs/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.280405314,
+          39.857901755,
+          -74.9576057286,
+          40.1371495333
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-03-20T19:37:34Z",
+          "2025-03-20T19:37:34Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Curbs (polygons without cartways)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2025-03-20T19:37:34Z",
+      "table:row_count": 17355,
+      "odp:content_hash": "159166720791392991401268:17355",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 17620069,
+      "file:checksum": "1220992da3a560300cb5a9199a57b9a1be9771720f01a0f7313e5ab1c3b8834b029c"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "curbs_no_cartways (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 7754465,
+      "file:checksum": "12206a9b3aa44257efc250fa0988ba26632d7c4865f4d12ced92a9d8ef6321728d48"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,88 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./curbs_no_cartways.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 263805,
+      "file:checksum": "1220040ae1c8602d1c92c06cfcd11f935eed2ad69f9529e37887f0e78ecbab49dc85",
+      "title": "Curbs (polygons without cartways) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "curbs_no_cartways"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2025-03-20T19:37:34Z",
+  "odp:update_frequency": "quarterly",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/curbs/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "CURBS_POLY",
+      "type": "int32"
+    },
+    {
+      "name": "CURBS_PO_1",
+      "type": "int32"
+    },
+    {
+      "name": "FCODE",
+      "type": "int32"
+    },
+    {
+      "name": "ELEV_1",
+      "type": "int32"
+    },
+    {
+      "name": "ELEV_2",
+      "type": "int32"
+    },
+    {
+      "name": "ELEV_3",
+      "type": "int32"
+    },
+    {
+      "name": "UPDATE_",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "ADD_DATE",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "CHG_SRC",
+      "type": "int16"
+    },
+    {
+      "name": "CP_ID",
+      "type": "int32"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 17355
 }

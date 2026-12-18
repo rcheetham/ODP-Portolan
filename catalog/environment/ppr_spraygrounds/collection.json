@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PPR Spraygrounds",
   "description": "The location of spraygrounds in Philadelphia run by Parks and Recreation.\n\nSource: [PPR Spraygrounds](https://opendataphilly.org/datasets/ppr-spraygrounds/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.255940235,
+          39.9050499766,
+          -74.970067032,
+          40.1230093703
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-11T21:12:44Z",
+          "2026-12-11T21:12:44Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "PPR Spraygrounds",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-12-11T21:12:44Z",
+      "table:row_count": 114,
+      "odp:content_hash": "1080492391379811266054:114",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 10123,
+      "file:checksum": "1220dbfab12874d0aedb7d426186d86fb3dbdaa3e851b65174833480675035853c6b"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "ppr_spraygrounds (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 29328,
+      "file:checksum": "12200bfe549e3dde9801b07a7f2566b4b0d04899ab5e60d7fbe8d9009e9878f713a9"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,64 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./ppr_spraygrounds.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 241977,
+      "file:checksum": "1220f5026a1f0ec282767972c1587b22e680d43ebc5ae00cd40a025a98111828f8b2",
+      "title": "PPR Spraygrounds thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "ppr_spraygrounds"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-12-11T21:12:44Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/ppr-spraygrounds/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "park_name",
+      "type": "string"
+    },
+    {
+      "name": "date_installed",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "spray_status",
+      "type": "string"
+    },
+    {
+      "name": "comments",
+      "type": "string"
+    },
+    {
+      "name": "data_source",
+      "type": "string"
+    },
+    {
+      "name": "spray_type",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 114
 }

@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Sidewalk Cafe By-Right Area",
   "description": "A 'by-right' sidewalk cafe area refers to a designated, compliant outdoor dining space on a public sidewalk that a restaurant operator may utilize upon obtaining a license, without needing special, discretionary approval from City Council.\n\nSource: [Sidewalk Cafe By-Right Area](https://opendataphilly.org/datasets/streets-sidewalk-cafe-by-right-area/) on OpenDataPhilly.",
@@ -37,18 +38,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2516750754,
+          39.9128388173,
+          -75.0333654352,
+          40.0812893409
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-09-30T19:38:10Z",
+          "2026-09-30T19:38:10Z"
         ]
       ]
     }
@@ -111,7 +112,17 @@
       "title": "Sidewalk Cafe By-Right Area",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-09-30T19:38:10Z",
+      "table:row_count": 1,
+      "odp:content_hash": "6550530569622151830:1",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 54582,
+      "file:checksum": "1220da1110acb5d4ba2c37d188f98542be7fc730423354dbd1b57bd3f86f89e50396"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -128,7 +139,9 @@
       "title": "sidewalk_cafe_by_right_area (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 15131,
+      "file:checksum": "12208f36405ffd240739adf63878d59bd18587f194b00e3de20137f669ef1b2f2378"
     },
     "documentation": {
       "href": "./README.md",
@@ -136,10 +149,48 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./sidewalk_cafe_by_right_area.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 211595,
+      "file:checksum": "1220fa92288fbb26c567b07fc0379a8fe18b4382c81c364db60a31125f8c1dd79245",
+      "title": "Sidewalk Cafe By-Right Area thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "sidewalk_cafe_by_right_area"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-09-30T19:38:10Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/streets-sidewalk-cafe-by-right-area/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 1
 }

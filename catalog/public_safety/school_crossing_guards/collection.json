@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "School Crossing Guards Locations",
   "description": "School crossing guard location data is used by Engineers and Public Safety to ensure the safety of children and other pedestrians when they cross streets around school zones.\n\nSource: [School Crossing Guards Locations](https://opendataphilly.org/datasets/school-crossing-guard-locations/) on OpenDataPhilly.",
@@ -37,18 +38,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2684628771,
+          39.9061712802,
+          -74.9674984848,
+          40.1222899383
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-01T16:03:02Z",
+          "2026-12-01T16:03:02Z"
         ]
       ]
     }
@@ -111,7 +112,17 @@
       "title": "School Crossing Guards Locations",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-12-01T16:03:02Z",
+      "table:row_count": 770,
+      "odp:content_hash": "7148363195838069066477:770",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 40403,
+      "file:checksum": "1220602dc30ca705d75e199c7c39fd42710e6faa880d097c61ee475f4b2c86dc441d"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -128,7 +139,9 @@
       "title": "school_crossing_guards (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 155325,
+      "file:checksum": "122012704980aa715e8e46c9f1c8f9a8e8f4101fb5795c7b1360a1d361c9bd2c23b8"
     },
     "documentation": {
       "href": "./README.md",
@@ -136,10 +149,48 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./school_crossing_guards.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 260585,
+      "file:checksum": "1220abc4bf7d70d2ac2763ed698913e7da1c5f3c5005fe16d8e8a40a6ab0debb0b13",
+      "title": "School Crossing Guards Locations thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "school_crossing_guards"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-12-01T16:03:02Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/school-crossing-guard-locations/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "node_id",
+      "type": "int32"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 770
 }

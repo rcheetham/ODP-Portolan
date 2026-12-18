@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Street Lane Closure Emergency Utility Network",
   "description": "This layer shows the Philadelphia Gas Works (PGW) Emergency Utility Network (EUN) with Excavation points.\n\nSource: [Street Lane Closure Emergency Utility Network](https://opendataphilly.org/datasets/street-lane-closure-emergency-utility-network/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2547057903,
+          39.9235460572,
+          -74.9735860802,
+          40.1231173411
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-18T00:22:38Z",
+          "2026-12-18T00:22:38Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Street Lane Closure Emergency Utility Network",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-12-18T00:22:38Z",
+      "table:row_count": 181,
+      "odp:content_hash": "1537976070747340610869:181",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 12143,
+      "file:checksum": "12203732c2eab93cd7689ec521e48c31e5cf6eee4fedc8abf4b4f7461f97d17cbf6b"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "lane_closures_utility (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 47245,
+      "file:checksum": "1220a8589582c1c49591189913cbdc0698914670528e49063fca3702bd30dd8f89ba"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,80 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./lane_closures_utility.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 231124,
+      "file:checksum": "12205b35a684060732230bab9a29688a25680faeace0a0f6f573502f937dc162bdbf",
+      "title": "Street Lane Closure Emergency Utility Network thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "lane_closures_utility"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-12-18T00:22:38Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/street-lane-closure-emergency-utility-network/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "permittype",
+      "type": "string"
+    },
+    {
+      "name": "occupancytype",
+      "type": "string"
+    },
+    {
+      "name": "permitnumber",
+      "type": "string"
+    },
+    {
+      "name": "effectivedate",
+      "type": "string"
+    },
+    {
+      "name": "expirationdate",
+      "type": "string"
+    },
+    {
+      "name": "raindate",
+      "type": "int32"
+    },
+    {
+      "name": "status",
+      "type": "string"
+    },
+    {
+      "name": "purpose",
+      "type": "string"
+    },
+    {
+      "name": "srx",
+      "type": "double"
+    },
+    {
+      "name": "sry",
+      "type": "double"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 181
 }

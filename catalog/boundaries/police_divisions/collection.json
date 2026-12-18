@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Police Divisions",
   "description": "Police division boundaries. Divisions are aggregations of police districts.\n\nSource: [Police Divisions](https://opendataphilly.org/datasets/police-divisions/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2803066115,
+          39.8670134321,
+          -74.9557484166,
+          40.1379348249
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-05-05T19:03:29Z",
+          "2025-05-05T19:03:29Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Police Divisions",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2025-05-05T19:03:29Z",
+      "table:row_count": 6,
+      "odp:content_hash": "30428716428487137462:6",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 71579,
+      "file:checksum": "122003e1de8811fb376a7ed81a1528fbd08d91987ad9700f89809b9121c3c6ba579e"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "police_divisions (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 19402,
+      "file:checksum": "122076e09d404097b7926d964ab8bca25e8a416f5e5942120d740846668c93409725"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,52 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./police_divisions.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 248095,
+      "file:checksum": "12205ca39a80a6227b6b913e36f481057235b44ddf04dc0280ec7089b8ad5cf94fba",
+      "title": "Police Divisions thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "police_divisions"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2025-05-05T19:03:29Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/police-divisions/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "div_name",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 6
 }

@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Urban Agriculture Projects",
   "description": "Urban agriculture projects located within Philadelphia Parks and Recreation sites.\n\nSource: [Urban Agriculture Projects](https://opendataphilly.org/datasets/ppr-urban-agriculture-projects/) on OpenDataPhilly.",
@@ -37,18 +38,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2192898655,
+          39.9039851808,
+          -75.074555539,
+          40.0906963858
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-05-15T21:31:46Z",
+          "2026-05-15T21:31:46Z"
         ]
       ]
     }
@@ -111,7 +112,17 @@
       "title": "Urban Agriculture Projects",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-05-15T21:31:46Z",
+      "table:row_count": 10,
+      "odp:content_hash": "83938584916970232861:10",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 7046,
+      "file:checksum": "1220ffb96447eca7a569c58fe2815dbf69d90ba5fd5e3b08502c89abe6edbceca66e"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -128,7 +139,9 @@
       "title": "ppr_urban_agriculture_projects (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 16177,
+      "file:checksum": "12208d9992bf451932cf6134f0474813cd5067b254e155f9af423de53c1864f8a5cc"
     },
     "documentation": {
       "href": "./README.md",
@@ -136,10 +149,100 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./ppr_urban_agriculture_projects.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 218124,
+      "file:checksum": "12205dfac9df12688e4c559616bc5a64453e5dd41bbab6b320b2ce02b3d63a5e87c0",
+      "title": "Urban Agriculture Projects thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "ppr_urban_agriculture_projects"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T21:57:53Z",
+  "odp:source_updated": "2026-05-15T21:31:46Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/ppr-urban-agriculture-projects/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "project_name",
+      "type": "string"
+    },
+    {
+      "name": "park_name",
+      "type": "string"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "city",
+      "type": "string"
+    },
+    {
+      "name": "state",
+      "type": "string"
+    },
+    {
+      "name": "zip_code",
+      "type": "string"
+    },
+    {
+      "name": "contact_email",
+      "type": "string"
+    },
+    {
+      "name": "contact_website",
+      "type": "string"
+    },
+    {
+      "name": "public_hours",
+      "type": "string"
+    },
+    {
+      "name": "project_alias",
+      "type": "string"
+    },
+    {
+      "name": "site_description",
+      "type": "string"
+    },
+    {
+      "name": "project_status",
+      "type": "string"
+    },
+    {
+      "name": "program",
+      "type": "string"
+    },
+    {
+      "name": "council_district",
+      "type": "string"
+    },
+    {
+      "name": "comments",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 10
 }
