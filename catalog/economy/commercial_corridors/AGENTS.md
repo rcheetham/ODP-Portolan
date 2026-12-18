@@ -26,7 +26,7 @@ Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 - `name` — the corridor name, such as `54th and Woodland`. Some names start with `reserved -`.
 - `p_dist` — the planning district.
 - `survey_year` — the year of the corridor's field survey, from 2011 to 2017.
-- `gla`, `gla_2003`, `gla_1995` — gross leasable area in square feet, stored as text with thousands separators, such as `45,000`.
+- `gla`, `gla_2003`, `gla_1995` — gross leasable area in square feet, stored as text with comma thousands separators.
 - `comm_count`, `occ_count`, `vac_count` — commercial, occupied and vacant storefronts. `_2003` and `_1995` columns hold earlier surveys.
 - `vac_rate`, `vac_rate_2003`, `vac_rate_1995` — vacancy as text that ends with a percent sign.
 - `corridor_type`, `phys_char`, `stage`, `cond_pub`, `cond_priv`, `store_mix`, `cond_sum` — integer survey scores.
