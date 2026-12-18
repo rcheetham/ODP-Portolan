@@ -42,7 +42,7 @@ readable. The tooling is at
 [rcheetham/ODP-Portolan](https://github.com/rcheetham/ODP-Portolan).
 
 The collection thumbnails draw each default style over the
-[Portolan light](https://tiles.portolan-sdi.org/basemaps/styles/portolan-light.json)
+[Portolan Positron](https://tiles.portolan-sdi.org/basemaps/styles/portolan-positron.json)
 basemap style, with tiles from the
 [Protomaps OpenStreetMap PMTiles](https://source.coop/protomaps/openstreetmap).
 Basemap: © OpenStreetMap contributors, Protomaps.

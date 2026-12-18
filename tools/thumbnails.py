@@ -57,8 +57,8 @@ TARGET_ASPECT, MARGIN, MAX_CONTEXT = 1.5, 0.05, 2.5
 BOUNDARY_WORDS = ("boundar", "border", "limit", "district", "ward", "division",
                   "precinct", "zone", "tract", "county", "city", "watershed",
                   "region", "block_group")
-# The Portolan light style, drawn from the Protomaps OpenStreetMap PMTiles.
-BASEMAP_STYLE = "https://tiles.portolan-sdi.org/basemaps/styles/portolan-light.json"
+# The Portolan Positron style, drawn from the Protomaps OpenStreetMap PMTiles.
+BASEMAP_STYLE = "https://tiles.portolan-sdi.org/basemaps/styles/portolan-positron.json"
 BASEMAP_PMTILES = "https://data.source.coop/protomaps/openstreetmap/v4.pmtiles"
 BASEMAP_MAXZOOM = 15
 USER_AGENT = "odp-portolan-thumbnails (+https://github.com/rcheetham/ODP-Portolan)"
