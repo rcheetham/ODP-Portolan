@@ -1,6 +1,6 @@
 # Zoning Steep Slope Protected Area
 
-Boundaries of the City's Steep Slope Overlay district enacted under Section 14-704(2) of the Zoning Code of December 2011 and made effective August 22, 2012. See code for further details.
+Boundaries of the City's Steep Slope Overlay district enacted in the Zoning Code of December 2011 and made effective August 22, 2012. See code for further details.
 
 Source: [Zoning Steep Slope Protected Area](https://opendataphilly.org/datasets/zoning-steep-slope-protected-area/) on OpenDataPhilly. OpenDataPhilly lists it under: Planning / Zoning.
 
