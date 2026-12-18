@@ -20,6 +20,26 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+- `address` — the intersection, such as `ACADEMY & BYBERRY`. Some values start with a space.
+- `node_id` — the street intersection. It matches `node_id` in `street_nodes` on every row. A few nodes have more than one post.
+
+## Example queries
+
+Crossing guard posts with the full intersection name:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT g.address, n.intersecti
+FROM read_parquet(getvariable('base') || '/public_safety/school_crossing_guards/school_crossing_guards.parquet') g
+JOIN read_parquet(getvariable('base') || '/transportation/street_nodes/street_nodes.parquet') n USING (node_id)
+LIMIT 5;
+```
+
 ## Versions
 
 `school_crossing_guards.parquet` is always the current extract. Each earlier extract stays at

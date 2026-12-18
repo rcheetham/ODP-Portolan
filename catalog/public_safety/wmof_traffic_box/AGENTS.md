@@ -20,6 +20,21 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+One polygon. `NAME` is ` WMoF Traffic Box`, with a leading space.
+
+## Example queries
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT trim(NAME) AS name, round(ST_Area(ST_Transform(geometry, 'OGC:CRS84', 'EPSG:2272', true)) / 27878400, 2) AS sq_mi
+FROM read_parquet(getvariable('base') || '/public_safety/wmof_traffic_box/wmof_traffic_box.parquet');
+```
+
 ## Versions
 
 `wmof_traffic_box.parquet` is always the current extract. Each earlier extract stays at

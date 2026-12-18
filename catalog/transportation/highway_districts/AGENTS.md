@@ -20,6 +20,26 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+- `DISTRICT` — the Streets Department highway district, 1 to 6. It is unique.
+
+## Data quality & usage notes
+
+`highway_sections` and `highway_subsections` divide these districts.
+
+## Example queries
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT DISTRICT, round(ST_Area(ST_Transform(geometry, 'OGC:CRS84', 'EPSG:2272', true)) / 27878400, 2) AS sq_mi
+FROM read_parquet(getvariable('base') || '/transportation/highway_districts/highway_districts.parquet')
+ORDER BY 1;
+```
+
 ## Versions
 
 `highway_districts.parquet` is always the current extract. Each earlier extract stays at

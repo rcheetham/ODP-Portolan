@@ -20,6 +20,32 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+One point is one node of the street network.
+
+- `node_id` — the node. It is unique. `intersection_controls` and `school_crossing_guards` join on it.
+- `int_id` — the intersection. Several nodes can share one intersection.
+- `intersecti` — the intersection name, such as `ZINKOFF BLVD & CUL DE SAC EAST`.
+- `update_` — the last edit.
+- `arc_`, `streetcl_`, `streetcl_i`, `x_coord`, `y_coord` — null on every row.
+
+## Example queries
+
+Signalized intersections by name:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT n.intersecti
+FROM read_parquet(getvariable('base') || '/transportation/street_nodes/street_nodes.parquet') n
+JOIN read_parquet(getvariable('base') || '/transportation/intersection_controls/intersection_controls.parquet') c USING (node_id)
+WHERE c.stoptype = 'Signalized'
+LIMIT 5;
+```
+
 ## Versions
 
 `street_nodes.parquet` is always the current extract. Each earlier extract stays at

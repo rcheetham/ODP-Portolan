@@ -20,6 +20,32 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+- `gridid` — the H3 resolution 8 cell. It matches `grid_id` in `h3_hex_grid_r8` on every row. Note the different column name.
+- `total_calls` — 911 calls in the cell. It equals the sum of the three priority columns on every row.
+- `high_priority`, `medium_priority`, `low_priority` — calls by priority.
+
+## Data quality & usage notes
+
+Some cells have zero calls. The source does not give the period of the counts in the table.
+
+## Example queries
+
+The cells with the most high-priority calls:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT gridid, high_priority, total_calls,
+       round(high_priority / total_calls, 3) AS high_share
+FROM read_parquet(getvariable('base') || '/public_safety/hex_911_calls/hex_911_calls.parquet')
+WHERE total_calls > 0
+ORDER BY high_priority DESC LIMIT 5;
+```
+
 ## Versions
 
 `hex_911_calls.parquet` is always the current extract. Each earlier extract stays at

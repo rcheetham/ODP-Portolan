@@ -20,6 +20,34 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+One line is one street segment in the 2015 paving plan.
+
+- `SEG_ID` — the street segment, as text. It is unique. Almost all match `seg_id` in `street_centerline`.
+- `PROJECTNUM` — the paving project, such as `G2014-00986`.
+- `PROJECTNAM` — the program: `City Forces`, `PENNDOT`, `FAM` or `Streetscape`.
+- `FUNDING` — `Local`, `STATE` or `FEDERAL`.
+- `BIDNUMBER` — the bid, as text.
+- `YEAR` — `2015.0` on every row.
+- `PWDEXPORT` — `Y` on every row.
+
+## Data quality & usage notes
+
+The plan is a closed record from 2015.
+
+## Example queries
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT PROJECTNAM, FUNDING, count(*) AS segments
+FROM read_parquet(getvariable('base') || '/transportation/paving_plan_2015/paving_plan_2015.parquet')
+GROUP BY 1, 2 ORDER BY 3 DESC;
+```
+
 ## Versions
 
 `paving_plan_2015.parquet` is always the current extract. Each earlier extract stays at

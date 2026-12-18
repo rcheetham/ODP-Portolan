@@ -20,6 +20,27 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+One line is one street segment on a snow emergency route.
+
+- `seg_id` — the street segment. It is unique. Almost all match `seg_id` in `street_centerline`.
+- `stname` — the street name of the segment.
+- `on_`, `from_`, `to_` — the route and its ends, such as `CITY BOUNDARY`.
+- `from_hundr`, `to_hundred` — the hundred blocks at the ends, such as `800 W` or `UNIT BLOCK`.
+
+## Example queries
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT on_, count(*) AS segments
+FROM read_parquet(getvariable('base') || '/transportation/snow_emergency_routes/snow_emergency_routes.parquet')
+GROUP BY 1 ORDER BY 2 DESC LIMIT 10;
+```
+
 ## Versions
 
 `snow_emergency_routes.parquet` is always the current extract. Each earlier extract stays at

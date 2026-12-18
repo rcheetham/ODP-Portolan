@@ -20,6 +20,26 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+One point is one controlled intersection.
+
+- `node_id` — the intersection. Almost all match `node_id` in `street_nodes`. A few repeat.
+- `stoptype` — `Conventional`, `All Way` or `Signalized`.
+- `led_status` — the LED signal upgrade status, such as `Completed`. Null on most rows.
+
+## Example queries
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT c.stoptype, count(*) AS intersections
+FROM read_parquet(getvariable('base') || '/transportation/intersection_controls/intersection_controls.parquet') c
+GROUP BY 1;
+```
+
 ## Versions
 
 `intersection_controls.parquet` is always the current extract. Each earlier extract stays at

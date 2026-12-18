@@ -20,6 +20,27 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+One polygon is one traffic preventive maintenance district.
+
+- `pm_dist` — the district code, such as `1127`. It is unique. Its first digit is always `district`.
+- `district` — the traffic district, 1 to 3.
+- `sub_dist` — the subdistrict, such as `1A` or `3D`.
+- `pm_poly` — a two-character polygon number. It repeats across districts.
+
+## Example queries
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT district, sub_dist, count(*) AS pm_districts
+FROM read_parquet(getvariable('base') || '/transportation/traffic_pm_districts/traffic_pm_districts.parquet')
+GROUP BY 1, 2 ORDER BY 1, 2;
+```
+
 ## Versions
 
 `traffic_pm_districts.parquet` is always the current extract. Each earlier extract stays at

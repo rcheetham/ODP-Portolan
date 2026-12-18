@@ -20,6 +20,29 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+- `name`, `shortname` — the facility and its short name, such as `PICC`. Each is unique.
+- `oncampus` — `On` or `Off`. Some values hold extra spaces or line breaks.
+- `housing` — `Yes` on every row. Some values end with a line break.
+- `address`, `telephone` — contact details.
+
+## Data quality & usage notes
+
+Trim `oncampus` and `housing` before you compare them.
+
+## Example queries
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT trim(oncampus, E' \r\n') AS campus, count(*) AS facilities
+FROM read_parquet(getvariable('base') || '/public_safety/correctional_facilities_points/correctional_facilities_points.parquet')
+GROUP BY 1;
+```
+
 ## Versions
 
 `correctional_facilities_points.parquet` is always the current extract. Each earlier extract stays at

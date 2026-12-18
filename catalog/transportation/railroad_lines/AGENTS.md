@@ -20,6 +20,30 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+- `fcode` — a feature code such as `1700` or `1701`. The source does not define it.
+- `source` — `ASC` or `SANBORN`.
+- `date_updated` — `1996` or `2004`, as text. It follows `source`.
+- `length` — the length from the source.
+- `fnode_`, `tnode_` — topology nodes. `lpoly_` and `rpoly_` are `0` on every row.
+
+## Data quality & usage notes
+
+A small number of rows have no geometry. The lines are from 1996 and 2004 and are not current.
+
+## Example queries
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT source, fcode, count(*) AS lines
+FROM read_parquet(getvariable('base') || '/transportation/railroad_lines/railroad_lines.parquet')
+GROUP BY 1, 2 ORDER BY 3 DESC;
+```
+
 ## Versions
 
 `railroad_lines.parquet` is always the current extract. Each earlier extract stays at

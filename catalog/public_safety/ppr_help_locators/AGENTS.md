@@ -20,6 +20,29 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+One point is one emergency locator sign on a park trail.
+
+- `locator_id` — the sign code. A few repeat.
+- `trail_system` — such as `WISSAHICKON`, `PENNYPACK` or `SRT_SCHUYLKILL_BANKS`.
+- `address_911` — the address to give to 911 for the sign.
+- `access_address_911` — the nearest access point for responders.
+- `locator_status` — `EXISTING` on every row.
+- `comments` — null on every row.
+
+## Example queries
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT trail_system, count(*) AS locators
+FROM read_parquet(getvariable('base') || '/public_safety/ppr_help_locators/ppr_help_locators.parquet')
+GROUP BY 1 ORDER BY 2 DESC;
+```
+
 ## Versions
 
 `ppr_help_locators.parquet` is always the current extract. Each earlier extract stays at

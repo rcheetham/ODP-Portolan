@@ -20,6 +20,29 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+One line is one piece of a highway subsection boundary.
+
+- `DISTRICT`, `SECTION`, `SUBSECTION`, `DISTSECT`, `DISTSECTSUB`, `SECTSUB` — subsection codes, as in `highway_subsections`.
+- `BORDER` — `0` or `1`.
+- `HWY_BND` — `1`, `2` or `3`. Every line with `BORDER` `1` has `HWY_BND` `1`. The source does not define the codes.
+- `SEG_ID`, `F_NAME`, `ST_CODE` — the street centerline segment, street name and street code that the line follows. `0` and a blank name mean that the line follows no street. Most nonzero `SEG_ID` values match `street_centerline`.
+- `F_SOURCE` — a one-letter source code: `S`, `H` or `O`.
+- `FNODE_`, `TNODE_`, `LPOLY_`, `RPOLY_`, `LENGTH`, `HWY_SUBSECTS_`, `HWY_SUBSECTS_ID` — topology fields from the source.
+
+## Example queries
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT HWY_BND, count(*) AS lines
+FROM read_parquet(getvariable('base') || '/transportation/highway_subsections_arc/highway_subsections_arc.parquet')
+GROUP BY 1 ORDER BY 1;
+```
+
 ## Versions
 
 `highway_subsections_arc.parquet` is always the current extract. Each earlier extract stays at

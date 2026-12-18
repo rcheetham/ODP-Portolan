@@ -20,6 +20,39 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+One line is one street segment under a permit that closes a lane, a street or a footway.
+
+- `permitnumber` — the permit. A permit can cover many segments.
+- `permittype` — such as `Utility Work Excavation` or `Banner Installation`.
+- `type` — such as `CLOSURE PERMIT`, `PWD` or `PAVING`.
+- `occupancytype` — `Partial Closure`, `Full Closure` or `Footway`.
+- `purpose` — free text. Some values have line breaks or trailing spaces.
+- `status` — `Current` or `Future`.
+- `seg_id` — the street segment, as text. It matches `seg_id` in `street_centerline` on every row.
+- `address` — the block, in the form `<hundred> block of <street>`.
+- `effectivedate`, `expirationdate`, `raindate` — the permit dates. Some expiration dates are far in the future.
+
+## Data quality & usage notes
+
+The table holds only current and future closures. Each refresh replaces it, so the archive in `versions/` is the only history.
+
+## Example queries
+
+Full closures by permit type:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT permittype, count(DISTINCT permitnumber) AS permits, count(*) AS segments
+FROM read_parquet(getvariable('base') || '/transportation/lane_closures/lane_closures.parquet')
+WHERE occupancytype = 'Full Closure'
+GROUP BY 1 ORDER BY 3 DESC;
+```
+
 ## Versions
 
 `lane_closures.parquet` is always the current extract. Each earlier extract stays at

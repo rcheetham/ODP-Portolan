@@ -20,6 +20,21 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+Two lines, with no attributes besides the geometry. They show the secure perimeter for the 2015 World Meeting of Families.
+
+## Example queries
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT ST_GeometryType(geometry) AS type, round(ST_Length(ST_Transform(geometry, 'OGC:CRS84', 'EPSG:2272', true)) / 5280, 2) AS miles
+FROM read_parquet(getvariable('base') || '/public_safety/wmof_secure_perimeter/wmof_secure_perimeter.parquet');
+```
+
 ## Versions
 
 `wmof_secure_perimeter.parquet` is always the current extract. Each earlier extract stays at

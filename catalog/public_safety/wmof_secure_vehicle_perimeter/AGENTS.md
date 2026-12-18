@@ -20,6 +20,21 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+One multiline. `NAME` is a single space.
+
+## Example queries
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT ST_NumGeometries(geometry) AS parts
+FROM read_parquet(getvariable('base') || '/public_safety/wmof_secure_vehicle_perimeter/wmof_secure_vehicle_perimeter.parquet');
+```
+
 ## Versions
 
 `wmof_secure_vehicle_perimeter.parquet` is always the current extract. Each earlier extract stays at

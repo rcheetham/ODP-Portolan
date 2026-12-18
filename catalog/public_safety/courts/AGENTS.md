@@ -20,6 +20,24 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+- `NAME` — the court building or division, such as `Arbitration Center`.
+- `ADDRESS` — the street address and the ZIP Code in one text value, such as `1501 ARCH ST, 19102`.
+- `TELEPHONE_` — the phone number.
+
+## Example queries
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT NAME, ADDRESS, TELEPHONE_
+FROM read_parquet(getvariable('base') || '/public_safety/courts/courts.parquet')
+ORDER BY 1;
+```
+
 ## Versions
 
 `courts.parquet` is always the current extract. Each earlier extract stays at

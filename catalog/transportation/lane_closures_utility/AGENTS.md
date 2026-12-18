@@ -20,6 +20,35 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+One point is one emergency utility notice from PGW or PECO.
+
+- `permitnumber` — the notice, such as `EUN2469093`. It is unique.
+- `permittype`, `purpose` — such as `PGW EUN Excavation`.
+- `occupancytype` — `Full` or `Partial`, padded with spaces.
+- `effectivedate`, `expirationdate` — text dates in the form `MM/DD/YYYY`.
+- `status` — `Current` on every row.
+- `srx`, `sry` — the location in the City's projected coordinates. Use `geometry` instead.
+- `raindate` — null on every row.
+
+## Data quality & usage notes
+
+Parse the dates with `strptime(effectivedate, '%m/%d/%Y')`. Text order is not date order. Trim `occupancytype`.
+
+## Example queries
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT permittype, trim(occupancytype) AS occupancy,
+       min(strptime(effectivedate, '%m/%d/%Y')) AS earliest
+FROM read_parquet(getvariable('base') || '/transportation/lane_closures_utility/lane_closures_utility.parquet')
+GROUP BY 1, 2;
+```
+
 ## Versions
 
 `lane_closures_utility.parquet` is always the current extract. Each earlier extract stays at

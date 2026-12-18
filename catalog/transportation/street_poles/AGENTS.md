@@ -20,6 +20,35 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+One point is one pole on a street.
+
+- `pole_num` — the pole number. A few repeat, and two rows are null.
+- `type` — a pole type code, such as `WP`, `SNP` or `AEL`. The source does not define the codes.
+- `owner` — such as `PECO` or `Streets`. Some values are a single space.
+- `nlumin`, `lum_size`, `height` — the luminaires, their size code and the pole height in feet. Null on many rows.
+- `bulb_type` — `LED`, `HPS` or `UNKNOWN`.
+- `psip_status` — such as `COMPLETED` or `N/A`.
+- `light_date` — a date from the source. Null on many rows.
+- `pole_date`, `up_date` — dates from the source. They hold the same value on every row.
+- `tap_id`, `block`, `plate` — inventory fields. `block` and `plate` are null on most rows.
+- `oid` — `0` on every row.
+
+## Example queries
+
+Light fixtures by bulb type and owner:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT owner, bulb_type, count(*) AS poles
+FROM read_parquet(getvariable('base') || '/transportation/street_poles/street_poles.parquet')
+GROUP BY 1, 2 ORDER BY 3 DESC LIMIT 10;
+```
+
 ## Versions
 
 `street_poles.parquet` is always the current extract. Each earlier extract stays at

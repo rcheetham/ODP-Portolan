@@ -38,7 +38,7 @@ INSTALL spatial; LOAD spatial;
 INSTALL httpfs; LOAD httpfs;
 SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
 
-SELECT school_name_label, type_specific, ST_Area(ST_Transform(geometry, 'OGC:CRS84', 'EPSG:2272', always_xy := true)) / 43560 AS acres
+SELECT school_name_label, type_specific, ST_Area(ST_Transform(geometry, 'OGC:CRS84', 'EPSG:2272', true)) / 43560 AS acres
 FROM read_parquet(getvariable('base') || '/property/schools_parcels/schools_parcels.parquet')
 ORDER BY 3 DESC LIMIT 5;
 ```
