@@ -6,10 +6,12 @@ The script reads every ``_datasets/*.md`` record in the jkan repository
 route, the first that applies:
 
 - ``mirrored``: its page, ArcGIS service or Carto table is in tools/sources.json
-- ``arcgis``: a resource is an ArcGIS FeatureServer or MapServer layer
+- ``arcgis``: a resource is an ArcGIS FeatureServer or MapServer layer, or an
+  ArcGIS Hub download of one
 - ``carto``: a resource is a phl.carto.com SQL query
 - ``file``: a resource is a CSV, shapefile, GeoJSON, spreadsheet or other file
-- ``raster``: a resource is imagery, a raster or a point cloud
+- ``raster``: a resource is imagery, a raster or a point cloud, by its format
+  or by a name that says GRID, raster or imagery
 - ``none``: only web pages, PDFs, feeds or live APIs
 
 ``arcgis`` and ``carto`` collections need only a spec for
@@ -38,10 +40,15 @@ JKAN = "https://codeload.github.com/opendataphilly/opendataphilly-jkan/tar.gz/re
 PAGE = "https://opendataphilly.org/datasets/{}/"
 
 ARCGIS = re.compile(r"/rest/services/(?:[^/?]+/)*?([^/?]+)/(?:Feature|Map)Server", re.I)
+# A Hub download link names the item and layer of a feature service, on any
+# organisation's Hub, such as Chester County's.
+HUB = re.compile(r"hub\.arcgis\.com/api/v3/datasets/([0-9a-f]{32}_\d+)", re.I)
 CARTO = re.compile(r"phl\.carto\.com/.*?from\s+(\w+)", re.I)
 FILES = {"CSV", "SHP", "GEOJSON", "ZIP", "XLSX", "XSLX", "XLS", "JSON", "GDB", "KML",
          "GEOPARQUET", "GTFS", "TXT"}
-RASTERS = {"TIFF", "TIF", "JPEG", "JPG", "LAS", "ECW", "PNG", "PNG 24", "SID", "MRSID"}
+RASTERS = {"TIFF", "TIF", "JPEG", "JPG", "LAS", "ECW", "PNG", "PNG 24", "SID", "MRSID", "IMG", "GRID"}
+# Some raster resources carry a container format (GDB, ZIP) and name the raster.
+RASTER_NAME = re.compile(r"\b(?:GRID|raster|imagery)\b", re.I)
 ROUTES = ("mirrored", "arcgis", "carto", "file", "raster", "none")
 
 
@@ -64,20 +71,26 @@ def route(record: dict, pages: set, services: set, tables: set) -> tuple[str, st
     resources = record.get("resources") or []
     urls = [str(r.get("url") or "") for r in resources]
     fmts = {str(r.get("format") or "").strip().upper() for r in resources}
+    rasters = {f for r in resources
+               if (f := str(r.get("format") or "").strip().upper()) in RASTERS
+               or RASTER_NAME.search(str(r.get("name") or ""))}
+    files = {str(r.get("format") or "").strip().upper() for r in resources
+             if not RASTER_NAME.search(str(r.get("name") or ""))} & FILES
     arcgis = sorted({m.group(1) for u in urls if (m := ARCGIS.search(u))})
+    hub = sorted({m.group(1) for u in urls if (m := HUB.search(u))})
     carto = sorted({m.group(1).lower() for u in urls
                     if (m := CARTO.search(urllib.parse.unquote_plus(u)))})
     if (PAGE.format(record["slug"]) in pages or services & set(arcgis)
             or tables & set(carto)):
         return "mirrored", ""
-    if arcgis:
-        return "arcgis", ", ".join(arcgis)
+    if arcgis or hub:
+        return "arcgis", ", ".join(arcgis or [f"Hub item {h}" for h in hub])
     if carto:
         return "carto", ", ".join(carto)
-    if fmts & FILES:
-        return "file", ", ".join(sorted(fmts & FILES))
-    if fmts & RASTERS:
-        return "raster", ", ".join(sorted(fmts & RASTERS))
+    if files:
+        return "file", ", ".join(sorted(files))
+    if rasters:
+        return "raster", ", ".join(sorted(rasters))
     return "none", ", ".join(sorted(f for f in fmts if f)) or "no resources"
 
 
@@ -117,10 +130,10 @@ def main() -> int:
         "| Route | Meaning | Work to add it |",
         "|---|---|---|",
         "| mirrored | Its page, ArcGIS service or Carto table is in `sources.json` | None |",
-        "| arcgis | A resource is an ArcGIS FeatureServer or MapServer layer | A spec for `new_collection.py` |",
+        "| arcgis | A resource is an ArcGIS FeatureServer or MapServer layer, or an ArcGIS Hub download of one | A spec for `new_collection.py`. A Hub item on another organisation's Hub also needs its `org_url` |",
         "| carto | A resource is a `phl.carto.com` query | A spec for `new_collection.py` |",
         "| file | A resource is a CSV, shapefile, GeoJSON, spreadsheet or other file | A new extractor |",
-        "| raster | A resource is imagery, a raster or a point cloud | A COG or COPC pipeline |",
+        "| raster | A resource is imagery, a raster or a point cloud, by its format or its name | A COG or COPC pipeline |",
         "| none | Only web pages, PDFs, feeds or live APIs | Nothing to mirror |",
         "",
         "A dataset is counted under its first category.",
