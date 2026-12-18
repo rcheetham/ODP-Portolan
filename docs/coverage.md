@@ -28,15 +28,15 @@ own route. A dataset is counted under its first category.
 | Economy | 58 | 46 | 1 | 6 | 3 | 0 | 2 |
 | Education | 24 | 3 | 1 | 2 | 15 | 0 | 3 |
 | Elections / Politics | 16 | 4 | 0 | 2 | 7 | 0 | 3 |
-| Environment | 76 | 17 | 32 | 9 | 11 | 2 | 5 |
-| Food | 3 | 0 | 2 | 0 | 0 | 0 | 1 |
-| Health / Human Services | 55 | 2 | 33 | 2 | 14 | 0 | 4 |
-| Parks / Recreation | 13 | 1 | 9 | 0 | 1 | 1 | 1 |
-| Planning / Zoning | 35 | 8 | 18 | 6 | 2 | 0 | 1 |
-| Public Safety | 45 | 4 | 31 | 3 | 2 | 0 | 5 |
-| Real Estate / Land Records | 13 | 2 | 3 | 1 | 1 | 0 | 6 |
-| Transportation | 61 | 2 | 20 | 4 | 21 | 0 | 14 |
-| **All** | **467** | **115** | **164** | **45** | **81** | **3** | **59** |
+| Environment | 76 | 26 | 23 | 9 | 11 | 2 | 5 |
+| Food | 3 | 2 | 0 | 0 | 0 | 0 | 1 |
+| Health / Human Services | 55 | 32 | 3 | 2 | 14 | 0 | 4 |
+| Parks / Recreation | 13 | 7 | 3 | 0 | 1 | 1 | 1 |
+| Planning / Zoning | 35 | 23 | 3 | 6 | 2 | 0 | 1 |
+| Public Safety | 45 | 19 | 16 | 3 | 2 | 0 | 5 |
+| Real Estate / Land Records | 13 | 3 | 2 | 1 | 1 | 0 | 6 |
+| Transportation | 61 | 20 | 2 | 4 | 21 | 0 | 14 |
+| **All** | **467** | **211** | **68** | **45** | **81** | **3** | **59** |
 
 ## Route: arcgis
 
@@ -72,89 +72,24 @@ own route. A dataset is counted under its first category.
 | Environment | [Major Watersheds - Regional](https://opendataphilly.org/datasets/pwd-major-watersheds-regional/) | City of Philadelphia | Major_Watersheds_Regional | 2026-12-17 |
 | Environment | [Philadelphia Historic Maps](https://opendataphilly.org/datasets/historic-maps/) | City of Philadelphia | HistoricBromleyAtlas_1895, HistoricBromleyAtlas_1910, HistoricGMHopkinsAtlas_1875, HistoricHexamerLocherAtlas_1860, HistoricLandUse_1942, HistoricLandUse_1962 | 2026-03-24 |
 | Environment | [PPR Tree Canopy](https://opendataphilly.org/datasets/ppr-tree-canopy/) | City of Philadelphia | TreeCanopyChange_2008_2018 | 2026-12-13 |
-| Environment | [PWD Sewersheds](https://opendataphilly.org/datasets/pwd-sewersheds/) | City of Philadelphia | Sewersheds | 2026-12-13 |
 | Environment | [PWD Stormwater Billing Parcels](https://opendataphilly.org/datasets/pwd-stormwater-billing-parcels/) | City of Philadelphia | PWD_PARCELS | 2026-12-13 |
-| Environment | [PWD Stream Sampling Locations](https://opendataphilly.org/datasets/pwd-stream-sampling-locations/) | City of Philadelphia | StreamSamplingLocations | 2026-12-13 |
 | Environment | [Rain Barrels](https://opendataphilly.org/datasets/pwd-rain-barrels/) | City of Philadelphia | RainBarrel_Installed | 2026-12-13 |
 | Environment | [Rain Check Installation Sites](https://opendataphilly.org/datasets/pwd-rain-check-installation-sites/) | City of Philadelphia | RainCheck_Installed | 2026-12-13 |
 | Environment | [Rain Gauges](https://opendataphilly.org/datasets/pwd-rain-gauges/) | City of Philadelphia | RAINGAUGES | 2026-12-13 |
-| Environment | [Recycling Diversion Rate](https://opendataphilly.org/datasets/recycling-diversion-rate/) | City of Philadelphia | Recycling_Diversion_Rate | 2026-12-13 |
-| Environment | [Registered Community Gardens](https://opendataphilly.org/datasets/registered-community-gardens/) | City of Philadelphia | Registered_Community_Gardens | 2026-12-13 |
-| Environment | [Sanitation Areas](https://opendataphilly.org/datasets/sanitation-areas/) | City of Philadelphia | Sanitation_Areas | 2026-12-13 |
-| Environment | [Sanitation Collection Day Boundary](https://opendataphilly.org/datasets/sanitation-collection-day-boundary/) | City of Philadelphia | Rubbish_Recyc_Coll_Bnd, Rubbish_Recyc_Coll_Bnd_Arcs | 2026-12-13 |
-| Environment | [Sanitation Convenience Centers](https://opendataphilly.org/datasets/sanitation-convenience-centers/) | City of Philadelphia | Sanitation_Convenience_Centers | 2026-12-13 |
 | Environment | [Stormwater Management Practice Polygons](https://opendataphilly.org/datasets/pwd-stormwater-management-practice-polygons/) | City of Philadelphia | GSI_SMP_TYPES | 2026-12-13 |
 | Environment | [Stormwater Outfalls](https://opendataphilly.org/datasets/pwd-stormwater-outfalls/) | City of Philadelphia | OUTFALLS | 2026-12-13 |
 | Environment | [Topographic Change in Philadelphia](https://opendataphilly.org/datasets/topographic-change-in-philadelphia/) | US Geological Survey | USGSPhillyTopographic | 2026-12-13 |
-| Environment | [Urban Agriculture Projects](https://opendataphilly.org/datasets/ppr-urban-agriculture-projects/) | City of Philadelphia | PPR_Urban_Agriculture_Projects | 2026-12-13 |
 | Environment | [Water Department Grants Disbursed](https://opendataphilly.org/datasets/pwd-water-department-grants-disbursed/) | City of Philadelphia | GSI_SoakItUp_Adoption_Sites | 2026-12-13 |
 | Environment | [Watercourses Designated for Protection](https://opendataphilly.org/datasets/pwd-watercourses-designated-for-protection/) | City of Philadelphia | Zoning_Hydrology_Line_2012, Zoning_Hydrology_Poly_2012 | 2026-12-13 |
-| Environment | [Wire Waste Baskets (Trash Bins)](https://opendataphilly.org/datasets/wire-waste-baskets-trash-bins/) | City of Philadelphia | WasteBaskets_Wire | 2026-12-13 |
-| Food | [Farmers' Market Locations](https://opendataphilly.org/datasets/farmers-markets-locations/) | City of Philadelphia | Farmers_Markets | 2026-12-13 |
-| Food | [Women, Infants & Children (WIC) Offices](https://opendataphilly.org/datasets/women-infants-children-wic-offices/) | City of Philadelphia | WIC_Offices | 2026-12-13 |
-| Health / Human Services | [Air Monitoring Stations](https://opendataphilly.org/datasets/air-monitoring-stations/) | City of Philadelphia | Air_Monitoring_Stations | 2026-12-13 |
-| Health / Human Services | [ARCHIVED: Healthy Chinese Takeout](https://opendataphilly.org/datasets/healthy-chinese-takeout/) | City of Philadelphia | Health_Chi_Takeout | 2026-12-13 |
-| Health / Human Services | [City-Owned Public Lactation Spaces](https://opendataphilly.org/datasets/lactation-spaces/) | City of Philadelphia | city_lactation_spaces_public | 2026-12-13 |
-| Health / Human Services | [Community Engagement Hex Bins](https://opendataphilly.org/datasets/community-engagement-by-hex-bin/) | City of Philadelphia | hex_community_engagement | 2026-12-17 |
-| Health / Human Services | [Condom Distribution Sites](https://opendataphilly.org/datasets/condom-distribution-sites/) | City of Philadelphia | Condom_distribution_sites | 2026-12-13 |
-| Health / Human Services | [COVID Deaths](https://opendataphilly.org/datasets/covid-deaths/) | City of Philadelphia | covid_deaths_by_week | 2026-12-15 |
-| Health / Human Services | [COVID Hospitalizations](https://opendataphilly.org/datasets/covid-hospitalizations/) | City of Philadelphia | covid_hospitalizations_by_week | 2026-12-13 |
-| Health / Human Services | [Flu Shot Clinic Schedule and Locations](https://opendataphilly.org/datasets/flu-shot-clinic-schedule-and-locations/) | City of Philadelphia | Flu_shot | 2026-12-13 |
-| Health / Human Services | [Free Wi-Fi Locations](https://opendataphilly.org/datasets/free-wifi/) | City of Philadelphia | free_city_wifi_locations | 2026-12-13 |
-| Health / Human Services | [Health Centers](https://opendataphilly.org/datasets/health-centers/) | City of Philadelphia | Health_Centers | 2026-12-13 |
-| Health / Human Services | [Healthy Start Community Resource Centers](https://opendataphilly.org/datasets/healthy-start-community-resource-centers/) | City of Philadelphia | Healthy_Start_CRCs | 2026-12-13 |
-| Health / Human Services | [Heat Vulnerability by Census Tract](https://opendataphilly.org/datasets/heat-vulnerability-by-census-tract/) | City of Philadelphia | heat_vulnerability_ct | 2026-12-13 |
-| Health / Human Services | [HIV Testing Sites](https://opendataphilly.org/datasets/hiv-testing-sites/) | City of Philadelphia | HIV_TESTING_SITES | 2026-12-13 |
-| Health / Human Services | [Kensington Commerce Grants by Hex Bin](https://opendataphilly.org/datasets/kensington-commerce-grants-by-hex/) | City of Philadelphia | economic_opportunity_kensington_map | 2026-10-28 |
-| Health / Human Services | [Mini City Halls Locations](https://opendataphilly.org/datasets/mini-city-halls/) | City of Philadelphia | mini_city_halls | 2026-12-17 |
-| Health / Human Services | [Narcan Administrations By ZIP Code](https://opendataphilly.org/datasets/narcan-administrations/) | City of Philadelphia | stat360_narcan_administrations | 2026-12-15 |
-| Health / Human Services | [Narcotics Activity Hex Centroids](https://opendataphilly.org/datasets/narcotics-activity-hex-centroids/) | City of Philadelphia | narcotics_hex_centroids | 2026-12-15 |
-| Health / Human Services | [Neighborhood Resources](https://opendataphilly.org/datasets/neighborhood-resources/) | City of Philadelphia | NeighborhoodResources | 2026-12-13 |
-| Health / Human Services | [OCF Assets Kensington](https://opendataphilly.org/datasets/ocf-assets-kensington/) | City of Philadelphia | ocf_assets_kensington | 2026-07-30 |
-| Health / Human Services | [OHS Point-in-Time (PIT) Zones](https://opendataphilly.org/datasets/ohs-point-in-time-zones/) | City of Philadelphia | ohs_pit_zones | 2026-10-03 |
-| Health / Human Services | [Overdose deaths and outreach by ZIP code](https://opendataphilly.org/datasets/phillystat360-overdose-deaths-by-zip/) | City of Philadelphia | overdose_deaths_oru_canvassing_zipcode | 2026-12-15 |
 | Health / Human Services | [Philadelphia Free Food and Meal Sites](https://opendataphilly.org/datasets/free-food-and-meal-sites/) | City of Philadelphia | free_meal_sites | 2026-12-13 |
-| Health / Human Services | [Philadelphia Hospitals](https://opendataphilly.org/datasets/philadelphia-hospitals/) | City of Philadelphia | Hospitals | 2026-12-13 |
-| Health / Human Services | [Philadelphia Vital Statistics - Mortality (Deaths)](https://opendataphilly.org/datasets/philadelphia-vital-statistics-mortality-deaths/) | City of Philadelphia | Vital_Mortality_Cty, Vital_Mortality_PD | 2026-12-13 |
-| Health / Human Services | [Philadelphia Vital Statistics - Natality (Births)](https://opendataphilly.org/datasets/philadelphia-vital-statistics-natality-births/) | City of Philadelphia | Vital_Natality_Cty, Vital_Natality_PD | 2026-12-13 |
-| Health / Human Services | [Philadelphia Vital Statistics - Population Metrics](https://opendataphilly.org/datasets/philadelphia-vital-statistics-population-metrics/) | City of Philadelphia | Vital_Population_CT, Vital_Population_Cty, Vital_Population_PD | 2026-12-13 |
-| Health / Human Services | [Philadelphia Vital Statistics - Social Determinants of Health (SDOH)](https://opendataphilly.org/datasets/philadelphia-vital-statistics-social-determinants-of-health-sdoh/) | City of Philadelphia | Vital_Social_Determinants_Cty, Vital_Social_Determinants_PD | 2026-12-13 |
 | Health / Human Services | [PPR Playstreets Locations](https://opendataphilly.org/datasets/ppr-playstreets-locations/) | City of Philadelphia | PPR_Playstreets_Locations, ppr_play_streets_centerline | 2026-12-13 |
-| Health / Human Services | [PrEP Providers](https://opendataphilly.org/datasets/prep-providers/) | City of Philadelphia | PrEP_PROVIDERS | 2026-12-13 |
-| Health / Human Services | [Ryan White HIV Treatment Centers](https://opendataphilly.org/datasets/ryan-white-hiv-treatment-centers/) | City of Philadelphia | RW_HIV_Treatment_Centers | 2026-12-13 |
-| Health / Human Services | [Sharps Drop Boxes](https://opendataphilly.org/datasets/sharps-drop-boxes/) | City of Philadelphia | Sharps_Drop_Boxes | 2026-12-13 |
-| Health / Human Services | [Tobacco Retailer Density Caps](https://opendataphilly.org/datasets/tobacco-retailer-density-caps/) | City of Philadelphia | TobRetailerDensityCaps | 2026-12-13 |
 | Health / Human Services | [Vision Zero High Injury Network](https://opendataphilly.org/datasets/vision-zero-high-injury-network/) | City of Philadelphia | high_injury_network_2025 | 2026-12-13 |
 | Parks / Recreation | [Bike Network - Supporting Datasets](https://opendataphilly.org/datasets/bike-network-supporting-datasets/) | City of Philadelphia | PhiladelphiaBikeNetwork_SupportingDatasets | 2026-12-13 |
 | Parks / Recreation | [Chester County Existing Surfaced Trails](https://opendataphilly.org/datasets/chester-cty-existing-surfaced-trails/) | Chester County GIS | Hub item 50a68bfab71c4ac08eafca413816a802_0 | 2026-12-17 |
 | Parks / Recreation | [Chester County Municipal Recreation](https://opendataphilly.org/datasets/chester-cty-municipal-recreation/) | Chester County GIS | Hub item 60e0672bfaa34ab599cbff96bd85ffcb_0 | 2026-12-17 |
-| Parks / Recreation | [Police Athletic League (PAL) Centers](https://opendataphilly.org/datasets/police-athletic-league-pal-centers/) | City of Philadelphia | PAL_Centers | 2026-12-13 |
-| Parks / Recreation | [PPR Boat Launches](https://opendataphilly.org/datasets/ppr-boat-launches/) | City of Philadelphia | PPR_Boat_Launches | 2026-12-13 |
-| Parks / Recreation | [PPR Hydration Stations](https://opendataphilly.org/datasets/ppr-hydration-stations/) | City of Philadelphia | PPR_Hydration_Stations | 2026-12-13 |
-| Parks / Recreation | [PPR Playgrounds](https://opendataphilly.org/datasets/ppr-playgrounds/) | City of Philadelphia | PPR_Playgrounds | 2026-12-13 |
-| Parks / Recreation | [PPR Properties](https://opendataphilly.org/datasets/ppr-properties/) | City of Philadelphia | PPR_Properties | 2026-12-13 |
-| Parks / Recreation | [PPR Spraygrounds](https://opendataphilly.org/datasets/ppr-spraygrounds/) | City of Philadelphia | PPR_Spraygrounds | 2026-12-13 |
 | Planning / Zoning | [2010 Urbanized Areas Around Chester County PA](https://opendataphilly.org/datasets/chester-cty-2010urbanizedareasaroundchestercountypa/) | Chester County GIS | Hub item 0e728b7df59c40d9a8160ee8cb9cbd1c_0 | 2026-12-17 |
 | Planning / Zoning | [Chester County Impervious Surface 2015](https://opendataphilly.org/datasets/chester-cty-impervious-surface-2015/) | Chester County GIS | Hub item b7b360cdf009481880cdd6b23705fb5e_0 | 2026-12-17 |
 | Planning / Zoning | [Chester County Proposed Land Development Plans](https://opendataphilly.org/datasets/chester-cty-proposed-land-development-plans/) | Chester County GIS | Hub item 935df7a97656451aadf235a2b62c8d12_2 | 2026-12-17 |
-| Planning / Zoning | [Choice Neighborhoods](https://opendataphilly.org/datasets/choice-neighborhoods/) | City of Philadelphia | ChoiceNeighborhoods | 2026-12-13 |
-| Planning / Zoning | [Complete Streets](https://opendataphilly.org/datasets/complete-streets/) | City of Philadelphia | CompleteStreetsTypesStndrds | 2026-12-13 |
-| Planning / Zoning | [Department of Records Easements](https://opendataphilly.org/datasets/department-of-records-easement/) | City of Philadelphia | DOR_Easement | 2026-12-13 |
-| Planning / Zoning | [Historic Streets](https://opendataphilly.org/datasets/historic-streets/) | City of Philadelphia | Historic_Streets, Historic_Streets_Poly | 2026-12-13 |
-| Planning / Zoning | [Licenses and Inspections District Offices](https://opendataphilly.org/datasets/licenses-and-inspections-district-offices/) | City of Philadelphia | LI_DISTRICT_OFFICES | 2026-12-13 |
-| Planning / Zoning | [Licenses and Inspections: Outstanding Fees and Fines](https://opendataphilly.org/datasets/licenses-and-inspections-outstanding-fees-fines/) | City of Philadelphia | outstanding_case_fees | 2026-07-29 |
-| Planning / Zoning | [Outdoor Advertising](https://opendataphilly.org/datasets/outdoor-advertising/) | City of Philadelphia | LI_OUTDOOR_ADVERTISING | 2026-12-13 |
-| Planning / Zoning | [Planning Districts](https://opendataphilly.org/datasets/planning-districts/) | City of Philadelphia | Planning_Districts | 2026-12-13 |
-| Planning / Zoning | [Registered Community Organizations (RCO) Boundaries](https://opendataphilly.org/datasets/registered-community-organizations-rco-boundaries/) | City of Philadelphia | Zoning_RCO | 2026-12-13 |
-| Planning / Zoning | [Sidewalk Cafe By-Right Area](https://opendataphilly.org/datasets/streets-sidewalk-cafe-by-right-area/) | City of Philadelphia | By_Right_Area_Sidewalk_Cafe | 2026-12-13 |
-| Planning / Zoning | [Street Legal Cards](https://opendataphilly.org/datasets/street-legal-cards/) | City of Philadelphia | Legal_Cards | 2026-12-13 |
-| Planning / Zoning | [Street Name Alias List](https://opendataphilly.org/datasets/street-name-alias-list/) | City of Philadelphia | ALIAS_LIST | 2026-12-13 |
-| Planning / Zoning | [Traffic Preventative Maintenance Districts](https://opendataphilly.org/datasets/traffic-preventative-maintenance-districts/) | City of Philadelphia | Traf_PM_Dist, Traf_PM_Dist_arc | 2026-12-13 |
-| Planning / Zoning | [Vacant Property Indicators Percentage by Block](https://opendataphilly.org/datasets/vacant-property-indicators-percentage-by-block/) | City of Philadelphia | Vacant_Block_Percent_Building, Vacant_Block_Percent_Combined, Vacant_Block_Percent_Land | 2026-12-13 |
-| Planning / Zoning | [Zoning Steep Slope Protected Area](https://opendataphilly.org/datasets/zoning-steep-slope-protected-area/) | City of Philadelphia | Zoning_SteepSlopeProtectArea_r | 2026-12-13 |
-| Public Safety | [2009-2012 Police Advisory Commission Complaints](https://opendataphilly.org/datasets/2009-2012-police-advisory-commission-complaints/) | City of Philadelphia | PAC_Complaints_2009_2012 | 2026-12-13 |
-| Public Safety | [911 Emergency Calls by Hex Bins](https://opendataphilly.org/datasets/911-calls-by-hex-bin/) | City of Philadelphia | hex_911_calls | 2026-12-13 |
-| Public Safety | [Bus Shelters](https://opendataphilly.org/datasets/bus-shelters/) | City of Philadelphia | bus_transit_shelters | 2026-03-24 |
 | Public Safety | [Chester County ALS Response Territory](https://opendataphilly.org/datasets/chester-cty-als-response-territory/) | Chester County GIS | Hub item eaa53e43cd0544d19442d57a3762b272_1 | 2026-12-17 |
 | Public Safety | [Chester County Ambulance Stations](https://opendataphilly.org/datasets/chester-cty-ambulance-stations/) | Chester County GIS | Hub item b3a0ba255a7f4fce883621583eca4cdb_1 | 2026-12-17 |
 | Public Safety | [Chester County BLS Response Territory](https://opendataphilly.org/datasets/chester-cty-bls-response-territory/) | Chester County GIS | Hub item eaa53e43cd0544d19442d57a3762b272_0 | 2026-12-17 |
@@ -168,44 +103,13 @@ own route. A dataset is counted under its first category.
 | Public Safety | [Chester County Police Response Territory](https://opendataphilly.org/datasets/chester-cty-police-response-territory/) | Chester County GIS | Hub item 10e708d60e8a445da87b83b866cde15a_0 | 2026-12-17 |
 | Public Safety | [Chester County Police Stations](https://opendataphilly.org/datasets/chester-cty-police-stations/) | Chester County GIS | Hub item b8c621b0d8b645a7be41695188d826d6_0 | 2026-12-17 |
 | Public Safety | [Chester County PSAP Boundary](https://opendataphilly.org/datasets/chester-cty-psap-boundary/) | Chester County GIS | Hub item f6c2dd7c667e43388def5df805574abf_2 | 2026-12-17 |
-| Public Safety | [Commerce Safety and Emergency Grants by Hex Bin](https://opendataphilly.org/datasets/community-safety-grants-hex/) | City of Philadelphia | hex_commerce_safety_and_emergency_grants | 2026-08-28 |
-| Public Safety | [Correctional Facilities Locations](https://opendataphilly.org/datasets/correctional-facilities-locations/) | City of Philadelphia | Correctional_Facilities, Correctional_Pts | 2026-12-13 |
-| Public Safety | [Courts](https://opendataphilly.org/datasets/courts/) | City of Philadelphia | Courts | 2026-12-15 |
 | Public Safety | [Crashes data](https://opendataphilly.org/datasets/crashes/) | City of Philadelphia | COLLISION_CRASH_2016_2020, collision_crash_2018_2022, collision_crash_2019_2023, collision_crash_2020_2024 | 2026-12-13 |
-| Public Safety | [Fire Department Facilities](https://opendataphilly.org/datasets/fire-department-facilities/) | City of Philadelphia | Fire_Dept_Facilities | 2026-12-13 |
-| Public Safety | [Licenses and Inspections Unsafe Property Complaints by Hex Bins](https://opendataphilly.org/datasets/unsafe-property-by-hex-bin/) | City of Philadelphia | hex_unsafe_complaints | 2026-12-06 |
 | Public Safety | [OPS Anti Violence and Overdose Prevention Grants](https://opendataphilly.org/datasets/ops-anti-violence-and-overdose-prevention-grants/) | City of Philadelphia | ops_all_grant_awards_data, ops_grants_service_areas | 2026-12-17 |
-| Public Safety | [Police Districts](https://opendataphilly.org/datasets/police-districts/) | City of Philadelphia | Boundaries_District | 2026-12-13 |
-| Public Safety | [Police Divisions](https://opendataphilly.org/datasets/police-divisions/) | City of Philadelphia | Boundaries_Division | 2026-12-15 |
-| Public Safety | [Police Stations](https://opendataphilly.org/datasets/police-stations/) | City of Philadelphia | Police_Stations | 2026-12-13 |
-| Public Safety | [PPR Help Locators](https://opendataphilly.org/datasets/ppr-help-locators/) | City of Philadelphia | ppr_help_locators | 2026-12-13 |
-| Public Safety | [School Crossing Guards Locations](https://opendataphilly.org/datasets/school-crossing-guard-locations/) | City of Philadelphia | School_Crossing_Guards | 2026-12-13 |
 | Public Safety | [Traffic Calming Devices by Hexbins](https://opendataphilly.org/datasets/traffic-calming-devices-by-hex-bins/) | City of Philadelphia | hex_traffic_calming | 2026-12-13 |
-| Public Safety | [World Meeting of Families Secure Perimeter](https://opendataphilly.org/datasets/world-meeting-of-families-secure-perimeter/) | City of Philadelphia | Secure_Perimeter_WMoF | 2026-12-13 |
-| Public Safety | [World Meeting of Families Secure Vehicle Perimeter](https://opendataphilly.org/datasets/world-meeting-of-families-secure-vehicle-perimeter/) | City of Philadelphia | Secure_Vehicle_Perimeter_WMoF | 2026-12-13 |
 | Real Estate / Land Records | [Chester County Parcel Frontage Dimensions](https://opendataphilly.org/datasets/chester-cty-parcelfrontagedimensions/) | Chester County GIS | Hub item 00e4a029de36401187e4fc860c1a8414_0 | 2026-12-17 |
-| Real Estate / Land Records | [Market Value Assessment (MVA)](https://opendataphilly.org/datasets/market-value-assessment/) | City of Philadelphia | mva_2023 | 2026-12-13 |
 | Real Estate / Land Records | [Vacant Lot Cleanups](https://opendataphilly.org/datasets/vacant-lot-cleanups/) | City of Philadelphia | clip_vacant_lot_abatements | 2026-05-13 |
-| Transportation | [Arterial Streets](https://opendataphilly.org/datasets/arterial-streets/) | City of Philadelphia | Streets_Arterials | 2026-12-13 |
-| Transportation | [Bridge Locations](https://opendataphilly.org/datasets/bridge-locations/) | City of Philadelphia | Bridge_Locations | 2026-12-13 |
 | Transportation | [Chester County Bridges](https://opendataphilly.org/datasets/chester-cty-bridges/) | Chester County GIS | Hub item c5ad0440c4a2404fab64c8a44abecef2_0 | 2026-12-17 |
 | Transportation | [Chester County Railroad Lines](https://opendataphilly.org/datasets/chester-cty-railroad-lines/) | Chester County GIS | Hub item d43c3672eef54e0fa6fbc388ebb2a6ed_0 | 2026-12-17 |
-| Transportation | [City Owned Bridges](https://opendataphilly.org/datasets/city-owned-bridges/) | City of Philadelphia | City_Owned_Bridges | 2026-12-13 |
-| Transportation | [Curbs](https://opendataphilly.org/datasets/curbs/) | City of Philadelphia | Curbs, Curbs_No_Cartways, curblines | 2026-12-13 |
-| Transportation | [Existing Trails](https://opendataphilly.org/datasets/existing-trails/) | City of Philadelphia | Existing_Trails | 2026-12-15 |
-| Transportation | [Highway Districts](https://opendataphilly.org/datasets/highway-districts/) | City of Philadelphia | Highway_Districts, Highway_Districts_arc | 2026-12-13 |
-| Transportation | [Highway Sections](https://opendataphilly.org/datasets/highway-sections/) | City of Philadelphia | Highway_Sections | 2026-12-13 |
-| Transportation | [Highway Subsections](https://opendataphilly.org/datasets/highway-subsections/) | City of Philadelphia | Highway_Subsections, Highway_Subsections_arc | 2026-12-13 |
-| Transportation | [Intersection Controls](https://opendataphilly.org/datasets/intersection-controls/) | City of Philadelphia | Intersection_Controls | 2026-12-13 |
-| Transportation | [Paving Plan](https://opendataphilly.org/datasets/paving-plan/) | City of Philadelphia | PavingPlan2015 | 2026-12-13 |
-| Transportation | [Railroad Lines](https://opendataphilly.org/datasets/railroad-lines/) | City of Philadelphia | Rail | 2026-12-13 |
-| Transportation | [Snow Emergency Routes](https://opendataphilly.org/datasets/snow-emergency-routes/) | City of Philadelphia | SNOW_EMERGENCY_ROUTES | 2026-12-13 |
-| Transportation | [Street Lane Closure Emergency Utility Network](https://opendataphilly.org/datasets/street-lane-closure-emergency-utility-network/) | City of Philadelphia | LaneClosure_EUN_XY | 2026-12-13 |
-| Transportation | [Street Lane Closures](https://opendataphilly.org/datasets/street-lane-closures/) | City of Philadelphia | LaneClosure_Master | 2026-12-13 |
-| Transportation | [Streets Composite Layer](https://opendataphilly.org/datasets/streets-composite-layer/) | City of Philadelphia | composite | 2026-12-13 |
-| Transportation | [Traffic Calming Devices](https://opendataphilly.org/datasets/traffic-calming/) | City of Philadelphia | traffic_calming_devices | 2026-12-17 |
-| Transportation | [Traffic Districts](https://opendataphilly.org/datasets/traffic-districts/) | City of Philadelphia | Traffic_Districts, Traffic_Districts_arc | 2026-12-13 |
-| Transportation | [World Meeting of Families Traffic Box](https://opendataphilly.org/datasets/world-meeting-of-families-traffic-box/) | City of Philadelphia | WMoF_TrafficBox | 2026-12-13 |
 
 ## Route: carto
 
