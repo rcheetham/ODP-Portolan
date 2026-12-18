@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Combined Sewer Service Area",
   "description": "This layer is dissolved and queried from PWD's internal sewer shed feature class named modelsheds. The polygons in this layer are catchments for sanitary, storm and/or combined sewer flows.\n\nSource: [Combined Sewer Service Area](https://opendataphilly.org/datasets/combined-sewer-service-area/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2791691325,
+          39.891108738,
+          -75.0048177803,
+          40.0827148382
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-05-22T15:14:01Z",
+          "2025-05-22T15:14:01Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Combined Sewer Service Area",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T20:12:33Z",
+      "odp:source_updated": "2025-05-22T15:14:01Z",
+      "table:row_count": 1,
+      "odp:content_hash": "14355767449280251541:1",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 81384,
+      "file:checksum": "1220df640082014f2e5558b088de8362f3927c415dccf5c74d494be14faddcd41ed6"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "combined_sewer_service_area (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 29582,
+      "file:checksum": "1220a145cf6d4175709dd224eb2e8a0b8c0e270c4c8ca3568f3b35d1b5f0b7b7b4ae"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,52 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./combined_sewer_service_area.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 224997,
+      "file:checksum": "1220428963dfd412d27030e5c156f3a7eeb111af0560f85f3cf946a872664ea3709d",
+      "title": "Combined Sewer Service Area thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "combined_sewer_service_area"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T20:12:33Z",
+  "odp:source_updated": "2025-05-22T15:14:01Z",
+  "odp:update_frequency": "as needed",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/combined-sewer-service-area/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "type",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 1
 }

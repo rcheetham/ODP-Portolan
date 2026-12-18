@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Storefront Improvement Program Grants Disbursed (by hex bin)",
   "description": "This data set reflects the recipients, award amounts, and project sites for grant money disbursed by the Philadelphia Commerce Department for the Storefront Improvement Program whereby businesses are provided the funds to improve the exterior of their storefront. This collection mirrors the `hex_storefront_improvement` service of the dataset.\n\nSource: [Storefront Improvement Program Grants Disbursed](https://opendataphilly.org/datasets/storefront-improvement-program-grants-disbursed/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2706333375,
+          39.9151091147,
+          -75.0112509112,
+          40.0823550054
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-06-23T21:42:58Z",
+          "2026-06-23T21:42:58Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Storefront Improvement Program Grants Disbursed (by hex bin)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T20:12:33Z",
+      "odp:source_updated": "2026-06-23T21:42:58Z",
+      "table:row_count": 315,
+      "odp:content_hash": "2985095540497387095257:315",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 38376,
+      "file:checksum": "122050f62ec2372bb85c6afbb8e26e11ff6112246ec97652e248f85e14a5a1b2e0d3"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "hex_storefront_improvement (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 50489,
+      "file:checksum": "12203bc4cf772c9111bad9dbe4658c5320cac6c038d7f31a801c1b9d7fbd8f8b5e83"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,60 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./hex_storefront_improvement.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 241177,
+      "file:checksum": "1220b66c79f83949de57978e3b65509fb3edb93486defc7ad206c1b015294e11932f",
+      "title": "Storefront Improvement Program Grants Disbursed (by hex bin) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "hex_storefront_improvement"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T20:12:33Z",
+  "odp:source_updated": "2026-06-23T21:42:58Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/storefront-improvement-program-grants-disbursed/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "grid_id",
+      "type": "string"
+    },
+    {
+      "name": "count_",
+      "type": "int32"
+    },
+    {
+      "name": "sum_",
+      "type": "double"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 315
 }

@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Philadelphia Business Lending Network Incentive Grant Program",
   "description": "Philadelphia Business Lending Network (PBLN) Incentive Grant Program is an initiative to enable undercapitalized business owners to get a loan for business startup, growth, or purchase of commercial property. This program builds on the innovative Philadelphia Business Lending Network to provide additional funds in the form of grants to qualifying low-to-moderate income small businesses who obtain loans through the members of Philadelphia Business Lending Network.\n\nSource: [Philadelphia Business Lending Network Incentive Grant Program](https://opendataphilly.org/datasets/pbln-program-grants/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2494765414,
+          39.8927955598,
+          -74.9750965135,
+          40.1004935422
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-09-12T08:21:08Z",
+          "2026-09-12T08:21:08Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Philadelphia Business Lending Network Incentive Grant Program",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T20:12:33Z",
+      "odp:source_updated": "2026-09-12T08:21:08Z",
+      "table:row_count": 149,
+      "odp:content_hash": "1370919733027814453408:149",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 13851,
+      "file:checksum": "1220fb9ed3885f6ded64510ca45232276905510414aa5a96578ca5fff48064df63b3"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "pbln_incentive_grants (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 71018,
+      "file:checksum": "122000442956b229ed84b60b05adc3672ecb19bdb263f8724a873cf6862b689ef383"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,64 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pbln_incentive_grants.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 239066,
+      "file:checksum": "1220e6dd2ff51a94bcdde2d6b754b52fb5126309e12061c26718931c948e730b580d",
+      "title": "Philadelphia Business Lending Network Incentive Grant Program thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pbln_incentive_grants"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T20:12:33Z",
+  "odp:source_updated": "2026-09-12T08:21:08Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pbln-program-grants/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "busines_name",
+      "type": "string"
+    },
+    {
+      "name": "business_address",
+      "type": "string"
+    },
+    {
+      "name": "zip_code",
+      "type": "int32"
+    },
+    {
+      "name": "grant_amount",
+      "type": "int32"
+    },
+    {
+      "name": "disbursement_date",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "fiscal_year",
+      "type": "int32"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 149
 }

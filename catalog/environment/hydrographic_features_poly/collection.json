@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Hydrology (areas)",
   "description": "Locations of surface water features (rivers, creeks, ponds, reservoirs) and water beneath city bridges and adjacent to city borders. Separate files are available for each waterbody (and watershed) in KML form, or as a whole in Shapefile form. This collection mirrors the `Hydrographic_Features_Poly` service of the dataset.\n\nSource: [Hydrology](https://opendataphilly.org/datasets/hydrology/) on OpenDataPhilly.",
@@ -37,18 +38,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -76.1846215131,
+          38.7667021051,
+          -74.7187058658,
+          40.6659321845
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-09-23T20:03:10Z",
+          "2026-09-23T20:03:10Z"
         ]
       ]
     }
@@ -111,7 +112,17 @@
       "title": "Hydrology (areas)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T20:12:33Z",
+      "odp:source_updated": "2026-09-23T20:03:10Z",
+      "table:row_count": 7979,
+      "odp:content_hash": "73687239185143510676292:7979",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 6551394,
+      "file:checksum": "122026d6e2adadd42c498d7a3d51e5e53275a64496c233d96af74d794c1ab359af91"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -128,7 +139,9 @@
       "title": "hydrographic_features_poly (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 3498681,
+      "file:checksum": "122070a7bd4ebfca6c329e8a5e88f73d28f3f99d4facfdb1aab7e83d444ac03cd6f8"
     },
     "documentation": {
       "href": "./README.md",
@@ -136,10 +149,152 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./hydrographic_features_poly.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 144423,
+      "file:checksum": "1220f1ce426e99f2f02981cb06908dca1bb915b48b0074e2ee7336e49b4a7bd8ab7c",
+      "title": "Hydrology (areas) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "hydrographic_features_poly"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T20:12:33Z",
+  "odp:source_updated": "2026-09-23T20:03:10Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/hydrology/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "creek_name",
+      "type": "string"
+    },
+    {
+      "name": "muni",
+      "type": "string"
+    },
+    {
+      "name": "county",
+      "type": "string"
+    },
+    {
+      "name": "watershed",
+      "type": "string"
+    },
+    {
+      "name": "subshed",
+      "type": "string"
+    },
+    {
+      "name": "label",
+      "type": "string"
+    },
+    {
+      "name": "segment_id",
+      "type": "string"
+    },
+    {
+      "name": "reach_id",
+      "type": "string"
+    },
+    {
+      "name": "inf1",
+      "type": "string"
+    },
+    {
+      "name": "inf2",
+      "type": "string"
+    },
+    {
+      "name": "inf3",
+      "type": "string"
+    },
+    {
+      "name": "inf4",
+      "type": "string"
+    },
+    {
+      "name": "inf_id",
+      "type": "string"
+    },
+    {
+      "name": "source",
+      "type": "string"
+    },
+    {
+      "name": "gnis_name",
+      "type": "string"
+    },
+    {
+      "name": "gnis_id",
+      "type": "string"
+    },
+    {
+      "name": "mon_id",
+      "type": "string"
+    },
+    {
+      "name": "restoration_id",
+      "type": "string"
+    },
+    {
+      "name": "order_shreve",
+      "type": "int16"
+    },
+    {
+      "name": "order_strahler",
+      "type": "int16"
+    },
+    {
+      "name": "ureachid",
+      "type": "string"
+    },
+    {
+      "name": "facilityid",
+      "type": "string"
+    },
+    {
+      "name": "editor",
+      "type": "string"
+    },
+    {
+      "name": "edit_date",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "notes",
+      "type": "string"
+    },
+    {
+      "name": "rivermile",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 7979
 }

@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Voter Election Registration and Turnout (by division)",
   "description": "The current dataset captures voter registration counts and voter 'turnout', or the percentage of registered voters who voted in each election, since 2015. The data is aggregated at various levels including the political precinct (division), political ward, and city-wide and shows results for different elections (primary, general, special). This collection mirrors the `election_turnout_division` service of the dataset.\n\nSource: [Voter Election Registration and Turnout](https://opendataphilly.org/datasets/voter-turnout/) on OpenDataPhilly.",
@@ -44,8 +45,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-06-23T21:42:15Z",
+          "2026-06-23T21:42:15Z"
         ]
       ]
     }
@@ -100,7 +101,17 @@
       "title": "Voter Election Registration and Turnout (by division)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T20:12:33Z",
+      "odp:source_updated": "2026-06-23T21:42:15Z",
+      "table:row_count": 34657,
+      "odp:content_hash": "320030220834397431353466:34657",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 324677,
+      "file:checksum": "1220294b9dee590bbc52057fa2382744320b24871a6326c7222e887761b597a24e74"
     },
     "documentation": {
       "href": "./README.md",
@@ -109,5 +120,57 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-18",
+  "updated": "2026-12-18T20:12:33Z",
+  "odp:source_updated": "2026-06-23T21:42:15Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/voter-turnout/",
+  "table:columns": [
+    {
+      "name": "election_name",
+      "type": "string"
+    },
+    {
+      "name": "election_date",
+      "type": "string"
+    },
+    {
+      "name": "precinct_code",
+      "type": "string"
+    },
+    {
+      "name": "precinct_name",
+      "type": "string"
+    },
+    {
+      "name": "ward",
+      "type": "string"
+    },
+    {
+      "name": "division",
+      "type": "string"
+    },
+    {
+      "name": "total_votes",
+      "type": "int32"
+    },
+    {
+      "name": "registered_voters_as_of",
+      "type": "string"
+    },
+    {
+      "name": "registered_voters",
+      "type": "int32"
+    },
+    {
+      "name": "turnout",
+      "type": "int32"
+    },
+    {
+      "name": "objectid",
+      "type": "int32"
+    }
+  ],
+  "table:row_count": 34657
 }

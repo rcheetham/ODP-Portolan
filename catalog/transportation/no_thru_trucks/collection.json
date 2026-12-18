@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Non-Thru Streets for Trucks",
   "description": "To map streets with no through trucks in the City of Philadelphia.\n\nSource: [Non-Thru Streets for Trucks](https://opendataphilly.org/datasets/non-thru-streets-for-trucks/) on OpenDataPhilly.",
@@ -38,18 +39,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2534836036,
+          39.8988239982,
+          -74.9656106454,
+          40.1372721257
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-09-29T11:40:56Z",
+          "2026-09-29T11:40:56Z"
         ]
       ]
     }
@@ -112,7 +113,17 @@
       "title": "Non-Thru Streets for Trucks",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T20:12:33Z",
+      "odp:source_updated": "2026-09-29T11:40:56Z",
+      "table:row_count": 2737,
+      "odp:content_hash": "25303548763892321080293:2737",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 212712,
+      "file:checksum": "12204d091b51e16f9d0b14f050d85b7616fa6f2f68640a3b4a10ebccf0b3cd6d0bb2"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -129,7 +140,9 @@
       "title": "no_thru_trucks (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 625311,
+      "file:checksum": "12205cae8fc1b3988fe8736c8fef14571354f52ea5a78fa70744915717651696a614"
     },
     "documentation": {
       "href": "./README.md",
@@ -137,10 +150,80 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./no_thru_trucks.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 168563,
+      "file:checksum": "1220595bf610eb71e498983d3bab44ef2928c42462259e15dcfa976fddc9ad397cca",
+      "title": "Non-Thru Streets for Trucks thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "no_thru_trucks"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T20:12:33Z",
+  "odp:source_updated": "2026-09-29T11:40:56Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/non-thru-streets-for-trucks/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "on_",
+      "type": "string"
+    },
+    {
+      "name": "from_",
+      "type": "string"
+    },
+    {
+      "name": "to_",
+      "type": "string"
+    },
+    {
+      "name": "year",
+      "type": "string"
+    },
+    {
+      "name": "seg_id",
+      "type": "int32"
+    },
+    {
+      "name": "st_code",
+      "type": "int32"
+    },
+    {
+      "name": "oneway",
+      "type": "string"
+    },
+    {
+      "name": "st_name",
+      "type": "string"
+    },
+    {
+      "name": "stname",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 2737
 }

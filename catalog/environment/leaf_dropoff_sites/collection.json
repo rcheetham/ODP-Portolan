@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Leaf Dropoff Sites",
   "description": "Bagged leaf dropoff locations operated by the Streets Department during 7-week period in autumn.\n\nSource: [Leaf Dropoff Sites](https://opendataphilly.org/datasets/leaf-dropoff-sites/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2396703442,
+          39.9144674922,
+          -75.0767281121,
+          40.0746705609
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-10-15T17:07:46Z",
+          "2026-10-15T17:07:46Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Leaf Dropoff Sites",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T20:12:33Z",
+      "odp:source_updated": "2026-10-15T17:07:46Z",
+      "table:row_count": 15,
+      "odp:content_hash": "127272115660296200013:15",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 4346,
+      "file:checksum": "1220d317e4281eab17e1cc947b5ed57c7757d35a93aef81b050d3d36d36541ea2209"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "leaf_dropoff_sites (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 5367,
+      "file:checksum": "1220b7a5965b7a4c113c0d346e23b037b3ddbe31f29d772e03f6845da76be9100f4d"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,68 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./leaf_dropoff_sites.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 218088,
+      "file:checksum": "12208b79cc3f8a09e9656934b7764d643c640bc5498a1dbb654313b558dc8422cd62",
+      "title": "Leaf Dropoff Sites thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "leaf_dropoff_sites"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T20:12:33Z",
+  "odp:source_updated": "2026-10-15T17:07:46Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/leaf-dropoff-sites/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "arc_single_line_input",
+      "type": "string"
+    },
+    {
+      "name": "drop_off_location",
+      "type": "string"
+    },
+    {
+      "name": "gis_streets_leaf_dropoff_sites_",
+      "type": "string"
+    },
+    {
+      "name": "time",
+      "type": "string"
+    },
+    {
+      "name": "dates",
+      "type": "string"
+    },
+    {
+      "name": "exceptions",
+      "type": "string"
+    },
+    {
+      "name": "area",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 15
 }

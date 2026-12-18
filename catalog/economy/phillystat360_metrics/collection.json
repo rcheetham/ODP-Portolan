@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Metrics for Philly Stat 360",
   "description": "Aggregated data used to populate cards and charts on the Philly Stat 360 dashbaord.\n\nSource: [Metrics for Philly Stat 360](https://opendataphilly.org/datasets/phillystat360-metrics/) on OpenDataPhilly.",
@@ -49,8 +50,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-11-30T21:52:52Z",
+          "2026-11-30T21:52:52Z"
         ]
       ]
     }
@@ -105,7 +106,17 @@
       "title": "Metrics for Philly Stat 360",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T20:12:33Z",
+      "odp:source_updated": "2026-11-30T21:52:52Z",
+      "table:row_count": 5428,
+      "odp:content_hash": "49569808896927090756154:5428",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 74832,
+      "file:checksum": "1220bbc52ff9ef0636ca5489a6434102de430e7e802c887bf5e6eb9e576586c47665"
     },
     "documentation": {
       "href": "./README.md",
@@ -114,5 +125,69 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-18",
+  "updated": "2026-12-18T20:12:33Z",
+  "odp:source_updated": "2026-11-30T21:52:52Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/phillystat360-metrics/",
+  "table:columns": [
+    {
+      "name": "objectid",
+      "type": "int32"
+    },
+    {
+      "name": "metricid",
+      "type": "int32"
+    },
+    {
+      "name": "parentmetricid",
+      "type": "int32"
+    },
+    {
+      "name": "metric",
+      "type": "string"
+    },
+    {
+      "name": "period",
+      "type": "string"
+    },
+    {
+      "name": "periodstartdate",
+      "type": "timestamp[ms, tz=UTC]"
+    },
+    {
+      "name": "value",
+      "type": "double"
+    },
+    {
+      "name": "target",
+      "type": "double"
+    },
+    {
+      "name": "unit",
+      "type": "string"
+    },
+    {
+      "name": "unitlabel",
+      "type": "string"
+    },
+    {
+      "name": "targetmet",
+      "type": "int32"
+    },
+    {
+      "name": "targettype",
+      "type": "string"
+    },
+    {
+      "name": "benchmark",
+      "type": "double"
+    },
+    {
+      "name": "comments",
+      "type": "string"
+    }
+  ],
+  "table:row_count": 5428
 }

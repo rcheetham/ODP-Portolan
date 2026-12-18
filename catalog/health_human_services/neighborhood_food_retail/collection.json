@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Neighborhood Food Retail",
   "description": "This dataset is derived from the Neighborhood Food Retail in Philadelphia report. The report, and accompanying online resource gallery, looks at neighborhood availability of \"high-produce supply stores” (e.g., supermarkets, produce stores, farmers’ markets) in relation to “low-produce supply stores” (like dollar stores, pharmacies, and convenience stores).\n\nSource: [Neighborhood Food Retail](https://opendataphilly.org/datasets/neighborhood-food-retail/) on OpenDataPhilly.",
@@ -37,18 +38,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.280308284,
+          39.8674718624,
+          -74.9557485621,
+          40.137934841
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-05-29T21:23:17Z",
+          "2025-05-29T21:23:17Z"
         ]
       ]
     }
@@ -111,7 +112,17 @@
       "title": "Neighborhood Food Retail",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T20:12:33Z",
+      "odp:source_updated": "2025-05-29T21:23:17Z",
+      "table:row_count": 1336,
+      "odp:content_hash": "12266147951941483193606:1336",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 550448,
+      "file:checksum": "12203507530d6e78d961ff510d149855711c2e9f314b2ee8147b54bd0d71b977e5a1"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -128,7 +139,9 @@
       "title": "neighborhood_food_retail (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 1064928,
+      "file:checksum": "1220eabf814e3ac4d52d6efb8c01b2d5d5f8b4f6545ff5bd8973414e205327131867"
     },
     "documentation": {
       "href": "./README.md",
@@ -136,10 +149,100 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./neighborhood_food_retail.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 297474,
+      "file:checksum": "122073b61fd5619308ab6893fa735f82522eaf57ee1220358b0b756c09f2f684b1c8",
+      "title": "Neighborhood Food Retail thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "neighborhood_food_retail"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T20:12:33Z",
+  "odp:source_updated": "2025-05-29T21:23:17Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/neighborhood-food-retail/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "geoid10",
+      "type": "string"
+    },
+    {
+      "name": "non_residential",
+      "type": "string"
+    },
+    {
+      "name": "total_lpss",
+      "type": "double"
+    },
+    {
+      "name": "lpss_per1000",
+      "type": "double"
+    },
+    {
+      "name": "total_hpss",
+      "type": "double"
+    },
+    {
+      "name": "hpss_per1000",
+      "type": "double"
+    },
+    {
+      "name": "pct_hpss",
+      "type": "double"
+    },
+    {
+      "name": "hpss_access",
+      "type": "string"
+    },
+    {
+      "name": "supermarket_access",
+      "type": "string"
+    },
+    {
+      "name": "pct_vehicle_availability",
+      "type": "double"
+    },
+    {
+      "name": "total_restaurants",
+      "type": "double"
+    },
+    {
+      "name": "pct_poverty",
+      "type": "double"
+    },
+    {
+      "name": "high_poverty",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 1336
 }

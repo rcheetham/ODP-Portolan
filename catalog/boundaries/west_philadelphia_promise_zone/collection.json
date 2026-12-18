@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "West Philadelphia Promise Zone",
   "description": "Area designated by the U.S. Department of Housing and Urban Development deeming West Philadelphia as a Promise Zone.\n\nSource: [West Philadelphia Promise Zone](https://opendataphilly.org/datasets/west-philadelphia-promise-zone/) on OpenDataPhilly.",
@@ -38,18 +39,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2174850037,
+          39.9530869631,
+          -75.1799608481,
+          39.9752683184
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-06-25T18:21:35Z",
+          "2025-06-25T18:21:35Z"
         ]
       ]
     }
@@ -112,7 +113,17 @@
       "title": "West Philadelphia Promise Zone",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T20:12:33Z",
+      "odp:source_updated": "2025-06-25T18:21:35Z",
+      "table:row_count": 1,
+      "odp:content_hash": "5023815943484290960:1",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 6522,
+      "file:checksum": "1220d7a4432ca00b0a2f409cffceb7add489684186717182a53583ba911ee7bac9b7"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -129,7 +140,9 @@
       "title": "west_philadelphia_promise_zone (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 2581,
+      "file:checksum": "12202f3cc0a54eceb77dcabf7279b7622adb23c5aa695a7479e27c6c659e10feb472"
     },
     "documentation": {
       "href": "./README.md",
@@ -137,10 +150,48 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./west_philadelphia_promise_zone.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 152017,
+      "file:checksum": "1220f90ae6383fd2a48df45369b87c18f7371349d867375e991fd16747ceeb5b46ac",
+      "title": "West Philadelphia Promise Zone thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "west_philadelphia_promise_zone"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T20:12:33Z",
+  "odp:source_updated": "2025-06-25T18:21:35Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/west-philadelphia-promise-zone/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 1
 }

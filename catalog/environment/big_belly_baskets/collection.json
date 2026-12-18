@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Big Belly Waste Baskets (Trash Bins)",
   "description": "Big Belly brand waste baskets maintained/collected by the City of Philadelphia.\n\nSource: [Big Belly Waste Baskets](https://opendataphilly.org/datasets/big-belly-waste-baskets-trash-bins/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -103.320431667,
+          20.571463333,
+          -74.965705,
+          40.123838333
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-13T02:22:41Z",
+          "2026-12-13T02:22:41Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Big Belly Waste Baskets (Trash Bins)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T20:12:33Z",
+      "odp:source_updated": "2026-12-13T02:22:41Z",
+      "table:row_count": 1948,
+      "odp:content_hash": "18117939050939935328026:1948",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 75431,
+      "file:checksum": "122018db47262964fe1168fd2eb98e2aed4e3a285483f4b1024842b6aa2d0c9cad67"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "big_belly_baskets (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 444725,
+      "file:checksum": "12207d0273141271acbe7c6ef5a6b9af11d59599a50b44ec520b79a36013c5449f62"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,52 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./big_belly_baskets.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 202925,
+      "file:checksum": "1220be6ee33e1fc2678e4bf525cd51ce66c0c02558a00927b24c60c104836a41b8d0",
+      "title": "Big Belly Waste Baskets (Trash Bins) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "big_belly_baskets"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T20:12:33Z",
+  "odp:source_updated": "2026-12-13T02:22:41Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/big-belly-waste-baskets-trash-bins/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "serialnumber",
+      "type": "double"
+    },
+    {
+      "name": "description",
+      "type": "string"
+    },
+    {
+      "name": "first_in_service",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 1948
 }

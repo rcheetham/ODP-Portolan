@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PWD Geotechnical Tests",
   "description": "BACKGROUND - The objective of geotechnical testing is to help determine the suitability of a site for green stormwater infrastructure. The tests are used to calculate infiltration rates at proposed green infrastructure locations and evaluate the lithology at depths sufficient to identify any hydraulically limiting layers that would inhibit vertical infiltration and potentially cause lateral flow.\n\nSource: [PWD Geotechnical Tests](https://opendataphilly.org/datasets/pwd-geotechnical-tests/) on OpenDataPhilly.",
@@ -37,18 +38,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2683086535,
+          39.8874519826,
+          -75.0077846964,
+          40.0801104684
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-11-29T05:22:45Z",
+          "2026-11-29T05:22:45Z"
         ]
       ]
     }
@@ -111,7 +112,17 @@
       "title": "PWD Geotechnical Tests",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T20:12:33Z",
+      "odp:source_updated": "2026-11-29T05:22:45Z",
+      "table:row_count": 6002,
+      "odp:content_hash": "54906795235949148370825:6002",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 544663,
+      "file:checksum": "1220d627db019938145c25c50043182e56a4200bb7c7eea113441bd035d935542c0a"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -128,7 +139,9 @@
       "title": "pwd_geotechnical_tests (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 5812646,
+      "file:checksum": "12200cbfc5986c401c4f2918d2542a13cd4a028bc1c9ebb57930bb6305f0af5ed49c"
     },
     "documentation": {
       "href": "./README.md",
@@ -136,10 +149,96 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pwd_geotechnical_tests.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 144078,
+      "file:checksum": "1220a469d1156b2ef21cacc819928c77c78b1fe4082e8c6f3810f3626c2e35dcb62c",
+      "title": "PWD Geotechnical Tests thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pwd_geotechnical_tests"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T20:12:33Z",
+  "odp:source_updated": "2026-11-29T05:22:45Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pwd-geotechnical-tests/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "subtype",
+      "type": "int32"
+    },
+    {
+      "name": "x_coord",
+      "type": "double"
+    },
+    {
+      "name": "y_coord",
+      "type": "double"
+    },
+    {
+      "name": "facilityid",
+      "type": "string"
+    },
+    {
+      "name": "testtype",
+      "type": "string"
+    },
+    {
+      "name": "testdate",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "testhead",
+      "type": "double"
+    },
+    {
+      "name": "testheadtype",
+      "type": "string"
+    },
+    {
+      "name": "testdepth",
+      "type": "double"
+    },
+    {
+      "name": "observedrate",
+      "type": "double"
+    },
+    {
+      "name": "reducedrate",
+      "type": "double"
+    },
+    {
+      "name": "bedrockdepth",
+      "type": "double"
+    },
+    {
+      "name": "groundwaterdepth",
+      "type": "double"
+    },
+    {
+      "name": "soil_desc",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 6002
 }

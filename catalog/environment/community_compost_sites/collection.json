@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Community Compost Network Site",
   "description": "Community compost network sites located throughout the City of Philadelphia.\n\nSource: [Community Compost Network Site](https://opendataphilly.org/datasets/community-compost-network-site/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2397943252,
+          39.894869009,
+          -75.1000403413,
+          40.0576441453
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-05-15T20:26:19Z",
+          "2026-05-15T20:26:19Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Community Compost Network Site",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T20:12:33Z",
+      "odp:source_updated": "2026-05-15T20:26:19Z",
+      "table:row_count": 21,
+      "odp:content_hash": "195572692315767417069:21",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 7534,
+      "file:checksum": "12201cf9fdc2b8c48443a376cea0902a45e9b3e036da8b2f8434629a478ba7f8d147"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "community_compost_sites (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 18850,
+      "file:checksum": "1220aee49e8e643bccef60bc4136e6907738295cbeb33737b6d229f928ab111f019d"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,92 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./community_compost_sites.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 221506,
+      "file:checksum": "122038e46d9d9d2c8b4f8b2a930e0dfbb5b8435a88ce16e4df873e081961fedcbe30",
+      "title": "Community Compost Network Site thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "community_compost_sites"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T20:12:33Z",
+  "odp:source_updated": "2026-05-15T20:26:19Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/community-compost-network-site/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "site_name",
+      "type": "string"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "city",
+      "type": "string"
+    },
+    {
+      "name": "state",
+      "type": "string"
+    },
+    {
+      "name": "zip_code",
+      "type": "string"
+    },
+    {
+      "name": "contact_email",
+      "type": "string"
+    },
+    {
+      "name": "contact_website",
+      "type": "string"
+    },
+    {
+      "name": "site_description",
+      "type": "string"
+    },
+    {
+      "name": "site_status",
+      "type": "string"
+    },
+    {
+      "name": "compost_site_type",
+      "type": "string"
+    },
+    {
+      "name": "access_information",
+      "type": "string"
+    },
+    {
+      "name": "council_district",
+      "type": "string"
+    },
+    {
+      "name": "comments",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 21
 }

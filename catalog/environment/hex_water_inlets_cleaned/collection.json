@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Cleaned Water Inlets by Hex Bin",
   "description": "Count of water inlets cleaned, aggregated using the H3 resolution 9 hex bins for visualization for Philly Stat 360.\n\nSource: [Cleaned Water Inlets by Hex Bin](https://opendataphilly.org/datasets/pwd-inlets-cleaned/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2809752186,
+          39.8750443436,
+          -74.9570290541,
+          40.1394027788
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-18T08:02:41Z",
+          "2026-12-18T08:02:41Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Cleaned Water Inlets by Hex Bin",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T20:12:33Z",
+      "odp:source_updated": "2026-12-18T08:02:41Z",
+      "table:row_count": 2869,
+      "odp:content_hash": "26566209743028003579810:2869",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 245610,
+      "file:checksum": "12208bbb1805f056ff69dc5d32dc9f28727f142753727ce67f13d84e84fe5d9081f1"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "hex_water_inlets_cleaned (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 366781,
+      "file:checksum": "12205d59c693053de8aaf64cef71f2616a4187e091cb950687340aef4f59b4a36cc6"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,60 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./hex_water_inlets_cleaned.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 316593,
+      "file:checksum": "1220254f53173e4cfdaec487f3e3b20ecb2819edad32dd14c108cd8ad0eb029dd268",
+      "title": "Cleaned Water Inlets by Hex Bin thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "hex_water_inlets_cleaned"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T20:12:33Z",
+  "odp:source_updated": "2026-12-18T08:02:41Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pwd-inlets-cleaned/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "starting_date",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "inlets_cleaned",
+      "type": "int32"
+    },
+    {
+      "name": "grid_id",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 2869
 }

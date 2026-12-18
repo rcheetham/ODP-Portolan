@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Redevelopment Certified Areas",
   "description": "Development certified areas, i.e. areas deemed blighted and eligible for urban renewal by the Philadelphia City Planning Commission under the amended Pennsylvania Urban Redevelopment Law.\n\nSource: [Redevelopment Certified Areas](https://opendataphilly.org/datasets/redevelopment-certified-areas/) on OpenDataPhilly.",
@@ -37,18 +38,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.26512752,
+          39.8759597566,
+          -75.015413483,
+          40.08466083
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-08-20T19:18:07Z",
+          "2025-08-20T19:18:07Z"
         ]
       ]
     }
@@ -111,7 +112,17 @@
       "title": "Redevelopment Certified Areas",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T20:12:33Z",
+      "odp:source_updated": "2025-08-20T19:18:07Z",
+      "table:row_count": 71,
+      "odp:content_hash": "662453596617612887212:71",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 104317,
+      "file:checksum": "1220cd2b58ae6cbb2be6dadd940af8109bb98d104d81a24420a9c501ef5ee1c84b9e"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -128,7 +139,9 @@
       "title": "redevelopment_certified_areas (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 101486,
+      "file:checksum": "1220488afd924c067bfa96273d16ed6314f7c2345927574966c20dca1b27884c81ba"
     },
     "documentation": {
       "href": "./README.md",
@@ -136,10 +149,96 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./redevelopment_certified_areas.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 241981,
+      "file:checksum": "122039c265fcab549f0df53f93493b264c0e28717b43d1a157c7ce92d190e1e0d4db",
+      "title": "Redevelopment Certified Areas thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "redevelopment_certified_areas"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T20:12:33Z",
+  "odp:source_updated": "2025-08-20T19:18:07Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/redevelopment-certified-areas/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "area_manual",
+      "type": "double"
+    },
+    {
+      "name": "perimeter",
+      "type": "double"
+    },
+    {
+      "name": "name",
+      "type": "string"
+    },
+    {
+      "name": "year",
+      "type": "string"
+    },
+    {
+      "name": "correspredevplan",
+      "type": "string"
+    },
+    {
+      "name": "planningdistrict",
+      "type": "string"
+    },
+    {
+      "name": "field",
+      "type": "string"
+    },
+    {
+      "name": "status",
+      "type": "string"
+    },
+    {
+      "name": "type",
+      "type": "string"
+    },
+    {
+      "name": "field_1",
+      "type": "string"
+    },
+    {
+      "name": "expireyear",
+      "type": "int32"
+    },
+    {
+      "name": "mostrecentrecert",
+      "type": "int32"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 71
 }

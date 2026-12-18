@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Storefront Improvement Program Grants Disbursed",
   "description": "This data set reflects the recipients, award amounts, and project sites for grant money disbursed by the Philadelphia Commerce Department for the Storefront Improvement Program whereby businesses are provided the funds to improve the exterior of their storefront. This collection mirrors the `Storefront_Improvement` service of the dataset.\n\nSource: [Storefront Improvement Program Grants Disbursed](https://opendataphilly.org/datasets/storefront-improvement-program-grants-disbursed/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.268179,
+          39.9167688598,
+          -75.0123318393,
+          40.0803003577
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-18T00:22:37Z",
+          "2026-12-18T00:22:37Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Storefront Improvement Program Grants Disbursed",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T20:12:33Z",
+      "odp:source_updated": "2026-12-18T00:22:37Z",
+      "table:row_count": 1036,
+      "odp:content_hash": "9415268259585568634133:1036",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 72507,
+      "file:checksum": "1220903465c03922c937fa74274eb628fa9a8daf5411197920993d525d802f39ed9b"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "storefront_improvement (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 595200,
+      "file:checksum": "1220b5cef25da73471450686818d3e4cb73209d50eca74e345f5bba0d1cecb17710b"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,68 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./storefront_improvement.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 202340,
+      "file:checksum": "1220d1f1cc1717b545965b7b8d64e713eab3d2a69dd30a8043882bf0fa6a42777098",
+      "title": "Storefront Improvement Program Grants Disbursed thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "storefront_improvement"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T20:12:33Z",
+  "odp:source_updated": "2026-12-18T00:22:37Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/storefront-improvement-program-grants-disbursed/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "user_business_name",
+      "type": "string"
+    },
+    {
+      "name": "user_business_address",
+      "type": "string"
+    },
+    {
+      "name": "user_project_cost",
+      "type": "double"
+    },
+    {
+      "name": "user_invoice_approval_date",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "user_grant_amount",
+      "type": "double"
+    },
+    {
+      "name": "zip_code",
+      "type": "int32"
+    },
+    {
+      "name": "fiscal_year",
+      "type": "int32"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 1036
 }

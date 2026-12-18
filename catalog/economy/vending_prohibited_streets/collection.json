@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Vending Prohibited Streets",
   "description": "Streets where vending is prohibited. Used citywide as base layer for many purposes/applications.\n\nSource: [Vending Prohibited Streets](https://opendataphilly.org/datasets/vending-prohibited-streets/) on OpenDataPhilly.",
@@ -37,18 +38,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2735747894,
+          39.8874328872,
+          -74.9587628842,
+          40.1101411471
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-08-25T16:17:43Z",
+          "2025-08-25T16:17:43Z"
         ]
       ]
     }
@@ -111,7 +112,17 @@
       "title": "Vending Prohibited Streets",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T20:12:33Z",
+      "odp:source_updated": "2025-08-25T16:17:43Z",
+      "table:row_count": 790,
+      "odp:content_hash": "7183954115408886377799:790",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 103267,
+      "file:checksum": "1220403fe00b93506c3822ad9033a82d61f0111d0af8040d8a8eb1cd1be72c8b78be"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -128,7 +139,9 @@
       "title": "vending_prohibited_streets (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 254439,
+      "file:checksum": "1220ec85d1e3fbd3787e573a7d952d7069edd261e64426e295bd0dd99601e4ad3252"
     },
     "documentation": {
       "href": "./README.md",
@@ -136,10 +149,80 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./vending_prohibited_streets.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 252200,
+      "file:checksum": "122077a2397d360067e81af2cfcd316499957a279e6171fe8e8dc10b840b5d2e28e8",
+      "title": "Vending Prohibited Streets thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "vending_prohibited_streets"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T20:12:33Z",
+  "odp:source_updated": "2025-08-25T16:17:43Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/vending-prohibited-streets/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "st_type",
+      "type": "string"
+    },
+    {
+      "name": "stname",
+      "type": "string"
+    },
+    {
+      "name": "name",
+      "type": "string"
+    },
+    {
+      "name": "st_side",
+      "type": "string"
+    },
+    {
+      "name": "code_ref",
+      "type": "string"
+    },
+    {
+      "name": "cross_ref",
+      "type": "string"
+    },
+    {
+      "name": "remarks",
+      "type": "string"
+    },
+    {
+      "name": "area_1",
+      "type": "string"
+    },
+    {
+      "name": "code__section_link",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 790
 }

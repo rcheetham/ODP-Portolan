@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Tobacco-Free School Zones (parcels in the zones)",
   "description": "Tobacco-free school zones included in the tobacco retailing regulations. This part of the regulation prohibits new tobacco retailer permits within 500 feet of any K-12 school property parcel. This collection mirrors the `ParcelsIntersectTobFreeZone` service of the dataset.\n\nSource: [Tobacco-Free School Zones](https://opendataphilly.org/datasets/tobacco-free-school-zones/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2702801867,
+          39.8910737332,
+          -74.9608709563,
+          40.1328317584
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-08-18T22:04:05Z",
+          "2025-08-18T22:04:05Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Tobacco-Free School Zones (parcels in the zones)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T20:12:33Z",
+      "odp:source_updated": "2025-08-18T22:04:05Z",
+      "table:row_count": 171627,
+      "odp:content_hash": "1582362848280461073851878:171627",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 17794661,
+      "file:checksum": "12201965abda03fe9fb0aa7dd4eabc093e005a25d3c9964a7a1b0840ab58b8b66867"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "parcels_in_tobacco_free_zones (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 37980482,
+      "file:checksum": "1220f1eebd49a7de14b544b569016af704b7619e7e531fd37a57181722bc45a5922c"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,64 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./parcels_in_tobacco_free_zones.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 295550,
+      "file:checksum": "122086876b5f2a0fecbdd9828b491a441b24f9d3cc018e74a288fed66d18c22ae9a9",
+      "title": "Tobacco-Free School Zones (parcels in the zones) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "parcels_in_tobacco_free_zones"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T20:12:33Z",
+  "odp:source_updated": "2025-08-18T22:04:05Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/tobacco-free-school-zones/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "parcelid",
+      "type": "int32"
+    },
+    {
+      "name": "tencode",
+      "type": "string"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "brt_id",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 171627
 }

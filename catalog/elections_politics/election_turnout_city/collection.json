@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Voter Election Registration and Turnout (citywide)",
   "description": "The current dataset captures voter registration counts and voter 'turnout', or the percentage of registered voters who voted in each election, since 2015. The data is aggregated at various levels including the political precinct (division), political ward, and city-wide and shows results for different elections (primary, general, special). This collection mirrors the `election_turnout_city` service of the dataset.\n\nSource: [Voter Election Registration and Turnout](https://opendataphilly.org/datasets/voter-turnout/) on OpenDataPhilly.",
@@ -44,8 +45,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-06-23T21:21:13Z",
+          "2026-06-23T21:21:13Z"
         ]
       ]
     }
@@ -100,7 +101,17 @@
       "title": "Voter Election Registration and Turnout (citywide)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T20:12:33Z",
+      "odp:source_updated": "2026-06-23T21:21:13Z",
+      "table:row_count": 26,
+      "odp:content_hash": "240709426206763329979:26",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 3365,
+      "file:checksum": "12207325dc7d2bb553ea0ba5a77c0b85b5ffbcb48b753c6730f7dcc2a8b4ce9add33"
     },
     "documentation": {
       "href": "./README.md",
@@ -109,5 +120,41 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-18",
+  "updated": "2026-12-18T20:12:33Z",
+  "odp:source_updated": "2026-06-23T21:21:13Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/voter-turnout/",
+  "table:columns": [
+    {
+      "name": "OBJECTID",
+      "type": "int32"
+    },
+    {
+      "name": "election_name",
+      "type": "string"
+    },
+    {
+      "name": "election_date",
+      "type": "string"
+    },
+    {
+      "name": "total_votes",
+      "type": "int64"
+    },
+    {
+      "name": "registered_voters_as_of",
+      "type": "string"
+    },
+    {
+      "name": "registered_voters",
+      "type": "double"
+    },
+    {
+      "name": "turnout",
+      "type": "double"
+    }
+  ],
+  "table:row_count": 26
 }

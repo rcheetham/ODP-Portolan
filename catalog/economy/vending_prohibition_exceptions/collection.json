@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Vending Prohibition Exceptions",
   "description": "A layer providing exceptions to the vending prohibition streets layer as indicated by the City of Philadelphia's legislative process. Features represent streets or intersections whereby the City has made exceptions to certain or all vending restrictions.\n\nSource: [Vending Prohibition Exceptions](https://opendataphilly.org/datasets/vending-prohibition-exceptions/) on OpenDataPhilly.",
@@ -38,18 +39,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.251922934,
+          39.8973120295,
+          -75.0583702168,
+          40.0477604046
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-08-25T16:23:23Z",
+          "2025-08-25T16:23:23Z"
         ]
       ]
     }
@@ -112,7 +113,17 @@
       "title": "Vending Prohibition Exceptions",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T20:12:33Z",
+      "odp:source_updated": "2025-08-25T16:23:23Z",
+      "table:row_count": 4,
+      "odp:content_hash": "54884654469905975591:4",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 5012,
+      "file:checksum": "12201db470bf1f03c51778b332d9e2f994ecd777da4a5cb53a31b7a1c6c4efe1b812"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -129,7 +140,9 @@
       "title": "vending_prohibition_exceptions (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 9629,
+      "file:checksum": "1220711dd709d1574be451c86597c48e9a40ba5fdc64bc16f6c532a11aa51091ce35"
     },
     "documentation": {
       "href": "./README.md",
@@ -137,10 +150,80 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./vending_prohibition_exceptions.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 215995,
+      "file:checksum": "1220c01a8d8020535881cf962d81f57dd293639db4908341fc867dd3be68fd73c250",
+      "title": "Vending Prohibition Exceptions thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "vending_prohibition_exceptions"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T20:12:33Z",
+  "odp:source_updated": "2025-08-25T16:23:23Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/vending-prohibition-exceptions/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "st_type",
+      "type": "string"
+    },
+    {
+      "name": "stname",
+      "type": "string"
+    },
+    {
+      "name": "name",
+      "type": "string"
+    },
+    {
+      "name": "st_side",
+      "type": "string"
+    },
+    {
+      "name": "code_ref",
+      "type": "string"
+    },
+    {
+      "name": "cross_ref",
+      "type": "string"
+    },
+    {
+      "name": "code_section_link",
+      "type": "string"
+    },
+    {
+      "name": "area_1",
+      "type": "string"
+    },
+    {
+      "name": "remarks",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 4
 }

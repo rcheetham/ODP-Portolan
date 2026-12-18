@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Philadelphia Household Internet Assessment Survey",
   "description": "A survey assessment on home broadband and device access in the City of Philadelphia.\n\nSource: [Philadelphia Household Internet Assessment Survey](https://opendataphilly.org/datasets/philadelphia-household-internet-assessment-survey/) on OpenDataPhilly.",
@@ -46,8 +47,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2022-08-29T14:45:59Z",
+          "2022-08-29T14:45:59Z"
         ]
       ]
     }
@@ -102,7 +103,17 @@
       "title": "Philadelphia Household Internet Assessment Survey",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T20:12:33Z",
+      "odp:source_updated": "2022-08-29T14:45:59Z",
+      "table:row_count": 2503,
+      "odp:content_hash": "22762638655339091048697:2503",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 97109,
+      "file:checksum": "122003351cd5f67219aae3bea63fed1d90601bf1f19c5fb7fcdb938f06de6a1b2c20"
     },
     "documentation": {
       "href": "./README.md",
@@ -111,5 +122,313 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-18",
+  "updated": "2026-12-18T20:12:33Z",
+  "odp:source_updated": "2022-08-29T14:45:59Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/philadelphia-household-internet-assessment-survey/",
+  "table:columns": [
+    {
+      "name": "OBJECTID",
+      "type": "int32"
+    },
+    {
+      "name": "RESP_ID",
+      "type": "int32"
+    },
+    {
+      "name": "YEAR",
+      "type": "int32"
+    },
+    {
+      "name": "INTERVIEW_DATE",
+      "type": "string"
+    },
+    {
+      "name": "RESP_STATE",
+      "type": "int32"
+    },
+    {
+      "name": "RESP_COUNTY",
+      "type": "int32"
+    },
+    {
+      "name": "ZIP_CODE",
+      "type": "int32"
+    },
+    {
+      "name": "ZIP_CODE_POP_DENSITY_QUINTILE",
+      "type": "int32"
+    },
+    {
+      "name": "RESP_AGE",
+      "type": "int32"
+    },
+    {
+      "name": "RESP_GENDER",
+      "type": "int32"
+    },
+    {
+      "name": "RESP_COMBINED_SEX_BY_AGE",
+      "type": "int32"
+    },
+    {
+      "name": "RESP_RACE_WHITE",
+      "type": "int32"
+    },
+    {
+      "name": "RESP_RACE_BLACK",
+      "type": "int32"
+    },
+    {
+      "name": "RESP_RACE_ASIAN",
+      "type": "int32"
+    },
+    {
+      "name": "RESP_RACE_INDIGENOUS_AMERICAN",
+      "type": "int32"
+    },
+    {
+      "name": "RESP_RACE_PACIFIC_ISLANDER",
+      "type": "int32"
+    },
+    {
+      "name": "RESP_RACE_OTHER_RACE",
+      "type": "int32"
+    },
+    {
+      "name": "RESP_RACE_UNKNOWN",
+      "type": "int32"
+    },
+    {
+      "name": "RESP_RACE_DECLINED",
+      "type": "int32"
+    },
+    {
+      "name": "RESP_RACE_OTHER_RACE_DETAIL",
+      "type": "string"
+    },
+    {
+      "name": "RESP_ETHNICITY_HISPANIC",
+      "type": "int32"
+    },
+    {
+      "name": "RESP_COMBINED_RACE_ETHNICITY",
+      "type": "int32"
+    },
+    {
+      "name": "RESP_BIRTH_COUNTRY",
+      "type": "string"
+    },
+    {
+      "name": "RESP_COMBINED_RACE_ETH_BIRTH",
+      "type": "int32"
+    },
+    {
+      "name": "RESP_COMBINED_RACE_BY_AGE",
+      "type": "int32"
+    },
+    {
+      "name": "RESP_RACE_BY_EDU",
+      "type": "int32"
+    },
+    {
+      "name": "LANGUAGE",
+      "type": "int32"
+    },
+    {
+      "name": "RESP_EDU_LEVEL",
+      "type": "int32"
+    },
+    {
+      "name": "RESP_EDU_4_CATEGORIES",
+      "type": "int32"
+    },
+    {
+      "name": "RESP_COMBINED_SEX_BY_EDU",
+      "type": "int32"
+    },
+    {
+      "name": "RESP_COMBINED_AGE_BY_EDU",
+      "type": "int32"
+    },
+    {
+      "name": "HH_INCOME",
+      "type": "int32"
+    },
+    {
+      "name": "HH_ADULTS_COUNT",
+      "type": "int32"
+    },
+    {
+      "name": "HH_18_OR_UNDER_COUNT",
+      "type": "int32"
+    },
+    {
+      "name": "HH_WITH_KIDS_5_TO_18",
+      "type": "string"
+    },
+    {
+      "name": "HH_K_12_HOUSEHOLD",
+      "type": "int32"
+    },
+    {
+      "name": "HH_MOBILE_INTERNET",
+      "type": "int32"
+    },
+    {
+      "name": "HH_WIRED_BROADBAND",
+      "type": "int32"
+    },
+    {
+      "name": "HH_SATELLITE_INTERNET",
+      "type": "int32"
+    },
+    {
+      "name": "HH_DIAL_UP_INTERNET",
+      "type": "int32"
+    },
+    {
+      "name": "HH_ANY_INTERNET_ACCESS",
+      "type": "int32"
+    },
+    {
+      "name": "HH_CP_LANDLINE",
+      "type": "string"
+    },
+    {
+      "name": "HH_LL_CELL_PHONE",
+      "type": "string"
+    },
+    {
+      "name": "HH_LL_SMARTPHONE",
+      "type": "int32"
+    },
+    {
+      "name": "RESP_LL_CELL_PHONE",
+      "type": "int32"
+    },
+    {
+      "name": "HH_COMBINED_PHONE_ACCESS",
+      "type": "int32"
+    },
+    {
+      "name": "HH_COMPUTER",
+      "type": "int32"
+    },
+    {
+      "name": "HH_TABLET",
+      "type": "int32"
+    },
+    {
+      "name": "HH_WITH_KIDS_COMP_PROGRAMS",
+      "type": "string"
+    },
+    {
+      "name": "HH_WITH_KIDS_INTERNET_PROGRAMS",
+      "type": "string"
+    },
+    {
+      "name": "HH_INTERNET_INTERRUPTED",
+      "type": "string"
+    },
+    {
+      "name": "RESP_AWARE_PHLCONNECT",
+      "type": "int32"
+    },
+    {
+      "name": "RESP_AWARE_FREE_INTERNET",
+      "type": "int32"
+    },
+    {
+      "name": "RESP_AWARE_FED_PROGRAM",
+      "type": "int32"
+    },
+    {
+      "name": "HH_DISCOUNT_INTERNET_SIGN_UP",
+      "type": "string"
+    },
+    {
+      "name": "HH_ABILITY_TO_KEEP_INTERNET",
+      "type": "string"
+    },
+    {
+      "name": "HH_NO_DISCOUNT_INTERNET_REASON",
+      "type": "string"
+    },
+    {
+      "name": "HH_NO_DISCOUNT_INTERNET_OTHER",
+      "type": "string"
+    },
+    {
+      "name": "RESP_INTERNET_SATISFACTION",
+      "type": "string"
+    },
+    {
+      "name": "HH_NO_BB_REASON_INTERNET_COST",
+      "type": "string"
+    },
+    {
+      "name": "HH_NO_BB_REASON_COMP_COST",
+      "type": "string"
+    },
+    {
+      "name": "HH_NO_BB_REASON_SMARTPHONE",
+      "type": "string"
+    },
+    {
+      "name": "HH_NO_BB_REASON_OTHER_LOCATION",
+      "type": "string"
+    },
+    {
+      "name": "HH_NO_BB_REASON_UNINSTALLABLE",
+      "type": "string"
+    },
+    {
+      "name": "HH_NO_BB_REASON_PRIVACY",
+      "type": "string"
+    },
+    {
+      "name": "HH_NO_BB_REASON_TECH_COMFORT",
+      "type": "string"
+    },
+    {
+      "name": "HH_NO_BB_REASON_NOT_WANT",
+      "type": "string"
+    },
+    {
+      "name": "HH_NO_BB_REASON_DEBT",
+      "type": "string"
+    },
+    {
+      "name": "HH_NO_BB_REASON_OTHER",
+      "type": "string"
+    },
+    {
+      "name": "HH_NO_BB_REASON_PRIMARY",
+      "type": "string"
+    },
+    {
+      "name": "RESP_NO_BB_PAST_INTERNET",
+      "type": "string"
+    },
+    {
+      "name": "RESP_BB_COST_LIMIT",
+      "type": "int32"
+    },
+    {
+      "name": "INTERVIEW_PHONE_TYPE",
+      "type": "int32"
+    },
+    {
+      "name": "RDD_TYPE",
+      "type": "int32"
+    },
+    {
+      "name": "STATISTICAL_WEIGHT",
+      "type": "double"
+    }
+  ],
+  "table:row_count": 2503
 }

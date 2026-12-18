@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "LandCare Program",
   "description": "The Philadelphia LandCare layer is an inventory of all vacant parcels that have received the \"Clean and Green\" stabilization treatment and are currently under maintenance contract with the Pennsylvania Horticultural Society, funded by the City of Philadelphia’s Division of Housing and Community Development. Every spring and fall, additional vacant parcels are stabilized and then added to the maintenance inventory the following year.\n\nSource: [LandCare Program](https://opendataphilly.org/datasets/landcare-program/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2508583438,
+          39.9002340446,
+          -75.0437731057,
+          40.0670713963
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-15T19:03:03Z",
+          "2026-12-15T19:03:03Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "LandCare Program",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T20:12:33Z",
+      "odp:source_updated": "2026-12-15T19:03:03Z",
+      "table:row_count": 12370,
+      "odp:content_hash": "113188830670602220608700:12370",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 1732891,
+      "file:checksum": "122005a0573646aa2800554817b79af869c75abd80a4b55d1a1870c5a6e80501dace"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "phs_landcare (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 3784391,
+      "file:checksum": "12200aa2b01b6f819563415a7db56e891541ff49ff34cf127ce87768b8a86b546b2d"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,96 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./phs_landcare.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 249218,
+      "file:checksum": "1220a42d655433bdaa7802c74bc8ed6cf1ecedcaf223e2db32b826b2a078b4d5088c",
+      "title": "LandCare Program thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "phs_landcare"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T20:12:33Z",
+  "odp:source_updated": "2026-12-15T19:03:03Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/landcare-program/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "addr_range",
+      "type": "string"
+    },
+    {
+      "name": "zipcode",
+      "type": "int32"
+    },
+    {
+      "name": "district",
+      "type": "string"
+    },
+    {
+      "name": "year",
+      "type": "string"
+    },
+    {
+      "name": "season",
+      "type": "string"
+    },
+    {
+      "name": "program",
+      "type": "string"
+    },
+    {
+      "name": "stabilized",
+      "type": "string"
+    },
+    {
+      "name": "numparcelssite",
+      "type": "double"
+    },
+    {
+      "name": "parcelarea",
+      "type": "double"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "brt_id",
+      "type": "string"
+    },
+    {
+      "name": "globalid",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 12370
 }

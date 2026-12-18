@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Neighborhood Funding Stream Program",
   "description": "This data reflects the businesses that received grant funding through the Neighborhood Funding Stream Program. The program is administered and funded by the Philadelphia Department of Commerce to support businesses.\n\nSource: [Neighborhood Funding Stream Program](https://opendataphilly.org/datasets/neighborhood-dunding-atream-program/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.241026813,
+          39.9478924941,
+          -75.1101002005,
+          39.9991921747
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-05-05T14:36:22Z",
+          "2026-05-05T14:36:22Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Neighborhood Funding Stream Program",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T20:12:33Z",
+      "odp:source_updated": "2026-05-05T14:36:22Z",
+      "table:row_count": 11,
+      "odp:content_hash": "87459440908958891491:11",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 3701,
+      "file:checksum": "1220c6d96511846951a1049bf173d1004c18d51d1180d1b438e042fb9a7ae09070e7"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "neighborhood_funding_stream (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 10325,
+      "file:checksum": "1220a7474b25a564f49d784c039c8155b670d197449a01a1848aa6f4b5d773b861ab"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,68 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./neighborhood_funding_stream.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 208182,
+      "file:checksum": "122012b1f6503c312ebe7f965433c89fb5690f896ce51088e4c8f4a00b0b41e74fde",
+      "title": "Neighborhood Funding Stream Program thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "neighborhood_funding_stream"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T20:12:33Z",
+  "odp:source_updated": "2026-05-05T14:36:22Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/neighborhood-dunding-atream-program/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "grant_name",
+      "type": "string"
+    },
+    {
+      "name": "business_name",
+      "type": "string"
+    },
+    {
+      "name": "business_address",
+      "type": "string"
+    },
+    {
+      "name": "zip_code",
+      "type": "int32"
+    },
+    {
+      "name": "grant_amount",
+      "type": "int32"
+    },
+    {
+      "name": "application_approval_date",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "fiscal_year",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 11
 }

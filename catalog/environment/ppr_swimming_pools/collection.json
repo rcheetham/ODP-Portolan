@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PPR Swimming Pools",
   "description": "The location of swimming pools in Philadelphia run by Parks and Recreation.\n\nSource: [PPR Swimming Pools](https://opendataphilly.org/datasets/ppr-swimming-pools/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2485801208,
+          39.9149740713,
+          -74.9914262671,
+          40.1001752517
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-11T21:12:48Z",
+          "2026-12-11T21:12:48Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "PPR Swimming Pools",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T20:12:33Z",
+      "odp:source_updated": "2026-12-11T21:12:48Z",
+      "table:row_count": 72,
+      "odp:content_hash": "631278406656451491766:72",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 17483,
+      "file:checksum": "12200ed66a50df38186467001e74200e81f76737f29cc3805bd7526fee39e4985522"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "ppr_swimming_pools (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 54340,
+      "file:checksum": "1220b517fb5c37d3604593284a590b8b6946a338c6deb8286c5aabfbe7a900c00087"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,152 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./ppr_swimming_pools.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 222773,
+      "file:checksum": "1220b7157ddc885ab4ecaeb99965e3f51c1fdd4d71182365b495034d28c4f8ab07ff",
+      "title": "PPR Swimming Pools thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "ppr_swimming_pools"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T20:12:33Z",
+  "odp:source_updated": "2026-12-11T21:12:48Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/ppr-swimming-pools/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "pool_name",
+      "type": "string"
+    },
+    {
+      "name": "site_name",
+      "type": "string"
+    },
+    {
+      "name": "park_name",
+      "type": "string"
+    },
+    {
+      "name": "official_name",
+      "type": "string"
+    },
+    {
+      "name": "label",
+      "type": "string"
+    },
+    {
+      "name": "alias",
+      "type": "string"
+    },
+    {
+      "name": "address_911",
+      "type": "string"
+    },
+    {
+      "name": "zip_code",
+      "type": "string"
+    },
+    {
+      "name": "pool_type",
+      "type": "string"
+    },
+    {
+      "name": "pool_status",
+      "type": "string"
+    },
+    {
+      "name": "pool_open_date",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "pool_maxdepth_ft",
+      "type": "double"
+    },
+    {
+      "name": "pool_mindepth_ft",
+      "type": "double"
+    },
+    {
+      "name": "ada_lift",
+      "type": "string"
+    },
+    {
+      "name": "ada_access",
+      "type": "string"
+    },
+    {
+      "name": "ada_restrooms",
+      "type": "string"
+    },
+    {
+      "name": "gender_neutral_restrooms",
+      "type": "string"
+    },
+    {
+      "name": "ppr_prog_district",
+      "type": "string"
+    },
+    {
+      "name": "ppr_ops_district",
+      "type": "string"
+    },
+    {
+      "name": "council_district",
+      "type": "string"
+    },
+    {
+      "name": "police_district",
+      "type": "string"
+    },
+    {
+      "name": "ppr_ranger_district",
+      "type": "string"
+    },
+    {
+      "name": "comments",
+      "type": "string"
+    },
+    {
+      "name": "ppr_park_id",
+      "type": "string"
+    },
+    {
+      "name": "ppr_site_id",
+      "type": "string"
+    },
+    {
+      "name": "ppr_building_id",
+      "type": "string"
+    },
+    {
+      "name": "ppr_amenity_id",
+      "type": "string"
+    },
+    {
+      "name": "ppr_asset_id",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 72
 }

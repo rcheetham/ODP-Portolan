@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Zero Fare Trips by Hex Bin",
   "description": "A table displaying the trips taken by Zero Fare participants by r7 hex bin. Hex bin information: Average area: 1126125 sq feet (0.04 sq miles) Average side length: 659 feet Average diameter: 1317 feet.\n\nSource: [Zero Fare Trips by Hex Bin](https://opendataphilly.org/datasets/zero-fare-trips-by-hex/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2993779133,
+          39.8592174815,
+          -74.9382082429,
+          40.1509529843
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-10-14T18:42:39Z",
+          "2026-10-14T18:42:39Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Zero Fare Trips by Hex Bin",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T20:12:33Z",
+      "odp:source_updated": "2026-10-14T18:42:39Z",
+      "table:row_count": 103,
+      "odp:content_hash": "902484423338229538040:103",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 12103,
+      "file:checksum": "12204088bfa1a09b6809f251450e32c13c5f9903c43fd5c79ff6bd014e2015e28f89"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "zero_fare_trips_hex (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 17245,
+      "file:checksum": "122057e6b79d4707419a783b47025993f4b9c21be82f92d72de732033e6921e42727"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,60 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./zero_fare_trips_hex.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 266851,
+      "file:checksum": "122003135417c64cbc97b3aad6aa6f53590d2fe348870a91e6f0e15f6600917b91ce",
+      "title": "Zero Fare Trips by Hex Bin thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "zero_fare_trips_hex"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T20:12:33Z",
+  "odp:source_updated": "2026-10-14T18:42:39Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/zero-fare-trips-by-hex/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "trips",
+      "type": "int32"
+    },
+    {
+      "name": "date_of_count",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "grid_id",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 103
 }

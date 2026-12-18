@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Quality Jobs Program",
   "description": "This dataset reflects the recipients, award amounts, and business sites for grant money disbursed by the PIDC and the Philadelphia Department of Commerce for the Quality Jobs Grant Program. Eligible for-profit businesses are awarded for their efforts to create new quality jobs with benefits for Philadelphia residents.\n\nSource: [Quality Jobs Program](https://opendataphilly.org/datasets/quality-jobs-program/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2682824995,
+          39.8879962916,
+          -75.0154467381,
+          40.0720382217
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-18T03:27:24Z",
+          "2026-12-18T03:27:24Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Quality Jobs Program",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T20:12:33Z",
+      "odp:source_updated": "2026-12-18T03:27:24Z",
+      "table:row_count": 121,
+      "odp:content_hash": "1103231436613988698388:121",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 10124,
+      "file:checksum": "1220741bd4bfb1a234971c292dcfa517a06ddff369cea83c83c31b6e87e4858fe5cb"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "quality_jobs_program (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 62079,
+      "file:checksum": "1220db2efd847ed5a32afe9552bd50f6921e8d1aea2d0de4438af6e788c7980e4d78"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,64 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./quality_jobs_program.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 221691,
+      "file:checksum": "122044dbf77fe5df3531320d6c14b8e5cf84d422bfef63534aed438ab40e0fd8a85e",
+      "title": "Quality Jobs Program thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "quality_jobs_program"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T20:12:33Z",
+  "odp:source_updated": "2026-12-18T03:27:24Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/quality-jobs-program/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "business_name",
+      "type": "string"
+    },
+    {
+      "name": "business_address",
+      "type": "string"
+    },
+    {
+      "name": "zip_code",
+      "type": "int32"
+    },
+    {
+      "name": "grant_amount",
+      "type": "int32"
+    },
+    {
+      "name": "disbursement_date",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "fiscal_year",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 121
 }

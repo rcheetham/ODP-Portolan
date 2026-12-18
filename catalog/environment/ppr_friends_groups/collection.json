@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PPR Friends Group",
   "description": "Friends groups registered with the Philadelphia Parks and Recreation Stewardship team.\n\nSource: [PPR Friends Group](https://opendataphilly.org/datasets/ppr-friends-group/) on OpenDataPhilly.",
@@ -37,18 +38,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2583899139,
+          39.9013176866,
+          -74.9813640643,
+          40.0708975575
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-08-07T15:34:34Z",
+          "2026-08-07T15:34:34Z"
         ]
       ]
     }
@@ -111,7 +112,17 @@
       "title": "PPR Friends Group",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T20:12:33Z",
+      "odp:source_updated": "2026-08-07T15:34:34Z",
+      "table:row_count": 141,
+      "odp:content_hash": "1221101665834035021890:141",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 18443,
+      "file:checksum": "1220a8f028492dfc4e9972c97f390fae5b96bf63722aa6e5d1066209db8cd53412e1"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -128,7 +139,9 @@
       "title": "ppr_friends_groups (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 78732,
+      "file:checksum": "12203e7652b192b2e65407336dcee6a73c2d9a6c1fc5bb4fd4c3a616d809ad965b3b"
     },
     "documentation": {
       "href": "./README.md",
@@ -136,10 +149,88 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./ppr_friends_groups.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 221118,
+      "file:checksum": "12205b2dc2bd2564663407307af34b4d8fb4a709ba85dcb4cb097ba29529a2ace0ce",
+      "title": "PPR Friends Group thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "ppr_friends_groups"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T20:12:33Z",
+  "odp:source_updated": "2026-08-07T15:34:34Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/ppr-friends-group/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "friends_group_name",
+      "type": "string"
+    },
+    {
+      "name": "public_name",
+      "type": "string"
+    },
+    {
+      "name": "parent_name",
+      "type": "string"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "zip_code",
+      "type": "string"
+    },
+    {
+      "name": "contact_email",
+      "type": "string"
+    },
+    {
+      "name": "contact_website",
+      "type": "string"
+    },
+    {
+      "name": "ppr_prog_district",
+      "type": "string"
+    },
+    {
+      "name": "ppr_ops_district",
+      "type": "string"
+    },
+    {
+      "name": "council_district",
+      "type": "string"
+    },
+    {
+      "name": "police_district",
+      "type": "string"
+    },
+    {
+      "name": "comments",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 141
 }

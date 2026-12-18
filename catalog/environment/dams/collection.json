@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Dams",
   "description": "This layer shows point representation of all the dams in Philadelphia with latitude and longitude coordinates.\n\nSource: [Dams](https://opendataphilly.org/datasets/dams/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.246946554,
+          39.9672308189,
+          -74.9613841479,
+          40.087315776
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2018-10-10T14:37:11Z",
+          "2018-10-10T14:37:11Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Dams",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T20:12:33Z",
+      "odp:source_updated": "2018-10-10T14:37:11Z",
+      "table:row_count": 17,
+      "odp:content_hash": "138866284587367165298:17",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 3761,
+      "file:checksum": "1220fa78595bc00751bb053ddfa5322de3a585338552a53be508a56cb182c2650d7f"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "dams (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 6252,
+      "file:checksum": "1220819252be873d5fe09b791c6beba9aefc2082989492e948eade14bdb37b9f6cd1"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,64 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./dams.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 209434,
+      "file:checksum": "12204c2871373b2ed47780df5d686eddad2d6d1da9eaaa69bf25a813eccfdd25d168",
+      "title": "Dams thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "dams"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T20:12:33Z",
+  "odp:source_updated": "2018-10-10T14:37:11Z",
+  "odp:update_frequency": "as needed",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/dams/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "DAM_NAME",
+      "type": "string"
+    },
+    {
+      "name": "CLASS",
+      "type": "string"
+    },
+    {
+      "name": "HIGH_HAZ",
+      "type": "string"
+    },
+    {
+      "name": "PERMITTEE",
+      "type": "string"
+    },
+    {
+      "name": "STREAM",
+      "type": "string"
+    },
+    {
+      "name": "DAM_NO",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 17
 }

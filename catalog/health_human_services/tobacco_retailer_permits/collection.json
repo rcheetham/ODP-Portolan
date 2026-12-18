@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Tobacco Retailer Permits",
   "description": "Retailers apply for a tobacco permit through an online application system, entering name, address, and other relevant business information. These data are cleaned and stored in a database maintained by the Department of Public Health.\n\nSource: [Tobacco Retailer Permits](https://opendataphilly.org/datasets/tobacco-retailer-permits/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.27423096,
+          0.0,
+          0.0,
+          40.13262558
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-07-01T15:53:08Z",
+          "2026-07-01T15:53:08Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Tobacco Retailer Permits",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T20:12:33Z",
+      "odp:source_updated": "2026-07-01T15:53:08Z",
+      "table:row_count": 17854,
+      "odp:content_hash": "165780812446933540093465:17854",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 455247,
+      "file:checksum": "1220f4d34fa3d28981e347bf05597eaa340a8d49249e7b672d6fa303c2773d47ee00"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "tobacco_retailer_permits (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 4736650,
+      "file:checksum": "1220432edaaa160e8a2a52cadfb664c27bccd0f85e110bc0a1bc426b053a50721730"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,84 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./tobacco_retailer_permits.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 176753,
+      "file:checksum": "1220b580cd2b05844b494efb500dcacd86d998ad8bf9a4a136133a697f5948444729",
+      "title": "Tobacco Retailer Permits thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "tobacco_retailer_permits"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T20:12:33Z",
+  "odp:source_updated": "2026-07-01T15:53:08Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/tobacco-retailer-permits/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "unique_retailer_id",
+      "type": "int32"
+    },
+    {
+      "name": "business_name",
+      "type": "string"
+    },
+    {
+      "name": "street_address",
+      "type": "string"
+    },
+    {
+      "name": "location_detail",
+      "type": "string"
+    },
+    {
+      "name": "city",
+      "type": "string"
+    },
+    {
+      "name": "state",
+      "type": "string"
+    },
+    {
+      "name": "zip_code",
+      "type": "string"
+    },
+    {
+      "name": "latitude",
+      "type": "double"
+    },
+    {
+      "name": "longitude",
+      "type": "double"
+    },
+    {
+      "name": "permit_year",
+      "type": "int32"
+    },
+    {
+      "name": "planning_district",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 17854
 }

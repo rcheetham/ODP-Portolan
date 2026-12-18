@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Taking Care of Business (TCB) Clean Corridors Program",
   "description": "Philadelphia Taking Care of Business (PHL TCB) Clean Corridors Program funds community-based nonprofits to sweep sidewalks and remove litter within neighborhood commercial corridors. PHL TCB seeks to 1-Maintain clean commercial districts, 2-Promote the economic success of neighborhood businesses by creating an inviting environment for shoppers, 3-Create work opportunities for Philadelphians, 4-Grow the capacity of local small businesses and organizations that provide cleaning services.\n\nSource: [Taking Care of Business](https://opendataphilly.org/datasets/taking-care-of-business/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2692722132,
+          39.9105399296,
+          -75.0029892587,
+          40.0825968971
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-04-22T15:36:58Z",
+          "2026-04-22T15:36:58Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Taking Care of Business (TCB) Clean Corridors Program",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T20:12:33Z",
+      "odp:source_updated": "2026-04-22T15:36:58Z",
+      "table:row_count": 3584,
+      "odp:content_hash": "33337617021466638453180:3584",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 305569,
+      "file:checksum": "1220f0cc36c59ac7246a9f546dfc6b666fe88892859f4e398d5bd64afa4112955995"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "tcb_clean_corridors (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 1223909,
+      "file:checksum": "1220541c51b722185f699fa851280aeabf7efbe22ae8e8711272ed1e60fdd6da43c1"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,76 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./tcb_clean_corridors.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 174315,
+      "file:checksum": "12202214e4b1dffe2ffb315b07e8ba38f839526b1f56568e55fd8702b56128167f30",
+      "title": "Taking Care of Business (TCB) Clean Corridors Program thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "tcb_clean_corridors"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T20:12:33Z",
+  "odp:source_updated": "2026-04-22T15:36:58Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/taking-care-of-business/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "cleaningco",
+      "type": "string"
+    },
+    {
+      "name": "cleaningar",
+      "type": "string"
+    },
+    {
+      "name": "organizati",
+      "type": "string"
+    },
+    {
+      "name": "website",
+      "type": "string"
+    },
+    {
+      "name": "dist_name",
+      "type": "string"
+    },
+    {
+      "name": "block_id",
+      "type": "string"
+    },
+    {
+      "name": "hundred_bl",
+      "type": "string"
+    },
+    {
+      "name": "globalid",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 3584
 }

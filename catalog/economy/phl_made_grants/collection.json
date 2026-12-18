@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PHL Made Grant Program",
   "description": "The purpose of this grant program is to support and encourage the growth of manufacturing companies located in Philadelphia and to promote innovation in the industry. The program is open to all eligible manufacturing companies in the city.\n\nSource: [PHL Made Grant Program](https://opendataphilly.org/datasets/phl-made-grant-program/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.1977902653,
+          39.8892517377,
+          -74.9857150693,
+          40.1105573979
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-05-04T16:55:19Z",
+          "2026-05-04T16:55:19Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "PHL Made Grant Program",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T20:12:33Z",
+      "odp:source_updated": "2026-05-04T16:55:19Z",
+      "table:row_count": 22,
+      "odp:content_hash": "199893084559073513343:22",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 4440,
+      "file:checksum": "12204f88a5baf19c6741dfadeb332e5c1bb0db3422c18a5cce2206d733bf7ebf74ae"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "phl_made_grants (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 11528,
+      "file:checksum": "1220552eddb23a4d40cbb18cea6e3ec002511c06e35281092bd0e985778fae25277e"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,64 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./phl_made_grants.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 237445,
+      "file:checksum": "12200efa102e8eb85bf464e5a96162a6c2b75e400880ce7b95922d0b3e35a045d8fc",
+      "title": "PHL Made Grant Program thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "phl_made_grants"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T20:12:33Z",
+  "odp:source_updated": "2026-05-04T16:55:19Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/phl-made-grant-program/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "business_name",
+      "type": "string"
+    },
+    {
+      "name": "business_address",
+      "type": "string"
+    },
+    {
+      "name": "zip_code",
+      "type": "int32"
+    },
+    {
+      "name": "grant_amount",
+      "type": "int32"
+    },
+    {
+      "name": "disbursement_date",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "fiscal_year",
+      "type": "int32"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 22
 }

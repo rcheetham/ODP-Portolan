@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Schools Parcels",
   "description": "The parcel locations of public (School District of Philadelphia), charter, private and archdiocesan schools in the City of Philadelphia. Please keep in mind that this data, particularly with regards to enrollment, is constantly changing or is not publicly available.\n\nSource: [Schools Parcels](https://opendataphilly.org/datasets/schools-parcels/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.268317556,
+          39.9063173881,
+          -74.9698298919,
+          40.1302885
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-08-26T21:40:28Z",
+          "2026-08-26T21:40:28Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Schools Parcels",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T20:12:33Z",
+      "odp:source_updated": "2026-08-26T21:40:28Z",
+      "table:row_count": 490,
+      "odp:content_hash": "4514315005269639045598:490",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 168085,
+      "file:checksum": "12200565d3ff004c65b4d5f2ededd8a0ed84f19a08842f337879c057ae5f11b5ea90"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "schools_parcels (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 385275,
+      "file:checksum": "12206b3a38b7d3f760ced5f40a042e9de0e5d3a3ae3a331da8f1d89d7306b78988e0"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,100 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./schools_parcels.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 255769,
+      "file:checksum": "1220414db9fe94d00f934ed0094f97647f604226988b96bcfd292c8ff29c0ddc19cb",
+      "title": "Schools Parcels thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "schools_parcels"
-  ]
+  ],
+  "version": "2026-12-18",
+  "updated": "2026-12-18T20:12:33Z",
+  "odp:source_updated": "2026-08-26T21:40:28Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/schools-parcels/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "aun",
+      "type": "double"
+    },
+    {
+      "name": "school_num",
+      "type": "int32"
+    },
+    {
+      "name": "location_id",
+      "type": "string"
+    },
+    {
+      "name": "school_name",
+      "type": "string"
+    },
+    {
+      "name": "school_name_label",
+      "type": "string"
+    },
+    {
+      "name": "street_address",
+      "type": "string"
+    },
+    {
+      "name": "zip_code",
+      "type": "string"
+    },
+    {
+      "name": "phone_number",
+      "type": "string"
+    },
+    {
+      "name": "grade_level",
+      "type": "string"
+    },
+    {
+      "name": "grade_org",
+      "type": "string"
+    },
+    {
+      "name": "enrollment",
+      "type": "int32"
+    },
+    {
+      "name": "type",
+      "type": "int32"
+    },
+    {
+      "name": "type_specific",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 490
 }
