@@ -1,0 +1,145 @@
+{
+  "type": "Collection",
+  "id": "affordable_housing_production",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "Affordable Housing Production",
+  "description": "The Division of Housing and Community Development (DHCD) provides funding to developers to build and maintain affordable housing units throughout the city. This dataset includes all DHCD-funded housing projects completed since 1994 for which there is data.\n\nSource: [Affordable Housing Production](https://opendataphilly.org/datasets/affordable-housing-production/) on OpenDataPhilly.",
+  "keywords": [
+    "Economy",
+    "Health / Human Services",
+    "Real Estate / Land Records"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Property"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/AffordableHousingProduction/FeatureServer/0",
+      "type": "text/html",
+      "title": "Source ArcGIS layer: AffordableHousingProduction"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/affordable-housing-production/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/property/affordable_housing_production/affordable_housing_production.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "affordable_housing_production"
+      ]
+    }
+  ],
+  "assets": {
+    "affordable_housing_production": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/property/affordable_housing_production/affordable_housing_production.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Affordable Housing Production",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "affordable_housing_production-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/property/affordable_housing_production/affordable_housing_production.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "affordable_housing_production (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "affordable_housing_production"
+  ]
+}

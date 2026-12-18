@@ -1,0 +1,149 @@
+{
+  "type": "Collection",
+  "id": "ams_latest_readings",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "AMS Latest Air Quality Sensor Readings",
+  "description": "The latest air quality sensor readings managed by the Air Management Systems (AMS) division of the Philadelphia Department of Public Health (PDPH).\n\nSource: [AMS Latest Air Quality Sensor Readings](https://opendataphilly.org/datasets/ams-latest-air-quality-sensor-readings/) on OpenDataPhilly.",
+  "keywords": [
+    "Economy",
+    "Education",
+    "Elections / Politics",
+    "Environment",
+    "Health / Human Services",
+    "Planning / Zoning",
+    "Public Safety"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Environment"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LATEST_CORE_SITE_READINGS/FeatureServer/0",
+      "type": "text/html",
+      "title": "Source ArcGIS layer: LATEST_CORE_SITE_READINGS"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/ams-latest-air-quality-sensor-readings/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/ams_latest_readings/ams_latest_readings.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "ams_latest_readings"
+      ]
+    }
+  ],
+  "assets": {
+    "ams_latest_readings": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/ams_latest_readings/ams_latest_readings.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "AMS Latest Air Quality Sensor Readings",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "ams_latest_readings-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/ams_latest_readings/ams_latest_readings.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "ams_latest_readings (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "ams_latest_readings"
+  ]
+}

@@ -64,7 +64,7 @@ def layer_url(sources: dict, collection: str) -> str:
         return f"{CARTO_SQL}?q=SELECT%20*%20FROM%20{entry['table']}"
     # An entry from another publisher, such as SEPTA, names its own org_url.
     org = entry.get("org_url", sources["org_url"])
-    return f"{org}/{entry['service']}/FeatureServer/0"
+    return f"{org}/{entry['service']}/FeatureServer/{entry.get('layer', 0)}"
 
 
 def get_json(url: str, params: dict[str, str] | None = None) -> dict:

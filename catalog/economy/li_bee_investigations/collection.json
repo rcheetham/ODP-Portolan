@@ -1,0 +1,144 @@
+{
+  "type": "Collection",
+  "id": "li_bee_investigations",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "Licenses and Inspections BEE Case Investigations",
+  "description": "This dataset contains details and locations related to investigations conducted by the Business Education and Enforcement (BEE) Program, a program run by the Department of Licenses and Inspections Quality of Life and the Commerce Department. The program educates businesses on the law, ensures the businesses have the proper licenses and permits, and tells the businesses to fix any issues that are not meeting the standards required in Philadelphia.\n\nSource: [Licenses and Inspections BEE Case Investigations](https://opendataphilly.org/datasets/licenses-and-inspections-bee-investigations/) on OpenDataPhilly.",
+  "keywords": [
+    "Economy",
+    "Real Estate / Land Records"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Economy"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/bee_case_investigations/FeatureServer/0",
+      "type": "text/html",
+      "title": "Source ArcGIS layer: bee_case_investigations"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/licenses-and-inspections-bee-investigations/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/li_bee_investigations/li_bee_investigations.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "li_bee_investigations"
+      ]
+    }
+  ],
+  "assets": {
+    "li_bee_investigations": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/li_bee_investigations/li_bee_investigations.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Licenses and Inspections BEE Case Investigations",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "li_bee_investigations-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/li_bee_investigations/li_bee_investigations.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "li_bee_investigations (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "li_bee_investigations"
+  ]
+}

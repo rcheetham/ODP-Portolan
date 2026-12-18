@@ -1,0 +1,144 @@
+{
+  "type": "Collection",
+  "id": "phillyrising_boundaries",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "PhillyRising Boundaries",
+  "description": "The boundaries of the four designated pilot areas included in the Philly Rising program. Philly Rising focuses on areas with chronic quality of life concerns and works with residents and community groups to address neighborhood issues.\n\nSource: [PhillyRising Boundaries](https://opendataphilly.org/datasets/philly-rising-boundaries/) on OpenDataPhilly.",
+  "keywords": [
+    "Boundaries",
+    "Health / Human Services"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Boundaries"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/PhillyRising_Boundaries/FeatureServer/0",
+      "type": "text/html",
+      "title": "Source ArcGIS layer: PhillyRising_Boundaries"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/philly-rising-boundaries/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/boundaries/phillyrising_boundaries/phillyrising_boundaries.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "phillyrising_boundaries"
+      ]
+    }
+  ],
+  "assets": {
+    "phillyrising_boundaries": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/boundaries/phillyrising_boundaries/phillyrising_boundaries.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "PhillyRising Boundaries",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "phillyrising_boundaries-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/boundaries/phillyrising_boundaries/phillyrising_boundaries.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "phillyrising_boundaries (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "phillyrising_boundaries"
+  ]
+}

@@ -19,5 +19,23 @@ Political, administrative and census boundaries: city limits, council districts 
 | [Census Block Groups (1990)](census_block_groups_1990/README.md) | `census_block_groups_1990` | [AGENTS.md](census_block_groups_1990/AGENTS.md) |
 | [Census Blocks (2010)](census_blocks_2010/README.md) | `census_blocks_2010` | [AGENTS.md](census_blocks_2010/AGENTS.md) |
 | [Census Blocks (2000)](census_blocks_2000/README.md) | `census_blocks_2000` | [AGENTS.md](census_blocks_2000/AGENTS.md) |
+| [Center City District Boundary](ccd_boundary/README.md) | `ccd_boundary` | [AGENTS.md](ccd_boundary/AGENTS.md) |
+| [Licenses and Inspections Districts (broad)](li_districts_broad/README.md) | `li_districts_broad` | [AGENTS.md](li_districts_broad/AGENTS.md) |
+| [Licenses and Inspections Districts](li_districts/README.md) | `li_districts` | [AGENTS.md](li_districts/AGENTS.md) |
+| [Parks and Recreation Operations Districts](ppr_ops_districts/README.md) | `ppr_ops_districts` | [AGENTS.md](ppr_ops_districts/AGENTS.md) |
+| [Parks and Recreation Park Tree Districts](ppr_parktree_districts/README.md) | `ppr_parktree_districts` | [AGENTS.md](ppr_parktree_districts/AGENTS.md) |
+| [H3 Hex Grid (resolution 7)](h3_hex_grid_r7/README.md) | `h3_hex_grid_r7` | [AGENTS.md](h3_hex_grid_r7/AGENTS.md) |
+| [H3 Hex Grid (resolution 8)](h3_hex_grid_r8/README.md) | `h3_hex_grid_r8` | [AGENTS.md](h3_hex_grid_r8/AGENTS.md) |
+| [H3 Hex Grid (resolution 9)](h3_hex_grid_r9/README.md) | `h3_hex_grid_r9` | [AGENTS.md](h3_hex_grid_r9/AGENTS.md) |
+| [H3 Hex Grid (resolution 10)](h3_hex_grid_r10/README.md) | `h3_hex_grid_r10` | [AGENTS.md](h3_hex_grid_r10/AGENTS.md) |
+| [PhillyRising Boundaries](phillyrising_boundaries/README.md) | `phillyrising_boundaries` | [AGENTS.md](phillyrising_boundaries/AGENTS.md) |
+| [Police Service Areas](police_service_areas/README.md) | `police_service_areas` | [AGENTS.md](police_service_areas/AGENTS.md) |
+| [Parks and Recreation Program Districts](ppr_prog_districts/README.md) | `ppr_prog_districts` | [AGENTS.md](ppr_prog_districts/AGENTS.md) |
+| [Parks and Recreation Program Districts (2023)](ppr_prog_districts_2023/README.md) | `ppr_prog_districts_2023` | [AGENTS.md](ppr_prog_districts_2023/AGENTS.md) |
+| [Parks and Recreation Street Tree Districts](ppr_streettree_districts/README.md) | `ppr_streettree_districts` | [AGENTS.md](ppr_streettree_districts/AGENTS.md) |
+| [Sanitation Districts](sanitation_districts/README.md) | `sanitation_districts` | [AGENTS.md](sanitation_districts/AGENTS.md) |
+| [Sanitation Districts (boundary lines)](sanitation_districts_arc/README.md) | `sanitation_districts_arc` | [AGENTS.md](sanitation_districts_arc/AGENTS.md) |
+| [Zip Codes](zip_codes/README.md) | `zip_codes` | [AGENTS.md](zip_codes/AGENTS.md) |
+| [Zip Codes (boundary lines)](zip_codes_arc/README.md) | `zip_codes_arc` | [AGENTS.md](zip_codes_arc/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

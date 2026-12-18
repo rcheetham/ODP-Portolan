@@ -1,0 +1,145 @@
+{
+  "type": "Collection",
+  "id": "food_access_lna",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "ARCHIVED: Philadelphia Food Access (low access areas)",
+  "description": "The City archived this dataset and does not update it. The Neighborhood Food Retail dataset replaces it. This collection mirrors the `LNA_HP_Food_Access` service of the dataset.\n\nSource: [ARCHIVED: Philadelphia Food Access](https://opendataphilly.org/datasets/archived-philadelphia-food-access/) on OpenDataPhilly.",
+  "keywords": [
+    "Economy",
+    "Food",
+    "Health / Human Services"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Health and Human Services"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LNA_HP_Food_Access/FeatureServer/0",
+      "type": "text/html",
+      "title": "Source ArcGIS layer: LNA_HP_Food_Access"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/archived-philadelphia-food-access/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/health_human_services/food_access_lna/food_access_lna.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "food_access_lna"
+      ]
+    }
+  ],
+  "assets": {
+    "food_access_lna": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/health_human_services/food_access_lna/food_access_lna.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "ARCHIVED: Philadelphia Food Access (low access areas)",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "food_access_lna-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/health_human_services/food_access_lna/food_access_lna.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "food_access_lna (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "food_access_lna"
+  ]
+}

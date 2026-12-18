@@ -121,6 +121,114 @@
       "href": "./census_blocks_2000/collection.json",
       "type": "application/json",
       "title": "Census Blocks (2000)"
+    },
+    {
+      "rel": "child",
+      "href": "./ccd_boundary/collection.json",
+      "type": "application/json",
+      "title": "Center City District Boundary"
+    },
+    {
+      "rel": "child",
+      "href": "./li_districts_broad/collection.json",
+      "type": "application/json",
+      "title": "Licenses and Inspections Districts (broad)"
+    },
+    {
+      "rel": "child",
+      "href": "./li_districts/collection.json",
+      "type": "application/json",
+      "title": "Licenses and Inspections Districts"
+    },
+    {
+      "rel": "child",
+      "href": "./ppr_ops_districts/collection.json",
+      "type": "application/json",
+      "title": "Parks and Recreation Operations Districts"
+    },
+    {
+      "rel": "child",
+      "href": "./ppr_parktree_districts/collection.json",
+      "type": "application/json",
+      "title": "Parks and Recreation Park Tree Districts"
+    },
+    {
+      "rel": "child",
+      "href": "./h3_hex_grid_r7/collection.json",
+      "type": "application/json",
+      "title": "H3 Hex Grid (resolution 7)"
+    },
+    {
+      "rel": "child",
+      "href": "./h3_hex_grid_r8/collection.json",
+      "type": "application/json",
+      "title": "H3 Hex Grid (resolution 8)"
+    },
+    {
+      "rel": "child",
+      "href": "./h3_hex_grid_r9/collection.json",
+      "type": "application/json",
+      "title": "H3 Hex Grid (resolution 9)"
+    },
+    {
+      "rel": "child",
+      "href": "./h3_hex_grid_r10/collection.json",
+      "type": "application/json",
+      "title": "H3 Hex Grid (resolution 10)"
+    },
+    {
+      "rel": "child",
+      "href": "./phillyrising_boundaries/collection.json",
+      "type": "application/json",
+      "title": "PhillyRising Boundaries"
+    },
+    {
+      "rel": "child",
+      "href": "./police_service_areas/collection.json",
+      "type": "application/json",
+      "title": "Police Service Areas"
+    },
+    {
+      "rel": "child",
+      "href": "./ppr_prog_districts/collection.json",
+      "type": "application/json",
+      "title": "Parks and Recreation Program Districts"
+    },
+    {
+      "rel": "child",
+      "href": "./ppr_prog_districts_2023/collection.json",
+      "type": "application/json",
+      "title": "Parks and Recreation Program Districts (2023)"
+    },
+    {
+      "rel": "child",
+      "href": "./ppr_streettree_districts/collection.json",
+      "type": "application/json",
+      "title": "Parks and Recreation Street Tree Districts"
+    },
+    {
+      "rel": "child",
+      "href": "./sanitation_districts/collection.json",
+      "type": "application/json",
+      "title": "Sanitation Districts"
+    },
+    {
+      "rel": "child",
+      "href": "./sanitation_districts_arc/collection.json",
+      "type": "application/json",
+      "title": "Sanitation Districts (boundary lines)"
+    },
+    {
+      "rel": "child",
+      "href": "./zip_codes/collection.json",
+      "type": "application/json",
+      "title": "Zip Codes"
+    },
+    {
+      "rel": "child",
+      "href": "./zip_codes_arc/collection.json",
+      "type": "application/json",
+      "title": "Zip Codes (boundary lines)"
     }
   ],
   "updated": "2026-12-12T22:58:35Z"

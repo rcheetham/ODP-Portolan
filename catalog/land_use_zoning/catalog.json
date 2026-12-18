@@ -61,6 +61,18 @@
       "href": "./li_permits/collection.json",
       "type": "application/json",
       "title": "L&I Building and Zoning Permits"
+    },
+    {
+      "rel": "child",
+      "href": "./city_plan_boundary/collection.json",
+      "type": "application/json",
+      "title": "City Plan Boundary"
+    },
+    {
+      "rel": "child",
+      "href": "./li_permit_documents/collection.json",
+      "type": "application/json",
+      "title": "Licenses and Inspections Permit Documents"
     }
   ],
   "updated": "2026-12-17T18:43:51Z"

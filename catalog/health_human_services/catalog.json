@@ -37,6 +37,42 @@
       "href": "./lhhp_lead_certifications/collection.json",
       "type": "application/json",
       "title": "Lead Paint Certifications"
+    },
+    {
+      "rel": "child",
+      "href": "./nac_offices/collection.json",
+      "type": "application/json",
+      "title": "Neighborhood Advisory Committee (NAC) Offices"
+    },
+    {
+      "rel": "child",
+      "href": "./housing_counseling_agencies/collection.json",
+      "type": "application/json",
+      "title": "Housing Counseling Agencies"
+    },
+    {
+      "rel": "child",
+      "href": "./food_access_lna/collection.json",
+      "type": "application/json",
+      "title": "ARCHIVED: Philadelphia Food Access (low access areas)"
+    },
+    {
+      "rel": "child",
+      "href": "./walkable_access_healthy_food/collection.json",
+      "type": "application/json",
+      "title": "ARCHIVED: Philadelphia Food Access (walkable access)"
+    },
+    {
+      "rel": "child",
+      "href": "./covid19_testing_sites/collection.json",
+      "type": "application/json",
+      "title": "COVID-19 Test Sites"
+    },
+    {
+      "rel": "child",
+      "href": "./health_of_the_city/collection.json",
+      "type": "application/json",
+      "title": "Health of the City"
     }
   ],
   "updated": "2026-12-18T13:42:21Z"

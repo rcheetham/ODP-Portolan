@@ -1,0 +1,143 @@
+{
+  "type": "Collection",
+  "id": "catalyst_fund",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "Catalyst Fund Grants",
+  "description": "The Philadelphia Small Business Catalyst Fund is a program aimed at accelerating the growth of small businesses and entrepreneurs through grants, as well as business support and advisory services to ensure long-term success. The data represents businesses that have been awarded the grant thus far.\n\nSource: [Catalyst Fund Grants](https://opendataphilly.org/datasets/catalyst-fund-grants/) on OpenDataPhilly.",
+  "keywords": [
+    "Economy"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Economy"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/catalyst_fund/FeatureServer/0",
+      "type": "text/html",
+      "title": "Source ArcGIS layer: catalyst_fund"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/catalyst-fund-grants/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/catalyst_fund/catalyst_fund.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "catalyst_fund"
+      ]
+    }
+  ],
+  "assets": {
+    "catalyst_fund": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/catalyst_fund/catalyst_fund.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Catalyst Fund Grants",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "catalyst_fund-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/catalyst_fund/catalyst_fund.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "catalyst_fund (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "catalyst_fund"
+  ]
+}

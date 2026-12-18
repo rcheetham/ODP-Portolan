@@ -49,6 +49,90 @@
       "href": "./real_estate_transfers/collection.json",
       "type": "application/json",
       "title": "Real Estate Transfers"
+    },
+    {
+      "rel": "child",
+      "href": "./vending_special_districts/collection.json",
+      "type": "application/json",
+      "title": "Special Vending Districts"
+    },
+    {
+      "rel": "child",
+      "href": "./vending_regulations/collection.json",
+      "type": "application/json",
+      "title": "Vending Regulations"
+    },
+    {
+      "rel": "child",
+      "href": "./boost_your_business/collection.json",
+      "type": "application/json",
+      "title": "Boost Your Business Program"
+    },
+    {
+      "rel": "child",
+      "href": "./business_improvement_districts/collection.json",
+      "type": "application/json",
+      "title": "Business Improvement Districts (BID)"
+    },
+    {
+      "rel": "child",
+      "href": "./catalyst_fund/collection.json",
+      "type": "application/json",
+      "title": "Catalyst Fund Grants"
+    },
+    {
+      "rel": "child",
+      "href": "./hex_commerce_grants/collection.json",
+      "type": "application/json",
+      "title": "Commerce Grants by Hex Bin"
+    },
+    {
+      "rel": "child",
+      "href": "./commercial_corridors/collection.json",
+      "type": "application/json",
+      "title": "Commercial Corridors of Philadelphia"
+    },
+    {
+      "rel": "child",
+      "href": "./creal_loans/collection.json",
+      "type": "application/json",
+      "title": "CREAL Loan Program"
+    },
+    {
+      "rel": "child",
+      "href": "./empowerment_zones/collection.json",
+      "type": "application/json",
+      "title": "Empowerment Zones"
+    },
+    {
+      "rel": "child",
+      "href": "./instore_program/collection.json",
+      "type": "application/json",
+      "title": "InStore Forgivable Loan Program"
+    },
+    {
+      "rel": "child",
+      "href": "./language_services_usage/collection.json",
+      "type": "application/json",
+      "title": "Language Services Usage"
+    },
+    {
+      "rel": "child",
+      "href": "./li_dumpsters/collection.json",
+      "type": "application/json",
+      "title": "Licenses and Inspections Dumpsters"
+    },
+    {
+      "rel": "child",
+      "href": "./li_ease_of_business/collection.json",
+      "type": "application/json",
+      "title": "Licenses and Inspections Ease of Business"
+    },
+    {
+      "rel": "child",
+      "href": "./li_bee_investigations/collection.json",
+      "type": "application/json",
+      "title": "Licenses and Inspections BEE Case Investigations"
     }
   ],
   "updated": "2026-12-17T18:43:51Z"

@@ -79,6 +79,36 @@
       "href": "./opa_properties_public/collection.json",
       "type": "application/json",
       "title": "OPA Properties"
+    },
+    {
+      "rel": "child",
+      "href": "./city_facilities/collection.json",
+      "type": "application/json",
+      "title": "City Facilities (Master Facilities Database)"
+    },
+    {
+      "rel": "child",
+      "href": "./affordable_housing_production/collection.json",
+      "type": "application/json",
+      "title": "Affordable Housing Production"
+    },
+    {
+      "rel": "child",
+      "href": "./li_rental_suitability/collection.json",
+      "type": "application/json",
+      "title": "Certified for Rental Suitability"
+    },
+    {
+      "rel": "child",
+      "href": "./li_building_cert_summary/collection.json",
+      "type": "application/json",
+      "title": "Licenses and Inspections Building Certifications (summary)"
+    },
+    {
+      "rel": "child",
+      "href": "./li_building_certs/collection.json",
+      "type": "application/json",
+      "title": "Licenses and Inspections Building Certifications"
     }
   ],
   "updated": "2026-12-18T13:42:21Z"

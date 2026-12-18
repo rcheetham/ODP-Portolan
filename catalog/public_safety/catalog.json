@@ -85,6 +85,18 @@
       "href": "./li_violations/collection.json",
       "type": "application/json",
       "title": "L&I Code Violations"
+    },
+    {
+      "rel": "child",
+      "href": "./ccd_police/collection.json",
+      "type": "application/json",
+      "title": "Center City District Police Boundary"
+    },
+    {
+      "rel": "child",
+      "href": "./li_enforcement_actions/collection.json",
+      "type": "application/json",
+      "title": "L&I Enforcement Actions"
     }
   ],
   "updated": "2026-12-17T21:04:28Z"

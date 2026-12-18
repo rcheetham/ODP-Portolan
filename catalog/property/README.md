@@ -12,5 +12,10 @@ Parcel boundaries, building footprints, the city's vacancy indicators for land a
 | [Real Estate Tax Balances by Council District](real_estate_tax_balances_council_district/README.md) | `real_estate_tax_balances_council_district` | [AGENTS.md](real_estate_tax_balances_council_district/AGENTS.md) |
 | [Real Estate Tax Balances by ZIP Code](real_estate_tax_balances_zip_code/README.md) | `real_estate_tax_balances_zip_code` | [AGENTS.md](real_estate_tax_balances_zip_code/AGENTS.md) |
 | [OPA Properties](opa_properties_public/README.md) | `opa_properties_public` | [AGENTS.md](opa_properties_public/AGENTS.md) |
+| [City Facilities (Master Facilities Database)](city_facilities/README.md) | `city_facilities` | [AGENTS.md](city_facilities/AGENTS.md) |
+| [Affordable Housing Production](affordable_housing_production/README.md) | `affordable_housing_production` | [AGENTS.md](affordable_housing_production/AGENTS.md) |
+| [Certified for Rental Suitability](li_rental_suitability/README.md) | `li_rental_suitability` | [AGENTS.md](li_rental_suitability/AGENTS.md) |
+| [Licenses and Inspections Building Certifications (summary)](li_building_cert_summary/README.md) | `li_building_cert_summary` | [AGENTS.md](li_building_cert_summary/AGENTS.md) |
+| [Licenses and Inspections Building Certifications](li_building_certs/README.md) | `li_building_certs` | [AGENTS.md](li_building_certs/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

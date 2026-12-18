@@ -1,0 +1,144 @@
+{
+  "type": "Collection",
+  "id": "creal_loans",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "CREAL Loan Program",
+  "description": "Commercial Real Estate Acquisition Loan Program (CREAL) is a City of Philadelphia program administered through a CDFI, currently the Women's Opportunities Resource Center (WORC). This program is designed to assist undercapitalized business owners in securing loans to purchase commercial spaces for their operations.\n\nSource: [CREAL Loan Program](https://opendataphilly.org/datasets/creal-program/) on OpenDataPhilly.",
+  "keywords": [
+    "Economy",
+    "Real Estate / Land Records"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Economy"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/commercial_real_estate_acquisition_loan_program/FeatureServer/0",
+      "type": "text/html",
+      "title": "Source ArcGIS layer: commercial_real_estate_acquisition_loan_program"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/creal-program/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/creal_loans/creal_loans.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "creal_loans"
+      ]
+    }
+  ],
+  "assets": {
+    "creal_loans": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/creal_loans/creal_loans.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "CREAL Loan Program",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "creal_loans-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/creal_loans/creal_loans.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "creal_loans (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "creal_loans"
+  ]
+}

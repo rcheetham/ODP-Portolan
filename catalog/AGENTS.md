@@ -87,6 +87,56 @@ below are tables with no geometry and no PMTiles.
 | `li_violations` | `public_safety/li_violations` | Point | Which properties received code violations, for what, and were they resolved? |
 | `li_permits` | `land_use_zoning/li_permits` | Point | Where did L&I permit construction, demolition, or a change of use, and when? |
 | `election_results` | `elections_politics/election_results` | None | How many votes did each candidate get in each division? |
+| `nac_offices` | `health_human_services/nac_offices` | Point | Where are the Neighborhood Advisory Committee offices? |
+| `ccd_police` | `public_safety/ccd_police` | Polygon | What area does the Center City District police patrol? |
+| `ccd_boundary` | `boundaries/ccd_boundary` | Polygon | What area does the Center City District cover? |
+| `city_plan_boundary` | `land_use_zoning/city_plan_boundary` | Polygon | Where are the City Plan boundaries? |
+| `leaf_collection_areas` | `environment/leaf_collection_areas` | Polygon | Which leaf collection area holds an address? |
+| `leaf_collection_areas_arc` | `environment/leaf_collection_areas_arc` | Line | Where are the leaf collection area edges? |
+| `li_districts_broad` | `boundaries/li_districts_broad` | Polygon | Which L&I district office covers an address? |
+| `li_districts` | `boundaries/li_districts` | Polygon | Which L&I district covers an address? |
+| `ppr_ops_districts` | `boundaries/ppr_ops_districts` | Polygon | Which PPR operations district covers an area? |
+| `ppr_parktree_districts` | `boundaries/ppr_parktree_districts` | Polygon | Which PPR park tree district covers an area? |
+| `h3_hex_grid_r7` | `boundaries/h3_hex_grid_r7` | Polygon | Which H3 resolution 7 cell holds a point? |
+| `h3_hex_grid_r8` | `boundaries/h3_hex_grid_r8` | Polygon | Which H3 resolution 8 cell holds a point? |
+| `h3_hex_grid_r9` | `boundaries/h3_hex_grid_r9` | Polygon | Which H3 resolution 9 cell holds a point? |
+| `h3_hex_grid_r10` | `boundaries/h3_hex_grid_r10` | Polygon | Which H3 resolution 10 cell holds a point? |
+| `phillyrising_boundaries` | `boundaries/phillyrising_boundaries` | Polygon | Where were the PhillyRising program areas? |
+| `police_service_areas` | `boundaries/police_service_areas` | Polygon | Which Police Service Area covers an address? |
+| `ppr_prog_districts` | `boundaries/ppr_prog_districts` | Polygon | Which PPR program district covers an area? |
+| `ppr_prog_districts_2023` | `boundaries/ppr_prog_districts_2023` | Polygon | Which 2023 PPR program district covers an area? |
+| `ppr_streettree_districts` | `boundaries/ppr_streettree_districts` | Polygon | Which PPR street tree district covers an area? |
+| `sanitation_districts` | `boundaries/sanitation_districts` | Polygon | Which sanitation district covers an address? |
+| `sanitation_districts_arc` | `boundaries/sanitation_districts_arc` | Line | Where are the sanitation district edges? |
+| `vending_special_districts` | `economy/vending_special_districts` | Polygon | Where do special sidewalk vending rules apply? |
+| `vending_regulations` | `economy/vending_regulations` | Polygon | Which vending rules apply on a block? |
+| `zip_codes` | `boundaries/zip_codes` | Polygon | Which Zip Code holds an address? |
+| `zip_codes_arc` | `boundaries/zip_codes_arc` | Line | Where are the Zip Code edges? |
+| `city_facilities` | `property/city_facilities` | Point | Which buildings does the City own, lease or operate? |
+| `housing_counseling_agencies` | `health_human_services/housing_counseling_agencies` | Point | Where are the City-funded housing counseling agencies? |
+| `affordable_housing_production` | `property/affordable_housing_production` | Point | Where did DHCD fund affordable housing? |
+| `ams_latest_readings` | `environment/ams_latest_readings` | Point | What did each air quality sensor read last? |
+| `food_access_lna` | `health_human_services/food_access_lna` | Polygon | Which areas had low access to healthy food? |
+| `walkable_access_healthy_food` | `health_human_services/walkable_access_healthy_food` | Polygon | Which blocks had walkable access to healthy food? |
+| `boost_your_business` | `economy/boost_your_business` | Point | Where are the Boost Your Business grantees? |
+| `business_improvement_districts` | `economy/business_improvement_districts` | Polygon | Which Business Improvement District covers an address? |
+| `catalyst_fund` | `economy/catalyst_fund` | Point | Where are the Catalyst Fund grantees? |
+| `li_rental_suitability` | `property/li_rental_suitability` | None | Which properties were certified as suitable to rent? |
+| `hex_commerce_grants` | `economy/hex_commerce_grants` | Polygon | How many Commerce grants fall in each hex? |
+| `commercial_corridors` | `economy/commercial_corridors` | Polygon | Where are the commercial corridors? |
+| `covid19_testing_sites` | `health_human_services/covid19_testing_sites` | Point | Where were the COVID-19 test sites? |
+| `creal_loans` | `economy/creal_loans` | Point | Where are the CREAL loan recipients? |
+| `empowerment_zones` | `economy/empowerment_zones` | Polygon | Where are the Empowerment Zones? |
+| `health_of_the_city` | `health_human_services/health_of_the_city` | None | What community health measures does the City report? |
+| `instore_program` | `economy/instore_program` | Point | Where are the InStore loan projects? |
+| `li_enforcement_actions` | `public_safety/li_enforcement_actions` | None | What enforcement actions did L&I take? |
+| `language_services_usage` | `economy/language_services_usage` | None | How do City departments use translation and interpretation? |
+| `li_building_cert_summary` | `property/li_building_cert_summary` | None | Which buildings are due for a periodic certification? |
+| `li_building_certs` | `property/li_building_certs` | None | Which building certifications were filed? |
+| `li_dumpsters` | `economy/li_dumpsters` | None | Which dumpsters does a licensed business service? |
+| `li_ease_of_business` | `economy/li_ease_of_business` | None | How long do L&I plan reviews take? |
+| `li_permit_documents` | `land_use_zoning/li_permit_documents` | Point | Where are the certificates of occupancy, variances and denials? |
+| `li_bee_investigations` | `economy/li_bee_investigations` | Point | Where did the BEE program investigate? |
 
 A collection's files sit under its path: `<path>/<collection>.parquet`.
 

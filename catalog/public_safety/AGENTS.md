@@ -13,3 +13,5 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [L&I Imminently Dangerous Buildings](li_imm_dang/README.md) | `li_imm_dang` | [AGENTS.md](li_imm_dang/AGENTS.md) |
 | [Crime Incidents](crime_incidents/README.md) | `crime_incidents` | [AGENTS.md](crime_incidents/AGENTS.md) |
 | [L&I Code Violations](li_violations/README.md) | `li_violations` | [AGENTS.md](li_violations/AGENTS.md) |
+| [Center City District Police Boundary](ccd_police/README.md) | `ccd_police` | [AGENTS.md](ccd_police/AGENTS.md) |
+| [L&I Enforcement Actions](li_enforcement_actions/README.md) | `li_enforcement_actions` | [AGENTS.md](li_enforcement_actions/AGENTS.md) |

@@ -26,6 +26,7 @@ A spec is a JSON list. Required keys per entry:
 and ``geometry`` ("polygon", "line" or "point") for a layer. Optional keys:
 
     org_url        another ArcGIS org's REST services URL
+    layer          the FeatureServer layer number, when it is not 0
     source         "carto" for a Carto table. ``service`` is then the
                    Carto table name. Default "arcgis".
     edit_col       for a Carto table, a timestamp column whose newest value
@@ -112,7 +113,7 @@ def style(s: dict) -> dict:
 def layer_url(s: dict, default_org: str) -> str:
     if s.get("source") == "carto":
         return f"https://phl.carto.com/api/v2/sql?q=SELECT%20*%20FROM%20{s['service']}"
-    return f"{s.get('org_url', default_org)}/{s['service']}/FeatureServer/0"
+    return f"{s.get('org_url', default_org)}/{s['service']}/FeatureServer/{s.get('layer', 0)}"
 
 
 def collection(s: dict, topic_title: str, default_org: str) -> dict:
@@ -425,7 +426,7 @@ def main() -> int:
             entry["org_url"] = s["org_url"]
         if s.get("source") == "carto":
             entry.update(source="carto", table=entry.pop("service"))
-        for key in ("edit_col", "mode", "date_col"):
+        for key in ("edit_col", "mode", "date_col", "layer"):
             if key in s:
                 entry[key] = s[key]
         sources["collections"][s["id"]] = entry

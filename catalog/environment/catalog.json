@@ -55,6 +55,24 @@
       "href": "./service_requests_311/collection.json",
       "type": "application/json",
       "title": "311 Service and Information Requests"
+    },
+    {
+      "rel": "child",
+      "href": "./leaf_collection_areas/collection.json",
+      "type": "application/json",
+      "title": "Leaf Collection Areas"
+    },
+    {
+      "rel": "child",
+      "href": "./leaf_collection_areas_arc/collection.json",
+      "type": "application/json",
+      "title": "Leaf Collection Areas (boundary lines)"
+    },
+    {
+      "rel": "child",
+      "href": "./ams_latest_readings/collection.json",
+      "type": "application/json",
+      "title": "AMS Latest Air Quality Sensor Readings"
     }
   ],
   "updated": "2026-12-17T21:04:28Z"

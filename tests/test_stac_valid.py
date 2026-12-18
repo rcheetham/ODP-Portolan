@@ -41,4 +41,6 @@ for path in sorted(base.rglob("*.json")):
 if not paths:
     raise SystemExit(f"no STAC objects found in {config['publish_dir']}/")
 
-raise SystemExit(subprocess.run([validator, *paths]).returncode)
+# Windows limits a .cmd command line to 8191 characters, so validate in batches.
+codes = [subprocess.run([validator, *paths[i:i + 40]]).returncode for i in range(0, len(paths), 40)]
+raise SystemExit(max(codes))
