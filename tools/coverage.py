@@ -15,6 +15,7 @@ route, the first that applies:
 - ``none``: only web pages, PDFs, feeds or live APIs
 
 A dataset in ``OVERRIDE`` takes the route given there, before any other test.
+A dataset in ``ALSO`` is listed under a second route too, but counted once.
 
 ``arcgis`` and ``carto`` collections need only a spec for
 tools/new_collection.py. ``file`` needs a new extractor.
@@ -54,8 +55,10 @@ RASTER_NAME = re.compile(r"\b(?:GRID|raster|imagery)\b", re.I)
 # Datasets routed by a decision, not by their resources: slug -> (route, reason).
 OVERRIDE = {
     "philadelphia-basemaps": ("none", "map tile caches only; no data to mirror"),
-    "aerial-photography": ("raster", "aerial imagery; the feature services are tile indexes"),
 }
+# Datasets that hold a second kind of data: slug -> (route, what). The dataset
+# keeps its own route and is also listed under this one.
+ALSO = {"aerial-photography": ("raster", "aerial imagery; the Tile_Index layers are its vector index")}
 ROUTES = ("mirrored", "arcgis", "carto", "file", "raster", "none")
 
 
@@ -146,7 +149,9 @@ def main() -> int:
         "| none | Only web pages, PDFs, feeds or live APIs | Nothing to mirror |",
         "",
         "A dataset that `OVERRIDE` in `tools/coverage.py` names takes the route given there.",
-        "The Source column then gives the reason. A dataset is counted under its first category.",
+        "The Source column then gives the reason. A dataset that `ALSO` names holds two kinds",
+        "of data. It is listed under both routes, but the counts below count it once, under its",
+        "own route. A dataset is counted under its first category.",
         "",
         "| Category | Datasets | " + " | ".join(ROUTES) + " |",
         "|---|---|" + "---|" * len(ROUTES),
@@ -158,8 +163,10 @@ def main() -> int:
     lines.append(f"| **All** | **{len(rows)}** | "
                  + " | ".join(f"**{totals[r]}**" for r in ROUTES) + " |")
 
+    listed = rows + [{**r, "route": ALSO[r["slug"]][0], "detail": cell(ALSO[r["slug"]][1])}
+                     for r in rows if r["slug"] in ALSO]
     for how in ROUTES[1:]:
-        picked = sorted((r for r in rows if r["route"] == how),
+        picked = sorted((r for r in listed if r["route"] == how),
                         key=lambda r: (r["category"], r["title"].lower()))
         lines += ["", f"## Route: {how}", "",
                   "| Category | Dataset | Publisher | Source | Record updated |", "|---|---|---|---|---|"]
