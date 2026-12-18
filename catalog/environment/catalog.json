@@ -169,6 +169,96 @@
       "href": "./pwd_geotechnical_tests/collection.json",
       "type": "application/json",
       "title": "PWD Geotechnical Tests"
+    },
+    {
+      "rel": "child",
+      "href": "./pwd_sewersheds/collection.json",
+      "type": "application/json",
+      "title": "PWD Sewersheds"
+    },
+    {
+      "rel": "child",
+      "href": "./pwd_stream_sampling_locations/collection.json",
+      "type": "application/json",
+      "title": "PWD Stream Sampling Locations"
+    },
+    {
+      "rel": "child",
+      "href": "./recycling_diversion_rate/collection.json",
+      "type": "application/json",
+      "title": "Recycling Diversion Rate"
+    },
+    {
+      "rel": "child",
+      "href": "./registered_community_gardens/collection.json",
+      "type": "application/json",
+      "title": "Registered Community Gardens"
+    },
+    {
+      "rel": "child",
+      "href": "./collection_day_boundaries/collection.json",
+      "type": "application/json",
+      "title": "Sanitation Collection Day Boundary"
+    },
+    {
+      "rel": "child",
+      "href": "./collection_day_boundaries_arc/collection.json",
+      "type": "application/json",
+      "title": "Sanitation Collection Day Boundary (boundary lines)"
+    },
+    {
+      "rel": "child",
+      "href": "./sanitation_convenience_centers/collection.json",
+      "type": "application/json",
+      "title": "Sanitation Convenience Centers"
+    },
+    {
+      "rel": "child",
+      "href": "./ppr_urban_agriculture_projects/collection.json",
+      "type": "application/json",
+      "title": "Urban Agriculture Projects"
+    },
+    {
+      "rel": "child",
+      "href": "./wire_baskets/collection.json",
+      "type": "application/json",
+      "title": "Wire Waste Baskets (Trash Bins)"
+    },
+    {
+      "rel": "child",
+      "href": "./air_monitoring_stations/collection.json",
+      "type": "application/json",
+      "title": "Air Monitoring Stations"
+    },
+    {
+      "rel": "child",
+      "href": "./ppr_boat_launches/collection.json",
+      "type": "application/json",
+      "title": "PPR Boat Launches"
+    },
+    {
+      "rel": "child",
+      "href": "./ppr_hydration_stations/collection.json",
+      "type": "application/json",
+      "title": "PPR Hydration Stations"
+    },
+    {
+      "rel": "child",
+      "href": "./ppr_playgrounds/collection.json",
+      "type": "application/json",
+      "title": "PPR Playgrounds"
+    },
+    {
+      "rel": "child",
+      "href": "./ppr_properties/collection.json",
+      "type": "application/json",
+      "title": "PPR Properties"
+    },
+    {
+      "rel": "child",
+      "href": "./ppr_spraygrounds/collection.json",
+      "type": "application/json",
+      "title": "PPR Spraygrounds"
     }
   ],
   "updated": "2026-12-18T20:12:33Z"

@@ -333,6 +333,16 @@ if got.count != 7 or got.data_last_edit != "2026-12-15T10:00:00Z" or \
         got.years[stac.NULL_YEAR] != {"count": 1, "edited": None}:
     errors.append(f"yearly probe: {got}")
 
+# An ArcGIS service without editingInfo reports the current time, so it is
+# due every min_days.
+arcgis.get_json = lambda url, params=None: {"count": 9} if params else {"fields": []}
+try:
+    got = arcgis.probe({"org_url": "https://o", "collections": {"a": {"service": "S", "min_days": 7}}}, "a")
+finally:
+    arcgis.get_json = real_get_json
+if got.count != 9 or got.data_last_edit < "2026-12-01":
+    errors.append(f"arcgis probe without editingInfo: {got}")
+
 # An ArcGIS yearly table: text dates and epoch dates sum by year, and only
 # the two newest years carry the service edit time.
 arcgis.get_json = lambda url, params: {"features": [

@@ -1,0 +1,144 @@
+{
+  "type": "Collection",
+  "id": "traffic_districts",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "Traffic Districts",
+  "description": "This layer was developed to aid the Traffic Division in planning, organizing, and maintaining traffic flow within the City of Philadelphia. Examples include: the maintenance and placing of stop signs and signals and monitoring street travel direction. This collection mirrors the `Traffic_Districts` service of the dataset.\n\nSource: [Traffic Districts](https://opendataphilly.org/datasets/traffic-districts/) on OpenDataPhilly.",
+  "keywords": [
+    "Transportation",
+    "Boundaries"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Transportation"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Traffic_Districts/FeatureServer/0",
+      "type": "text/html",
+      "title": "Source ArcGIS layer: Traffic_Districts"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/traffic-districts/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/traffic_districts/traffic_districts.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "traffic_districts"
+      ]
+    }
+  ],
+  "assets": {
+    "traffic_districts": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/traffic_districts/traffic_districts.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Traffic Districts",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "traffic_districts-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/traffic_districts/traffic_districts.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "traffic_districts (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "traffic_districts"
+  ]
+}

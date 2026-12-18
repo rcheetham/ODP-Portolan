@@ -1,0 +1,24 @@
+{
+  "version": 8,
+  "name": "Simple Style",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../traffic_pm_districts_arc.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 14
+    }
+  },
+  "layers": [
+    {
+      "id": "traffic_pm_districts_arc-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "traffic_pm_districts_arc",
+      "paint": {
+        "line-color": "#e45756",
+        "line-width": 1.5
+      }
+    }
+  ]
+}

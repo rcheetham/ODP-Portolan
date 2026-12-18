@@ -27,5 +27,20 @@ Historic streams and the street tree inventory. The datasets are listed under [E
 | [PPR Friends Group](ppr_friends_groups/README.md) | `ppr_friends_groups` | [AGENTS.md](ppr_friends_groups/AGENTS.md) |
 | [PPR Swimming Pools](ppr_swimming_pools/README.md) | `ppr_swimming_pools` | [AGENTS.md](ppr_swimming_pools/AGENTS.md) |
 | [PWD Geotechnical Tests](pwd_geotechnical_tests/README.md) | `pwd_geotechnical_tests` | [AGENTS.md](pwd_geotechnical_tests/AGENTS.md) |
+| [PWD Sewersheds](pwd_sewersheds/README.md) | `pwd_sewersheds` | [AGENTS.md](pwd_sewersheds/AGENTS.md) |
+| [PWD Stream Sampling Locations](pwd_stream_sampling_locations/README.md) | `pwd_stream_sampling_locations` | [AGENTS.md](pwd_stream_sampling_locations/AGENTS.md) |
+| [Recycling Diversion Rate](recycling_diversion_rate/README.md) | `recycling_diversion_rate` | [AGENTS.md](recycling_diversion_rate/AGENTS.md) |
+| [Registered Community Gardens](registered_community_gardens/README.md) | `registered_community_gardens` | [AGENTS.md](registered_community_gardens/AGENTS.md) |
+| [Sanitation Collection Day Boundary](collection_day_boundaries/README.md) | `collection_day_boundaries` | [AGENTS.md](collection_day_boundaries/AGENTS.md) |
+| [Sanitation Collection Day Boundary (boundary lines)](collection_day_boundaries_arc/README.md) | `collection_day_boundaries_arc` | [AGENTS.md](collection_day_boundaries_arc/AGENTS.md) |
+| [Sanitation Convenience Centers](sanitation_convenience_centers/README.md) | `sanitation_convenience_centers` | [AGENTS.md](sanitation_convenience_centers/AGENTS.md) |
+| [Urban Agriculture Projects](ppr_urban_agriculture_projects/README.md) | `ppr_urban_agriculture_projects` | [AGENTS.md](ppr_urban_agriculture_projects/AGENTS.md) |
+| [Wire Waste Baskets (Trash Bins)](wire_baskets/README.md) | `wire_baskets` | [AGENTS.md](wire_baskets/AGENTS.md) |
+| [Air Monitoring Stations](air_monitoring_stations/README.md) | `air_monitoring_stations` | [AGENTS.md](air_monitoring_stations/AGENTS.md) |
+| [PPR Boat Launches](ppr_boat_launches/README.md) | `ppr_boat_launches` | [AGENTS.md](ppr_boat_launches/AGENTS.md) |
+| [PPR Hydration Stations](ppr_hydration_stations/README.md) | `ppr_hydration_stations` | [AGENTS.md](ppr_hydration_stations/AGENTS.md) |
+| [PPR Playgrounds](ppr_playgrounds/README.md) | `ppr_playgrounds` | [AGENTS.md](ppr_playgrounds/AGENTS.md) |
+| [PPR Properties](ppr_properties/README.md) | `ppr_properties` | [AGENTS.md](ppr_properties/AGENTS.md) |
+| [PPR Spraygrounds](ppr_spraygrounds/README.md) | `ppr_spraygrounds` | [AGENTS.md](ppr_spraygrounds/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

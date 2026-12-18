@@ -1,0 +1,144 @@
+{
+  "type": "Collection",
+  "id": "narcotics_hex_centroids",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "Narcotics Activity Hex Centroids",
+  "description": "This dataset represents summarized police activity related to narcotics, including specific actions, values of narcotics seized, cash seized, guns seized, and arrests. Data is aggregated by hex grid and displayed as the centroid point for each grid cell.\n\nSource: [Narcotics Activity Hex Centroids](https://opendataphilly.org/datasets/narcotics-activity-hex-centroids/) on OpenDataPhilly.",
+  "keywords": [
+    "Health / Human Services",
+    "Public Safety"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Public Safety"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/narcotics_hex_centroids/FeatureServer/0",
+      "type": "text/html",
+      "title": "Source ArcGIS layer: narcotics_hex_centroids"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/narcotics-activity-hex-centroids/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/narcotics_hex_centroids/narcotics_hex_centroids.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "narcotics_hex_centroids"
+      ]
+    }
+  ],
+  "assets": {
+    "narcotics_hex_centroids": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/narcotics_hex_centroids/narcotics_hex_centroids.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Narcotics Activity Hex Centroids",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "narcotics_hex_centroids-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/narcotics_hex_centroids/narcotics_hex_centroids.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "narcotics_hex_centroids (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "narcotics_hex_centroids"
+  ]
+}

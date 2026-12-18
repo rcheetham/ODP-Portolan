@@ -1,0 +1,143 @@
+{
+  "type": "Collection",
+  "id": "sharps_drop_boxes",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "Sharps Drop Boxes",
+  "description": "This point layer contains the locations of sharps (needle) drop boxes in the City of Philadelphia.\n\nSource: [Sharps Drop Boxes](https://opendataphilly.org/datasets/sharps-drop-boxes/) on OpenDataPhilly.",
+  "keywords": [
+    "Health / Human Services"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Health and Human Services"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Sharps_Drop_Boxes/FeatureServer/0",
+      "type": "text/html",
+      "title": "Source ArcGIS layer: Sharps_Drop_Boxes"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/sharps-drop-boxes/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/health_human_services/sharps_drop_boxes/sharps_drop_boxes.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "sharps_drop_boxes"
+      ]
+    }
+  ],
+  "assets": {
+    "sharps_drop_boxes": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/health_human_services/sharps_drop_boxes/sharps_drop_boxes.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Sharps Drop Boxes",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "sharps_drop_boxes-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/health_human_services/sharps_drop_boxes/sharps_drop_boxes.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "sharps_drop_boxes (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "sharps_drop_boxes"
+  ]
+}

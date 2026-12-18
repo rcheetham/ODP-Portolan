@@ -1,0 +1,143 @@
+{
+  "type": "Collection",
+  "id": "pac_complaints_2009_2012",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "2009-2012 Police Advisory Commission Complaints",
+  "description": "If looking for current information, please use the https://opendataphilly.org/datasets/complaints-against-police/. The datasets below show historical information about Complaints filed with the Police Advisory Commission, when it was in operation, against Philadelphia Police officers.\n\nSource: [2009-2012 Police Advisory Commission Complaints](https://opendataphilly.org/datasets/2009-2012-police-advisory-commission-complaints/) on OpenDataPhilly.",
+  "keywords": [
+    "Public Safety"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Public Safety"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/PAC_Complaints_2009_2012/FeatureServer/0",
+      "type": "text/html",
+      "title": "Source ArcGIS layer: PAC_Complaints_2009_2012"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/2009-2012-police-advisory-commission-complaints/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/pac_complaints_2009_2012/pac_complaints_2009_2012.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "pac_complaints_2009_2012"
+      ]
+    }
+  ],
+  "assets": {
+    "pac_complaints_2009_2012": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/pac_complaints_2009_2012/pac_complaints_2009_2012.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "2009-2012 Police Advisory Commission Complaints",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "pac_complaints_2009_2012-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/pac_complaints_2009_2012/pac_complaints_2009_2012.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "pac_complaints_2009_2012 (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "pac_complaints_2009_2012"
+  ]
+}

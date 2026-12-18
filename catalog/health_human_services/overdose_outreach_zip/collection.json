@@ -1,0 +1,144 @@
+{
+  "type": "Collection",
+  "id": "overdose_outreach_zip",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "Overdose deaths and outreach by ZIP code",
+  "description": "Overdose deaths and Opioid Response Unit canvasing by ZIP code. ZIP codes with 0 overdose deaths represent a value of less than 10 but are suppressed for privacy reasons.\n\nSource: [Overdose deaths and outreach by ZIP code](https://opendataphilly.org/datasets/phillystat360-overdose-deaths-by-zip/) on OpenDataPhilly.",
+  "keywords": [
+    "Health / Human Services",
+    "Public Safety"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Health and Human Services"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/overdose_deaths_oru_canvassing_zipcode/FeatureServer/0",
+      "type": "text/html",
+      "title": "Source ArcGIS layer: overdose_deaths_oru_canvassing_zipcode"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/phillystat360-overdose-deaths-by-zip/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/health_human_services/overdose_outreach_zip/overdose_outreach_zip.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "overdose_outreach_zip"
+      ]
+    }
+  ],
+  "assets": {
+    "overdose_outreach_zip": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/health_human_services/overdose_outreach_zip/overdose_outreach_zip.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Overdose deaths and outreach by ZIP code",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "overdose_outreach_zip-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/health_human_services/overdose_outreach_zip/overdose_outreach_zip.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "overdose_outreach_zip (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "overdose_outreach_zip"
+  ]
+}

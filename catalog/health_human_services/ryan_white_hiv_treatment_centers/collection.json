@@ -1,0 +1,143 @@
+{
+  "type": "Collection",
+  "id": "ryan_white_hiv_treatment_centers",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "Ryan White HIV Treatment Centers",
+  "description": "Street location, contact information and hours of PDPH-funded HIV Treatment Centers.\n\nSource: [Ryan White HIV Treatment Centers](https://opendataphilly.org/datasets/ryan-white-hiv-treatment-centers/) on OpenDataPhilly.",
+  "keywords": [
+    "Health / Human Services"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Health and Human Services"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/RW_HIV_Treatment_Centers/FeatureServer/0",
+      "type": "text/html",
+      "title": "Source ArcGIS layer: RW_HIV_Treatment_Centers"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/ryan-white-hiv-treatment-centers/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/health_human_services/ryan_white_hiv_treatment_centers/ryan_white_hiv_treatment_centers.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "ryan_white_hiv_treatment_centers"
+      ]
+    }
+  ],
+  "assets": {
+    "ryan_white_hiv_treatment_centers": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/health_human_services/ryan_white_hiv_treatment_centers/ryan_white_hiv_treatment_centers.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Ryan White HIV Treatment Centers",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "ryan_white_hiv_treatment_centers-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/health_human_services/ryan_white_hiv_treatment_centers/ryan_white_hiv_treatment_centers.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "ryan_white_hiv_treatment_centers (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "ryan_white_hiv_treatment_centers"
+  ]
+}

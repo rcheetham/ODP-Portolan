@@ -1,0 +1,24 @@
+{
+  "version": 8,
+  "name": "Simple Style",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../streets_composite.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 14
+    }
+  },
+  "layers": [
+    {
+      "id": "streets_composite-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "streets_composite",
+      "paint": {
+        "line-color": "#e45756",
+        "line-width": 1.5
+      }
+    }
+  ]
+}

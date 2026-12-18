@@ -1,0 +1,143 @@
+{
+  "type": "Collection",
+  "id": "traffic_calming_devices",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "Traffic Calming Devices",
+  "description": "Point-based dataset showing the approximate locations where Traffic Calming Devices exist in the street to reduce speeding of motor vehicles. Traffic Calming Devices examples are speed cushions, speed humps, and speed tables.\n\nSource: [Traffic Calming Devices](https://opendataphilly.org/datasets/traffic-calming/) on OpenDataPhilly.",
+  "keywords": [
+    "Transportation"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Transportation"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/traffic_calming_devices/FeatureServer/0",
+      "type": "text/html",
+      "title": "Source ArcGIS layer: traffic_calming_devices"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/traffic-calming/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/traffic_calming_devices/traffic_calming_devices.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "traffic_calming_devices"
+      ]
+    }
+  ],
+  "assets": {
+    "traffic_calming_devices": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/traffic_calming_devices/traffic_calming_devices.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Traffic Calming Devices",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "traffic_calming_devices-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/traffic_calming_devices/traffic_calming_devices.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "traffic_calming_devices (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "traffic_calming_devices"
+  ]
+}

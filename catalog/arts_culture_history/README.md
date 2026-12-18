@@ -7,5 +7,7 @@ The City's inventory of cultural landmarks. The datasets are listed under [Arts 
 | [City Landmarks (points)](landmark_points/README.md) | `landmark_points` | [AGENTS.md](landmark_points/AGENTS.md) |
 | [City Landmarks (areas)](landmark_poly/README.md) | `landmark_poly` | [AGENTS.md](landmark_poly/AGENTS.md) |
 | [City Landmarks (aliases)](landmark_alias/README.md) | `landmark_alias` | [AGENTS.md](landmark_alias/AGENTS.md) |
+| [Historic Streets (lines)](historic_streets/README.md) | `historic_streets` | [AGENTS.md](historic_streets/AGENTS.md) |
+| [Historic Streets (areas)](historic_streets_poly/README.md) | `historic_streets_poly` | [AGENTS.md](historic_streets_poly/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

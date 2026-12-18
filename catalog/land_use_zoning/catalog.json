@@ -79,6 +79,36 @@
       "href": "./redevelopment_certified_areas/collection.json",
       "type": "application/json",
       "title": "Redevelopment Certified Areas"
+    },
+    {
+      "rel": "child",
+      "href": "./choice_neighborhoods/collection.json",
+      "type": "application/json",
+      "title": "Choice Neighborhoods"
+    },
+    {
+      "rel": "child",
+      "href": "./li_outdoor_advertising/collection.json",
+      "type": "application/json",
+      "title": "Outdoor Advertising"
+    },
+    {
+      "rel": "child",
+      "href": "./zoning_rco/collection.json",
+      "type": "application/json",
+      "title": "Registered Community Organizations (RCO) Boundaries"
+    },
+    {
+      "rel": "child",
+      "href": "./sidewalk_cafe_by_right_area/collection.json",
+      "type": "application/json",
+      "title": "Sidewalk Cafe By-Right Area"
+    },
+    {
+      "rel": "child",
+      "href": "./zoning_steep_slope/collection.json",
+      "type": "application/json",
+      "title": "Zoning Steep Slope Protected Area"
     }
   ],
   "updated": "2026-12-18T20:12:33Z"

@@ -1,0 +1,24 @@
+{
+  "version": 8,
+  "name": "Simple Style",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../snow_emergency_routes.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 14
+    }
+  },
+  "layers": [
+    {
+      "id": "snow_emergency_routes-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "snow_emergency_routes",
+      "paint": {
+        "line-color": "#e45756",
+        "line-width": 1.5
+      }
+    }
+  ]
+}

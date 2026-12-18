@@ -127,6 +127,36 @@
       "href": "./schools_parcels/collection.json",
       "type": "application/json",
       "title": "Schools Parcels"
+    },
+    {
+      "rel": "child",
+      "href": "./dor_easements/collection.json",
+      "type": "application/json",
+      "title": "Department of Records Easements"
+    },
+    {
+      "rel": "child",
+      "href": "./vacant_block_percent_building/collection.json",
+      "type": "application/json",
+      "title": "Vacant Property Indicators Percentage by Block (buildings)"
+    },
+    {
+      "rel": "child",
+      "href": "./vacant_block_percent_land/collection.json",
+      "type": "application/json",
+      "title": "Vacant Property Indicators Percentage by Block (land)"
+    },
+    {
+      "rel": "child",
+      "href": "./vacant_block_percent_combined/collection.json",
+      "type": "application/json",
+      "title": "Vacant Property Indicators Percentage by Block (combined)"
+    },
+    {
+      "rel": "child",
+      "href": "./market_value_analysis/collection.json",
+      "type": "application/json",
+      "title": "Market Value Assessment (MVA)"
     }
   ],
   "updated": "2026-12-18T20:12:33Z"

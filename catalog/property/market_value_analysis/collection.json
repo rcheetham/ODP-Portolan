@@ -1,0 +1,143 @@
+{
+  "type": "Collection",
+  "id": "market_value_analysis",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "Market Value Assessment (MVA)",
+  "description": "The Reinvestment Fund’s (TRF) Market Value Analysis (MVAs) is a tool residents and policymakers can use to identify and understand the elements of their local real estate markets. It is an objective, data driven tool built on local administrative data and validated with local experts.\n\nSource: [Market Value Assessment](https://opendataphilly.org/datasets/market-value-assessment/) on OpenDataPhilly.",
+  "keywords": [
+    "Real Estate / Land Records"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Property"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/mva_2023/FeatureServer/0",
+      "type": "text/html",
+      "title": "Source ArcGIS layer: mva_2023"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/market-value-assessment/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/property/market_value_analysis/market_value_analysis.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "market_value_analysis"
+      ]
+    }
+  ],
+  "assets": {
+    "market_value_analysis": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/property/market_value_analysis/market_value_analysis.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Market Value Assessment (MVA)",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "market_value_analysis-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/property/market_value_analysis/market_value_analysis.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "market_value_analysis (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "market_value_analysis"
+  ]
+}

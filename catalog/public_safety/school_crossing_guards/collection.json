@@ -1,0 +1,145 @@
+{
+  "type": "Collection",
+  "id": "school_crossing_guards",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "School Crossing Guards Locations",
+  "description": "School crossing guard location data is used by Engineers and Public Safety to ensure the safety of children and other pedestrians when they cross streets around school zones.\n\nSource: [School Crossing Guards Locations](https://opendataphilly.org/datasets/school-crossing-guard-locations/) on OpenDataPhilly.",
+  "keywords": [
+    "Public Safety",
+    "Transportation",
+    "Education"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Public Safety"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/School_Crossing_Guards/FeatureServer/0",
+      "type": "text/html",
+      "title": "Source ArcGIS layer: School_Crossing_Guards"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/school-crossing-guard-locations/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/school_crossing_guards/school_crossing_guards.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "school_crossing_guards"
+      ]
+    }
+  ],
+  "assets": {
+    "school_crossing_guards": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/school_crossing_guards/school_crossing_guards.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "School Crossing Guards Locations",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "school_crossing_guards-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/school_crossing_guards/school_crossing_guards.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "school_crossing_guards (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "school_crossing_guards"
+  ]
+}

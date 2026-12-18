@@ -152,13 +152,15 @@ def probe(sources: dict, collection: str) -> SourceState:
     info = get_json(url)
     editing = info.get("editingInfo") or {}
     edited = editing.get("dataLastEditDate") or editing.get("lastEditDate")
-    if edited is None:
-        raise RuntimeError(f"{url} reports no editingInfo; cannot detect edits")
+    # A service without editingInfo reports the current time, as a Carto table
+    # without edit_col does. It is then due every min_days, and the hash decides.
+    edited = iso_from_ms(edited) if edited is not None else \
+        datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     count = get_json(f"{url}/query", {"where": "1=1", "returnCountOnly": "true"})
     entry = sources["collections"][collection]
-    years = arcgis_years(url, info, entry["date_col"], iso_from_ms(edited)) \
+    years = arcgis_years(url, info, entry["date_col"], edited) \
         if entry.get("mode") == "yearly" else None
-    return SourceState(collection, url, iso_from_ms(edited), int(count["count"]), years)
+    return SourceState(collection, url, edited, int(count["count"]), years)
 
 
 def arcgis_years(url: str, info: dict, date_col: str, edited: str) -> dict:

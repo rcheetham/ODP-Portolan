@@ -38,5 +38,9 @@ Political, administrative and census boundaries: city limits, council districts 
 | [Zip Codes](zip_codes/README.md) | `zip_codes` | [AGENTS.md](zip_codes/AGENTS.md) |
 | [Zip Codes (boundary lines)](zip_codes_arc/README.md) | `zip_codes_arc` | [AGENTS.md](zip_codes_arc/AGENTS.md) |
 | [West Philadelphia Promise Zone](west_philadelphia_promise_zone/README.md) | `west_philadelphia_promise_zone` | [AGENTS.md](west_philadelphia_promise_zone/AGENTS.md) |
+| [Sanitation Areas](sanitation_areas/README.md) | `sanitation_areas` | [AGENTS.md](sanitation_areas/AGENTS.md) |
+| [Planning Districts](planning_districts/README.md) | `planning_districts` | [AGENTS.md](planning_districts/AGENTS.md) |
+| [Police Districts](police_districts/README.md) | `police_districts` | [AGENTS.md](police_districts/AGENTS.md) |
+| [Police Divisions](police_divisions/README.md) | `police_divisions` | [AGENTS.md](police_divisions/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

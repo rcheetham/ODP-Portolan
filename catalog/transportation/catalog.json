@@ -139,6 +139,174 @@
       "href": "./zero_fare_trips_hex/collection.json",
       "type": "application/json",
       "title": "Zero Fare Trips by Hex Bin"
+    },
+    {
+      "rel": "child",
+      "href": "./complete_streets/collection.json",
+      "type": "application/json",
+      "title": "Complete Streets"
+    },
+    {
+      "rel": "child",
+      "href": "./street_legal_cards/collection.json",
+      "type": "application/json",
+      "title": "Street Legal Cards"
+    },
+    {
+      "rel": "child",
+      "href": "./street_name_aliases/collection.json",
+      "type": "application/json",
+      "title": "Street Name Alias List"
+    },
+    {
+      "rel": "child",
+      "href": "./traffic_pm_districts/collection.json",
+      "type": "application/json",
+      "title": "Traffic Preventative Maintenance Districts"
+    },
+    {
+      "rel": "child",
+      "href": "./traffic_pm_districts_arc/collection.json",
+      "type": "application/json",
+      "title": "Traffic Preventative Maintenance Districts (boundary lines)"
+    },
+    {
+      "rel": "child",
+      "href": "./bus_shelters/collection.json",
+      "type": "application/json",
+      "title": "Bus Shelters"
+    },
+    {
+      "rel": "child",
+      "href": "./arterial_streets/collection.json",
+      "type": "application/json",
+      "title": "Arterial Streets"
+    },
+    {
+      "rel": "child",
+      "href": "./bridge_locations/collection.json",
+      "type": "application/json",
+      "title": "Bridge Locations"
+    },
+    {
+      "rel": "child",
+      "href": "./city_owned_bridges/collection.json",
+      "type": "application/json",
+      "title": "City Owned Bridges"
+    },
+    {
+      "rel": "child",
+      "href": "./curbs/collection.json",
+      "type": "application/json",
+      "title": "Curbs (polygons)"
+    },
+    {
+      "rel": "child",
+      "href": "./curbs_no_cartways/collection.json",
+      "type": "application/json",
+      "title": "Curbs (polygons without cartways)"
+    },
+    {
+      "rel": "child",
+      "href": "./curblines/collection.json",
+      "type": "application/json",
+      "title": "Curbs (lines)"
+    },
+    {
+      "rel": "child",
+      "href": "./existing_trails/collection.json",
+      "type": "application/json",
+      "title": "Existing Trails"
+    },
+    {
+      "rel": "child",
+      "href": "./highway_districts/collection.json",
+      "type": "application/json",
+      "title": "Highway Districts"
+    },
+    {
+      "rel": "child",
+      "href": "./highway_districts_arc/collection.json",
+      "type": "application/json",
+      "title": "Highway Districts (boundary lines)"
+    },
+    {
+      "rel": "child",
+      "href": "./highway_sections/collection.json",
+      "type": "application/json",
+      "title": "Highway Sections"
+    },
+    {
+      "rel": "child",
+      "href": "./highway_subsections/collection.json",
+      "type": "application/json",
+      "title": "Highway Subsections"
+    },
+    {
+      "rel": "child",
+      "href": "./highway_subsections_arc/collection.json",
+      "type": "application/json",
+      "title": "Highway Subsections (boundary lines)"
+    },
+    {
+      "rel": "child",
+      "href": "./intersection_controls/collection.json",
+      "type": "application/json",
+      "title": "Intersection Controls"
+    },
+    {
+      "rel": "child",
+      "href": "./paving_plan_2015/collection.json",
+      "type": "application/json",
+      "title": "Paving Plan"
+    },
+    {
+      "rel": "child",
+      "href": "./railroad_lines/collection.json",
+      "type": "application/json",
+      "title": "Railroad Lines"
+    },
+    {
+      "rel": "child",
+      "href": "./snow_emergency_routes/collection.json",
+      "type": "application/json",
+      "title": "Snow Emergency Routes"
+    },
+    {
+      "rel": "child",
+      "href": "./lane_closures_utility/collection.json",
+      "type": "application/json",
+      "title": "Street Lane Closure Emergency Utility Network"
+    },
+    {
+      "rel": "child",
+      "href": "./lane_closures/collection.json",
+      "type": "application/json",
+      "title": "Street Lane Closures"
+    },
+    {
+      "rel": "child",
+      "href": "./streets_composite/collection.json",
+      "type": "application/json",
+      "title": "Streets Composite Layer"
+    },
+    {
+      "rel": "child",
+      "href": "./traffic_calming_devices/collection.json",
+      "type": "application/json",
+      "title": "Traffic Calming Devices"
+    },
+    {
+      "rel": "child",
+      "href": "./traffic_districts/collection.json",
+      "type": "application/json",
+      "title": "Traffic Districts"
+    },
+    {
+      "rel": "child",
+      "href": "./traffic_districts_arc/collection.json",
+      "type": "application/json",
+      "title": "Traffic Districts (boundary lines)"
     }
   ],
   "updated": "2026-12-18T20:12:33Z"

@@ -49,6 +49,18 @@
       "href": "./landmark_alias/collection.json",
       "type": "application/json",
       "title": "City Landmarks (aliases)"
+    },
+    {
+      "rel": "child",
+      "href": "./historic_streets/collection.json",
+      "type": "application/json",
+      "title": "Historic Streets (lines)"
+    },
+    {
+      "rel": "child",
+      "href": "./historic_streets_poly/collection.json",
+      "type": "application/json",
+      "title": "Historic Streets (areas)"
     }
   ],
   "updated": "2026-12-17T18:43:51Z"

@@ -12,3 +12,8 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [City Plan Boundary](city_plan_boundary/README.md) | `city_plan_boundary` | [AGENTS.md](city_plan_boundary/AGENTS.md) |
 | [Licenses and Inspections Permit Documents](li_permit_documents/README.md) | `li_permit_documents` | [AGENTS.md](li_permit_documents/AGENTS.md) |
 | [Redevelopment Certified Areas](redevelopment_certified_areas/README.md) | `redevelopment_certified_areas` | [AGENTS.md](redevelopment_certified_areas/AGENTS.md) |
+| [Choice Neighborhoods](choice_neighborhoods/README.md) | `choice_neighborhoods` | [AGENTS.md](choice_neighborhoods/AGENTS.md) |
+| [Outdoor Advertising](li_outdoor_advertising/README.md) | `li_outdoor_advertising` | [AGENTS.md](li_outdoor_advertising/AGENTS.md) |
+| [Registered Community Organizations (RCO) Boundaries](zoning_rco/README.md) | `zoning_rco` | [AGENTS.md](zoning_rco/AGENTS.md) |
+| [Sidewalk Cafe By-Right Area](sidewalk_cafe_by_right_area/README.md) | `sidewalk_cafe_by_right_area` | [AGENTS.md](sidewalk_cafe_by_right_area/AGENTS.md) |
+| [Zoning Steep Slope Protected Area](zoning_steep_slope/README.md) | `zoning_steep_slope` | [AGENTS.md](zoning_steep_slope/AGENTS.md) |

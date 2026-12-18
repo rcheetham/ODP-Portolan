@@ -1,0 +1,24 @@
+# Licenses and Inspections Unsafe Property Complaints by Hex Bins
+
+Count of completed unsafe property complaints aggregated using the H3 resolution 9 hex bins for visualization for Philly Stat 360. Hex bin information: - Average area: 1126125 square feet - Average side length: 659 feet - Average diameter: 1317 feet.
+
+Source: [Licenses and Inspections Unsafe Property Complaints by Hex Bins](https://opendataphilly.org/datasets/unsafe-property-by-hex-bin/) on OpenDataPhilly. OpenDataPhilly lists it under: Public Safety, Real Estate / Land Records.
+
+## Versions
+
+- `hex_unsafe_complaints.parquet` is the current extract. `collection.json` names its version in `version`.
+- Each earlier version stays at `versions/<version>.parquet` and never changes. `collection.json` lists every version with its dates and checksum.
+
+`collection.json` lists the columns in `table:columns`. [AGENTS.md](AGENTS.md) describes them and gives queries.
+
+## Processing Notes
+
+The scheduled refresh extracts each version from the hex_unsafe_complaints ArcGIS FeatureServer. It reprojects the geometry to longitude and latitude (CRS84), repairs invalid geometries, sorts the rows along a Hilbert curve, and builds vector tiles.
+
+## License
+
+City of Philadelphia publishes this data under its [terms](https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/).
+
+## Citation
+
+City of Philadelphia. Licenses and Inspections Unsafe Property Complaints by Hex Bins. Retrieved from [OpenDataPhilly](https://opendataphilly.org/datasets/unsafe-property-by-hex-bin/). Mirrored on Source Cooperative at [opendataphilly/odp-portolan](https://source.coop/opendataphilly/odp-portolan).

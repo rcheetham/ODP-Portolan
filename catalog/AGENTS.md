@@ -182,6 +182,114 @@ below are tables with no geometry and no PMTiles.
 | `ppr_friends_groups` | `environment/ppr_friends_groups` | Point | Where are the PPR friends groups? |
 | `ppr_swimming_pools` | `environment/ppr_swimming_pools` | Point | Where are the PPR swimming pools? |
 | `pwd_geotechnical_tests` | `environment/pwd_geotechnical_tests` | Point | Where did PWD test soil for stormwater infrastructure? |
+| `pwd_sewersheds` | `environment/pwd_sewersheds` | Polygon | Which sewershed drains an area? |
+| `pwd_stream_sampling_locations` | `environment/pwd_stream_sampling_locations` | Point | Where does PWD sample streams? |
+| `recycling_diversion_rate` | `environment/recycling_diversion_rate` | Polygon | What share of waste is recycled in each area? |
+| `registered_community_gardens` | `environment/registered_community_gardens` | Point | Where are the registered community gardens? |
+| `sanitation_areas` | `boundaries/sanitation_areas` | Polygon | Which sanitation area covers an address? |
+| `collection_day_boundaries` | `environment/collection_day_boundaries` | Polygon | Which day is trash collected at an address? |
+| `collection_day_boundaries_arc` | `environment/collection_day_boundaries_arc` | Line | Where are the collection day area edges? |
+| `sanitation_convenience_centers` | `environment/sanitation_convenience_centers` | Point | Where are the sanitation convenience centers? |
+| `ppr_urban_agriculture_projects` | `environment/ppr_urban_agriculture_projects` | Point | Where are the urban agriculture projects? |
+| `wire_baskets` | `environment/wire_baskets` | Point | Where are the wire waste baskets? |
+| `farmers_markets` | `health_human_services/farmers_markets` | Point | Where are the farmers' markets? |
+| `wic_offices` | `health_human_services/wic_offices` | Point | Where are the WIC offices? |
+| `air_monitoring_stations` | `environment/air_monitoring_stations` | Point | Where are the air monitoring stations? |
+| `healthy_chinese_takeout` | `health_human_services/healthy_chinese_takeout` | Point | Which takeout restaurants joined the Healthy Chinese Takeout program? |
+| `lactation_spaces` | `health_human_services/lactation_spaces` | Point | Where are the City's public lactation spaces? |
+| `hex_community_engagement` | `health_human_services/hex_community_engagement` | Polygon | How much community engagement happened in each hex? |
+| `condom_distribution_sites` | `health_human_services/condom_distribution_sites` | Point | Where are the condom distribution sites? |
+| `covid_deaths_by_week` | `health_human_services/covid_deaths_by_week` | None | How many COVID deaths did the City report each week? |
+| `covid_hospitalizations_by_week` | `health_human_services/covid_hospitalizations_by_week` | None | How many COVID hospitalizations did the City report each week? |
+| `flu_shot_clinics` | `health_human_services/flu_shot_clinics` | Point | Where and when are the flu shot clinics? |
+| `free_wifi_locations` | `economy/free_wifi_locations` | Point | Where is free City Wi-Fi? |
+| `health_centers` | `health_human_services/health_centers` | Point | Where are the health centers? |
+| `healthy_start_crcs` | `health_human_services/healthy_start_crcs` | Point | Where are the Healthy Start resource centers? |
+| `heat_vulnerability_ct` | `health_human_services/heat_vulnerability_ct` | Polygon | Which census tracts are most vulnerable to heat? |
+| `hiv_testing_sites` | `health_human_services/hiv_testing_sites` | Point | Where are the HIV testing sites? |
+| `hex_kensington_commerce_grants` | `economy/hex_kensington_commerce_grants` | Polygon | How many Kensington Commerce grants fall in each hex? |
+| `mini_city_halls` | `health_human_services/mini_city_halls` | Point | Where are the Mini City Halls? |
+| `narcan_administrations_zip` | `health_human_services/narcan_administrations_zip` | None | How many Narcan administrations happened in each ZIP code? |
+| `narcotics_hex_centroids` | `public_safety/narcotics_hex_centroids` | Point | Where is narcotics activity reported, by hex? |
+| `neighborhood_resources` | `health_human_services/neighborhood_resources` | Point | Where are the neighborhood resource sites? |
+| `ocf_assets_kensington` | `health_human_services/ocf_assets_kensington` | Point | Which community assets does OCF list in Kensington? |
+| `ohs_pit_zones` | `health_human_services/ohs_pit_zones` | Polygon | Which zones does the Point-in-Time count use? |
+| `overdose_outreach_zip` | `health_human_services/overdose_outreach_zip` | Polygon | How do overdose deaths and outreach compare by ZIP code? |
+| `hospitals` | `health_human_services/hospitals` | Point | Where are the hospitals? |
+| `vital_mortality_pd` | `health_human_services/vital_mortality_pd` | Polygon | How do deaths vary by planning district? |
+| `vital_natality_pd` | `health_human_services/vital_natality_pd` | Polygon | How do births vary by planning district? |
+| `vital_population_ct` | `health_human_services/vital_population_ct` | Polygon | How does population vary by census tract? |
+| `vital_population_pd` | `health_human_services/vital_population_pd` | Polygon | How does population vary by planning district? |
+| `vital_social_determinants_pd` | `health_human_services/vital_social_determinants_pd` | Polygon | How do social determinants of health vary by planning district? |
+| `prep_providers` | `health_human_services/prep_providers` | Point | Where are the PrEP providers? |
+| `ryan_white_hiv_treatment_centers` | `health_human_services/ryan_white_hiv_treatment_centers` | Point | Where are the Ryan White HIV treatment centers? |
+| `sharps_drop_boxes` | `health_human_services/sharps_drop_boxes` | Point | Where are the sharps drop boxes? |
+| `tobacco_retailer_density_caps` | `health_human_services/tobacco_retailer_density_caps` | Polygon | How many tobacco retailers may each area hold? |
+| `pal_centers` | `public_safety/pal_centers` | Point | Where are the Police Athletic League centers? |
+| `ppr_boat_launches` | `environment/ppr_boat_launches` | Point | Where are the PPR boat launches? |
+| `ppr_hydration_stations` | `environment/ppr_hydration_stations` | Point | Where are the PPR hydration stations? |
+| `ppr_playgrounds` | `environment/ppr_playgrounds` | Point | Where are the PPR playgrounds? |
+| `ppr_properties` | `environment/ppr_properties` | Polygon | Which properties does PPR manage? |
+| `ppr_spraygrounds` | `environment/ppr_spraygrounds` | Point | Where are the PPR spraygrounds? |
+| `choice_neighborhoods` | `land_use_zoning/choice_neighborhoods` | Polygon | Where are the Choice Neighborhoods? |
+| `complete_streets` | `transportation/complete_streets` | Line | Which Complete Streets type applies to a street? |
+| `dor_easements` | `property/dor_easements` | Polygon | Where are the recorded easements? |
+| `historic_streets` | `arts_culture_history/historic_streets` | Line | Which streets are historic? |
+| `historic_streets_poly` | `arts_culture_history/historic_streets_poly` | Polygon | What area does each historic street cover? |
+| `li_district_offices` | `economy/li_district_offices` | Point | Where are the L&I district offices? |
+| `li_outstanding_fees` | `economy/li_outstanding_fees` | None | Which L&I fees and fines are unpaid? |
+| `li_outdoor_advertising` | `land_use_zoning/li_outdoor_advertising` | Point | Where are the outdoor advertising signs? |
+| `planning_districts` | `boundaries/planning_districts` | Polygon | Which planning district covers an address? |
+| `zoning_rco` | `land_use_zoning/zoning_rco` | Polygon | Which Registered Community Organizations cover an address? |
+| `sidewalk_cafe_by_right_area` | `land_use_zoning/sidewalk_cafe_by_right_area` | Polygon | Where are sidewalk cafes allowed by right? |
+| `street_legal_cards` | `transportation/street_legal_cards` | Line | Which legal card records each street segment? |
+| `street_name_aliases` | `transportation/street_name_aliases` | None | Which other names does a street have? |
+| `traffic_pm_districts` | `transportation/traffic_pm_districts` | Polygon | Which traffic maintenance district covers an address? |
+| `traffic_pm_districts_arc` | `transportation/traffic_pm_districts_arc` | Line | Where are the traffic maintenance district edges? |
+| `vacant_block_percent_building` | `property/vacant_block_percent_building` | Polygon | What share of each block's buildings is likely vacant? |
+| `vacant_block_percent_land` | `property/vacant_block_percent_land` | Polygon | What share of each block's lots is likely vacant? |
+| `vacant_block_percent_combined` | `property/vacant_block_percent_combined` | Polygon | What share of each block's properties is likely vacant? |
+| `zoning_steep_slope` | `land_use_zoning/zoning_steep_slope` | Polygon | Where does the steep slope protection apply? |
+| `pac_complaints_2009_2012` | `public_safety/pac_complaints_2009_2012` | Point | Where were Police Advisory Commission complaints made? |
+| `hex_911_calls` | `public_safety/hex_911_calls` | Polygon | How many 911 calls came from each hex? |
+| `bus_shelters` | `transportation/bus_shelters` | Point | Where are the bus shelters? |
+| `hex_commerce_safety_grants` | `economy/hex_commerce_safety_grants` | Polygon | How many Commerce safety and emergency grants fall in each hex? |
+| `correctional_facilities_points` | `public_safety/correctional_facilities_points` | Point | Where are the correctional facilities? |
+| `correctional_facilities` | `public_safety/correctional_facilities` | Polygon | What land do the correctional facilities occupy? |
+| `courts` | `public_safety/courts` | Point | Where are the courts? |
+| `fire_dept_facilities` | `public_safety/fire_dept_facilities` | Point | Where are the fire department facilities? |
+| `hex_unsafe_complaints` | `public_safety/hex_unsafe_complaints` | Polygon | How many unsafe property complaints came from each hex? |
+| `police_districts` | `boundaries/police_districts` | Polygon | Which police district covers an address? |
+| `police_divisions` | `boundaries/police_divisions` | Polygon | Which police division covers an address? |
+| `police_stations` | `public_safety/police_stations` | Point | Where are the police stations? |
+| `ppr_help_locators` | `public_safety/ppr_help_locators` | Point | Where are the PPR help locator signs? |
+| `school_crossing_guards` | `public_safety/school_crossing_guards` | Point | Where are the school crossing guards posted? |
+| `wmof_secure_perimeter` | `public_safety/wmof_secure_perimeter` | Line | Where was the World Meeting of Families secure perimeter? |
+| `wmof_secure_vehicle_perimeter` | `public_safety/wmof_secure_vehicle_perimeter` | Line | Where was the World Meeting of Families vehicle perimeter? |
+| `market_value_analysis` | `property/market_value_analysis` | Polygon | Which market type does each block group have? |
+| `arterial_streets` | `transportation/arterial_streets` | Line | Which streets are arterials? |
+| `bridge_locations` | `transportation/bridge_locations` | Point | Where are the bridges? |
+| `city_owned_bridges` | `transportation/city_owned_bridges` | Point | Which bridges does the City own? |
+| `curbs` | `transportation/curbs` | Polygon | Where are the curbs? |
+| `curbs_no_cartways` | `transportation/curbs_no_cartways` | Polygon | Where are the curbs, without the cartways? |
+| `curblines` | `transportation/curblines` | Line | Where are the curb lines? |
+| `existing_trails` | `transportation/existing_trails` | Line | Where are the existing trails? |
+| `highway_districts` | `transportation/highway_districts` | Polygon | Which highway district covers an address? |
+| `highway_districts_arc` | `transportation/highway_districts_arc` | Line | Where are the highway district edges? |
+| `highway_sections` | `transportation/highway_sections` | Polygon | Which highway section covers an address? |
+| `highway_subsections` | `transportation/highway_subsections` | Polygon | Which highway subsection covers an address? |
+| `highway_subsections_arc` | `transportation/highway_subsections_arc` | Line | Where are the highway subsection edges? |
+| `intersection_controls` | `transportation/intersection_controls` | Point | Which control does each intersection have? |
+| `paving_plan_2015` | `transportation/paving_plan_2015` | Line | Which streets did the 2015 paving plan cover? |
+| `railroad_lines` | `transportation/railroad_lines` | Line | Where are the railroad lines? |
+| `snow_emergency_routes` | `transportation/snow_emergency_routes` | Line | Which streets are snow emergency routes? |
+| `lane_closures_utility` | `transportation/lane_closures_utility` | Point | Where are the emergency utility lane closures? |
+| `lane_closures` | `transportation/lane_closures` | Line | Which lanes are closed? |
+| `streets_composite` | `transportation/streets_composite` | Line | Which street attributes apply to each segment? |
+| `traffic_calming_devices` | `transportation/traffic_calming_devices` | Point | Where are the traffic calming devices? |
+| `traffic_districts` | `transportation/traffic_districts` | Polygon | Which traffic district covers an address? |
+| `traffic_districts_arc` | `transportation/traffic_districts_arc` | Line | Where are the traffic district edges? |
+| `wmof_traffic_box` | `public_safety/wmof_traffic_box` | Polygon | Where was the World Meeting of Families traffic box? |
 
 A collection's files sit under its path: `<path>/<collection>.parquet`.
 

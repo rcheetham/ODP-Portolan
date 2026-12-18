@@ -235,6 +235,30 @@
       "href": "./west_philadelphia_promise_zone/collection.json",
       "type": "application/json",
       "title": "West Philadelphia Promise Zone"
+    },
+    {
+      "rel": "child",
+      "href": "./sanitation_areas/collection.json",
+      "type": "application/json",
+      "title": "Sanitation Areas"
+    },
+    {
+      "rel": "child",
+      "href": "./planning_districts/collection.json",
+      "type": "application/json",
+      "title": "Planning Districts"
+    },
+    {
+      "rel": "child",
+      "href": "./police_districts/collection.json",
+      "type": "application/json",
+      "title": "Police Districts"
+    },
+    {
+      "rel": "child",
+      "href": "./police_divisions/collection.json",
+      "type": "application/json",
+      "title": "Police Divisions"
     }
   ],
   "updated": "2026-12-18T20:12:33Z"

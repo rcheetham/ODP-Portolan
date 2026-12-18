@@ -1,0 +1,144 @@
+{
+  "type": "Collection",
+  "id": "li_district_offices",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "Licenses and Inspections District Offices",
+  "description": "Location and contact information for the L&I district offices. For all L&I data related inquiries contact ligisteam@phila.gov.\n\nSource: [Licenses and Inspections District Offices](https://opendataphilly.org/datasets/licenses-and-inspections-district-offices/) on OpenDataPhilly.",
+  "keywords": [
+    "Planning / Zoning",
+    "Real Estate / Land Records"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Economy"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_DISTRICT_OFFICES/FeatureServer/0",
+      "type": "text/html",
+      "title": "Source ArcGIS layer: LI_DISTRICT_OFFICES"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/licenses-and-inspections-district-offices/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/li_district_offices/li_district_offices.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "li_district_offices"
+      ]
+    }
+  ],
+  "assets": {
+    "li_district_offices": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/li_district_offices/li_district_offices.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Licenses and Inspections District Offices",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "li_district_offices-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/li_district_offices/li_district_offices.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "li_district_offices (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "li_district_offices"
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "type": "Collection",
+  "id": "sidewalk_cafe_by_right_area",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "Sidewalk Cafe By-Right Area",
+  "description": "A 'by-right' sidewalk cafe area refers to a designated, compliant outdoor dining space on a public sidewalk that a restaurant operator may utilize upon obtaining a license, without needing special, discretionary approval from City Council.\n\nSource: [Sidewalk Cafe By-Right Area](https://opendataphilly.org/datasets/streets-sidewalk-cafe-by-right-area/) on OpenDataPhilly.",
+  "keywords": [
+    "Planning / Zoning",
+    "Real Estate / Land Records",
+    "Economy"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Land Use and Zoning"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/By_Right_Area_Sidewalk_Cafe/FeatureServer/0",
+      "type": "text/html",
+      "title": "Source ArcGIS layer: By_Right_Area_Sidewalk_Cafe"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/streets-sidewalk-cafe-by-right-area/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/sidewalk_cafe_by_right_area/sidewalk_cafe_by_right_area.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "sidewalk_cafe_by_right_area"
+      ]
+    }
+  ],
+  "assets": {
+    "sidewalk_cafe_by_right_area": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/sidewalk_cafe_by_right_area/sidewalk_cafe_by_right_area.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Sidewalk Cafe By-Right Area",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "sidewalk_cafe_by_right_area-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/sidewalk_cafe_by_right_area/sidewalk_cafe_by_right_area.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "sidewalk_cafe_by_right_area (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "sidewalk_cafe_by_right_area"
+  ]
+}

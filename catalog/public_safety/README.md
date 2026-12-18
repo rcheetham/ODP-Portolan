@@ -15,5 +15,20 @@ Shooting victims, complaints against police, and the buildings the City declared
 | [L&I Code Violations](li_violations/README.md) | `li_violations` | [AGENTS.md](li_violations/AGENTS.md) |
 | [Center City District Police Boundary](ccd_police/README.md) | `ccd_police` | [AGENTS.md](ccd_police/AGENTS.md) |
 | [L&I Enforcement Actions](li_enforcement_actions/README.md) | `li_enforcement_actions` | [AGENTS.md](li_enforcement_actions/AGENTS.md) |
+| [Narcotics Activity Hex Centroids](narcotics_hex_centroids/README.md) | `narcotics_hex_centroids` | [AGENTS.md](narcotics_hex_centroids/AGENTS.md) |
+| [Police Athletic League (PAL) Centers](pal_centers/README.md) | `pal_centers` | [AGENTS.md](pal_centers/AGENTS.md) |
+| [2009-2012 Police Advisory Commission Complaints](pac_complaints_2009_2012/README.md) | `pac_complaints_2009_2012` | [AGENTS.md](pac_complaints_2009_2012/AGENTS.md) |
+| [911 Emergency Calls by Hex Bins](hex_911_calls/README.md) | `hex_911_calls` | [AGENTS.md](hex_911_calls/AGENTS.md) |
+| [Correctional Facilities Locations (points)](correctional_facilities_points/README.md) | `correctional_facilities_points` | [AGENTS.md](correctional_facilities_points/AGENTS.md) |
+| [Correctional Facilities Locations (areas)](correctional_facilities/README.md) | `correctional_facilities` | [AGENTS.md](correctional_facilities/AGENTS.md) |
+| [Courts](courts/README.md) | `courts` | [AGENTS.md](courts/AGENTS.md) |
+| [Fire Department Facilities](fire_dept_facilities/README.md) | `fire_dept_facilities` | [AGENTS.md](fire_dept_facilities/AGENTS.md) |
+| [Licenses and Inspections Unsafe Property Complaints by Hex Bins](hex_unsafe_complaints/README.md) | `hex_unsafe_complaints` | [AGENTS.md](hex_unsafe_complaints/AGENTS.md) |
+| [Police Stations](police_stations/README.md) | `police_stations` | [AGENTS.md](police_stations/AGENTS.md) |
+| [PPR Help Locators](ppr_help_locators/README.md) | `ppr_help_locators` | [AGENTS.md](ppr_help_locators/AGENTS.md) |
+| [School Crossing Guards Locations](school_crossing_guards/README.md) | `school_crossing_guards` | [AGENTS.md](school_crossing_guards/AGENTS.md) |
+| [World Meeting of Families Secure Perimeter](wmof_secure_perimeter/README.md) | `wmof_secure_perimeter` | [AGENTS.md](wmof_secure_perimeter/AGENTS.md) |
+| [World Meeting of Families Secure Vehicle Perimeter](wmof_secure_vehicle_perimeter/README.md) | `wmof_secure_vehicle_perimeter` | [AGENTS.md](wmof_secure_vehicle_perimeter/AGENTS.md) |
+| [World Meeting of Families Traffic Box](wmof_traffic_box/README.md) | `wmof_traffic_box` | [AGENTS.md](wmof_traffic_box/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

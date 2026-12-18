@@ -1,0 +1,144 @@
+{
+  "type": "Collection",
+  "id": "pal_centers",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "Police Athletic League (PAL) Centers",
+  "description": "This data was developed for cartographic use -- specifically, as reference information for the Police Athletic League.\n\nSource: [Police Athletic League](https://opendataphilly.org/datasets/police-athletic-league-pal-centers/) on OpenDataPhilly.",
+  "keywords": [
+    "Parks / Recreation",
+    "Public Safety"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Public Safety"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/PAL_Centers/FeatureServer/0",
+      "type": "text/html",
+      "title": "Source ArcGIS layer: PAL_Centers"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/police-athletic-league-pal-centers/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/pal_centers/pal_centers.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "pal_centers"
+      ]
+    }
+  ],
+  "assets": {
+    "pal_centers": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/pal_centers/pal_centers.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Police Athletic League (PAL) Centers",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "pal_centers-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/pal_centers/pal_centers.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "pal_centers (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "pal_centers"
+  ]
+}

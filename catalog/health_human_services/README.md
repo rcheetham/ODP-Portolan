@@ -14,5 +14,34 @@ Lead paint certifications for rental properties. The datasets are listed under [
 | [Tobacco Retailer Permits](tobacco_retailer_permits/README.md) | `tobacco_retailer_permits` | [AGENTS.md](tobacco_retailer_permits/AGENTS.md) |
 | [Tobacco-Free School Zones](tobacco_free_school_zones/README.md) | `tobacco_free_school_zones` | [AGENTS.md](tobacco_free_school_zones/AGENTS.md) |
 | [Tobacco-Free School Zones (parcels in the zones)](parcels_in_tobacco_free_zones/README.md) | `parcels_in_tobacco_free_zones` | [AGENTS.md](parcels_in_tobacco_free_zones/AGENTS.md) |
+| [Farmers' Market Locations](farmers_markets/README.md) | `farmers_markets` | [AGENTS.md](farmers_markets/AGENTS.md) |
+| [Women, Infants & Children (WIC) Offices](wic_offices/README.md) | `wic_offices` | [AGENTS.md](wic_offices/AGENTS.md) |
+| [ARCHIVED: Healthy Chinese Takeout](healthy_chinese_takeout/README.md) | `healthy_chinese_takeout` | [AGENTS.md](healthy_chinese_takeout/AGENTS.md) |
+| [City-Owned Public Lactation Spaces](lactation_spaces/README.md) | `lactation_spaces` | [AGENTS.md](lactation_spaces/AGENTS.md) |
+| [Community Engagement Hex Bins](hex_community_engagement/README.md) | `hex_community_engagement` | [AGENTS.md](hex_community_engagement/AGENTS.md) |
+| [Condom Distribution Sites](condom_distribution_sites/README.md) | `condom_distribution_sites` | [AGENTS.md](condom_distribution_sites/AGENTS.md) |
+| [COVID Deaths](covid_deaths_by_week/README.md) | `covid_deaths_by_week` | [AGENTS.md](covid_deaths_by_week/AGENTS.md) |
+| [COVID Hospitalizations](covid_hospitalizations_by_week/README.md) | `covid_hospitalizations_by_week` | [AGENTS.md](covid_hospitalizations_by_week/AGENTS.md) |
+| [Flu Shot Clinic Schedule and Locations](flu_shot_clinics/README.md) | `flu_shot_clinics` | [AGENTS.md](flu_shot_clinics/AGENTS.md) |
+| [Health Centers](health_centers/README.md) | `health_centers` | [AGENTS.md](health_centers/AGENTS.md) |
+| [Healthy Start Community Resource Centers](healthy_start_crcs/README.md) | `healthy_start_crcs` | [AGENTS.md](healthy_start_crcs/AGENTS.md) |
+| [Heat Vulnerability by Census Tract](heat_vulnerability_ct/README.md) | `heat_vulnerability_ct` | [AGENTS.md](heat_vulnerability_ct/AGENTS.md) |
+| [HIV Testing Sites](hiv_testing_sites/README.md) | `hiv_testing_sites` | [AGENTS.md](hiv_testing_sites/AGENTS.md) |
+| [Mini City Halls Locations](mini_city_halls/README.md) | `mini_city_halls` | [AGENTS.md](mini_city_halls/AGENTS.md) |
+| [Narcan Administrations By ZIP Code](narcan_administrations_zip/README.md) | `narcan_administrations_zip` | [AGENTS.md](narcan_administrations_zip/AGENTS.md) |
+| [Neighborhood Resources](neighborhood_resources/README.md) | `neighborhood_resources` | [AGENTS.md](neighborhood_resources/AGENTS.md) |
+| [OCF Assets Kensington](ocf_assets_kensington/README.md) | `ocf_assets_kensington` | [AGENTS.md](ocf_assets_kensington/AGENTS.md) |
+| [OHS Point-in-Time (PIT) Zones](ohs_pit_zones/README.md) | `ohs_pit_zones` | [AGENTS.md](ohs_pit_zones/AGENTS.md) |
+| [Overdose deaths and outreach by ZIP code](overdose_outreach_zip/README.md) | `overdose_outreach_zip` | [AGENTS.md](overdose_outreach_zip/AGENTS.md) |
+| [Philadelphia Hospitals](hospitals/README.md) | `hospitals` | [AGENTS.md](hospitals/AGENTS.md) |
+| [Philadelphia Vital Statistics - Mortality (Deaths) (by planning district)](vital_mortality_pd/README.md) | `vital_mortality_pd` | [AGENTS.md](vital_mortality_pd/AGENTS.md) |
+| [Philadelphia Vital Statistics - Natality (Births) (by planning district)](vital_natality_pd/README.md) | `vital_natality_pd` | [AGENTS.md](vital_natality_pd/AGENTS.md) |
+| [Philadelphia Vital Statistics - Population Metrics (by census tract)](vital_population_ct/README.md) | `vital_population_ct` | [AGENTS.md](vital_population_ct/AGENTS.md) |
+| [Philadelphia Vital Statistics - Population Metrics (by planning district)](vital_population_pd/README.md) | `vital_population_pd` | [AGENTS.md](vital_population_pd/AGENTS.md) |
+| [Philadelphia Vital Statistics - Social Determinants of Health (SDOH) (by planning district)](vital_social_determinants_pd/README.md) | `vital_social_determinants_pd` | [AGENTS.md](vital_social_determinants_pd/AGENTS.md) |
+| [PrEP Providers](prep_providers/README.md) | `prep_providers` | [AGENTS.md](prep_providers/AGENTS.md) |
+| [Ryan White HIV Treatment Centers](ryan_white_hiv_treatment_centers/README.md) | `ryan_white_hiv_treatment_centers` | [AGENTS.md](ryan_white_hiv_treatment_centers/AGENTS.md) |
+| [Sharps Drop Boxes](sharps_drop_boxes/README.md) | `sharps_drop_boxes` | [AGENTS.md](sharps_drop_boxes/AGENTS.md) |
+| [Tobacco Retailer Density Caps](tobacco_retailer_density_caps/README.md) | `tobacco_retailer_density_caps` | [AGENTS.md](tobacco_retailer_density_caps/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

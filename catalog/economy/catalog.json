@@ -205,6 +205,36 @@
       "href": "./vending_prohibition_exceptions/collection.json",
       "type": "application/json",
       "title": "Vending Prohibition Exceptions"
+    },
+    {
+      "rel": "child",
+      "href": "./free_wifi_locations/collection.json",
+      "type": "application/json",
+      "title": "Free Wi-Fi Locations"
+    },
+    {
+      "rel": "child",
+      "href": "./hex_kensington_commerce_grants/collection.json",
+      "type": "application/json",
+      "title": "Kensington Commerce Grants by Hex Bin"
+    },
+    {
+      "rel": "child",
+      "href": "./li_district_offices/collection.json",
+      "type": "application/json",
+      "title": "Licenses and Inspections District Offices"
+    },
+    {
+      "rel": "child",
+      "href": "./li_outstanding_fees/collection.json",
+      "type": "application/json",
+      "title": "Licenses and Inspections: Outstanding Fees and Fines"
+    },
+    {
+      "rel": "child",
+      "href": "./hex_commerce_safety_grants/collection.json",
+      "type": "application/json",
+      "title": "Commerce Safety and Emergency Grants by Hex Bin"
     }
   ],
   "updated": "2026-12-18T20:12:33Z"

@@ -33,5 +33,10 @@ Building demolitions and business licenses. The datasets are listed under [Econo
 | [TMF Emergency Grant Program](tmf_emergency_grants/README.md) | `tmf_emergency_grants` | [AGENTS.md](tmf_emergency_grants/AGENTS.md) |
 | [Vending Prohibited Streets](vending_prohibited_streets/README.md) | `vending_prohibited_streets` | [AGENTS.md](vending_prohibited_streets/AGENTS.md) |
 | [Vending Prohibition Exceptions](vending_prohibition_exceptions/README.md) | `vending_prohibition_exceptions` | [AGENTS.md](vending_prohibition_exceptions/AGENTS.md) |
+| [Free Wi-Fi Locations](free_wifi_locations/README.md) | `free_wifi_locations` | [AGENTS.md](free_wifi_locations/AGENTS.md) |
+| [Kensington Commerce Grants by Hex Bin](hex_kensington_commerce_grants/README.md) | `hex_kensington_commerce_grants` | [AGENTS.md](hex_kensington_commerce_grants/AGENTS.md) |
+| [Licenses and Inspections District Offices](li_district_offices/README.md) | `li_district_offices` | [AGENTS.md](li_district_offices/AGENTS.md) |
+| [Licenses and Inspections: Outstanding Fees and Fines](li_outstanding_fees/README.md) | `li_outstanding_fees` | [AGENTS.md](li_outstanding_fees/AGENTS.md) |
+| [Commerce Safety and Emergency Grants by Hex Bin](hex_commerce_safety_grants/README.md) | `hex_commerce_safety_grants` | [AGENTS.md](hex_commerce_safety_grants/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

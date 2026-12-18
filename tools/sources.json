@@ -8,12 +8,26 @@
       "frequency_source": "https://opendataphilly.org/datasets/affordable-housing-production/",
       "min_days": 7
     },
+    "air_monitoring_stations": {
+      "service": "Air_Monitoring_Stations",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/air-monitoring-stations/",
+      "min_days": 7
+    },
     "ams_latest_readings": {
       "service": "LATEST_CORE_SITE_READINGS",
       "kind": "layer",
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/ams-latest-air-quality-sensor-readings/",
       "min_days": 1
+    },
+    "arterial_streets": {
+      "service": "Streets_Arterials",
+      "kind": "layer",
+      "update_frequency": "as needed",
+      "frequency_source": "https://opendataphilly.org/datasets/arterial-streets/",
+      "min_days": 7
     },
     "big_belly_baskets": {
       "service": "WasteBaskets_Big_Belly",
@@ -41,6 +55,20 @@
       "kind": "layer",
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/boost-business/",
+      "min_days": 7
+    },
+    "bridge_locations": {
+      "service": "Bridge_Locations",
+      "kind": "layer",
+      "update_frequency": "as needed",
+      "frequency_source": "https://opendataphilly.org/datasets/bridge-locations/",
+      "min_days": 7
+    },
+    "bus_shelters": {
+      "service": "bus_transit_shelters",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/bus-shelters/",
       "min_days": 7
     },
     "business_improvement_districts": {
@@ -141,6 +169,13 @@
       "frequency_source": "https://opendataphilly.org/datasets/census-tracts/",
       "min_days": 7
     },
+    "choice_neighborhoods": {
+      "service": "ChoiceNeighborhoods",
+      "kind": "layer",
+      "update_frequency": "as needed",
+      "frequency_source": "https://opendataphilly.org/datasets/choice-neighborhoods/",
+      "min_days": 7
+    },
     "city_facilities": {
       "service": "City_Facilities_pub",
       "kind": "layer",
@@ -153,6 +188,13 @@
       "kind": "layer",
       "update_frequency": "as needed",
       "frequency_source": "https://opendataphilly.org/datasets/city-limits/",
+      "min_days": 7
+    },
+    "city_owned_bridges": {
+      "service": "City_Owned_Bridges",
+      "kind": "layer",
+      "update_frequency": "as needed",
+      "frequency_source": "https://opendataphilly.org/datasets/city-owned-bridges/",
       "min_days": 7
     },
     "city_plan_boundary": {
@@ -168,6 +210,23 @@
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/citywide-cleaning-program/",
       "min_days": 7
+    },
+    "collection_day_boundaries": {
+      "service": "Rubbish_Recyc_Coll_Bnd",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/sanitation-collection-day-boundary/",
+      "min_days": 7
+    },
+    "collection_day_boundaries_arc": {
+      "service": "Rubbish_Recyc_Coll_Bnd_Arcs",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/sanitation-collection-day-boundary/",
+      "min_days": 7,
+      "thumbnail": {
+        "extent": true
+      }
     },
     "combined_sewer_service_area": {
       "service": "Combined_Sewer_Service_Area",
@@ -188,6 +247,34 @@
       "kind": "layer",
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/community-compost-network-site/",
+      "min_days": 7
+    },
+    "complete_streets": {
+      "service": "CompleteStreetsTypesStndrds",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/complete-streets/",
+      "min_days": 7
+    },
+    "condom_distribution_sites": {
+      "service": "Condom_distribution_sites",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/condom-distribution-sites/",
+      "min_days": 7
+    },
+    "correctional_facilities": {
+      "service": "Correctional_Facilities",
+      "kind": "layer",
+      "update_frequency": "as needed",
+      "frequency_source": "https://opendataphilly.org/datasets/correctional-facilities-locations/",
+      "min_days": 7
+    },
+    "correctional_facilities_points": {
+      "service": "Correctional_Pts",
+      "kind": "layer",
+      "update_frequency": "as needed",
+      "frequency_source": "https://opendataphilly.org/datasets/correctional-facilities-locations/",
       "min_days": 7
     },
     "council_districts_1990": {
@@ -218,11 +305,32 @@
       "frequency_source": "https://opendataphilly.org/datasets/city-council-districts/",
       "min_days": 1
     },
+    "courts": {
+      "service": "Courts",
+      "kind": "layer",
+      "update_frequency": "as needed",
+      "frequency_source": "https://opendataphilly.org/datasets/courts/",
+      "min_days": 7
+    },
     "covid19_testing_sites": {
       "service": "PHL_COVID19_Testing_Sites_PUBLICVIEW",
       "kind": "layer",
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/covid-19-test-sites/",
+      "min_days": 7
+    },
+    "covid_deaths_by_week": {
+      "service": "covid_deaths_by_week",
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/covid-deaths/",
+      "min_days": 7
+    },
+    "covid_hospitalizations_by_week": {
+      "service": "covid_hospitalizations_by_week",
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/covid-hospitalizations/",
       "min_days": 7
     },
     "creal_loans": {
@@ -251,11 +359,39 @@
         "__HIVE_DEFAULT_PARTITION__"
       ]
     },
+    "curblines": {
+      "service": "curblines",
+      "kind": "layer",
+      "update_frequency": "quarterly",
+      "frequency_source": "https://opendataphilly.org/datasets/curbs/",
+      "min_days": 7
+    },
+    "curbs": {
+      "service": "Curbs",
+      "kind": "layer",
+      "update_frequency": "quarterly",
+      "frequency_source": "https://opendataphilly.org/datasets/curbs/",
+      "min_days": 7
+    },
+    "curbs_no_cartways": {
+      "service": "Curbs_No_Cartways",
+      "kind": "layer",
+      "update_frequency": "quarterly",
+      "frequency_source": "https://opendataphilly.org/datasets/curbs/",
+      "min_days": 7
+    },
     "dams": {
       "service": "DAMS",
       "kind": "layer",
       "update_frequency": "as needed",
       "frequency_source": "https://opendataphilly.org/datasets/dams/",
+      "min_days": 7
+    },
+    "dor_easements": {
+      "service": "DOR_Easement",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/department-of-records-easement/",
       "min_days": 7
     },
     "dor_parcel": {
@@ -316,11 +452,46 @@
       "frequency_source": "https://opendataphilly.org/datasets/empowerment-zones/",
       "min_days": 7
     },
+    "existing_trails": {
+      "service": "Existing_Trails",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/existing-trails/",
+      "min_days": 7
+    },
+    "farmers_markets": {
+      "service": "Farmers_Markets",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/farmers-markets-locations/",
+      "min_days": 7
+    },
+    "fire_dept_facilities": {
+      "service": "Fire_Dept_Facilities",
+      "kind": "layer",
+      "update_frequency": "as needed",
+      "frequency_source": "https://opendataphilly.org/datasets/fire-department-facilities/",
+      "min_days": 7
+    },
+    "flu_shot_clinics": {
+      "service": "Flu_shot",
+      "kind": "layer",
+      "update_frequency": "annually",
+      "frequency_source": "https://opendataphilly.org/datasets/flu-shot-clinic-schedule-and-locations/",
+      "min_days": 7
+    },
     "food_access_lna": {
       "service": "LNA_HP_Food_Access",
       "kind": "layer",
       "update_frequency": "none, because the City archived it",
       "frequency_source": "https://opendataphilly.org/datasets/archived-philadelphia-food-access/",
+      "min_days": 7
+    },
+    "free_wifi_locations": {
+      "service": "free_city_wifi_locations",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/free-wifi/",
       "min_days": 7
     },
     "h3_hex_grid_r10": {
@@ -351,11 +522,67 @@
       "frequency_source": "https://opendataphilly.org/datasets/hex-grids/",
       "min_days": 7
     },
+    "health_centers": {
+      "service": "Health_Centers",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/health-centers/",
+      "min_days": 7
+    },
+    "healthy_chinese_takeout": {
+      "service": "Health_Chi_Takeout",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/healthy-chinese-takeout/",
+      "min_days": 7
+    },
+    "healthy_start_crcs": {
+      "service": "Healthy_Start_CRCs",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/healthy-start-community-resource-centers/",
+      "min_days": 7
+    },
+    "heat_vulnerability_ct": {
+      "service": "heat_vulnerability_ct",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/heat-vulnerability-by-census-tract/",
+      "min_days": 7
+    },
+    "hex_911_calls": {
+      "service": "hex_911_calls",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/911-calls-by-hex-bin/",
+      "min_days": 7
+    },
     "hex_commerce_grants": {
       "service": "hex_commerce_grants",
       "kind": "layer",
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/commerce-grants-by-hex-bin/",
+      "min_days": 7
+    },
+    "hex_commerce_safety_grants": {
+      "service": "hex_commerce_safety_and_emergency_grants",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/community-safety-grants-hex/",
+      "min_days": 7
+    },
+    "hex_community_engagement": {
+      "service": "hex_community_engagement",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/community-engagement-by-hex-bin/",
+      "min_days": 7
+    },
+    "hex_kensington_commerce_grants": {
+      "service": "economic_opportunity_kensington_map",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/kensington-commerce-grants-by-hex/",
       "min_days": 7
     },
     "hex_storefront_improvement": {
@@ -365,12 +592,60 @@
       "frequency_source": "https://opendataphilly.org/datasets/storefront-improvement-program-grants-disbursed/",
       "min_days": 7
     },
+    "hex_unsafe_complaints": {
+      "service": "hex_unsafe_complaints",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/unsafe-property-by-hex-bin/",
+      "min_days": 7
+    },
     "hex_water_inlets_cleaned": {
       "service": "hex_water_inlets",
       "kind": "layer",
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/pwd-inlets-cleaned/",
       "min_days": 7
+    },
+    "highway_districts": {
+      "service": "Highway_Districts",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/highway-districts/",
+      "min_days": 7
+    },
+    "highway_districts_arc": {
+      "service": "Highway_Districts_arc",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/highway-districts/",
+      "min_days": 7,
+      "thumbnail": {
+        "extent": true
+      }
+    },
+    "highway_sections": {
+      "service": "Highway_Sections",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/highway-sections/",
+      "min_days": 7
+    },
+    "highway_subsections": {
+      "service": "Highway_Subsections",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/highway-subsections/",
+      "min_days": 7
+    },
+    "highway_subsections_arc": {
+      "service": "Highway_Subsections_arc",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/highway-subsections/",
+      "min_days": 7,
+      "thumbnail": {
+        "extent": true
+      }
     },
     "historic_streams_arc": {
       "service": "HistoricStreams_Arc",
@@ -384,6 +659,34 @@
       "kind": "layer",
       "update_frequency": "unstated",
       "frequency_source": "https://opendataphilly.org/datasets/historic-streams/",
+      "min_days": 7
+    },
+    "historic_streets": {
+      "service": "Historic_Streets",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/historic-streets/",
+      "min_days": 7
+    },
+    "historic_streets_poly": {
+      "service": "Historic_Streets_Poly",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/historic-streets/",
+      "min_days": 7
+    },
+    "hiv_testing_sites": {
+      "service": "HIV_TESTING_SITES",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/hiv-testing-sites/",
+      "min_days": 7
+    },
+    "hospitals": {
+      "service": "Hospitals",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/philadelphia-hospitals/",
       "min_days": 7
     },
     "household_internet_survey_2021": {
@@ -427,6 +730,21 @@
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/instore-forgivable-loan-program/",
       "min_days": 7
+    },
+    "intersection_controls": {
+      "service": "Intersection_Controls",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/intersection-controls/",
+      "min_days": 7
+    },
+    "lactation_spaces": {
+      "service": "city_lactation_spaces_public",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/lactation-spaces/",
+      "min_days": 7,
+      "layer": 1
     },
     "land_use": {
       "service": "Land_Use",
@@ -476,6 +794,20 @@
         ],
         "zoom": 14
       }
+    },
+    "lane_closures": {
+      "service": "LaneClosure_Master",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/street-lane-closures/",
+      "min_days": 7
+    },
+    "lane_closures_utility": {
+      "service": "LaneClosure_EUN_XY",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/street-lane-closure-emergency-utility-network/",
+      "min_days": 7
     },
     "language_services_usage": {
       "service": "Lang_Access_Services",
@@ -566,6 +898,13 @@
       "source": "carto",
       "table": "demolitions"
     },
+    "li_district_offices": {
+      "service": "LI_DISTRICT_OFFICES",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-district-offices/",
+      "min_days": 7
+    },
     "li_districts": {
       "service": "LI_DISTRICTS",
       "kind": "layer",
@@ -608,6 +947,20 @@
       "min_days": 7,
       "source": "carto",
       "table": "imm_dang"
+    },
+    "li_outdoor_advertising": {
+      "service": "LI_OUTDOOR_ADVERTISING",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/outdoor-advertising/",
+      "min_days": 7
+    },
+    "li_outstanding_fees": {
+      "service": "outstanding_case_fees",
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-outstanding-fees-fines/",
+      "min_days": 7
     },
     "li_permit_documents": {
       "service": "permit_documents",
@@ -653,11 +1006,39 @@
       "mode": "yearly",
       "date_col": "violationdate"
     },
+    "market_value_analysis": {
+      "service": "mva_2023",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/market-value-assessment/",
+      "min_days": 7
+    },
+    "mini_city_halls": {
+      "service": "mini_city_halls",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/mini-city-halls/",
+      "min_days": 7
+    },
     "nac_offices": {
       "service": "NAC_Offices",
       "kind": "layer",
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/neighborhood-advisory-committees-nacs/",
+      "min_days": 7
+    },
+    "narcan_administrations_zip": {
+      "service": "stat360_narcan_administrations",
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/narcan-administrations/",
+      "min_days": 7
+    },
+    "narcotics_hex_centroids": {
+      "service": "narcotics_hex_centroids",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/narcotics-activity-hex-centroids/",
       "min_days": 7
     },
     "neighborhood_food_retail": {
@@ -674,11 +1055,32 @@
       "frequency_source": "https://opendataphilly.org/datasets/neighborhood-dunding-atream-program/",
       "min_days": 7
     },
+    "neighborhood_resources": {
+      "service": "NeighborhoodResources",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/neighborhood-resources/",
+      "min_days": 7
+    },
     "no_thru_trucks": {
       "service": "No_thru_Trucks",
       "kind": "layer",
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/non-thru-streets-for-trucks/",
+      "min_days": 7
+    },
+    "ocf_assets_kensington": {
+      "service": "ocf_assets_kensington",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/ocf-assets-kensington/",
+      "min_days": 7
+    },
+    "ohs_pit_zones": {
+      "service": "ohs_pit_zones",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/ohs-point-in-time-zones/",
       "min_days": 7
     },
     "opa_properties_public": {
@@ -689,11 +1091,39 @@
       "source": "carto",
       "table": "opa_properties_public"
     },
+    "overdose_outreach_zip": {
+      "service": "overdose_deaths_oru_canvassing_zipcode",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/phillystat360-overdose-deaths-by-zip/",
+      "min_days": 7
+    },
+    "pac_complaints_2009_2012": {
+      "service": "PAC_Complaints_2009_2012",
+      "kind": "layer",
+      "update_frequency": "never",
+      "frequency_source": "https://opendataphilly.org/datasets/2009-2012-police-advisory-commission-complaints/",
+      "min_days": 7
+    },
+    "pal_centers": {
+      "service": "PAL_Centers",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/police-athletic-league-pal-centers/",
+      "min_days": 7
+    },
     "parcels_in_tobacco_free_zones": {
       "service": "ParcelsIntersectTobFreeZone",
       "kind": "layer",
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/tobacco-free-school-zones/",
+      "min_days": 7
+    },
+    "paving_plan_2015": {
+      "service": "PavingPlan2015",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/paving-plan/",
       "min_days": 7
     },
     "pbln_incentive_grants": {
@@ -738,11 +1168,39 @@
       "frequency_source": "https://opendataphilly.org/datasets/piers/",
       "min_days": 7
     },
+    "planning_districts": {
+      "service": "Planning_Districts",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/planning-districts/",
+      "min_days": 7
+    },
+    "police_districts": {
+      "service": "Boundaries_District",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/police-districts/",
+      "min_days": 7
+    },
+    "police_divisions": {
+      "service": "Boundaries_Division",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/police-divisions/",
+      "min_days": 7
+    },
     "police_service_areas": {
       "service": "Boundaries_PSA",
       "kind": "layer",
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/police-service-areas/",
+      "min_days": 7
+    },
+    "police_stations": {
+      "service": "Police_Stations",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/police-stations/",
       "min_days": 7
     },
     "political_divisions": {
@@ -803,11 +1261,32 @@
       "source": "carto",
       "table": "ppd_complaints_history"
     },
+    "ppr_boat_launches": {
+      "service": "PPR_Boat_Launches",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/ppr-boat-launches/",
+      "min_days": 7
+    },
     "ppr_friends_groups": {
       "service": "PPR_Friends_Groups",
       "kind": "layer",
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/ppr-friends-group/",
+      "min_days": 7
+    },
+    "ppr_help_locators": {
+      "service": "ppr_help_locators",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/ppr-help-locators/",
+      "min_days": 7
+    },
+    "ppr_hydration_stations": {
+      "service": "PPR_Hydration_Stations",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/ppr-hydration-stations/",
       "min_days": 7
     },
     "ppr_ops_districts": {
@@ -822,6 +1301,13 @@
       "kind": "layer",
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/ppr-tree-districts/",
+      "min_days": 7
+    },
+    "ppr_playgrounds": {
+      "service": "PPR_Playgrounds",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/ppr-playgrounds/",
       "min_days": 7
     },
     "ppr_prog_districts": {
@@ -843,6 +1329,20 @@
       "kind": "layer",
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/ppr-program-sites/",
+      "min_days": 7
+    },
+    "ppr_properties": {
+      "service": "PPR_Properties",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/ppr-properties/",
+      "min_days": 7
+    },
+    "ppr_spraygrounds": {
+      "service": "PPR_Spraygrounds",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/ppr-spraygrounds/",
       "min_days": 7
     },
     "ppr_streettree_districts": {
@@ -880,11 +1380,39 @@
         "zoom": 15
       }
     },
+    "ppr_urban_agriculture_projects": {
+      "service": "PPR_Urban_Agriculture_Projects",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/ppr-urban-agriculture-projects/",
+      "min_days": 7
+    },
+    "prep_providers": {
+      "service": "PrEP_PROVIDERS",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/prep-providers/",
+      "min_days": 7
+    },
     "pwd_geotechnical_tests": {
       "service": "GeotechnicalTest",
       "kind": "layer",
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/pwd-geotechnical-tests/",
+      "min_days": 7
+    },
+    "pwd_sewersheds": {
+      "service": "Sewersheds",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pwd-sewersheds/",
+      "min_days": 7
+    },
+    "pwd_stream_sampling_locations": {
+      "service": "StreamSamplingLocations",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pwd-stream-sampling-locations/",
       "min_days": 7
     },
     "quality_jobs_program": {
@@ -894,6 +1422,13 @@
       "frequency_source": "https://opendataphilly.org/datasets/quality-jobs-program/",
       "min_days": 7,
       "layer": 1
+    },
+    "railroad_lines": {
+      "service": "Rail",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/railroad-lines/",
+      "min_days": 7
     },
     "real_estate_tax_balances_census_tract": {
       "service": "real_estate_tax_balances_census_tract",
@@ -926,11 +1461,46 @@
       "mode": "yearly",
       "date_col": "recording_date"
     },
+    "recycling_diversion_rate": {
+      "service": "Recycling_Diversion_Rate",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/recycling-diversion-rate/",
+      "min_days": 7
+    },
     "redevelopment_certified_areas": {
       "service": "Redevelopment_Certified_Areas",
       "kind": "layer",
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/redevelopment-certified-areas/",
+      "min_days": 7
+    },
+    "registered_community_gardens": {
+      "service": "Registered_Community_Gardens",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/registered-community-gardens/",
+      "min_days": 7
+    },
+    "ryan_white_hiv_treatment_centers": {
+      "service": "RW_HIV_Treatment_Centers",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/ryan-white-hiv-treatment-centers/",
+      "min_days": 7
+    },
+    "sanitation_areas": {
+      "service": "Sanitation_Areas",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/sanitation-areas/",
+      "min_days": 7
+    },
+    "sanitation_convenience_centers": {
+      "service": "Sanitation_Convenience_Centers",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/sanitation-convenience-centers/",
       "min_days": 7
     },
     "sanitation_districts": {
@@ -949,6 +1519,13 @@
       "thumbnail": {
         "extent": true
       }
+    },
+    "school_crossing_guards": {
+      "service": "School_Crossing_Guards",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/school-crossing-guard-locations/",
+      "min_days": 7
     },
     "schools": {
       "service": "Schools",
@@ -1072,6 +1649,13 @@
         40.15
       ]
     },
+    "sharps_drop_boxes": {
+      "service": "Sharps_Drop_Boxes",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/sharps-drop-boxes/",
+      "min_days": 7
+    },
     "shooting_victims": {
       "kind": "layer",
       "update_frequency": "not stated",
@@ -1079,6 +1663,20 @@
       "min_days": 7,
       "source": "carto",
       "table": "shootings"
+    },
+    "sidewalk_cafe_by_right_area": {
+      "service": "By_Right_Area_Sidewalk_Cafe",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/streets-sidewalk-cafe-by-right-area/",
+      "min_days": 7
+    },
+    "snow_emergency_routes": {
+      "service": "SNOW_EMERGENCY_ROUTES",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/snow-emergency-routes/",
+      "min_days": 7
     },
     "storefront_improvement": {
       "service": "Storefront_Improvement",
@@ -1101,6 +1699,20 @@
         "zoom": 14
       }
     },
+    "street_legal_cards": {
+      "service": "Legal_Cards",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/street-legal-cards/",
+      "min_days": 7
+    },
+    "street_name_aliases": {
+      "service": "ALIAS_LIST",
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/street-name-alias-list/",
+      "min_days": 7
+    },
     "street_nodes": {
       "service": "Street_Nodes",
       "kind": "layer",
@@ -1120,6 +1732,13 @@
       "kind": "layer",
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/street-poles/",
+      "min_days": 7
+    },
+    "streets_composite": {
+      "service": "composite",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/streets-composite-layer/",
       "min_days": 7
     },
     "tcb_clean_corridors": {
@@ -1150,11 +1769,80 @@
       "frequency_source": "https://opendataphilly.org/datasets/tobacco-free-school-zones/",
       "min_days": 7
     },
+    "tobacco_retailer_density_caps": {
+      "service": "TobRetailerDensityCaps",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/tobacco-retailer-density-caps/",
+      "min_days": 7
+    },
     "tobacco_retailer_permits": {
       "service": "Tobacco_Retailer_Permits",
       "kind": "layer",
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/tobacco-retailer-permits/",
+      "min_days": 7
+    },
+    "traffic_calming_devices": {
+      "service": "traffic_calming_devices",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/traffic-calming/",
+      "min_days": 7
+    },
+    "traffic_districts": {
+      "service": "Traffic_Districts",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/traffic-districts/",
+      "min_days": 7
+    },
+    "traffic_districts_arc": {
+      "service": "Traffic_Districts_arc",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/traffic-districts/",
+      "min_days": 7,
+      "thumbnail": {
+        "extent": true
+      }
+    },
+    "traffic_pm_districts": {
+      "service": "Traf_PM_Dist",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/traffic-preventative-maintenance-districts/",
+      "min_days": 7
+    },
+    "traffic_pm_districts_arc": {
+      "service": "Traf_PM_Dist_arc",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/traffic-preventative-maintenance-districts/",
+      "min_days": 7,
+      "thumbnail": {
+        "extent": true
+      }
+    },
+    "vacant_block_percent_building": {
+      "service": "Vacant_Block_Percent_Building",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/vacant-property-indicators-percentage-by-block/",
+      "min_days": 7
+    },
+    "vacant_block_percent_combined": {
+      "service": "Vacant_Block_Percent_Combined",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/vacant-property-indicators-percentage-by-block/",
+      "min_days": 7
+    },
+    "vacant_block_percent_land": {
+      "service": "Vacant_Block_Percent_Land",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/vacant-property-indicators-percentage-by-block/",
       "min_days": 7
     },
     "vacant_indicators_bldg": {
@@ -1214,6 +1902,41 @@
       "frequency_source": "https://opendataphilly.org/datasets/special-vending-districts/",
       "min_days": 7
     },
+    "vital_mortality_pd": {
+      "service": "Vital_Mortality_PD",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/philadelphia-vital-statistics-mortality-deaths/",
+      "min_days": 7
+    },
+    "vital_natality_pd": {
+      "service": "Vital_Natality_PD",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/philadelphia-vital-statistics-natality-births/",
+      "min_days": 7
+    },
+    "vital_population_ct": {
+      "service": "Vital_Population_CT",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/philadelphia-vital-statistics-population-metrics/",
+      "min_days": 7
+    },
+    "vital_population_pd": {
+      "service": "Vital_Population_PD",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/philadelphia-vital-statistics-population-metrics/",
+      "min_days": 7
+    },
+    "vital_social_determinants_pd": {
+      "service": "Vital_Social_Determinants_PD",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/philadelphia-vital-statistics-social-determinants-of-health-sdoh/",
+      "min_days": 7
+    },
     "walkable_access_healthy_food": {
       "service": "Walkable_Access_Healthy_Food",
       "kind": "layer",
@@ -1226,6 +1949,41 @@
       "kind": "layer",
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/west-philadelphia-promise-zone/",
+      "min_days": 7
+    },
+    "wic_offices": {
+      "service": "WIC_Offices",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/women-infants-children-wic-offices/",
+      "min_days": 7
+    },
+    "wire_baskets": {
+      "service": "WasteBaskets_Wire",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/wire-waste-baskets-trash-bins/",
+      "min_days": 7
+    },
+    "wmof_secure_perimeter": {
+      "service": "Secure_Perimeter_WMoF",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/world-meeting-of-families-secure-perimeter/",
+      "min_days": 7
+    },
+    "wmof_secure_vehicle_perimeter": {
+      "service": "Secure_Vehicle_Perimeter_WMoF",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/world-meeting-of-families-secure-vehicle-perimeter/",
+      "min_days": 7
+    },
+    "wmof_traffic_box": {
+      "service": "WMoF_TrafficBox",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/world-meeting-of-families-traffic-box/",
       "min_days": 7
     },
     "zero_fare_trips_hex": {
@@ -1278,6 +2036,20 @@
       "kind": "layer",
       "update_frequency": "unstated",
       "frequency_source": "https://opendataphilly.org/datasets/zoning-overlays/",
+      "min_days": 7
+    },
+    "zoning_rco": {
+      "service": "Zoning_RCO",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/registered-community-organizations-rco-boundaries/",
+      "min_days": 7
+    },
+    "zoning_steep_slope": {
+      "service": "Zoning_SteepSlopeProtectArea_r",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/zoning-steep-slope-protected-area/",
       "min_days": 7
     }
   }

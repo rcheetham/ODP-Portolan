@@ -20,5 +20,10 @@ Parcel boundaries, building footprints, the city's vacancy indicators for land a
 | [Piers](piers/README.md) | `piers` | [AGENTS.md](piers/AGENTS.md) |
 | [Schools](schools/README.md) | `schools` | [AGENTS.md](schools/AGENTS.md) |
 | [Schools Parcels](schools_parcels/README.md) | `schools_parcels` | [AGENTS.md](schools_parcels/AGENTS.md) |
+| [Department of Records Easements](dor_easements/README.md) | `dor_easements` | [AGENTS.md](dor_easements/AGENTS.md) |
+| [Vacant Property Indicators Percentage by Block (buildings)](vacant_block_percent_building/README.md) | `vacant_block_percent_building` | [AGENTS.md](vacant_block_percent_building/AGENTS.md) |
+| [Vacant Property Indicators Percentage by Block (land)](vacant_block_percent_land/README.md) | `vacant_block_percent_land` | [AGENTS.md](vacant_block_percent_land/AGENTS.md) |
+| [Vacant Property Indicators Percentage by Block (combined)](vacant_block_percent_combined/README.md) | `vacant_block_percent_combined` | [AGENTS.md](vacant_block_percent_combined/AGENTS.md) |
+| [Market Value Assessment (MVA)](market_value_analysis/README.md) | `market_value_analysis` | [AGENTS.md](market_value_analysis/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

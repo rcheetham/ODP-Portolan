@@ -91,6 +91,180 @@
       "href": "./parcels_in_tobacco_free_zones/collection.json",
       "type": "application/json",
       "title": "Tobacco-Free School Zones (parcels in the zones)"
+    },
+    {
+      "rel": "child",
+      "href": "./farmers_markets/collection.json",
+      "type": "application/json",
+      "title": "Farmers' Market Locations"
+    },
+    {
+      "rel": "child",
+      "href": "./wic_offices/collection.json",
+      "type": "application/json",
+      "title": "Women, Infants & Children (WIC) Offices"
+    },
+    {
+      "rel": "child",
+      "href": "./healthy_chinese_takeout/collection.json",
+      "type": "application/json",
+      "title": "ARCHIVED: Healthy Chinese Takeout"
+    },
+    {
+      "rel": "child",
+      "href": "./lactation_spaces/collection.json",
+      "type": "application/json",
+      "title": "City-Owned Public Lactation Spaces"
+    },
+    {
+      "rel": "child",
+      "href": "./hex_community_engagement/collection.json",
+      "type": "application/json",
+      "title": "Community Engagement Hex Bins"
+    },
+    {
+      "rel": "child",
+      "href": "./condom_distribution_sites/collection.json",
+      "type": "application/json",
+      "title": "Condom Distribution Sites"
+    },
+    {
+      "rel": "child",
+      "href": "./covid_deaths_by_week/collection.json",
+      "type": "application/json",
+      "title": "COVID Deaths"
+    },
+    {
+      "rel": "child",
+      "href": "./covid_hospitalizations_by_week/collection.json",
+      "type": "application/json",
+      "title": "COVID Hospitalizations"
+    },
+    {
+      "rel": "child",
+      "href": "./flu_shot_clinics/collection.json",
+      "type": "application/json",
+      "title": "Flu Shot Clinic Schedule and Locations"
+    },
+    {
+      "rel": "child",
+      "href": "./health_centers/collection.json",
+      "type": "application/json",
+      "title": "Health Centers"
+    },
+    {
+      "rel": "child",
+      "href": "./healthy_start_crcs/collection.json",
+      "type": "application/json",
+      "title": "Healthy Start Community Resource Centers"
+    },
+    {
+      "rel": "child",
+      "href": "./heat_vulnerability_ct/collection.json",
+      "type": "application/json",
+      "title": "Heat Vulnerability by Census Tract"
+    },
+    {
+      "rel": "child",
+      "href": "./hiv_testing_sites/collection.json",
+      "type": "application/json",
+      "title": "HIV Testing Sites"
+    },
+    {
+      "rel": "child",
+      "href": "./mini_city_halls/collection.json",
+      "type": "application/json",
+      "title": "Mini City Halls Locations"
+    },
+    {
+      "rel": "child",
+      "href": "./narcan_administrations_zip/collection.json",
+      "type": "application/json",
+      "title": "Narcan Administrations By ZIP Code"
+    },
+    {
+      "rel": "child",
+      "href": "./neighborhood_resources/collection.json",
+      "type": "application/json",
+      "title": "Neighborhood Resources"
+    },
+    {
+      "rel": "child",
+      "href": "./ocf_assets_kensington/collection.json",
+      "type": "application/json",
+      "title": "OCF Assets Kensington"
+    },
+    {
+      "rel": "child",
+      "href": "./ohs_pit_zones/collection.json",
+      "type": "application/json",
+      "title": "OHS Point-in-Time (PIT) Zones"
+    },
+    {
+      "rel": "child",
+      "href": "./overdose_outreach_zip/collection.json",
+      "type": "application/json",
+      "title": "Overdose deaths and outreach by ZIP code"
+    },
+    {
+      "rel": "child",
+      "href": "./hospitals/collection.json",
+      "type": "application/json",
+      "title": "Philadelphia Hospitals"
+    },
+    {
+      "rel": "child",
+      "href": "./vital_mortality_pd/collection.json",
+      "type": "application/json",
+      "title": "Philadelphia Vital Statistics - Mortality (Deaths) (by planning district)"
+    },
+    {
+      "rel": "child",
+      "href": "./vital_natality_pd/collection.json",
+      "type": "application/json",
+      "title": "Philadelphia Vital Statistics - Natality (Births) (by planning district)"
+    },
+    {
+      "rel": "child",
+      "href": "./vital_population_ct/collection.json",
+      "type": "application/json",
+      "title": "Philadelphia Vital Statistics - Population Metrics (by census tract)"
+    },
+    {
+      "rel": "child",
+      "href": "./vital_population_pd/collection.json",
+      "type": "application/json",
+      "title": "Philadelphia Vital Statistics - Population Metrics (by planning district)"
+    },
+    {
+      "rel": "child",
+      "href": "./vital_social_determinants_pd/collection.json",
+      "type": "application/json",
+      "title": "Philadelphia Vital Statistics - Social Determinants of Health (SDOH) (by planning district)"
+    },
+    {
+      "rel": "child",
+      "href": "./prep_providers/collection.json",
+      "type": "application/json",
+      "title": "PrEP Providers"
+    },
+    {
+      "rel": "child",
+      "href": "./ryan_white_hiv_treatment_centers/collection.json",
+      "type": "application/json",
+      "title": "Ryan White HIV Treatment Centers"
+    },
+    {
+      "rel": "child",
+      "href": "./sharps_drop_boxes/collection.json",
+      "type": "application/json",
+      "title": "Sharps Drop Boxes"
+    },
+    {
+      "rel": "child",
+      "href": "./tobacco_retailer_density_caps/collection.json",
+      "type": "application/json",
+      "title": "Tobacco Retailer Density Caps"
     }
   ],
   "updated": "2026-12-18T20:12:33Z"

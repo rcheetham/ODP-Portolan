@@ -90,7 +90,9 @@ between 11:00 and 23:00 UTC, so a run sees the full previous day.
 
 1. `tools/refresh.py` probes each service in `tools/sources.json`. It reads
    `editingInfo.dataLastEditDate` and the `returnCountOnly` row count. That
-   is two small requests per collection.
+   is two small requests per collection. A service without `editingInfo`
+   reports the current time, so it is due every `min_days`. The hash then
+   decides whether a new version is published.
 2. A collection is due when both conditions hold:
    - The source edited its rows after the current version.
    - At least `min_days` passed since the current version.

@@ -22,5 +22,33 @@ Street centerlines, the bike network, and SEPTA routes, stations, stops and ride
 | [Street Place Names](street_place_names/README.md) | `street_place_names` | [AGENTS.md](street_place_names/AGENTS.md) |
 | [Street Poles](street_poles/README.md) | `street_poles` | [AGENTS.md](street_poles/AGENTS.md) |
 | [Zero Fare Trips by Hex Bin](zero_fare_trips_hex/README.md) | `zero_fare_trips_hex` | [AGENTS.md](zero_fare_trips_hex/AGENTS.md) |
+| [Complete Streets](complete_streets/README.md) | `complete_streets` | [AGENTS.md](complete_streets/AGENTS.md) |
+| [Street Legal Cards](street_legal_cards/README.md) | `street_legal_cards` | [AGENTS.md](street_legal_cards/AGENTS.md) |
+| [Street Name Alias List](street_name_aliases/README.md) | `street_name_aliases` | [AGENTS.md](street_name_aliases/AGENTS.md) |
+| [Traffic Preventative Maintenance Districts](traffic_pm_districts/README.md) | `traffic_pm_districts` | [AGENTS.md](traffic_pm_districts/AGENTS.md) |
+| [Traffic Preventative Maintenance Districts (boundary lines)](traffic_pm_districts_arc/README.md) | `traffic_pm_districts_arc` | [AGENTS.md](traffic_pm_districts_arc/AGENTS.md) |
+| [Bus Shelters](bus_shelters/README.md) | `bus_shelters` | [AGENTS.md](bus_shelters/AGENTS.md) |
+| [Arterial Streets](arterial_streets/README.md) | `arterial_streets` | [AGENTS.md](arterial_streets/AGENTS.md) |
+| [Bridge Locations](bridge_locations/README.md) | `bridge_locations` | [AGENTS.md](bridge_locations/AGENTS.md) |
+| [City Owned Bridges](city_owned_bridges/README.md) | `city_owned_bridges` | [AGENTS.md](city_owned_bridges/AGENTS.md) |
+| [Curbs (polygons)](curbs/README.md) | `curbs` | [AGENTS.md](curbs/AGENTS.md) |
+| [Curbs (polygons without cartways)](curbs_no_cartways/README.md) | `curbs_no_cartways` | [AGENTS.md](curbs_no_cartways/AGENTS.md) |
+| [Curbs (lines)](curblines/README.md) | `curblines` | [AGENTS.md](curblines/AGENTS.md) |
+| [Existing Trails](existing_trails/README.md) | `existing_trails` | [AGENTS.md](existing_trails/AGENTS.md) |
+| [Highway Districts](highway_districts/README.md) | `highway_districts` | [AGENTS.md](highway_districts/AGENTS.md) |
+| [Highway Districts (boundary lines)](highway_districts_arc/README.md) | `highway_districts_arc` | [AGENTS.md](highway_districts_arc/AGENTS.md) |
+| [Highway Sections](highway_sections/README.md) | `highway_sections` | [AGENTS.md](highway_sections/AGENTS.md) |
+| [Highway Subsections](highway_subsections/README.md) | `highway_subsections` | [AGENTS.md](highway_subsections/AGENTS.md) |
+| [Highway Subsections (boundary lines)](highway_subsections_arc/README.md) | `highway_subsections_arc` | [AGENTS.md](highway_subsections_arc/AGENTS.md) |
+| [Intersection Controls](intersection_controls/README.md) | `intersection_controls` | [AGENTS.md](intersection_controls/AGENTS.md) |
+| [Paving Plan](paving_plan_2015/README.md) | `paving_plan_2015` | [AGENTS.md](paving_plan_2015/AGENTS.md) |
+| [Railroad Lines](railroad_lines/README.md) | `railroad_lines` | [AGENTS.md](railroad_lines/AGENTS.md) |
+| [Snow Emergency Routes](snow_emergency_routes/README.md) | `snow_emergency_routes` | [AGENTS.md](snow_emergency_routes/AGENTS.md) |
+| [Street Lane Closure Emergency Utility Network](lane_closures_utility/README.md) | `lane_closures_utility` | [AGENTS.md](lane_closures_utility/AGENTS.md) |
+| [Street Lane Closures](lane_closures/README.md) | `lane_closures` | [AGENTS.md](lane_closures/AGENTS.md) |
+| [Streets Composite Layer](streets_composite/README.md) | `streets_composite` | [AGENTS.md](streets_composite/AGENTS.md) |
+| [Traffic Calming Devices](traffic_calming_devices/README.md) | `traffic_calming_devices` | [AGENTS.md](traffic_calming_devices/AGENTS.md) |
+| [Traffic Districts](traffic_districts/README.md) | `traffic_districts` | [AGENTS.md](traffic_districts/AGENTS.md) |
+| [Traffic Districts (boundary lines)](traffic_districts_arc/README.md) | `traffic_districts_arc` | [AGENTS.md](traffic_districts_arc/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

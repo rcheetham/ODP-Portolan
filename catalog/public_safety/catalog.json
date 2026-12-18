@@ -97,6 +97,96 @@
       "href": "./li_enforcement_actions/collection.json",
       "type": "application/json",
       "title": "L&I Enforcement Actions"
+    },
+    {
+      "rel": "child",
+      "href": "./narcotics_hex_centroids/collection.json",
+      "type": "application/json",
+      "title": "Narcotics Activity Hex Centroids"
+    },
+    {
+      "rel": "child",
+      "href": "./pal_centers/collection.json",
+      "type": "application/json",
+      "title": "Police Athletic League (PAL) Centers"
+    },
+    {
+      "rel": "child",
+      "href": "./pac_complaints_2009_2012/collection.json",
+      "type": "application/json",
+      "title": "2009-2012 Police Advisory Commission Complaints"
+    },
+    {
+      "rel": "child",
+      "href": "./hex_911_calls/collection.json",
+      "type": "application/json",
+      "title": "911 Emergency Calls by Hex Bins"
+    },
+    {
+      "rel": "child",
+      "href": "./correctional_facilities_points/collection.json",
+      "type": "application/json",
+      "title": "Correctional Facilities Locations (points)"
+    },
+    {
+      "rel": "child",
+      "href": "./correctional_facilities/collection.json",
+      "type": "application/json",
+      "title": "Correctional Facilities Locations (areas)"
+    },
+    {
+      "rel": "child",
+      "href": "./courts/collection.json",
+      "type": "application/json",
+      "title": "Courts"
+    },
+    {
+      "rel": "child",
+      "href": "./fire_dept_facilities/collection.json",
+      "type": "application/json",
+      "title": "Fire Department Facilities"
+    },
+    {
+      "rel": "child",
+      "href": "./hex_unsafe_complaints/collection.json",
+      "type": "application/json",
+      "title": "Licenses and Inspections Unsafe Property Complaints by Hex Bins"
+    },
+    {
+      "rel": "child",
+      "href": "./police_stations/collection.json",
+      "type": "application/json",
+      "title": "Police Stations"
+    },
+    {
+      "rel": "child",
+      "href": "./ppr_help_locators/collection.json",
+      "type": "application/json",
+      "title": "PPR Help Locators"
+    },
+    {
+      "rel": "child",
+      "href": "./school_crossing_guards/collection.json",
+      "type": "application/json",
+      "title": "School Crossing Guards Locations"
+    },
+    {
+      "rel": "child",
+      "href": "./wmof_secure_perimeter/collection.json",
+      "type": "application/json",
+      "title": "World Meeting of Families Secure Perimeter"
+    },
+    {
+      "rel": "child",
+      "href": "./wmof_secure_vehicle_perimeter/collection.json",
+      "type": "application/json",
+      "title": "World Meeting of Families Secure Vehicle Perimeter"
+    },
+    {
+      "rel": "child",
+      "href": "./wmof_traffic_box/collection.json",
+      "type": "application/json",
+      "title": "World Meeting of Families Traffic Box"
     }
   ],
   "updated": "2026-12-18T15:45:53Z"
