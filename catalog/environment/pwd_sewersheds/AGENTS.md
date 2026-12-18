@@ -20,6 +20,26 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+One polygon is one sewershed, the area whose sewers flow to one end point. In most cases the end point is a regulator or a permitted outfall.
+
+- `cso_outfalls` — the outfall code, such as `S45`, or several joined with `_`, such as `D45_D47`. It is unique.
+
+## Example queries
+
+The sewershed at City Hall:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT cso_outfalls
+FROM read_parquet(getvariable('base') || '/environment/pwd_sewersheds/pwd_sewersheds.parquet')
+WHERE ST_Contains(geometry, ST_Point(-75.1636, 39.9526));
+```
+
 ## Versions
 
 `pwd_sewersheds.parquet` is always the current extract. Each earlier extract stays at

@@ -20,6 +20,31 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+One point is one playground structure. A park can have several.
+
+- `park_name` — the park.
+- `age_range` — `5_12_YEARS`, `2_5_YEARS`, `2_12_YEARS`, `UNKNOWN` or blank.
+- `date_installed` — the install date. Null on about half of rows.
+- `comments` — such as `Renovated in 2022` or `Has shade structure`.
+- `data_source` — null on every row.
+
+## Example queries
+
+Playgrounds installed per year:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT year(date_installed) AS year, count(*) AS playgrounds
+FROM read_parquet(getvariable('base') || '/environment/ppr_playgrounds/ppr_playgrounds.parquet')
+WHERE date_installed IS NOT NULL
+GROUP BY 1 ORDER BY 1 DESC LIMIT 10;
+```
+
 ## Versions
 
 `ppr_playgrounds.parquet` is always the current extract. Each earlier extract stays at

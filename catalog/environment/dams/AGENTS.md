@@ -20,6 +20,27 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+- `DAM_NAME` — the dam, such as `VEREE ROAD`. It is unique.
+- `DAM_NO` — the dam number, such as `51-013`. It is unique.
+- `CLASS` — the class, such as `B-1` or `C-3`.
+- `HIGH_HAZ` — `Yes` or `No`.
+- `PERMITTEE` — the permit holder, such as `CITY OF PHILADELPHIA`.
+- `STREAM` — the stream, such as `WISSAHICKON CREEK`.
+
+## Example queries
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT DAM_NAME, CLASS, STREAM
+FROM read_parquet(getvariable('base') || '/environment/dams/dams.parquet')
+WHERE HIGH_HAZ = 'Yes';
+```
+
 ## Versions
 
 `dams.parquet` is always the current extract. Each earlier extract stays at

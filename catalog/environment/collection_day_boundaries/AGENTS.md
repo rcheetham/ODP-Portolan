@@ -20,6 +20,29 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+One polygon is one trash collection area.
+
+- `disday` — the sanitation district and the collection day, such as `2DMON`. It is unique. It equals `sandis || collday` on all rows but two.
+- `sandis` — the sanitation district, such as `2D`. Every value matches `sandis` in `sanitation_districts`.
+- `collday` — the collection day, `MON` to `FRI`. Two rows hold a single space.
+- `secondary_rubbish_day` — a second day, on some rows.
+
+## Example queries
+
+The collection day at City Hall:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT disday, sandis, collday, secondary_rubbish_day
+FROM read_parquet(getvariable('base') || '/environment/collection_day_boundaries/collection_day_boundaries.parquet')
+WHERE ST_Contains(geometry, ST_Point(-75.1636, 39.9526));
+```
+
 ## Versions
 
 `collection_day_boundaries.parquet` is always the current extract. Each earlier extract stays at

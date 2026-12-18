@@ -20,6 +20,23 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+The layer is one multipolygon. The source calls it a catchment for sanitary, storm and combined sewer flows. `type` is `C`.
+
+## Example queries
+
+Is City Hall in the combined sewer area?
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT ST_Contains(geometry, ST_Point(-75.1636, 39.9526)) AS city_hall_inside
+FROM read_parquet(getvariable('base') || '/environment/combined_sewer_service_area/combined_sewer_service_area.parquet');
+```
+
 ## Versions
 
 `combined_sewer_service_area.parquet` is always the current extract. Each earlier extract stays at

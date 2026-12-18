@@ -20,6 +20,33 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+One point is one Health Department air monitoring station.
+
+- `site_name` — a station code, such as `SWA` or `ROX`. It is unique.
+- `address` — the station address.
+- The other columns are `Y` or `N`, one for each pollutant or method that the station measures, such as `pm2_5`, `ozone`, `no2`, `tsp_metals` and `met`.
+
+## Data quality & usage notes
+
+`toxics_to15` has one lowercase `y`. Compare the flags in upper case. `ams_latest_readings` uses the same station codes for most stations.
+
+## Example queries
+
+Stations that measure fine particulates:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT site_name, address
+FROM read_parquet(getvariable('base') || '/environment/air_monitoring_stations/air_monitoring_stations.parquet')
+WHERE upper(pm2_5) = 'Y'
+ORDER BY 1;
+```
+
 ## Versions
 
 `air_monitoring_stations.parquet` is always the current extract. Each earlier extract stays at

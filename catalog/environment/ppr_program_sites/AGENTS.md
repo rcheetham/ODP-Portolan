@@ -20,6 +20,27 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+- `park_name` — the site.
+- `program_type` — such as `PPR_REC`, `OLDER_ADULT_CENTER` or `ENVIRONMENTAL_EDUCATION_CENTER`.
+- `site_class` — `A`, `B` or `S`.
+- `building`, `gym` — `Y` or `N`.
+- `comments` — such as `Closed for Rebuild`.
+- `dpp_asset_id`, `label_number`, `data_source` — null on every row.
+
+## Example queries
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT program_type, site_class, count(*) AS sites
+FROM read_parquet(getvariable('base') || '/environment/ppr_program_sites/ppr_program_sites.parquet')
+GROUP BY 1, 2 ORDER BY 3 DESC;
+```
+
 ## Versions
 
 `ppr_program_sites.parquet` is always the current extract. Each earlier extract stays at

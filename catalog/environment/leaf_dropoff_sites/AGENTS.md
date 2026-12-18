@@ -20,6 +20,24 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+- `drop_off_location` — the site, such as `52nd St & Pine St.`. `arc_single_line_input` is the geocoder input.
+- `time`, `dates`, `exceptions` — the same hours, dates and closed days on every row.
+- `gis_streets_leaf_dropoff_sites_`, `area` — null on every row.
+
+## Example queries
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT drop_off_location, dates, exceptions
+FROM read_parquet(getvariable('base') || '/environment/leaf_dropoff_sites/leaf_dropoff_sites.parquet')
+ORDER BY 1;
+```
+
 ## Versions
 
 `leaf_dropoff_sites.parquet` is always the current extract. Each earlier extract stays at

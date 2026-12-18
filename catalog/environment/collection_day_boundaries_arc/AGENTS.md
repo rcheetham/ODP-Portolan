@@ -20,6 +20,28 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+One line is one piece of a collection area boundary.
+
+- `sandis`, `collday`, `secondary_rubbish_day` — the area on the line, as in `collection_day_boundaries`. `sandis` is blank or null on every line where `border` is `1`.
+- `border` — `0`, `1`, `2` or `5`. The source does not define it.
+- `seg_id`, `f_name`, `st_code` — the street centerline segment, street name and street code that the line follows. `0` and a blank name mean that the line follows no street.
+- `f_source` — a one-letter source code: `S`, `H` or `O`. The City does not define the codes.
+- `sanarea` — null on every row.
+
+## Example queries
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT border, count(*) AS lines
+FROM read_parquet(getvariable('base') || '/environment/collection_day_boundaries_arc/collection_day_boundaries_arc.parquet')
+GROUP BY 1 ORDER BY 1;
+```
+
 ## Versions
 
 `collection_day_boundaries_arc.parquet` is always the current extract. Each earlier extract stays at
