@@ -60,8 +60,8 @@ A year file holds one calendar year in UTC, not in Philadelphia time. So the 202
 
 More than half of the 2025 rows have no location, most of them information requests.
 They stay in the files with a null geometry. Five points sit far outside the city, one
-near El Paso, TX. From the next version, the refresh empties geometries outside
-Philadelphia and keeps `lat` and `lon` as published.
+near El Paso, TX. The refresh empties geometries outside Philadelphia and keeps
+`lat` and `lon` as published.
 
 The files start in 2014, and the City's table holds no row dated 2015. So there is no
 `year=2015` file. This is a gap in the source.

@@ -58,8 +58,8 @@ A year file holds one calendar year in UTC, not in Philadelphia time. So the 202
 
 Some rows have no geometry. A few 2025 and 2026 rows have a point at 0,0, often at
 the airport (`location_block` such as `Pia Baggage Claim F`). Three 2024 rows have a
-point near Erie, PA, with a Philadelphia `location_block`. From the next version, the
-refresh empties those geometries and keeps `point_x` and `point_y` as published.
+point near Erie, PA, with a Philadelphia `location_block`. The refresh empties those
+geometries and keeps `point_x` and `point_y` as published.
 `odp:emptied_geometries` in `collection.json` counts them per year.
 
 The City's table holds one row with no value except its ids. The refresh leaves it out.
