@@ -20,6 +20,36 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+One line is one street segment with historic paving.
+
+- `seg_id` — the street segment. It is unique, and it matches `seg_id` in `street_centerline` on every row.
+- `on_street`, `from_stree`, `to_street` — the street and the cross streets at each end.
+- `st_code` — the City street code.
+- `primaryroa` — the paving material, such as `Granite Block`, `Red Brick` or `Blue Glazed Brick`.
+- `responsibl` — who maintains the street, such as `CITY`, `STATE` or `PRIVATE`.
+- `oneway`, `class`, `l_hundred`, `blocknumbe` — copied from the street centerline.
+- `gis_street`, `r_hundred` — null on every row.
+
+## Data quality & usage notes
+
+`historic_streets_poly` holds the same segments as 20-foot buffers. Use this layer for the paving material, because the polygon layer does not carry it.
+
+## Example queries
+
+Segments for each paving material:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT primaryroa, count(*) AS segments
+FROM read_parquet(getvariable('base') || '/arts_culture_history/historic_streets/historic_streets.parquet')
+GROUP BY 1 ORDER BY 2 DESC;
+```
+
 ## Versions
 
 `historic_streets.parquet` is always the current extract. Each earlier extract stays at

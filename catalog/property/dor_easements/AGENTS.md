@@ -20,6 +20,35 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+One polygon is one easement from the Department of Records.
+
+- `easementtype` — an integer type code. This table has no labels for the codes.
+- `recmap` — the registry map sheet, such as `005S06`.
+- `axiomaticid` — the record identifier. A few values repeat.
+- `comments` — free text, such as a deed identifier. Mostly null.
+- `geoid` — null on almost every row.
+
+## Data quality & usage notes
+
+Get the labels for `easementtype` from the source before you name a type.
+
+## Example queries
+
+Easements on one registry map sheet:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT easementtype, count(*) AS easements
+FROM read_parquet(getvariable('base') || '/property/dor_easements/dor_easements.parquet')
+WHERE recmap = '005S06'
+GROUP BY 1 ORDER BY 2 DESC;
+```
+
 ## Versions
 
 `dor_easements.parquet` is always the current extract. Each earlier extract stays at

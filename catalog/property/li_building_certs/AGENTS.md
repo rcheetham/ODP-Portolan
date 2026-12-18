@@ -18,6 +18,37 @@ SELECT * FROM read_parquet(
 
 This is a table without geometry.
 
+## Schema & field notes
+
+One row is one building certification inspection. The table has no geometry.
+
+- `buildingcertnumber`, `posse_jobid` — the certification. Each is unique.
+- `buildingcerttype` — the system, such as `Fire Alarm Certification` or `Sprinkler Certification`.
+- `inspectiondate`, `inspectionresult` — the inspection and its result: `Certified`, `Deficient`, `Safe with Repair`, `Safe` or `Unsafe`.
+- `expirationdate` — when the certification expires. Null on some rows.
+- `bin` — the Building Identification Number. It matches `structure_id` in `li_building_cert_summary`.
+- `contractorname`, `contractoraddress` — the contractor that did the inspection.
+- `address`, `unit_type`, `unit_num`, `zip`, `council_district` — the location.
+
+## Data quality & usage notes
+
+- `zip` is either five digits or ZIP+4. A few rows hold the placeholder `88888`.
+- Some inspection dates are decades old. Filter by `inspectiondate` for current work.
+
+## Example queries
+
+Results by certification type:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT buildingcerttype, inspectionresult, count(*) AS inspections
+FROM read_parquet(getvariable('base') || '/property/li_building_certs/li_building_certs.parquet')
+GROUP BY 1, 2 ORDER BY 1, 3 DESC;
+```
+
 ## Versions
 
 `li_building_certs.parquet` is always the current extract. Each earlier extract stays at

@@ -20,6 +20,29 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+One polygon is the parcel of one school. The columns are the same as in `schools`.
+
+## Data quality & usage notes
+
+- Join to `schools` on `school_name_label` and `street_address`. Almost every school point is inside its parcel.
+- Some identifiers that are set in `schools` are null here, such as `location_id` and `school_name`. Take identifiers from `schools`.
+
+## Example queries
+
+The largest school parcels:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT school_name_label, type_specific, ST_Area(ST_Transform(geometry, 'OGC:CRS84', 'EPSG:2272', always_xy := true)) / 43560 AS acres
+FROM read_parquet(getvariable('base') || '/property/schools_parcels/schools_parcels.parquet')
+ORDER BY 3 DESC LIMIT 5;
+```
+
 ## Versions
 
 `schools_parcels.parquet` is always the current extract. Each earlier extract stays at

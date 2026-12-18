@@ -18,6 +18,31 @@ SELECT * FROM read_parquet(
 
 This is a table without geometry.
 
+## Schema & field notes
+
+One row is one L&I case with unpaid fees. The table has no geometry.
+
+- `casenumber` — the case. It is unique. Most are in the form `CF-2025-012345`. Older cases are numbers only.
+- `jobid` — the job. It is unique.
+- `addressobjectid` — the City address key. Null on some rows. About a third of the addresses also occur in `addressobjectid` of `li_business_licenses`.
+- `outstandingfees` — the unpaid amount in dollars.
+- `feetypes` — such as `Violation Fine` or `Re-Investigation Fee`. `Hansen Converted` marks fees moved from the older Hansen system.
+- `feeissueddate` — when the fee was issued.
+
+## Example queries
+
+Unpaid dollars by fee type:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT feetypes, count(*) AS cases, sum(outstandingfees) AS dollars
+FROM read_parquet(getvariable('base') || '/economy/li_outstanding_fees/li_outstanding_fees.parquet')
+GROUP BY 1 ORDER BY 3 DESC;
+```
+
 ## Versions
 
 `li_outstanding_fees.parquet` is always the current extract. Each earlier extract stays at

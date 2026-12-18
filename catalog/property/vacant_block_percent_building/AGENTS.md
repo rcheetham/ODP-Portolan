@@ -20,6 +20,36 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+One polygon is one city block.
+
+- `parcelcount` — the parcels on the block.
+- `buildvaccount` — the parcels with a vacant building.
+- `buildvacpercentage` — `buildvaccount` as a percent of `parcelcount`, from 0 to 100.
+- `date_update` — the same date on every row.
+
+## Data quality & usage notes
+
+- A small number of rows have no geometry and null counts.
+- `vacant_block_percent_land` and `vacant_block_percent_combined` use the same blocks. The tables have no block identifier, so join on the geometry.
+
+## Example queries
+
+Building, land and combined vacancy on the same blocks:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT b.parcelcount, b.buildvaccount, l.landvaccount
+FROM read_parquet(getvariable('base') || '/property/vacant_block_percent_building/vacant_block_percent_building.parquet') b
+JOIN read_parquet(getvariable('base') || '/property/vacant_block_percent_land/vacant_block_percent_land.parquet') l
+  ON ST_AsWKB(l.geometry) = ST_AsWKB(b.geometry)
+ORDER BY b.buildvaccount + l.landvaccount DESC LIMIT 5;
+```
+
 ## Versions
 
 `vacant_block_percent_building.parquet` is always the current extract. Each earlier extract stays at

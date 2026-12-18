@@ -18,6 +18,32 @@ SELECT * FROM read_parquet(
 
 This is a table without geometry.
 
+## Schema & field notes
+
+One row is one Certificate of Rental Suitability. The table has no geometry.
+
+- `licensenumber` — the rental license. A license has many certificates. Almost all match `licensenum` in `li_business_licenses`.
+- `crs_createddate` — when the certificate was issued.
+- `address`, `unit_type`, `unit_num`, `zip` — the rental address.
+
+## Data quality & usage notes
+
+Join to `li_business_licenses` on the license number for the location, the owner and the license status.
+
+## Example queries
+
+Certificates per year:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT year(crs_createddate) AS year, count(*) AS certificates
+FROM read_parquet(getvariable('base') || '/property/li_rental_suitability/li_rental_suitability.parquet')
+GROUP BY 1 ORDER BY 1 DESC LIMIT 5;
+```
+
 ## Versions
 
 `li_rental_suitability.parquet` is always the current extract. Each earlier extract stays at

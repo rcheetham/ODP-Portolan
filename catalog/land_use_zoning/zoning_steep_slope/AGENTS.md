@@ -20,6 +20,32 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+The layer is one multipolygon.
+
+- `overlay_na` — `Steep Slope Protection Area`.
+- `regulation` — `Earth moving activity on steep slopes`.
+- `code_secti` — the zoning code section.
+- `code_sec_1` — a link to the old code library site.
+- `overlay_sy` — `[N/A]`.
+- `sunset_dat` — a single space.
+
+## Example queries
+
+Parcels that touch the overlay:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT count(*) AS parcels
+FROM read_parquet(getvariable('base') || '/land_use_zoning/zoning_steep_slope/zoning_steep_slope.parquet') z
+JOIN read_parquet(getvariable('base') || '/property/opa_properties_public/opa_properties_public.parquet') o
+  ON ST_Intersects(z.geometry, o.geometry);
+```
+
 ## Versions
 
 `zoning_steep_slope.parquet` is always the current extract. Each earlier extract stays at

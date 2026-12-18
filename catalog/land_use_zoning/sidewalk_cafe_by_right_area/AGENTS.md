@@ -20,6 +20,23 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+The layer is one multipolygon. It has no attributes besides the geometry.
+
+## Example queries
+
+Is a point inside the area?
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT ST_Contains(geometry, ST_Point(-75.1636, 39.9526)) AS city_hall_inside
+FROM read_parquet(getvariable('base') || '/land_use_zoning/sidewalk_cafe_by_right_area/sidewalk_cafe_by_right_area.parquet');
+```
+
 ## Versions
 
 `sidewalk_cafe_by_right_area.parquet` is always the current extract. Each earlier extract stays at

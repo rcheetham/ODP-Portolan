@@ -20,6 +20,37 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+One polygon is a 20-foot buffer around one historic street segment.
+
+- `seg_id` — the street segment, stored as a decimal number. Almost all match `seg_id` in `historic_streets`.
+- `on_street`, `from_stree`, `to_street`, `st_code`, `oneway`, `class` — as in `historic_streets`.
+- `responsibl` — a single space on most rows. Use `historic_streets` for this value.
+- `buff_dist` — `20.0` on every row, the buffer distance in feet.
+- `orig_fid` — the feature number in the source of the buffer.
+- `l_hundred`, `r_hundred`, `blocknumbe`, `primaryroa`, `gis_street` — null on every row.
+
+## Data quality & usage notes
+
+Cast `seg_id` to an integer before a join. Get the paving material from `historic_streets`.
+
+## Example queries
+
+Buffers with their paving material:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT p.on_street, l.primaryroa, ST_Area(p.geometry) AS area_deg2
+FROM read_parquet(getvariable('base') || '/arts_culture_history/historic_streets_poly/historic_streets_poly.parquet') p
+JOIN read_parquet(getvariable('base') || '/arts_culture_history/historic_streets/historic_streets.parquet') l
+  ON l.seg_id = p.seg_id::int
+LIMIT 5;
+```
+
 ## Versions
 
 `historic_streets_poly.parquet` is always the current extract. Each earlier extract stays at

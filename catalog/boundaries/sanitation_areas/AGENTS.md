@@ -20,6 +20,26 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+- `sanarea` — the sanitation area number, 1 to 6. It is unique.
+
+## Data quality & usage notes
+
+`sanitation_districts` divides these areas into smaller districts.
+
+## Example queries
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT sanarea, ST_Area(geometry) AS area_deg2
+FROM read_parquet(getvariable('base') || '/boundaries/sanitation_areas/sanitation_areas.parquet')
+ORDER BY 1;
+```
+
 ## Versions
 
 `sanitation_areas.parquet` is always the current extract. Each earlier extract stays at
