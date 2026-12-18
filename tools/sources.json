@@ -1907,7 +1907,10 @@
       "kind": "layer",
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/philadelphia-vital-statistics-mortality-deaths/",
-      "min_days": 7
+      "min_days": 7,
+      "thumbnail": {
+        "extent": true
+      }
     },
     "vital_natality_pd": {
       "service": "Vital_Natality_PD",
