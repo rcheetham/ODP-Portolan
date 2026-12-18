@@ -20,6 +20,25 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+- `neigh_busi` — the district name, such as `University City District`. One name has the misspelling `Buisness`.
+- `code_ref` — the code section for the district.
+- `location` — the same rule text on every row. It says that vending in a special vending district requires City approval.
+- `code_section_link` — the same old code library URL on every row.
+
+## Example queries
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT neigh_busi, code_ref
+FROM read_parquet(getvariable('base') || '/economy/vending_special_districts/vending_special_districts.parquet')
+ORDER BY 1;
+```
+
 ## Versions
 
 `vending_special_districts.parquet` is always the current extract. Each earlier extract stays at

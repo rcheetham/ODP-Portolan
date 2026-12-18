@@ -20,6 +20,30 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+- `grant_name` — `Business Assistance Grant` or `Special Project Grant`.
+- `business_name`, `business_address`, `zip_code` — the grantee and its location.
+- `grant_amount` — the grant in dollars.
+- `application_approval_date` — when the grant was approved.
+- `fiscal_year` — text, `FY25` or `FY26`.
+
+## Data quality & usage notes
+
+`fiscal_year` is text here but an integer in most other Commerce grant tables. Cast before you combine them.
+
+## Example queries
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT grant_name, count(*) AS grants, sum(grant_amount) AS dollars
+FROM read_parquet(getvariable('base') || '/economy/neighborhood_funding_stream/neighborhood_funding_stream.parquet')
+GROUP BY 1;
+```
+
 ## Versions
 
 `neighborhood_funding_stream.parquet` is always the current extract. Each earlier extract stays at

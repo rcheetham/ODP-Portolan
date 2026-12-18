@@ -18,6 +18,39 @@ SELECT * FROM read_parquet(
 
 This is a table without geometry.
 
+## Schema & field notes
+
+One row is one permit and its plan review times. The table has no geometry.
+
+- `permitnumber`, `posse_jobid` — the permit. Two permits appear twice. Most permit numbers match `permitnumber` in `li_permits`.
+- `permittype`, `typeofwork` — such as `Residential Building` and `Addition and/or Alteration`.
+- `commercialorresidential` — `Commercial` or `Residential`. Null on some rows.
+- `occupancytype` — the building code occupancy, such as `R-3 Residential (1 or 2 Dwellings)`. Null on about half of rows.
+- `number_of_reviews`, `number_of_on_time_reviews` — review cycles, and those done on time.
+- `average_review_time`, `total_review_time` — review days.
+- `total_time_to_approval` — days from submission to approval.
+- `submitted_date`, `last_review_date`, `permitissuedate` — the dates of the process. Issue dates start in 2021.
+- `variance` — `Y` when the permit needed a zoning variance.
+- `reviewtype` — `Standard Review`, `Accelerated Review` or `Comply with EZ Standard`.
+
+## Data quality & usage notes
+
+The `li_permits` collection is split by year. Read the year files from 2021 onward for a join.
+
+## Example queries
+
+Median days to approval by permit type:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT permittype, count(*) AS permits, median(total_time_to_approval) AS median_days
+FROM read_parquet(getvariable('base') || '/economy/li_ease_of_business/li_ease_of_business.parquet')
+GROUP BY 1 ORDER BY 2 DESC;
+```
+
 ## Versions
 
 `li_ease_of_business.parquet` is always the current extract. Each earlier extract stays at

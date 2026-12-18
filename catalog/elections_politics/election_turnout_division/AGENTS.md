@@ -18,6 +18,41 @@ SELECT * FROM read_parquet(
 
 This is a table without geometry.
 
+## Schema & field notes
+
+One row is one division in one election. The table has no geometry.
+
+- `election_name`, `election_date` — the election. Use `election_date` as the key.
+- `precinct_code` — the ward and division as four characters, such as `0101`. It always equals `ward || division`.
+- `precinct_name` — the same with a hyphen, such as `01-01`.
+- `ward`, `division` — two-character text with a leading zero.
+- `total_votes` — ballots cast.
+- `registered_voters`, `registered_voters_as_of` — the registration count and its date.
+- `turnout` — 0 or 1. See the notes.
+
+## Data quality & usage notes
+
+- The City's service stores `turnout` as an integer, so the ratio is rounded. A row has `1` when at least half of registered voters voted. Compute the ratio as `total_votes / registered_voters`.
+- Some divisions have more votes than registered voters, so the computed ratio can exceed 1.
+- Join `precinct_code` to `division_num` in `political_divisions` for the division boundary. Keep the leading zeros.
+
+## Example queries
+
+Turnout by ward for the newest election:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT ward, sum(total_votes) AS votes,
+       round(sum(total_votes) / sum(registered_voters), 3) AS turnout
+FROM read_parquet(getvariable('base') || '/elections_politics/election_turnout_division/election_turnout_division.parquet')
+WHERE election_date = (SELECT max(election_date)
+  FROM read_parquet(getvariable('base') || '/elections_politics/election_turnout_division/election_turnout_division.parquet'))
+GROUP BY 1 ORDER BY 3 DESC LIMIT 5;
+```
+
 ## Versions
 
 `election_turnout_division.parquet` is always the current extract. Each earlier extract stays at

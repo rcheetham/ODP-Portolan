@@ -18,6 +18,33 @@ SELECT * FROM read_parquet(
 
 This is a table without geometry.
 
+## Schema & field notes
+
+One row is one ward in one election. The table has no geometry.
+
+- `election_name`, `election_date` — the election. Use `election_date` as the key.
+- `ward` — two-character text with a leading zero, `01` to `66`.
+- `total_votes` — ballots cast. The sum over wards equals `total_votes` in `election_turnout_city`.
+- `registered_voters`, `registered_voters_as_of` — the registration count and its date.
+- `turnout` — 0 or 1. See the notes.
+
+## Data quality & usage notes
+
+The City's service stores `turnout` as an integer, so the ratio is rounded. A row has `1` when at least half of registered voters voted. Compute the ratio as `total_votes / registered_voters`.
+
+## Example queries
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT ward, round(total_votes / registered_voters, 3) AS turnout
+FROM read_parquet(getvariable('base') || '/elections_politics/election_turnout_ward/election_turnout_ward.parquet')
+WHERE election_date = '2024-11-05'
+ORDER BY 2 DESC LIMIT 5;
+```
+
 ## Versions
 
 `election_turnout_ward.parquet` is always the current extract. Each earlier extract stays at

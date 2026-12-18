@@ -18,6 +18,44 @@ SELECT * FROM read_parquet(
 
 This is a table without geometry.
 
+## Schema & field notes
+
+One row is one value of one PhillyStat 360 metric for one period. The table has no geometry.
+
+- `metricid` — the metric. It repeats once for each period and breakdown.
+- `parentmetricid` — the parent metric of a breakdown. Some parents are not in the table.
+- `metric` — the metric name.
+- `period` — free text, such as `FY2027 - Q1`, `October 2026` or an AMI band.
+- `periodstartdate` — the start of the period. Null on some rows.
+- `value`, `target` — the measured value and the goal.
+- `unit` — such as `count`, `Count`, `units` or `Percent`. Case varies.
+- `unitlabel` — a label, or a number on some rows.
+- `targettype` — `above` or `below`, with capitalized variants.
+- `targetmet` — mostly 0 or 1, with some larger values.
+- `comments` — notes, such as the AMI band of a housing metric.
+
+## Data quality & usage notes
+
+- Compare `unit` and `targettype` in lower case.
+- `period` is not a date. Use `periodstartdate` to order rows in time.
+- Treat `targetmet` values other than 0 and 1 with caution.
+
+## Example queries
+
+The newest value of each metric:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT metricid, metric, period, value, target, unit
+FROM read_parquet(getvariable('base') || '/economy/phillystat360_metrics/phillystat360_metrics.parquet')
+WHERE periodstartdate IS NOT NULL
+QUALIFY row_number() OVER (PARTITION BY metricid ORDER BY periodstartdate DESC) = 1
+LIMIT 10;
+```
+
 ## Versions
 
 `phillystat360_metrics.parquet` is always the current extract. Each earlier extract stays at
