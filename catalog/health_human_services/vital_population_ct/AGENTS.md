@@ -20,6 +20,27 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+One polygon is one census tract in one census year.
+
+- `geography_name` — the tract GEOID. The 2010 rows all match `geoid10` in `census_tracts_2010`. Most 2020 rows match too, because many tracts kept their GEOID.
+- `year` — `2010` or `2020`.
+- `count_all_races_ethnicities` — the population. `count_asian_pi_nh`, `count_black_nh`, `count_hispanic`, `count_multiracial_nh`, `count_white_nh` — the population of each group. `nh` means non-Hispanic.
+- `percent_*` — the same groups as a share of the tract. Null for tracts with no population.
+
+## Example queries
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT year, sum(count_all_races_ethnicities) AS population
+FROM read_parquet(getvariable('base') || '/health_human_services/vital_population_ct/vital_population_ct.parquet')
+GROUP BY 1 ORDER BY 1;
+```
+
 ## Versions
 
 `vital_population_ct.parquet` is always the current extract. Each earlier extract stays at

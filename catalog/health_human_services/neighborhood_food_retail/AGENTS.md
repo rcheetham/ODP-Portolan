@@ -20,6 +20,37 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+One polygon is one 2010 census block group.
+
+- `geoid10` — the block group GEOID. Every value matches `geoid10` in `census_block_groups_2010`.
+- `non_residential` — `Yes` for a block group with no residents. Its measures are null.
+- `total_hpss`, `hpss_per1000`, `pct_hpss`, `hpss_access` — high-produce supply stores. The report defines them as supermarkets, produce stores and farmers' markets.
+- `total_lpss`, `lpss_per1000` — low-produce supply stores, such as dollar stores, pharmacies and convenience stores.
+- `hpss_access` — `Moderate or High Access`, `Low Access` or `No Access`.
+- `supermarket_access`, `high_poverty` — `Yes` or `No`.
+- `pct_vehicle_availability`, `pct_poverty`, `total_restaurants` — context measures.
+
+## Data quality & usage notes
+
+The `hpss` and `lpss` names are abbreviations of the report terms. The layer itself does not define them.
+
+## Example queries
+
+Block groups by access and poverty:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT hpss_access, high_poverty, count(*) AS block_groups
+FROM read_parquet(getvariable('base') || '/health_human_services/neighborhood_food_retail/neighborhood_food_retail.parquet')
+WHERE non_residential = 'No'
+GROUP BY 1, 2 ORDER BY 1, 2;
+```
+
 ## Versions
 
 `neighborhood_food_retail.parquet` is always the current extract. Each earlier extract stays at

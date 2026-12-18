@@ -20,6 +20,30 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+- `agency`, `street_address`, `zip_code`, `phone_number`, `website_url` — the agency.
+- `foreclosure`, `pre_purchase` — `Yes` or `No` for the counseling the agency gives.
+- `specialty` — `SENIOR` or blank.
+- `id` — a number on most rows. The source does not define it.
+- `field` — null on every row.
+
+## Data quality & usage notes
+
+`neighborhood_resources` lists the same agencies with more columns.
+
+## Example queries
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT agency, street_address
+FROM read_parquet(getvariable('base') || '/health_human_services/housing_counseling_agencies/housing_counseling_agencies.parquet')
+WHERE specialty = 'SENIOR';
+```
+
 ## Versions
 
 `housing_counseling_agencies.parquet` is always the current extract. Each earlier extract stays at

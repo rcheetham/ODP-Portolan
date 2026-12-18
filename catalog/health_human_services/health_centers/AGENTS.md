@@ -20,6 +20,24 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+- `name`, `full_address`, `zip` — the center. `zip` is stored as a decimal number. Two centers share one address.
+- `organization` — the operator, such as `GPHA` or `PDPH`.
+- `phone`, `dental_phone`, `website` — contact details. `dental_phone` is `N/A` on most rows, and some values end with a space.
+
+## Example queries
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT organization, count(*) AS centers
+FROM read_parquet(getvariable('base') || '/health_human_services/health_centers/health_centers.parquet')
+GROUP BY 1 ORDER BY 2 DESC;
+```
+
 ## Versions
 
 `health_centers.parquet` is always the current extract. Each earlier extract stays at

@@ -20,6 +20,32 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+- `testing_location_nameoperator`, `testing_location_address`, `zipcode`, `Neighborhood` — the site.
+- `facility_type` — `urgentCare`, `clinic` or `drugstore`.
+- `Monday` to `Sunday` — opening hours as free text in several formats.
+- `rapid_testing`, `translation_services` — `Yes` or `No`. `pcr_testing`, `uninsured_free_testing` — `yes` or `no`.
+- `drive_thruwalk_up` — `dt` or `wu`. `testing_restrictions` — `onlineQuest` or `lowInc`. `Notes` — `noApp` or `schedApp`. `Symptoms` — `symptom` or `asymptom`. `Age` — `pedCare` on every row. The source does not define these codes.
+- `Status`, `Visibility` — the same values in two spellings, such as `active` and `Active`.
+- `TestingLocation2` and the seven `*_rapid_tests` columns — null on every row.
+
+## Data quality & usage notes
+
+The table is a snapshot from the pandemic. The sites and hours are not current.
+
+## Example queries
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT facility_type, count(*) AS sites
+FROM read_parquet(getvariable('base') || '/health_human_services/covid19_testing_sites/covid19_testing_sites.parquet')
+GROUP BY 1 ORDER BY 2 DESC;
+```
+
 ## Versions
 
 `covid19_testing_sites.parquet` is always the current extract. Each earlier extract stays at

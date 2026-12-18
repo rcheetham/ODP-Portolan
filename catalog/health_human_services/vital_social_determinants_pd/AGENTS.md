@@ -20,6 +20,32 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+One row is one metric for one planning district and year.
+
+- `geography_name` — the planning district.
+- `metric_name` — such as `percent_of_population_in_poverty` or `percent_of_population_without_health_insurance`.
+- `metric_value` — the value.
+- `year` — the year of the estimate.
+- `source` — `American Community Survey 5-Year Estimates`, `Decennial Census` or `Behavioral Risk Factor Surveillance System PLACES Small Area Estimates`.
+
+## Data quality & usage notes
+
+The years differ by metric and source. Check the years of a metric before you compare districts.
+
+## Example queries
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT metric_name, source, list(DISTINCT year ORDER BY year) AS years
+FROM read_parquet(getvariable('base') || '/health_human_services/vital_social_determinants_pd/vital_social_determinants_pd.parquet')
+GROUP BY 1, 2 ORDER BY 1;
+```
+
 ## Versions
 
 `vital_social_determinants_pd.parquet` is always the current extract. Each earlier extract stays at

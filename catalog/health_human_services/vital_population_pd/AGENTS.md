@@ -20,6 +20,30 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+One polygon is one planning district in one census year.
+
+- `geography_name` — the planning district. Every value matches `dist_name` in `planning_districts`.
+- `year` — `2010` or `2020`.
+- `count_*`, `percent_*` — the population and the groups, as in `vital_population_ct`.
+
+## Example queries
+
+Population change by planning district:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT geography_name,
+       max(count_all_races_ethnicities) FILTER (WHERE year = 2010) AS pop_2010,
+       max(count_all_races_ethnicities) FILTER (WHERE year = 2020) AS pop_2020
+FROM read_parquet(getvariable('base') || '/health_human_services/vital_population_pd/vital_population_pd.parquet')
+GROUP BY 1 ORDER BY 1;
+```
+
 ## Versions
 
 `vital_population_pd.parquet` is always the current extract. Each earlier extract stays at

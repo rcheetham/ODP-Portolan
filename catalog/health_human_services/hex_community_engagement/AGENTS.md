@@ -20,6 +20,24 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+- `grid_id` — the H3 resolution 9 cell. Every value matches `grid_id` in `h3_hex_grid_r9`.
+- `constituents` — constituent addresses in the cell. The source obfuscates the addresses before it counts them.
+- `issues` — incidents in the cell.
+
+## Example queries
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT grid_id, issues, constituents
+FROM read_parquet(getvariable('base') || '/health_human_services/hex_community_engagement/hex_community_engagement.parquet')
+ORDER BY issues DESC LIMIT 5;
+```
+
 ## Versions
 
 `hex_community_engagement.parquet` is always the current extract. Each earlier extract stays at

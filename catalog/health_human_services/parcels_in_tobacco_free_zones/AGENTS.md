@@ -20,6 +20,31 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+One polygon is one parcel inside a tobacco-free school zone.
+
+- `parcelid` — the parcel. It is unique.
+- `brt_id` — the OPA account number. Almost all match `parcel_number` in `opa_properties_public`.
+- `tencode` — another parcel code. The source does not define it.
+- `address` — the parcel address.
+
+## Example queries
+
+Parcels in the zone by OPA category:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT o.category_code_description, count(*) AS parcels
+FROM read_parquet(getvariable('base') || '/health_human_services/parcels_in_tobacco_free_zones/parcels_in_tobacco_free_zones.parquet') z
+JOIN read_parquet(getvariable('base') || '/property/opa_properties_public/opa_properties_public.parquet') o
+  ON o.parcel_number = z.brt_id
+GROUP BY 1 ORDER BY 2 DESC;
+```
+
 ## Versions
 
 `parcels_in_tobacco_free_zones.parquet` is always the current extract. Each earlier extract stays at

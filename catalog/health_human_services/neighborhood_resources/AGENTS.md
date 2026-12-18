@@ -20,6 +20,30 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+One point is one agency. The table joins Housing Counseling Agencies, Neighborhood Advisory Committees and Neighborhood Energy Centers.
+
+- `agency`, `street_address`, `zip_code`, `phone_number`, `website_url` — the agency.
+- `hca`, `nac`, `nec` — `Yes` when the agency is of that kind, and null when it is not. An agency can be more than one kind.
+- `foreclosure`, `pre_purchase`, `specialty` — housing counseling details, as in `housing_counseling_agencies`.
+- `nac_coordinator`, `email_address` — NAC contacts.
+- `languages`, `accessibility`, `parking`, `programs` — text. Lists use ` | ` between items.
+
+## Example queries
+
+Agencies by kind:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT coalesce(hca, '-') AS hca, coalesce(nac, '-') AS nac, coalesce(nec, '-') AS nec, count(*) AS agencies
+FROM read_parquet(getvariable('base') || '/health_human_services/neighborhood_resources/neighborhood_resources.parquet')
+GROUP BY 1, 2, 3 ORDER BY 4 DESC;
+```
+
 ## Versions
 
 `neighborhood_resources.parquet` is always the current extract. Each earlier extract stays at

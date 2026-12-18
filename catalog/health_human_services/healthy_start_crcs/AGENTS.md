@@ -20,6 +20,22 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+- `facility_name`, `address`, `zip`, `phone` — the center.
+- `days_open`, `hours` — such as `M, T, W, Th, F` and `9 to 5`, or `By Appointment`.
+
+## Example queries
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT facility_name, address, days_open, hours
+FROM read_parquet(getvariable('base') || '/health_human_services/healthy_start_crcs/healthy_start_crcs.parquet');
+```
+
 ## Versions
 
 `healthy_start_crcs.parquet` is always the current extract. Each earlier extract stays at

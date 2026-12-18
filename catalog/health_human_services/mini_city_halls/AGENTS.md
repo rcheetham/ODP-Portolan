@@ -20,6 +20,26 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+One point is one Mini City Hall. The description says there is one in each of the 10 Council districts.
+
+- `facility_name`, `address` — the location.
+- `ac_no` — a number from 1 to 10. Each `contact_email` holds the same number, such as `NCACDistrict4@phila.gov`. The source does not define the column.
+- `community_mgr`, `contact_email`, `contact_phone` — the contact.
+
+## Example queries
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT ac_no, facility_name, address
+FROM read_parquet(getvariable('base') || '/health_human_services/mini_city_halls/mini_city_halls.parquet')
+ORDER BY ac_no;
+```
+
 ## Versions
 
 `mini_city_halls.parquet` is always the current extract. Each earlier extract stays at

@@ -18,6 +18,32 @@ SELECT * FROM read_parquet(
 
 This is a table without geometry.
 
+## Schema & field notes
+
+The table has no geometry. One row is one week.
+
+- `week_of_hospitalization` — the week, as text in `YYYY-MM-DD` form.
+- `count_` — the hospitalizations, as text. The source writes `<10` for a suppressed small count.
+- `etl_timestamp` — the same time on every row, the last load.
+
+## Data quality & usage notes
+
+- The City stopped the table in December 2024.
+- Three weeks at the end of a year appear twice with different counts.
+- Cast `count_` with `TRY_CAST`. The `<10` rows become null.
+
+## Example queries
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT left(week_of_hospitalization, 4) AS year, sum(TRY_CAST(count_ AS INTEGER)) AS hospitalizations
+FROM read_parquet(getvariable('base') || '/health_human_services/covid_hospitalizations_by_week/covid_hospitalizations_by_week.parquet')
+GROUP BY 1 ORDER BY 1;
+```
+
 ## Versions
 
 `covid_hospitalizations_by_week.parquet` is always the current extract. Each earlier extract stays at

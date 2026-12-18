@@ -20,6 +20,24 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+- `name`, `address`, `address_2`, `zip`, `phone_number` — the office. `zip` is stored as a decimal number.
+- `arc_street`, `arc_zip` — the geocoder input. The source aliases are `Street or Intersection` and `ZIP Code`.
+- `match_addr`, `score`, `match_type`, `status`, `loc_name`, `side`, `addr_type`, `user_fld` — geocoder output.
+
+## Example queries
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT name, address, phone_number
+FROM read_parquet(getvariable('base') || '/health_human_services/wic_offices/wic_offices.parquet')
+ORDER BY 1;
+```
+
 ## Versions
 
 `wic_offices.parquet` is always the current extract. Each earlier extract stays at
