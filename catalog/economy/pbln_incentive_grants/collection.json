@@ -1,0 +1,144 @@
+{
+  "type": "Collection",
+  "id": "pbln_incentive_grants",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "Philadelphia Business Lending Network Incentive Grant Program",
+  "description": "Philadelphia Business Lending Network (PBLN) Incentive Grant Program is an initiative to enable undercapitalized business owners to get a loan for business startup, growth, or purchase of commercial property. This program builds on the innovative Philadelphia Business Lending Network to provide additional funds in the form of grants to qualifying low-to-moderate income small businesses who obtain loans through the members of Philadelphia Business Lending Network.\n\nSource: [Philadelphia Business Lending Network Incentive Grant Program](https://opendataphilly.org/datasets/pbln-program-grants/) on OpenDataPhilly.",
+  "keywords": [
+    "Economy",
+    "Real Estate / Land Records"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Economy"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/philadelphia_business_lending_network_incentive_grant_program/FeatureServer/0",
+      "type": "text/html",
+      "title": "Source ArcGIS layer: philadelphia_business_lending_network_incentive_grant_program"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/pbln-program-grants/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/pbln_incentive_grants/pbln_incentive_grants.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "pbln_incentive_grants"
+      ]
+    }
+  ],
+  "assets": {
+    "pbln_incentive_grants": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/pbln_incentive_grants/pbln_incentive_grants.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Philadelphia Business Lending Network Incentive Grant Program",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "pbln_incentive_grants-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/pbln_incentive_grants/pbln_incentive_grants.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "pbln_incentive_grants (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "pbln_incentive_grants"
+  ]
+}

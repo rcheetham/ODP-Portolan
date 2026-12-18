@@ -37,3 +37,4 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [Sanitation Districts (boundary lines)](sanitation_districts_arc/README.md) | `sanitation_districts_arc` | [AGENTS.md](sanitation_districts_arc/AGENTS.md) |
 | [Zip Codes](zip_codes/README.md) | `zip_codes` | [AGENTS.md](zip_codes/AGENTS.md) |
 | [Zip Codes (boundary lines)](zip_codes_arc/README.md) | `zip_codes_arc` | [AGENTS.md](zip_codes_arc/AGENTS.md) |
+| [West Philadelphia Promise Zone](west_philadelphia_promise_zone/README.md) | `west_philadelphia_promise_zone` | [AGENTS.md](west_philadelphia_promise_zone/AGENTS.md) |

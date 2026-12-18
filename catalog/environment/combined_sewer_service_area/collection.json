@@ -1,0 +1,144 @@
+{
+  "type": "Collection",
+  "id": "combined_sewer_service_area",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "Combined Sewer Service Area",
+  "description": "This layer is dissolved and queried from PWD's internal sewer shed feature class named modelsheds. The polygons in this layer are catchments for sanitary, storm and/or combined sewer flows.\n\nSource: [Combined Sewer Service Area](https://opendataphilly.org/datasets/combined-sewer-service-area/) on OpenDataPhilly.",
+  "keywords": [
+    "Environment",
+    "Real Estate / Land Records"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Environment"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Combined_Sewer_Service_Area/FeatureServer/0",
+      "type": "text/html",
+      "title": "Source ArcGIS layer: Combined_Sewer_Service_Area"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/combined-sewer-service-area/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/combined_sewer_service_area/combined_sewer_service_area.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "combined_sewer_service_area"
+      ]
+    }
+  ],
+  "assets": {
+    "combined_sewer_service_area": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/combined_sewer_service_area/combined_sewer_service_area.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Combined Sewer Service Area",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "combined_sewer_service_area-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/combined_sewer_service_area/combined_sewer_service_area.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "combined_sewer_service_area (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "combined_sewer_service_area"
+  ]
+}

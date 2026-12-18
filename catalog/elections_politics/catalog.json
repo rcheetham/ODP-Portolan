@@ -43,6 +43,30 @@
       "href": "./election_results/collection.json",
       "type": "application/json",
       "title": "Election Results"
+    },
+    {
+      "rel": "child",
+      "href": "./election_turnout_city/collection.json",
+      "type": "application/json",
+      "title": "Voter Election Registration and Turnout (citywide)"
+    },
+    {
+      "rel": "child",
+      "href": "./election_turnout_ward/collection.json",
+      "type": "application/json",
+      "title": "Voter Election Registration and Turnout (by ward)"
+    },
+    {
+      "rel": "child",
+      "href": "./election_turnout_ward_rank_5/collection.json",
+      "type": "application/json",
+      "title": "Voter Election Registration and Turnout (top and bottom wards)"
+    },
+    {
+      "rel": "child",
+      "href": "./election_turnout_division/collection.json",
+      "type": "application/json",
+      "title": "Voter Election Registration and Turnout (by division)"
     }
   ],
   "updated": "2026-12-18T01:14:58Z"

@@ -1,0 +1,144 @@
+{
+  "type": "Collection",
+  "id": "neighborhood_funding_stream",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "Neighborhood Funding Stream Program",
+  "description": "This data reflects the businesses that received grant funding through the Neighborhood Funding Stream Program. The program is administered and funded by the Philadelphia Department of Commerce to support businesses.\n\nSource: [Neighborhood Funding Stream Program](https://opendataphilly.org/datasets/neighborhood-dunding-atream-program/) on OpenDataPhilly.",
+  "keywords": [
+    "Economy",
+    "Environment"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Economy"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/neighborhood_funding_stream_program/FeatureServer/0",
+      "type": "text/html",
+      "title": "Source ArcGIS layer: neighborhood_funding_stream_program"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/neighborhood-dunding-atream-program/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/neighborhood_funding_stream/neighborhood_funding_stream.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "neighborhood_funding_stream"
+      ]
+    }
+  ],
+  "assets": {
+    "neighborhood_funding_stream": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/neighborhood_funding_stream/neighborhood_funding_stream.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Neighborhood Funding Stream Program",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "neighborhood_funding_stream-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/neighborhood_funding_stream/neighborhood_funding_stream.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "neighborhood_funding_stream (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "neighborhood_funding_stream"
+  ]
+}

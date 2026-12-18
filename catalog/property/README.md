@@ -17,5 +17,8 @@ Parcel boundaries, building footprints, the city's vacancy indicators for land a
 | [Certified for Rental Suitability](li_rental_suitability/README.md) | `li_rental_suitability` | [AGENTS.md](li_rental_suitability/AGENTS.md) |
 | [Licenses and Inspections Building Certifications (summary)](li_building_cert_summary/README.md) | `li_building_cert_summary` | [AGENTS.md](li_building_cert_summary/AGENTS.md) |
 | [Licenses and Inspections Building Certifications](li_building_certs/README.md) | `li_building_certs` | [AGENTS.md](li_building_certs/AGENTS.md) |
+| [Piers](piers/README.md) | `piers` | [AGENTS.md](piers/AGENTS.md) |
+| [Schools](schools/README.md) | `schools` | [AGENTS.md](schools/AGENTS.md) |
+| [Schools Parcels](schools_parcels/README.md) | `schools_parcels` | [AGENTS.md](schools_parcels/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

@@ -11,5 +11,6 @@ Land use, zoning base districts, zoning overlays, and the lookup table that deco
 | [L&I Building and Zoning Permits](li_permits/README.md) | `li_permits` | [AGENTS.md](li_permits/AGENTS.md) |
 | [City Plan Boundary](city_plan_boundary/README.md) | `city_plan_boundary` | [AGENTS.md](city_plan_boundary/AGENTS.md) |
 | [Licenses and Inspections Permit Documents](li_permit_documents/README.md) | `li_permit_documents` | [AGENTS.md](li_permit_documents/AGENTS.md) |
+| [Redevelopment Certified Areas](redevelopment_certified_areas/README.md) | `redevelopment_certified_areas` | [AGENTS.md](redevelopment_certified_areas/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

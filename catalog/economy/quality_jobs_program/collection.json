@@ -1,0 +1,143 @@
+{
+  "type": "Collection",
+  "id": "quality_jobs_program",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "Quality Jobs Program",
+  "description": "This dataset reflects the recipients, award amounts, and business sites for grant money disbursed by the PIDC and the Philadelphia Department of Commerce for the Quality Jobs Grant Program. Eligible for-profit businesses are awarded for their efforts to create new quality jobs with benefits for Philadelphia residents.\n\nSource: [Quality Jobs Program](https://opendataphilly.org/datasets/quality-jobs-program/) on OpenDataPhilly.",
+  "keywords": [
+    "Economy"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Economy"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/quality_jobs_program/FeatureServer/1",
+      "type": "text/html",
+      "title": "Source ArcGIS layer: quality_jobs_program"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/quality-jobs-program/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/quality_jobs_program/quality_jobs_program.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "quality_jobs_program"
+      ]
+    }
+  ],
+  "assets": {
+    "quality_jobs_program": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/quality_jobs_program/quality_jobs_program.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Quality Jobs Program",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "quality_jobs_program-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/quality_jobs_program/quality_jobs_program.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "quality_jobs_program (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "quality_jobs_program"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "version": 8,
+  "name": "Simple Style",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../hex_storefront_improvement.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 14
+    }
+  },
+  "layers": [
+    {
+      "id": "hex_storefront_improvement-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "hex_storefront_improvement",
+      "paint": {
+        "fill-color": "#4c78a8",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "hex_storefront_improvement-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "hex_storefront_improvement",
+      "paint": {
+        "line-color": "#023047",
+        "line-width": 1
+      }
+    }
+  ]
+}

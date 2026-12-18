@@ -21,5 +21,17 @@ Building demolitions and business licenses. The datasets are listed under [Econo
 | [Licenses and Inspections Dumpsters](li_dumpsters/README.md) | `li_dumpsters` | [AGENTS.md](li_dumpsters/AGENTS.md) |
 | [Licenses and Inspections Ease of Business](li_ease_of_business/README.md) | `li_ease_of_business` | [AGENTS.md](li_ease_of_business/AGENTS.md) |
 | [Licenses and Inspections BEE Case Investigations](li_bee_investigations/README.md) | `li_bee_investigations` | [AGENTS.md](li_bee_investigations/AGENTS.md) |
+| [Metrics for Philly Stat 360](phillystat360_metrics/README.md) | `phillystat360_metrics` | [AGENTS.md](phillystat360_metrics/AGENTS.md) |
+| [Neighborhood Funding Stream Program](neighborhood_funding_stream/README.md) | `neighborhood_funding_stream` | [AGENTS.md](neighborhood_funding_stream/AGENTS.md) |
+| [Philadelphia Business Lending Network Incentive Grant Program](pbln_incentive_grants/README.md) | `pbln_incentive_grants` | [AGENTS.md](pbln_incentive_grants/AGENTS.md) |
+| [Philadelphia Household Internet Assessment Survey](household_internet_survey_2021/README.md) | `household_internet_survey_2021` | [AGENTS.md](household_internet_survey_2021/AGENTS.md) |
+| [PHL Made Grant Program](phl_made_grants/README.md) | `phl_made_grants` | [AGENTS.md](phl_made_grants/AGENTS.md) |
+| [Quality Jobs Program](quality_jobs_program/README.md) | `quality_jobs_program` | [AGENTS.md](quality_jobs_program/AGENTS.md) |
+| [Storefront Improvement Program Grants Disbursed](storefront_improvement/README.md) | `storefront_improvement` | [AGENTS.md](storefront_improvement/AGENTS.md) |
+| [Storefront Improvement Program Grants Disbursed (by hex bin)](hex_storefront_improvement/README.md) | `hex_storefront_improvement` | [AGENTS.md](hex_storefront_improvement/AGENTS.md) |
+| [Taking Care of Business (TCB) Clean Corridors Program](tcb_clean_corridors/README.md) | `tcb_clean_corridors` | [AGENTS.md](tcb_clean_corridors/AGENTS.md) |
+| [TMF Emergency Grant Program](tmf_emergency_grants/README.md) | `tmf_emergency_grants` | [AGENTS.md](tmf_emergency_grants/AGENTS.md) |
+| [Vending Prohibited Streets](vending_prohibited_streets/README.md) | `vending_prohibited_streets` | [AGENTS.md](vending_prohibited_streets/AGENTS.md) |
+| [Vending Prohibition Exceptions](vending_prohibition_exceptions/README.md) | `vending_prohibition_exceptions` | [AGENTS.md](vending_prohibition_exceptions/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

@@ -17,5 +17,10 @@ Street centerlines, the bike network, and SEPTA routes, stations, stops and ride
 | [SEPTA Regional Rail Station Summary](septa_regional_rail_station_summary/README.md) | `septa_regional_rail_station_summary` | [AGENTS.md](septa_regional_rail_station_summary/AGENTS.md) |
 | [SEPTA Average Daily Ridership by Mode](septa_ridership_by_mode/README.md) | `septa_ridership_by_mode` | [AGENTS.md](septa_ridership_by_mode/AGENTS.md) |
 | [SEPTA Average Daily Ridership by Route](septa_ridership_by_route/README.md) | `septa_ridership_by_route` | [AGENTS.md](septa_ridership_by_route/AGENTS.md) |
+| [Non-Thru Streets for Trucks](no_thru_trucks/README.md) | `no_thru_trucks` | [AGENTS.md](no_thru_trucks/AGENTS.md) |
+| [Street Nodes](street_nodes/README.md) | `street_nodes` | [AGENTS.md](street_nodes/AGENTS.md) |
+| [Street Place Names](street_place_names/README.md) | `street_place_names` | [AGENTS.md](street_place_names/AGENTS.md) |
+| [Street Poles](street_poles/README.md) | `street_poles` | [AGENTS.md](street_poles/AGENTS.md) |
+| [Zero Fare Trips by Hex Bin](zero_fare_trips_hex/README.md) | `zero_fare_trips_hex` | [AGENTS.md](zero_fare_trips_hex/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

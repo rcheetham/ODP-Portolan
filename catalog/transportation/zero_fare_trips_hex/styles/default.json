@@ -1,0 +1,34 @@
+{
+  "version": 8,
+  "name": "Simple Style",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../zero_fare_trips_hex.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 14
+    }
+  },
+  "layers": [
+    {
+      "id": "zero_fare_trips_hex-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "zero_fare_trips_hex",
+      "paint": {
+        "fill-color": "#4c78a8",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "zero_fare_trips_hex-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "zero_fare_trips_hex",
+      "paint": {
+        "line-color": "#023047",
+        "line-width": 1
+      }
+    }
+  ]
+}

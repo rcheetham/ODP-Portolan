@@ -1,0 +1,144 @@
+{
+  "type": "Collection",
+  "id": "tmf_emergency_grants",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "TMF Emergency Grant Program",
+  "description": "This dataset reflects the businesses that received emergency grant funding through The Merchants Fund Emergency Grant Program. The program is administered by The Merchants Fund and funded by the Philadelphia Department of Commerce to support businesses experiencing unexpected emergencies.\n\nSource: [TMF Emergency Grant Program](https://opendataphilly.org/datasets/tmf-emergency-grants/) on OpenDataPhilly.",
+  "keywords": [
+    "Economy",
+    "Real Estate / Land Records"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Economy"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/tmf_emergency_grant_program/FeatureServer/0",
+      "type": "text/html",
+      "title": "Source ArcGIS layer: tmf_emergency_grant_program"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/tmf-emergency-grants/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/tmf_emergency_grants/tmf_emergency_grants.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "tmf_emergency_grants"
+      ]
+    }
+  ],
+  "assets": {
+    "tmf_emergency_grants": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/tmf_emergency_grants/tmf_emergency_grants.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "TMF Emergency Grant Program",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "tmf_emergency_grants-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/tmf_emergency_grants/tmf_emergency_grants.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "tmf_emergency_grants (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "tmf_emergency_grants"
+  ]
+}

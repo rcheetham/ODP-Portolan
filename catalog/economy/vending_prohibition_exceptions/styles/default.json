@@ -1,0 +1,24 @@
+{
+  "version": 8,
+  "name": "Simple Style",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../vending_prohibition_exceptions.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 14
+    }
+  },
+  "layers": [
+    {
+      "id": "vending_prohibition_exceptions-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "vending_prohibition_exceptions",
+      "paint": {
+        "line-color": "#e45756",
+        "line-width": 1.5
+      }
+    }
+  ]
+}

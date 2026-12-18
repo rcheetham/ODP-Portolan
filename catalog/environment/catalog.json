@@ -73,6 +73,102 @@
       "href": "./ams_latest_readings/collection.json",
       "type": "application/json",
       "title": "AMS Latest Air Quality Sensor Readings"
+    },
+    {
+      "rel": "child",
+      "href": "./tcb_trees/collection.json",
+      "type": "application/json",
+      "title": "Taking Care of Business Trees Planted"
+    },
+    {
+      "rel": "child",
+      "href": "./big_belly_baskets/collection.json",
+      "type": "application/json",
+      "title": "Big Belly Waste Baskets (Trash Bins)"
+    },
+    {
+      "rel": "child",
+      "href": "./citywide_cleaning_tasks/collection.json",
+      "type": "application/json",
+      "title": "Citywide Cleaning Program Tasks"
+    },
+    {
+      "rel": "child",
+      "href": "./hex_water_inlets_cleaned/collection.json",
+      "type": "application/json",
+      "title": "Cleaned Water Inlets by Hex Bin"
+    },
+    {
+      "rel": "child",
+      "href": "./combined_sewer_service_area/collection.json",
+      "type": "application/json",
+      "title": "Combined Sewer Service Area"
+    },
+    {
+      "rel": "child",
+      "href": "./community_compost_sites/collection.json",
+      "type": "application/json",
+      "title": "Community Compost Network Site"
+    },
+    {
+      "rel": "child",
+      "href": "./dams/collection.json",
+      "type": "application/json",
+      "title": "Dams"
+    },
+    {
+      "rel": "child",
+      "href": "./hydrographic_features_arc/collection.json",
+      "type": "application/json",
+      "title": "Hydrology (lines)"
+    },
+    {
+      "rel": "child",
+      "href": "./hydrographic_features_poly/collection.json",
+      "type": "application/json",
+      "title": "Hydrology (areas)"
+    },
+    {
+      "rel": "child",
+      "href": "./phs_landcare/collection.json",
+      "type": "application/json",
+      "title": "LandCare Program"
+    },
+    {
+      "rel": "child",
+      "href": "./leaf_dropoff_sites/collection.json",
+      "type": "application/json",
+      "title": "Leaf Dropoff Sites"
+    },
+    {
+      "rel": "child",
+      "href": "./ppr_program_sites/collection.json",
+      "type": "application/json",
+      "title": "Parks & Recreation Program Sites"
+    },
+    {
+      "rel": "child",
+      "href": "./ppr_trails/collection.json",
+      "type": "application/json",
+      "title": "Parks and Recreation (PPR) Trails"
+    },
+    {
+      "rel": "child",
+      "href": "./ppr_friends_groups/collection.json",
+      "type": "application/json",
+      "title": "PPR Friends Group"
+    },
+    {
+      "rel": "child",
+      "href": "./ppr_swimming_pools/collection.json",
+      "type": "application/json",
+      "title": "PPR Swimming Pools"
+    },
+    {
+      "rel": "child",
+      "href": "./pwd_geotechnical_tests/collection.json",
+      "type": "application/json",
+      "title": "PWD Geotechnical Tests"
     }
   ],
   "updated": "2026-12-18T15:45:53Z"

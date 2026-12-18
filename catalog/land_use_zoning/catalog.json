@@ -73,6 +73,12 @@
       "href": "./li_permit_documents/collection.json",
       "type": "application/json",
       "title": "Licenses and Inspections Permit Documents"
+    },
+    {
+      "rel": "child",
+      "href": "./redevelopment_certified_areas/collection.json",
+      "type": "application/json",
+      "title": "Redevelopment Certified Areas"
     }
   ],
   "updated": "2026-12-18T15:45:53Z"

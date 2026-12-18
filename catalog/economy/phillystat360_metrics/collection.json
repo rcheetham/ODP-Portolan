@@ -1,0 +1,118 @@
+{
+  "type": "Collection",
+  "id": "phillystat360_metrics",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "title": "Metrics for Philly Stat 360",
+  "description": "Aggregated data used to populate cards and charts on the Philly Stat 360 dashbaord.\n\nSource: [Metrics for Philly Stat 360](https://opendataphilly.org/datasets/phillystat360-metrics/) on OpenDataPhilly.",
+  "keywords": [
+    "Economy",
+    "Health / Human Services",
+    "Public Safety",
+    "Real Estate / Land Records",
+    "Planning / Zoning",
+    "Environment"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Economy"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/metrics/FeatureServer/0",
+      "type": "text/html",
+      "title": "Source ArcGIS table: metrics"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/phillystat360-metrics/",
+      "type": "text/html",
+      "title": "Original source"
+    }
+  ],
+  "assets": {
+    "phillystat360_metrics": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/phillystat360_metrics/phillystat360_metrics.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Metrics for Philly Stat 360",
+      "roles": [
+        "data"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  }
+}

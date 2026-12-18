@@ -109,6 +109,24 @@
       "href": "./li_building_certs/collection.json",
       "type": "application/json",
       "title": "Licenses and Inspections Building Certifications"
+    },
+    {
+      "rel": "child",
+      "href": "./piers/collection.json",
+      "type": "application/json",
+      "title": "Piers"
+    },
+    {
+      "rel": "child",
+      "href": "./schools/collection.json",
+      "type": "application/json",
+      "title": "Schools"
+    },
+    {
+      "rel": "child",
+      "href": "./schools_parcels/collection.json",
+      "type": "application/json",
+      "title": "Schools Parcels"
     }
   ],
   "updated": "2026-12-18T15:45:53Z"

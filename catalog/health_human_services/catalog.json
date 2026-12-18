@@ -67,6 +67,30 @@
       "href": "./covid19_testing_sites/collection.json",
       "type": "application/json",
       "title": "COVID-19 Test Sites"
+    },
+    {
+      "rel": "child",
+      "href": "./neighborhood_food_retail/collection.json",
+      "type": "application/json",
+      "title": "Neighborhood Food Retail"
+    },
+    {
+      "rel": "child",
+      "href": "./tobacco_retailer_permits/collection.json",
+      "type": "application/json",
+      "title": "Tobacco Retailer Permits"
+    },
+    {
+      "rel": "child",
+      "href": "./tobacco_free_school_zones/collection.json",
+      "type": "application/json",
+      "title": "Tobacco-Free School Zones"
+    },
+    {
+      "rel": "child",
+      "href": "./parcels_in_tobacco_free_zones/collection.json",
+      "type": "application/json",
+      "title": "Tobacco-Free School Zones (parcels in the zones)"
     }
   ],
   "updated": "2026-12-18T15:45:53Z"

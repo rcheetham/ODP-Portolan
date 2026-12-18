@@ -1,0 +1,115 @@
+{
+  "type": "Collection",
+  "id": "household_internet_survey_2021",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "title": "Philadelphia Household Internet Assessment Survey",
+  "description": "A survey assessment on home broadband and device access in the City of Philadelphia.\n\nSource: [Philadelphia Household Internet Assessment Survey](https://opendataphilly.org/datasets/philadelphia-household-internet-assessment-survey/) on OpenDataPhilly.",
+  "keywords": [
+    "Economy",
+    "Education",
+    "Health / Human Services"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Economy"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/PHL_Household_Internet_2021/FeatureServer/0",
+      "type": "text/html",
+      "title": "Source ArcGIS table: PHL_Household_Internet_2021"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/philadelphia-household-internet-assessment-survey/",
+      "type": "text/html",
+      "title": "Original source"
+    }
+  ],
+  "assets": {
+    "household_internet_survey_2021": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/household_internet_survey_2021/household_internet_survey_2021.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Philadelphia Household Internet Assessment Survey",
+      "roles": [
+        "data"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  }
+}

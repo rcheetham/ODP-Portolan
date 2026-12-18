@@ -229,6 +229,12 @@
       "href": "./zip_codes_arc/collection.json",
       "type": "application/json",
       "title": "Zip Codes (boundary lines)"
+    },
+    {
+      "rel": "child",
+      "href": "./west_philadelphia_promise_zone/collection.json",
+      "type": "application/json",
+      "title": "West Philadelphia Promise Zone"
     }
   ],
   "updated": "2026-12-18T15:45:53Z"

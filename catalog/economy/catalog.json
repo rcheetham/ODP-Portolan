@@ -133,6 +133,78 @@
       "href": "./li_bee_investigations/collection.json",
       "type": "application/json",
       "title": "Licenses and Inspections BEE Case Investigations"
+    },
+    {
+      "rel": "child",
+      "href": "./phillystat360_metrics/collection.json",
+      "type": "application/json",
+      "title": "Metrics for Philly Stat 360"
+    },
+    {
+      "rel": "child",
+      "href": "./neighborhood_funding_stream/collection.json",
+      "type": "application/json",
+      "title": "Neighborhood Funding Stream Program"
+    },
+    {
+      "rel": "child",
+      "href": "./pbln_incentive_grants/collection.json",
+      "type": "application/json",
+      "title": "Philadelphia Business Lending Network Incentive Grant Program"
+    },
+    {
+      "rel": "child",
+      "href": "./household_internet_survey_2021/collection.json",
+      "type": "application/json",
+      "title": "Philadelphia Household Internet Assessment Survey"
+    },
+    {
+      "rel": "child",
+      "href": "./phl_made_grants/collection.json",
+      "type": "application/json",
+      "title": "PHL Made Grant Program"
+    },
+    {
+      "rel": "child",
+      "href": "./quality_jobs_program/collection.json",
+      "type": "application/json",
+      "title": "Quality Jobs Program"
+    },
+    {
+      "rel": "child",
+      "href": "./storefront_improvement/collection.json",
+      "type": "application/json",
+      "title": "Storefront Improvement Program Grants Disbursed"
+    },
+    {
+      "rel": "child",
+      "href": "./hex_storefront_improvement/collection.json",
+      "type": "application/json",
+      "title": "Storefront Improvement Program Grants Disbursed (by hex bin)"
+    },
+    {
+      "rel": "child",
+      "href": "./tcb_clean_corridors/collection.json",
+      "type": "application/json",
+      "title": "Taking Care of Business (TCB) Clean Corridors Program"
+    },
+    {
+      "rel": "child",
+      "href": "./tmf_emergency_grants/collection.json",
+      "type": "application/json",
+      "title": "TMF Emergency Grant Program"
+    },
+    {
+      "rel": "child",
+      "href": "./vending_prohibited_streets/collection.json",
+      "type": "application/json",
+      "title": "Vending Prohibited Streets"
+    },
+    {
+      "rel": "child",
+      "href": "./vending_prohibition_exceptions/collection.json",
+      "type": "application/json",
+      "title": "Vending Prohibition Exceptions"
     }
   ],
   "updated": "2026-12-18T15:45:53Z"

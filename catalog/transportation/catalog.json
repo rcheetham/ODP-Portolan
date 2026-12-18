@@ -109,6 +109,36 @@
       "href": "./septa_ridership_by_route/collection.json",
       "type": "application/json",
       "title": "SEPTA Average Daily Ridership by Route"
+    },
+    {
+      "rel": "child",
+      "href": "./no_thru_trucks/collection.json",
+      "type": "application/json",
+      "title": "Non-Thru Streets for Trucks"
+    },
+    {
+      "rel": "child",
+      "href": "./street_nodes/collection.json",
+      "type": "application/json",
+      "title": "Street Nodes"
+    },
+    {
+      "rel": "child",
+      "href": "./street_place_names/collection.json",
+      "type": "application/json",
+      "title": "Street Place Names"
+    },
+    {
+      "rel": "child",
+      "href": "./street_poles/collection.json",
+      "type": "application/json",
+      "title": "Street Poles"
+    },
+    {
+      "rel": "child",
+      "href": "./zero_fare_trips_hex/collection.json",
+      "type": "application/json",
+      "title": "Zero Fare Trips by Hex Bin"
     }
   ],
   "updated": "2026-12-18T13:42:21Z"

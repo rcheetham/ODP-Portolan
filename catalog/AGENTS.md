@@ -136,6 +136,52 @@ below are tables with no geometry and no PMTiles.
 | `li_ease_of_business` | `economy/li_ease_of_business` | None | How long do L&I plan reviews take? |
 | `li_permit_documents` | `land_use_zoning/li_permit_documents` | Point | Where are the certificates of occupancy, variances and denials? |
 | `li_bee_investigations` | `economy/li_bee_investigations` | Point | Where did the BEE program investigate? |
+| `phillystat360_metrics` | `economy/phillystat360_metrics` | None | Which measures does the Philly Stat 360 dashboard show? |
+| `neighborhood_food_retail` | `health_human_services/neighborhood_food_retail` | Polygon | How does food retail access vary by block group? |
+| `neighborhood_funding_stream` | `economy/neighborhood_funding_stream` | Point | Where are the Neighborhood Funding Stream grantees? |
+| `no_thru_trucks` | `transportation/no_thru_trucks` | Line | Which streets have no through trucks? |
+| `pbln_incentive_grants` | `economy/pbln_incentive_grants` | Point | Where are the PBLN incentive grantees? |
+| `household_internet_survey_2021` | `economy/household_internet_survey_2021` | None | What did households report about home internet in 2021? |
+| `phl_made_grants` | `economy/phl_made_grants` | Point | Where are the PHL Made grantees? |
+| `piers` | `property/piers` | Polygon | Which waterway structures may need a pier certification? |
+| `quality_jobs_program` | `economy/quality_jobs_program` | Point | Where are the Quality Jobs Program grantees? |
+| `redevelopment_certified_areas` | `land_use_zoning/redevelopment_certified_areas` | Polygon | Which areas are certified for redevelopment? |
+| `storefront_improvement` | `economy/storefront_improvement` | Point | Where did the Storefront Improvement Program pay grants? |
+| `hex_storefront_improvement` | `economy/hex_storefront_improvement` | Polygon | How many storefront grants fall in each hex? |
+| `street_nodes` | `transportation/street_nodes` | Point | Where do street centerlines meet? |
+| `street_place_names` | `transportation/street_place_names` | None | Which address goes with a named place? |
+| `street_poles` | `transportation/street_poles` | Point | Where are the City's street poles? |
+| `tcb_clean_corridors` | `economy/tcb_clean_corridors` | Line | Which corridors does the TCB program clean? |
+| `tcb_trees` | `environment/tcb_trees` | Point | Where did the TCB program plant trees? |
+| `tmf_emergency_grants` | `economy/tmf_emergency_grants` | Point | Where are the TMF emergency grantees? |
+| `tobacco_retailer_permits` | `health_human_services/tobacco_retailer_permits` | Point | Where are the permitted tobacco retailers? |
+| `vending_prohibited_streets` | `economy/vending_prohibited_streets` | Line | On which streets is vending prohibited? |
+| `vending_prohibition_exceptions` | `economy/vending_prohibition_exceptions` | Line | Where are the exceptions to the vending prohibitions? |
+| `west_philadelphia_promise_zone` | `boundaries/west_philadelphia_promise_zone` | Polygon | What area does the West Philadelphia Promise Zone cover? |
+| `zero_fare_trips_hex` | `transportation/zero_fare_trips_hex` | Polygon | Where do Zero Fare participants ride? |
+| `schools` | `property/schools` | Point | Where are the schools? |
+| `schools_parcels` | `property/schools_parcels` | Polygon | Which parcels do schools occupy? |
+| `tobacco_free_school_zones` | `health_human_services/tobacco_free_school_zones` | Polygon | Where are the tobacco-free school zones? |
+| `parcels_in_tobacco_free_zones` | `health_human_services/parcels_in_tobacco_free_zones` | Polygon | Which parcels lie in a tobacco-free school zone? |
+| `election_turnout_city` | `elections_politics/election_turnout_city` | None | What was citywide turnout in each election? |
+| `election_turnout_ward` | `elections_politics/election_turnout_ward` | None | What was turnout in each ward? |
+| `election_turnout_ward_rank_5` | `elections_politics/election_turnout_ward_rank_5` | None | Which wards had the highest and lowest turnout? |
+| `election_turnout_division` | `elections_politics/election_turnout_division` | None | What was turnout in each division? |
+| `big_belly_baskets` | `environment/big_belly_baskets` | Point | Where are the Big Belly waste baskets? |
+| `citywide_cleaning_tasks` | `environment/citywide_cleaning_tasks` | Point | Where did the Citywide Cleaning Program work? |
+| `hex_water_inlets_cleaned` | `environment/hex_water_inlets_cleaned` | Polygon | How many inlets did PWD clean in each hex? |
+| `combined_sewer_service_area` | `environment/combined_sewer_service_area` | Polygon | Which part of the city has combined sewers? |
+| `community_compost_sites` | `environment/community_compost_sites` | Point | Where are the community compost sites? |
+| `dams` | `environment/dams` | Point | Where are the dams? |
+| `hydrographic_features_arc` | `environment/hydrographic_features_arc` | Line | Where are the streams and shorelines? |
+| `hydrographic_features_poly` | `environment/hydrographic_features_poly` | Polygon | Where are the rivers, ponds and reservoirs? |
+| `phs_landcare` | `environment/phs_landcare` | Polygon | Which vacant lots does LandCare maintain? |
+| `leaf_dropoff_sites` | `environment/leaf_dropoff_sites` | Point | Where can residents drop off bagged leaves? |
+| `ppr_program_sites` | `environment/ppr_program_sites` | Point | Where are the PPR program sites? |
+| `ppr_trails` | `environment/ppr_trails` | Line | Where are the PPR trails? |
+| `ppr_friends_groups` | `environment/ppr_friends_groups` | Point | Where are the PPR friends groups? |
+| `ppr_swimming_pools` | `environment/ppr_swimming_pools` | Point | Where are the PPR swimming pools? |
+| `pwd_geotechnical_tests` | `environment/pwd_geotechnical_tests` | Point | Where did PWD test soil for stormwater infrastructure? |
 
 A collection's files sit under its path: `<path>/<collection>.parquet`.
 

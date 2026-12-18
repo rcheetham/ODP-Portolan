@@ -1,0 +1,144 @@
+{
+  "type": "Collection",
+  "id": "tobacco_retailer_permits",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "Tobacco Retailer Permits",
+  "description": "Retailers apply for a tobacco permit through an online application system, entering name, address, and other relevant business information. These data are cleaned and stored in a database maintained by the Department of Public Health.\n\nSource: [Tobacco Retailer Permits](https://opendataphilly.org/datasets/tobacco-retailer-permits/) on OpenDataPhilly.",
+  "keywords": [
+    "Economy",
+    "Health / Human Services"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Health and Human Services"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Tobacco_Retailer_Permits/FeatureServer/0",
+      "type": "text/html",
+      "title": "Source ArcGIS layer: Tobacco_Retailer_Permits"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/tobacco-retailer-permits/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/health_human_services/tobacco_retailer_permits/tobacco_retailer_permits.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "tobacco_retailer_permits"
+      ]
+    }
+  ],
+  "assets": {
+    "tobacco_retailer_permits": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/health_human_services/tobacco_retailer_permits/tobacco_retailer_permits.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Tobacco Retailer Permits",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "tobacco_retailer_permits-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/health_human_services/tobacco_retailer_permits/tobacco_retailer_permits.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "tobacco_retailer_permits (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "tobacco_retailer_permits"
+  ]
+}
