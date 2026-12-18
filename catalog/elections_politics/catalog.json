@@ -37,6 +37,12 @@
       "href": "./polling_places/collection.json",
       "type": "application/json",
       "title": "Polling Places"
+    },
+    {
+      "rel": "child",
+      "href": "./election_results/collection.json",
+      "type": "application/json",
+      "title": "Election Results"
     }
   ],
   "updated": "2026-12-17T18:43:51Z"

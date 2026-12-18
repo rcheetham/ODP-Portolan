@@ -5,5 +5,6 @@ Polling places. The datasets are listed under [Elections / Politics](https://ope
 | Collection | Id | Agent guide |
 |---|---|---|
 | [Polling Places](polling_places/README.md) | `polling_places` | [AGENTS.md](polling_places/AGENTS.md) |
+| [Election Results](election_results/README.md) | `election_results` | [AGENTS.md](election_results/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

@@ -5,3 +5,4 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | Collection | Id | Agent guide |
 |---|---|---|
 | [Polling Places](polling_places/README.md) | `polling_places` | [AGENTS.md](polling_places/AGENTS.md) |
+| [Election Results](election_results/README.md) | `election_results` | [AGENTS.md](election_results/AGENTS.md) |

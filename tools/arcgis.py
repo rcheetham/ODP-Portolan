@@ -38,6 +38,7 @@ SOURCES = Path(__file__).resolve().parent / "sources.json"
 # transient 5xx and timeout responses seen from services.arcgis.com.
 RETRIES = 3
 TIMEOUT = 60
+FETCH_THREADS = 4  # pages of a table fetched at once
 CARTO_SQL = "https://phl.carto.com/api/v2/sql"
 
 
@@ -154,7 +155,37 @@ def probe(sources: dict, collection: str) -> SourceState:
     if edited is None:
         raise RuntimeError(f"{url} reports no editingInfo; cannot detect edits")
     count = get_json(f"{url}/query", {"where": "1=1", "returnCountOnly": "true"})
-    return SourceState(collection, url, iso_from_ms(edited), int(count["count"]))
+    entry = sources["collections"][collection]
+    years = arcgis_years(url, info, entry["date_col"], iso_from_ms(edited)) \
+        if entry.get("mode") == "yearly" else None
+    return SourceState(collection, url, iso_from_ms(edited), int(count["count"]), years)
+
+
+def arcgis_years(url: str, info: dict, date_col: str, edited: str) -> dict:
+    """The row count of each year of ``date_col``, from one statistics query.
+
+    ArcGIS reports one edit time for the whole service. The two newest years
+    carry it, so a new edit reopens them. An older year has none and reopens
+    only when its row count changes, as a Carto year without ``edit_col`` does.
+    """
+    oid = info.get("objectIdField") or next(
+        f["name"] for f in info["fields"] if f["type"] == "esriFieldTypeOID")
+    body = get_json(f"{url}/query", {
+        "where": "1=1",
+        "groupByFieldsForStatistics": date_col,
+        "outStatistics": json.dumps([{"statisticType": "count", "onStatisticField": oid,
+                                      "outStatisticFieldName": "n"}]),
+    })
+    # shortcut: one group per distinct date value, fine for a few hundred
+    # dates. A timestamp column with a value per row needs a year expression.
+    years: dict[str, int] = {}
+    for feature in body["features"]:
+        value, n = feature["attributes"][date_col], int(feature["attributes"]["n"])
+        year = (NULL_YEAR if value is None else str(value)[:4] if isinstance(value, str)
+                else iso_from_ms(value)[:4])
+        years[year] = years.get(year, 0) + n
+    recent = sorted(y for y in years if y != NULL_YEAR)[-2:]
+    return {y: {"count": n, "edited": edited if y in recent else None} for y, n in years.items()}
 
 
 # Esri field types and the Arrow types the published table already uses.
@@ -174,12 +205,16 @@ ESRI_TO_ARROW = {
 }
 
 
-def fetch_table(url: str, out: Path) -> int:
-    """Write every row of a non-spatial ArcGIS table to GeoParquet-free Parquet.
+def fetch_table(url: str, out: Path, where: str = "1=1") -> int:
+    """Write every row of a non-spatial ArcGIS table that matches ``where`` to Parquet.
 
-    Pages by objectid order with ``resultOffset`` until the service stops
-    reporting ``exceededTransferLimit``. Returns the row count written.
+    Pages by objectid order with ``resultOffset``, FETCH_THREADS pages at a
+    time. A page takes about 1.7 s on Election_Results, so one at a time
+    made its 5.5 million rows take hours. Returns the row count written.
+    The caller compares it with the count before and after.
     """
+    from concurrent.futures import ThreadPoolExecutor
+
     import pyarrow as pa
     import pyarrow.parquet as pq
 
@@ -187,22 +222,20 @@ def fetch_table(url: str, out: Path) -> int:
     page = int(info.get("maxRecordCount") or 1000)
     fields = info["fields"]
     oid = next(f["name"] for f in fields if f["type"] == "esriFieldTypeOID")
+    total = int(get_json(f"{url}/query", {"where": where, "returnCountOnly": "true"})["count"])
 
-    rows: list[dict] = []
-    offset = 0
-    while True:
+    def fetch(offset: int) -> list[dict]:
         body = get_json(f"{url}/query", {
-            "where": "1=1",
+            "where": where,
             "outFields": "*",
             "orderByFields": oid,
             "resultOffset": str(offset),
             "resultRecordCount": str(page),
         })
-        features = body.get("features", [])
-        rows.extend(f["attributes"] for f in features)
-        offset += len(features)
-        if not features or not body.get("exceededTransferLimit"):
-            break
+        return [f["attributes"] for f in body.get("features", [])]
+
+    with ThreadPoolExecutor(FETCH_THREADS) as pool:
+        rows = [row for chunk in pool.map(fetch, range(0, total, page)) for row in chunk]
 
     columns = {}
     for field in fields:

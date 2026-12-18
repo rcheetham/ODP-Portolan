@@ -210,7 +210,8 @@ def row_count(path: Path) -> int:
 
 def year_filter(date_col: str, year: str) -> str:
     """The SQL condition for one year. It compares in the Carto session's time
-    zone, as the probe's ``extract(year ...)`` does, so the counts agree."""
+    zone, as the probe's ``extract(year ...)`` does, so the counts agree. On
+    ArcGIS it compares a text date such as ``2019-11-05``, as the probe does."""
     if year == NULL_YEAR:
         return f"{date_col} IS NULL"
     return f"{date_col} >= '{year}-01-01' AND {date_col} < '{int(year) + 1}-01-01'"
@@ -270,12 +271,17 @@ def extract(collection: str, out: Path, sources: dict | None = None,
     sources = sources or load_sources()
     entry = sources["collections"][collection]
     url = layer_url(sources, collection)
-    where = nonempty(entry["table"]) if entry.get("source") == "carto" else None
+    carto = entry.get("source") == "carto"
+    where = nonempty(entry["table"]) if carto else None
     if year:
-        where = f"({year_filter(entry['date_col'], year)}) AND {where}"
+        where = " AND ".join(f"({w})" for w in (year_filter(entry["date_col"], year), where) if w)
 
     def count() -> int:
-        return carto_count(entry["table"], where) if where else probe(sources, collection).count
+        if carto:
+            return carto_count(entry["table"], where)
+        if where:
+            return int(get_json(f"{url}/query", {"where": where, "returnCountOnly": "true"})["count"])
+        return probe(sources, collection).count
 
     before = count()
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -297,7 +303,7 @@ def extract(collection: str, out: Path, sources: dict | None = None,
                 shutil.move(raw, out)
                 repaired = nulls = emptied = 0
         elif entry["kind"] == "table":
-            fetch_table(url, out)
+            fetch_table(url, out, where or "1=1")
             repaired = nulls = emptied = 0
         else:
             raw = extract_layer(url, workdir)

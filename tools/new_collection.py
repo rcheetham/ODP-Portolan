@@ -30,9 +30,11 @@ and ``geometry`` ("polygon", "line" or "point") for a layer. Optional keys:
                    Carto table name. Default "arcgis".
     edit_col       for a Carto table, a timestamp column whose newest value
                    shows new rows. Without it the table is due every min_days.
-    mode           "yearly" for a large Carto table: one file per year of
+    mode           "yearly" for a large Carto table or ArcGIS table: one file per year of
                    ``date_col``, versioned year by year (docs/refresh.md)
-    date_col       for a yearly table, the timestamp column that sets the year
+    example_year   for a yearly table, the year the AGENTS.md example reads (default 2025)
+    date_col       for a yearly table, the date column that sets the year (a
+                   timestamp on Carto, a timestamp or "YYYY-MM-DD" text on ArcGIS)
     producer       {"name": ..., "url": ...}; default the City of Philadelphia
     license        {"href": ..., "title": ...}; default the City's terms of use
     license_note   one sentence for the README License section
@@ -146,7 +148,8 @@ def collection(s: dict, topic_title: str, default_org: str) -> dict:
         glob = f"{S3_PREFIX}/{folder}/year=*/{cid}.parquet"
         del doc["assets"][cid]
         doc["stac_extensions"] += [PARTITION_EXT, STORAGE_EXT]
-        doc["description"] += (f"\n\nOne GeoParquet file per year of `{s['date_col']}`. "
+        kind = "GeoParquet" if s["kind"] == "layer" else "Parquet"
+        doc["description"] += (f"\n\nOne {kind} file per year of `{s['date_col']}`. "
                                f"Read every year at once with the glob `{glob}`.")
         doc.update({"partition:scheme": "hive", "partition:strategy": "temporal",
                     "partition:keys": [{"name": "year", "type": "int32",
@@ -175,8 +178,8 @@ def versions_md(s: dict) -> str:
             f"Rows without a `{s['date_col']}` are in `year=__HIVE_DEFAULT_PARTITION__/`.\n"
             "- The refresh extracts a year again only when it changed. The outgoing file of that year stays at "
             "`versions/<YYYY>/<version>.parquet` and never changes. `collection.json` lists every year "
-            "and every version with its dates and checksum.\n"
-            "- The vector tiles show the newest year only.")
+            "and every version with its dates and checksum."
+            + ("\n- The vector tiles show the newest year only." if s["kind"] == "layer" else ""))
 
 
 def readme(s: dict) -> str:
@@ -257,6 +260,11 @@ and only when the rows changed. See "Versions" in the [catalog guide](../../AGEN
 
 def agents_yearly(s: dict) -> str:
     folder, cid = f"{s['topic']}/{s['id']}", s["id"]
+    layer = s["kind"] == "layer"
+    kind = "GeoParquet" if layer else "Parquet"
+    spatial = "INSTALL spatial; LOAD spatial;\n" if layer else ""
+    crs = ("\nCoordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads\n"
+           "`geometry` natively, so do not wrap it in `ST_GeomFromWKB`.\n") if layer else ""
     return f"""# AGENTS.md — {s['title']}
 
 Guidance for AI agents and LLMs working with this collection.
@@ -267,15 +275,14 @@ Guidance for AI agents and LLMs working with this collection.
 
 ## Accessing the data
 
-The rows are split into one GeoParquet file per year of `{s['date_col']}`, at
+The rows are split into one {kind} file per year of `{s['date_col']}`, at
 `year=<YYYY>/{cid}.parquet`. Read one year over HTTPS:
 
 ```sql
-INSTALL spatial; LOAD spatial;
-INSTALL httpfs; LOAD httpfs;
+{spatial}INSTALL httpfs; LOAD httpfs;
 
 SELECT * FROM read_parquet(
-  '{BASE}/{folder}/year=2025/{cid}.parquet'
+  '{BASE}/{folder}/year={s.get('example_year', 2025)}/{cid}.parquet'
 ) LIMIT 5;
 ```
 
@@ -295,10 +302,7 @@ GROUP BY year ORDER BY year;
 `year` comes from the directory name, not from a column in the file. A filter
 on `year` reads only the files of that year. Rows without a `{s['date_col']}`
 have a null `year`.
-
-Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
-`geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
-
+{crs}
 ## Versions
 
 Each year is versioned on its own. A refresh extracts a year again only when
@@ -373,8 +377,10 @@ def check(spec: list[dict], sources: dict) -> None:
         missing = [k for k in REQUIRED if k not in s]
         if s.get("kind") == "layer" and s.get("geometry") not in COLORS:
             missing.append("geometry")
-        if s.get("mode") == "yearly" and not (s.get("date_col") and s.get("source") == "carto"):
-            missing.append("date_col (yearly needs a Carto table and a date_col)")
+        if s.get("mode") == "yearly" and not s.get("date_col"):
+            missing.append("date_col (yearly needs a date_col)")
+        if s.get("mode") == "yearly" and s.get("source") != "carto" and s.get("kind") != "table":
+            missing.append("kind table (an ArcGIS yearly collection must be a table)")
         if missing:
             sys.exit(f"{s.get('id', '?')}: missing {', '.join(missing)}")
         if s["id"] in sources["collections"]:
@@ -419,9 +425,9 @@ def main() -> int:
             entry["org_url"] = s["org_url"]
         if s.get("source") == "carto":
             entry.update(source="carto", table=entry.pop("service"))
-            for key in ("edit_col", "mode", "date_col"):
-                if key in s:
-                    entry[key] = s[key]
+        for key in ("edit_col", "mode", "date_col"):
+            if key in s:
+                entry[key] = s[key]
         sources["collections"][s["id"]] = entry
         print(f"added {s['topic']}/{s['id']}")
 

@@ -333,6 +333,21 @@ if got.count != 7 or got.data_last_edit != "2026-12-15T10:00:00Z" or \
         got.years[stac.NULL_YEAR] != {"count": 1, "edited": None}:
     errors.append(f"yearly probe: {got}")
 
+# An ArcGIS yearly table: text dates and epoch dates sum by year, and only
+# the two newest years carry the service edit time.
+arcgis.get_json = lambda url, params: {"features": [
+    {"attributes": {"d": "2019-05-21", "n": 3}}, {"attributes": {"d": "2019-11-05", "n": 2}},
+    {"attributes": {"d": 1704067200000, "n": 4}}, {"attributes": {"d": "2023-11-07", "n": 1}},
+    {"attributes": {"d": None, "n": 6}}]}
+try:
+    got = arcgis.arcgis_years("u", {"objectIdField": "oid"}, "d", "2026-01-02T00:00:00Z")
+finally:
+    arcgis.get_json = real_get_json
+check(got == {"2019": {"count": 5, "edited": None},
+              "2024": {"count": 4, "edited": "2026-01-02T00:00:00Z"},
+              "2023": {"count": 1, "edited": "2026-01-02T00:00:00Z"},
+              stac.NULL_YEAR: {"count": 6, "edited": None}}, f"arcgis yearly probe: {got}")
+
 import extract as extractor  # noqa: E402
 
 if extractor.year_filter("d", "2025") != "d >= '2025-01-01' AND d < '2026-01-01'" or \

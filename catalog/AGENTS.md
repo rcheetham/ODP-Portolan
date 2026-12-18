@@ -86,6 +86,7 @@ below are tables with no geometry and no PMTiles.
 | `real_estate_transfers` | `economy/real_estate_transfers` | Point | Which properties changed hands or were mortgaged, when, and for how much? |
 | `li_violations` | `public_safety/li_violations` | Point | Which properties received code violations, for what, and were they resolved? |
 | `li_permits` | `land_use_zoning/li_permits` | Point | Where did L&I permit construction, demolition, or a change of use, and when? |
+| `election_results` | `elections_politics/election_results` | None | How many votes did each candidate get in each division? |
 
 A collection's files sit under its path: `<path>/<collection>.parquet`.
 

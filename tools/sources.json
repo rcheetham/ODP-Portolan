@@ -153,6 +153,15 @@
         "zoom": 16
       }
     },
+    "election_results": {
+      "service": "Election_Results",
+      "kind": "table",
+      "update_frequency": "as needed",
+      "frequency_source": "https://opendataphilly.org/datasets/election-results/",
+      "min_days": 7,
+      "mode": "yearly",
+      "date_col": "election_date"
+    },
     "historic_streams_arc": {
       "service": "HistoricStreams_Arc",
       "kind": "layer",
