@@ -47,7 +47,7 @@
       "interval": [
         [
           "2026-12-10T12:52:49Z",
-          "2026-12-10T12:52:49Z"
+          "2026-12-18T12:53:21Z"
         ]
       ]
     }
@@ -103,6 +103,31 @@
       "roles": [
         "data"
       ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T13:42:21Z",
+      "odp:source_updated": "2026-12-18T12:53:21Z",
+      "table:row_count": 585754,
+      "odp:content_hash": "5403329421694932853133907:585754",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 15909601,
+      "file:checksum": "1220f2f24e03e54b8cb9cab79a996eaa65d00c4aa9780de310135e10e57332681635"
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    },
+    "version-2026-12-10": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/health_human_services/lhhp_lead_certifications/versions/2026-12-10.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "lhhp_lead_certifications as extracted on 2026-12-10",
+      "roles": [
+        "archive"
+      ],
       "version": "2026-12-10",
       "created": "2026-12-10T18:51:51Z",
       "odp:source_updated": "2026-12-10T12:52:49Z",
@@ -112,21 +137,14 @@
       "odp:null_geometries": 0,
       "file:size": 15888033,
       "file:checksum": "12203e1156019660bfc7ccfcf8cec321de33c5d282bcdbf3e77676e7697a951975ee"
-    },
-    "documentation": {
-      "href": "./README.md",
-      "type": "text/markdown",
-      "roles": [
-        "documentation"
-      ]
     }
   },
-  "version": "2026-12-10",
-  "updated": "2026-12-10T18:51:51Z",
-  "odp:source_updated": "2026-12-10T12:52:49Z",
+  "version": "2026-12-18",
+  "updated": "2026-12-18T13:42:21Z",
+  "odp:source_updated": "2026-12-18T12:53:21Z",
   "odp:update_frequency": "unstated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/lead-paint-certs/",
-  "table:row_count": 585726,
+  "table:row_count": 585754,
   "table:columns": [
     {
       "name": "opa_account",

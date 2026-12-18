@@ -48,7 +48,7 @@
       "interval": [
         [
           "2026-12-10T15:47:57Z",
-          "2026-12-10T15:47:57Z"
+          "2026-12-17T15:47:46Z"
         ]
       ]
     }
@@ -104,6 +104,31 @@
       "roles": [
         "data"
       ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T13:42:21Z",
+      "odp:source_updated": "2026-12-17T15:47:46Z",
+      "table:row_count": 48,
+      "odp:content_hash": "440547804040990353943:48",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 6433,
+      "file:checksum": "12203a167487e8b44c0c48ebc53c35350917a55dce54c061d8389545147ca1c7bc83"
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    },
+    "version-2026-12-10": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/property/real_estate_tax_balances_zip_code/versions/2026-12-10.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "real_estate_tax_balances_zip_code as extracted on 2026-12-10",
+      "roles": [
+        "archive"
+      ],
       "version": "2026-12-10",
       "created": "2026-12-10T18:51:51Z",
       "odp:source_updated": "2026-12-10T15:47:57Z",
@@ -113,18 +138,11 @@
       "odp:null_geometries": 0,
       "file:size": 6409,
       "file:checksum": "12201f5dc087d6a55979988a0051a861c1fe1e45465b4890708b35af497c419a993b"
-    },
-    "documentation": {
-      "href": "./README.md",
-      "type": "text/markdown",
-      "roles": [
-        "documentation"
-      ]
     }
   },
-  "version": "2026-12-10",
-  "updated": "2026-12-10T18:51:51Z",
-  "odp:source_updated": "2026-12-10T15:47:57Z",
+  "version": "2026-12-18",
+  "updated": "2026-12-18T13:42:21Z",
+  "odp:source_updated": "2026-12-17T15:47:46Z",
   "odp:update_frequency": "unstated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/real-estate-tax-balances/",
   "table:row_count": 48,

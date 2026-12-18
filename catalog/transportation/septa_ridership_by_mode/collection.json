@@ -46,7 +46,7 @@
       "interval": [
         [
           "2026-11-17T17:08:48Z",
-          "2026-11-17T17:08:48Z"
+          "2026-12-16T13:57:02Z"
         ]
       ]
     }
@@ -102,6 +102,31 @@
       "roles": [
         "data"
       ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T13:42:21Z",
+      "odp:source_updated": "2026-12-16T13:57:02Z",
+      "table:row_count": 570,
+      "odp:content_hash": "4991649396885737499551:570",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 6349,
+      "file:checksum": "12207fa8e6a36eb1655a09a42fcf24465bfa3dcdb71420b920c3cb6fb0a539ac1be6"
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    },
+    "version-2026-12-10": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_ridership_by_mode/versions/2026-12-10.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "septa_ridership_by_mode as extracted on 2026-12-10",
+      "roles": [
+        "archive"
+      ],
       "version": "2026-12-10",
       "created": "2026-12-10T22:39:39Z",
       "odp:source_updated": "2026-11-17T17:08:48Z",
@@ -111,21 +136,14 @@
       "odp:null_geometries": 0,
       "file:size": 6303,
       "file:checksum": "122064bf6d25e245a100b80716c440179a3898617888523188bd316a0c1a391d9045"
-    },
-    "documentation": {
-      "href": "./README.md",
-      "type": "text/markdown",
-      "roles": [
-        "documentation"
-      ]
     }
   },
-  "version": "2026-12-10",
-  "updated": "2026-12-10T22:39:39Z",
-  "odp:source_updated": "2026-11-17T17:08:48Z",
+  "version": "2026-12-18",
+  "updated": "2026-12-18T13:42:21Z",
+  "odp:source_updated": "2026-12-16T13:57:02Z",
   "odp:update_frequency": "every six months",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/septa-ridership-statistics/",
-  "table:row_count": 564,
+  "table:row_count": 570,
   "table:columns": [
     {
       "name": "Calendar_Year",

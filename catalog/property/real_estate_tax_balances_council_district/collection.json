@@ -48,7 +48,7 @@
       "interval": [
         [
           "2026-12-10T15:47:57Z",
-          "2026-12-10T15:47:57Z"
+          "2026-12-17T15:47:47Z"
         ]
       ]
     }
@@ -104,6 +104,31 @@
       "roles": [
         "data"
       ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T13:42:21Z",
+      "odp:source_updated": "2026-12-17T15:47:47Z",
+      "table:row_count": 11,
+      "odp:content_hash": "85927523062663694318:11",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 4236,
+      "file:checksum": "12207b6865073362072440b4f4466da12d8688399e43e6300758bc30ac2279325265"
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    },
+    "version-2026-12-10": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/property/real_estate_tax_balances_council_district/versions/2026-12-10.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "real_estate_tax_balances_council_district as extracted on 2026-12-10",
+      "roles": [
+        "archive"
+      ],
       "version": "2026-12-10",
       "created": "2026-12-10T18:51:51Z",
       "odp:source_updated": "2026-12-10T15:47:57Z",
@@ -113,18 +138,11 @@
       "odp:null_geometries": 0,
       "file:size": 4241,
       "file:checksum": "122087458304d35ca7dd845c1f305c2f0b54bb4ea98d58385782347d2532f0f4517e"
-    },
-    "documentation": {
-      "href": "./README.md",
-      "type": "text/markdown",
-      "roles": [
-        "documentation"
-      ]
     }
   },
-  "version": "2026-12-10",
-  "updated": "2026-12-10T18:51:51Z",
-  "odp:source_updated": "2026-12-10T15:47:57Z",
+  "version": "2026-12-18",
+  "updated": "2026-12-18T13:42:21Z",
+  "odp:source_updated": "2026-12-17T15:47:47Z",
   "odp:update_frequency": "unstated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/real-estate-tax-balances/",
   "table:row_count": 11,

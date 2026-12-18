@@ -46,7 +46,7 @@
       "interval": [
         [
           "2026-11-17T16:58:08Z",
-          "2026-11-17T16:58:08Z"
+          "2026-12-16T13:51:10Z"
         ]
       ]
     }
@@ -102,6 +102,31 @@
       "roles": [
         "data"
       ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T13:42:21Z",
+      "odp:source_updated": "2026-12-16T13:51:10Z",
+      "table:row_count": 12911,
+      "odp:content_hash": "118764638419783556803258:12911",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 91488,
+      "file:checksum": "1220fa936934db9b35f455d502d7419060a9568a4cac4a72e58421ddc3800b84903c"
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    },
+    "version-2026-12-10": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_ridership_by_route/versions/2026-12-10.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "septa_ridership_by_route as extracted on 2026-12-10",
+      "roles": [
+        "archive"
+      ],
       "version": "2026-12-10",
       "created": "2026-12-10T22:39:39Z",
       "odp:source_updated": "2026-11-17T16:58:08Z",
@@ -111,21 +136,14 @@
       "odp:null_geometries": 0,
       "file:size": 90634,
       "file:checksum": "12203932f8003a0446b39716cf38168598105d7c76df9e67c4fe195827e88a2fa1e1"
-    },
-    "documentation": {
-      "href": "./README.md",
-      "type": "text/markdown",
-      "roles": [
-        "documentation"
-      ]
     }
   },
-  "version": "2026-12-10",
-  "updated": "2026-12-10T22:39:39Z",
-  "odp:source_updated": "2026-11-17T16:58:08Z",
+  "version": "2026-12-18",
+  "updated": "2026-12-18T13:42:21Z",
+  "odp:source_updated": "2026-12-16T13:51:10Z",
   "odp:update_frequency": "every six months",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/septa-ridership-statistics/",
-  "table:row_count": 12778,
+  "table:row_count": 12911,
   "table:columns": [
     {
       "name": "Calendar_Year",
