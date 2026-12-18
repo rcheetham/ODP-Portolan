@@ -13,9 +13,10 @@ Each dataset has one route, the first that applies:
 | carto | A resource is a `phl.carto.com` query | A spec for `new_collection.py` |
 | file | A resource is a CSV, shapefile, GeoJSON, spreadsheet or other file | A new extractor |
 | raster | A resource is imagery, a raster or a point cloud, by its format or its name | A COG or COPC pipeline |
-| none | Only web pages, PDFs, feeds or live APIs, or a dataset `tools/coverage.py` lists in `NONE` | Nothing to mirror |
+| none | Only web pages, PDFs, feeds or live APIs | Nothing to mirror |
 
-A dataset is counted under its first category.
+A dataset that `OVERRIDE` in `tools/coverage.py` names takes the route given there.
+The Source column then gives the reason. A dataset is counted under its first category.
 
 | Category | Datasets | mirrored | arcgis | carto | file | raster | none |
 |---|---|---|---|---|---|---|---|
@@ -25,7 +26,7 @@ A dataset is counted under its first category.
 | Economy | 58 | 46 | 1 | 6 | 3 | 0 | 2 |
 | Education | 24 | 3 | 1 | 2 | 15 | 0 | 3 |
 | Elections / Politics | 16 | 4 | 0 | 2 | 7 | 0 | 3 |
-| Environment | 76 | 17 | 32 | 9 | 11 | 2 | 5 |
+| Environment | 76 | 17 | 31 | 9 | 11 | 3 | 5 |
 | Food | 3 | 0 | 2 | 0 | 0 | 0 | 1 |
 | Health / Human Services | 55 | 2 | 33 | 2 | 14 | 0 | 4 |
 | Parks / Recreation | 13 | 1 | 9 | 0 | 1 | 1 | 1 |
@@ -33,7 +34,7 @@ A dataset is counted under its first category.
 | Public Safety | 45 | 4 | 31 | 3 | 2 | 0 | 5 |
 | Real Estate / Land Records | 13 | 2 | 3 | 1 | 1 | 0 | 6 |
 | Transportation | 61 | 2 | 20 | 4 | 21 | 0 | 14 |
-| **All** | **467** | **115** | **164** | **45** | **81** | **3** | **59** |
+| **All** | **467** | **115** | **163** | **45** | **81** | **4** | **59** |
 
 ## Route: arcgis
 
@@ -56,7 +57,6 @@ A dataset is counted under its first category.
 | Economy | [Health of the City, Philadelphia Department of Public Health](https://opendataphilly.org/datasets/health-of-the-city/) | City of Philadelphia | health_of_the_city | 2026-12-13 |
 | Education | [Philadelphia Universities and Colleges](https://opendataphilly.org/datasets/philadelphia-universities-and-colleges/) | City of Philadelphia | Universities_Colleges | 2026-12-13 |
 | Environment | [311 Abandoned Vehicles by Hex Bins](https://opendataphilly.org/datasets/311-abandoned-vehicles-by-hex-bin/) | City of Philadelphia | hex_abandoned_vehicles | 2026-12-13 |
-| Environment | [Aerial Photography (imagery)](https://opendataphilly.org/datasets/aerial-photography/) | City of Philadelphia | CityImagery_1996_6in, CityImagery_2000_18in, CityImagery_2004_6in, CityImagery_2005_16in, CityImagery_2008_3in, CityImagery_2009_6in, CityImagery_2010_3in, CityImagery_2011_12in_LEAFON, CityImagery_2012_3in, CityImagery_2014_6in, CityImagery_2015_3in, CityImagery_2016_3in, CityImagery_2017_3in, CityImagery_2018_3in, CityImagery_2019_3in, CityImagery_2020_3in, CityImagery_2022_2in, CityImagery_2023, HistoricBromleyAtlas_1895, HistoricBromleyAtlas_1910, HistoricGMHopkinsAtlas_1875, HistoricHexamerLocherAtlas_1860, HistoricLandUse_1942, HistoricLandUse_1962, Tile_Index_1996, Tile_Index_2000, Tile_Index_2004, Tile_Index_2005, Tile_Index_2008, Tile_Index_2010, Tile_Index_2011, Tile_Index_2012, Tile_Index_2014, Tile_Index_2015, Tile_Index_2016_3in, Tile_Index_2017_3in, Tile_Index_2018, Tile_Index_2019, Tile_Index_2020, Tile_index_2009 | 2026-12-17 |
 | Environment | [ARCHIVED: 2007-2015 Litter Index](https://opendataphilly.org/datasets/archived-2007-2015-litter-index/) | City of Philadelphia | Litter_Index, Litter_Index_before_2015 | 2026-12-13 |
 | Environment | [Chester County FEMA 100 Year Flood Zones](https://opendataphilly.org/datasets/chester-cty-fema-100-year-flood-zones/) | Chester County GIS | Hub item 053eb2545cff4487b515602cb6b289cf_0 | 2026-12-17 |
 | Environment | [FEMA Flood Plain](https://opendataphilly.org/datasets/fema-flood-plain/) | City of Philadelphia | FEMA_100_Flood_Plain_2007, FEMA_100_flood_Plain, FEMA_500_Flood_Plain, FEMA_500_Flood_Plain_2007, fema_floodplain_2023 | 2026-12-13 |
@@ -344,6 +344,7 @@ A dataset is counted under its first category.
 
 | Category | Dataset | Publisher | Source | Record updated |
 |---|---|---|---|---|
+| Environment | [Aerial Photography (imagery)](https://opendataphilly.org/datasets/aerial-photography/) | City of Philadelphia | aerial imagery; the feature services are tile indexes | 2026-12-17 |
 | Environment | [Delaware River Basin High-Resolution Land Cover](https://opendataphilly.org/datasets/delaware-river-basin-high-resolution-land-cover/) | University of Vermont Spatial Analysis Lab | TIFF | 2026-12-17 |
 | Environment | [Pennsylvania Statewide High-Resolution Tree Canopy](https://opendataphilly.org/datasets/pa-high-resolution-tree-canopy/) | University of Vermont Spatial Analysis Lab | IMG | 2026-12-17 |
 | Parks / Recreation | [Philadelphia Land Cover Raster](https://opendataphilly.org/datasets/philadelphia-land-cover-raster/) | City of Philadelphia | GDB, HTML, ZIP | 2026-12-13 |
