@@ -36,6 +36,7 @@ SMALLEST = 100
 # Configuration and definitions, not measurements of the data.
 ALLOWED = {
     "200,000",  # tippecanoe's per-tile feature limit
+    "150",  # li_building_footprints: the City's smallest captured footprint, in square feet
 }
 
 
@@ -74,8 +75,8 @@ copied = count_pattern(counts) if counts else None
 for path, prose in docs:
     hits = [m for m in PATTERN.finditer(prose) if m.group(0) not in ALLOWED]
     if copied:
-        hits += [m for m in copied.finditer(prose)
-                 if not any(h.start() == m.start() for h in hits)]
+        hits += [m for m in copied.finditer(prose) if m.group(0) not in ALLOWED
+                 and not any(h.start() == m.start() for h in hits)]
     for match in sorted(hits, key=lambda m: m.start()):
         line = prose[:match.start()].count("\n") + 1
         errors.append(f"{path.relative_to(ROOT)}:{line}: {match.group(0)}")
