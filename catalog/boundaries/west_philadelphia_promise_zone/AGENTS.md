@@ -20,6 +20,26 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+The layer holds one polygon and no attribute columns besides the publisher's object ID and shape measures.
+
+## Example queries
+
+Census tracts that touch the Promise Zone:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT t.* EXCLUDE (geometry, bbox)
+FROM read_parquet(getvariable('base') || '/boundaries/census_tracts_2010/census_tracts_2010.parquet') t,
+     read_parquet(getvariable('base') || '/boundaries/west_philadelphia_promise_zone/west_philadelphia_promise_zone.parquet') z
+WHERE ST_Intersects(t.geometry, z.geometry)
+LIMIT 10;
+```
+
 ## Versions
 
 `west_philadelphia_promise_zone.parquet` is always the current extract. Each earlier extract stays at

@@ -20,6 +20,30 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+- `SITE_NAME` — the neighborhood name. It is unique.
+- `CATEGORY` — `Active PhillyRising Neighborhood` or `PhillyRising 2.0 Neighborhood`.
+- `DIVISION`, `DISTRICT` — the police division and district, such as `Central` and `22nd`. `DISTRICT_2` repeats `DISTRICT` on all rows but one.
+- `BOUNDARIES` — the bounding streets as text, such as `10th to 6th/York to Lehigh`.
+- `DESIGNATED` — always `Y`. `ID` is `0` on several rows, so it is not a key.
+
+## Data quality & usage notes
+
+`DIVISION` spells some names two ways: `SouthWest` and `Southwest`, `NorthWest` and `Northwest`. Compare with `lower(DIVISION)`.
+
+## Example queries
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT lower(DIVISION) AS division, count(*) AS neighborhoods
+FROM read_parquet(getvariable('base') || '/boundaries/phillyrising_boundaries/phillyrising_boundaries.parquet')
+GROUP BY 1 ORDER BY 2 DESC;
+```
+
 ## Versions
 
 `phillyrising_boundaries.parquet` is always the current extract. Each earlier extract stays at

@@ -20,6 +20,28 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+- `grid_id` — the H3 cell index as hexadecimal text. It is unique. The `87` prefix marks resolution 7.
+
+## Data quality & usage notes
+
+The grid covers the city and reaches past the city limits at the edges. Every hex of `zero_fare_trips_hex` has its centroid in one of these cells.
+
+## Example queries
+
+Cells and their area in square miles:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT grid_id, round(ST_Area(ST_Transform(geometry, 'OGC:CRS84', 'EPSG:2272', true)) / 27878400, 3) AS sq_mi
+FROM read_parquet(getvariable('base') || '/boundaries/h3_hex_grid_r7/h3_hex_grid_r7.parquet')
+LIMIT 5;
+```
+
 ## Versions
 
 `h3_hex_grid_r7.parquet` is always the current extract. Each earlier extract stays at

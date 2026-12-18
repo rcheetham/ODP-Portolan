@@ -20,6 +20,23 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+- `ppr_st_tree_district` — the district number as text, `1` to `5`.
+- `comments` — always null.
+
+## Example queries
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT ppr_st_tree_district
+FROM read_parquet(getvariable('base') || '/boundaries/ppr_streettree_districts/ppr_streettree_districts.parquet')
+ORDER BY 1;
+```
+
 ## Versions
 
 `ppr_streettree_districts.parquet` is always the current extract. Each earlier extract stays at

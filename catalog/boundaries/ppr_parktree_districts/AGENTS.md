@@ -20,6 +20,28 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+- `ppr_pk_tree_district_id` — `NE`, `NW` or `S`.
+- `ppr_pk_tree_district_name` — `Northeast`, `Northwest` or `South`.
+- `comments` — `Adopted in 7/2020` on every row.
+
+## Example queries
+
+Trees in the PPR inventory per park tree district:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT d.ppr_pk_tree_district_name, count(*) AS trees
+FROM read_parquet(getvariable('base') || '/boundaries/ppr_parktree_districts/ppr_parktree_districts.parquet') d
+JOIN read_parquet(getvariable('base') || '/environment/ppr_tree_inventory/ppr_tree_inventory.parquet') t
+  ON ST_Contains(d.geometry, t.geometry)
+GROUP BY 1 ORDER BY 1;
+```
+
 ## Versions
 
 `ppr_parktree_districts.parquet` is always the current extract. Each earlier extract stays at

@@ -20,6 +20,30 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+- `grid_id` — the H3 cell index as hexadecimal text. It is unique. The `88` prefix marks resolution 8.
+
+## Data quality & usage notes
+
+The grid covers the city and reaches past the city limits at the edges.
+
+## Example queries
+
+Count polling places in each cell:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT h.grid_id, count(*) AS polling_places
+FROM read_parquet(getvariable('base') || '/boundaries/h3_hex_grid_r8/h3_hex_grid_r8.parquet') h
+JOIN read_parquet(getvariable('base') || '/elections_politics/polling_places/polling_places.parquet') p
+  ON ST_Contains(h.geometry, p.geometry)
+GROUP BY 1 ORDER BY 2 DESC LIMIT 5;
+```
+
 ## Versions
 
 `h3_hex_grid_r8.parquet` is always the current extract. Each earlier extract stays at

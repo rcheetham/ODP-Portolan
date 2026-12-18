@@ -20,6 +20,28 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+- `DISTRICT` — the district name in mixed case, such as `Central`, `North Cent`, `West`.
+- `PHONE`, `ADDRESS` — the district office.
+- `ID` — always null.
+
+## Data quality & usage notes
+
+The City states that these L&I district boundaries are from before 2014. The "broad" districts are the ones with their own district offices. Their names do not match `li_districts`.
+
+## Example queries
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT DISTRICT, ADDRESS, PHONE
+FROM read_parquet(getvariable('base') || '/boundaries/li_districts_broad/li_districts_broad.parquet')
+ORDER BY DISTRICT;
+```
+
 ## Versions
 
 `li_districts_broad.parquet` is always the current extract. Each earlier extract stays at
