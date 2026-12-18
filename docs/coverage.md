@@ -13,14 +13,14 @@ Each dataset has one route, the first that applies:
 | carto | A resource is a `phl.carto.com` query | A spec for `new_collection.py` |
 | file | A resource is a CSV, shapefile, GeoJSON, spreadsheet or other file | A new extractor |
 | raster | A resource is imagery, a raster or a point cloud, by its format or its name | A COG or COPC pipeline |
-| none | Only web pages, PDFs, feeds or live APIs | Nothing to mirror |
+| none | Only web pages, PDFs, feeds or live APIs, or a dataset `tools/coverage.py` lists in `NONE` | Nothing to mirror |
 
 A dataset is counted under its first category.
 
 | Category | Datasets | mirrored | arcgis | carto | file | raster | none |
 |---|---|---|---|---|---|---|---|
 | Arts / Culture / History | 19 | 2 | 0 | 3 | 1 | 0 | 13 |
-| Boundaries | 36 | 21 | 15 | 0 | 0 | 0 | 0 |
+| Boundaries | 36 | 21 | 14 | 0 | 0 | 0 | 1 |
 | Budget / Finance | 13 | 3 | 0 | 7 | 3 | 0 | 0 |
 | Economy | 58 | 46 | 1 | 6 | 3 | 0 | 2 |
 | Education | 24 | 3 | 1 | 2 | 15 | 0 | 3 |
@@ -33,7 +33,7 @@ A dataset is counted under its first category.
 | Public Safety | 45 | 4 | 31 | 3 | 2 | 0 | 5 |
 | Real Estate / Land Records | 13 | 2 | 3 | 1 | 1 | 0 | 6 |
 | Transportation | 61 | 2 | 20 | 4 | 21 | 0 | 14 |
-| **All** | **467** | **115** | **165** | **45** | **81** | **3** | **58** |
+| **All** | **467** | **115** | **164** | **45** | **81** | **3** | **59** |
 
 ## Route: arcgis
 
@@ -53,7 +53,6 @@ A dataset is counted under its first category.
 | Boundaries | [Chester County Zip Codes](https://opendataphilly.org/datasets/chester-cty-zipcodes/) | Chester County GIS | Hub item 98861f4883634b28a2dbe95e41f6deaf_0 | 2026-12-17 |
 | Boundaries | [Green Stormwater Infrastructure (GSI) Planning Parcels](https://opendataphilly.org/datasets/pwd-green-stormwater-infrastructure-gsi-planning-parcels/) | City of Philadelphia | GSI_Planning_Parcels | 2026-12-13 |
 | Boundaries | [Parks & Recreation Districts](https://opendataphilly.org/datasets/parks-recreation-districts/) | City of Philadelphia | PPR_Districts_2011, PPR_Districts_2018 | 2026-12-13 |
-| Boundaries | [Philadelphia Basemaps](https://opendataphilly.org/datasets/philadelphia-basemaps/) | City of Philadelphia | CityBasemap, CityBasemap_Labels, CityBasemap_Labels_World, CityBasemap_Slate, CityBasemap_World, DORBasemap, DORBasemap_Labels | 2026-12-17 |
 | Economy | [Health of the City, Philadelphia Department of Public Health](https://opendataphilly.org/datasets/health-of-the-city/) | City of Philadelphia | health_of_the_city | 2026-12-13 |
 | Education | [Philadelphia Universities and Colleges](https://opendataphilly.org/datasets/philadelphia-universities-and-colleges/) | City of Philadelphia | Universities_Colleges | 2026-12-13 |
 | Environment | [311 Abandoned Vehicles by Hex Bins](https://opendataphilly.org/datasets/311-abandoned-vehicles-by-hex-bin/) | City of Philadelphia | hex_abandoned_vehicles | 2026-12-13 |
@@ -366,6 +365,7 @@ A dataset is counted under its first category.
 | Arts / Culture / History | [PhilaPlace](https://opendataphilly.org/datasets/hsp-philaplace/) | Historical Society of Pennsylvania | HTML | 2026-12-13 |
 | Arts / Culture / History | [PhillyHistory.org](https://opendataphilly.org/datasets/phillyhistoryorg/) | City of Philadelphia | HTML, RSS | 2026-12-13 |
 | Arts / Culture / History | [PHLmaps](https://opendataphilly.org/datasets/phlmaps/) | City of Philadelphia | HTML | 2026-12-13 |
+| Boundaries | [Philadelphia Basemaps](https://opendataphilly.org/datasets/philadelphia-basemaps/) | City of Philadelphia | map tile caches only; no data to mirror | 2026-12-17 |
 | Economy | [Census ACS 5-Year Estimates - Philadelphia](https://opendataphilly.org/datasets/census-acs-philadelphia/) | U.S. Census Bureau | API, HTML, PDF | 2026-12-17 |
 | Economy | [Philadelphia Business Dashboard](https://opendataphilly.org/datasets/philadelphia-business-dashboard/) | Pew Philadelphia Research and Policy Initiative | HTML, PDF | 2026-12-13 |
 | Education | [Free Library of Philadelphia RSS Feeds](https://opendataphilly.org/datasets/free-library-of-philadelphia-rss-feeds/) | Free Library of Philadelphia | RSS | 2026-12-13 |

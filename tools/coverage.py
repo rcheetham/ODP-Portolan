@@ -12,7 +12,7 @@ route, the first that applies:
 - ``file``: a resource is a CSV, shapefile, GeoJSON, spreadsheet or other file
 - ``raster``: a resource is imagery, a raster or a point cloud, by its format
   or by a name that says GRID, raster or imagery
-- ``none``: only web pages, PDFs, feeds or live APIs
+- ``none``: only web pages, PDFs, feeds or live APIs, or a dataset in ``NONE``
 
 ``arcgis`` and ``carto`` collections need only a spec for
 tools/new_collection.py. ``file`` needs a new extractor.
@@ -49,6 +49,8 @@ FILES = {"CSV", "SHP", "GEOJSON", "ZIP", "XLSX", "XSLX", "XLS", "JSON", "GDB", "
 RASTERS = {"TIFF", "TIF", "JPEG", "JPG", "LAS", "ECW", "PNG", "PNG 24", "SID", "MRSID", "IMG", "GRID"}
 # Some raster resources carry a container format (GDB, ZIP) and name the raster.
 RASTER_NAME = re.compile(r"\b(?:GRID|raster|imagery)\b", re.I)
+# Datasets routed to none by a decision, with the reason shown as the detail.
+NONE = {"philadelphia-basemaps": "map tile caches only; no data to mirror"}
 ROUTES = ("mirrored", "arcgis", "carto", "file", "raster", "none")
 
 
@@ -68,6 +70,8 @@ def records(url: str = JKAN) -> list[dict]:
 
 def route(record: dict, pages: set, services: set, tables: set) -> tuple[str, str]:
     """The dataset's route and its detail (service, table or formats)."""
+    if record["slug"] in NONE:
+        return "none", NONE[record["slug"]]
     resources = record.get("resources") or []
     urls = [str(r.get("url") or "") for r in resources]
     fmts = {str(r.get("format") or "").strip().upper() for r in resources}
@@ -134,7 +138,7 @@ def main() -> int:
         "| carto | A resource is a `phl.carto.com` query | A spec for `new_collection.py` |",
         "| file | A resource is a CSV, shapefile, GeoJSON, spreadsheet or other file | A new extractor |",
         "| raster | A resource is imagery, a raster or a point cloud, by its format or its name | A COG or COPC pipeline |",
-        "| none | Only web pages, PDFs, feeds or live APIs | Nothing to mirror |",
+        "| none | Only web pages, PDFs, feeds or live APIs, or a dataset `tools/coverage.py` lists in `NONE` | Nothing to mirror |",
         "",
         "A dataset is counted under its first category.",
         "",
