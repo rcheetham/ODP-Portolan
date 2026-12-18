@@ -127,7 +127,6 @@ below are tables with no geometry and no PMTiles.
 | `covid19_testing_sites` | `health_human_services/covid19_testing_sites` | Point | Where were the COVID-19 test sites? |
 | `creal_loans` | `economy/creal_loans` | Point | Where are the CREAL loan recipients? |
 | `empowerment_zones` | `economy/empowerment_zones` | Polygon | Where are the Empowerment Zones? |
-| `health_of_the_city` | `health_human_services/health_of_the_city` | None | What community health measures does the City report? |
 | `instore_program` | `economy/instore_program` | Point | Where are the InStore loan projects? |
 | `li_enforcement_actions` | `public_safety/li_enforcement_actions` | None | What enforcement actions did L&I take? |
 | `language_services_usage` | `economy/language_services_usage` | None | How do City departments use translation and interpretation? |

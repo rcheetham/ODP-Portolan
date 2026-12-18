@@ -67,12 +67,6 @@
       "href": "./covid19_testing_sites/collection.json",
       "type": "application/json",
       "title": "COVID-19 Test Sites"
-    },
-    {
-      "rel": "child",
-      "href": "./health_of_the_city/collection.json",
-      "type": "application/json",
-      "title": "Health of the City"
     }
   ],
   "updated": "2026-12-18T13:42:21Z"

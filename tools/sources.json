@@ -288,13 +288,6 @@
       "frequency_source": "https://opendataphilly.org/datasets/hex-grids/",
       "min_days": 7
     },
-    "health_of_the_city": {
-      "service": "health_of_the_city",
-      "kind": "table",
-      "update_frequency": "not stated",
-      "frequency_source": "https://opendataphilly.org/datasets/health-of-the-city/",
-      "min_days": 7
-    },
     "hex_commerce_grants": {
       "service": "hex_commerce_grants",
       "kind": "layer",

@@ -10,4 +10,3 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [ARCHIVED: Philadelphia Food Access (low access areas)](food_access_lna/README.md) | `food_access_lna` | [AGENTS.md](food_access_lna/AGENTS.md) |
 | [ARCHIVED: Philadelphia Food Access (walkable access)](walkable_access_healthy_food/README.md) | `walkable_access_healthy_food` | [AGENTS.md](walkable_access_healthy_food/AGENTS.md) |
 | [COVID-19 Test Sites](covid19_testing_sites/README.md) | `covid19_testing_sites` | [AGENTS.md](covid19_testing_sites/AGENTS.md) |
-| [Health of the City](health_of_the_city/README.md) | `health_of_the_city` | [AGENTS.md](health_of_the_city/AGENTS.md) |
