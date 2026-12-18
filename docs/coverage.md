@@ -22,10 +22,10 @@ A dataset is counted under its first category.
 | Arts / Culture / History | 19 | 2 | 0 | 3 | 1 | 0 | 13 |
 | Boundaries | 36 | 21 | 3 | 0 | 12 | 0 | 0 |
 | Budget / Finance | 13 | 3 | 0 | 7 | 3 | 0 | 0 |
-| Economy | 58 | 24 | 23 | 6 | 3 | 0 | 2 |
-| Education | 24 | 0 | 4 | 2 | 15 | 0 | 3 |
-| Elections / Politics | 16 | 3 | 1 | 2 | 7 | 0 | 3 |
-| Environment | 77 | 3 | 45 | 10 | 12 | 1 | 6 |
+| Economy | 58 | 46 | 1 | 6 | 3 | 0 | 2 |
+| Education | 24 | 3 | 1 | 2 | 15 | 0 | 3 |
+| Elections / Politics | 16 | 4 | 0 | 2 | 7 | 0 | 3 |
+| Environment | 76 | 17 | 31 | 9 | 12 | 1 | 6 |
 | Food | 3 | 0 | 2 | 0 | 0 | 0 | 1 |
 | Health / Human Services | 55 | 2 | 33 | 2 | 14 | 0 | 4 |
 | Parks / Recreation | 13 | 1 | 7 | 0 | 4 | 0 | 1 |
@@ -33,7 +33,7 @@ A dataset is counted under its first category.
 | Public Safety | 45 | 4 | 18 | 3 | 15 | 0 | 5 |
 | Real Estate / Land Records | 13 | 2 | 2 | 1 | 2 | 0 | 6 |
 | Transportation | 61 | 2 | 18 | 4 | 23 | 0 | 14 |
-| **All** | **468** | **75** | **171** | **46** | **116** | **1** | **59** |
+| **All** | **467** | **115** | **131** | **45** | **116** | **1** | **59** |
 
 ## Route: arcgis
 
@@ -43,60 +43,20 @@ A dataset is counted under its first category.
 | Boundaries | [Parks & Recreation Districts](https://opendataphilly.org/datasets/parks-recreation-districts/) | City of Philadelphia | PPR_Districts_2011, PPR_Districts_2018 | 2026-12-13 |
 | Boundaries | [Philadelphia Basemaps](https://opendataphilly.org/datasets/philadelphia-basemaps/) | City of Philadelphia | CityBasemap, CityBasemap_Labels, CityBasemap_Labels_World, CityBasemap_Slate, CityBasemap_World, DORBasemap, DORBasemap_Labels | 2026-12-17 |
 | Economy | [Health of the City, Philadelphia Department of Public Health](https://opendataphilly.org/datasets/health-of-the-city/) | City of Philadelphia | health_of_the_city | 2026-12-13 |
-| Economy | [Metrics for Philly Stat 360](https://opendataphilly.org/datasets/phillystat360-metrics/) | City of Philadelphia | metrics | 2026-12-13 |
-| Economy | [Neighborhood Food Retail](https://opendataphilly.org/datasets/neighborhood-food-retail/) | City of Philadelphia | NeighborhoodFoodRetail | 2026-12-13 |
-| Economy | [Neighborhood Funding Stream Program](https://opendataphilly.org/datasets/neighborhood-dunding-atream-program/) | City of Philadelphia | neighborhood_funding_stream_program | 2026-12-13 |
-| Economy | [Non-Thru Streets for Trucks](https://opendataphilly.org/datasets/non-thru-streets-for-trucks/) | City of Philadelphia | No_thru_Trucks | 2026-12-13 |
-| Economy | [Philadelphia Business Lending Network Incentive Grant Program](https://opendataphilly.org/datasets/pbln-program-grants/) | City of Philadelphia | philadelphia_business_lending_network_incentive_grant_program | 2026-12-13 |
-| Economy | [Philadelphia Household Internet Assessment Survey](https://opendataphilly.org/datasets/philadelphia-household-internet-assessment-survey/) | City of Philadelphia | PHL_Household_Internet_2021 | 2026-12-13 |
-| Economy | [PHL Made Grant Program](https://opendataphilly.org/datasets/phl-made-grant-program/) | City of Philadelphia | phl_made_grant_program | 2026-12-13 |
-| Economy | [Piers](https://opendataphilly.org/datasets/piers/) | City of Philadelphia | piers | 2026-12-13 |
-| Economy | [Quality Jobs Program](https://opendataphilly.org/datasets/quality-jobs-program/) | City of Philadelphia | quality_jobs_program | 2026-12-13 |
-| Economy | [Redevelopment Certified Areas](https://opendataphilly.org/datasets/redevelopment-certified-areas/) | City of Philadelphia | Redevelopment_Certified_Areas | 2026-12-13 |
-| Economy | [Storefront Improvement Program Grants Disbursed](https://opendataphilly.org/datasets/storefront-improvement-program-grants-disbursed/) | City of Philadelphia | Storefront_Improvement, hex_storefront_improvement | 2026-12-13 |
-| Economy | [Street Nodes](https://opendataphilly.org/datasets/street-nodes/) | City of Philadelphia | Street_Nodes | 2026-12-13 |
-| Economy | [Street Place Names](https://opendataphilly.org/datasets/street-place-names/) | City of Philadelphia | place_names | 2026-12-13 |
-| Economy | [Street Poles](https://opendataphilly.org/datasets/street-poles/) | City of Philadelphia | Street_Poles | 2026-12-13 |
-| Economy | [Taking Care of Business (TCB) Clean Corridors Program](https://opendataphilly.org/datasets/taking-care-of-business/) | City of Philadelphia | taking_care_of_business | 2026-12-13 |
-| Economy | [Taking Care of Business Trees Planted](https://opendataphilly.org/datasets/tcb-trees-planted/) | City of Philadelphia | tcb_trees | 2026-08-28 |
-| Economy | [TMF Emergency Grant Program](https://opendataphilly.org/datasets/tmf-emergency-grants/) | City of Philadelphia | tmf_emergency_grant_program | 2026-12-13 |
-| Economy | [Tobacco Retailer Permits](https://opendataphilly.org/datasets/tobacco-retailer-permits/) | City of Philadelphia | Tobacco_Retailer_Permits | 2026-12-15 |
-| Economy | [Vending Prohibited Streets](https://opendataphilly.org/datasets/vending-prohibited-streets/) | City of Philadelphia | Vending_Prohibited_Streets | 2026-12-13 |
-| Economy | [Vending Prohibition Exceptions](https://opendataphilly.org/datasets/vending-prohibition-exceptions/) | City of Philadelphia | Vending_Prohibition_Exceptions | 2026-12-13 |
-| Economy | [West Philadelphia Promise Zone](https://opendataphilly.org/datasets/west-philadelphia-promise-zone/) | City of Philadelphia | Philadelphia_Promise_Zone | 2026-12-13 |
-| Economy | [Zero Fare Trips by Hex Bin](https://opendataphilly.org/datasets/zero-fare-trips-by-hex/) | City of Philadelphia | zero_fare_trips | 2026-12-13 |
 | Education | [Philadelphia Universities and Colleges](https://opendataphilly.org/datasets/philadelphia-universities-and-colleges/) | City of Philadelphia | Universities_Colleges | 2026-12-13 |
-| Education | [Schools](https://opendataphilly.org/datasets/schools/) | City of Philadelphia | Schools | 2026-12-13 |
-| Education | [Schools Parcels](https://opendataphilly.org/datasets/schools-parcels/) | City of Philadelphia | Schools_Parcels | 2026-12-13 |
-| Education | [Tobacco-Free School Zones](https://opendataphilly.org/datasets/tobacco-free-school-zones/) | City of Philadelphia | ParcelsIntersectTobFreeZone, TobFreeSchoolZones | 2026-12-15 |
-| Elections / Politics | [Voter Election Registration and Turnout](https://opendataphilly.org/datasets/voter-turnout/) | City of Philadelphia | election_turnout_city, election_turnout_division, election_turnout_ward, election_turnout_ward_rank_5 | 2026-12-13 |
 | Environment | [311 Abandoned Vehicles by Hex Bins](https://opendataphilly.org/datasets/311-abandoned-vehicles-by-hex-bin/) | City of Philadelphia | hex_abandoned_vehicles | 2026-12-13 |
 | Environment | [Aerial Photography (imagery)](https://opendataphilly.org/datasets/aerial-photography/) | City of Philadelphia | CityImagery_1996_6in, CityImagery_2000_18in, CityImagery_2004_6in, CityImagery_2005_16in, CityImagery_2008_3in, CityImagery_2009_6in, CityImagery_2010_3in, CityImagery_2011_12in_LEAFON, CityImagery_2012_3in, CityImagery_2014_6in, CityImagery_2015_3in, CityImagery_2016_3in, CityImagery_2017_3in, CityImagery_2018_3in, CityImagery_2019_3in, CityImagery_2020_3in, CityImagery_2022_2in, CityImagery_2023, HistoricBromleyAtlas_1895, HistoricBromleyAtlas_1910, HistoricGMHopkinsAtlas_1875, HistoricHexamerLocherAtlas_1860, HistoricLandUse_1942, HistoricLandUse_1962, Tile_Index_1996, Tile_Index_2000, Tile_Index_2004, Tile_Index_2005, Tile_Index_2008, Tile_Index_2010, Tile_Index_2011, Tile_Index_2012, Tile_Index_2014, Tile_Index_2015, Tile_Index_2016_3in, Tile_Index_2017_3in, Tile_Index_2018, Tile_Index_2019, Tile_Index_2020, Tile_index_2009 | 2026-12-17 |
 | Environment | [ARCHIVED: 2007-2015 Litter Index](https://opendataphilly.org/datasets/archived-2007-2015-litter-index/) | City of Philadelphia | Litter_Index, Litter_Index_before_2015 | 2026-12-13 |
-| Environment | [Big Belly Waste Baskets (Trash Bins)](https://opendataphilly.org/datasets/big-belly-waste-baskets-trash-bins/) | City of Philadelphia | WasteBaskets_Big_Belly | 2026-12-13 |
-| Environment | [Citywide Cleaning Program Tasks](https://opendataphilly.org/datasets/citywide-cleaning-program/) | City of Philadelphia | citywidecleaningprogramtasks | 2026-12-13 |
-| Environment | [Cleaned Water Inlets by Hex Bin](https://opendataphilly.org/datasets/pwd-inlets-cleaned/) | City of Philadelphia | hex_water_inlets | 2026-12-15 |
-| Environment | [Combined Sewer Service Area](https://opendataphilly.org/datasets/combined-sewer-service-area/) | City of Philadelphia | Combined_Sewer_Service_Area | 2026-12-13 |
-| Environment | [Community Compost Network Site](https://opendataphilly.org/datasets/community-compost-network-site/) | City of Philadelphia | Community_Compost_Network_Site | 2026-12-13 |
-| Environment | [Dams](https://opendataphilly.org/datasets/dams/) | City of Philadelphia | DAMS | 2026-12-13 |
 | Environment | [FEMA Flood Plain](https://opendataphilly.org/datasets/fema-flood-plain/) | City of Philadelphia | FEMA_100_Flood_Plain_2007, FEMA_100_flood_Plain, FEMA_500_Flood_Plain, FEMA_500_Flood_Plain_2007, fema_floodplain_2023 | 2026-12-13 |
 | Environment | [Green Stormwater Infrastructure Planning Districts](https://opendataphilly.org/datasets/pwd-green-stormwater-infrastructure-planning-districts/) | City of Philadelphia | GSI_Planning_Districts | 2026-12-13 |
 | Environment | [Green Stormwater Infrastructure Private Projects](https://opendataphilly.org/datasets/pwd-green-stormwater-infrastructure-private-projects/) | City of Philadelphia | GSI_Private_Projects_Regs, GSI_Private_Projects_Retrofit | 2026-12-13 |
 | Environment | [Green Stormwater Infrastructure Public Projects](https://opendataphilly.org/datasets/pwd-green-stormwater-infrastructure-public-projects/) | City of Philadelphia | GSI_Public_Projects_Point, GSI_Public_Projects_Street | 2026-12-13 |
-| Environment | [Hydrology](https://opendataphilly.org/datasets/hydrology/) | City of Philadelphia | Hydrographic_Features_Arc, Hydrographic_Features_Poly | 2026-12-13 |
-| Environment | [LandCare Program](https://opendataphilly.org/datasets/landcare-program/) | City of Philadelphia | phs_landcare | 2026-12-13 |
 | Environment | [Large Building Energy Benchmarking Data](https://opendataphilly.org/datasets/large-building-energy-benchmarking-data/) | City of Philadelphia | Properties_Not_Reported_2018, Properties_Not_Reported_2019, Properties_Not_Reported_2020, Properties_Not_Reported_2021, Properties_Not_Reported_2022, Properties_Reported_2018, Properties_Reported_2019, Properties_Reported_2020, Properties_Reported_2021, Properties_Reported_2022, properties_not_reported_2023, properties_not_reported_2024, properties_reported_2023, properties_reported_2024 | 2026-12-17 |
-| Environment | [Leaf Dropoff Sites](https://opendataphilly.org/datasets/leaf-dropoff-sites/) | City of Philadelphia | Leaf_Dropoff_Sites | 2026-12-13 |
 | Environment | [Litter Index](https://opendataphilly.org/datasets/litter-index/) | City of Philadelphia | Litter_Index_Blocks, Litter_Index_Neighborhoods, Litter_Index_Surveys | 2026-12-13 |
 | Environment | [Major Watersheds - Philadelphia](https://opendataphilly.org/datasets/pwd-major-watersheds-philadelphia/) | City of Philadelphia | Major_Watersheds_Phila | 2026-12-13 |
 | Environment | [Major Watersheds - Regional](https://opendataphilly.org/datasets/pwd-major-watersheds-regional/) | City of Philadelphia | Major_Watersheds_Regional | 2026-12-17 |
-| Environment | [Parks & Recreation Program Sites](https://opendataphilly.org/datasets/ppr-program-sites/) | City of Philadelphia | PPR_Program_Sites | 2026-12-13 |
-| Environment | [Parks and Recreation (PPR) Trails](https://opendataphilly.org/datasets/ppr-trails/) | City of Philadelphia | PPR_Trails | 2026-12-13 |
 | Environment | [Philadelphia Historic Maps](https://opendataphilly.org/datasets/historic-maps/) | City of Philadelphia | HistoricBromleyAtlas_1895, HistoricBromleyAtlas_1910, HistoricGMHopkinsAtlas_1875, HistoricHexamerLocherAtlas_1860, HistoricLandUse_1942, HistoricLandUse_1962 | 2026-03-24 |
-| Environment | [PPR Friends Group](https://opendataphilly.org/datasets/ppr-friends-group/) | City of Philadelphia | PPR_Friends_Groups | 2026-12-13 |
-| Environment | [PPR Swimming Pools](https://opendataphilly.org/datasets/ppr-swimming-pools/) | City of Philadelphia | PPR_Swimming_Pools | 2026-12-13 |
 | Environment | [PPR Tree Canopy](https://opendataphilly.org/datasets/ppr-tree-canopy/) | City of Philadelphia | TreeCanopyChange_2008_2018 | 2026-12-13 |
-| Environment | [PWD Geotechnical Tests](https://opendataphilly.org/datasets/pwd-geotechnical-tests/) | City of Philadelphia | GeotechnicalTest | 2026-12-13 |
 | Environment | [PWD Sewersheds](https://opendataphilly.org/datasets/pwd-sewersheds/) | City of Philadelphia | Sewersheds | 2026-12-13 |
 | Environment | [PWD Stormwater Billing Parcels](https://opendataphilly.org/datasets/pwd-stormwater-billing-parcels/) | City of Philadelphia | PWD_PARCELS | 2026-12-13 |
 | Environment | [PWD Stream Sampling Locations](https://opendataphilly.org/datasets/pwd-stream-sampling-locations/) | City of Philadelphia | StreamSamplingLocations | 2026-12-13 |
@@ -238,7 +198,6 @@ A dataset is counted under its first category.
 | Environment | [Big Belly Trash Bin Usage](https://opendataphilly.org/datasets/big-belly-trash-bin-usage/) | City of Philadelphia | big_belly_trash_bin_usage | 2026-12-13 |
 | Environment | [Neighborhood Energy Centers](https://opendataphilly.org/datasets/neighborhood-energy-centers/) | City of Philadelphia | neighborhood_energy_centers | 2026-12-13 |
 | Environment | [PPR Adult Exercise Equipment](https://opendataphilly.org/datasets/ppr-adult-exercise-equipment/) | City of Philadelphia | ppr_adult_exercise_equipment | 2026-12-13 |
-| Environment | [PPR Picnic Sites](https://opendataphilly.org/datasets/ppr-picnic-sites/) | City of Philadelphia | ppr_picnic_sites | 2026-12-13 |
 | Environment | [PWD Customer Service Calls](https://opendataphilly.org/datasets/pwd-customer-service-calls/) | City of Philadelphia | pwd_customer_service_calls | 2026-12-13 |
 | Environment | [RecycleBank Participation](https://opendataphilly.org/datasets/recyclebank-participation/) | City of Philadelphia | recyclebank_participation | 2026-12-13 |
 | Environment | [Recycling and Donations Resources](https://opendataphilly.org/datasets/recycling-donations-resources/) | City of Philadelphia | recycling_and_donations | 2026-12-13 |

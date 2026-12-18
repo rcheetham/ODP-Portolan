@@ -405,7 +405,10 @@
       "kind": "layer",
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/hydrology/",
-      "min_days": 7
+      "min_days": 7,
+      "thumbnail": {
+        "extent": true
+      }
     },
     "hydrographic_features_poly": {
       "service": "Hydrographic_Features_Poly",
@@ -413,7 +416,10 @@
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/hydrology/",
       "min_days": 7,
-      "layer": 1
+      "layer": 1,
+      "thumbnail": {
+        "extent": true
+      }
     },
     "instore_program": {
       "service": "instore_program",
