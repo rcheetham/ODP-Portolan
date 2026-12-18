@@ -7,7 +7,8 @@
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://schemas.portolan-sdi.org/incubating/partition/v1.0.0/schema.json",
-    "https://stac-extensions.github.io/storage/v2.0.0/schema.json"
+    "https://stac-extensions.github.io/storage/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Election Results",
   "description": "The City Commissioners publish \"Certified election results for both primary and general elections.\" Each row is one candidate or ballot choice in one contest in one division, from 2013 on.\n\nSource: [Election Results](https://opendataphilly.org/datasets/election-results/) on OpenDataPhilly.\n\nOne Parquet file per year of `election_date`. Read every year at once with the glob `s3://opendataphilly/odp-portolan/elections_politics/election_results/year=*/election_results.parquet`.",
@@ -46,8 +47,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2024-12-20T16:33:07Z",
+          "2026-12-18T01:14:58Z"
         ]
       ]
     }
@@ -102,6 +103,222 @@
       "roles": [
         "documentation"
       ]
+    },
+    "election_results-2013": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Election Results, 2013",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/election_results/year=2013/election_results.parquet",
+      "version": "2026-12-18",
+      "created": "2026-12-18T01:14:58Z",
+      "odp:source_updated": null,
+      "table:row_count": 209188,
+      "odp:content_hash": "1931726626463076493964518:209188",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 1284929,
+      "file:checksum": "1220fadb2749acb2fc17dddda8e9e700724f3e28923d8cf48de4893a5b76d7eedfd0"
+    },
+    "election_results-2014": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Election Results, 2014",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/election_results/year=2014/election_results.parquet",
+      "version": "2026-12-18",
+      "created": "2026-12-18T01:14:58Z",
+      "odp:source_updated": null,
+      "table:row_count": 531090,
+      "odp:content_hash": "4901823242010440642533221:531090",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 2457831,
+      "file:checksum": "122059041451acf23abe612ab99b295fff22809efd254ee34aaa12fd08b68a7c9d52"
+    },
+    "election_results-2015": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Election Results, 2015",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/election_results/year=2015/election_results.parquet",
+      "version": "2026-12-18",
+      "created": "2026-12-18T01:14:58Z",
+      "odp:source_updated": null,
+      "table:row_count": 543997,
+      "odp:content_hash": "5020770084929956185637156:543997",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 3200276,
+      "file:checksum": "12200b950ab98aab2bd0afea96ae22cc7dd17511adf6f300d7535cd34cb694c70150"
+    },
+    "election_results-2016": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Election Results, 2016",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/election_results/year=2016/election_results.parquet",
+      "version": "2026-12-18",
+      "created": "2026-12-18T01:14:58Z",
+      "odp:source_updated": null,
+      "table:row_count": 626820,
+      "odp:content_hash": "5774250951524369475477715:626820",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 3034504,
+      "file:checksum": "1220f8f4138b0031cdc0fd44c55083e88e1e9d6cab5053c1149765f95a2beb7fa81a"
+    },
+    "election_results-2017": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Election Results, 2017",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/election_results/year=2017/election_results.parquet",
+      "version": "2026-12-18",
+      "created": "2026-12-18T01:14:58Z",
+      "odp:source_updated": null,
+      "table:row_count": 273432,
+      "odp:content_hash": "2521798326328217002635162:273432",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 2143861,
+      "file:checksum": "122071fa2805a39a583ddaa22a36d501dc0aa082042111ce4ab947eae1b1445cf32c"
+    },
+    "election_results-2018": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Election Results, 2018",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/election_results/year=2018/election_results.parquet",
+      "version": "2026-12-18",
+      "created": "2026-12-18T01:14:58Z",
+      "odp:source_updated": null,
+      "table:row_count": 550640,
+      "odp:content_hash": "5078117352720062537811232:550640",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 2887517,
+      "file:checksum": "1220fa08d08175d3a989f0c3842b51afc3a4d6ef42d81f76ba9ff35068f3f97b1746"
+    },
+    "election_results-2019": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Election Results, 2019",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/election_results/year=2019/election_results.parquet",
+      "version": "2026-12-18",
+      "created": "2026-12-18T01:14:58Z",
+      "odp:source_updated": null,
+      "table:row_count": 449957,
+      "odp:content_hash": "4149218187107743131276908:449957",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 3000991,
+      "file:checksum": "1220efbb5ba105172cd7f9ec005ae3dbf4b3b9b34793e33d1a026254c79070edd2cd"
+    },
+    "election_results-2020": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Election Results, 2020",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/election_results/year=2020/election_results.parquet",
+      "version": "2026-12-18",
+      "created": "2026-12-18T01:14:58Z",
+      "odp:source_updated": null,
+      "table:row_count": 435350,
+      "odp:content_hash": "4014636235057222651398519:435350",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 3045803,
+      "file:checksum": "122029ffddf698e3dbbb19bc73a87a3a3e963a92c68096ee661610f4a9f132533c5f"
+    },
+    "election_results-2021": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Election Results, 2021",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/election_results/year=2021/election_results.parquet",
+      "version": "2026-12-18",
+      "created": "2026-12-18T01:14:58Z",
+      "odp:source_updated": null,
+      "table:row_count": 269074,
+      "odp:content_hash": "2477437232958048212141556:269074",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 2363163,
+      "file:checksum": "122010c77fa7a602029c91c49f6efdb37a23771225033d38d8ab9a282c988181724b"
+    },
+    "election_results-2022": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Election Results, 2022",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/election_results/year=2022/election_results.parquet",
+      "version": "2026-12-18",
+      "created": "2026-12-18T01:14:58Z",
+      "odp:source_updated": null,
+      "table:row_count": 612454,
+      "odp:content_hash": "5649308941262332820470093:612454",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 3422775,
+      "file:checksum": "122083cf6e8848689e10ea74126916d5525a60d86241c905902c94d42751e6ee11ff"
+    },
+    "election_results-2023": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Election Results, 2023",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/election_results/year=2023/election_results.parquet",
+      "version": "2026-12-18",
+      "created": "2026-12-18T01:14:58Z",
+      "odp:source_updated": "2024-12-20T16:33:07Z",
+      "table:row_count": 481949,
+      "odp:content_hash": "4448101672095446888611657:481949",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 3496795,
+      "file:checksum": "1220037e8d31f9726c2888535836c3594f5cbcfa79b62bf98c7124a8f60dae6dbeeb"
+    },
+    "election_results-2024": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Election Results, 2024",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/election_results/year=2024/election_results.parquet",
+      "version": "2026-12-18",
+      "created": "2026-12-18T01:14:58Z",
+      "odp:source_updated": "2024-12-20T16:33:07Z",
+      "table:row_count": 524582,
+      "odp:content_hash": "4841370448065853608960484:524582",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 2797128,
+      "file:checksum": "122077807894fe1d6c1be78a6339d2dd722f363ba4e7e1850b6378e618c4f1bbd4f4"
     }
   },
   "partition:scheme": "hive",
@@ -121,5 +338,82 @@
       "bucket": "opendataphilly",
       "region": "us-west-2"
     }
-  }
+  },
+  "version": "2026-12-18",
+  "updated": "2026-12-18T01:14:58Z",
+  "odp:source_updated": "2024-12-20T16:33:07Z",
+  "odp:update_frequency": "as needed",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/election-results/",
+  "table:columns": [
+    {
+      "name": "election_name",
+      "type": "string"
+    },
+    {
+      "name": "election_date",
+      "type": "string"
+    },
+    {
+      "name": "precinct_code",
+      "type": "string"
+    },
+    {
+      "name": "precinct_name",
+      "type": "string"
+    },
+    {
+      "name": "ward",
+      "type": "string"
+    },
+    {
+      "name": "division",
+      "type": "string"
+    },
+    {
+      "name": "recount_status",
+      "type": "string"
+    },
+    {
+      "name": "contest_name",
+      "type": "string"
+    },
+    {
+      "name": "contest_type",
+      "type": "string"
+    },
+    {
+      "name": "candidate_name",
+      "type": "string"
+    },
+    {
+      "name": "candidate_party",
+      "type": "string"
+    },
+    {
+      "name": "total_votes",
+      "type": "int32"
+    },
+    {
+      "name": "election_day_votes",
+      "type": "int32"
+    },
+    {
+      "name": "mail_votes",
+      "type": "int32"
+    },
+    {
+      "name": "provisional_votes",
+      "type": "int32"
+    },
+    {
+      "name": "absentee_votes",
+      "type": "int32"
+    },
+    {
+      "name": "objectid",
+      "type": "int32"
+    }
+  ],
+  "partition:file_count": 12,
+  "table:row_count": 5508533
 }
