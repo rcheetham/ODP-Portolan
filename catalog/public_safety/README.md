@@ -31,5 +31,11 @@ Shooting victims, complaints against police, and the buildings the City declared
 | [World Meeting of Families Secure Vehicle Perimeter](wmof_secure_vehicle_perimeter/README.md) | `wmof_secure_vehicle_perimeter` | [AGENTS.md](wmof_secure_vehicle_perimeter/AGENTS.md) |
 | [World Meeting of Families Traffic Box](wmof_traffic_box/README.md) | `wmof_traffic_box` | [AGENTS.md](wmof_traffic_box/AGENTS.md) |
 | [Vehicle & Pedestrian Investigations](ppd_car_ped_stops/README.md) | `ppd_car_ped_stops` | [AGENTS.md](ppd_car_ped_stops/AGENTS.md) |
+| [Crashes data (2020 to 2024)](crashes_2020_2024/README.md) | `crashes_2020_2024` | [AGENTS.md](crashes_2020_2024/AGENTS.md) |
+| [Crashes data (2019 to 2023)](crashes_2019_2023/README.md) | `crashes_2019_2023` | [AGENTS.md](crashes_2019_2023/AGENTS.md) |
+| [Crashes data (2018 to 2022)](crashes_2018_2022/README.md) | `crashes_2018_2022` | [AGENTS.md](crashes_2018_2022/AGENTS.md) |
+| [Crashes data (2016 to 2020)](crashes_2016_2020/README.md) | `crashes_2016_2020` | [AGENTS.md](crashes_2016_2020/AGENTS.md) |
+| [OPS Anti Violence and Overdose Prevention Grants (awards)](ops_grant_awards/README.md) | `ops_grant_awards` | [AGENTS.md](ops_grant_awards/AGENTS.md) |
+| [OPS Anti Violence and Overdose Prevention Grants (service areas)](ops_grant_service_areas/README.md) | `ops_grant_service_areas` | [AGENTS.md](ops_grant_service_areas/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

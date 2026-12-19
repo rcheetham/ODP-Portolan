@@ -1,0 +1,24 @@
+# Crashes data (2016 to 2020)
+
+This data set contains crash data for many years from the Pennsylvania Department of Transportation (Penn DOT). This is a subset of the annual Crash Data compiled and released by Penn DOT for the entire state. This collection mirrors the `COLLISION_CRASH_2016_2020` service of the dataset.
+
+Source: [Crashes data](https://opendataphilly.org/datasets/crashes/) on OpenDataPhilly. OpenDataPhilly lists it under: Public Safety, Transportation.
+
+## Versions
+
+- `crashes_2016_2020.parquet` is the current extract. `collection.json` names its version in `version`.
+- Each earlier version stays at `versions/<version>.parquet` and never changes. `collection.json` lists every version with its dates and checksum.
+
+`collection.json` lists the columns in `table:columns`. [AGENTS.md](AGENTS.md) describes them and gives queries.
+
+## Processing Notes
+
+The scheduled refresh extracts each version from the COLLISION_CRASH_2016_2020 ArcGIS FeatureServer. It reprojects the geometry to longitude and latitude (CRS84), repairs invalid geometries, sorts the rows along a Hilbert curve, and builds vector tiles.
+
+## License
+
+City of Philadelphia publishes this data under its [terms](https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/).
+
+## Citation
+
+City of Philadelphia. Crashes data (2016 to 2020). Retrieved from [OpenDataPhilly](https://opendataphilly.org/datasets/crashes/). Mirrored on Source Cooperative at [opendataphilly/odp-portolan](https://source.coop/opendataphilly/odp-portolan).

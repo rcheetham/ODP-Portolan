@@ -265,6 +265,24 @@
       "href": "./tobacco_retailer_density_caps/collection.json",
       "type": "application/json",
       "title": "Tobacco Retailer Density Caps"
+    },
+    {
+      "rel": "child",
+      "href": "./free_meal_sites/collection.json",
+      "type": "application/json",
+      "title": "Philadelphia Free Food and Meal Sites"
+    },
+    {
+      "rel": "child",
+      "href": "./ppr_playstreets/collection.json",
+      "type": "application/json",
+      "title": "PPR Playstreets Locations (points)"
+    },
+    {
+      "rel": "child",
+      "href": "./ppr_playstreets_centerline/collection.json",
+      "type": "application/json",
+      "title": "PPR Playstreets Locations (street segments)"
     }
   ],
   "updated": "2026-12-18T21:57:53Z"

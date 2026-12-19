@@ -277,6 +277,348 @@
       "href": "./big_belly_trash_bin_usage/collection.json",
       "type": "application/json",
       "title": "Big Belly Trash Bin Usage"
+    },
+    {
+      "rel": "child",
+      "href": "./pwd_gsi_planning_parcels/collection.json",
+      "type": "application/json",
+      "title": "Green Stormwater Infrastructure (GSI) Planning Parcels"
+    },
+    {
+      "rel": "child",
+      "href": "./hex_abandoned_vehicles/collection.json",
+      "type": "application/json",
+      "title": "311 Abandoned Vehicles by Hex Bins"
+    },
+    {
+      "rel": "child",
+      "href": "./aerial_tile_index_2020/collection.json",
+      "type": "application/json",
+      "title": "Aerial Photography (imagery) (2020 tile index)"
+    },
+    {
+      "rel": "child",
+      "href": "./aerial_tile_index_2019/collection.json",
+      "type": "application/json",
+      "title": "Aerial Photography (imagery) (2019 tile index)"
+    },
+    {
+      "rel": "child",
+      "href": "./aerial_tile_index_2018/collection.json",
+      "type": "application/json",
+      "title": "Aerial Photography (imagery) (2018 tile index)"
+    },
+    {
+      "rel": "child",
+      "href": "./aerial_tile_index_2017/collection.json",
+      "type": "application/json",
+      "title": "Aerial Photography (imagery) (2017 tile index)"
+    },
+    {
+      "rel": "child",
+      "href": "./aerial_tile_index_2016/collection.json",
+      "type": "application/json",
+      "title": "Aerial Photography (imagery) (2016 tile index)"
+    },
+    {
+      "rel": "child",
+      "href": "./aerial_tile_index_2015/collection.json",
+      "type": "application/json",
+      "title": "Aerial Photography (imagery) (2015 tile index)"
+    },
+    {
+      "rel": "child",
+      "href": "./aerial_tile_index_2014/collection.json",
+      "type": "application/json",
+      "title": "Aerial Photography (imagery) (2014 tile index)"
+    },
+    {
+      "rel": "child",
+      "href": "./aerial_tile_index_2012/collection.json",
+      "type": "application/json",
+      "title": "Aerial Photography (imagery) (2012 tile index)"
+    },
+    {
+      "rel": "child",
+      "href": "./aerial_tile_index_2011/collection.json",
+      "type": "application/json",
+      "title": "Aerial Photography (imagery) (2011 tile index)"
+    },
+    {
+      "rel": "child",
+      "href": "./aerial_tile_index_2010/collection.json",
+      "type": "application/json",
+      "title": "Aerial Photography (imagery) (2010 tile index)"
+    },
+    {
+      "rel": "child",
+      "href": "./aerial_tile_index_2009/collection.json",
+      "type": "application/json",
+      "title": "Aerial Photography (imagery) (2009 tile index)"
+    },
+    {
+      "rel": "child",
+      "href": "./aerial_tile_index_2008/collection.json",
+      "type": "application/json",
+      "title": "Aerial Photography (imagery) (2008 tile index)"
+    },
+    {
+      "rel": "child",
+      "href": "./aerial_tile_index_2005/collection.json",
+      "type": "application/json",
+      "title": "Aerial Photography (imagery) (2005 tile index)"
+    },
+    {
+      "rel": "child",
+      "href": "./aerial_tile_index_2004/collection.json",
+      "type": "application/json",
+      "title": "Aerial Photography (imagery) (2004 tile index)"
+    },
+    {
+      "rel": "child",
+      "href": "./aerial_tile_index_2000/collection.json",
+      "type": "application/json",
+      "title": "Aerial Photography (imagery) (2000 tile index)"
+    },
+    {
+      "rel": "child",
+      "href": "./aerial_tile_index_1996/collection.json",
+      "type": "application/json",
+      "title": "Aerial Photography (imagery) (1996 tile index)"
+    },
+    {
+      "rel": "child",
+      "href": "./litter_index_2015/collection.json",
+      "type": "application/json",
+      "title": "ARCHIVED: 2007-2015 Litter Index (2015)"
+    },
+    {
+      "rel": "child",
+      "href": "./litter_index_2007_2014/collection.json",
+      "type": "application/json",
+      "title": "ARCHIVED: 2007-2015 Litter Index (2007 to 2014)"
+    },
+    {
+      "rel": "child",
+      "href": "./fema_floodplain_2023/collection.json",
+      "type": "application/json",
+      "title": "FEMA Flood Plain (2023)"
+    },
+    {
+      "rel": "child",
+      "href": "./fema_100_flood_plain/collection.json",
+      "type": "application/json",
+      "title": "FEMA Flood Plain (100-year)"
+    },
+    {
+      "rel": "child",
+      "href": "./fema_500_flood_plain/collection.json",
+      "type": "application/json",
+      "title": "FEMA Flood Plain (500-year)"
+    },
+    {
+      "rel": "child",
+      "href": "./fema_100_flood_plain_2007/collection.json",
+      "type": "application/json",
+      "title": "FEMA Flood Plain (100-year, 2007)"
+    },
+    {
+      "rel": "child",
+      "href": "./fema_500_flood_plain_2007/collection.json",
+      "type": "application/json",
+      "title": "FEMA Flood Plain (500-year, 2007)"
+    },
+    {
+      "rel": "child",
+      "href": "./pwd_gsi_planning_districts/collection.json",
+      "type": "application/json",
+      "title": "Green Stormwater Infrastructure Planning Districts"
+    },
+    {
+      "rel": "child",
+      "href": "./pwd_gsi_private_regs/collection.json",
+      "type": "application/json",
+      "title": "Green Stormwater Infrastructure Private Projects (regulations)"
+    },
+    {
+      "rel": "child",
+      "href": "./pwd_gsi_private_retrofit/collection.json",
+      "type": "application/json",
+      "title": "Green Stormwater Infrastructure Private Projects (retrofits)"
+    },
+    {
+      "rel": "child",
+      "href": "./pwd_gsi_public_points/collection.json",
+      "type": "application/json",
+      "title": "Green Stormwater Infrastructure Public Projects (points)"
+    },
+    {
+      "rel": "child",
+      "href": "./pwd_gsi_public_streets/collection.json",
+      "type": "application/json",
+      "title": "Green Stormwater Infrastructure Public Projects (streets)"
+    },
+    {
+      "rel": "child",
+      "href": "./energy_benchmarking_reported_2024/collection.json",
+      "type": "application/json",
+      "title": "Large Building Energy Benchmarking Data (reported 2024)"
+    },
+    {
+      "rel": "child",
+      "href": "./energy_benchmarking_not_reported_2024/collection.json",
+      "type": "application/json",
+      "title": "Large Building Energy Benchmarking Data (not reported 2024)"
+    },
+    {
+      "rel": "child",
+      "href": "./energy_benchmarking_reported_2023/collection.json",
+      "type": "application/json",
+      "title": "Large Building Energy Benchmarking Data (reported 2023)"
+    },
+    {
+      "rel": "child",
+      "href": "./energy_benchmarking_not_reported_2023/collection.json",
+      "type": "application/json",
+      "title": "Large Building Energy Benchmarking Data (not reported 2023)"
+    },
+    {
+      "rel": "child",
+      "href": "./energy_benchmarking_reported_2022/collection.json",
+      "type": "application/json",
+      "title": "Large Building Energy Benchmarking Data (reported 2022)"
+    },
+    {
+      "rel": "child",
+      "href": "./energy_benchmarking_not_reported_2022/collection.json",
+      "type": "application/json",
+      "title": "Large Building Energy Benchmarking Data (not reported 2022)"
+    },
+    {
+      "rel": "child",
+      "href": "./energy_benchmarking_reported_2021/collection.json",
+      "type": "application/json",
+      "title": "Large Building Energy Benchmarking Data (reported 2021)"
+    },
+    {
+      "rel": "child",
+      "href": "./energy_benchmarking_not_reported_2021/collection.json",
+      "type": "application/json",
+      "title": "Large Building Energy Benchmarking Data (not reported 2021)"
+    },
+    {
+      "rel": "child",
+      "href": "./energy_benchmarking_reported_2020/collection.json",
+      "type": "application/json",
+      "title": "Large Building Energy Benchmarking Data (reported 2020)"
+    },
+    {
+      "rel": "child",
+      "href": "./energy_benchmarking_not_reported_2020/collection.json",
+      "type": "application/json",
+      "title": "Large Building Energy Benchmarking Data (not reported 2020)"
+    },
+    {
+      "rel": "child",
+      "href": "./energy_benchmarking_reported_2019/collection.json",
+      "type": "application/json",
+      "title": "Large Building Energy Benchmarking Data (reported 2019)"
+    },
+    {
+      "rel": "child",
+      "href": "./energy_benchmarking_not_reported_2019/collection.json",
+      "type": "application/json",
+      "title": "Large Building Energy Benchmarking Data (not reported 2019)"
+    },
+    {
+      "rel": "child",
+      "href": "./energy_benchmarking_reported_2018/collection.json",
+      "type": "application/json",
+      "title": "Large Building Energy Benchmarking Data (reported 2018)"
+    },
+    {
+      "rel": "child",
+      "href": "./energy_benchmarking_not_reported_2018/collection.json",
+      "type": "application/json",
+      "title": "Large Building Energy Benchmarking Data (not reported 2018)"
+    },
+    {
+      "rel": "child",
+      "href": "./litter_index_blocks/collection.json",
+      "type": "application/json",
+      "title": "Litter Index (blocks)"
+    },
+    {
+      "rel": "child",
+      "href": "./litter_index_neighborhoods/collection.json",
+      "type": "application/json",
+      "title": "Litter Index (neighborhoods)"
+    },
+    {
+      "rel": "child",
+      "href": "./pwd_major_watersheds/collection.json",
+      "type": "application/json",
+      "title": "Major Watersheds - Philadelphia"
+    },
+    {
+      "rel": "child",
+      "href": "./pwd_major_watersheds_regional/collection.json",
+      "type": "application/json",
+      "title": "Major Watersheds - Regional"
+    },
+    {
+      "rel": "child",
+      "href": "./ppr_tree_canopy_change/collection.json",
+      "type": "application/json",
+      "title": "PPR Tree Canopy"
+    },
+    {
+      "rel": "child",
+      "href": "./pwd_rain_barrels/collection.json",
+      "type": "application/json",
+      "title": "Rain Barrels"
+    },
+    {
+      "rel": "child",
+      "href": "./pwd_rain_check_sites/collection.json",
+      "type": "application/json",
+      "title": "Rain Check Installation Sites"
+    },
+    {
+      "rel": "child",
+      "href": "./pwd_rain_gauges/collection.json",
+      "type": "application/json",
+      "title": "Rain Gauges"
+    },
+    {
+      "rel": "child",
+      "href": "./pwd_stormwater_practices/collection.json",
+      "type": "application/json",
+      "title": "Stormwater Management Practice Polygons"
+    },
+    {
+      "rel": "child",
+      "href": "./pwd_stormwater_outfalls/collection.json",
+      "type": "application/json",
+      "title": "Stormwater Outfalls"
+    },
+    {
+      "rel": "child",
+      "href": "./pwd_soak_it_up_sites/collection.json",
+      "type": "application/json",
+      "title": "Water Department Grants Disbursed"
+    },
+    {
+      "rel": "child",
+      "href": "./watercourses_protected_lines/collection.json",
+      "type": "application/json",
+      "title": "Watercourses Designated for Protection (lines)"
+    },
+    {
+      "rel": "child",
+      "href": "./watercourses_protected_polygons/collection.json",
+      "type": "application/json",
+      "title": "Watercourses Designated for Protection (polygons)"
     }
   ],
   "updated": "2026-12-19T17:48:28Z"

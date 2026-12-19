@@ -25,5 +25,8 @@ Parcel boundaries, building footprints, the city's vacancy indicators for land a
 | [Vacant Property Indicators Percentage by Block (land)](vacant_block_percent_land/README.md) | `vacant_block_percent_land` | [AGENTS.md](vacant_block_percent_land/AGENTS.md) |
 | [Vacant Property Indicators Percentage by Block (combined)](vacant_block_percent_combined/README.md) | `vacant_block_percent_combined` | [AGENTS.md](vacant_block_percent_combined/AGENTS.md) |
 | [Market Value Assessment (MVA)](market_value_analysis/README.md) | `market_value_analysis` | [AGENTS.md](market_value_analysis/AGENTS.md) |
+| [Philadelphia Universities and Colleges](universities_colleges/README.md) | `universities_colleges` | [AGENTS.md](universities_colleges/AGENTS.md) |
+| [PWD Stormwater Billing Parcels](pwd_parcels/README.md) | `pwd_parcels` | [AGENTS.md](pwd_parcels/AGENTS.md) |
+| [Vacant Lot Cleanups](clip_vacant_lot_cleanups/README.md) | `clip_vacant_lot_cleanups` | [AGENTS.md](clip_vacant_lot_cleanups/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

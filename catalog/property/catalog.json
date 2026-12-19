@@ -157,6 +157,24 @@
       "href": "./market_value_analysis/collection.json",
       "type": "application/json",
       "title": "Market Value Assessment (MVA)"
+    },
+    {
+      "rel": "child",
+      "href": "./universities_colleges/collection.json",
+      "type": "application/json",
+      "title": "Philadelphia Universities and Colleges"
+    },
+    {
+      "rel": "child",
+      "href": "./pwd_parcels/collection.json",
+      "type": "application/json",
+      "title": "PWD Stormwater Billing Parcels"
+    },
+    {
+      "rel": "child",
+      "href": "./clip_vacant_lot_cleanups/collection.json",
+      "type": "application/json",
+      "title": "Vacant Lot Cleanups"
     }
   ],
   "updated": "2026-12-18T21:57:53Z"

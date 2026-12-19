@@ -1,0 +1,144 @@
+{
+  "type": "Collection",
+  "id": "energy_benchmarking_not_reported_2020",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "Large Building Energy Benchmarking Data (not reported 2020)",
+  "description": "This dataset contains annual building and performance data for those properties required to report. Property data is pulled from the Office of Property Assessment. This collection mirrors the `Properties_Not_Reported_2020` service of the dataset.\n\nSource: [Large Building Energy Benchmarking Data](https://opendataphilly.org/datasets/large-building-energy-benchmarking-data/) on OpenDataPhilly.",
+  "keywords": [
+    "Environment",
+    "Real Estate / Land Records"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Environment"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Properties_Not_Reported_2020/FeatureServer/0",
+      "type": "text/html",
+      "title": "Source ArcGIS layer: Properties_Not_Reported_2020"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/large-building-energy-benchmarking-data/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_not_reported_2020/energy_benchmarking_not_reported_2020.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "energy_benchmarking_not_reported_2020"
+      ]
+    }
+  ],
+  "assets": {
+    "energy_benchmarking_not_reported_2020": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_not_reported_2020/energy_benchmarking_not_reported_2020.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Large Building Energy Benchmarking Data (not reported 2020)",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "energy_benchmarking_not_reported_2020-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_not_reported_2020/energy_benchmarking_not_reported_2020.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "energy_benchmarking_not_reported_2020 (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "energy_benchmarking_not_reported_2020"
+  ]
+}

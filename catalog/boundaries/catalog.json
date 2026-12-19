@@ -259,6 +259,18 @@
       "href": "./police_divisions/collection.json",
       "type": "application/json",
       "title": "Police Divisions"
+    },
+    {
+      "rel": "child",
+      "href": "./ppr_districts_2018/collection.json",
+      "type": "application/json",
+      "title": "Parks & Recreation Districts (2018)"
+    },
+    {
+      "rel": "child",
+      "href": "./ppr_districts_2011/collection.json",
+      "type": "application/json",
+      "title": "Parks & Recreation Districts (2011)"
     }
   ],
   "updated": "2026-12-18T21:57:53Z"

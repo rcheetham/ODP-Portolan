@@ -1,0 +1,26 @@
+{
+  "version": 8,
+  "name": "Simple Style",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../energy_benchmarking_reported_2020.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 14
+    }
+  },
+  "layers": [
+    {
+      "id": "energy_benchmarking_reported_2020-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "energy_benchmarking_reported_2020",
+      "paint": {
+        "circle-color": "#2a9d8f",
+        "circle-radius": 4.5,
+        "circle-stroke-color": "#ffffff",
+        "circle-stroke-width": 0.5
+      }
+    }
+  ]
+}

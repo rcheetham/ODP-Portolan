@@ -43,5 +43,8 @@ Lead paint certifications for rental properties. The datasets are listed under [
 | [Ryan White HIV Treatment Centers](ryan_white_hiv_treatment_centers/README.md) | `ryan_white_hiv_treatment_centers` | [AGENTS.md](ryan_white_hiv_treatment_centers/AGENTS.md) |
 | [Sharps Drop Boxes](sharps_drop_boxes/README.md) | `sharps_drop_boxes` | [AGENTS.md](sharps_drop_boxes/AGENTS.md) |
 | [Tobacco Retailer Density Caps](tobacco_retailer_density_caps/README.md) | `tobacco_retailer_density_caps` | [AGENTS.md](tobacco_retailer_density_caps/AGENTS.md) |
+| [Philadelphia Free Food and Meal Sites](free_meal_sites/README.md) | `free_meal_sites` | [AGENTS.md](free_meal_sites/AGENTS.md) |
+| [PPR Playstreets Locations (points)](ppr_playstreets/README.md) | `ppr_playstreets` | [AGENTS.md](ppr_playstreets/AGENTS.md) |
+| [PPR Playstreets Locations (street segments)](ppr_playstreets_centerline/README.md) | `ppr_playstreets_centerline` | [AGENTS.md](ppr_playstreets_centerline/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

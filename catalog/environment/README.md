@@ -45,5 +45,62 @@ Historic streams and the street tree inventory. The datasets are listed under [E
 | [Streets Dept Code Violation Notices](streets_code_violation_notices/README.md) | `streets_code_violation_notices` | [AGENTS.md](streets_code_violation_notices/AGENTS.md) |
 | [Water Inlets](pwd_inlets/README.md) | `pwd_inlets` | [AGENTS.md](pwd_inlets/AGENTS.md) |
 | [Big Belly Trash Bin Usage](big_belly_trash_bin_usage/README.md) | `big_belly_trash_bin_usage` | [AGENTS.md](big_belly_trash_bin_usage/AGENTS.md) |
+| [Green Stormwater Infrastructure (GSI) Planning Parcels](pwd_gsi_planning_parcels/README.md) | `pwd_gsi_planning_parcels` | [AGENTS.md](pwd_gsi_planning_parcels/AGENTS.md) |
+| [311 Abandoned Vehicles by Hex Bins](hex_abandoned_vehicles/README.md) | `hex_abandoned_vehicles` | [AGENTS.md](hex_abandoned_vehicles/AGENTS.md) |
+| [Aerial Photography (imagery) (2020 tile index)](aerial_tile_index_2020/README.md) | `aerial_tile_index_2020` | [AGENTS.md](aerial_tile_index_2020/AGENTS.md) |
+| [Aerial Photography (imagery) (2019 tile index)](aerial_tile_index_2019/README.md) | `aerial_tile_index_2019` | [AGENTS.md](aerial_tile_index_2019/AGENTS.md) |
+| [Aerial Photography (imagery) (2018 tile index)](aerial_tile_index_2018/README.md) | `aerial_tile_index_2018` | [AGENTS.md](aerial_tile_index_2018/AGENTS.md) |
+| [Aerial Photography (imagery) (2017 tile index)](aerial_tile_index_2017/README.md) | `aerial_tile_index_2017` | [AGENTS.md](aerial_tile_index_2017/AGENTS.md) |
+| [Aerial Photography (imagery) (2016 tile index)](aerial_tile_index_2016/README.md) | `aerial_tile_index_2016` | [AGENTS.md](aerial_tile_index_2016/AGENTS.md) |
+| [Aerial Photography (imagery) (2015 tile index)](aerial_tile_index_2015/README.md) | `aerial_tile_index_2015` | [AGENTS.md](aerial_tile_index_2015/AGENTS.md) |
+| [Aerial Photography (imagery) (2014 tile index)](aerial_tile_index_2014/README.md) | `aerial_tile_index_2014` | [AGENTS.md](aerial_tile_index_2014/AGENTS.md) |
+| [Aerial Photography (imagery) (2012 tile index)](aerial_tile_index_2012/README.md) | `aerial_tile_index_2012` | [AGENTS.md](aerial_tile_index_2012/AGENTS.md) |
+| [Aerial Photography (imagery) (2011 tile index)](aerial_tile_index_2011/README.md) | `aerial_tile_index_2011` | [AGENTS.md](aerial_tile_index_2011/AGENTS.md) |
+| [Aerial Photography (imagery) (2010 tile index)](aerial_tile_index_2010/README.md) | `aerial_tile_index_2010` | [AGENTS.md](aerial_tile_index_2010/AGENTS.md) |
+| [Aerial Photography (imagery) (2009 tile index)](aerial_tile_index_2009/README.md) | `aerial_tile_index_2009` | [AGENTS.md](aerial_tile_index_2009/AGENTS.md) |
+| [Aerial Photography (imagery) (2008 tile index)](aerial_tile_index_2008/README.md) | `aerial_tile_index_2008` | [AGENTS.md](aerial_tile_index_2008/AGENTS.md) |
+| [Aerial Photography (imagery) (2005 tile index)](aerial_tile_index_2005/README.md) | `aerial_tile_index_2005` | [AGENTS.md](aerial_tile_index_2005/AGENTS.md) |
+| [Aerial Photography (imagery) (2004 tile index)](aerial_tile_index_2004/README.md) | `aerial_tile_index_2004` | [AGENTS.md](aerial_tile_index_2004/AGENTS.md) |
+| [Aerial Photography (imagery) (2000 tile index)](aerial_tile_index_2000/README.md) | `aerial_tile_index_2000` | [AGENTS.md](aerial_tile_index_2000/AGENTS.md) |
+| [Aerial Photography (imagery) (1996 tile index)](aerial_tile_index_1996/README.md) | `aerial_tile_index_1996` | [AGENTS.md](aerial_tile_index_1996/AGENTS.md) |
+| [ARCHIVED: 2007-2015 Litter Index (2015)](litter_index_2015/README.md) | `litter_index_2015` | [AGENTS.md](litter_index_2015/AGENTS.md) |
+| [ARCHIVED: 2007-2015 Litter Index (2007 to 2014)](litter_index_2007_2014/README.md) | `litter_index_2007_2014` | [AGENTS.md](litter_index_2007_2014/AGENTS.md) |
+| [FEMA Flood Plain (2023)](fema_floodplain_2023/README.md) | `fema_floodplain_2023` | [AGENTS.md](fema_floodplain_2023/AGENTS.md) |
+| [FEMA Flood Plain (100-year)](fema_100_flood_plain/README.md) | `fema_100_flood_plain` | [AGENTS.md](fema_100_flood_plain/AGENTS.md) |
+| [FEMA Flood Plain (500-year)](fema_500_flood_plain/README.md) | `fema_500_flood_plain` | [AGENTS.md](fema_500_flood_plain/AGENTS.md) |
+| [FEMA Flood Plain (100-year, 2007)](fema_100_flood_plain_2007/README.md) | `fema_100_flood_plain_2007` | [AGENTS.md](fema_100_flood_plain_2007/AGENTS.md) |
+| [FEMA Flood Plain (500-year, 2007)](fema_500_flood_plain_2007/README.md) | `fema_500_flood_plain_2007` | [AGENTS.md](fema_500_flood_plain_2007/AGENTS.md) |
+| [Green Stormwater Infrastructure Planning Districts](pwd_gsi_planning_districts/README.md) | `pwd_gsi_planning_districts` | [AGENTS.md](pwd_gsi_planning_districts/AGENTS.md) |
+| [Green Stormwater Infrastructure Private Projects (regulations)](pwd_gsi_private_regs/README.md) | `pwd_gsi_private_regs` | [AGENTS.md](pwd_gsi_private_regs/AGENTS.md) |
+| [Green Stormwater Infrastructure Private Projects (retrofits)](pwd_gsi_private_retrofit/README.md) | `pwd_gsi_private_retrofit` | [AGENTS.md](pwd_gsi_private_retrofit/AGENTS.md) |
+| [Green Stormwater Infrastructure Public Projects (points)](pwd_gsi_public_points/README.md) | `pwd_gsi_public_points` | [AGENTS.md](pwd_gsi_public_points/AGENTS.md) |
+| [Green Stormwater Infrastructure Public Projects (streets)](pwd_gsi_public_streets/README.md) | `pwd_gsi_public_streets` | [AGENTS.md](pwd_gsi_public_streets/AGENTS.md) |
+| [Large Building Energy Benchmarking Data (reported 2024)](energy_benchmarking_reported_2024/README.md) | `energy_benchmarking_reported_2024` | [AGENTS.md](energy_benchmarking_reported_2024/AGENTS.md) |
+| [Large Building Energy Benchmarking Data (not reported 2024)](energy_benchmarking_not_reported_2024/README.md) | `energy_benchmarking_not_reported_2024` | [AGENTS.md](energy_benchmarking_not_reported_2024/AGENTS.md) |
+| [Large Building Energy Benchmarking Data (reported 2023)](energy_benchmarking_reported_2023/README.md) | `energy_benchmarking_reported_2023` | [AGENTS.md](energy_benchmarking_reported_2023/AGENTS.md) |
+| [Large Building Energy Benchmarking Data (not reported 2023)](energy_benchmarking_not_reported_2023/README.md) | `energy_benchmarking_not_reported_2023` | [AGENTS.md](energy_benchmarking_not_reported_2023/AGENTS.md) |
+| [Large Building Energy Benchmarking Data (reported 2022)](energy_benchmarking_reported_2022/README.md) | `energy_benchmarking_reported_2022` | [AGENTS.md](energy_benchmarking_reported_2022/AGENTS.md) |
+| [Large Building Energy Benchmarking Data (not reported 2022)](energy_benchmarking_not_reported_2022/README.md) | `energy_benchmarking_not_reported_2022` | [AGENTS.md](energy_benchmarking_not_reported_2022/AGENTS.md) |
+| [Large Building Energy Benchmarking Data (reported 2021)](energy_benchmarking_reported_2021/README.md) | `energy_benchmarking_reported_2021` | [AGENTS.md](energy_benchmarking_reported_2021/AGENTS.md) |
+| [Large Building Energy Benchmarking Data (not reported 2021)](energy_benchmarking_not_reported_2021/README.md) | `energy_benchmarking_not_reported_2021` | [AGENTS.md](energy_benchmarking_not_reported_2021/AGENTS.md) |
+| [Large Building Energy Benchmarking Data (reported 2020)](energy_benchmarking_reported_2020/README.md) | `energy_benchmarking_reported_2020` | [AGENTS.md](energy_benchmarking_reported_2020/AGENTS.md) |
+| [Large Building Energy Benchmarking Data (not reported 2020)](energy_benchmarking_not_reported_2020/README.md) | `energy_benchmarking_not_reported_2020` | [AGENTS.md](energy_benchmarking_not_reported_2020/AGENTS.md) |
+| [Large Building Energy Benchmarking Data (reported 2019)](energy_benchmarking_reported_2019/README.md) | `energy_benchmarking_reported_2019` | [AGENTS.md](energy_benchmarking_reported_2019/AGENTS.md) |
+| [Large Building Energy Benchmarking Data (not reported 2019)](energy_benchmarking_not_reported_2019/README.md) | `energy_benchmarking_not_reported_2019` | [AGENTS.md](energy_benchmarking_not_reported_2019/AGENTS.md) |
+| [Large Building Energy Benchmarking Data (reported 2018)](energy_benchmarking_reported_2018/README.md) | `energy_benchmarking_reported_2018` | [AGENTS.md](energy_benchmarking_reported_2018/AGENTS.md) |
+| [Large Building Energy Benchmarking Data (not reported 2018)](energy_benchmarking_not_reported_2018/README.md) | `energy_benchmarking_not_reported_2018` | [AGENTS.md](energy_benchmarking_not_reported_2018/AGENTS.md) |
+| [Litter Index (blocks)](litter_index_blocks/README.md) | `litter_index_blocks` | [AGENTS.md](litter_index_blocks/AGENTS.md) |
+| [Litter Index (neighborhoods)](litter_index_neighborhoods/README.md) | `litter_index_neighborhoods` | [AGENTS.md](litter_index_neighborhoods/AGENTS.md) |
+| [Major Watersheds - Philadelphia](pwd_major_watersheds/README.md) | `pwd_major_watersheds` | [AGENTS.md](pwd_major_watersheds/AGENTS.md) |
+| [Major Watersheds - Regional](pwd_major_watersheds_regional/README.md) | `pwd_major_watersheds_regional` | [AGENTS.md](pwd_major_watersheds_regional/AGENTS.md) |
+| [PPR Tree Canopy](ppr_tree_canopy_change/README.md) | `ppr_tree_canopy_change` | [AGENTS.md](ppr_tree_canopy_change/AGENTS.md) |
+| [Rain Barrels](pwd_rain_barrels/README.md) | `pwd_rain_barrels` | [AGENTS.md](pwd_rain_barrels/AGENTS.md) |
+| [Rain Check Installation Sites](pwd_rain_check_sites/README.md) | `pwd_rain_check_sites` | [AGENTS.md](pwd_rain_check_sites/AGENTS.md) |
+| [Rain Gauges](pwd_rain_gauges/README.md) | `pwd_rain_gauges` | [AGENTS.md](pwd_rain_gauges/AGENTS.md) |
+| [Stormwater Management Practice Polygons](pwd_stormwater_practices/README.md) | `pwd_stormwater_practices` | [AGENTS.md](pwd_stormwater_practices/AGENTS.md) |
+| [Stormwater Outfalls](pwd_stormwater_outfalls/README.md) | `pwd_stormwater_outfalls` | [AGENTS.md](pwd_stormwater_outfalls/AGENTS.md) |
+| [Water Department Grants Disbursed](pwd_soak_it_up_sites/README.md) | `pwd_soak_it_up_sites` | [AGENTS.md](pwd_soak_it_up_sites/AGENTS.md) |
+| [Watercourses Designated for Protection (lines)](watercourses_protected_lines/README.md) | `watercourses_protected_lines` | [AGENTS.md](watercourses_protected_lines/AGENTS.md) |
+| [Watercourses Designated for Protection (polygons)](watercourses_protected_polygons/README.md) | `watercourses_protected_polygons` | [AGENTS.md](watercourses_protected_polygons/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

@@ -193,6 +193,42 @@
       "href": "./ppd_car_ped_stops/collection.json",
       "type": "application/json",
       "title": "Vehicle & Pedestrian Investigations"
+    },
+    {
+      "rel": "child",
+      "href": "./crashes_2020_2024/collection.json",
+      "type": "application/json",
+      "title": "Crashes data (2020 to 2024)"
+    },
+    {
+      "rel": "child",
+      "href": "./crashes_2019_2023/collection.json",
+      "type": "application/json",
+      "title": "Crashes data (2019 to 2023)"
+    },
+    {
+      "rel": "child",
+      "href": "./crashes_2018_2022/collection.json",
+      "type": "application/json",
+      "title": "Crashes data (2018 to 2022)"
+    },
+    {
+      "rel": "child",
+      "href": "./crashes_2016_2020/collection.json",
+      "type": "application/json",
+      "title": "Crashes data (2016 to 2020)"
+    },
+    {
+      "rel": "child",
+      "href": "./ops_grant_awards/collection.json",
+      "type": "application/json",
+      "title": "OPS Anti Violence and Overdose Prevention Grants (awards)"
+    },
+    {
+      "rel": "child",
+      "href": "./ops_grant_service_areas/collection.json",
+      "type": "application/json",
+      "title": "OPS Anti Violence and Overdose Prevention Grants (service areas)"
     }
   ],
   "updated": "2026-12-19T17:48:28Z"

@@ -42,5 +42,7 @@ Political, administrative and census boundaries: city limits, council districts 
 | [Planning Districts](planning_districts/README.md) | `planning_districts` | [AGENTS.md](planning_districts/AGENTS.md) |
 | [Police Districts](police_districts/README.md) | `police_districts` | [AGENTS.md](police_districts/AGENTS.md) |
 | [Police Divisions](police_divisions/README.md) | `police_divisions` | [AGENTS.md](police_divisions/AGENTS.md) |
+| [Parks & Recreation Districts (2018)](ppr_districts_2018/README.md) | `ppr_districts_2018` | [AGENTS.md](ppr_districts_2018/AGENTS.md) |
+| [Parks & Recreation Districts (2011)](ppr_districts_2011/README.md) | `ppr_districts_2011` | [AGENTS.md](ppr_districts_2011/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

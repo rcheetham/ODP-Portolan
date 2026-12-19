@@ -307,6 +307,18 @@
       "href": "./traffic_districts_arc/collection.json",
       "type": "application/json",
       "title": "Traffic Districts (boundary lines)"
+    },
+    {
+      "rel": "child",
+      "href": "./vision_zero_high_injury_network/collection.json",
+      "type": "application/json",
+      "title": "Vision Zero High Injury Network"
+    },
+    {
+      "rel": "child",
+      "href": "./hex_traffic_calming/collection.json",
+      "type": "application/json",
+      "title": "Traffic Calming Devices by Hexbins"
     }
   ],
   "updated": "2026-12-18T21:57:53Z"

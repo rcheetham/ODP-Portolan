@@ -1,0 +1,34 @@
+{
+  "version": 8,
+  "name": "Simple Style",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../ppr_districts_2011.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 14
+    }
+  },
+  "layers": [
+    {
+      "id": "ppr_districts_2011-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "ppr_districts_2011",
+      "paint": {
+        "fill-color": "#4c78a8",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "ppr_districts_2011-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "ppr_districts_2011",
+      "paint": {
+        "line-color": "#023047",
+        "line-width": 1
+      }
+    }
+  ]
+}

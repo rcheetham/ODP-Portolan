@@ -309,6 +309,79 @@ below are tables with no geometry and no PMTiles.
 | `li_board_decisions` | `land_use_zoning/li_board_decisions` | None | What did the appeal boards decide on an appeal? |
 | `campfin_transactions` | `elections_politics/campfin_transactions` | None | Who gave and spent money in Philadelphia elections? |
 | `campfin_contributions` | `elections_politics/campfin_contributions` | None | Who contributed to which campaigns? |
+| `pwd_gsi_planning_parcels` | `environment/pwd_gsi_planning_parcels` | Polygon | Which parcels does PWD plan for green stormwater infrastructure? |
+| `ppr_districts_2018` | `boundaries/ppr_districts_2018` | Polygon | Which Parks & Recreation district covers an area? |
+| `ppr_districts_2011` | `boundaries/ppr_districts_2011` | Polygon | Which Parks & Recreation district covered an area in 2011? |
+| `universities_colleges` | `property/universities_colleges` | Polygon | Where are the universities and colleges in Philadelphia? |
+| `hex_abandoned_vehicles` | `environment/hex_abandoned_vehicles` | Polygon | Where do 311 abandoned vehicle requests cluster? |
+| `aerial_tile_index_2020` | `environment/aerial_tile_index_2020` | Polygon | Which 2020 aerial image tile covers a place? |
+| `aerial_tile_index_2019` | `environment/aerial_tile_index_2019` | Polygon | Which 2019 aerial image tile covers a place? |
+| `aerial_tile_index_2018` | `environment/aerial_tile_index_2018` | Polygon | Which 2018 aerial image tile covers a place? |
+| `aerial_tile_index_2017` | `environment/aerial_tile_index_2017` | Polygon | Which 2017 aerial image tile covers a place? |
+| `aerial_tile_index_2016` | `environment/aerial_tile_index_2016` | Polygon | Which 2016 aerial image tile covers a place? |
+| `aerial_tile_index_2015` | `environment/aerial_tile_index_2015` | Polygon | Which 2015 aerial image tile covers a place? |
+| `aerial_tile_index_2014` | `environment/aerial_tile_index_2014` | Polygon | Which 2014 aerial image tile covers a place? |
+| `aerial_tile_index_2012` | `environment/aerial_tile_index_2012` | Polygon | Which 2012 aerial image tile covers a place? |
+| `aerial_tile_index_2011` | `environment/aerial_tile_index_2011` | Polygon | Which 2011 aerial image tile covers a place? |
+| `aerial_tile_index_2010` | `environment/aerial_tile_index_2010` | Polygon | Which 2010 aerial image tile covers a place? |
+| `aerial_tile_index_2009` | `environment/aerial_tile_index_2009` | Polygon | Which 2009 aerial image tile covers a place? |
+| `aerial_tile_index_2008` | `environment/aerial_tile_index_2008` | Polygon | Which 2008 aerial image tile covers a place? |
+| `aerial_tile_index_2005` | `environment/aerial_tile_index_2005` | Polygon | Which 2005 aerial image tile covers a place? |
+| `aerial_tile_index_2004` | `environment/aerial_tile_index_2004` | Polygon | Which 2004 aerial image tile covers a place? |
+| `aerial_tile_index_2000` | `environment/aerial_tile_index_2000` | Polygon | Which 2000 aerial image tile covers a place? |
+| `aerial_tile_index_1996` | `environment/aerial_tile_index_1996` | Polygon | Which 1996 aerial image tile covers a place? |
+| `litter_index_2015` | `environment/litter_index_2015` | Polygon | How littered was each area in 2015? |
+| `litter_index_2007_2014` | `environment/litter_index_2007_2014` | Polygon | How littered was each area before 2015? |
+| `fema_floodplain_2023` | `environment/fema_floodplain_2023` | Polygon | Which places are in the 2023 FEMA flood zones? |
+| `fema_100_flood_plain` | `environment/fema_100_flood_plain` | Polygon | Which places are in the FEMA 100-year flood plain? |
+| `fema_500_flood_plain` | `environment/fema_500_flood_plain` | Polygon | Which places are in the FEMA 500-year flood plain? |
+| `fema_100_flood_plain_2007` | `environment/fema_100_flood_plain_2007` | Polygon | Which places were in the 2007 FEMA 100-year flood plain? |
+| `fema_500_flood_plain_2007` | `environment/fema_500_flood_plain_2007` | Polygon | Which places were in the 2007 FEMA 500-year flood plain? |
+| `pwd_gsi_planning_districts` | `environment/pwd_gsi_planning_districts` | Polygon | Which green stormwater planning district covers an area? |
+| `pwd_gsi_private_regs` | `environment/pwd_gsi_private_regs` | Point | Where are private projects built under the stormwater regulations? |
+| `pwd_gsi_private_retrofit` | `environment/pwd_gsi_private_retrofit` | Point | Where are private stormwater retrofit projects? |
+| `pwd_gsi_public_points` | `environment/pwd_gsi_public_points` | Point | Where are public green stormwater projects? |
+| `pwd_gsi_public_streets` | `environment/pwd_gsi_public_streets` | Line | Which streets have public green stormwater projects? |
+| `energy_benchmarking_reported_2024` | `environment/energy_benchmarking_reported_2024` | Point | What energy use did large buildings report for 2024? |
+| `energy_benchmarking_not_reported_2024` | `environment/energy_benchmarking_not_reported_2024` | Point | Which large buildings did not report energy use for 2024? |
+| `energy_benchmarking_reported_2023` | `environment/energy_benchmarking_reported_2023` | Point | What energy use did large buildings report for 2023? |
+| `energy_benchmarking_not_reported_2023` | `environment/energy_benchmarking_not_reported_2023` | Point | Which large buildings did not report energy use for 2023? |
+| `energy_benchmarking_reported_2022` | `environment/energy_benchmarking_reported_2022` | Point | What energy use did large buildings report for 2022? |
+| `energy_benchmarking_not_reported_2022` | `environment/energy_benchmarking_not_reported_2022` | Point | Which large buildings did not report energy use for 2022? |
+| `energy_benchmarking_reported_2021` | `environment/energy_benchmarking_reported_2021` | Point | What energy use did large buildings report for 2021? |
+| `energy_benchmarking_not_reported_2021` | `environment/energy_benchmarking_not_reported_2021` | Point | Which large buildings did not report energy use for 2021? |
+| `energy_benchmarking_reported_2020` | `environment/energy_benchmarking_reported_2020` | Point | What energy use did large buildings report for 2020? |
+| `energy_benchmarking_not_reported_2020` | `environment/energy_benchmarking_not_reported_2020` | Point | Which large buildings did not report energy use for 2020? |
+| `energy_benchmarking_reported_2019` | `environment/energy_benchmarking_reported_2019` | Point | What energy use did large buildings report for 2019? |
+| `energy_benchmarking_not_reported_2019` | `environment/energy_benchmarking_not_reported_2019` | Point | Which large buildings did not report energy use for 2019? |
+| `energy_benchmarking_reported_2018` | `environment/energy_benchmarking_reported_2018` | Point | What energy use did large buildings report for 2018? |
+| `energy_benchmarking_not_reported_2018` | `environment/energy_benchmarking_not_reported_2018` | Point | Which large buildings did not report energy use for 2018? |
+| `litter_index_blocks` | `environment/litter_index_blocks` | Line | How littered is each block? |
+| `litter_index_neighborhoods` | `environment/litter_index_neighborhoods` | Polygon | How littered is each neighborhood? |
+| `pwd_major_watersheds` | `environment/pwd_major_watersheds` | Polygon | Which major watershed drains a place in Philadelphia? |
+| `pwd_major_watersheds_regional` | `environment/pwd_major_watersheds_regional` | Polygon | Which major watershed drains a place in the region? |
+| `ppr_tree_canopy_change` | `environment/ppr_tree_canopy_change` | Polygon | Where did tree canopy grow or shrink from 2008 to 2018? |
+| `pwd_parcels` | `property/pwd_parcels` | Polygon | What is the stormwater billing parcel of an address? |
+| `pwd_rain_barrels` | `environment/pwd_rain_barrels` | Point | Where has PWD installed rain barrels? |
+| `pwd_rain_check_sites` | `environment/pwd_rain_check_sites` | Point | Where are the Rain Check installations? |
+| `pwd_rain_gauges` | `environment/pwd_rain_gauges` | Point | Where are the PWD rain gauges? |
+| `pwd_stormwater_practices` | `environment/pwd_stormwater_practices` | Polygon | Where are the stormwater management practices and what type is each? |
+| `pwd_stormwater_outfalls` | `environment/pwd_stormwater_outfalls` | Point | Where are the stormwater outfalls? |
+| `pwd_soak_it_up_sites` | `environment/pwd_soak_it_up_sites` | Point | Where did PWD give Soak It Up grants? |
+| `watercourses_protected_lines` | `environment/watercourses_protected_lines` | Line | Which streams are designated for protection? |
+| `watercourses_protected_polygons` | `environment/watercourses_protected_polygons` | Polygon | Which water bodies are designated for protection? |
+| `free_meal_sites` | `health_human_services/free_meal_sites` | Point | Where can people get free food and meals? |
+| `ppr_playstreets` | `health_human_services/ppr_playstreets` | Point | Where are the Playstreets? |
+| `ppr_playstreets_centerline` | `health_human_services/ppr_playstreets_centerline` | Line | Which street segments are Playstreets? |
+| `vision_zero_high_injury_network` | `transportation/vision_zero_high_injury_network` | Line | Which streets are on the Vision Zero High Injury Network? |
+| `crashes_2020_2024` | `public_safety/crashes_2020_2024` | Point | Where did traffic crashes happen from 2020 to 2024? |
+| `crashes_2019_2023` | `public_safety/crashes_2019_2023` | Point | Where did traffic crashes happen from 2019 to 2023? |
+| `crashes_2018_2022` | `public_safety/crashes_2018_2022` | Point | Where did traffic crashes happen from 2018 to 2022? |
+| `crashes_2016_2020` | `public_safety/crashes_2016_2020` | Point | Where did traffic crashes happen from 2016 to 2020? |
+| `ops_grant_awards` | `public_safety/ops_grant_awards` | Point | Which organizations got anti-violence and overdose prevention grants? |
+| `ops_grant_service_areas` | `public_safety/ops_grant_service_areas` | Polygon | Which areas do the anti-violence and overdose prevention grants serve? |
+| `hex_traffic_calming` | `transportation/hex_traffic_calming` | Polygon | Where do traffic calming devices cluster? |
+| `clip_vacant_lot_cleanups` | `property/clip_vacant_lot_cleanups` | Polygon | Which vacant lots has CLIP cleaned? |
 
 A collection's files sit under its path: `<path>/<collection>.parquet`.
 

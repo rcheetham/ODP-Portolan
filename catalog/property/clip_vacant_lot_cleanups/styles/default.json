@@ -1,0 +1,34 @@
+{
+  "version": 8,
+  "name": "Simple Style",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../clip_vacant_lot_cleanups.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 14
+    }
+  },
+  "layers": [
+    {
+      "id": "clip_vacant_lot_cleanups-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "clip_vacant_lot_cleanups",
+      "paint": {
+        "fill-color": "#4c78a8",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "clip_vacant_lot_cleanups-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "clip_vacant_lot_cleanups",
+      "paint": {
+        "line-color": "#023047",
+        "line-width": 1
+      }
+    }
+  ]
+}
