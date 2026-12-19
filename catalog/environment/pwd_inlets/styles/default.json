@@ -1,0 +1,26 @@
+{
+  "version": 8,
+  "name": "Simple Style",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../pwd_inlets.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 14
+    }
+  },
+  "layers": [
+    {
+      "id": "pwd_inlets-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "pwd_inlets",
+      "paint": {
+        "circle-color": "#2a9d8f",
+        "circle-radius": 4.5,
+        "circle-stroke-color": "#ffffff",
+        "circle-stroke-width": 0.5
+      }
+    }
+  ]
+}

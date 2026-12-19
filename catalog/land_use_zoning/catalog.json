@@ -109,6 +109,48 @@
       "href": "./zoning_steep_slope/collection.json",
       "type": "application/json",
       "title": "Zoning Steep Slope Protected Area"
+    },
+    {
+      "rel": "child",
+      "href": "./li_case_investigations/collection.json",
+      "type": "application/json",
+      "title": "Licenses and Inspections: Case Investigations"
+    },
+    {
+      "rel": "child",
+      "href": "./li_complaints/collection.json",
+      "type": "application/json",
+      "title": "Licenses and Inspections Complaints"
+    },
+    {
+      "rel": "child",
+      "href": "./li_clean_seal/collection.json",
+      "type": "application/json",
+      "title": "Licenses and Inspections Clean and Seal"
+    },
+    {
+      "rel": "child",
+      "href": "./li_appeals/collection.json",
+      "type": "application/json",
+      "title": "L&I Appeals"
+    },
+    {
+      "rel": "child",
+      "href": "./li_board_decisions/collection.json",
+      "type": "application/json",
+      "title": "L&I Board Decisions"
+    },
+    {
+      "rel": "child",
+      "href": "./li_court_appeals/collection.json",
+      "type": "application/json",
+      "title": "L&I Court Appeals"
+    },
+    {
+      "rel": "child",
+      "href": "./li_trade_licenses/collection.json",
+      "type": "application/json",
+      "title": "Licenses and Inspections Trade Licenses"
     }
   ],
   "updated": "2026-12-18T21:57:53Z"

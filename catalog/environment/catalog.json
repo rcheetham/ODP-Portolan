@@ -259,6 +259,24 @@
       "href": "./ppr_spraygrounds/collection.json",
       "type": "application/json",
       "title": "PPR Spraygrounds"
+    },
+    {
+      "rel": "child",
+      "href": "./streets_code_violation_notices/collection.json",
+      "type": "application/json",
+      "title": "Streets Dept Code Violation Notices"
+    },
+    {
+      "rel": "child",
+      "href": "./pwd_inlets/collection.json",
+      "type": "application/json",
+      "title": "Water Inlets"
+    },
+    {
+      "rel": "child",
+      "href": "./big_belly_trash_bin_usage/collection.json",
+      "type": "application/json",
+      "title": "Big Belly Trash Bin Usage"
     }
   ],
   "updated": "2026-12-18T21:57:53Z"

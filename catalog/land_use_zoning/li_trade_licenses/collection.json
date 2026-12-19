@@ -1,0 +1,114 @@
+{
+  "type": "Collection",
+  "id": "li_trade_licenses",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "title": "Licenses and Inspections Trade Licenses",
+  "description": "Information regarding individuals who have applied for trades licenses such as General Contractor, Master Plumber, and more. Information includes the individual's name, license number, license status, issue date, expiration date, company name, and revenue code.\n\nSource: [Licenses and Inspections Trade Licenses](https://opendataphilly.org/datasets/licenses-and-inspections-trade-licenses/) on OpenDataPhilly.",
+  "keywords": [
+    "Planning / Zoning",
+    "Real Estate / Land Records"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Land Use and Zoning"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://phl.carto.com/api/v2/sql?q=SELECT%20*%20FROM%20trade_licenses",
+      "type": "text/html",
+      "title": "Source Carto table: trade_licenses"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/licenses-and-inspections-trade-licenses/",
+      "type": "text/html",
+      "title": "Original source"
+    }
+  ],
+  "assets": {
+    "li_trade_licenses": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_trade_licenses/li_trade_licenses.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Licenses and Inspections Trade Licenses",
+      "roles": [
+        "data"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  }
+}

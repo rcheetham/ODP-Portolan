@@ -187,6 +187,12 @@
       "href": "./wmof_traffic_box/collection.json",
       "type": "application/json",
       "title": "World Meeting of Families Traffic Box"
+    },
+    {
+      "rel": "child",
+      "href": "./ppd_car_ped_stops/collection.json",
+      "type": "application/json",
+      "title": "Vehicle & Pedestrian Investigations"
     }
   ],
   "updated": "2026-12-18T21:57:53Z"

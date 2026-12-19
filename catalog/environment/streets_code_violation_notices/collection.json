@@ -1,0 +1,156 @@
+{
+  "type": "Collection",
+  "id": "streets_code_violation_notices",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://schemas.portolan-sdi.org/incubating/partition/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/storage/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "Streets Dept Code Violation Notices",
+  "description": "A code violation notice is issued from the Streets Department when a person has violated one or more codes in the City of Philadelphia or violated one or more Streets Department rules and regulations. Addresses have been generalized to the hundred-block level. The dataset does not include all notices, because some are issued as paper tickets.\n\nSource: [Streets Dept Code Violation Notices](https://opendataphilly.org/datasets/streets-code-violation-notices/) on OpenDataPhilly.\n\nOne GeoParquet file per year of `date_added`. Read every year at once with the glob `s3://opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=*/streets_code_violation_notices.parquet`.",
+  "keywords": [
+    "Environment",
+    "Real Estate / Land Records"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Environment"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://phl.carto.com/api/v2/sql?q=SELECT%20*%20FROM%20streets_code_violation_notices",
+      "type": "text/html",
+      "title": "Source Carto table: streets_code_violation_notices"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/streets-code-violation-notices/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/streets_code_violation_notices.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "streets_code_violation_notices"
+      ]
+    }
+  ],
+  "assets": {
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "streets_code_violation_notices-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/streets_code_violation_notices.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "streets_code_violation_notices (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "partition:scheme": "hive",
+  "partition:strategy": "temporal",
+  "partition:keys": [
+    {
+      "name": "year",
+      "type": "int32",
+      "description": "Year of `date_added`. Null for rows without one."
+    }
+  ],
+  "partition:glob": "s3://opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=*/streets_code_violation_notices.parquet",
+  "storage:schemes": {
+    "sourcecoop": {
+      "type": "custom-s3",
+      "platform": "https://data.source.coop",
+      "bucket": "opendataphilly",
+      "region": "us-west-2"
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "streets_code_violation_notices"
+  ]
+}

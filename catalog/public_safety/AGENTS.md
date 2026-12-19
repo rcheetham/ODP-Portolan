@@ -30,3 +30,4 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [World Meeting of Families Secure Perimeter](wmof_secure_perimeter/README.md) | `wmof_secure_perimeter` | [AGENTS.md](wmof_secure_perimeter/AGENTS.md) |
 | [World Meeting of Families Secure Vehicle Perimeter](wmof_secure_vehicle_perimeter/README.md) | `wmof_secure_vehicle_perimeter` | [AGENTS.md](wmof_secure_vehicle_perimeter/AGENTS.md) |
 | [World Meeting of Families Traffic Box](wmof_traffic_box/README.md) | `wmof_traffic_box` | [AGENTS.md](wmof_traffic_box/AGENTS.md) |
+| [Vehicle & Pedestrian Investigations](ppd_car_ped_stops/README.md) | `ppd_car_ped_stops` | [AGENTS.md](ppd_car_ped_stops/AGENTS.md) |

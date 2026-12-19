@@ -1,0 +1,157 @@
+{
+  "type": "Collection",
+  "id": "li_complaints",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://schemas.portolan-sdi.org/incubating/partition/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/storage/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "Licenses and Inspections Complaints",
+  "description": "Complaints that were entered via 311 or by an individual in the department. Each row in the table represents a single call. Calls are sometimes bunched into one complaint, all sharing the same unique number.\n\nSource: [Licenses and Inspections Complaints](https://opendataphilly.org/datasets/licenses-and-inspections-complaints/) on OpenDataPhilly.\n\nOne GeoParquet file per year of `complaintdate`. Read every year at once with the glob `s3://opendataphilly/odp-portolan/land_use_zoning/li_complaints/year=*/li_complaints.parquet`.",
+  "keywords": [
+    "Planning / Zoning",
+    "Real Estate / Land Records",
+    "Environment"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Land Use and Zoning"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://phl.carto.com/api/v2/sql?q=SELECT%20*%20FROM%20complaints",
+      "type": "text/html",
+      "title": "Source Carto table: complaints"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/licenses-and-inspections-complaints/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_complaints/li_complaints.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "li_complaints"
+      ]
+    }
+  ],
+  "assets": {
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "li_complaints-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_complaints/li_complaints.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "li_complaints (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "partition:scheme": "hive",
+  "partition:strategy": "temporal",
+  "partition:keys": [
+    {
+      "name": "year",
+      "type": "int32",
+      "description": "Year of `complaintdate`. Null for rows without one."
+    }
+  ],
+  "partition:glob": "s3://opendataphilly/odp-portolan/land_use_zoning/li_complaints/year=*/li_complaints.parquet",
+  "storage:schemes": {
+    "sourcecoop": {
+      "type": "custom-s3",
+      "platform": "https://data.source.coop",
+      "bucket": "opendataphilly",
+      "region": "us-west-2"
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "li_complaints"
+  ]
+}

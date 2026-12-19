@@ -36,6 +36,14 @@
       "frequency_source": "https://opendataphilly.org/datasets/big-belly-waste-baskets-trash-bins/",
       "min_days": 7
     },
+    "big_belly_trash_bin_usage": {
+      "kind": "table",
+      "update_frequency": "as needed",
+      "frequency_source": "https://opendataphilly.org/datasets/big-belly-trash-bin-usage/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "big_belly_trash_bin_usage"
+    },
     "bike_network": {
       "service": "Bike_Network",
       "kind": "layer",
@@ -77,6 +85,58 @@
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/business-improvement-districts/",
       "min_days": 7
+    },
+    "campfin_balances": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/campaign-finance-reports/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "campfin_balances"
+    },
+    "campfin_contributions": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/campaign-finance-reports/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "campfin_contributions",
+      "mode": "yearly",
+      "date_col": "transaction_date"
+    },
+    "campfin_expenditures": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/campaign-finance-reports/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "campfin_expenditures"
+    },
+    "campfin_summary": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/campaign-finance-reports/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "campfin_summary"
+    },
+    "campfin_transactions": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/campaign-finance-reports/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "campfin_transactions",
+      "mode": "yearly",
+      "date_col": "transaction_date"
+    },
+    "campfin_unpaid_debts": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/campaign-finance-reports/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "campfin_unpaid_debts"
     },
     "catalyst_fund": {
       "service": "catalyst_fund",
@@ -175,6 +235,14 @@
       "update_frequency": "as needed",
       "frequency_source": "https://opendataphilly.org/datasets/choice-neighborhoods/",
       "min_days": 7
+    },
+    "city_employee_earnings": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/city-employee-earnings/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "employee_earnings"
     },
     "city_facilities": {
       "service": "City_Facilities_pub",
@@ -847,12 +915,28 @@
       "frequency_source": "https://opendataphilly.org/datasets/lead-paint-certs/",
       "min_days": 7
     },
+    "li_appeals": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-appeals-of-code-violations-and-permit-refusals/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "appeals"
+    },
     "li_bee_investigations": {
       "service": "bee_case_investigations",
       "kind": "layer",
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-bee-investigations/",
       "min_days": 7
+    },
+    "li_board_decisions": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-appeals-of-code-violations-and-permit-refusals/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "board_decisions"
     },
     "li_building_cert_summary": {
       "service": "BUILDING_CERT_SUMMARY",
@@ -889,6 +973,50 @@
       "min_days": 7,
       "source": "carto",
       "table": "business_licenses"
+    },
+    "li_case_investigations": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-case-investigations/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "case_investigations",
+      "mode": "yearly",
+      "date_col": "investigationcompleted"
+    },
+    "li_clean_seal": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-clean-and-seal/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "clean_seal"
+    },
+    "li_com_act_licenses": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-commercial-activity-licenses/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "com_act_licenses"
+    },
+    "li_complaints": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-complaints/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "complaints",
+      "mode": "yearly",
+      "date_col": "complaintdate"
+    },
+    "li_court_appeals": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-appeals-of-code-violations-and-permit-refusals/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "court_appeals"
     },
     "li_demolitions": {
       "kind": "layer",
@@ -986,6 +1114,14 @@
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/certified-for-rental-suitability/",
       "min_days": 7
+    },
+    "li_trade_licenses": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-trade-licenses/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "trade_licenses"
     },
     "li_unsafe": {
       "kind": "layer",
@@ -1228,6 +1364,16 @@
         "extent": true
       }
     },
+    "ppd_car_ped_stops": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/vehicle-pedestrian-investigations/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "car_ped_stops",
+      "mode": "yearly",
+      "date_col": "datetimeoccur"
+    },
     "ppd_complainant_demographics": {
       "kind": "table",
       "update_frequency": "monthly",
@@ -1400,6 +1546,14 @@
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/pwd-geotechnical-tests/",
       "min_days": 7
+    },
+    "pwd_inlets": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pwd-water-inlets/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "inlets"
     },
     "pwd_sewersheds": {
       "service": "Sewersheds",
@@ -1733,6 +1887,16 @@
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/street-poles/",
       "min_days": 7
+    },
+    "streets_code_violation_notices": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/streets-code-violation-notices/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "streets_code_violation_notices",
+      "mode": "yearly",
+      "date_col": "date_added"
     },
     "streets_composite": {
       "service": "composite",

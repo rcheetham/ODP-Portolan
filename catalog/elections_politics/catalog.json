@@ -67,6 +67,42 @@
       "href": "./election_turnout_division/collection.json",
       "type": "application/json",
       "title": "Voter Election Registration and Turnout (by division)"
+    },
+    {
+      "rel": "child",
+      "href": "./campfin_transactions/collection.json",
+      "type": "application/json",
+      "title": "Campaign Finance: All transactions"
+    },
+    {
+      "rel": "child",
+      "href": "./campfin_contributions/collection.json",
+      "type": "application/json",
+      "title": "Campaign Finance: Contributions"
+    },
+    {
+      "rel": "child",
+      "href": "./campfin_expenditures/collection.json",
+      "type": "application/json",
+      "title": "Campaign Finance: Expenditures"
+    },
+    {
+      "rel": "child",
+      "href": "./campfin_unpaid_debts/collection.json",
+      "type": "application/json",
+      "title": "Campaign Finance: Unpaid debts"
+    },
+    {
+      "rel": "child",
+      "href": "./campfin_balances/collection.json",
+      "type": "application/json",
+      "title": "Campaign Finance: Balances"
+    },
+    {
+      "rel": "child",
+      "href": "./campfin_summary/collection.json",
+      "type": "application/json",
+      "title": "Campaign Finance: Summary of each filer"
     }
   ],
   "updated": "2026-12-18T20:12:33Z"

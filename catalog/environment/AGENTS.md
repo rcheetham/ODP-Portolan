@@ -42,3 +42,6 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [PPR Playgrounds](ppr_playgrounds/README.md) | `ppr_playgrounds` | [AGENTS.md](ppr_playgrounds/AGENTS.md) |
 | [PPR Properties](ppr_properties/README.md) | `ppr_properties` | [AGENTS.md](ppr_properties/AGENTS.md) |
 | [PPR Spraygrounds](ppr_spraygrounds/README.md) | `ppr_spraygrounds` | [AGENTS.md](ppr_spraygrounds/AGENTS.md) |
+| [Streets Dept Code Violation Notices](streets_code_violation_notices/README.md) | `streets_code_violation_notices` | [AGENTS.md](streets_code_violation_notices/AGENTS.md) |
+| [Water Inlets](pwd_inlets/README.md) | `pwd_inlets` | [AGENTS.md](pwd_inlets/AGENTS.md) |
+| [Big Belly Trash Bin Usage](big_belly_trash_bin_usage/README.md) | `big_belly_trash_bin_usage` | [AGENTS.md](big_belly_trash_bin_usage/AGENTS.md) |

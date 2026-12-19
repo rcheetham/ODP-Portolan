@@ -38,5 +38,7 @@ Building demolitions and business licenses. The datasets are listed under [Econo
 | [Licenses and Inspections District Offices](li_district_offices/README.md) | `li_district_offices` | [AGENTS.md](li_district_offices/AGENTS.md) |
 | [Licenses and Inspections: Outstanding Fees and Fines](li_outstanding_fees/README.md) | `li_outstanding_fees` | [AGENTS.md](li_outstanding_fees/AGENTS.md) |
 | [Commerce Safety and Emergency Grants by Hex Bin](hex_commerce_safety_grants/README.md) | `hex_commerce_safety_grants` | [AGENTS.md](hex_commerce_safety_grants/AGENTS.md) |
+| [Licenses and Inspections Commercial Activity Licenses](li_com_act_licenses/README.md) | `li_com_act_licenses` | [AGENTS.md](li_com_act_licenses/AGENTS.md) |
+| [City Employee Earnings](city_employee_earnings/README.md) | `city_employee_earnings` | [AGENTS.md](city_employee_earnings/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

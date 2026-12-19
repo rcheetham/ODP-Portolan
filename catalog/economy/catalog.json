@@ -235,6 +235,18 @@
       "href": "./hex_commerce_safety_grants/collection.json",
       "type": "application/json",
       "title": "Commerce Safety and Emergency Grants by Hex Bin"
+    },
+    {
+      "rel": "child",
+      "href": "./li_com_act_licenses/collection.json",
+      "type": "application/json",
+      "title": "Licenses and Inspections Commercial Activity Licenses"
+    },
+    {
+      "rel": "child",
+      "href": "./city_employee_earnings/collection.json",
+      "type": "application/json",
+      "title": "City Employee Earnings"
     }
   ],
   "updated": "2026-12-18T21:57:53Z"

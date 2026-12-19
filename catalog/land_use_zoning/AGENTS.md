@@ -17,3 +17,10 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [Registered Community Organizations (RCO) Boundaries](zoning_rco/README.md) | `zoning_rco` | [AGENTS.md](zoning_rco/AGENTS.md) |
 | [Sidewalk Cafe By-Right Area](sidewalk_cafe_by_right_area/README.md) | `sidewalk_cafe_by_right_area` | [AGENTS.md](sidewalk_cafe_by_right_area/AGENTS.md) |
 | [Zoning Steep Slope Protected Area](zoning_steep_slope/README.md) | `zoning_steep_slope` | [AGENTS.md](zoning_steep_slope/AGENTS.md) |
+| [Licenses and Inspections: Case Investigations](li_case_investigations/README.md) | `li_case_investigations` | [AGENTS.md](li_case_investigations/AGENTS.md) |
+| [Licenses and Inspections Complaints](li_complaints/README.md) | `li_complaints` | [AGENTS.md](li_complaints/AGENTS.md) |
+| [Licenses and Inspections Clean and Seal](li_clean_seal/README.md) | `li_clean_seal` | [AGENTS.md](li_clean_seal/AGENTS.md) |
+| [L&I Appeals](li_appeals/README.md) | `li_appeals` | [AGENTS.md](li_appeals/AGENTS.md) |
+| [L&I Board Decisions](li_board_decisions/README.md) | `li_board_decisions` | [AGENTS.md](li_board_decisions/AGENTS.md) |
+| [L&I Court Appeals](li_court_appeals/README.md) | `li_court_appeals` | [AGENTS.md](li_court_appeals/AGENTS.md) |
+| [Licenses and Inspections Trade Licenses](li_trade_licenses/README.md) | `li_trade_licenses` | [AGENTS.md](li_trade_licenses/AGENTS.md) |
