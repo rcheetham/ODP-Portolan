@@ -158,8 +158,8 @@
       "roles": [
         "thumbnail"
       ],
-      "file:size": 288832,
-      "file:checksum": "12205648b26a2daecba2fda42fb5acb07aba5cf8cb5217e4be4e7d959d149894ec60"
+      "file:size": 253312,
+      "file:checksum": "122067615cc29eda3536b87ff76229cd0649e625bbea465373213a5ed2592c39fa9b"
     }
   },
   "table:primary_geometry": "geometry",

@@ -196,8 +196,8 @@
     "thumbnail": {
       "href": "./council_districts_2024.thumb.jpg",
       "type": "image/jpeg",
-      "file:size": 248229,
-      "file:checksum": "12207e5989ead1401adbc727b60999fbbce69cd56fb8514c990f00de5631002188a5",
+      "file:size": 212405,
+      "file:checksum": "122069763c0a647f7025d3b96f2fd3dffdfb90e07ad23de2c23ddc1c5258e2543346",
       "roles": [
         "thumbnail"
       ],

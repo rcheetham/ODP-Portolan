@@ -222,8 +222,8 @@
     "thumbnail": {
       "href": "./zoning_overlays.thumb.jpg",
       "type": "image/jpeg",
-      "file:size": 286855,
-      "file:checksum": "12203fb274fc2aa50bfa7709c26ce1aae8d3832230558b0b76b7b4835df2284231be",
+      "file:size": 254014,
+      "file:checksum": "122041d8261e18a5c993674d88828e60a7db72a81b942540508eb455d2322120caf7",
       "roles": [
         "thumbnail"
       ],

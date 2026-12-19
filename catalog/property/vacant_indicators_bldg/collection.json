@@ -222,8 +222,8 @@
     "thumbnail": {
       "href": "./vacant_indicators_bldg.thumb.jpg",
       "type": "image/jpeg",
-      "file:size": 216623,
-      "file:checksum": "12204efc27e5750340b5e1e0d40b6a4f5b732c8450dd267f68910bd6bf2566ca89af",
+      "file:size": 201886,
+      "file:checksum": "12202bbe7193b11f874ba15a0908cde2cbcb0a6425a3099d14e9f1f4e3f63f569640",
       "roles": [
         "thumbnail"
       ],

@@ -222,8 +222,8 @@
     "thumbnail": {
       "href": "./zoning_basedistricts.thumb.jpg",
       "type": "image/jpeg",
-      "file:size": 364735,
-      "file:checksum": "12203e5cce88f7dc6dcbc0752f007c3252a195a0bb48939f61e38dba97507433cdbe",
+      "file:size": 361036,
+      "file:checksum": "12209ba7f57ba43343b165a49e23916013aadcc44c2c2bcdde1045a999fe28a20f94",
       "roles": [
         "thumbnail"
       ],

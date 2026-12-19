@@ -222,8 +222,8 @@
     "thumbnail": {
       "href": "./land_use.thumb.jpg",
       "type": "image/jpeg",
-      "file:size": 338174,
-      "file:checksum": "1220f0a71eb1bbe463ac6e89ff141136ecfc851110cf9f4a53212e8a438f913d2e76",
+      "file:size": 339253,
+      "file:checksum": "1220cdd02fc418d47131b5ee53781d561cc842302e8e13c23fd4b6b5f7d5679ef500",
       "roles": [
         "thumbnail"
       ],
