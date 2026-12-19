@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "L&I Board Decisions",
   "description": "The Department of Licenses and Inspections accepts appeals of violations, refusals, revocations and denials to the Board of Building Standards, the L&I Review Board and the Zoning Board of Adjustment. This collection holds the decisions of the appeal boards (LIRB, ZBA, BBS).\n\nSource: [L&I Board Decisions](https://opendataphilly.org/datasets/licenses-and-inspections-appeals-of-code-violations-and-permit-refusals/) on OpenDataPhilly.",
@@ -46,8 +47,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-19T19:59:17Z",
+          "2026-12-19T19:59:17Z"
         ]
       ]
     }
@@ -102,7 +103,17 @@
       "title": "L&I Board Decisions",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-19",
+      "created": "2026-12-19T19:59:17Z",
+      "odp:source_updated": "2026-12-19T19:59:17Z",
+      "table:row_count": 55462,
+      "odp:content_hash": "510792605690965218211645:55462",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 1265431,
+      "file:checksum": "1220997bb5363ca198fb936969a317a561f09f7dcd6c12ce9d5fc854a1acd5cfdbe1"
     },
     "documentation": {
       "href": "./README.md",
@@ -111,5 +122,69 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-19",
+  "updated": "2026-12-19T19:59:17Z",
+  "odp:source_updated": "2026-12-19T19:59:17Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-appeals-of-code-violations-and-permit-refusals/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "objectid",
+      "type": "int32"
+    },
+    {
+      "name": "internaljobid",
+      "type": "int32"
+    },
+    {
+      "name": "appealnumber",
+      "type": "string"
+    },
+    {
+      "name": "meetingitemnumber",
+      "type": "string"
+    },
+    {
+      "name": "scheduleddate",
+      "type": "timestamp[us, tz=Etc/UTC]"
+    },
+    {
+      "name": "meetingstatus",
+      "type": "string"
+    },
+    {
+      "name": "decision",
+      "type": "string"
+    },
+    {
+      "name": "meetingremarks",
+      "type": "string"
+    },
+    {
+      "name": "location",
+      "type": "string"
+    },
+    {
+      "name": "decisiondate",
+      "type": "timestamp[us, tz=Etc/UTC]"
+    },
+    {
+      "name": "systemofrecord",
+      "type": "string"
+    },
+    {
+      "name": "council_district",
+      "type": "string"
+    },
+    {
+      "name": "posse_jobid",
+      "type": "string"
+    }
+  ],
+  "table:row_count": 55462
 }

@@ -7,7 +7,8 @@
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://schemas.portolan-sdi.org/incubating/partition/v1.0.0/schema.json",
-    "https://stac-extensions.github.io/storage/v2.0.0/schema.json"
+    "https://stac-extensions.github.io/storage/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Campaign Finance: Contributions",
   "description": "Campaign finance reports from 2019 to the present, filed by candidates and political committees for Philadelphia elections, about their contributions, expenditures and debt. This collection holds the contributions table.\n\nSource: [Campaign Finance: Contributions](https://opendataphilly.org/datasets/campaign-finance-reports/) on OpenDataPhilly.\n\nOne Parquet file per year of `transaction_date`. Read every year at once with the glob `s3://opendataphilly/odp-portolan/elections_politics/campfin_contributions/year=*/campfin_contributions.parquet`.",
@@ -46,8 +47,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-19T19:59:17Z",
+          "2026-12-19T19:59:17Z"
         ]
       ]
     }
@@ -102,6 +103,150 @@
       "roles": [
         "documentation"
       ]
+    },
+    "campfin_contributions-2019": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Campaign Finance: Contributions, 2019",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/campfin_contributions/year=2019/campfin_contributions.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T19:59:17Z",
+      "odp:source_updated": null,
+      "table:row_count": 224934,
+      "odp:content_hash": "2073894657471996598549806:224934",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 5147318,
+      "file:checksum": "122018531a1752865e2b519e08a1311565fe22c98844d3504a8c9221c5f3dae97c98"
+    },
+    "campfin_contributions-2020": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Campaign Finance: Contributions, 2020",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/campfin_contributions/year=2020/campfin_contributions.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T19:59:17Z",
+      "odp:source_updated": null,
+      "table:row_count": 113879,
+      "odp:content_hash": "1050829372285877863994976:113879",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 2456286,
+      "file:checksum": "12200d95b3dfcbb73feada4a7ce504c0b78cb1d616756d6bd47aed2e4925ed41e637"
+    },
+    "campfin_contributions-2021": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Campaign Finance: Contributions, 2021",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/campfin_contributions/year=2021/campfin_contributions.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T19:59:17Z",
+      "odp:source_updated": null,
+      "table:row_count": 155072,
+      "odp:content_hash": "1429910947259817160027090:155072",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 3433437,
+      "file:checksum": "122074724afafc158d98bd2b98ec22f9501f8600c52f496b390b0146451fc8c32ffc"
+    },
+    "campfin_contributions-2022": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Campaign Finance: Contributions, 2022",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/campfin_contributions/year=2022/campfin_contributions.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T19:59:17Z",
+      "odp:source_updated": null,
+      "table:row_count": 162980,
+      "odp:content_hash": "1504493901939305949875966:162980",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 3480331,
+      "file:checksum": "122036f5ae122e81367e5e1045b60458d2907bb1697c397c6e5d242b6029766790a1"
+    },
+    "campfin_contributions-2023": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Campaign Finance: Contributions, 2023",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/campfin_contributions/year=2023/campfin_contributions.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T19:59:17Z",
+      "odp:source_updated": null,
+      "table:row_count": 222375,
+      "odp:content_hash": "2043836874601125684812674:222375",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 4992715,
+      "file:checksum": "1220a10deb96a902bb244412d64d13819030d793f71fc26ebe3420d7d7509f741b1f"
+    },
+    "campfin_contributions-2024": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Campaign Finance: Contributions, 2024",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/campfin_contributions/year=2024/campfin_contributions.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T19:59:17Z",
+      "odp:source_updated": null,
+      "table:row_count": 126615,
+      "odp:content_hash": "1167132032950479453704171:126615",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 2870214,
+      "file:checksum": "1220c7ed62a4671771fd1b1feaf4d7df696030b706c7a2353c0ef558ef5153e33e91"
+    },
+    "campfin_contributions-2025": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Campaign Finance: Contributions, 2025",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/campfin_contributions/year=2025/campfin_contributions.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T19:59:17Z",
+      "odp:source_updated": null,
+      "table:row_count": 170592,
+      "odp:content_hash": "1572312901138729777151422:170592",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 3880592,
+      "file:checksum": "1220064efe8c3d5f35aab05d432f6b66b68ebefd45b0ca54e73ab4b6f5c5d422364d"
+    },
+    "campfin_contributions-2026": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Campaign Finance: Contributions, 2026",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/campfin_contributions/year=2026/campfin_contributions.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T19:59:17Z",
+      "odp:source_updated": null,
+      "table:row_count": 89646,
+      "odp:content_hash": "825367470804393394099461:89646",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 1991861,
+      "file:checksum": "1220eccf2e2073b8e3a46fd81452d96dfd8930a48b0e7391b4f6922a57c2dbf69bc2"
     }
   },
   "partition:scheme": "hive",
@@ -121,5 +266,334 @@
       "bucket": "opendataphilly",
       "region": "us-west-2"
     }
-  }
+  },
+  "version": "2026-12-19",
+  "updated": "2026-12-19T19:59:17Z",
+  "odp:source_updated": null,
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/campaign-finance-reports/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int64"
+    },
+    {
+      "name": "objectid",
+      "type": "int32"
+    },
+    {
+      "name": "transaction_id",
+      "type": "int32"
+    },
+    {
+      "name": "transaction_date",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "transaction_type",
+      "type": "string"
+    },
+    {
+      "name": "transaction_amount",
+      "type": "int32"
+    },
+    {
+      "name": "transaction_description",
+      "type": "string"
+    },
+    {
+      "name": "description_type",
+      "type": "string"
+    },
+    {
+      "name": "filer_name",
+      "type": "string"
+    },
+    {
+      "name": "filer_type",
+      "type": "string"
+    },
+    {
+      "name": "filer_local_flag",
+      "type": "string"
+    },
+    {
+      "name": "filer_local_flag_desc",
+      "type": "string"
+    },
+    {
+      "name": "pa_pac_registry_name",
+      "type": "string"
+    },
+    {
+      "name": "pa_pac_registry_type",
+      "type": "string"
+    },
+    {
+      "name": "likely_unaffiliated",
+      "type": "string"
+    },
+    {
+      "name": "donor_name",
+      "type": "string"
+    },
+    {
+      "name": "donor_type",
+      "type": "string"
+    },
+    {
+      "name": "donor_type_detail",
+      "type": "string"
+    },
+    {
+      "name": "donor_local_flag",
+      "type": "int32"
+    },
+    {
+      "name": "donor_local_flag_desc",
+      "type": "string"
+    },
+    {
+      "name": "report_year",
+      "type": "int32"
+    },
+    {
+      "name": "report_election_date",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "election_type",
+      "type": "string"
+    },
+    {
+      "name": "filer_id",
+      "type": "int32"
+    },
+    {
+      "name": "filer_city",
+      "type": "string"
+    },
+    {
+      "name": "filer_state",
+      "type": "string"
+    },
+    {
+      "name": "filer_zip",
+      "type": "string"
+    },
+    {
+      "name": "filer_actv_cand_flag",
+      "type": "string"
+    },
+    {
+      "name": "filer_actv_city_cand_flag",
+      "type": "string"
+    },
+    {
+      "name": "filer_actv_city_cand_desg_flag",
+      "type": "string"
+    },
+    {
+      "name": "filer_candidate_name",
+      "type": "string"
+    },
+    {
+      "name": "candidate_office",
+      "type": "string"
+    },
+    {
+      "name": "office_level",
+      "type": "string"
+    },
+    {
+      "name": "multiple_offices_flag",
+      "type": "string"
+    },
+    {
+      "name": "candidate_party",
+      "type": "string"
+    },
+    {
+      "name": "candidate_district_num",
+      "type": "string"
+    },
+    {
+      "name": "candidate_district_name",
+      "type": "string"
+    },
+    {
+      "name": "candidate_incumbency",
+      "type": "string"
+    },
+    {
+      "name": "candidate_election_outcome",
+      "type": "string"
+    },
+    {
+      "name": "candidate_endorsement",
+      "type": "string"
+    },
+    {
+      "name": "donor_id",
+      "type": "int32"
+    },
+    {
+      "name": "donor_name_std",
+      "type": "string"
+    },
+    {
+      "name": "donor_filer_id",
+      "type": "int32"
+    },
+    {
+      "name": "donor_city",
+      "type": "string"
+    },
+    {
+      "name": "donor_state",
+      "type": "string"
+    },
+    {
+      "name": "donor_zip",
+      "type": "string"
+    },
+    {
+      "name": "donor_zip4",
+      "type": "string"
+    },
+    {
+      "name": "donor_residency_flag",
+      "type": "string"
+    },
+    {
+      "name": "donor_naics",
+      "type": "string"
+    },
+    {
+      "name": "donor_occupation",
+      "type": "string"
+    },
+    {
+      "name": "donor_employer_name",
+      "type": "string"
+    },
+    {
+      "name": "donor_employer_address_1",
+      "type": "string"
+    },
+    {
+      "name": "donor_employer_address_2",
+      "type": "string"
+    },
+    {
+      "name": "donor_employer_city",
+      "type": "string"
+    },
+    {
+      "name": "donor_employer_state",
+      "type": "string"
+    },
+    {
+      "name": "donor_employer_zip",
+      "type": "string"
+    },
+    {
+      "name": "donor_employer_zip4",
+      "type": "string"
+    },
+    {
+      "name": "report_cycle_code",
+      "type": "string"
+    },
+    {
+      "name": "report_cycle_name",
+      "type": "string"
+    },
+    {
+      "name": "report_cycle_start_date",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "report_cycle_end_date",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "report_cycle_due_date",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "report_doc_type",
+      "type": "string"
+    },
+    {
+      "name": "report_doc_type_detail",
+      "type": "string"
+    },
+    {
+      "name": "report_type",
+      "type": "string"
+    },
+    {
+      "name": "report_certified_date",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "report_filed_by",
+      "type": "string"
+    },
+    {
+      "name": "report_filing_office",
+      "type": "string"
+    },
+    {
+      "name": "report_filing_status",
+      "type": "string"
+    },
+    {
+      "name": "termination_report",
+      "type": "string"
+    },
+    {
+      "name": "est_trans_count",
+      "type": "int32"
+    },
+    {
+      "name": "transaction_supertype",
+      "type": "string"
+    },
+    {
+      "name": "label_total",
+      "type": "string"
+    },
+    {
+      "name": "filing_form_id",
+      "type": "int32"
+    },
+    {
+      "name": "report_id",
+      "type": "int32"
+    },
+    {
+      "name": "report_url",
+      "type": "string"
+    },
+    {
+      "name": "donor_source_address",
+      "type": "string"
+    },
+    {
+      "name": "donor_std_address",
+      "type": "string"
+    },
+    {
+      "name": "filer_type_review_status",
+      "type": "string"
+    },
+    {
+      "name": "donor_type_review_status",
+      "type": "string"
+    }
+  ],
+  "partition:file_count": 8,
+  "table:row_count": 1266093
 }

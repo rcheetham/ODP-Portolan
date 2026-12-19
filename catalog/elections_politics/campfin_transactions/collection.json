@@ -7,7 +7,8 @@
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://schemas.portolan-sdi.org/incubating/partition/v1.0.0/schema.json",
-    "https://stac-extensions.github.io/storage/v2.0.0/schema.json"
+    "https://stac-extensions.github.io/storage/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Campaign Finance: All transactions",
   "description": "Campaign finance reports from 2019 to the present, filed by candidates and political committees for Philadelphia elections, about their contributions, expenditures and debt. This collection holds the all transactions table.\n\nSource: [Campaign Finance: All transactions](https://opendataphilly.org/datasets/campaign-finance-reports/) on OpenDataPhilly.\n\nOne Parquet file per year of `transaction_date`. Read every year at once with the glob `s3://opendataphilly/odp-portolan/elections_politics/campfin_transactions/year=*/campfin_transactions.parquet`.",
@@ -46,8 +47,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-19T19:59:17Z",
+          "2026-12-19T19:59:17Z"
         ]
       ]
     }
@@ -102,6 +103,474 @@
       "roles": [
         "documentation"
       ]
+    },
+    "campfin_transactions-1989": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Campaign Finance: All transactions, 1989",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/campfin_transactions/year=1989/campfin_transactions.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T19:59:17Z",
+      "odp:source_updated": null,
+      "table:row_count": 6,
+      "odp:content_hash": "34485897876294143024:6",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 24876,
+      "file:checksum": "1220244e1d21fb11de723fc81642f5a6dcb7b97c051cc21bfb31fdeb2e49cd9a785a"
+    },
+    "campfin_transactions-1990": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Campaign Finance: All transactions, 1990",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/campfin_transactions/year=1990/campfin_transactions.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T19:59:17Z",
+      "odp:source_updated": null,
+      "table:row_count": 11,
+      "odp:content_hash": "79842927063178963177:11",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 25371,
+      "file:checksum": "12207932802625bb4093d3cb13bcf59fdc8c94f6f756803f8d30839024db5fc18818"
+    },
+    "campfin_transactions-1991": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Campaign Finance: All transactions, 1991",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/campfin_transactions/year=1991/campfin_transactions.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T19:59:17Z",
+      "odp:source_updated": null,
+      "table:row_count": 19,
+      "odp:content_hash": "181793104824858124237:19",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 26189,
+      "file:checksum": "12200680e652ddba7879cb0dd98fe3e0cb26fe0fe68a8cf885816a3d7164d6d2f6a9"
+    },
+    "campfin_transactions-1992": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Campaign Finance: All transactions, 1992",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/campfin_transactions/year=1992/campfin_transactions.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T19:59:17Z",
+      "odp:source_updated": null,
+      "table:row_count": 40,
+      "odp:content_hash": "370921573748807339321:40",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 28627,
+      "file:checksum": "12205d76b219b95256c541176e2cadbc951fa1476efb7644c743cb475b49c459f4c6"
+    },
+    "campfin_transactions-1993": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Campaign Finance: All transactions, 1993",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/campfin_transactions/year=1993/campfin_transactions.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T19:59:17Z",
+      "odp:source_updated": null,
+      "table:row_count": 3,
+      "odp:content_hash": "37122476306365230140:3",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 24800,
+      "file:checksum": "1220c12db443dd34410680faa463ccc2e403747323d61cbe467beb50c6e8a2ffc23c"
+    },
+    "campfin_transactions-1994": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Campaign Finance: All transactions, 1994",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/campfin_transactions/year=1994/campfin_transactions.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T19:59:17Z",
+      "odp:source_updated": null,
+      "table:row_count": 4,
+      "odp:content_hash": "45449704050595446809:4",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 25274,
+      "file:checksum": "1220e27cfb910d4b7e301d034a25b650c48c5cb3646fae703d54773eebb5aff79299"
+    },
+    "campfin_transactions-2004": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Campaign Finance: All transactions, 2004",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/campfin_transactions/year=2004/campfin_transactions.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T19:59:17Z",
+      "odp:source_updated": null,
+      "table:row_count": 35,
+      "odp:content_hash": "352578962460451673989:35",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 28232,
+      "file:checksum": "1220d5220ff440a95b5bdc609bd5386c00ca9951afef2cd226d4ba1575a511fb465d"
+    },
+    "campfin_transactions-2007": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Campaign Finance: All transactions, 2007",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/campfin_transactions/year=2007/campfin_transactions.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T19:59:17Z",
+      "odp:source_updated": null,
+      "table:row_count": 1,
+      "odp:content_hash": "1759499848232750612:1",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 24640,
+      "file:checksum": "12201435a0285151c37e11e8d6d16f243e6655767abd96d4cb776d52a6471dea9d2a"
+    },
+    "campfin_transactions-2009": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Campaign Finance: All transactions, 2009",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/campfin_transactions/year=2009/campfin_transactions.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T19:59:17Z",
+      "odp:source_updated": null,
+      "table:row_count": 22,
+      "odp:content_hash": "226394017065880476746:22",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 27150,
+      "file:checksum": "1220ee744ca93636b5c8ff40ed0aa1a6b2e949b018dc42551a71684d605f6d0b76f5"
+    },
+    "campfin_transactions-2010": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Campaign Finance: All transactions, 2010",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/campfin_transactions/year=2010/campfin_transactions.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T19:59:17Z",
+      "odp:source_updated": null,
+      "table:row_count": 25,
+      "odp:content_hash": "238314886834434903613:25",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 27708,
+      "file:checksum": "1220825e778d70385028286423a00399ad2cdfbf21c46da0b18935a0d9bd26ab1b30"
+    },
+    "campfin_transactions-2011": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Campaign Finance: All transactions, 2011",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/campfin_transactions/year=2011/campfin_transactions.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T19:59:17Z",
+      "odp:source_updated": null,
+      "table:row_count": 44,
+      "odp:content_hash": "404338789334738171142:44",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 29039,
+      "file:checksum": "1220d224e005bf7d02acb55f0937e923c307b724ff7ac4cec049dced051e72089476"
+    },
+    "campfin_transactions-2013": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Campaign Finance: All transactions, 2013",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/campfin_transactions/year=2013/campfin_transactions.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T19:59:17Z",
+      "odp:source_updated": null,
+      "table:row_count": 14,
+      "odp:content_hash": "118122567749437125128:14",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 26477,
+      "file:checksum": "1220649fac4c307ea9c49e71b7aaf12b7e3bb2c0ebbd47dec8a78e6bd1e84ba6d218"
+    },
+    "campfin_transactions-2014": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Campaign Finance: All transactions, 2014",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/campfin_transactions/year=2014/campfin_transactions.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T19:59:17Z",
+      "odp:source_updated": null,
+      "table:row_count": 18,
+      "odp:content_hash": "143092801658189649232:18",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 26766,
+      "file:checksum": "12208cf8593ac0c06ac482c327c9bf4d6bfb1f51e652b32c06e221f157343a88372c"
+    },
+    "campfin_transactions-2015": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Campaign Finance: All transactions, 2015",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/campfin_transactions/year=2015/campfin_transactions.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T19:59:17Z",
+      "odp:source_updated": null,
+      "table:row_count": 115,
+      "odp:content_hash": "1010578775898702917686:115",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 33495,
+      "file:checksum": "1220b05cdc7b4f0246a6e102af488fa04a60842a81a3e2365b0323abb7de7c83dfed"
+    },
+    "campfin_transactions-2016": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Campaign Finance: All transactions, 2016",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/campfin_transactions/year=2016/campfin_transactions.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T19:59:17Z",
+      "odp:source_updated": null,
+      "table:row_count": 291,
+      "odp:content_hash": "2646754842309256976550:291",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 37850,
+      "file:checksum": "12209e4a2cd3cf4324e455a1841ec1847663c623c03ff60de6c6527faf0ebb0aae15"
+    },
+    "campfin_transactions-2017": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Campaign Finance: All transactions, 2017",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/campfin_transactions/year=2017/campfin_transactions.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T19:59:17Z",
+      "odp:source_updated": null,
+      "table:row_count": 83,
+      "odp:content_hash": "769254611122646159393:83",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 31322,
+      "file:checksum": "1220f4a500381a81cb76fa6f83526dad54a4dcde4083af5e2233278086f2e9898758"
+    },
+    "campfin_transactions-2018": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Campaign Finance: All transactions, 2018",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/campfin_transactions/year=2018/campfin_transactions.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T19:59:17Z",
+      "odp:source_updated": null,
+      "table:row_count": 97,
+      "odp:content_hash": "844944422206882551124:97",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 34216,
+      "file:checksum": "1220c28338f7ec30f31e877e102b73e26fd1fd3488b01397a4b162475d569e6245f9"
+    },
+    "campfin_transactions-2019": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Campaign Finance: All transactions, 2019",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/campfin_transactions/year=2019/campfin_transactions.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T19:59:17Z",
+      "odp:source_updated": null,
+      "table:row_count": 270495,
+      "odp:content_hash": "2494330635887307520514001:270495",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 7507084,
+      "file:checksum": "1220532fd447fce54ea740ada18ac9d4eb4e2f85fd3834ed0b875cf1e7516d072805"
+    },
+    "campfin_transactions-2020": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Campaign Finance: All transactions, 2020",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/campfin_transactions/year=2020/campfin_transactions.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T19:59:17Z",
+      "odp:source_updated": null,
+      "table:row_count": 129004,
+      "odp:content_hash": "1190218921164961286019557:129004",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 3319524,
+      "file:checksum": "122020f1e2b7aa7608f1cb9635785e888af3f349110de1d2bfc0928c5ed86b83f53a"
+    },
+    "campfin_transactions-2021": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Campaign Finance: All transactions, 2021",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/campfin_transactions/year=2021/campfin_transactions.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T19:59:17Z",
+      "odp:source_updated": null,
+      "table:row_count": 173941,
+      "odp:content_hash": "1605974053087045448243984:173941",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 4615254,
+      "file:checksum": "1220ae44767c7e1645d6682e20cec37f91e0bf2924cde070d298506a414afae3ffbb"
+    },
+    "campfin_transactions-2022": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Campaign Finance: All transactions, 2022",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/campfin_transactions/year=2022/campfin_transactions.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T19:59:17Z",
+      "odp:source_updated": null,
+      "table:row_count": 186256,
+      "odp:content_hash": "1713781724839218161162923:186256",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 4802856,
+      "file:checksum": "1220b11272cc8401efd0eedcab953ed07741d5c16af8b65e764c60ae2a7b2eeccdfb"
+    },
+    "campfin_transactions-2023": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Campaign Finance: All transactions, 2023",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/campfin_transactions/year=2023/campfin_transactions.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T19:59:17Z",
+      "odp:source_updated": null,
+      "table:row_count": 263276,
+      "odp:content_hash": "2429531553779927392278766:263276",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 7135278,
+      "file:checksum": "1220bc1f213ab1e32148f593912e7b2fd6d471c99ae26eee3ff3db71b4f92a86bc85"
+    },
+    "campfin_transactions-2024": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Campaign Finance: All transactions, 2024",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/campfin_transactions/year=2024/campfin_transactions.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T19:59:17Z",
+      "odp:source_updated": null,
+      "table:row_count": 148108,
+      "odp:content_hash": "1365757441312622051292887:148108",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 3946875,
+      "file:checksum": "12207c8710ada963c06bff5894a40f2e5202f50fa621d2a309d4dc2eed459bc07ad3"
+    },
+    "campfin_transactions-2025": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Campaign Finance: All transactions, 2025",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/campfin_transactions/year=2025/campfin_transactions.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T19:59:17Z",
+      "odp:source_updated": null,
+      "table:row_count": 237324,
+      "odp:content_hash": "2188142837645410367830135:237324",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 5870113,
+      "file:checksum": "1220b7dfe7710681855faa65e5fe57546a7e83e9dc6bb59720178b73c65a22322a6d"
+    },
+    "campfin_transactions-2026": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Campaign Finance: All transactions, 2026",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/campfin_transactions/year=2026/campfin_transactions.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T19:59:17Z",
+      "odp:source_updated": null,
+      "table:row_count": 101972,
+      "odp:content_hash": "940316246012132689265513:101972",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 2601288,
+      "file:checksum": "12203464b0c876f47f08a795b4f6b2fa7c499080e7f7c29c4d9d7bba9127ebd60a26"
+    },
+    "campfin_transactions-2029": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Campaign Finance: All transactions, 2029",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/campfin_transactions/year=2029/campfin_transactions.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T19:59:17Z",
+      "odp:source_updated": null,
+      "table:row_count": 1,
+      "odp:content_hash": "3568254925624459489:1",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 23927,
+      "file:checksum": "12209b61844e125ae291b9e71b67bfcb1ab51a72e2d350087dac52c1e330a2e279e6"
     }
   },
   "partition:scheme": "hive",
@@ -121,5 +590,338 @@
       "bucket": "opendataphilly",
       "region": "us-west-2"
     }
-  }
+  },
+  "version": "2026-12-19",
+  "updated": "2026-12-19T19:59:17Z",
+  "odp:source_updated": null,
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/campaign-finance-reports/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int64"
+    },
+    {
+      "name": "objectid",
+      "type": "int32"
+    },
+    {
+      "name": "transaction_id",
+      "type": "int32"
+    },
+    {
+      "name": "transaction_date",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "transaction_type",
+      "type": "string"
+    },
+    {
+      "name": "transaction_amount",
+      "type": "double"
+    },
+    {
+      "name": "transaction_description",
+      "type": "string"
+    },
+    {
+      "name": "description_type",
+      "type": "string"
+    },
+    {
+      "name": "filer_name",
+      "type": "string"
+    },
+    {
+      "name": "filer_type",
+      "type": "string"
+    },
+    {
+      "name": "filer_local_flag",
+      "type": "string"
+    },
+    {
+      "name": "filer_local_flag_desc",
+      "type": "string"
+    },
+    {
+      "name": "pa_pac_registry_name",
+      "type": "string"
+    },
+    {
+      "name": "pa_pac_registry_type",
+      "type": "string"
+    },
+    {
+      "name": "likely_unaffiliated",
+      "type": "string"
+    },
+    {
+      "name": "entity_name",
+      "type": "string"
+    },
+    {
+      "name": "entity_type",
+      "type": "string"
+    },
+    {
+      "name": "entity_type_detail",
+      "type": "string"
+    },
+    {
+      "name": "entity_local_flag",
+      "type": "int32"
+    },
+    {
+      "name": "entity_local_flag_desc",
+      "type": "string"
+    },
+    {
+      "name": "report_year",
+      "type": "int32"
+    },
+    {
+      "name": "report_election_date",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "election_type",
+      "type": "string"
+    },
+    {
+      "name": "filer_id",
+      "type": "int32"
+    },
+    {
+      "name": "filer_city",
+      "type": "string"
+    },
+    {
+      "name": "filer_state",
+      "type": "string"
+    },
+    {
+      "name": "filer_zip",
+      "type": "string"
+    },
+    {
+      "name": "filer_actv_cand_flag",
+      "type": "string"
+    },
+    {
+      "name": "filer_actv_city_cand_flag",
+      "type": "string"
+    },
+    {
+      "name": "filer_actv_city_cand_desg_flag",
+      "type": "string"
+    },
+    {
+      "name": "filer_candidate_name",
+      "type": "string"
+    },
+    {
+      "name": "candidate_office",
+      "type": "string"
+    },
+    {
+      "name": "office_level",
+      "type": "string"
+    },
+    {
+      "name": "multiple_offices_flag",
+      "type": "string"
+    },
+    {
+      "name": "candidate_party",
+      "type": "string"
+    },
+    {
+      "name": "candidate_district_num",
+      "type": "string"
+    },
+    {
+      "name": "candidate_district_name",
+      "type": "string"
+    },
+    {
+      "name": "candidate_incumbency",
+      "type": "string"
+    },
+    {
+      "name": "candidate_election_outcome",
+      "type": "string"
+    },
+    {
+      "name": "candidate_endorsement",
+      "type": "string"
+    },
+    {
+      "name": "entity_id",
+      "type": "int32"
+    },
+    {
+      "name": "entity_filer_id",
+      "type": "int32"
+    },
+    {
+      "name": "entity_name_std",
+      "type": "string"
+    },
+    {
+      "name": "entity_city",
+      "type": "string"
+    },
+    {
+      "name": "entity_state",
+      "type": "string"
+    },
+    {
+      "name": "entity_zip",
+      "type": "string"
+    },
+    {
+      "name": "entity_zip4",
+      "type": "string"
+    },
+    {
+      "name": "entity_residency_flag",
+      "type": "string"
+    },
+    {
+      "name": "entity_naics",
+      "type": "string"
+    },
+    {
+      "name": "entity_occupation",
+      "type": "string"
+    },
+    {
+      "name": "entity_employer_name",
+      "type": "string"
+    },
+    {
+      "name": "entity_employer_address_1",
+      "type": "string"
+    },
+    {
+      "name": "entity_employer_address_2",
+      "type": "string"
+    },
+    {
+      "name": "entity_employer_city",
+      "type": "string"
+    },
+    {
+      "name": "entity_employer_state",
+      "type": "string"
+    },
+    {
+      "name": "entity_employer_zip",
+      "type": "string"
+    },
+    {
+      "name": "entity_employer_zip4",
+      "type": "string"
+    },
+    {
+      "name": "report_cycle_code",
+      "type": "string"
+    },
+    {
+      "name": "report_cycle_name",
+      "type": "string"
+    },
+    {
+      "name": "report_cycle_start_date",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "report_cycle_end_date",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "report_cycle_due_date",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "report_doc_type",
+      "type": "string"
+    },
+    {
+      "name": "report_doc_type_detail",
+      "type": "string"
+    },
+    {
+      "name": "report_type",
+      "type": "string"
+    },
+    {
+      "name": "report_certified_date",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "report_filed_by",
+      "type": "string"
+    },
+    {
+      "name": "report_filing_office",
+      "type": "string"
+    },
+    {
+      "name": "report_filing_status",
+      "type": "string"
+    },
+    {
+      "name": "termination_report",
+      "type": "int16"
+    },
+    {
+      "name": "est_trans_count",
+      "type": "double"
+    },
+    {
+      "name": "transaction_supertype",
+      "type": "string"
+    },
+    {
+      "name": "label_total",
+      "type": "string"
+    },
+    {
+      "name": "filing_form_id",
+      "type": "int32"
+    },
+    {
+      "name": "report_id",
+      "type": "int32"
+    },
+    {
+      "name": "report_url",
+      "type": "string"
+    },
+    {
+      "name": "entity_source_address",
+      "type": "string"
+    },
+    {
+      "name": "entity_std_address",
+      "type": "string"
+    },
+    {
+      "name": "filer_type_review_status",
+      "type": "string"
+    },
+    {
+      "name": "entity_type_review_status",
+      "type": "string"
+    },
+    {
+      "name": "report_cycle_label",
+      "type": "string"
+    }
+  ],
+  "partition:file_count": 26,
+  "table:row_count": 1511205
 }
