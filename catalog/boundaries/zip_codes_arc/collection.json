@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "zip_codes_arc"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/555f813af15fcb6c6ed44153/representationdetails/5571b1cae4fb1d91393c21cc/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -179,19 +185,23 @@
     },
     {
       "name": "seg_id",
-      "type": "double"
+      "type": "double",
+      "description": "If feature is street, then unique seg_id from street centerline file"
     },
     {
       "name": "bordertype",
-      "type": "string"
+      "type": "string",
+      "description": "Road Hydrology City Boundary Other"
     },
     {
       "name": "code",
-      "type": "int16"
+      "type": "int16",
+      "description": "Zip code for each polygon (string format)"
     },
     {
       "name": "f_name",
-      "type": "string"
+      "type": "string",
+      "description": "Feature Name. If Street Name, then F_NAME taken from street centerline file. Various water names from HYDRO layer. Otherwise, could be blank"
     },
     {
       "name": "zip_left",

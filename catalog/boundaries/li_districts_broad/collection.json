@@ -103,6 +103,12 @@
       "pmtiles:layers": [
         "li_districts_broad"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/55676856609f65a12174370b/representationdetails/5571b1b3e4fb1d91393c213b/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -189,11 +195,13 @@
     },
     {
       "name": "PHONE",
-      "type": "string"
+      "type": "string",
+      "description": "Construction Services district office phone number"
     },
     {
       "name": "ADDRESS",
-      "type": "string"
+      "type": "string",
+      "description": "Location of Construction Services district office"
     },
     {
       "name": "Shape__Area",

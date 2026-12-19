@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "sanitation_districts_arc"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/555f8130f15fcb6c6ed44123/representationdetails/5571b1c0e4fb1d91393c216c/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -188,7 +194,8 @@
     },
     {
       "name": "seg_id",
-      "type": "int32"
+      "type": "int32",
+      "description": "Unique id for the street segment"
     },
     {
       "name": "f_source",

@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "flu_shot_clinics"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543868920583086178c4f8d/representationdetails/55438adc9b989a05172d0d94/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

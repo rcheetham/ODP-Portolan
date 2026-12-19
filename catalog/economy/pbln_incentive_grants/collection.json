@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "pbln_incentive_grants"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/684314f10e388302d5089ebe/representationdetails/684314f10e388302d5089ecd/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

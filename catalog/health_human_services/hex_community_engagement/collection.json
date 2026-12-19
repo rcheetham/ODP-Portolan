@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "hex_community_engagement"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/68bf24121f5f8802bc7f3664/representationdetails/68bf24131f5f8802bc7f3672/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

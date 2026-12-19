@@ -9,7 +9,7 @@
     "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Philadelphia Household Internet Assessment Survey",
-  "description": "A survey assessment on home broadband and device access in the City of Philadelphia.\n\nSource: [Philadelphia Household Internet Assessment Survey](https://opendataphilly.org/datasets/philadelphia-household-internet-assessment-survey/) on OpenDataPhilly.",
+  "description": "A survey assessment on home broadband and device access in the City of Philadelphia in 2021. Its purpose was to understand how many households in Philadelphia are without internet or rely on unstable, low-bandwidth options, as a benchmark for the City and its partners to close the digital divide.\n\nSource: [Philadelphia Household Internet Assessment Survey](https://opendataphilly.org/datasets/philadelphia-household-internet-assessment-survey/) on OpenDataPhilly.",
   "keywords": [
     "Economy",
     "Education",
@@ -94,6 +94,12 @@
       "href": "https://opendataphilly.org/datasets/philadelphia-household-internet-assessment-survey/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/627d129437b2630020b85820/representationdetails/627d129637b2630020b85824/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -135,299 +141,373 @@
     },
     {
       "name": "RESP_ID",
-      "type": "int32"
+      "type": "int32",
+      "description": "This is a unique respondent identifier automatically assigned by SSRS's survey software."
     },
     {
       "name": "YEAR",
-      "type": "int32"
+      "type": "int32",
+      "description": "B) Calculated Field: This field did not appear in the survey as a question. It is a calculated field derived from the Date_of_Interview field to show the year the survey took place."
     },
     {
       "name": "INTERVIEW_DATE",
-      "type": "string"
+      "type": "string",
+      "description": "The date the survey was conducted."
     },
     {
       "name": "RESP_STATE",
-      "type": "int32"
+      "type": "int32",
+      "description": "A) Survey Question: In response to the question, \"What state do you currently live in?\" 1 = Pennsylvania 2 = Other State 8 = Don't know 9 = Refused"
     },
     {
       "name": "RESP_COUNTY",
-      "type": "int32"
+      "type": "int32",
+      "description": "A) Survey Question: The county in which the respondent lives. 1= Philadelphia 2 = Any other county 8 = Don't know 9 = Refused If they said don't know or refused, the survey interviewer probes again for the county."
     },
     {
       "name": "ZIP_CODE",
-      "type": "int32"
+      "type": "int32",
+      "description": "A) Survey Question: In response to the question, \"What is your zip code?\" Respondent either provided exact 5-digit zip code or said don't know/refused, which was coded as: 99998 = don't know 99999 = refused"
     },
     {
       "name": "ZIP_CODE_POP_DENSITY_QUINTILE",
-      "type": "int32"
+      "type": "int32",
+      "description": "B) Calculated Field: This field did not appear in the survey as a question. It is a calculated field to aid analysis. Total population density (based on self-reported zip or sample zip if no self-reported zip). Grouped by similar racial and socioeconmic demographics by regions. 1 = Quintile 1 2 = Quintile 2 3 = Quintile 3 4 = Quintile 4 5 = Quintile 5"
     },
     {
       "name": "RESP_AGE",
-      "type": "int32"
+      "type": "int32",
+      "description": "B) Calculated field: This is the age range each respondent falls into, with age nested into the following six categories, for the analysis of the survey data. 1 = 18-24 2 = 25-34 3 = 35-44 4 = 45-54 5 = 55-64 6 = 65 or older 9 = Refused"
     },
     {
       "name": "RESP_GENDER",
-      "type": "int32"
+      "type": "int32",
+      "description": "B) Calculated Field: Combined self-reported and interviewer-coded. 1 = Male 2 = Female 3 = Other If the respondent chose to identify as 'other,' as seen in the RSEX question, then the 'Gender' column defers to respondent's choice and shows as 3. For the Gender2 column, which shows as just a binary category, it defers to however the interviewer coded the answer. If you need more information about this field, contact the data owner."
     },
     {
       "name": "RESP_COMBINED_SEX_BY_AGE",
-      "type": "int32"
+      "type": "int32",
+      "description": "B) Calculated Field: This field did not appear in the survey as a question. It is a calculated field created by consolidating other survey responses grouping respondents by their sex and age range. 1 = M 18-24 2 = M 25-34 3 = M 35-44 4 = M 45-54 5 = M 55-64 6 = M 65+ 7 = F 18-24 8 = F 25-34 9 = F 35-44 10 = F 45-54 11 = F 55-64 12 = F 65+ 99 = Don't know/Refused"
     },
     {
       "name": "RESP_RACE_WHITE",
-      "type": "int32"
+      "type": "int32",
+      "description": "A) Survey Question: In response to the question, \"Which of the following describes your race?\" This column indicates whether the respondent selected White or Caucasian. 0 = NOT selected 1 = White or Caucasian"
     },
     {
       "name": "RESP_RACE_BLACK",
-      "type": "int32"
+      "type": "int32",
+      "description": "A) Survey Question: In response to the question, \"Which of the following describes your race?\" This column indicates whether the respondent selected Black or African-American. 0 = NOT selected 1 = Black or African-American"
     },
     {
       "name": "RESP_RACE_ASIAN",
-      "type": "int32"
+      "type": "int32",
+      "description": "A) Survey Question: In response to the question, \"Which of the following describes your race?\" This column indicates whether the respondent selected Asian or Asian-American. 0 = NOT selected 1 = Asian or Asian-American"
     },
     {
       "name": "RESP_RACE_INDIGENOUS_AMERICAN",
-      "type": "int32"
+      "type": "int32",
+      "description": "A) Survey Question: In response to the question, \"Which of the following describes your race?\" This column indicates whether the respondent selected Native American/American Indian/Alaska Native. 0 = NOT selected 1 = Native American/American Indian/Alaska Native"
     },
     {
       "name": "RESP_RACE_PACIFIC_ISLANDER",
-      "type": "int32"
+      "type": "int32",
+      "description": "A) Survey Question: In response to the question, \"Which of the following describes your race? This column indicates whether the respondent selected Pacific Islander/Native Hawaiian. 0 = NOT selected 1 = Pacific Islander/Native Hawaiian"
     },
     {
       "name": "RESP_RACE_OTHER_RACE",
-      "type": "int32"
+      "type": "int32",
+      "description": "A) Survey Question: In response to the question, \"Which of the following describes your race?\" This column indicates whether the respondent selected to specify some other race than what was listed as options. 0 = NOT selected 1 = Some other race (SPECIFY)"
     },
     {
       "name": "RESP_RACE_UNKNOWN",
-      "type": "int32"
+      "type": "int32",
+      "description": "A) Survey Question: In response to the question, \"Which of the following describes your race?\" This column indicates whether the respondent selected that they don't know. 0 = NOT selected 1 = Don't know"
     },
     {
       "name": "RESP_RACE_DECLINED",
-      "type": "int32"
+      "type": "int32",
+      "description": "A) Survey Question: In response to the question, \"Which of the following describes your race?\" This column indicates whether the respondent refused to answer. 0 = NOT selected 1 = Refused"
     },
     {
       "name": "RESP_RACE_OTHER_RACE_DETAIL",
-      "type": "string"
+      "type": "string",
+      "description": "A) Survey Question: When respondents indicated race as 'other race,' this field notes any detailed response they gave about their race."
     },
     {
       "name": "RESP_ETHNICITY_HISPANIC",
-      "type": "int32"
+      "type": "int32",
+      "description": "A) Survey Question: In response to the question, \"Are you of Hispanic, Latino, or Spanish origin, such as Mexican, Puerto Rican, or Cuban?\" 1 = Yes 2 = No 8 = Don't know 9 = Refused"
     },
     {
       "name": "RESP_COMBINED_RACE_ETHNICITY",
-      "type": "int32"
+      "type": "int32",
+      "description": "B) Calculated Field: This field did not appear in the survey as a question. It is a calculated field created by consolidating other survey responses of race and Hispanic ethnicity. 1 = White, Non-Hispanic 2 = Black, Non-Hispanic 3 = Hispanic 4 = Asian, Non-Hispanic 5 = Other, Non-Hispanic 6 = Mixed, Non-Hispanic 9 = Refused"
     },
     {
       "name": "RESP_BIRTH_COUNTRY",
-      "type": "string"
+      "type": "string",
+      "description": "A) Survey Question: In response to the question, \"Were you born in the United States, on the island of Puerto Rico, or in another country? \" Only those who responded affirmatively to Hispanic ethnicity were asked this question. 1 = U.S. 2 = Puerto Rico 3 = Another country 8 = Don't know 9 = Refused"
     },
     {
       "name": "RESP_COMBINED_RACE_ETH_BIRTH",
-      "type": "int32"
+      "type": "int32",
+      "description": "B) Calculated Field: This field did not appear in the survey as a question. It is a calculated field created by consolidating other survey responses of race, Hispanic ethnicity, and whether born in the US or another country. 1 = White, non-Hisp 2 = Black, non-Hisp 3 = Hispanic US born 4 = Hispanic foreign born 5 = Asian, non-Hisp 6 = Other/Mixed, non-Hisp 9 = Don't know/Refused"
     },
     {
       "name": "RESP_COMBINED_RACE_BY_AGE",
-      "type": "int32"
+      "type": "int32",
+      "description": "B) Calculated Field: This field did not appear in the survey as a question. It is a calculated field created by consolidating other survey responses of race and age. 1 = White 18 to 34 2 = White 35 to 54 3 = White 55+ 4 = Black 18 to 34 5 = Black 35 to 54 6 = Black 55+ 7 = Hisp 18 to 34 8 = Hisp 35 to 54 9 = Hisp 55+ 10 = Other 18 to 34 11 = Other 35 to 54 12 = Other 55+ 99 = Don't know/Refused"
     },
     {
       "name": "RESP_RACE_BY_EDU",
-      "type": "int32"
+      "type": "int32",
+      "description": "B) Calculated Field: This field did not appear in the survey as a question. It is a calculated field created by consolidating other survey responses grouping respondents by race and education level. 1 = White HS grad or less 2 = White Some college 3 = White College + 4 = Black HS grad or less 5 = Black Some college 6 = Black College + 7 = Hisp HS grad or less 8 = Hisp Some college 9 = Hisp College + 10 = Other HS grad or less 11 = Other Some college 12 = Other College + 99 = Don't know/Refused"
     },
     {
       "name": "LANGUAGE",
-      "type": "int32"
+      "type": "int32",
+      "description": "This indicates the language that the survey was conducted in. 1 = Arabic 9 = English 10 = Spanish 25 = Russian 42 = Vietnamese 45060 = Mandarin"
     },
     {
       "name": "RESP_EDU_LEVEL",
-      "type": "int32"
+      "type": "int32",
+      "description": "A) Survey Question: In response to the question, \"What is the highest level of school you have completed or the highest degree you have received?\" 1 = Less than high school (Grades 1-8 or no formal schooling) 2 = High school incomplete (Grades 9-11 or Grade 12 with NO diploma) 3 = High school graduate (Grade 12 with diploma or GED certificate) 4 = Some college, no degree (includes some community college) 5 = Two-year associate degree from a college or university 6 = Four-year college or university degree/Bachelor's degree (e.g., BS, BA, AB) 7 = Some postgraduate or professional schooling, no postgraduate degree 8 = Postgraduate or professional degree, including master's, doctorate, medical or law degree (e.g., MA, MS, PhD, MD, JD) 98 = Don't know 99 = Refused"
     },
     {
       "name": "RESP_EDU_4_CATEGORIES",
-      "type": "int32"
+      "type": "int32",
+      "description": "B) Calculated Field: This field did not appear in the survey as a question. It is a calculated field created by consolidating other survey responses in order to group them into 4 categories of education. 1 = LTHS (Less than High School) 2 = HSGRAD 3 = SOMECOLL 4 = COLLGRAD+ 9 = Don't know/Refused"
     },
     {
       "name": "RESP_COMBINED_SEX_BY_EDU",
-      "type": "int32"
+      "type": "int32",
+      "description": "B) Calculated Field: This field did not appear in the survey as a question. It is a calculated field created by consolidating other survey responses grouping respondents by their sex and level of education. 1 = M HS grad or less 2 = M Some college 3 = M College+ 4 = F HS grad or less 5 = F Some college 6 = F College+ 99 = Don't know/Refused"
     },
     {
       "name": "RESP_COMBINED_AGE_BY_EDU",
-      "type": "int32"
+      "type": "int32",
+      "description": "B) Calculated Field: This field did not appear in the survey as a question. It is a calculated field created by consolidating other survey responses of age and level of education. 1 = 18-34 HS grad or less 2 = 18-34 Some college 3 = 18-34 College+ 4 = 35-54 HS grad or less 5 = 35-54 Some college 6 = 35-54 College+ 7 = 55+ HS grad or less 8 = 55+ Some college 9 = 55+ College+ 99 = Don't know/Refused"
     },
     {
       "name": "HH_INCOME",
-      "type": "int32"
+      "type": "int32",
+      "description": "A) Survey Question: In response to the question, \"Last year, that is in 2020, what was your total family income from all sources, before taxes? Just stop me when I get to the right category.\" 1 = Less than $10,000 2 = 10 to under $20,000 3 = 20 to under $30,000 4 = 30 to under $40,000 5 = 40 to under $50,000 6 = 50 to under $75,000 7 = 75 to under $100,000 8 = 100 to under $150,000 9 = $150,000 or more 98 = Don't know 99 = Refused"
     },
     {
       "name": "HH_ADULTS_COUNT",
-      "type": "int32"
+      "type": "int32",
+      "description": "A) Survey Question: In response to the question, \"How many adults, age 18 and over, currently live in your household, INCLUDING YOURSELF?\" 1 = 1 2 = 2 3 = 3 4 = 4 5 = 5 6 = 6 or more 8 = Don't know 9 = Refused"
     },
     {
       "name": "HH_18_OR_UNDER_COUNT",
-      "type": "int32"
+      "type": "int32",
+      "description": "A) Survey Question: In response to the question, \"How many people, age 18 or YOUNGER, presently live in your household? \" 0 = None 1 = 1 2 = 2 3 = 3 4 = 4 5= 5 6 = 6 7 = 7 8 = 8 9 = 9 10 = 10 or more 98 = Don't know 99 = Refused"
     },
     {
       "name": "HH_WITH_KIDS_5_TO_18",
-      "type": "string"
+      "type": "string",
+      "description": "A) Survey Question: In response to the question, \"Are any of these people between the ages of 5 and 18?\" 1 = Yes 2 = No 8 = Don't know 9 = Refused"
     },
     {
       "name": "HH_K_12_HOUSEHOLD",
-      "type": "int32"
+      "type": "int32",
+      "description": "** B) Calculated Field: This field did not appear in the survey as a question. It is a calculated field created by consolidating other survey responses for analysis. This field shows whether or not the household has K-12 children. This field is based on Q4 and Q5. 0 = All others 1 = K-12 household"
     },
     {
       "name": "HH_MOBILE_INTERNET",
-      "type": "int32"
+      "type": "int32",
+      "description": "A) Survey Question: In response to the question, \"Do you or any member of your household have access to the internet using a cellular data plan for a smartphone or other mobile device? 1 = Yes 2 = No 8 = Don't know 9 = Refused"
     },
     {
       "name": "HH_WIRED_BROADBAND",
-      "type": "int32"
+      "type": "int32",
+      "description": "A) Survey Question: In response to the question, \"Do you or any member of your household have access to the internet using a high-speed, broadband internet service such as Comcast XFinity, Verizon FiOS, or DSL service installed in your household?\" 1 = Yes 2 = No 8 = Don't know 9 = Refused"
     },
     {
       "name": "HH_SATELLITE_INTERNET",
-      "type": "int32"
+      "type": "int32",
+      "description": "A) Survey Question: In response to the question, \"Do you or any member of your household have access to the internet using a satellite internet service installed in your household?\" 1 = Yes 2 = No 8 = Don't know 9 = Refused"
     },
     {
       "name": "HH_DIAL_UP_INTERNET",
-      "type": "int32"
+      "type": "int32",
+      "description": "A) Survey Question: In response to the question, \"Do you or any member of your household have access to the internet using a dial-up Internet service installed in your household?\" 1 = Yes 2 = No 8 = Don't know 9 = Refused"
     },
     {
       "name": "HH_ANY_INTERNET_ACCESS",
-      "type": "int32"
+      "type": "int32",
+      "description": "** B) Calculated Field: This field did not appear in the survey as a question. It is a calculated field created by consolidating other survey responses for analysis. This field shows if the household indicated in other survey answers any type of internet access in their home, including access through a data plan for a mobile device or a broadband or dial-up connection. 1 = Yes 2 = No"
     },
     {
       "name": "HH_CP_LANDLINE",
-      "type": "string"
+      "type": "string",
+      "description": "A) Survey Question: CP means Cell Phone sample. In response to the question, \"Now thinking about your telephone use...Is there at least one telephone INSIDE your home that is currently working and is not a cell phone?\" 1 = Yes 2 = No 8 = Don't know 9 = Refused"
     },
     {
       "name": "HH_LL_CELL_PHONE",
-      "type": "string"
+      "type": "string",
+      "description": "A) Survey Question: In response to the question, \"Does anyone else in your household have a working cell phone?\" 1 = Yes 2 = No 8 = Don't know 9 = Refused This question was only asked of those who answered in QL1/RESP_LL_CELLPHONE, if they have a working cell phone and they responded with \"no\" (2), or \"don't know\" (8) or \"refused\" (9)."
     },
     {
       "name": "HH_LL_SMARTPHONE",
-      "type": "int32"
+      "type": "int32",
+      "description": "A) Survey Question: If they called a landline, surveyers asked, \"Do you or any member of your household have a smartphone, such as an iPhone, Android, Blackberry, or Windows phone?\" 1 = Yes 2 = No 8 = Don't know 9 = Refused"
     },
     {
       "name": "RESP_LL_CELL_PHONE",
-      "type": "int32"
+      "type": "int32",
+      "description": "A) Survey Question: Asked to people who answer on landline: In response to the question, \"Now thinking about your telephone use...Do you have a working cell phone?\" 1 = Yes 2 = No 8 = Don't know 9 = Refused"
     },
     {
       "name": "HH_COMBINED_PHONE_ACCESS",
-      "type": "int32"
+      "type": "int32",
+      "description": "B) Calculated Field: This field did not appear in the survey as a question. It is a calculated field created by consolidating other survey responses for analysis. Household phone use. This variable consolidates QL1, QL1A, and QC1 to describe telephone access at the household level - whether it is a landline only household (LLO), dual with a landline or cell, or cell phone only household (CPO). 1 = LLO 2 = Dual 3 = CPO"
     },
     {
       "name": "HH_COMPUTER",
-      "type": "int32"
+      "type": "int32",
+      "description": "A) Survey Question: In response to the question, \"Do you or any member of your household have a working desktop or laptop computer, including a Chromebook?\" 1 = Yes 2 = No 8 = Don't know 9 = Refused"
     },
     {
       "name": "HH_TABLET",
-      "type": "int32"
+      "type": "int32",
+      "description": "A) Survey Question: In response to the question, \"Do you or any member of your household have a working tablet computer like an iPad, Samsung Galaxy Tab, or Amazon Fire?\" 1 = Yes 2 = No 8 = Don't know 9 = Refused"
     },
     {
       "name": "HH_WITH_KIDS_COMP_PROGRAMS",
-      "type": "string"
+      "type": "string",
+      "description": "A) Survey Question: Only asked if Q4 respondents have youth ages 18 or under in their household. In response to the question, \"Since the pandemic began, has your household participated in any programs that provide your household with computers for schoolwork?\" 1 = Yes, from my child's school 2 = Yes, from a program not offered through my child's school 3 = Yes, both from my child's school and from a program not offered through my child's school 4 = No 5 = Program not offered 6 = Child/Children are homeschooled 8 = Don't know 9 = Refused"
     },
     {
       "name": "HH_WITH_KIDS_INTERNET_PROGRAMS",
-      "type": "string"
+      "type": "string",
+      "description": "A) Survey Question: Only asked if Q4 respondents with youth ages 18 or under in their household. In response to the question, \"Since the pandemic began, has your household participated in any programs that provide internet access at your home for schoolwork?\" 1 = Yes, from my child's school 2 = Yes, from a program not offered through my child's school 3 = Yes, both from my child's school and from a program not offered through my child's school 4 = No 5 = Program not offered 6 = Child/Children are homeschooled 8 = Don't know 9 = Refused"
     },
     {
       "name": "HH_INTERNET_INTERRUPTED",
-      "type": "string"
+      "type": "string",
+      "description": "A) Survey Question: In response to the question, \"Since the pandemic began, has your household experienced interruption in home internet service due to difficulties in paying for service?\" 1 = Yes 2 = No 8 = Don't know 9 = Refused"
     },
     {
       "name": "RESP_AWARE_PHLCONNECT",
-      "type": "int32"
+      "type": "int32",
+      "description": "A) Survey Question: Asked of all respondents. In response to the question, \"Since the pandemic began, there have been a number of initiatives to make it easier for households to purchase or maintain their home internet service. Please tell me whether you have heard of: a. The PHLConnectED program.\" 1 = Yes 2 = No 8 = Don't know 9 = Refused"
     },
     {
       "name": "RESP_AWARE_FREE_INTERNET",
-      "type": "int32"
+      "type": "int32",
+      "description": "A) Survey Question: Asked of all respondents. In response to the question, \"Since the pandemic began, there have been a number of initiatives to make it easier for households to purchase or maintain their home internet service. Please tell me whether you have heard of: b. Discount or free internet offerings, such as those offered by carriers such as Comcast's Internet Essentials or T-Mobile's Project 10 Million 1 = Yes 2 = No 8 = Don't know 9 = Refused"
     },
     {
       "name": "RESP_AWARE_FED_PROGRAM",
-      "type": "int32"
+      "type": "int32",
+      "description": "A) Survey Question: Asked of all respondents. In response to the question, \"Since the pandemic began, there have been a number of initiatives to make it easier for households to purchase or maintain their home internet service. Please tell me whether you have heard of: c. The federal government's Emergency Broadband Benefit, which provides qualifying households a $50 per month discount on their internet bill\" 1 = Yes 2 = No 8 = Don't know 9 = Refused"
     },
     {
       "name": "HH_DISCOUNT_INTERNET_SIGN_UP",
-      "type": "string"
+      "type": "string",
+      "description": "A) Survey Question: In response to the question, \"Has your household successfully signed up for a discount or free internet offer that is aimed at certain qualifying households, or not?\" 1 = Yes 2 = No 8 = Don't know 9 = Refused"
     },
     {
       "name": "HH_ABILITY_TO_KEEP_INTERNET",
-      "type": "string"
+      "type": "string",
+      "description": "A) Survey Question: In response to the question, \"How difficult, if at all, would it be for you to keep your internet service without the free or discounted internet service you signed up for?\" 1 = Very difficult 2 = Somewhat difficult 3 = Not too difficult 4 = Not at all difficult 8 = Don't know 9 = Refused"
     },
     {
       "name": "HH_NO_DISCOUNT_INTERNET_REASON",
-      "type": "string"
+      "type": "string",
+      "description": "A) Survey Question: Respondents whose household had not signed up for a discount or free internet offer were asked, \"Was that mainly because: 1 = You started applying but did not complete the application. 2 = Your household did not qualify. 3 = It was too difficult to sign up. 4 = You owe money to an internet service provider. 5 = You have not had the time to apply. 97 = Some other reason (SPECIFY) 98 = Don't know 99 = Refused"
     },
     {
       "name": "HH_NO_DISCOUNT_INTERNET_OTHER",
-      "type": "string"
+      "type": "string",
+      "description": "A) Survey Question: This field shows the respondent's answer to Q12A, #97, specifying some other reason for not signing up for discount or free internet. See full question below: (ASK IF Q11=2 - Respondents whose household has not signed up for a discount or free internet offer) Q12A. Was that mainly because: (READ LIST, ACCEPT ONLY ONE ANSWER) 1 You started applying but did not complete the application. 2 Your household did not qualify. 3 It was too difficult to sign up. 4 You owe money to an internet service provider. 5 You have not had the time to apply. 97 (DO NOT READ) Some other reason (SPECIFY) 98 (DO NOT READ) Don't know 99 (DO NOT READ) Refused"
     },
     {
       "name": "RESP_INTERNET_SATISFACTION",
-      "type": "string"
+      "type": "string",
+      "description": "A) Survey Question: In response to the question, \"Since the pandemic began, how satisfied, if at all, have you been with the quality of your home internet connection for doing important online activities such as attending classes or doing your job?\" 1 = Very satisfied 2 = Somewhat satisfied 3 = Not too satisfied 4 = Not at all satisfied 5 = Have not used the internet to do this 8 = Don't know 9 = Refused"
     },
     {
       "name": "HH_NO_BB_REASON_INTERNET_COST",
-      "type": "string"
+      "type": "string",
+      "description": "A) Survey Question: In response to the question, \"Please tell me whether any of the following are reasons why you do not have high-speed, broadband internet at home. The monthly cost of a home broadband subscription is too expensive.\" 1 = Yes 2 = No 8 = Don't know 9 = Refused"
     },
     {
       "name": "HH_NO_BB_REASON_COMP_COST",
-      "type": "string"
+      "type": "string",
+      "description": "A) Survey Question: In response to the question, \"Please tell me whether any of the following are reasons why you do not have high-speed, broadband internet at home. The cost of a computer is too expensive\" 1 = Yes 2 = No 8 = Don't know 9 = Refused"
     },
     {
       "name": "HH_NO_BB_REASON_SMARTPHONE",
-      "type": "string"
+      "type": "string",
+      "description": "A) Survey Question: In response to the question, \"Please tell me whether any of the following are reasons why you do not have high-speed, broadband internet at home: Your smartphone lets you do everything online that you need to do.\" 1 = Yes 2 = No 8 = Don't know 9 = Refused"
     },
     {
       "name": "HH_NO_BB_REASON_OTHER_LOCATION",
-      "type": "string"
+      "type": "string",
+      "description": "A) Survey Question: In response to the question, \"Please tell me whether any of the following are reasons why you do not have high-speed, broadband internet at home. You have other options for internet access outside of your home.\" 1 = Yes 2 = No 8 = Don't know 9 = Refused"
     },
     {
       "name": "HH_NO_BB_REASON_UNINSTALLABLE",
-      "type": "string"
+      "type": "string",
+      "description": "A) Survey Question: Please tell me whether any of the following are reasons why you do not have high-speed, broadband internet at home: You can't get broadband service installed at your residence. 1 = Yes 2 = No 8 = Don't know 9 = Refused"
     },
     {
       "name": "HH_NO_BB_REASON_PRIVACY",
-      "type": "string"
+      "type": "string",
+      "description": "A) Survey Question: In response to the question, \"Please tell me whether any of the following are reasons why you do not have high-speed, broadband internet at home: You worry about the privacy and security of your personal data.\" 1 = Yes 2 = No 8 = Don't know 9 = Refused"
     },
     {
       "name": "HH_NO_BB_REASON_TECH_COMFORT",
-      "type": "string"
+      "type": "string",
+      "description": "A) Survey Question: In response to the question, \"Please tell me whether any of the following are reasons why you do not have high-speed, broadband internet at home: You are not comfortable using a computer or the internet.\" 1 = Yes 2 = No 8 = Don't know 9 = Refused"
     },
     {
       "name": "HH_NO_BB_REASON_NOT_WANT",
-      "type": "string"
+      "type": "string",
+      "description": "A) Survey Question: In response to the question, \"Please tell me whether any of the following are reasons why you do not have high-speed, broadband internet at home. You do not want or need high-speed internet service at home.\" 1 = Yes 2 = No 8 = Don't know 9 = Refused"
     },
     {
       "name": "HH_NO_BB_REASON_DEBT",
-      "type": "string"
+      "type": "string",
+      "description": "A) Survey Question: In response to the question, \"Please tell me whether any of the following are reasons why you do not have high-speed, broadband internet at home. You have past-due bills to internet service providers\" 1 = Yes 2 = No 8 = Don't know 9 = Refused"
     },
     {
       "name": "HH_NO_BB_REASON_OTHER",
-      "type": "string"
+      "type": "string",
+      "description": "A) Survey Question: In response to the question, \"Please tell me whether any of the following are reasons why you do not have high-speed, broadband internet at home. Some other reason I haven't already mentioned.\" 1 = Yes 2 = No 8 = Don't know 9 = Refused"
     },
     {
       "name": "HH_NO_BB_REASON_PRIMARY",
-      "type": "string"
+      "type": "string",
+      "description": "A) Survey Question: In response to the question, \"Thinking of the reasons why you do not have high-speed, broadband service at home, which ONE of them is the MOST important?\" 1 = The monthly cost of a home broadband subscription is too expensive. 2 = The cost of a computer is too expensive. 3 = Your smartphone lets you do everything online that you need to do. 4 = You have other options for internet access outside of your home. 5 = You can't get broadband service installed at your residence. 6 = You worry about the privacy and security of your personal data. 7 = You are not comfortable using a computer or the internet. 8 = You do not want or need high-speed internet service at home. 9 = You have past-due bills to internet service providers. 98 = Don't know 99 = Refused"
     },
     {
       "name": "RESP_NO_BB_PAST_INTERNET",
-      "type": "string"
+      "type": "string",
+      "description": "A) Survey Question: In response to the question, \"Have you subscribed to high-speed, broadband internet service, such as cable, DSL, or fiber optic service, at home in the past, or not?\" 1 = Yes 2 = No 8 = Don't know 9 = Refused"
     },
     {
       "name": "RESP_BB_COST_LIMIT",
-      "type": "int32"
+      "type": "int32",
+      "description": "A) Survey Question: In response to the question, \"What monthly internet fee would you consider too expensive for your monthly budget?\" 1 = $0 to $10 2 = $11 to $20 3 = $21 to $50 4 = $51 to $75 5 = Greater than $75 8 = Don't Know 9 = Refused"
     },
     {
       "name": "INTERVIEW_PHONE_TYPE",
-      "type": "int32"
+      "type": "int32",
+      "description": "A) Survey Question: What type of phone the respondent was using during the interview. 0 = Landline 1 = Mobile cell phone"
     },
     {
       "name": "RDD_TYPE",
-      "type": "int32"
+      "type": "int32",
+      "description": "***C) Sample Info: The survey used a random sampling methodology in an effort to gather data from a diverse, representative population of Philadelphia. This field indicates the type of random digital dial phone sample of each interview. 1 = Landline (LL) Random Digit Dial (RDD) 2 = Cell RDD 3 = Out of Area (OOA) Cell The RDD_SOURCE field is available upon request which shows the the source of samples acquired through the sample provider's Advanced Cell Frame product."
     },
     {
       "name": "STATISTICAL_WEIGHT",
-      "type": "double"
+      "type": "double",
+      "description": "B) Calculated Field: This field did not appear in the survey as a question. It is a calculated field to aid analysis. Statistical results are weighted to correct known demographic discrepancies. The margin of sampling error for the complete set of weighted data is ± 2.4 percentage points."
     }
   ],
   "table:row_count": 2503

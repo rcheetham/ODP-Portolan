@@ -92,6 +92,12 @@
       "href": "https://opendataphilly.org/datasets/complaints-against-police/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5a3827b4b9464c55711a0816/representationdetails/5a3827dbb954635579423e0f/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -141,27 +147,33 @@
     },
     {
       "name": "complaint_id",
-      "type": "string"
+      "type": "string",
+      "description": "The complaint ID number."
     },
     {
       "name": "date_received",
-      "type": "timestamp[us, tz=Etc/UTC]"
+      "type": "timestamp[us, tz=Etc/UTC]",
+      "description": "The date the complaint was received."
     },
     {
       "name": "district_occurrence",
-      "type": "string"
+      "type": "string",
+      "description": "The district the alleged incident occurred in."
     },
     {
       "name": "general_cap_classification",
-      "type": "string"
+      "type": "string",
+      "description": "How the complaint was classified when first received. There are 12 overall classifications: Civil rights complaint Criminal allegation Departmental violations Domestic Drugs Harassment Lack of service Non-investigatory incident Physical abuse Sexual crime/misconduct Unprofessional conduct Verbal abuse"
     },
     {
       "name": "summary",
-      "type": "string"
+      "type": "string",
+      "description": "A brief restatement of the alleged event as filed by the complainant on the Complaint Against Police Form."
     },
     {
       "name": "incident_date_extract",
-      "type": "date32[day]"
+      "type": "date32[day]",
+      "description": "The date on which the incident occurred as automatically extracted from the 'summary' field. This was automatically extracted using Regular Expressions, so it is not guaranteed to be a valid date."
     },
     {
       "name": "incident_time_extract",
@@ -169,7 +181,8 @@
     },
     {
       "name": "objectid",
-      "type": "int64"
+      "type": "int64",
+      "description": "Record ID"
     }
   ]
 }

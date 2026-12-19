@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "ppr_trails"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/604bd5dec5e166001b6a53de/representationdetails/604bd5dfc5e166001b6a53e2/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -176,79 +182,98 @@
     },
     {
       "name": "trail_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of the trail."
     },
     {
       "name": "trail_system",
-      "type": "string"
+      "type": "string",
+      "description": "The name of the trail system this trail is a part of."
     },
     {
       "name": "alias",
-      "type": "string"
+      "type": "string",
+      "description": "Any additional names that this trail is identified by."
     },
     {
       "name": "label",
-      "type": "string"
+      "type": "string",
+      "description": "The display name for the trail that we would like to use as labels."
     },
     {
       "name": "trail_id",
-      "type": "string"
+      "type": "string",
+      "description": "Internal PPR trail identification code."
     },
     {
       "name": "trail_type",
-      "type": "string"
+      "type": "string",
+      "description": "The classification type of the trail."
     },
     {
       "name": "trail_surface",
-      "type": "string"
+      "type": "string",
+      "description": "The surface type of the trail."
     },
     {
       "name": "trail_status",
-      "type": "string"
+      "type": "string",
+      "description": "The current status of the trail."
     },
     {
       "name": "trail_restrictions",
-      "type": "string"
+      "type": "string",
+      "description": "Any additional trail restriction information."
     },
     {
       "name": "pedestrian_access",
-      "type": "string"
+      "type": "string",
+      "description": "Is this segment of trail accessible by pedestrians?"
     },
     {
       "name": "bike_access",
-      "type": "string"
+      "type": "string",
+      "description": "Is this segment of trail accessible by bicycles?"
     },
     {
       "name": "horse_access",
-      "type": "string"
+      "type": "string",
+      "description": "Is this segment of trail accessible by horses?"
     },
     {
       "name": "circuit_trail",
-      "type": "string"
+      "type": "string",
+      "description": "Is this segment of trail a part of the Circuit Trail?"
     },
     {
       "name": "ecg_trail",
-      "type": "string"
+      "type": "string",
+      "description": "Is this segment of trail a part of the East Coast Greenway?"
     },
     {
       "name": "srt_trail",
-      "type": "string"
+      "type": "string",
+      "description": "Is this segment of trail a part of the Schuylkill River Trail?"
     },
     {
       "name": "drg_trail",
-      "type": "string"
+      "type": "string",
+      "description": "Is this segment of trail a part of the Delaware Riverfront Greenway?"
     },
     {
       "name": "miles",
-      "type": "double"
+      "type": "double",
+      "description": "Trail segment length in miles."
     },
     {
       "name": "comments",
-      "type": "string"
+      "type": "string",
+      "description": "Any additional information about the trail."
     },
     {
       "name": "nmt911_trail",
-      "type": "string"
+      "type": "string",
+      "description": "Is this segment of trail a part of the September 11 National Memorial Trail?"
     },
     {
       "name": "objectid",

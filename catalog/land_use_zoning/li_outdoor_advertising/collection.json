@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "li_outdoor_advertising"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/56cc9cc6de5887880eef8291/representationdetails/56cc9cc6de5887880eef8293/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -244,11 +250,13 @@
     },
     {
       "name": "OWNER",
-      "type": "string"
+      "type": "string",
+      "description": "Name of Vendor responsible for sign"
     },
     {
       "name": "GLOBALID",
-      "type": "string"
+      "type": "string",
+      "description": "Unique global identifier to facilitate geodatabase replication"
     },
     {
       "name": "bbox",

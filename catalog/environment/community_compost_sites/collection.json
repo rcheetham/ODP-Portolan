@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "community_compost_sites"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/61771d5747d34d0021b05b19/representationdetails/61771d5847d34d0021b05b1d/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -176,55 +182,68 @@
     },
     {
       "name": "site_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of the community compost network site"
     },
     {
       "name": "address",
-      "type": "string"
+      "type": "string",
+      "description": "Address of the community compost network site"
     },
     {
       "name": "city",
-      "type": "string"
+      "type": "string",
+      "description": "City where the community compost network site is located"
     },
     {
       "name": "state",
-      "type": "string"
+      "type": "string",
+      "description": "State where the community compost network site is located"
     },
     {
       "name": "zip_code",
-      "type": "string"
+      "type": "string",
+      "description": "Zip Code for the address of the community compost network site"
     },
     {
       "name": "contact_email",
-      "type": "string"
+      "type": "string",
+      "description": "Email address of the contact person for the community compost network site"
     },
     {
       "name": "contact_website",
-      "type": "string"
+      "type": "string",
+      "description": "Website of the community compost network site"
     },
     {
       "name": "site_description",
-      "type": "string"
+      "type": "string",
+      "description": "Description of this community compost network site"
     },
     {
       "name": "site_status",
-      "type": "string"
+      "type": "string",
+      "description": "The current status of the community compost network site"
     },
     {
       "name": "compost_site_type",
-      "type": "string"
+      "type": "string",
+      "description": "Type of the community compost network site"
     },
     {
       "name": "access_information",
-      "type": "string"
+      "type": "string",
+      "description": "Name of the community compost network site"
     },
     {
       "name": "council_district",
-      "type": "string"
+      "type": "string",
+      "description": "City Council District where the community compost network site is located"
     },
     {
       "name": "comments",
-      "type": "string"
+      "type": "string",
+      "description": "Any additional information about the community compost network site"
     },
     {
       "name": "objectid",

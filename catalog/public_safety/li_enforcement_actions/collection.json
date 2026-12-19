@@ -93,6 +93,12 @@
       "href": "https://opendataphilly.org/datasets/licenses-and-inspections-enforcement-actions/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/69d3d0ff435ef4071c72e126/representationdetails/69d3d0ff435ef4071c72e13b/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -134,55 +140,68 @@
     },
     {
       "name": "jobid",
-      "type": "int64"
+      "type": "int64",
+      "description": "Unique identifier for the enforcement action."
     },
     {
       "name": "parentjobid",
-      "type": "int64"
+      "type": "int64",
+      "description": "Unique identifier for the enforcement action's parent job. This can be joined to the related case jobid."
     },
     {
       "name": "addressobjectid",
-      "type": "int64"
+      "type": "int64",
+      "description": "Objectid of the case address."
     },
     {
       "name": "enforcementtype",
-      "type": "string"
+      "type": "string",
+      "description": "Name of the enforcement action type."
     },
     {
       "name": "enforcementactionnumber",
-      "type": "string"
+      "type": "string",
+      "description": "Enforcement action number is the common name used to refer to a specific enforcement action."
     },
     {
       "name": "statusdescription",
-      "type": "string"
+      "type": "string",
+      "description": "Status of the enforcement action, which is different than the status of the related case and any related violations."
     },
     {
       "name": "createddate",
-      "type": "timestamp[ms, tz=UTC]"
+      "type": "timestamp[ms, tz=UTC]",
+      "description": "Date the enforcement action was created."
     },
     {
       "name": "completeddate",
-      "type": "timestamp[ms, tz=UTC]"
+      "type": "timestamp[ms, tz=UTC]",
+      "description": "Date the enforcement action was completed."
     },
     {
       "name": "casenumber",
-      "type": "string"
+      "type": "string",
+      "description": "The case number of the case file from which the enforcement action was generated."
     },
     {
       "name": "address",
-      "type": "string"
+      "type": "string",
+      "description": "Address of the case file from which the enforcement action was generated. This is also the address where the enforcement action may take place if an action is completed."
     },
     {
       "name": "unit_type",
-      "type": "string"
+      "type": "string",
+      "description": "Unit type portion of the address of the case file from which the enforcement action was generated. This is also the address where the enforcement action may take place if an action is completed."
     },
     {
       "name": "unit_num",
-      "type": "string"
+      "type": "string",
+      "description": "Unit number portion of the address of the case file from which the enforcement action was generated. This is also the address where the enforcement action may take place if an action is completed."
     },
     {
       "name": "zip",
-      "type": "string"
+      "type": "string",
+      "description": "ZIP code of the address of the case file from which the enforcement action was generated. This is also the address where the enforcement action may take place if an action is completed."
     }
   ],
   "table:row_count": 69053

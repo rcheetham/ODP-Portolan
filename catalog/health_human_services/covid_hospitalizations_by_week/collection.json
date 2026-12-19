@@ -92,6 +92,12 @@
       "href": "https://opendataphilly.org/datasets/covid-hospitalizations/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5efb5dc2bec0b10015172d9b/representationdetails/5f0dce6cfdb1f30015f1f3f2/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -129,7 +135,8 @@
   "table:columns": [
     {
       "name": "week_of_hospitalization",
-      "type": "string"
+      "type": "string",
+      "description": "the week that the hospitalizations occurred."
     },
     {
       "name": "count_",
@@ -137,7 +144,8 @@
     },
     {
       "name": "etl_timestamp",
-      "type": "timestamp[ms, tz=UTC]"
+      "type": "timestamp[ms, tz=UTC]",
+      "description": "The date and time that the data was last updated. Please note that this is in UTC (coordinated universal time), indicated by the Z at the end of each value. UTC time is 4 (in Spring/Summer) to 5 hours later depending on daylight savings."
     },
     {
       "name": "objectid",

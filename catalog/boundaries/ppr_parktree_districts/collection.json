@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "ppr_parktree_districts"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/6a3d9d04997f67c0beb6a21c/representationdetails/6a3d9d04997f67c0beb6a231/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -180,15 +186,18 @@
     },
     {
       "name": "ppr_pk_tree_district_id",
-      "type": "string"
+      "type": "string",
+      "description": "Park tree district id"
     },
     {
       "name": "ppr_pk_tree_district_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of the park tree district."
     },
     {
       "name": "comments",
-      "type": "string"
+      "type": "string",
+      "description": "Any additional information about the park tree district."
     },
     {
       "name": "Shape__Area",

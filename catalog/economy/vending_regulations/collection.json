@@ -105,6 +105,12 @@
       "pmtiles:layers": [
         "vending_regulations"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/68dc3436b2124802ba44e917/representationdetails/68dc3436b2124802ba44e925/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -183,27 +189,33 @@
     },
     {
       "name": "code_ref",
-      "type": "string"
+      "type": "string",
+      "description": "The code section the GIS feature represents."
     },
     {
       "name": "code_ref_link",
-      "type": "string"
+      "type": "string",
+      "description": "Link to the code section. Note that as the structure of the third-party maintained code website changes, the link stored in this field may become outdated."
     },
     {
       "name": "code_topic",
-      "type": "string"
+      "type": "string",
+      "description": "The code section topic that the GIS feature relates to. This dataset includes the topics Street Vendors (section 9-203.), Sidewalk Vendors in Center City (section 9-204.), Sidewalk Sales (section 9-205.), and Sidewalk Vendors in Neighborhood Business Districts (section 9-206.)."
     },
     {
       "name": "regulation_type",
-      "type": "string"
+      "type": "string",
+      "description": "Indicates what type of regulation is described in the code section represented by the GIS feature. There are three regulation type values: Prohibitions - Some form of vending activity is prohibited in the area by the code. Exceptions - The code describes an exception to a vending prohibition in the area. Business Districts - Special vending rules apply within the area - not simply a prohibition or exception to a prohibition."
     },
     {
       "name": "unmapped_exceptions",
-      "type": "string"
+      "type": "string",
+      "description": "Indicates whether aspects of the regulation could not be represented spatially. Two values are used in this field: \"None\" or \"Refer to code library for details.\" A value of \"None\" indicates that there are no elements of the regulated area that cannot be represented by the GIS feature. A value of \"Refer to code library for details\" indicates that an aspect of the regulation cannot be represented by the GIS feature, e.g., time of day, items being sold, or vendor details."
     },
     {
       "name": "bill_link",
-      "type": "string"
+      "type": "string",
+      "description": "Provides a hyperlink to a bill when possible. Bills generally become available before regulations are reflected in the Philadelphia Code/code_ref_link field."
     },
     {
       "name": "globalid",
@@ -211,7 +223,8 @@
     },
     {
       "name": "effective_date",
-      "type": "timestamp[us]"
+      "type": "timestamp[us]",
+      "description": "Indicates when a regulation becomes enforceable. This is necessary because vending regulations are sometimes passed with an effective date that is some time in the future. Note that historically, the effective date had not been tracked in vending GIS data, so during the initial upload of the dataset all features were assigned an effective date of 6/1/25. This date is not indicative of an actual effective date."
     },
     {
       "name": "created_user",

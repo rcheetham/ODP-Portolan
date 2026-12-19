@@ -103,6 +103,12 @@
       "pmtiles:layers": [
         "sidewalk_cafe_by_right_area"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/69d7d24b7ad0bcbf57edd74b/representationdetails/69d7d24c7ad0bcbf57edef55/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

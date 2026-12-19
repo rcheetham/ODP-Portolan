@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "free_wifi_locations"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/67db03916d8a7b02dc1afd7f/representationdetails/67db03926d8a7b02dc1afd8d/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -179,131 +185,163 @@
     },
     {
       "name": "dpp_asset_id",
-      "type": "string"
+      "type": "string",
+      "description": "Department of Public Property's (DPP) asset ID number."
     },
     {
       "name": "site_name",
-      "type": "string"
+      "type": "string",
+      "description": "The Philadelphia Parks and Recreation's (PPR) name for the site."
     },
     {
       "name": "to_display_site_dashboard",
-      "type": "string"
+      "type": "string",
+      "description": "Where the location is Active or Closed."
     },
     {
       "name": "street_address",
-      "type": "string"
+      "type": "string",
+      "description": "The street address of the site."
     },
     {
       "name": "zip",
-      "type": "string"
+      "type": "string",
+      "description": "The ZIP code of the site."
     },
     {
       "name": "x",
-      "type": "double"
+      "type": "double",
+      "description": "Longitude geographic coordinate."
     },
     {
       "name": "y",
-      "type": "double"
+      "type": "double",
+      "description": "Latitude geographic coordinate."
     },
     {
       "name": "council_district",
-      "type": "int32"
+      "type": "int32",
+      "description": "The council district that the site resides within."
     },
     {
       "name": "census_tract_id",
-      "type": "string"
+      "type": "string",
+      "description": "The census tract ID that the site resides within."
     },
     {
       "name": "url_text",
-      "type": "string"
+      "type": "string",
+      "description": "The title of the linked website."
     },
     {
       "name": "url",
-      "type": "string"
+      "type": "string",
+      "description": "The weblink to the site’s location and other administrative information on the PPR Finder."
     },
     {
       "name": "email",
-      "type": "string"
+      "type": "string",
+      "description": "The site’s email contact information."
     },
     {
       "name": "phone_number",
-      "type": "string"
+      "type": "string",
+      "description": "The site’s phone number."
     },
     {
       "name": "program_type",
-      "type": "string"
+      "type": "string",
+      "description": "The type of site. Values include: PPR Rec Centers, Libraries, Museum, Older Adult Centers, PPR Operations, Environmental Education, and Other."
     },
     {
       "name": "program_type_to_display",
-      "type": "string"
+      "type": "string",
+      "description": "The type of site, simplified into 4 categories. Values include PPR rec center, library, older adult center, and other PPR sites."
     },
     {
       "name": "gym",
-      "type": "string"
+      "type": "string",
+      "description": "Whether the site has a gym or not."
     },
     {
       "name": "total_computers",
-      "type": "double"
+      "type": "double",
+      "description": "This field provides a count of the total number of computers at the site. The total count of computers includes old desktops, newer laptops, as well as any computers that may be temporarily out of order."
     },
     {
       "name": "available_computers_to_display",
-      "type": "string"
+      "type": "string",
+      "description": "Identifying if a site has 3 or more computers. If so, this site is believed to have a computer lab where these computers are available to the public. If not, the remaining 2 or less computers are for internal purposes only."
     },
     {
       "name": "total_new_computers_since_2025",
-      "type": "int32"
+      "type": "int32",
+      "description": "A count of the total number of new computers at a site since January 1, 2025. All new computers are laptops."
     },
     {
       "name": "esports",
-      "type": "string"
+      "type": "string",
+      "description": "Whether the site is outfitted with e-sports gaming consoles."
     },
     {
       "name": "general_afterschool_camp",
-      "type": "string"
+      "type": "string",
+      "description": "If ‘yes,’ this field indicates that the site runs afterschool or camp programs for youth."
     },
     {
       "name": "computers_afterschool_camp_y_n",
-      "type": "string"
+      "type": "string",
+      "description": "If ‘yes’, these sites have dedicated times in the week where the computers are reserved solely to the afterschool and/or camp programs."
     },
     {
       "name": "additional_computer_classes_y_n",
-      "type": "string"
+      "type": "string",
+      "description": "If ‘yes’, these sites have dedicated times in the week to computer classes for the public outside of any afterschool and/or camp program."
     },
     {
       "name": "computers_public_access_y_n",
-      "type": "string"
+      "type": "string",
+      "description": "If ‘yes’, these sites have dedicated times in the week where the public can access computers for personal use, i.e job searching, checking emails, etc., outside of any other computer or afterschool and camp programs."
     },
     {
       "name": "verizon_inet_fiber",
-      "type": "string"
+      "type": "string",
+      "description": "If ‘yes’, this site has been installed with lit fiber as part of the Verizon franchise agreement signed in 2024."
     },
     {
       "name": "meraki_wifi",
-      "type": "string"
+      "type": "string",
+      "description": "If ‘yes’ this site has been installed with Meraki access points, providing wi-fi to the building."
     },
     {
       "name": "public_wifi_available",
-      "type": "string"
+      "type": "string",
+      "description": "If ‘yes’, this site has high speed internet available to the public with at minimum 300 Mbps download speeds."
     },
     {
       "name": "current_internet_speed_mbps",
-      "type": "string"
+      "type": "string",
+      "description": "This metric shows the current speed of the wifi at each site. As sites are outfitted with 1 Gigabit of fiber, this field will change to reflect the faster speed."
     },
     {
       "name": "total_annual_comp_sessions",
-      "type": "int32"
+      "type": "int32",
+      "description": "The total number of unique network connections made annually to the site’s public meraki wireless wi-fi network using the site’s available computers and/or any personal device."
     },
     {
       "name": "total_annual_wireless_sessions",
-      "type": "int32"
+      "type": "int32",
+      "description": "The total number of unique network connections made annually to the site’s public meraki wireless wi-fi network using the site’s available computers and/or any personal device."
     },
     {
       "name": "total_population_23",
-      "type": "int32"
+      "type": "int32",
+      "description": "Total population count in 2023 according to ACS 2023 5yr estimate data for the census tract in which the site is located."
     },
     {
       "name": "median_hh_income_23",
-      "type": "int32"
+      "type": "int32",
+      "description": "Median household income in 2023 according to ACS 2023 5yr estimate data for the census tract in which the site is located."
     },
     {
       "name": "pct_minority_racial_ethnic_23",
@@ -319,31 +357,38 @@
     },
     {
       "name": "pct_hh_bband_fiber_dsl_cable_23",
-      "type": "double"
+      "type": "double",
+      "description": "Percentage of households that have no home wired broadband access which includes fiber, dsl, or cable, in 2023 according to ACS 2023 5yr estimate data for the census tract in which the site is located."
     },
     {
       "name": "total_population_22",
-      "type": "int32"
+      "type": "int32",
+      "description": "Total population count in 2022 according to ACS 2022 5yr estimate data for the census tract in which the site is located."
     },
     {
       "name": "median_hh_income_22",
-      "type": "int32"
+      "type": "int32",
+      "description": "Median household income in 2022 according to ACS 2022 5yr estimate data for the census tract in which the site is located."
     },
     {
       "name": "pct_minority_racial_ethnic_22",
-      "type": "double"
+      "type": "double",
+      "description": "Percentage of racial and/or ethnic minority populations in 2022 according to ACS 2022 5yr estimate data for the census tract in which the site is located."
     },
     {
       "name": "pct_hh_no_internet_22",
-      "type": "double"
+      "type": "double",
+      "description": "Percentage of households that have no internet access in 2022 according to ACS 2022 5yr estimate data for the census tract in which the site is located."
     },
     {
       "name": "pct_hh_no_devices_22",
-      "type": "double"
+      "type": "double",
+      "description": "Percentage of households that have no computer and/or tablet access in 2022 according to ACS 2022 5yr estimate data for the census tract in which the site is located."
     },
     {
       "name": "pct_hh_bband_fiber_dsl_cable_22",
-      "type": "double"
+      "type": "double",
+      "description": "Percentage of households that have no home wired broadband access which includes fiber, dsl, or cable, in 2022, according to ACS 2022 5yr estimate data for the census tract in which the site is located."
     },
     {
       "name": "mayor_action_center",

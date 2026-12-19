@@ -9,7 +9,7 @@
     "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "City Landmarks (aliases)",
-  "description": "Other names for the City landmarks, such as vanity names. A table without geometry.\n\nSource: [City Landmarks](https://opendataphilly.org/datasets/city-landmarks/) on OpenDataPhilly.",
+  "description": "The City Landmark Alias data is a relational table related to both the polygon and point layers. It contains the colloquial, secondary, historic, and vanity names that landmarks may also be known by. The City Landmarks dataset is a primary information source for both the Next Generation 911 and the City Basemap projects.\n\nSource: [City Landmarks](https://opendataphilly.org/datasets/city-landmarks/) on OpenDataPhilly.",
   "keywords": [
     "Arts / Culture / History",
     "Parks / Recreation"
@@ -93,6 +93,12 @@
       "href": "https://opendataphilly.org/datasets/city-landmarks/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5cb8880202af7336c3f3bf6e/representationdetails/5cb88968f2366d2ccf797f65/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -134,15 +140,18 @@
     },
     {
       "name": "ALIAS",
-      "type": "string"
+      "type": "string",
+      "description": "The alias of a landmark that it is being related to."
     },
     {
       "name": "ALIAS_TYPE",
-      "type": "string"
+      "type": "string",
+      "description": "The type of alias for the landmark using the domain values of Colloquial, Historic, Secondary, or Vanity."
     },
     {
       "name": "SOURCE",
-      "type": "string"
+      "type": "string",
+      "description": "A source of where the alias was found if available."
     },
     {
       "name": "PUBLIC_",

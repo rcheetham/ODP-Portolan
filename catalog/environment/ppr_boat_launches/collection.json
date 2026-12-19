@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "ppr_boat_launches"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5ee3f00f4a0bac0015918443/representationdetails/5ee3f0104a0bac0015918472/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -176,31 +182,38 @@
     },
     {
       "name": "amenity_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of the Boat Launch/Ramp"
     },
     {
       "name": "parent_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of the PPR Property that the Boat Launch/Ramp is related to or within."
     },
     {
       "name": "alias",
-      "type": "string"
+      "type": "string",
+      "description": "Any alias(es) related to the Boat Launch/Ramp."
     },
     {
       "name": "ramp",
-      "type": "string"
+      "type": "string",
+      "description": "Indicates whether there is a ramp available at the location."
     },
     {
       "name": "dock",
-      "type": "string"
+      "type": "string",
+      "description": "Indicates whether a dock/pier is available at the location."
     },
     {
       "name": "parking",
-      "type": "string"
+      "type": "string",
+      "description": "Indicates whether parking is available at the location."
     },
     {
       "name": "comments",
-      "type": "string"
+      "type": "string",
+      "description": "Any additional information or comments related to the Boat Launch/Ramp location."
     },
     {
       "name": "objectid",

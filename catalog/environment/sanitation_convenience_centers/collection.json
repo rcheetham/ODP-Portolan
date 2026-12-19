@@ -10,7 +10,7 @@
     "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Sanitation Convenience Centers",
-  "description": "Sites where residents can drop off household trash and recycling.\n\nSource: [Sanitation Convenience Centers](https://opendataphilly.org/datasets/sanitation-convenience-centers/) on OpenDataPhilly.",
+  "description": "Sites where residents can drop off household trash and recycling. Hazardous waste is also accepted on certain dates and times that the Streets Department lists on its hazardous waste page.\n\nSource: [Sanitation Convenience Centers](https://opendataphilly.org/datasets/sanitation-convenience-centers/) on OpenDataPhilly.",
   "keywords": [
     "Environment",
     "Health / Human Services"
@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "sanitation_convenience_centers"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/613b7db4b114fb001e413f89/representationdetails/613b7db6b114fb001e413f8e/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -180,15 +186,18 @@
     },
     {
       "name": "NAME",
-      "type": "string"
+      "type": "string",
+      "description": "Name of Convenience Center"
     },
     {
       "name": "ADDRESS",
-      "type": "string"
+      "type": "string",
+      "description": "Address of Convenience Center"
     },
     {
       "name": "PHONE",
-      "type": "string"
+      "type": "string",
+      "description": "Phone Number of Convenience Center"
     },
     {
       "name": "bbox",

@@ -105,6 +105,12 @@
       "pmtiles:layers": [
         "service_requests_311"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543864d20583086178c4e98/representationdetails/5762e19fa237544b2ecfe722/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -623,55 +629,68 @@
     },
     {
       "name": "service_request_id",
-      "type": "int32"
+      "type": "int32",
+      "description": "The unique ID of the service request created."
     },
     {
       "name": "status",
-      "type": "string"
+      "type": "string",
+      "description": "The current status of the service request."
     },
     {
       "name": "status_notes",
-      "type": "string"
+      "type": "string",
+      "description": "Explanation of why the status was changed to current state or more details on current status than conveyed with status alone."
     },
     {
       "name": "service_name",
-      "type": "string"
+      "type": "string",
+      "description": "The human readable name of the service request type."
     },
     {
       "name": "service_code",
-      "type": "string"
+      "type": "string",
+      "description": "The unique identifier for the service or information request type."
     },
     {
       "name": "agency_responsible",
-      "type": "string"
+      "type": "string",
+      "description": "The department in charge of the service request."
     },
     {
       "name": "service_notice",
-      "type": "string"
+      "type": "string",
+      "description": "Information about the action expected to fulfill the request or otherwise address the information reported."
     },
     {
       "name": "requested_datetime",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "The date and time when the service request was made."
     },
     {
       "name": "updated_datetime",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "The date and time when the service request was last modified."
     },
     {
       "name": "expected_datetime",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "The date and time when the service request can be expected to be fulfilled. This may be based on a service-specific service level agreement."
     },
     {
       "name": "address",
-      "type": "string"
+      "type": "string",
+      "description": "Human readable address information"
     },
     {
       "name": "zipcode",
-      "type": "string"
+      "type": "string",
+      "description": "The zipcode of where the service occurred."
     },
     {
       "name": "media_url",
-      "type": "string"
+      "type": "string",
+      "description": "A URL to media associated with the request, eg an image."
     },
     {
       "name": "lat",

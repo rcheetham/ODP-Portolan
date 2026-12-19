@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "railroad_lines"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543866120583086178c4eea/representationdetails/55438aa19b989a05172d0d32/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

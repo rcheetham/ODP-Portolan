@@ -103,6 +103,12 @@
       "pmtiles:layers": [
         "tcb_trees"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/69d815edd3fba2aeff9fd3a9/representationdetails/69d815edd3fba2aeff9fd3bc/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

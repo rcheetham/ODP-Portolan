@@ -10,7 +10,7 @@
     "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "City Landmarks (areas)",
-  "description": "An inventory of cultural landmarks within Philadelphia, used to populate the City's basemap. This collection holds the landmark areas.\n\nSource: [City Landmarks](https://opendataphilly.org/datasets/city-landmarks/) on OpenDataPhilly.",
+  "description": "The City Landmark Polygon data contains landmarks which can be defined by physical boundaries. It uses building footprints, parcels, and other physical boundaries to identify the landmarks. The City Landmarks dataset is a primary information source for both the Next Generation 911 and the City Basemap projects.\n\nSource: [City Landmarks](https://opendataphilly.org/datasets/city-landmarks/) on OpenDataPhilly.",
   "keywords": [
     "Arts / Culture / History",
     "Parks / Recreation"
@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "landmark_poly"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5cb8880202af7336c3f3bf6e/representationdetails/5cb8880902af7336c3f3bf8c/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -180,7 +186,8 @@
     },
     {
       "name": "NAME",
-      "type": "string"
+      "type": "string",
+      "description": "The name of the landmark."
     },
     {
       "name": "TYPE",
@@ -188,35 +195,43 @@
     },
     {
       "name": "SUBTYPE",
-      "type": "string"
+      "type": "string",
+      "description": "A more descriptive type category for the landmark. This is a domain dependent on which Type that is selected."
     },
     {
       "name": "ADDRESS",
-      "type": "string"
+      "type": "string",
+      "description": "The address of the landmark if available."
     },
     {
       "name": "BIN",
-      "type": "string"
+      "type": "string",
+      "description": "The Building Identification Number from LNI Building Footprints."
     },
     {
       "name": "ACREAGE",
-      "type": "double"
+      "type": "double",
+      "description": "The acreage."
     },
     {
       "name": "PARENT_NAME",
-      "type": "string"
+      "type": "string",
+      "description": "The Parent of the landmark. This is used for landmarks within landmarks. IE - Temple University would be the Parent Name of a landmark on Temple's campus."
     },
     {
       "name": "PARENT_SUBTYPE",
-      "type": "string"
+      "type": "string",
+      "description": "The sub-type of the parent name."
     },
     {
       "name": "PARENT_ACREAGE",
-      "type": "double"
+      "type": "double",
+      "description": "The acreage of all the related Parent Names."
     },
     {
       "name": "SOURCE",
-      "type": "string"
+      "type": "string",
+      "description": "The source of the landmark if available."
     },
     {
       "name": "PUBLIC_",
@@ -232,7 +247,8 @@
     },
     {
       "name": "GLOBALID",
-      "type": "string"
+      "type": "string",
+      "description": "The field that relates to the alias table."
     },
     {
       "name": "LABEL",

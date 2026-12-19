@@ -93,6 +93,12 @@
       "href": "https://opendataphilly.org/datasets/licenses-and-inspections-building-certifications/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/60998d8277b3d7001b1362d3/representationdetails/645bb6ab1c64910025375900/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -130,35 +136,43 @@
   "table:columns": [
     {
       "name": "structure_id",
-      "type": "string"
+      "type": "string",
+      "description": "Unique ID of either building or pier structure."
     },
     {
       "name": "id_type",
-      "type": "string"
+      "type": "string",
+      "description": "BIN = Value in Structure ID Field links to CoP's Building Footprint Dataset. PIER = Will be added to dataset in the future."
     },
     {
       "name": "standpipe_status",
-      "type": "string"
+      "type": "string",
+      "description": "Active - Building Certification exists and is not expired with an inspection result of: Safe with repair, Safe, or Certified. Expired - Previous valid certification is expired and requires re-inspection. Deficient - The most recent fire safety or electrical maintenance certification was returned with a deficient status."
     },
     {
       "name": "standpipe_casefile",
-      "type": "string"
+      "type": "string",
+      "description": "Active violation case file related to building certification, if applicable"
     },
     {
       "name": "fire_alarm_status",
-      "type": "string"
+      "type": "string",
+      "description": "Active - Building Certification exists and is not expired with an inspection result of: Safe with repair, Safe, or Certified. Expired - Previous valid certification is expired and requires re-inspection. Deficient - The most recent fire safety or electrical maintenance certification was returned with a deficient status."
     },
     {
       "name": "fire_alarm_casefile",
-      "type": "string"
+      "type": "string",
+      "description": "Active violation case file related to building certification, if applicable"
     },
     {
       "name": "smoke_control_status",
-      "type": "string"
+      "type": "string",
+      "description": "Active - Building Certification exists and is not expired with an inspection result of: Safe with repair, Safe, or Certified. Expired - Previous valid certification is expired and requires re-inspection. Deficient - The most recent fire safety or electrical maintenance certification was returned with a deficient status."
     },
     {
       "name": "smoke_control_casefile",
-      "type": "string"
+      "type": "string",
+      "description": "Active violation case file related to building certification, if applicable"
     },
     {
       "name": "pier_status",
@@ -170,59 +184,73 @@
     },
     {
       "name": "fire_escape_status",
-      "type": "string"
+      "type": "string",
+      "description": "Active - Building Certification exists and is not expired with an inspection result of: Safe with repair, Safe, or Certified. Expired - Previous valid certification is expired and requires re-inspection. Unsafe - The most recent property maintenance certification was returned with an unsafe status"
     },
     {
       "name": "fire_escape_casefile",
-      "type": "string"
+      "type": "string",
+      "description": "Active violation case file related to building certification, if applicable"
     },
     {
       "name": "private_bridge_status",
-      "type": "string"
+      "type": "string",
+      "description": "Active - Building Certification exists and is not expired with an inspection result of: Safe with repair, Safe, or Certified. Expired - Previous valid certification is expired and requires re-inspection. Unsafe - The most recent property maintenance certification was returned with an unsafe status"
     },
     {
       "name": "private_bridge_casefile",
-      "type": "string"
+      "type": "string",
+      "description": "Active violation case file related to building certification, if applicable"
     },
     {
       "name": "emer_stdby_pwr_sys_status",
-      "type": "string"
+      "type": "string",
+      "description": "Active - Building Certification exists and is not expired with an inspection result of: Safe with repair, Safe, or Certified. Expired - Previous valid certification is expired and requires re-inspection. Deficient - The most recent fire safety or electrical maintenance certification was returned with a deficient status."
     },
     {
       "name": "emer_stdby_pwr_sys_casefile",
-      "type": "string"
+      "type": "string",
+      "description": "Active violation case file related to building certification, if applicable"
     },
     {
       "name": "special_hazards_status",
-      "type": "string"
+      "type": "string",
+      "description": "Active - Building Certification exists and is not expired with an inspection result of: Safe with repair, Safe, or Certified. Expired - Previous valid certification is expired and requires re-inspection. Deficient - The most recent fire safety or electrical maintenance certification was returned with a deficient status."
     },
     {
       "name": "special_hazards_casefile",
-      "type": "string"
+      "type": "string",
+      "description": "Active violation case file related to building certification, if applicable"
     },
     {
       "name": "facade_status",
-      "type": "string"
+      "type": "string",
+      "description": "Active - Building Certification exists and is not expired with an inspection result of: Safe with repair, Safe, or Certified. Expired - Previous valid certification is expired and requires re-inspection. Unsafe - The most recent property maintenance certification was returned with an unsafe status"
     },
     {
       "name": "facade_casefile",
-      "type": "string"
+      "type": "string",
+      "description": "Active violation case file related to building certification, if applicable"
     },
     {
       "name": "sprinkler_status",
-      "type": "string"
+      "type": "string",
+      "description": "Active - Building Certification exists and is not expired with an inspection result of: Safe with repair, Safe, or Certified. Expired - Previous valid certification is expired and requires re-inspection. Deficient - The most recent fire safety or electrical maintenance certification was returned with a deficient status."
     },
     {
       "name": "sprinkler_casefile",
-      "type": "string"
+      "type": "string",
+      "description": "Active violation case file related to building certification, if applicable"
     },
     {
       "name": "damper_status",
-      "type": "string"
+      "type": "string",
+      "description": "Active - Building Certification exists and is not expired with an inspection result of: Safe with repair, Safe, or Certified. Expired - Previous valid certification is expired and requires re-inspection. Deficient - The most recent fire safety or electrical maintenance certification was returned with a deficient status."
     },
     {
       "name": "damper_casefile",
-      "type": "string"
+      "type": "string",
+      "description": "Active violation case file related to building certification, if applicable"
     },
     {
       "name": "objectid",

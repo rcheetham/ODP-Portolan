@@ -93,6 +93,12 @@
       "href": "https://opendataphilly.org/datasets/narcan-administrations/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/68e7f32189840f02bef320d5/representationdetails/68e7f32189840f02bef320e3/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

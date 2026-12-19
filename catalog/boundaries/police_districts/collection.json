@@ -10,7 +10,7 @@
     "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Police Districts",
-  "description": "Police district boundaries. A police Captain is responsible for each district.\n\nSource: [Police Districts](https://opendataphilly.org/datasets/police-districts/) on OpenDataPhilly.",
+  "description": "The administrative boundaries of the Philadelphia Police Department's districts, developed for cartographic production, reporting, re-deployment and analysis within the PPD. Districts are subdivided into sectors. A police Captain is responsible for each district. Several districts are aggregated into divisions.\n\nSource: [Police Districts](https://opendataphilly.org/datasets/police-districts/) on OpenDataPhilly.",
   "keywords": [
     "Public Safety"
   ],
@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "police_districts"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543866f20583086178c4f24/representationdetails/55438ab79b989a05172d0d5b/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -175,11 +181,13 @@
     },
     {
       "name": "objectid",
-      "type": "int64"
+      "type": "int64",
+      "description": "Object ID"
     },
     {
       "name": "dist_numc",
-      "type": "string"
+      "type": "string",
+      "description": "District number"
     },
     {
       "name": "Shape__Area",

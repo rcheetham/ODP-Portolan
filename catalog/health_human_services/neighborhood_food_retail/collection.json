@@ -103,6 +103,12 @@
       "pmtiles:layers": [
         "neighborhood_food_retail"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/568d4b3c13d1bebc0c2a2b0f/representationdetails/5d4c6e160f63a20011c21727/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -185,51 +191,63 @@
     },
     {
       "name": "non_residential",
-      "type": "string"
+      "type": "string",
+      "description": "Non-residential indicator. Non-residential block groups are those with either a population of zero (based on the 2013-2017 American Community Survey of the U.S. Census) or an area of 2 square miles or more. The latter criteria allows for the exclusion of Fairmount Park, Wissahickon Valley Park, and Pennypack Park."
     },
     {
       "name": "total_lpss",
-      "type": "double"
+      "type": "double",
+      "description": "Total number of low-produce supply stores within a half mile walking distance of the block group. Low-produce supply stores generally offer a low amount of healthy food choices and often have a higher amount of unhealthy food choices, like sugary beverages and sugary and salty snacks. They included chain convenience stores, corner stores, dollar stores, gas stations, newsstands, and pharmacies."
     },
     {
       "name": "lpss_per1000",
-      "type": "double"
+      "type": "double",
+      "description": "Number of low-produce supply stores per 1,000 people"
     },
     {
       "name": "total_hpss",
-      "type": "double"
+      "type": "double",
+      "description": "Total number of high-produce supply stores within a half mile walking distance of the block group. High-produce supply stores generally offer a larger amount of healthier foods, particularly fruits and vegetables. They included supermarkets, big box stores, and produce stores. Farmers markets, mobile produce, buying clubs, and CSAs were counted as 1/4 of a store due to their limited access. Supermarkets (8) and big box stores (3) within a half mile of Philadelphia were included to account for border-crossing."
     },
     {
       "name": "hpss_per1000",
-      "type": "double"
+      "type": "double",
+      "description": "Number of high-produce supply stores per 1,000 people"
     },
     {
       "name": "pct_hpss",
-      "type": "double"
+      "type": "double",
+      "description": "Percentage of all stores within a half mile walking distance of the block group that are high-produce supply stores"
     },
     {
       "name": "hpss_access",
-      "type": "string"
+      "type": "string",
+      "description": "Access to high-produce supply stores as either No Access, Low Access, or Moderate or High Access. No Access areas have 0 high-produce supply stores within walking distance. Low Access areas have either 1 big box store, 1 produce store, or up to 4 limited-access high-produce supply stores. Moderate or High Access and have either 1 or more supermarkets or several high-produce supply stores nearby."
     },
     {
       "name": "supermarket_access",
-      "type": "string"
+      "type": "string",
+      "description": "Binary indicator for whether or not the block group has a supermarket within a half mile walking distance."
     },
     {
       "name": "pct_vehicle_availability",
-      "type": "double"
+      "type": "double",
+      "description": "Percentage of occupied housing units with at least 1 vehicle"
     },
     {
       "name": "total_restaurants",
-      "type": "double"
+      "type": "double",
+      "description": "Number of restaurants, bars, and food trucks located within a block group"
     },
     {
       "name": "pct_poverty",
-      "type": "double"
+      "type": "double",
+      "description": "Percentage of people living below the federal poverty level"
     },
     {
       "name": "high_poverty",
-      "type": "string"
+      "type": "string",
+      "description": "Binary indicator for high poverty. High poverty is defined as 20% or more of the block group being below the federal poverty level."
     },
     {
       "name": "Shape__Area",

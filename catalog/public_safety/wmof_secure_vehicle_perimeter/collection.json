@@ -10,7 +10,7 @@
     "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "World Meeting of Families Secure Vehicle Perimeter",
-  "description": "Secure vehicle perimeter for the 2015 World Meeting of Families in Philadelphia, PA.\n\nSource: [World Meeting of Families Secure Vehicle Perimeter](https://opendataphilly.org/datasets/world-meeting-of-families-secure-vehicle-perimeter/) on OpenDataPhilly.",
+  "description": "The secure vehicle perimeter for the 2015 World Meeting of Families, established by the United States Secret Service. It was closed to vehicular traffic, and any vehicle that sought entry was screened. It does not indicate street side and is a general area outline. It is not an as-built drawing.\n\nSource: [World Meeting of Families Secure Vehicle Perimeter](https://opendataphilly.org/datasets/world-meeting-of-families-secure-vehicle-perimeter/) on OpenDataPhilly.",
   "keywords": [
     "Public Safety",
     "Transportation"
@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "wmof_secure_vehicle_perimeter"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/55e0bb7fa08fd3ab7a6bcd25/representationdetails/55e0bc1fa08fd3ab7a6bcd2c/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

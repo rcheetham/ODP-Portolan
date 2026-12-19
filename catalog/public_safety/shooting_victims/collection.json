@@ -10,7 +10,7 @@
     "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Shooting Victims",
-  "description": "The Philadelphia Police Department publishes \"City-wide shooting victims, including Police Officer-involved shootings\".\n\nSource: [Shooting Victims](https://opendataphilly.org/datasets/shooting-victims/) on OpenDataPhilly.",
+  "description": "City-wide shooting victims, including Police Officer-involved shootings. The dataset combines fields from Officer Involved Shootings (OIS) data and fields from criminal shooting victim data. A 12-character DC number marks a criminal shooting victim. A DC number of 2 characters, a hyphen and 2 characters marks an officer-involved shooting. All figures are based on preliminary Philadelphia Police Department crime data, subject to reclassification upon further investigation.\n\nSource: [Shooting Victims](https://opendataphilly.org/datasets/shooting-victims/) on OpenDataPhilly.",
   "keywords": [
     "Public Safety"
   ],
@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "shooting_victims"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5719551277d6389f3005a610/representationdetails/5719551277d6389f3005a614/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -175,19 +181,23 @@
     },
     {
       "name": "year",
-      "type": "string"
+      "type": "string",
+      "description": "The year in which the shooting occurred."
     },
     {
       "name": "dist",
-      "type": "string"
+      "type": "string",
+      "description": "The district in which the shooting took place."
     },
     {
       "name": "dc_key",
-      "type": "int64"
+      "type": "int64",
+      "description": "The unique incident identifier."
     },
     {
       "name": "code",
-      "type": "string"
+      "type": "string",
+      "description": "The Crime Classification Code based off of the FBI's Crime Reporting (UCR) system. 0000: Additional Victim 0100 – 0119: Homicide 0200 – 0299: Rape 0300 – 0399: Robbery 0400 – 0499: Aggravated Assault 3000 – 3900: Hospital Cases"
     },
     {
       "name": "date_",
@@ -195,63 +205,78 @@
     },
     {
       "name": "time",
-      "type": "time64[us]"
+      "type": "time64[us]",
+      "description": "The time at which the shooting occurred."
     },
     {
       "name": "race",
-      "type": "string"
+      "type": "string",
+      "description": "The race of the individual shot A = Asian B = Black W = White U = Unknown/Other"
     },
     {
       "name": "sex",
-      "type": "string"
+      "type": "string",
+      "description": "The sex of the individual shot."
     },
     {
       "name": "latino",
-      "type": "string"
+      "type": "string",
+      "description": "Whether or not the individual who was shot was of Latino ethnicity"
     },
     {
       "name": "age",
-      "type": "int32"
+      "type": "int32",
+      "description": "The age of the individual who was shot."
     },
     {
       "name": "wound",
-      "type": "string"
+      "type": "string",
+      "description": "Type of wound(s) received by the individual from the shooting."
     },
     {
       "name": "inside",
-      "type": "string"
+      "type": "string",
+      "description": "Whether the shooting incident took place inside a building/home, where 0=No, not inside and 1=Yes, inside."
     },
     {
       "name": "outside",
-      "type": "string"
+      "type": "string",
+      "description": "Whether the shooting happened outside. 0=No, 1=Yes."
     },
     {
       "name": "fatal",
-      "type": "string"
+      "type": "string",
+      "description": "Whether the individual died as a result of the shooting. 0=No and 1=Yes. This dataset is a combination of fields from Officer Involved Shootings (OIS) data as well as fields from criminal shooting victim data. The “FATAL” column is from the criminal shooting victim data and only indicates if someone died from a criminal shooting and is separate and unrelated to OIS data. “Officer_Involved” and “Offender_Deceased” are from the OIS data and is separate and unrelated to the criminal shooting victim data. This is why it’s possible to have Fatal = 0, Officer_Involved = Y, and Offender_Deceased = Y."
     },
     {
       "name": "officer_involved",
-      "type": "string"
+      "type": "string",
+      "description": "Whether a Police Officer was involved in the shooting."
     },
     {
       "name": "offender_injured",
-      "type": "string"
+      "type": "string",
+      "description": "Whether the individual was injured as a result of the shooting."
     },
     {
       "name": "offender_deceased",
-      "type": "string"
+      "type": "string",
+      "description": "Whether the offender died in an officer-involved shooting incident (N=No and Y=Yes)"
     },
     {
       "name": "location",
-      "type": "string"
+      "type": "string",
+      "description": "The location, generalized to the block level, of the shooting."
     },
     {
       "name": "point_x",
-      "type": "double"
+      "type": "double",
+      "description": "Longitude of location of the investigation."
     },
     {
       "name": "point_y",
-      "type": "double"
+      "type": "double",
+      "description": "Latitude of crime location of the investigation."
     },
     {
       "name": "gdb_geomattr_data",

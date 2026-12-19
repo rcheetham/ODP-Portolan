@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "council_districts_2000"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/557f30c4dcec614c29ce8b67/representationdetails/557f30e0c579ea311699bb42/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

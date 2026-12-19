@@ -2,7 +2,7 @@
   "type": "Collection",
   "id": "zoning_descriptions",
   "stac_version": "1.1.0",
-  "description": "Zoning Descriptions",
+  "description": "A table listing all of the Zoning Base District zoning codes and the description of each. It joins to the Zoning Base Districts layer on `new_code` in this table and `long_code` in the layer.",
   "links": [
     {
       "rel": "root",
@@ -38,6 +38,12 @@
       "href": "./README.md",
       "type": "text/markdown",
       "title": "Human-readable documentation"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/56b8ba3a0d7b466a5733d482/representationdetails/56b8ba3a0d7b466a5733d484/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "stac_extensions": [

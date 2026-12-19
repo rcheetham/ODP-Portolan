@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "ppr_streettree_districts"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/6a3d9c04320da7b15ad0e28d/representationdetails/6a3d9c04320da7b15ad0e2a6/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -180,11 +186,13 @@
     },
     {
       "name": "ppr_st_tree_district",
-      "type": "string"
+      "type": "string",
+      "description": "Street Tree District ID"
     },
     {
       "name": "comments",
-      "type": "string"
+      "type": "string",
+      "description": "Any additional information about the Street Tree district."
     },
     {
       "name": "Shape__Area",

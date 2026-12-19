@@ -103,6 +103,12 @@
       "pmtiles:layers": [
         "commercial_corridors"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/564236a55737e1f263ae5e3f/representationdetails/56423a4e902dbdd813db9a55/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -181,31 +187,38 @@
     },
     {
       "name": "pcpc_num",
-      "type": "int16"
+      "type": "int16",
+      "description": "PCPC Inventory number"
     },
     {
       "name": "globalid",
-      "type": "string"
+      "type": "string",
+      "description": "A field of type UUID (Universal Unique Identifier) in which values are automatically assigned by the geodatabase when a row is created. The GlobalID field is necessary for maintaining object uniqueness across replicas. All feature classes and tables participating in one-way or two-way replication must contain the GlobalID field. This field is not editable and is automatically populated when it is added for existing data."
     },
     {
       "name": "name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of corridor, center or district"
     },
     {
       "name": "p_dist",
-      "type": "string"
+      "type": "string",
+      "description": "PCPC PH2035 planing district"
     },
     {
       "name": "st_ext",
-      "type": "string"
+      "type": "string",
+      "description": "From the PhilaShops Survey: Approximate street extent or intersection for corridor, center, or district."
     },
     {
       "name": "pt_add",
-      "type": "string"
+      "type": "string",
+      "description": "From the PhilaShops Survey: Address approximating the commercial nexus of the corridor, center or district"
     },
     {
       "name": "zip",
-      "type": "int32"
+      "type": "int32",
+      "description": "Most closely associated zip code"
     },
     {
       "name": "survey_year",
@@ -213,11 +226,13 @@
     },
     {
       "name": "gla",
-      "type": "string"
+      "type": "string",
+      "description": "From the PhilaShops Survey: Gross Leasable Area (estimated,sq.ft.) from most recent update. Includes commercial spaces that are occupied or are available for occupancy by consumer-oriented establishments within the corridor, center or district."
     },
     {
       "name": "gla_2003",
-      "type": "string"
+      "type": "string",
+      "description": "From the PhilaShops Survey: GLA estimate from PCPC 2002-2003 or other comparable survey"
     },
     {
       "name": "gla_1995",
@@ -225,39 +240,48 @@
     },
     {
       "name": "comm_count",
-      "type": "int32"
+      "type": "int32",
+      "description": "From the PhilaShops Survey: Total number of commercial spaces counted in most recent update"
     },
     {
       "name": "comm_count_2003",
-      "type": "int32"
+      "type": "int32",
+      "description": "From the PhilaShops Survey: Total number of commercial spaces counted in PCPC 2002-2003 or other comparable survey."
     },
     {
       "name": "comm_count_1995",
-      "type": "int32"
+      "type": "int32",
+      "description": "From the PhilaShops Survey: Total number of commercial spaces counted in PCPC 1995-1996"
     },
     {
       "name": "occ_count",
-      "type": "int32"
+      "type": "int32",
+      "description": "From the PhilaShops Survey: Number of occupied commercial spaces counted in most recent update"
     },
     {
       "name": "vac_count",
-      "type": "int32"
+      "type": "int32",
+      "description": "From the PhilaShops Survey: Number of vacant commercial spaces counted in most recent update"
     },
     {
       "name": "vac_rate",
-      "type": "string"
+      "type": "string",
+      "description": "From the PhilaShops Survey: Vacancy rate from most recent update"
     },
     {
       "name": "vac_rate_2003",
-      "type": "string"
+      "type": "string",
+      "description": "From the PhilaShops Survey: Vacancy rate from PCPC 2002-2003 or other comparable survey"
     },
     {
       "name": "vac_rate_1995",
-      "type": "string"
+      "type": "string",
+      "description": "From the PhilaShops Survey: Vacancy rate from PCPC 1995-1996"
     },
     {
       "name": "corridor_type",
-      "type": "int32"
+      "type": "int32",
+      "description": "From the PhilaShops Survey: Traditionally, based on size (GLA), anchors drawing from the widest trade area, and store mix. Generally: 1. Neighborhood Subcenter - 10,000 - 35,000 sq.ft. GLA convenience store grocery, pharmacy, dry cleaner, deli, etc. 2. Neighborhood Center - 30,000 - 120,000 sq.ft. GLA supermarket, variety store, bank, pharmacy, post office, etc. 3. Community Center - 100,000 - 500, 000 sq. ft. GLA discount dept store, home improvement, \"big boxes\" or equiv., \"power center\" 4. Regional Center - 300,000 - 900,000+ sq.ft. GLA one or two full-line department stores or equivalent 5. Superregional Center - 500,000 - 2,000,000+ sq.ft. GLA three or more full-line department stores or equivalent 6. Specialty Center - specialty goods or services, dining, bars, amusements, arts, etc."
     },
     {
       "name": "phys_char",
@@ -265,95 +289,118 @@
     },
     {
       "name": "age",
-      "type": "int32"
+      "type": "int32",
+      "description": "Decade of original development or substantially complete redevelopment"
     },
     {
       "name": "stage",
-      "type": "int32"
+      "type": "int32",
+      "description": "From the PhilaShops Survey: Stage of development, from most recent update. Based on changes in size, occupancy, type, and condition. Generally: 1. Stable - no significant change 2. Growing - expanded acreage, GLA, or occupancy; broader store mix 3. Declining - reduced acreage, GLA, or occupancy narrowed store mix; less maintenance 4. Redeveloping - repurposing of acreage and GLA thru new investment; more maintenance"
     },
     {
       "name": "stage_2003",
-      "type": "int32"
+      "type": "int32",
+      "description": "From the PhilaShops Survey: Stage of development, from PCPC 2002-2003 or other comparable survey"
     },
     {
       "name": "stage_1995",
-      "type": "int32"
+      "type": "int32",
+      "description": "From the PhilaShops Survey: Stage of development, from PCPC 1995-1996"
     },
     {
       "name": "cond_pub",
-      "type": "int32"
+      "type": "int32",
+      "description": "From the PhilaShops Survey: Overall physical condition of publicly accessible streets sidewalks, parking, fixtures, and other improvements. Excellent = 1; Good = 2; Fair = 3; Poor = 4 (from most recent update)"
     },
     {
       "name": "cond_priv",
-      "type": "int32"
+      "type": "int32",
+      "description": "From the PhilaShops Survey: Overall physical condition of private buildings and building facades, lighting, and signs. Excellent = 1; Good = 2; Fair = 3; Poor = 4 (from most recent update)"
     },
     {
       "name": "store_mix",
-      "type": "int32"
+      "type": "int32",
+      "description": "From the PhilaShops Survey: Overall quantity and quality of extablishments, considering anchors that support center \"Type\" and compatible or detrimental uses. Excellent = 1; Good = 2; Fair = 3; Poor = 4 (from most recent update)"
     },
     {
       "name": "cond_sum",
-      "type": "int32"
+      "type": "int32",
+      "description": "From the PhilaShops Survey: Composite condition measure of public space, private space, and establishment mix. Excellent = 1; Good = 2; Fair = 3; Poor = 4 (from most recent update)"
     },
     {
       "name": "cond_sum_2003",
-      "type": "int32"
+      "type": "int32",
+      "description": "From the PhilaShops Survey: Composite condition measure from PCPC 2002-2003 or other comparable survey"
     },
     {
       "name": "cond_sum_1995",
-      "type": "string"
+      "type": "string",
+      "description": "From the PhilaShops Survey: Composite condition measure from PCPC 1995-1996."
     },
     {
       "name": "crm_org",
-      "type": "string"
+      "type": "string",
+      "description": "This community based organization provides community economic development services in the area that includes that this commercial corridor. Corridor activity varies."
     },
     {
       "name": "ss_dist",
-      "type": "string"
+      "type": "string",
+      "description": "Name of the Special Services District (SSD) or Business Improvement District (BID) which represents the commercial corridor, if the corridor is represented by a BID (aka Neighborhood Improvement District or Special Services District). Note that not all corridors are represented by a BID and the boundaries of the corridor and the boundaries of the BID are not necessarily the same."
     },
     {
       "name": "cdc_tax_credit",
-      "type": "string"
+      "type": "string",
+      "description": "Organizations representing the associated commercial corridors are participants in the City's CDC Tax Credit Program, through which they receive $85k or $100k per year, for ten years, from a corporate partner to engage in economic development activities. (The corporate partner, in turn, receives a 100% tax credit against their Philadelphia Business Income and Receipts Tax obligation). This is notable because it is a financial resource that CDCs often apply toward corridor revitalization activities."
     },
     {
       "name": "e_zones",
-      "type": "string"
+      "type": "string",
+      "description": "Designates whether corridor is in an Empowerment Zones. Philadelphia Empowerment Zones (PEZ) build healthy, self-sufficient and safe environments by working with residents, business owners, and other stakeholders to raise the quality of life in their area. There are three PEZs: American Street, North Central, and West Philadelphia."
     },
     {
       "name": "fy12_mgmt",
-      "type": "string"
+      "type": "string",
+      "description": "These corridors have a dedicated full-time staff person to serve as a Corridor Manager providing direct business assistance, place-making, and business association support activities. TCMP = Targeted Corridor Revitalization Management Program = Grants provided to Community Based Development Organizations to provide effective corridor management services on dense, pedestrian and transit oriented commercial corridors in low and moderate income neighborhoods. Grants are awarded through a competitive RFP process and are one year contracts."
     },
     {
       "name": "fy12_mgmt_amount",
-      "type": "int32"
+      "type": "int32",
+      "description": "Funding amount in this fiscal year for a dedicated full-time staff person to serve as a Corridor Manager providing direct business assistance, place-making, and business association support activities. TCMP = Targeted Corridor Revitalization Management Program = Grants provided to Community Based Development Organizations to provide effective corridor management services on dense, pedestrian and transit oriented commercial corridors in low and moderate income neighborhoods. Grants are awarded through a competitive RFP process and are one year contracts."
     },
     {
       "name": "fy13_mgmt",
-      "type": "string"
+      "type": "string",
+      "description": "These corridors have a dedicated full-time staff person to serve as a Corridor Manager providing direct business assistance, place-making, and business association support activities. TCMP = Targeted Corridor Revitalization Management Program = Grants provided to Community Based Development Organizations to provide effective corridor management services on dense, pedestrian and transit oriented commercial corridors in low and moderate income neighborhoods. Grants are awarded through a competitive RFP process and are one year contracts."
     },
     {
       "name": "fy13_mgmt_amount",
-      "type": "int32"
+      "type": "int32",
+      "description": "Funding amount in this fiscal year for a dedicated full-time staff person to serve as a Corridor Manager providing direct business assistance, place-making, and business association support activities. TCMP = Targeted Corridor Revitalization Management Program = Grants provided to Community Based Development Organizations to provide effective corridor management services on dense, pedestrian and transit oriented commercial corridors in low and moderate income neighborhoods. Grants are awarded through a competitive RFP process and are one year contracts."
     },
     {
       "name": "fy14_mgmt",
-      "type": "string"
+      "type": "string",
+      "description": "These corridors have a dedicated full-time staff person to serve as a Corridor Manager providing direct business assistance, place-making, and business association support activities. TCMP = Targeted Corridor Revitalization Management Program = Grants provided to Community Based Development Organizations to provide effective corridor management services on dense, pedestrian and transit oriented commercial corridors in low and moderate income neighborhoods. Grants are awarded through a competitive RFP process and are one year contracts."
     },
     {
       "name": "fy14_mgmt_amount",
-      "type": "int32"
+      "type": "int32",
+      "description": "Funding amount in this fiscal year for a dedicated full-time staff person to serve as a Corridor Manager providing direct business assistance, place-making, and business association support activities. TCMP = Targeted Corridor Revitalization Management Program = Grants provided to Community Based Development Organizations to provide effective corridor management services on dense, pedestrian and transit oriented commercial corridors in low and moderate income neighborhoods. Grants are awarded through a competitive RFP process and are one year contracts."
     },
     {
       "name": "fy15_mgmt",
-      "type": "string"
+      "type": "string",
+      "description": "These corridors have a dedicated full-time staff person to serve as a Corridor Manager providing direct business assistance, place-making, and business association support activities. TCMP = Targeted Corridor Revitalization Management Program = Grants provided to Community Based Development Organizations to provide effective corridor management services on dense, pedestrian and transit oriented commercial corridors in low and moderate income neighborhoods. Grants are awarded through a competitive RFP process and are one year contracts."
     },
     {
       "name": "fy15_mgmt_amount",
-      "type": "int32"
+      "type": "int32",
+      "description": "Funding amount in this fiscal year for a dedicated full-time staff person to serve as a Corridor Manager providing direct business assistance, place-making, and business association support activities. TCMP = Targeted Corridor Revitalization Management Program = Grants provided to Community Based Development Organizations to provide effective corridor management services on dense, pedestrian and transit oriented commercial corridors in low and moderate income neighborhoods. Grants are awarded through a competitive RFP process and are one year contracts."
     },
     {
       "name": "fy16_mgmt",
-      "type": "string"
+      "type": "string",
+      "description": "These corridors have a dedicated full-time staff person to serve as a Corridor Manager providing direct business assistance, place-making, and business association support activities. TCMP = Targeted Corridor Revitalization Management Program = Grants provided to Community Based Development Organizations to provide effective corridor management services on dense, pedestrian and transit oriented commercial corridors in low and moderate income neighborhoods. Grants are awarded through a competitive RFP process and are one year contracts."
     },
     {
       "name": "fy16_mgmt_amounts",
@@ -361,67 +408,83 @@
     },
     {
       "name": "fy12_cleaning",
-      "type": "string"
+      "type": "string",
+      "description": "These corridors have a sidewalk cleaning program in place. Commerce awards grants to community based organizations to help pay for sidewalk cleaning on dense, pedestrian and transit oriented commercial corridors, mostly in low and moderate income neighborhoods. Grants are awarded through a competitive RFP process and are one year contracts."
     },
     {
       "name": "fy12_cleaning_amount",
-      "type": "int32"
+      "type": "int32",
+      "description": "Total award amount for cleaning projects in this fiscal year."
     },
     {
       "name": "fy13_cleaning",
-      "type": "string"
+      "type": "string",
+      "description": "These corridors have a sidewalk cleaning program in place. Commerce awards grants to community based organizations to help pay for sidewalk cleaning on dense, pedestrian and transit oriented commercial corridors, mostly in low and moderate income neighborhoods. Grants are awarded through a competitive RFP process and are one year contracts."
     },
     {
       "name": "fy13_cleaning_amount",
-      "type": "int32"
+      "type": "int32",
+      "description": "Total award amount for cleaning projects in this fiscal year."
     },
     {
       "name": "fy14_cleaning",
-      "type": "string"
+      "type": "string",
+      "description": "These corridors have a sidewalk cleaning program in place. Commerce awards grants to community based organizations to help pay for sidewalk cleaning on dense, pedestrian and transit oriented commercial corridors, mostly in low and moderate income neighborhoods. Grants are awarded through a competitive RFP process and are one year contracts."
     },
     {
       "name": "fy14_cleaning_amount",
-      "type": "int32"
+      "type": "int32",
+      "description": "Total award amount for cleaning projects in this fiscal year."
     },
     {
       "name": "fy15_cleaning",
-      "type": "string"
+      "type": "string",
+      "description": "These corridors have a sidewalk cleaning program in place. Commerce awards grants to community based organizations to help pay for sidewalk cleaning on dense, pedestrian and transit oriented commercial corridors, mostly in low and moderate income neighborhoods. Grants are awarded through a competitive RFP process and are one year contracts."
     },
     {
       "name": "fy15_cleaning_amount",
-      "type": "int32"
+      "type": "int32",
+      "description": "Total award amount for cleaning projects in this fiscal year."
     },
     {
       "name": "fy11_sip",
-      "type": "int32"
+      "type": "int32",
+      "description": "Total number of completed Storefront Improvement Program projects in this corridor in this fiscal year. This program reimburses owners of commercial buildings and businesses within designated commercial corridors who make storefront improvements. The program can reimburse up to 50% of the cost of eligible improvements to a maximum of $10,000 for a single commercial property, or up to $15,000 for a multiple-address or corner business property. To find out whether your property qualifies and contact Giana Lawrence at 215-683-2017 or Jonathan Snyder at 215-683-2153 or Email SIP@Phila.gov."
     },
     {
       "name": "fy11_sip_total",
-      "type": "int32"
+      "type": "int32",
+      "description": "Total award amount for Storefront Improvement Program projects in this corridor per year."
     },
     {
       "name": "fy12_sip",
-      "type": "int32"
+      "type": "int32",
+      "description": "Total number of completed Storefront Improvement Program projects in this corridor in this fiscal year. This program reimburses owners of commercial buildings and businesses within designated commercial corridors who make storefront improvements. The program can reimburse up to 50% of the cost of eligible improvements to a maximum of $10,000 for a single commercial property, or up to $15,000 for a multiple-address or corner business property. To find out whether your property qualifies and contact Giana Lawrence at 215-683-2017 or Jonathan Snyder at 215-683-2153 or Email SIP@Phila.gov."
     },
     {
       "name": "fy12_sip_total",
-      "type": "int32"
+      "type": "int32",
+      "description": "Total award amount for Storefront Improvement Program projects in this corridor per year."
     },
     {
       "name": "fy13_sip",
-      "type": "int32"
+      "type": "int32",
+      "description": "Total number of completed Storefront Improvement Program projects in this corridor in this fiscal year. This program reimburses owners of commercial buildings and businesses within designated commercial corridors who make storefront improvements. The program can reimburse up to 50% of the cost of eligible improvements to a maximum of $10,000 for a single commercial property, or up to $15,000 for a multiple-address or corner business property. To find out whether your property qualifies and contact Giana Lawrence at 215-683-2017 or Jonathan Snyder at 215-683-2153 or Email SIP@Phila.gov."
     },
     {
       "name": "fy13_sip_total",
-      "type": "int32"
+      "type": "int32",
+      "description": "Total award amount for Storefront Improvement Program projects in this corridor per year."
     },
     {
       "name": "fy14_sip",
-      "type": "int32"
+      "type": "int32",
+      "description": "Total number of completed Storefront Improvement Program projects in this corridor in this fiscal year. This program reimburses owners of commercial buildings and businesses within designated commercial corridors who make storefront improvements. The program can reimburse up to 50% of the cost of eligible improvements to a maximum of $10,000 for a single commercial property, or up to $15,000 for a multiple-address or corner business property. To find out whether your property qualifies and contact Giana Lawrence at 215-683-2017 or Jonathan Snyder at 215-683-2153 or Email SIP@Phila.gov."
     },
     {
       "name": "fy14_sip_total",
-      "type": "int32"
+      "type": "int32",
+      "description": "Total award amount for Storefront Improvement Program projects in this corridor per year."
     },
     {
       "name": "fy15_sip",
@@ -433,11 +496,13 @@
     },
     {
       "name": "fy14_is",
-      "type": "int32"
+      "type": "int32",
+      "description": "Completed InStore projects in this corridor. InStore provides forgivable loans of up to $50k for eligible retail, food, and creative for-profit and non-profit businesses purchasing equipment and materials associated with establishing a new location or expanding at an existing one. https://business.phila.gov/instore-program/"
     },
     {
       "name": "fy14_is_amount",
-      "type": "int32"
+      "type": "int32",
+      "description": "Total amount of investment in InStore projects in this corridor."
     },
     {
       "name": "fy15_is",

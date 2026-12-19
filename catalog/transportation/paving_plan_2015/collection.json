@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "paving_plan_2015"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/555f812df15fcb6c6ed44116/representationdetails/556625bbc1c4aefb427fd4de/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -175,39 +181,48 @@
     },
     {
       "name": "OBJECTID",
-      "type": "int64"
+      "type": "int64",
+      "description": "ID"
     },
     {
       "name": "PROJECTNUM",
-      "type": "string"
+      "type": "string",
+      "description": "Indicates the Project Number that this street segments paving project is under."
     },
     {
       "name": "PROJECTNAM",
-      "type": "string"
+      "type": "string",
+      "description": "Identifies what group will be performing the work."
     },
     {
       "name": "PWDEXPORT",
-      "type": "string"
+      "type": "string",
+      "description": "Was used to identify projects within the city's Cityworks database."
     },
     {
       "name": "BIDNUMBER",
-      "type": "string"
+      "type": "string",
+      "description": "Indicates the Bid Number that the segments paving project fell under."
     },
     {
       "name": "FUNDING",
-      "type": "string"
+      "type": "string",
+      "description": "Identifies who is funding the project."
     },
     {
       "name": "SEG_ID",
-      "type": "string"
+      "type": "string",
+      "description": "Indicates the Segment ID for that portion of the road."
     },
     {
       "name": "YEAR",
-      "type": "double"
+      "type": "double",
+      "description": "Identifies the year the project is to take place."
     },
     {
       "name": "ESRI_OID",
-      "type": "int16"
+      "type": "int16",
+      "description": "A unique ID created in order to query the data within the layer in ArcMap"
     },
     {
       "name": "bbox",

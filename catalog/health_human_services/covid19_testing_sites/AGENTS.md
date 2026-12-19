@@ -26,7 +26,7 @@ Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 - `facility_type` — `urgentCare`, `clinic` or `drugstore`.
 - `Monday` to `Sunday` — opening hours as free text in several formats.
 - `rapid_testing`, `translation_services` — `Yes` or `No`. `pcr_testing`, `uninsured_free_testing` — `yes` or `no`.
-- `drive_thruwalk_up` — `dt` or `wu`. `testing_restrictions` — `onlineQuest` or `lowInc`. `Notes` — `noApp` or `schedApp`. `Symptoms` — `symptom` or `asymptom`. `Age` — `pedCare` on every row. The source does not define these codes.
+- `drive_thruwalk_up` — `dt` or `wu`. `testing_restrictions` — `onlineQuest` or `lowInc`. `Notes` — `noApp` or `schedApp`. `Symptoms` — `symptom` or `asymptom`. `Age` — `pedCare` on every row. The City metadata catalog defines `Symptoms` as "Whether the patient must be exhibiting symptoms in order to be eligible for testing at the site" and `Age` as "The age restrictions for testing at the site". It does not define the codes.
 - `Status`, `Visibility` — the same values in two spellings, such as `active` and `Active`.
 - `TestingLocation2` and the seven `*_rapid_tests` columns — null on every row.
 

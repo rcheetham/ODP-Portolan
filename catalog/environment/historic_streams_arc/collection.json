@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "historic_streams_arc"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5617d2dafbc5055b2b20f416/representationdetails/5617fe4de1618da03c3e12e4/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -179,15 +185,18 @@
     },
     {
       "name": "name",
-      "type": "string"
+      "type": "string",
+      "description": "Creek name"
     },
     {
       "name": "miles",
-      "type": "double"
+      "type": "double",
+      "description": "Length in miles"
     },
     {
       "name": "source",
-      "type": "string"
+      "type": "string",
+      "description": "Map source"
     },
     {
       "name": "Shape__Length",

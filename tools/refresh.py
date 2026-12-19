@@ -357,6 +357,8 @@ def refresh_years(ctx: Context, collection: str, probe: arcgis.SourceState,
         del years[year]
     label = stac.next_version(ctx.catalog, collection, ctx.stamp[:10])
     columns = stac.load(ctx.catalog, collection).get("table:columns") if years else None
+    # Compare names and types only. A description is metadata, not schema.
+    columns = [{"name": c["name"], "type": c["type"]} for c in columns] if columns else None
     changed = []
     for year in sorted(due):
         old = years.get(year)

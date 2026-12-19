@@ -104,6 +104,12 @@
       "pmtiles:layers": [
         "li_permits"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543868920583086178c4f8f/representationdetails/5e9a01ac801624001585ca11/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -537,47 +543,58 @@
     },
     {
       "name": "permitnumber",
-      "type": "string"
+      "type": "string",
+      "description": "Unique identifier for each permit issued."
     },
     {
       "name": "addressobjectid",
-      "type": "string"
+      "type": "string",
+      "description": "Unique identifier for each address."
     },
     {
       "name": "parcel_id_num",
-      "type": "string"
+      "type": "string",
+      "description": "Uniqe identifier for each parcel assigned by Philadelphia Water Department."
     },
     {
       "name": "permittype",
-      "type": "string"
+      "type": "string",
+      "description": "The type of permit being issued."
     },
     {
       "name": "permitdescription",
-      "type": "string"
+      "type": "string",
+      "description": "The description of the type of permit issued."
     },
     {
       "name": "commercialorresidential",
-      "type": "string"
+      "type": "string",
+      "description": "Indicator of whether the permit issued with be on a Commercial or Residential Building."
     },
     {
       "name": "typeofwork",
-      "type": "string"
+      "type": "string",
+      "description": "Detailed indication of the type of work being conducted."
     },
     {
       "name": "approvedscopeofwork",
-      "type": "string"
+      "type": "string",
+      "description": "Brief description of intended use of the permit being issued."
     },
     {
       "name": "permitissuedate",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "Date permit was issued."
     },
     {
       "name": "status",
-      "type": "string"
+      "type": "string",
+      "description": "Status of application. When the STATUS column indicates a 'completed' permit, it means that construction should be wrapped up and any additional work would require additional permits."
     },
     {
       "name": "applicanttype",
-      "type": "string"
+      "type": "string",
+      "description": "Replacement for APPLICANTCAPACITY field in old Hansen-based LI_PERMITS. Possible values are PROFESSIONAL/TRADESPERSON, TENANT, OWNER. In Hansen the possible values were APPL, OCCUPANT, OTHER, OWNER, PROF."
     },
     {
       "name": "contractorname",
@@ -605,43 +622,53 @@
     },
     {
       "name": "mostrecentinsp",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "Most recent inspection date."
     },
     {
       "name": "opa_account_num",
-      "type": "string"
+      "type": "string",
+      "description": "Office of Property Assessment Account Number' Every land parcel within the City of Philadelphia is assigned a unique account number from OPA. This number stays with the property for as long as the deed is held by the same owner. Once a property transfers ownership, it is assigned a new OPA account number and the old one is retired. This field can be used as a join key for various city datasets. It is also sometimes known as the 'BRT' number or within some datasets coming directly from OPA is also called the 'PARCEL_NUMBER'. (Other departments may use different internal 'Parcel Numbers', so please verify before using)."
     },
     {
       "name": "address",
-      "type": "string"
+      "type": "string",
+      "description": "Address"
     },
     {
       "name": "unit_type",
-      "type": "string"
+      "type": "string",
+      "description": "Sub-designation type. Suite, apartment, or any other additional unit type designation."
     },
     {
       "name": "unit_num",
-      "type": "string"
+      "type": "string",
+      "description": "Sub-designation identifier. Suite number, apartment number, or any other additional address designation."
     },
     {
       "name": "zip",
-      "type": "string"
+      "type": "string",
+      "description": "ZIP+4 or postal code of the address."
     },
     {
       "name": "censustract",
-      "type": "string"
+      "type": "string",
+      "description": "Census tract of the address."
     },
     {
       "name": "council_district",
-      "type": "string"
+      "type": "string",
+      "description": "City Council District"
     },
     {
       "name": "opa_owner",
-      "type": "string"
+      "type": "string",
+      "description": "Office of Property Assessment's ownership from the current deed for the property."
     },
     {
       "name": "systemofrecord",
-      "type": "string"
+      "type": "string",
+      "description": "The L&I system where this record originates. Possible values: HANSEN (1/1/2007-3/13/2020), ECLIPSE (3/16/2020-present)"
     },
     {
       "name": "geocode_x",
@@ -653,7 +680,8 @@
     },
     {
       "name": "posse_jobid",
-      "type": "string"
+      "type": "string",
+      "description": "Objectid and join field for related records"
     },
     {
       "name": "gdb_geomattr_data",
@@ -665,19 +693,23 @@
     },
     {
       "name": "usecategories",
-      "type": "string"
+      "type": "string",
+      "description": "Descriptive text field that describes the use(s) associated with the permit."
     },
     {
       "name": "occupancytype",
-      "type": "string"
+      "type": "string",
+      "description": "*COMING SOON* - Descriptive text field indicating the occupancy type associated with the permit."
     },
     {
       "name": "permitcompleteddate",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "Date permit was completed."
     },
     {
       "name": "numberofunits",
-      "type": "int32"
+      "type": "int32",
+      "description": "*COMING SOON* - SELF-REPORTED number of units associated with the permit. This number is NOT VERIFIED by the city. Any analysis utilizing this field should include a disclaimer about the self-reported, unverified nature of the data."
     },
     {
       "name": "certificateofoccupancydate",
@@ -689,35 +721,43 @@
     },
     {
       "name": "parentjobid",
-      "type": "string"
+      "type": "string",
+      "description": "A permit can be joined to its parent permit (if it has a parent permit) using the parentjobid. For instance, parentjobid allows data users to link permit MP-2025-002815 to its parent permit, RP-2025-004560."
     },
     {
       "name": "certificateofoccupancylink",
-      "type": "string"
+      "type": "string",
+      "description": "Link to the certificate of occupancy document."
     },
     {
       "name": "zoningpermitjobid",
-      "type": "string"
+      "type": "string",
+      "description": "A permit can be joined to its zoning permit (if there is one) by zoningpermitjobid. For instance, a data user can use zoningpermitjobid to link permit RP-2025-004379 to its zoning permit, ZP-2024-005217."
     },
     {
       "name": "numberofstories",
-      "type": "double"
+      "type": "double",
+      "description": "Number of stories listed on the permit application. Only available on Eclipse-era permits."
     },
     {
       "name": "denialdocumentlink",
-      "type": "string"
+      "type": "string",
+      "description": "Link to the most recent denial document related to the permit."
     },
     {
       "name": "areaofdisturbance",
-      "type": "double"
+      "type": "double",
+      "description": "Square footage of the area of earth disturbance specified on the permit. Only available for Eclipse-era permits."
     },
     {
       "name": "denialdate",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "Date the most recent denial related to the permit was created."
     },
     {
       "name": "typeofstructure",
-      "type": "string"
+      "type": "string",
+      "description": "Denotes the type of structure on which the permitted work is completed."
     },
     {
       "name": "geometry",

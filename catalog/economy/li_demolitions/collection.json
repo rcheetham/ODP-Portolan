@@ -103,6 +103,12 @@
       "pmtiles:layers": [
         "li_demolitions"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/58dbd271fe779d33cf0e8cad/representationdetails/5e989bd68d478300195737b0/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -177,79 +183,98 @@
     },
     {
       "name": "addressobjectid",
-      "type": "string"
+      "type": "string",
+      "description": "Unique identifier for each address."
     },
     {
       "name": "parcel_id_num",
-      "type": "string"
+      "type": "string",
+      "description": "Unique identifier for each parcel assigned by Philadelphia Water Department."
     },
     {
       "name": "opa_account_num",
-      "type": "string"
+      "type": "string",
+      "description": "Office of Property Assessment Account Number' Every land parcel within the City of Philadelphia is assigned a unique account number from OPA. This number stays with the property for as long as the deed is held by the same owner. Once a property transfers ownership, it is assigned a new OPA account number and the old one is retired. This field can be used as a join key for various city datasets. It is also sometimes known as the 'BRT' number or within some datasets coming directly from OPA is also called the 'PARCEL_NUMBER'. (Other departments may use different internal 'Parcel Numbers', so please verify before using)."
     },
     {
       "name": "address",
-      "type": "string"
+      "type": "string",
+      "description": "Address"
     },
     {
       "name": "unit_type",
-      "type": "string"
+      "type": "string",
+      "description": "Sub-designation type. Suite, apartment, or any other additional unit type designation."
     },
     {
       "name": "unit_num",
-      "type": "string"
+      "type": "string",
+      "description": "Sub-designation identifier. Suite number, apartment number, or any other additional address designation."
     },
     {
       "name": "zip",
-      "type": "string"
+      "type": "string",
+      "description": "ZIP+4 or postal code of the address."
     },
     {
       "name": "censustract",
-      "type": "string"
+      "type": "string",
+      "description": "Census tract of the address."
     },
     {
       "name": "opa_owner",
-      "type": "string"
+      "type": "string",
+      "description": "Office of Property Assessment's ownership from the current deed for the property."
     },
     {
       "name": "caseorpermitnumber",
-      "type": "string"
+      "type": "string",
+      "description": "Unique identifier for demolitions. Demolitions are identified by either 1) a building permit issued a private property owner or contractor on the property owner's behalf. 2) Case File number related to a dangerous building code violation. These demolitions are performed by the city in the interest of public safety."
     },
     {
       "name": "record_type",
-      "type": "string"
+      "type": "string",
+      "description": "\"'PERMIT'- Demolition was an action of a private owner, who was issued a building permit from L&I. (CASEORPERMITNUMBER will be a 'Building Permit' number) 'VIOLATION CASE'- Demolition was an action of the Dpt of L&I due to dangerous building conditions, which violate the city's building code. (CASEORPERMITNUMBER will be a 'Case File' number)\"."
     },
     {
       "name": "typeofwork",
-      "type": "string"
+      "type": "string",
+      "description": "Classification of type of work."
     },
     {
       "name": "typeofworkdescription",
-      "type": "string"
+      "type": "string",
+      "description": "Descriptive explanation of work being performed on the permit."
     },
     {
       "name": "city_demo",
-      "type": "string"
+      "type": "string",
+      "description": "'YES' - 'Curbside Demolition' contracted through the city on dangerous buildings 'NO' - Private demolition executed by landowner"
     },
     {
       "name": "start_date",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "Demolition started date."
     },
     {
       "name": "completed_date",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "Demolition completed date."
     },
     {
       "name": "status",
-      "type": "string"
+      "type": "string",
+      "description": "ACTIVE-Permit or demolition bid is currently open, this indicates construction is ongoing or about to begin COMPLETED-Indicates that construction activity has concluded"
     },
     {
       "name": "applicanttype",
-      "type": "string"
+      "type": "string",
+      "description": "Type of applicant on record with private permit."
     },
     {
       "name": "applicantname",
-      "type": "string"
+      "type": "string",
+      "description": "Name of the applicant on permit record."
     },
     {
       "name": "contractorname",
@@ -281,11 +306,13 @@
     },
     {
       "name": "mostrecentinsp",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "The date that the violation was most recently inspected by an L&I inspector."
     },
     {
       "name": "systemofrecord",
-      "type": "string"
+      "type": "string",
+      "description": "The L&I system where this record originates. Possible values: HANSEN (1/1/2007-3/13/2020), ECLIPSE (3/16/2020-present)."
     },
     {
       "name": "geocode_x",

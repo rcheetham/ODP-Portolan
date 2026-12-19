@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "lactation_spaces"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/6824df6ea91edf0309d0e025/representationdetails/6824df6ea91edf0309d0e034/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -175,11 +181,13 @@
     },
     {
       "name": "department_name",
-      "type": "string"
+      "type": "string",
+      "description": "The name of the department that oversees the related lactation space."
     },
     {
       "name": "department_acronym",
-      "type": "string"
+      "type": "string",
+      "description": "The acronym of the department that oversees the related lactation space."
     },
     {
       "name": "building_name",
@@ -187,23 +195,28 @@
     },
     {
       "name": "street_address",
-      "type": "string"
+      "type": "string",
+      "description": "The street address of the building where the lactation space is located."
     },
     {
       "name": "floor",
-      "type": "string"
+      "type": "string",
+      "description": "The building floor where the lactation space is located."
     },
     {
       "name": "room_number",
-      "type": "string"
+      "type": "string",
+      "description": "The room number, if one exists."
     },
     {
       "name": "city",
-      "type": "string"
+      "type": "string",
+      "description": "The city in which the lactation spaces are located."
     },
     {
       "name": "state",
-      "type": "string"
+      "type": "string",
+      "description": "The state the lactation room is in."
     },
     {
       "name": "zipcode",
@@ -211,91 +224,113 @@
     },
     {
       "name": "bin",
-      "type": "string"
+      "type": "string",
+      "description": "A spatial grouping identifier used to cluster individual lactation room points into geographic bins to allow them to show correctly on a city app."
     },
     {
       "name": "dedicated_space",
-      "type": "string"
+      "type": "string",
+      "description": "Whether the space in question is dedicated to lactation (yes) or also available for other purposes (no)."
     },
     {
       "name": "in_room_pump_machine",
-      "type": "string"
+      "type": "string",
+      "description": "Whether there is a pump machine availabe in the room."
     },
     {
       "name": "private_locked_room",
-      "type": "string"
+      "type": "string",
+      "description": "Whether the lactation room is a private room with a lock and what kind of lock - the values include a code/ID lock or a key lock."
     },
     {
       "name": "in_use_signage",
-      "type": "string"
+      "type": "string",
+      "description": "Whether the room has signage that indicates when the room is in use."
     },
     {
       "name": "seating",
-      "type": "string"
+      "type": "string",
+      "description": "Whether the room has seating."
     },
     {
       "name": "surface",
-      "type": "string"
+      "type": "string",
+      "description": "Whether the lactation has a surface of some kind (i.e. a table or desk)."
     },
     {
       "name": "electrical_outlet",
-      "type": "string"
+      "type": "string",
+      "description": "Whether the room has an electrical outlet."
     },
     {
       "name": "running_water",
-      "type": "string"
+      "type": "string",
+      "description": "Whether the room has running water. Yes nearby - means there is running water available for use near the room. Yes - means there's running water in the room. No - means there's no running water in the immediate vicinity."
     },
     {
       "name": "microwave",
-      "type": "string"
+      "type": "string",
+      "description": "Whether the room has a microwave. Yes nearby - means there is a microwave available for use near the room. Yes - means there's a microwave in the room. No - means there's no microwave in the immediate vicinity."
     },
     {
       "name": "refrigerator",
-      "type": "string"
+      "type": "string",
+      "description": "Whether the room has a refrigerator. Yes nearby - means there is a refrigerator available for use near the room. Yes - means there's a refrigerator in the room. No - means there's no refrigerator in the immediate vicinity."
     },
     {
       "name": "mirror",
-      "type": "string"
+      "type": "string",
+      "description": "Whether the room has a mirror. Yes nearby - means there is a mirror available for use near the room. Yes - means there's a mirror in the room. No - means there's no mirror in the immediate vicinity."
     },
     {
       "name": "wipes_and_sanitizer",
-      "type": "string"
+      "type": "string",
+      "description": "Whether the lactation room provides wipes and sanitizer."
     },
     {
       "name": "public_use",
-      "type": "string"
+      "type": "string",
+      "description": "Whether the space can be used by the public. This field allows the City to make an internal app available of lactation spaces that are just for staff use, while also powering the public app that shows what spaces the public can use."
     },
     {
       "name": "contact_name",
-      "type": "string"
+      "type": "string",
+      "description": "The name of the person to contact to coordinate access to a specific lactation space."
     },
     {
       "name": "contact_phone",
-      "type": "string"
+      "type": "string",
+      "description": "The phone number of the person to contact to coordinate access to a specific lactation space."
     },
     {
       "name": "contact_email",
-      "type": "string"
+      "type": "string",
+      "description": "The email address to use to coordinate access to a specific lactation space."
     },
     {
       "name": "contact_person_title",
-      "type": "string"
+      "type": "string",
+      "description": "The title of the person to contact to coordinate access to a specific lactation space."
     },
     {
       "name": "building_management_entity",
-      "type": "string"
+      "type": "string",
+      "description": "The group that manages the building for a given lactation space."
     },
     {
       "name": "display_on_website",
-      "type": "string"
+      "type": "string",
+      "description": "Whether to display a site in this dataset and subsequent finder app. This allows the dataset owners to temporarily remove a site if it's under construction or otherwise unavailable for a period of time."
     },
     {
       "name": "room_type",
-      "type": "string"
+      "type": "string",
+      "description": "What type of room the space represents: Dedicated lactation room - this means the room is dedicated only for lactation. Mamava Lactation pod - this means the space is a Mamava pod Office - this means it is an office space that is available for use for lactation needs."
     },
     {
       "name": "operating_hours",
-      "type": "string"
+      "type": "string",
+      "description": "The operating hours for the lactation room."
     },
     {
       "name": "objectid",

@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "correctional_facilities_points"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/55774240220d94f32b2107a6/representationdetails/557743e40095de8a30db4090/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

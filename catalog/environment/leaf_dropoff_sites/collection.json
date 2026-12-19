@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "leaf_dropoff_sites"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/555f812af15fcb6c6ed4410b/representationdetails/6424c2222809e90027afb3a3/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

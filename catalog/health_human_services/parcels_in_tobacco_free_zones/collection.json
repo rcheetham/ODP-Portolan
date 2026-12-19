@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "parcels_in_tobacco_free_zones"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5859abdf8e8fe29d46ac503c/representationdetails/5859ac307870b993467f4c91/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -176,15 +182,18 @@
     },
     {
       "name": "objectid",
-      "type": "int64"
+      "type": "int64",
+      "description": "Unique object ID"
     },
     {
       "name": "parcelid",
-      "type": "int32"
+      "type": "int32",
+      "description": "Unique Parcel ID (as used in the PWD Parcels dataset)"
     },
     {
       "name": "tencode",
-      "type": "string"
+      "type": "string",
+      "description": "OPA Tencode"
     },
     {
       "name": "address",
@@ -192,7 +201,8 @@
     },
     {
       "name": "brt_id",
-      "type": "string"
+      "type": "string",
+      "description": "BRT ID"
     },
     {
       "name": "Shape__Area",

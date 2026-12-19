@@ -51,6 +51,12 @@
       "href": "https://opendataphilly.org/datasets/department-of-records-property-parcels/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543867020583086178c4f2a/representationdetails/55438aba9b989a05172d0d61/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "stac_extensions": [
@@ -75,47 +81,58 @@
     },
     {
       "name": "basereg",
-      "type": "string"
+      "type": "string",
+      "description": "The registry number which there is a deed attached to"
     },
     {
       "name": "mapreg",
-      "type": "string"
+      "type": "string",
+      "description": "Registry number that may or may not specifically have a deed attached to it. In cases of parcels crossing multiple maps see the BASEREG for the associated deed."
     },
     {
       "name": "parcel",
-      "type": "string"
+      "type": "string",
+      "description": "identifier for properties on the same map."
     },
     {
       "name": "recmap",
-      "type": "string"
+      "type": "string",
+      "description": "registry map name. Department of Records tax map."
     },
     {
       "name": "stcod",
-      "type": "int32"
+      "type": "int32",
+      "description": "street code. maintained by the City of Philadelphia-Department of Streets"
     },
     {
       "name": "house",
-      "type": "int32"
+      "type": "int32",
+      "description": "house number"
     },
     {
       "name": "suf",
-      "type": "string"
+      "type": "string",
+      "description": "Front or Rear property descriptors"
     },
     {
       "name": "unit",
-      "type": "string"
+      "type": "string",
+      "description": "the address unit"
     },
     {
       "name": "stex",
-      "type": "int16"
+      "type": "int16",
+      "description": "the extension of an address accross multiple addresses"
     },
     {
       "name": "stdir",
-      "type": "string"
+      "type": "string",
+      "description": "street direction"
     },
     {
       "name": "stnam",
-      "type": "string"
+      "type": "string",
+      "description": "street name"
     },
     {
       "name": "stdessuf",
@@ -123,11 +140,13 @@
     },
     {
       "name": "elev_flag",
-      "type": "int16"
+      "type": "int16",
+      "description": "the elevation flag. whether or not a parcel contains elevated rights"
     },
     {
       "name": "topelev",
-      "type": "double"
+      "type": "double",
+      "description": "the topmost elevation"
     },
     {
       "name": "botelev",
@@ -135,23 +154,28 @@
     },
     {
       "name": "condoflag",
-      "type": "int16"
+      "type": "int16",
+      "description": "condominium flag"
     },
     {
       "name": "matchflag",
-      "type": "int16"
+      "type": "int16",
+      "description": "unused"
     },
     {
       "name": "inactdate",
-      "type": "timestamp[us]"
+      "type": "timestamp[us]",
+      "description": "the date of inactivation"
     },
     {
       "name": "orig_date",
-      "type": "timestamp[us]"
+      "type": "timestamp[us]",
+      "description": "the date of origination"
     },
     {
       "name": "status",
-      "type": "int32"
+      "type": "int32",
+      "description": "the status of each parcel"
     },
     {
       "name": "geoid",
@@ -159,15 +183,18 @@
     },
     {
       "name": "stdes",
-      "type": "string"
+      "type": "string",
+      "description": "the designation of the street"
     },
     {
       "name": "addr_source",
-      "type": "string"
+      "type": "string",
+      "description": "Address populated by DOR"
     },
     {
       "name": "addr_std",
-      "type": "string"
+      "type": "string",
+      "description": "Standardized (Through Passyunk) Address"
     },
     {
       "name": "comments",
@@ -175,11 +202,13 @@
     },
     {
       "name": "pin",
-      "type": "int32"
+      "type": "int32",
+      "description": "Unique Parcel Identifier"
     },
     {
       "name": "frac",
-      "type": "string"
+      "type": "string",
+      "description": "1/2 Addresses"
     },
     {
       "name": "unit_type",
@@ -187,15 +216,18 @@
     },
     {
       "name": "stex_frac",
-      "type": "string"
+      "type": "string",
+      "description": "Street Extension Fraction"
     },
     {
       "name": "stex_suf",
-      "type": "string"
+      "type": "string",
+      "description": "Street Extension Suffix"
     },
     {
       "name": "separated_rights",
-      "type": "string"
+      "type": "string",
+      "description": "Air Rights, Sub Rights, Mixed Rights, Parking, and Garage will exist here."
     },
     {
       "name": "muniment_type",

@@ -10,7 +10,7 @@
     "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Police Divisions",
-  "description": "Police division boundaries. Divisions are aggregations of police districts.\n\nSource: [Police Divisions](https://opendataphilly.org/datasets/police-divisions/) on OpenDataPhilly.",
+  "description": "The administrative boundaries of the Philadelphia Police Department's divisions, developed for cartographic production, reporting, re-deployment and analysis within the PPD. Divisions are subdivided into districts. Inspectors are assigned to each division.\n\nSource: [Police Divisions](https://opendataphilly.org/datasets/police-divisions/) on OpenDataPhilly.",
   "keywords": [
     "Public Safety"
   ],
@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "police_divisions"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543865e20583086178c4ee1/representationdetails/55672e2324fe83ea498f1eb9/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -175,11 +181,13 @@
     },
     {
       "name": "objectid",
-      "type": "int64"
+      "type": "int64",
+      "description": "Object ID"
     },
     {
       "name": "div_name",
-      "type": "string"
+      "type": "string",
+      "description": "Division Name"
     },
     {
       "name": "Shape__Area",

@@ -93,6 +93,12 @@
       "href": "https://opendataphilly.org/datasets/street-name-alias-list/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/555f8134f15fcb6c6ed44137/representationdetails/56004525cb3762684f57a3b0/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -134,19 +140,23 @@
     },
     {
       "name": "SEG_ID",
-      "type": "double"
+      "type": "double",
+      "description": "The seg id is the ID of the arcs in the centerline"
     },
     {
       "name": "PRE_DIR",
-      "type": "string"
+      "type": "string",
+      "description": "Examples being N, S, E, W."
     },
     {
       "name": "NAME",
-      "type": "string"
+      "type": "string",
+      "description": "the alias"
     },
     {
       "name": "TYPE",
-      "type": "string"
+      "type": "string",
+      "description": "What type of street the centerline is. Examples are St, Rd, Ave. etc."
     },
     {
       "name": "SUF_DIR",

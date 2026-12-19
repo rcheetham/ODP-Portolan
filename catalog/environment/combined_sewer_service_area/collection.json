@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "combined_sewer_service_area"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543864220583086178c4e6a/representationdetails/55438a7b9b989a05172d0ce9/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -180,7 +186,8 @@
     },
     {
       "name": "type",
-      "type": "string"
+      "type": "string",
+      "description": "C = Combined Sewer Service Area"
     },
     {
       "name": "Shape__Area",

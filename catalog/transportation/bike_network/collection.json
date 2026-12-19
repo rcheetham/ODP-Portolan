@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "bike_network"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543867620583086178c4f44/representationdetails/55438ac89b989a05172d0d77/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -188,15 +194,18 @@
     },
     {
       "name": "seg_id",
-      "type": "int32"
+      "type": "int32",
+      "description": "Unique segment identifier"
     },
     {
       "name": "oneway",
-      "type": "string"
+      "type": "string",
+      "description": "travel direction of street segment, relative to the digitized direction of segment"
     },
     {
       "name": "class",
-      "type": "int32"
+      "type": "int32",
+      "description": "Street classification related to traffic volume and drivablilty 1 - Expressway 2 - Major arterial 3 - Minor arterial 4 - Collector 5 - Local 6 - Driveway 9 - Low speed ramps 10 - High speed ramps 12 - Non-travelable 13 - New roads under construction 14 - City boundary 15 - Walkway connector 18 - Traffic-controlled crosswalks"
     },
     {
       "name": "responsibl",

@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "business_improvement_districts"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/66e9e4593f4f0c02f116a84e/representationdetails/66e9e45a3f4f0c02f116a879/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -180,27 +186,33 @@
     },
     {
       "name": "contact",
-      "type": "string"
+      "type": "string",
+      "description": "Primary email contact for the BID."
     },
     {
       "name": "notes",
-      "type": "string"
+      "type": "string",
+      "description": "This field provides additional information about the BID."
     },
     {
       "name": "website",
-      "type": "string"
+      "type": "string",
+      "description": "URL address for the BID organization."
     },
     {
       "name": "collections",
-      "type": "string"
+      "type": "string",
+      "description": "Email contact for BID fee collections."
     },
     {
       "name": "phone",
-      "type": "string"
+      "type": "string",
+      "description": "Primary phone number for the BID."
     },
     {
       "name": "organization",
-      "type": "string"
+      "type": "string",
+      "description": "Name of BID organization."
     },
     {
       "name": "bill_number",
@@ -212,11 +224,13 @@
     },
     {
       "name": "update_date",
-      "type": "timestamp[us]"
+      "type": "timestamp[us]",
+      "description": "Date when information was last updated."
     },
     {
       "name": "ordination",
-      "type": "string"
+      "type": "string",
+      "description": "Link to the legislative bill authorizing the BID."
     },
     {
       "name": "Shape__Area",

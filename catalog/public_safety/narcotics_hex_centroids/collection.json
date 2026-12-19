@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "narcotics_hex_centroids"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/69a71d80da744afce4ea918d/representationdetails/69a71d80da744afce4ea919e/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -184,19 +190,23 @@
     },
     {
       "name": "arrests",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of arrests near area with specific grid_id"
     },
     {
       "name": "total_value",
-      "type": "int32"
+      "type": "int32",
+      "description": "Value of narcotics seized near area with specific grid_id"
     },
     {
       "name": "guns",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of guns seized near area with specific grid_id"
     },
     {
       "name": "cash",
-      "type": "int32"
+      "type": "int32",
+      "description": "Total amount of cash seized near area with specific grid_id"
     },
     {
       "name": "objectid",

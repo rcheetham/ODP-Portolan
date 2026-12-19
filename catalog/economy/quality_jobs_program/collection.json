@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "quality_jobs_program"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/684b31d833f0be030453d9cb/representationdetails/684b31d933f0be030453d9da/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

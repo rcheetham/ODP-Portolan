@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "tobacco_retailer_density_caps"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/6376a4753f9b210021ceca10/representationdetails/6376a4753f9b210021ceca1f/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -180,35 +186,43 @@
     },
     {
       "name": "planningdistrict",
-      "type": "string"
+      "type": "string",
+      "description": "Planning District"
     },
     {
       "name": "totalretailers",
-      "type": "double"
+      "type": "double",
+      "description": "The number of permitted tobacco retailers in a planning district."
     },
     {
       "name": "daytimepop",
-      "type": "double"
+      "type": "double",
+      "description": "The daytime population or commuter-adjusted population estimate"
     },
     {
       "name": "retailersper1000dp",
-      "type": "double"
+      "type": "double",
+      "description": "The current density cap for each planning district. For each district, the limit is 1 retailer per 1,000 people using daytime population. The formula is: [total permitted tobacco retailers/(daytime population/1000)]. If the cap is 1 or greater, the density limit for that district has been reached."
     },
     {
       "name": "maxretailers",
-      "type": "double"
+      "type": "double",
+      "description": "The maximum number of permitted tobacco retailers allotted in a planning district."
     },
     {
       "name": "remainingslots",
-      "type": "double"
+      "type": "double",
+      "description": "The number of open slots for tobacco permits for new retailers in a planning district"
     },
     {
       "name": "capped",
-      "type": "string"
+      "type": "string",
+      "description": "A value of \"Yes\" indicates that the Planning District is capped. A value of \"No\" indicates that the Planning District is Uncapped."
     },
     {
       "name": "capped_numeric",
-      "type": "int32"
+      "type": "int32",
+      "description": "A value of 1 indicates \"Capped\" district status and a value of 0 indicates \"Uncapped\" district status. If a planning district has a density cap value of 1 or greater, then the density limit for that district has been reached and is considered \"capped.\" Districts that are capped do not allow new tobacco retailers to apply for permits. If a planning district has a density cap value of less than 1, then the density limit for that district has not been reached and is considered \"uncapped.\" Districts that are uncapped are open to applications from new tobacco retailers."
     },
     {
       "name": "Shape__Area",

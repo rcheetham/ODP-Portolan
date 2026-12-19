@@ -103,6 +103,12 @@
       "pmtiles:layers": [
         "city_facilities"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/565f096450be9493120352a1/representationdetails/565f182c8f3ea7996831d065/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -181,11 +187,13 @@
     },
     {
       "name": "asset_addr",
-      "type": "string"
+      "type": "string",
+      "description": "OPA address based on parcel where available, otherwise the address is specified by data source. If both OPA and alternate address are available, OPA takes precedence and the alternate can be found in column EDITNOTE2."
     },
     {
       "name": "asset_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of building, structure, land/site or equipment"
     },
     {
       "name": "opa_addr",
@@ -193,11 +201,13 @@
     },
     {
       "name": "site_name",
-      "type": "string"
+      "type": "string",
+      "description": "The Asset_Name unless facility or site comprise more than one building, structure, equipment, etc. All assets are assigned the facility name (e.g., Police Academy has multiple buildings with individual asset names)"
     },
     {
       "name": "site_code",
-      "type": "string"
+      "type": "string",
+      "description": "The Capital Program identification number to track expenditures and programming. Also known as the UserCode or Capital Code."
     },
     {
       "name": "sharebldg_assetid",
@@ -205,7 +215,8 @@
     },
     {
       "name": "asset_id",
-      "type": "int16"
+      "type": "int16",
+      "description": "Unique ID number assigned to facility"
     },
     {
       "name": "sharebldg_note",
@@ -213,23 +224,28 @@
     },
     {
       "name": "asset_group1",
-      "type": "string"
+      "type": "string",
+      "description": "A1 Airports A2 City Operations A3 Judiciary Courts A7 Health and Human Services All A8 Libraries A10 Other A11 Parks and Recreation All A13 Public Safety All A15 Public Works and Utilities A17 Transit and Transporation A18 Museums and Zoo A19 Telcom"
     },
     {
       "name": "asset_group2",
-      "type": "string"
+      "type": "string",
+      "description": "A2.1 Quadplex (MSB, OPB, City Hall, CJC) A7.1 Health Centers (Public) (Dept of Public Health Centers) A11.2 Park Land and Open Space (park land holdings) A11.3 Recreational Resources (rec centers, playgrounds, athletic fields and courts) A13.1 Fire Dept A13.2 Police Dept A13.3 Prisons All (Prison facilities)"
     },
     {
       "name": "asset_type",
-      "type": "string"
+      "type": "string",
+      "description": "Basic categorization of asset as building, land, equipment, etc. Geodatabase coded domain. B1 Building B2 Equipment B3 Land B4 Structure B5 Parking Lot B6 Pier B8 Other"
     },
     {
       "name": "asset_subtype1",
-      "type": "string"
+      "type": "string",
+      "description": "Specified categorization of an asset or operational use. Primary way to select and identify an asset, building or facility. C1 Airport Airfield C2 Airport Terminal\\Hanger C3 Athletic Field\\Soccer Field C4 Basketball Court C5 Barn\\Stables C6 Bocci Court C7 Bridge C8 City-Owned Land C9 Compost\\Recycling Center C10 Concessions\\Retail\\Cafe C11 Detention Center Adult C12 Detention Center Youth C13 Golf Driving Range C14 Fire Station C15 Fire Station Marine C16 Fountain C17 Garage\\Maintenance Building C18 Golf Course C19 Greenhouse\\Nursery C20 Health Center C21 Historic House\\Site C22 Housing\\Group Quarters C23 Ice Rink C24 Laboratory C25 Library Branch C26 Library Central C27 Library Operations C28 Library Regional C29 Library Specialized C30 Linear Park\\Parkway C31 Breezeway\\Island\\Managed Area C32 Kennel C33 Materials Yard C34 Multi-Use\\Office Building C35 Museum C36 Neighborhood Park C37 Nursing Home C38 Older Adult Center C39 Parking Lot C40 Pavilion\\Shelter C41 Pier C42 Playground C43 Police Station C44 Police Sub-Station C45 Police Operations\\Unit C46 Pool C47 Radio\\Cell Tower C48 Public Safety Training Center C49 Recreation Building C50 Recreation Center C51 Recreation Other C54 Regional\\Metro Park C55 Restrooms C56 Fish Ladder C57 Salt Shed C58 Skateboard Park C60 Spray Ground C61 Square\\Plaza C63 Stage\\Stands C64 Statue\\Monument C65 Shed C67 Tennis Court C68 Athletic Track C69 Trailers C70 Transfer Station C71 Transit Station C73 Warehouse C74 Waste Water Storage C75 Waste Water Processing Facility C76 Water Pumping Station C77 Water Filter\\Processing Facility C78 Water Storage C79 Watershed\\Conservation Park C80 Zoo\\Animal Habitat C81 Other C82 Fuel Pump C83 Helipad C84 Dog Run C85 Volleyball Court C86 Judicial Court Building C87 Baseball Field C88 Street Hockey Court\\Rink C89 Batting Cage C90 Handball Court C91 Recreation/Bike Trail C92 Generator C93 Dam"
     },
     {
       "name": "asset_subtype2",
-      "type": "string"
+      "type": "string",
+      "description": "D1 Warehouse D2 Automotive Shop D3 Operations Center D4 Training Center D5 Marine Unit D6 Gymnasium D8 Indoor D9 Maintenance Shop D10 Multi-Use\\Office Building D11 Non-Programmed Recreation D12 Office Building D13 Park Land D14 Judicial Court D15 Outdoor D16 Pier D17 Playground Equipment D18 Programmed Recreation D20 Vacant D22 Recreation Land D23 Laboratory D24 Police Station D25 Police Unit D26 Fire Station D27 Managed Open Space D28 Transfer Station D29 Health Center D30 Fresh Water Pumping Station D31 Waste Water Pumping Station D32 Historic House\\Site"
     },
     {
       "name": "buildingid",
@@ -237,11 +253,13 @@
     },
     {
       "name": "secondarysite_id",
-      "type": "string"
+      "type": "string",
+      "description": "IWAMS specific field"
     },
     {
       "name": "primarysite_id",
-      "type": "string"
+      "type": "string",
+      "description": "IWAMS specific field"
     },
     {
       "name": "asset_subt1_desc",
@@ -249,35 +267,43 @@
     },
     {
       "name": "cityowned",
-      "type": "string"
+      "type": "string",
+      "description": "City-owned building Yes or No"
     },
     {
       "name": "cityuse_desc",
-      "type": "string"
+      "type": "string",
+      "description": "Description of city owned, leased or used by agreement. Owned - City Owned Lessor - City Owned, Lessor (leased to tenants) Lessee - Other Ownership, City is Lessee UA - Other Ownership, City Use Agreement"
     },
     {
       "name": "occupant",
-      "type": "string"
+      "type": "string",
+      "description": "Primary city department or lessee occupying the site or building."
     },
     {
       "name": "maintainedby",
-      "type": "string"
+      "type": "string",
+      "description": "City dept or entity responsible for the building maintenance."
     },
     {
       "name": "opa_id",
-      "type": "string"
+      "type": "string",
+      "description": "OPA parcel ID number"
     },
     {
       "name": "opa_owner",
-      "type": "string"
+      "type": "string",
+      "description": "OPA parcel owner"
     },
     {
       "name": "site_acres",
-      "type": "double"
+      "type": "double",
+      "description": "Acreage of site parcel"
     },
     {
       "name": "serving_type",
-      "type": "string"
+      "type": "string",
+      "description": "C - Community M - Municipal"
     },
     {
       "name": "editnote1",
@@ -297,11 +323,13 @@
     },
     {
       "name": "not_public",
-      "type": "string"
+      "type": "string",
+      "description": "Y - Yes N - No"
     },
     {
       "name": "status",
-      "type": "string"
+      "type": "string",
+      "description": "A - Active or currently in use I - Inactive or closed or shuttered"
     },
     {
       "name": "bbox",

@@ -10,7 +10,7 @@
     "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Street Lane Closures",
-  "description": "Street lane closures for general public use. This is the master layer depicting the Lane Closures due to permitted road work.\n\nSource: [Street Lane Closures](https://opendataphilly.org/datasets/street-lane-closures/) on OpenDataPhilly.",
+  "description": "This is the master layer depicting the lane closures due to permitted road work. It shows the type and purpose of the work, the effective dates of the permits issued, and the status of the work. This data only indicates the permission to close a lane, and does not mean that the lane is actually closed.\n\nSource: [Street Lane Closures](https://opendataphilly.org/datasets/street-lane-closures/) on OpenDataPhilly.",
   "keywords": [
     "Transportation"
   ],
@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "lane_closures"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/555f812af15fcb6c6ed44109/representationdetails/55846d21c5fd1f20526fba1d/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -179,43 +185,53 @@
     },
     {
       "name": "permittype",
-      "type": "string"
+      "type": "string",
+      "description": "The type of permit"
     },
     {
       "name": "occupancytype",
-      "type": "string"
+      "type": "string",
+      "description": "For example, Full or Partial"
     },
     {
       "name": "permitnumber",
-      "type": "string"
+      "type": "string",
+      "description": "Number for permit"
     },
     {
       "name": "purpose",
-      "type": "string"
+      "type": "string",
+      "description": "The reason for the lane closure permit"
     },
     {
       "name": "status",
-      "type": "string"
+      "type": "string",
+      "description": "For example, Current or Future"
     },
     {
       "name": "seg_id",
-      "type": "string"
+      "type": "string",
+      "description": "Unique identifier of arc"
     },
     {
       "name": "type",
-      "type": "string"
+      "type": "string",
+      "description": "Type of work being done"
     },
     {
       "name": "address",
-      "type": "string"
+      "type": "string",
+      "description": "Address/Location of permit"
     },
     {
       "name": "effectivedate",
-      "type": "date32[day]"
+      "type": "date32[day]",
+      "description": "When the permit for the lane closure starts"
     },
     {
       "name": "expirationdate",
-      "type": "date32[day]"
+      "type": "date32[day]",
+      "description": "When the permit for the lane closure expires"
     },
     {
       "name": "raindate",

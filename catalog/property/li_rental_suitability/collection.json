@@ -9,7 +9,7 @@
     "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Certified for Rental Suitability",
-  "description": "Properties that have applied and been approved as suitable for renting.\n\nSource: [Certified for Rental Suitability](https://opendataphilly.org/datasets/certified-for-rental-suitability/) on OpenDataPhilly.",
+  "description": "Certificates of Rental Suitability are required to be given to a tenant by a landlord upon the signing of a new or renewed lease. The certificate demonstrates to the tenant that there are no code violations against the property being rented. This collection holds the properties that have applied and been approved.\n\nSource: [Certified for Rental Suitability](https://opendataphilly.org/datasets/certified-for-rental-suitability/) on OpenDataPhilly.",
   "keywords": [
     "Economy",
     "Real Estate / Land Records"
@@ -93,6 +93,12 @@
       "href": "https://opendataphilly.org/datasets/certified-for-rental-suitability/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543865a20583086178c4ed2/representationdetails/6282b049d70d0e0022890ec2/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -130,19 +136,23 @@
   "table:columns": [
     {
       "name": "address",
-      "type": "string"
+      "type": "string",
+      "description": "Address"
     },
     {
       "name": "unit_type",
-      "type": "string"
+      "type": "string",
+      "description": "Sub-designation type. Suite, apartment, or any other additional unit type designation."
     },
     {
       "name": "unit_num",
-      "type": "string"
+      "type": "string",
+      "description": "Sub-designation identifier. Suite number, apartment number, or any other additional address designation."
     },
     {
       "name": "zip",
-      "type": "string"
+      "type": "string",
+      "description": "ZIP+4 or postal code of the address."
     },
     {
       "name": "licensenumber",
@@ -150,7 +160,8 @@
     },
     {
       "name": "crs_createddate",
-      "type": "timestamp[ms, tz=UTC]"
+      "type": "timestamp[ms, tz=UTC]",
+      "description": "The date the Certificate of Rental Suitability was extracted from the Eclipse system."
     },
     {
       "name": "objectid",

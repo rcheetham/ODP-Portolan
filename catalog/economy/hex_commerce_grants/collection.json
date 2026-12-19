@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "hex_commerce_grants"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/69ea312a0196f96b74204895/representationdetails/69ea312a0196f96b742048a9/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

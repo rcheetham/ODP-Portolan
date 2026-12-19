@@ -83,6 +83,16 @@ Every claim in a `catalog/**/AGENTS.md` is either quoted from a source or
 measured from the data. An invented join key or column name produces a
 confident wrong answer that nothing downstream catches.
 
+### Column definitions from the City metadata catalog
+
+`tools/city_metadata.py` copies the field definitions from the City's
+metadata catalog (metadata.phila.gov) into the `description` of each column
+in `table:columns`. It also adds a `describedby` link to the catalog page.
+The refresh keeps the descriptions. Run the script again after a source adds
+columns, or after a new collection's first refresh. Its report lists the
+columns without a definition. A field note quotes these definitions. When a
+definition disagrees with the data, the field note says so.
+
 ### The links back to this repository
 
 `catalog/catalog.json` carries a `vcs` link and an `issues` link to this

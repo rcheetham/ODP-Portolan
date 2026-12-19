@@ -103,6 +103,12 @@
       "pmtiles:layers": [
         "ppr_friends_groups"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/6424426be8fcad00297d4b74/representationdetails/6424426ce8fcad00297d4b84/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -181,51 +187,63 @@
     },
     {
       "name": "friends_group_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of registered friends group."
     },
     {
       "name": "public_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of the asset that is accepted by Parks and Recreation."
     },
     {
       "name": "parent_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of the parent site that the asset is associated with."
     },
     {
       "name": "address",
-      "type": "string"
+      "type": "string",
+      "description": "Address of the site that is associated with the City's NG911 service."
     },
     {
       "name": "zip_code",
-      "type": "string"
+      "type": "string",
+      "description": "Zip code related to the address."
     },
     {
       "name": "contact_email",
-      "type": "string"
+      "type": "string",
+      "description": "Contact email for the friends group."
     },
     {
       "name": "contact_website",
-      "type": "string"
+      "type": "string",
+      "description": "Contract website of friends group."
     },
     {
       "name": "ppr_prog_district",
-      "type": "string"
+      "type": "string",
+      "description": "The Parks and Recreation Program District the site is located within."
     },
     {
       "name": "ppr_ops_district",
-      "type": "string"
+      "type": "string",
+      "description": "The Parks and Recreation Operations District the site is located within."
     },
     {
       "name": "council_district",
-      "type": "string"
+      "type": "string",
+      "description": "City Council District the site is located within."
     },
     {
       "name": "police_district",
-      "type": "string"
+      "type": "string",
+      "description": "The Police District that the site is located within."
     },
     {
       "name": "comments",
-      "type": "string"
+      "type": "string",
+      "description": "Any additional information about the friends group."
     },
     {
       "name": "bbox",

@@ -103,6 +103,12 @@
       "pmtiles:layers": [
         "redevelopment_certified_areas"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543864720583086178c4e81/representationdetails/55438a859b989a05172d0d01/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -189,11 +195,13 @@
     },
     {
       "name": "name",
-      "type": "string"
+      "type": "string",
+      "description": "Redevelopment Area name"
     },
     {
       "name": "year",
-      "type": "string"
+      "type": "string",
+      "description": "Year the Redevelopment Area was certified for redevelopment or received a Redevelopment Area plan"
     },
     {
       "name": "correspredevplan",
@@ -209,11 +217,13 @@
     },
     {
       "name": "status",
-      "type": "string"
+      "type": "string",
+      "description": "Notes if the Redevelopment Area is active or inactive"
     },
     {
       "name": "type",
-      "type": "string"
+      "type": "string",
+      "description": "Notes if the area is a \"Redevelopment Area Plan and Blight Certification\" or a \"Redevelopment Area Plan\""
     },
     {
       "name": "field_1",
@@ -221,11 +231,13 @@
     },
     {
       "name": "expireyear",
-      "type": "int32"
+      "type": "int32",
+      "description": "The year the Redevelopment Area Plan expired"
     },
     {
       "name": "mostrecentrecert",
-      "type": "int32"
+      "type": "int32",
+      "description": "Year that the plan was most recently recertified"
     },
     {
       "name": "Shape__Area",

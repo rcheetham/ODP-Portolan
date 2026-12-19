@@ -10,7 +10,7 @@
     "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "World Meeting of Families Secure Perimeter",
-  "description": "Secure perimeter for the 2015 World Meeting of Families in Philadelphia, PA.\n\nSource: [World Meeting of Families Secure Perimeter](https://opendataphilly.org/datasets/world-meeting-of-families-secure-perimeter/) on OpenDataPhilly.",
+  "description": "The secure perimeter for the 2015 World Meeting of Families, established by the United States Secret Service. It had a fence with entry points where people walked through a magnetometer, and vehicles were removed from inside it. It is accurate to street level but does not indicate street side. It is not an as-built drawing.\n\nSource: [World Meeting of Families Secure Perimeter](https://opendataphilly.org/datasets/world-meeting-of-families-secure-perimeter/) on OpenDataPhilly.",
   "keywords": [
     "Public Safety",
     "Transportation"
@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "wmof_secure_perimeter"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/55e0b88ac2418ba73ac23bc5/representationdetails/55e0b99143e43f0c7833e22f/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "snow_emergency_routes"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/555f8132f15fcb6c6ed4412d/representationdetails/55438ab49b989a05172d0d54/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "curbs_no_cartways"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/557f30c5dcec614c29ce8b69/representationdetails/64245ad91a70ae0027788d9c/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -175,7 +181,8 @@
     },
     {
       "name": "OBJECTID",
-      "type": "int64"
+      "type": "int64",
+      "description": "ID"
     },
     {
       "name": "CURBS_POLY",
@@ -187,35 +194,43 @@
     },
     {
       "name": "FCODE",
-      "type": "int32"
+      "type": "int32",
+      "description": "Classification of a curb polygon and whether it consists of parcels, islands, medians etc; and also its visibility. Hidden FCODE = 1001 Travelways Concrete Island: On State Route=1010; On Fam Route=1011; On City Street=1012 Shoulder: On State Route = 1020; On Fam Route = 1021; On City Street = 1022 Grass Island: On State Route = 1030; On Fam Route = 1031; On City Street = 1032"
     },
     {
       "name": "ELEV_1",
-      "type": "int32"
+      "type": "int32",
+      "description": "Indicates that a polygon is an elevated travelway"
     },
     {
       "name": "ELEV_2",
-      "type": "int32"
+      "type": "int32",
+      "description": "Indicates that a polygon is a second-level elevated travelway"
     },
     {
       "name": "ELEV_3",
-      "type": "int32"
+      "type": "int32",
+      "description": "Indicates that a polygon is a third-level elevated travelway"
     },
     {
       "name": "UPDATE_",
-      "type": "timestamp[us]"
+      "type": "timestamp[us]",
+      "description": "Date that the curb segment was last modified"
     },
     {
       "name": "ADD_DATE",
-      "type": "timestamp[us]"
+      "type": "timestamp[us]",
+      "description": "If curb segment did not exist in original version of curbline layer, the date that it was added."
     },
     {
       "name": "CHG_SRC",
-      "type": "int16"
+      "type": "int16",
+      "description": "A code indicating reason that a segment had been edited."
     },
     {
       "name": "CP_ID",
-      "type": "int32"
+      "type": "int32",
+      "description": "Unique indentification number of a curb segment"
     },
     {
       "name": "Shape__Area",

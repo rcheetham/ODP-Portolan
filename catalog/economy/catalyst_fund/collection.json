@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "catalyst_fund"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/691765165c8684ae6b1f65b1/representationdetails/691765165c8684ae6b1f65c0/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

@@ -103,6 +103,12 @@
       "pmtiles:layers": [
         "pwd_geotechnical_tests"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/6321e815169cc40021d917a6/representationdetails/6321e815169cc40021d917b5/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -193,47 +199,58 @@
     },
     {
       "name": "facilityid",
-      "type": "string"
+      "type": "string",
+      "description": "GUID"
     },
     {
       "name": "testtype",
-      "type": "string"
+      "type": "string",
+      "description": "Double Ring Infiltrometer: The preferred method for infiltration testing. These tests are primarily used for unpaved and open excavation areas where surface disturbance is not problematic. Modified Borehole Percolation: A borehole infiltration test is performed in areas of existing sidewalk or pavement, or populated areas where surface disturbance should be minimized during pre‐construction activities. The modified percolation test may be appropriate for projects in relatively open areas that are not adjacent to buildings, sewers, or other structures, and partial lining of the trench is not anticipated. Borehole Infiltration Bentonite Casing: The bentonite casing or the direct push casing method can be utilized in areas where buildings or sensitive infrastructure are within 10 feet of the GSI and protection of those structures may be required by impermeable liner. The bentonite requires time for hydration before the infiltration test can begin. If hydration time is an issue and if the borehole data indicate limited obstructions in the fill layer (if present), the direct push casing method can be applied. Borehole Infiltration Direct Push Casing: The bentonite casing or the direct push casing method can be utilized in areas where buildings or sensitive infrastructure are within 10 feet of the GSI and protection of those structures may be required by impermeable liner. The bentonite requires time for hydration before the infiltration test can begin. If hydration time is an issue and if the borehole data indicate limited obstructions in the fill layer (if present), the direct push casing method can be applied. Infiltration Column Permeability: The infiltration column permeability test is for drainage wells and infiltration columns. For those projects, a slotted PVC casing (well screen) is used to evaluate lateral infiltration through the well screen. Infiltration testing is not required if a system is proposed to be fully lined. Boring test type: A typically 20-foot-deep borehole drilled within the footprint of each proposed GSI system in order to understand the subsurface lithology. The depth to groundwater and depth to bedrock, if encountered, are recorded for each test."
     },
     {
       "name": "testdate",
-      "type": "timestamp[us]"
+      "type": "timestamp[us]",
+      "description": "Date of test. MM/DD/YYYY."
     },
     {
       "name": "testhead",
-      "type": "double"
+      "type": "double",
+      "description": "Depth (inches) of water above the bottom of test pit/borehole (inches)."
     },
     {
       "name": "testheadtype",
-      "type": "string"
+      "type": "string",
+      "description": "Type of test head. The water above the bottom of the test pit/borehole can either be constant (the water is replaced to maintain a constant depth) or falling (the water is not replaced as it infiltrates). Certain test types will always have the same type of test head. Infiltration column permeability tests have constant test head, while all others have falling test head."
     },
     {
       "name": "testdepth",
-      "type": "double"
+      "type": "double",
+      "description": "Depth (feet) of the bottom of the test pit/borehole below the ground surface. Depths for infiltration tests are typically under 10 feet. Depths for boring tests typically range from 5 to 20 feet."
     },
     {
       "name": "observedrate",
-      "type": "double"
+      "type": "double",
+      "description": "The Observed Rate (in/hr) at which water infiltrates into the test pit, without accounting for any loss of water through the sides of the borehole or the end of the solid casing."
     },
     {
       "name": "reducedrate",
-      "type": "double"
+      "type": "double",
+      "description": "The Reduced Rate (in/hr) is equal to the Observed Rate with a reduction factor applied that accounts for the loss of some water through the sides of the borehole or the end of the solid casing."
     },
     {
       "name": "bedrockdepth",
-      "type": "double"
+      "type": "double",
+      "description": "Depth to bedrock (feet). If not encountered field is left null."
     },
     {
       "name": "groundwaterdepth",
-      "type": "double"
+      "type": "double",
+      "description": "Depth to groundwater in feet. If not encountered field is left null."
     },
     {
       "name": "soil_desc",
-      "type": "string"
+      "type": "string",
+      "description": "Short summary of the soil description if available. Infiltration tests do not commonly have soil descriptions."
     },
     {
       "name": "bbox",

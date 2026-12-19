@@ -92,6 +92,12 @@
       "href": "https://opendataphilly.org/datasets/complaints-against-police/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5a3827b4b9464c55711a0816/representationdetails/63c86b4ebe68e70012069642/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -141,23 +147,28 @@
     },
     {
       "name": "complaint_id",
-      "type": "string"
+      "type": "string",
+      "description": "The complaint ID number."
     },
     {
       "name": "uploaded",
-      "type": "string"
+      "type": "string",
+      "description": "This is the year and month (YYYY-MM) on which PPD added this Complaint ID to the dataset. Complaints are only uploaded monthly; this field was created in August, 2022, so any complaints included prior to that date are listed as \"UNKNOWN\"."
     },
     {
       "name": "investigation_complete",
-      "type": "string"
+      "type": "string",
+      "description": "This is the year and month (YYYY-MM) on which the Complaint ID first had a non-\"PENDING\" status for the investigative findings for all subparts to a particular complaint. A complaint may include multiple more than one 'allegations_investigated' and may also be connected to multiple 'officer_id's. Again, the data is only uploaded monthly; this field was created in August, 2022, so any complaints included prior to that date are listed as \"UNKNOWN\"."
     },
     {
       "name": "discipline_complete",
-      "type": "string"
+      "type": "string",
+      "description": "This is the year and month (YYYY-MM) on which the Complaint ID first had a non-\"PENDING\" status for the disciplinary findings for all subparts to a particular complaint. A complaint may include multiple more than one 'allegations_investigated' and may also be connected to multiple 'officer_id's. Again, the data is only uploaded once a month; this field was created in August, 2022, so any complaints included prior to that date are listed as \"UNKNOWN\"."
     },
     {
       "name": "objectid",
-      "type": "int64"
+      "type": "int64",
+      "description": "Record ID"
     }
   ]
 }

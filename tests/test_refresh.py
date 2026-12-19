@@ -154,8 +154,14 @@ with tempfile.TemporaryDirectory() as tmp:
                          created=f"{label}T07:00:00Z",
                          extra={"odp:content_hash": f"h-{label}"},
                          update_frequency="weekly", frequency_source="s")
+        if label == "2026-10-01":  # as tools/city_metadata.py writes it
+            doc = json.loads((catalog / "c" / "collection.json").read_text())
+            doc["table:columns"][0]["description"] = "The record id."
+            (catalog / "c" / "collection.json").write_text(json.dumps(doc))
 
     coll = json.loads((catalog / "c" / "collection.json").read_text())
+    check(coll["table:columns"][0].get("description") == "The record id.",
+          "a new version keeps the column descriptions")
     now = coll["assets"]["c"]
     old = coll["assets"].get("version-2026-10-01", {})
 

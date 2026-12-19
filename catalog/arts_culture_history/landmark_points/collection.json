@@ -10,7 +10,7 @@
     "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "City Landmarks (points)",
-  "description": "An inventory of cultural landmarks within Philadelphia, used to populate the City's basemap. This collection holds the landmark points.\n\nSource: [City Landmarks](https://opendataphilly.org/datasets/city-landmarks/) on OpenDataPhilly.",
+  "description": "The City Landmarks Point data is a collection of landmarks that do not have a physical boundary, such as statues, water bodies, and features that do not use building footprints or parcel boundaries. The City Landmarks dataset is a primary information source for both the Next Generation 911 and the City Basemap projects.\n\nSource: [City Landmarks](https://opendataphilly.org/datasets/city-landmarks/) on OpenDataPhilly.",
   "keywords": [
     "Arts / Culture / History",
     "Parks / Recreation"
@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "landmark_points"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5cb8880202af7336c3f3bf6e/representationdetails/5cb8893102af7336c3f3c5a7/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -180,35 +186,43 @@
     },
     {
       "name": "NAME",
-      "type": "string"
+      "type": "string",
+      "description": "The name of the landmark."
     },
     {
       "name": "TYPE",
-      "type": "int16"
+      "type": "int16",
+      "description": "The type of landmark identified by 13 different categories."
     },
     {
       "name": "SUBTYPE",
-      "type": "string"
+      "type": "string",
+      "description": "A more accurate type of the landmark. Each of these are based on the Type that is used."
     },
     {
       "name": "ADDRESS",
-      "type": "string"
+      "type": "string",
+      "description": "The address of the landmark if available."
     },
     {
       "name": "BIN",
-      "type": "string"
+      "type": "string",
+      "description": "The Building Identification Number from LNI Building Footprints."
     },
     {
       "name": "PARENT_NAME",
-      "type": "string"
+      "type": "string",
+      "description": "The Parent of the landmark. This is used for landmarks within landmarks. IE - Temple University would be the Parent Name of a landmark on Temple's campus."
     },
     {
       "name": "PARENT_SUBTYPE",
-      "type": "string"
+      "type": "string",
+      "description": "The sub-type of the parent name."
     },
     {
       "name": "SOURCE",
-      "type": "string"
+      "type": "string",
+      "description": "The source of the landmark if available."
     },
     {
       "name": "PUBLIC_",
@@ -244,7 +258,8 @@
     },
     {
       "name": "GLOBALID",
-      "type": "string"
+      "type": "string",
+      "description": "The field used to relate to the alias table."
     },
     {
       "name": "OLDID",

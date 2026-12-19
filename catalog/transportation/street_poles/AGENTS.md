@@ -25,7 +25,7 @@ Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 One point is one pole on a street.
 
 - `pole_num` — the pole number. A few repeat, and two rows are null.
-- `type` — a pole type code, such as `WP`, `SNP` or `AEL`. The source does not define the codes.
+- `type` — a pole type code, such as `WP`, `SNP` or `AEL`. The City metadata catalog lists each code in the `type` description in `collection.json`. For example, `WP` is "Wood Pole", `SNP` is "Sign Pole" and `AEL` is "Alley Pole".
 - `owner` — such as `PECO` or `Streets`. Some values are a single space.
 - `nlumin`, `lum_size`, `height` — the luminaires, their size code and the pole height in feet. Null on many rows.
 - `bulb_type` — `LED`, `HPS` or `UNKNOWN`.

@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "healthy_start_crcs"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5554b3df944fa99e45287063/representationdetails/555d6294f9ee802a10006faf/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -175,19 +181,23 @@
     },
     {
       "name": "objectid",
-      "type": "int64"
+      "type": "int64",
+      "description": "Primary Key"
     },
     {
       "name": "facility_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of the facility."
     },
     {
       "name": "address",
-      "type": "string"
+      "type": "string",
+      "description": "Street address of location."
     },
     {
       "name": "city",
-      "type": "string"
+      "type": "string",
+      "description": "City"
     },
     {
       "name": "state",
@@ -199,15 +209,18 @@
     },
     {
       "name": "phone",
-      "type": "string"
+      "type": "string",
+      "description": "Phone number of facility."
     },
     {
       "name": "days_open",
-      "type": "string"
+      "type": "string",
+      "description": "Days of the week the facility is open."
     },
     {
       "name": "hours",
-      "type": "string"
+      "type": "string",
+      "description": "Hours of operation."
     },
     {
       "name": "bbox",

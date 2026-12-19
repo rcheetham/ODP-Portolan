@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "ppr_tree_inventory"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/57a0e1d5aa8882104134830e/representationdetails/57a0e1d6aa88821041348312/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -180,23 +186,28 @@
     },
     {
       "name": "tree_name",
-      "type": "string"
+      "type": "string",
+      "description": "Latin name/Common name for the tree."
     },
     {
       "name": "tree_dbh",
-      "type": "double"
+      "type": "double",
+      "description": "The diameter at breast height (DBH), in inches for the tree."
     },
     {
       "name": "year",
-      "type": "string"
+      "type": "string",
+      "description": "Year that this data represents."
     },
     {
       "name": "loc_y",
-      "type": "double"
+      "type": "double",
+      "description": "Y coordinate value (latitude) in WGS 1984 Decimal Degrees."
     },
     {
       "name": "loc_x",
-      "type": "double"
+      "type": "double",
+      "description": "X coordinate value (longitude) in WGS 1984 Decimal Degrees."
     },
     {
       "name": "bbox",

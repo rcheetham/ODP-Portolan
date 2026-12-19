@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "ppr_playgrounds"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5d35e2ef41b8af0010e65660/representationdetails/5d35e2ef41b8af0010e65664/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -175,23 +181,28 @@
     },
     {
       "name": "park_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of the smallest park unit that the playground resides in."
     },
     {
       "name": "age_range",
-      "type": "string"
+      "type": "string",
+      "description": "Designated age range for the playground location. 2-5 Years 5-12 Years 2-12 Years"
     },
     {
       "name": "date_installed",
-      "type": "timestamp[us]"
+      "type": "timestamp[us]",
+      "description": "Approximate date when the playground equipment was installed."
     },
     {
       "name": "comments",
-      "type": "string"
+      "type": "string",
+      "description": "Any additional information related to the playground location."
     },
     {
       "name": "data_source",
-      "type": "string"
+      "type": "string",
+      "description": "The source of the data about the playground location."
     },
     {
       "name": "objectid",

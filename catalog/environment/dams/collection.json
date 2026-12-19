@@ -10,7 +10,7 @@
     "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Dams",
-  "description": "This layer shows point representation of all the dams in Philadelphia with latitude and longitude coordinates.\n\nSource: [Dams](https://opendataphilly.org/datasets/dams/) on OpenDataPhilly.",
+  "description": "This point layer represents the dams in Philadelphia, with their attributes. The Philadelphia Water Department maintains it as a platform for planning, analysis and research.\n\nSource: [Dams](https://opendataphilly.org/datasets/dams/) on OpenDataPhilly.",
   "keywords": [
     "Environment"
   ],
@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "dams"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/560184fd077169215719b5a6/representationdetails/5612c7e4b96c129517118cc9/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

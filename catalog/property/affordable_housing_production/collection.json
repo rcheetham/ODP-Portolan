@@ -103,6 +103,12 @@
       "pmtiles:layers": [
         "affordable_housing_production"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5d5448e32385b40011d09425/representationdetails/5d5448e42385b40011d09429/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -181,43 +187,53 @@
     },
     {
       "name": "fiscal_year_complete",
-      "type": "int32"
+      "type": "int32",
+      "description": "Fiscal year (FY) in which the project was completed (or approximately completed). Note: The fiscal year runs from July 1st - June 30th and is represented by the year in which the period ends."
     },
     {
       "name": "project_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of the housing project."
     },
     {
       "name": "developer_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of organization that developed the housing project."
     },
     {
       "name": "address",
-      "type": "string"
+      "type": "string",
+      "description": "An address or location associated with the housing project. Note: In some cases, approximate locations are used."
     },
     {
       "name": "project_type",
-      "type": "string"
+      "type": "string",
+      "description": "Indicates whether the development is a rental, special needs, or homeownership project."
     },
     {
       "name": "total_units",
-      "type": "int32"
+      "type": "int32",
+      "description": "Total number of units associated with the project."
     },
     {
       "name": "accessible_units",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of units accessible to individuals with mobility impairments."
     },
     {
       "name": "sensory_units",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of units accessible to individuals with hearing or vision impairments."
     },
     {
       "name": "visitable_units",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of units meeting visitability standards."
     },
     {
       "name": "development_type",
-      "type": "string"
+      "type": "string",
+      "description": "Indicates whether the development is new construction, major rehab, or preservation (2018 - Present)"
     },
     {
       "name": "status",

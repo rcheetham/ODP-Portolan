@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "zoning_rco"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543866e20583086178c4f20/representationdetails/55438ab59b989a05172d0d57/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -175,71 +181,88 @@
     },
     {
       "name": "organization_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name"
     },
     {
       "name": "organization_address",
-      "type": "string"
+      "type": "string",
+      "description": "RCO's meeting location"
     },
     {
       "name": "meeting_location_address",
-      "type": "string"
+      "type": "string",
+      "description": "RCO's meeting location"
     },
     {
       "name": "org_type",
-      "type": "string"
+      "type": "string",
+      "description": "Type of RCO"
     },
     {
       "name": "preffered_contact_method",
-      "type": "string"
+      "type": "string",
+      "description": "Preferred Contact Method"
     },
     {
       "name": "primary_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name for RCO Contact"
     },
     {
       "name": "primary_address",
-      "type": "string"
+      "type": "string",
+      "description": "Address"
     },
     {
       "name": "primary_email",
-      "type": "string"
+      "type": "string",
+      "description": "E-mail address for RCO contact"
     },
     {
       "name": "primary_phone",
-      "type": "string"
+      "type": "string",
+      "description": "Phone number for RCO contact"
     },
     {
       "name": "p_phone_ext",
-      "type": "int16"
+      "type": "int16",
+      "description": "Phone number extension, if needed, for RCO contact"
     },
     {
       "name": "alternate_name",
-      "type": "string"
+      "type": "string",
+      "description": "Alternate name"
     },
     {
       "name": "alternate_address",
-      "type": "string"
+      "type": "string",
+      "description": "Alternate address"
     },
     {
       "name": "alternate_email",
-      "type": "string"
+      "type": "string",
+      "description": "Alternate e-mail"
     },
     {
       "name": "alternate_phone",
-      "type": "string"
+      "type": "string",
+      "description": "Alternate phone extension"
     },
     {
       "name": "a_phone_ext",
-      "type": "int16"
+      "type": "int16",
+      "description": "Alternate phone extension"
     },
     {
       "name": "expirationyear",
-      "type": "int16"
+      "type": "int16",
+      "description": "Year RCO registration with PCPC expires"
     },
     {
       "name": "effective_date",
-      "type": "timestamp[us]"
+      "type": "timestamp[us]",
+      "description": "Year RCO became effective in the City"
     },
     {
       "name": "lni_id",

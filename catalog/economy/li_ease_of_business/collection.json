@@ -9,7 +9,7 @@
     "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Licenses and Inspections Ease of Business",
-  "description": "This table provides review times for L&I plan reviews. This does not reflect total permit review times, only L&I-specific review times.\n\nSource: [Licenses and Inspections Ease of Business](https://opendataphilly.org/datasets/licenses-and-inspections-ease-of-business/) on OpenDataPhilly.",
+  "description": "This table provides review times for L&I plan reviews. This does not reflect total permit review times, only L&I-specific review times. Total review times are affected by factors outside of L&I's control. Review times are longer on permits with variances, so records where variance = 'Y' show longer review periods.\n\nSource: [Licenses and Inspections Ease of Business](https://opendataphilly.org/datasets/licenses-and-inspections-ease-of-business/) on OpenDataPhilly.",
   "keywords": [
     "Economy",
     "Planning / Zoning"
@@ -93,6 +93,12 @@
       "href": "https://opendataphilly.org/datasets/licenses-and-inspections-ease-of-business/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/69bd68334f85501614f78e52/representationdetails/69bd68334f85501614f78e69/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -130,31 +136,38 @@
   "table:columns": [
     {
       "name": "posse_jobid",
-      "type": "int32"
+      "type": "int32",
+      "description": "Unique identifier for the permit."
     },
     {
       "name": "permitnumber",
-      "type": "string"
+      "type": "string",
+      "description": "Permit number. This is the commonly used name for the permit."
     },
     {
       "name": "permittype",
-      "type": "string"
+      "type": "string",
+      "description": "Type of permit."
     },
     {
       "name": "typeofwork",
-      "type": "string"
+      "type": "string",
+      "description": "Detailed indication of the type of work being completed."
     },
     {
       "name": "commercialorresidential",
-      "type": "string"
+      "type": "string",
+      "description": "Indicator of whether the permit issued with be on a Commercial or Residential Building."
     },
     {
       "name": "address",
-      "type": "string"
+      "type": "string",
+      "description": "Address"
     },
     {
       "name": "occupancytype",
-      "type": "string"
+      "type": "string",
+      "description": "Descriptive text field indicating the occupancy type associated with the permit."
     },
     {
       "name": "number_of_reviews",
@@ -162,35 +175,43 @@
     },
     {
       "name": "average_review_time",
-      "type": "double"
+      "type": "double",
+      "description": "Average (mean) number of days to complete L&I plan reviews on the permit."
     },
     {
       "name": "total_review_time",
-      "type": "double"
+      "type": "double",
+      "description": "Number of business days to complete all L&I plan reviews."
     },
     {
       "name": "number_of_on_time_reviews",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of reviews completed within SLA. SLA is 15 business days for Residential Building Permits and 20 business days for all other permit types."
     },
     {
       "name": "total_time_to_approval",
-      "type": "int32"
+      "type": "int32",
+      "description": "Calendar days from permit submission date to final review completion. Note that factors outside of L&I's control affect the total time to approval. This is not a direct reflection of L&I's plan review procedures."
     },
     {
       "name": "last_review_date",
-      "type": "timestamp[ms, tz=UTC]"
+      "type": "timestamp[ms, tz=UTC]",
+      "description": "Date that the final review was completed on the permit."
     },
     {
       "name": "submitted_date",
-      "type": "timestamp[ms, tz=UTC]"
+      "type": "timestamp[ms, tz=UTC]",
+      "description": "Date the permit was submitted for review."
     },
     {
       "name": "permitissuedate",
-      "type": "timestamp[ms, tz=UTC]"
+      "type": "timestamp[ms, tz=UTC]",
+      "description": "Date the permit was issued."
     },
     {
       "name": "variance",
-      "type": "string"
+      "type": "string",
+      "description": "Indicates whether there was a variance during the review process. Variances increase the time required to complete permit reviews."
     },
     {
       "name": "objectid",
@@ -198,7 +219,8 @@
     },
     {
       "name": "reviewtype",
-      "type": "string"
+      "type": "string",
+      "description": "The type of review the permit receives: Accelerated, Standard, Comply with EZ Standard"
     }
   ],
   "table:row_count": 43148

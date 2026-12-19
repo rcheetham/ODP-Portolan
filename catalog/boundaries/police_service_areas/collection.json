@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "police_service_areas"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543864420583086178c4e75/representationdetails/55438a809b989a05172d0cf4/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

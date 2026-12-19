@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "big_belly_baskets"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/555f8139f15fcb6c6ed4414f/representationdetails/556de53bcf0e0dca19464e91/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -183,7 +189,8 @@
     },
     {
       "name": "description",
-      "type": "string"
+      "type": "string",
+      "description": "Intersection where the BigBelly is located"
     },
     {
       "name": "first_in_service",

@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "city_plan_boundary"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/555f8126f15fcb6c6ed440f7/representationdetails/557f36507ff2c8d2215a8df8/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -180,7 +186,8 @@
     },
     {
       "name": "plan_number",
-      "type": "string"
+      "type": "string",
+      "description": "Indicates the city plan boundary number that is associated with the polygon"
     },
     {
       "name": "Shape__Area",

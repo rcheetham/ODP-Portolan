@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "bridge_locations"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/555f8125f15fcb6c6ed440f6/representationdetails/5571b1a6e4fb1d91393c2109/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -175,15 +181,18 @@
     },
     {
       "name": "objectid",
-      "type": "int64"
+      "type": "int64",
+      "description": "ID"
     },
     {
       "name": "location",
-      "type": "string"
+      "type": "string",
+      "description": "Written Description of Bridge Location"
     },
     {
       "name": "carrying",
-      "type": "string"
+      "type": "string",
+      "description": "The pathway/road/street that the bridge is carrying"
     },
     {
       "name": "over_",

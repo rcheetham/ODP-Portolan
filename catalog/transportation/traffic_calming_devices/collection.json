@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "traffic_calming_devices"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/65284a481de51d0028f8720e/representationdetails/65284a481de51d0028f87238/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -179,11 +185,13 @@
     },
     {
       "name": "id",
-      "type": "string"
+      "type": "string",
+      "description": "ID relating to the Project or Block(s) where Traffic Devices were installed. This associates with a list kept by Traffic Engineering Division of the Streets Department."
     },
     {
       "name": "seg_id",
-      "type": "int32"
+      "type": "int32",
+      "description": "This allows the data to be related to the Street Centerline GIS dataset that is maintained by the Department of Streets."
     },
     {
       "name": "install_dt",

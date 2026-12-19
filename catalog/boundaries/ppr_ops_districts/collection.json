@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "ppr_ops_districts"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/6a3d99595473a30ca3d105f7/representationdetails/6a3d99595473a30ca3d1060c/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -180,11 +186,13 @@
     },
     {
       "name": "ppr_ops_district",
-      "type": "string"
+      "type": "string",
+      "description": "ID number of the PPR Operations district."
     },
     {
       "name": "comments",
-      "type": "string"
+      "type": "string",
+      "description": "Any additional information about the PPR Operations district boundary."
     },
     {
       "name": "Shape__Area",

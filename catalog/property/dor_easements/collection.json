@@ -10,7 +10,7 @@
     "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Department of Records Easements",
-  "description": "Polygon description of use rights for ingress/egress, driveways, alleyways, utilities, drainage and subsurface areas.\n\nSource: [Department of Records Easements](https://opendataphilly.org/datasets/department-of-records-easement/) on OpenDataPhilly.",
+  "description": "Polygon description of use rights for ingress/egress, driveways, alleyways, utilities, drainage and subsurface areas. Easements are usually written in deeds or viewable on survey plans. They distinguish use rights, maintenance obligations, and where structures may be built.\n\nSource: [Department of Records Easements](https://opendataphilly.org/datasets/department-of-records-easement/) on OpenDataPhilly.",
   "keywords": [
     "Planning / Zoning",
     "Real Estate / Land Records",
@@ -103,6 +103,12 @@
       "pmtiles:layers": [
         "dor_easements"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543864520583086178c4e79/representationdetails/55438a829b989a05172d0cf9/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

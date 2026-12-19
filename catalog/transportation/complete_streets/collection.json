@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "complete_streets"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543867320583086178c4f34/representationdetails/55438ac09b989a05172d0d6a/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -208,7 +214,8 @@
     },
     {
       "name": "st_type",
-      "type": "string"
+      "type": "string",
+      "description": "Street Type as established by the PCPC"
     },
     {
       "name": "seg_id",
@@ -276,11 +283,13 @@
     },
     {
       "name": "sidewlk_wd",
-      "type": "string"
+      "type": "string",
+      "description": "Recommended Sidewalk Width"
     },
     {
       "name": "wlk_zn",
-      "type": "string"
+      "type": "string",
+      "description": "Walking Zone (Minimum Clear Width)"
     },
     {
       "name": "Shape__Length",

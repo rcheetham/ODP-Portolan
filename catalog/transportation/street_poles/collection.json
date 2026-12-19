@@ -104,6 +104,12 @@
       "pmtiles:layers": [
         "street_poles"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/555f8135f15fcb6c6ed4413a/representationdetails/5571b1c4e4fb1d91393c2183/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -182,11 +188,13 @@
     },
     {
       "name": "pole_num",
-      "type": "int32"
+      "type": "int32",
+      "description": "Unique identifier"
     },
     {
       "name": "type",
-      "type": "string"
+      "type": "string",
+      "description": "Acronym that describes the pole type and style. Contact GIS Data Contact below for translations. AAMP - Avenue of the Arts Mast Arm Pole AAPT - Avenue of the Arts Street Light Pole AEL - Alley Pole C13 - Traffic C Post 13' C20 - Traffic C Post 20' CCP - Center City Pedestrian Pole CCR - Center City Roadway Pole CHP - Chestnut Hill Street Light Pole D30 - Traffic D Pole FLP - Franklin Light Pole MAP - Traffic Mast Arm Pole MAPT - Traffic Mast Arm Pole (Twin Light) MLP - Millenium Light Pole MLPT - Millenium Light Pole (Twin Light) OTH - Other OTHT - Other (Twin Light) PDT - PennDot Pole PDTT - PennDot Pole (Twin Light) PKY - Parkway Street Light Pole PKYT - Parkway Street Light Pole (Twin Pole) PTA - Post Top Pole (Aluminum) PTC - Post Top Pole (Concrete) PTF - Post Top Pole (Fiberglass) PVT - Private Pole PVTT - Private Pole (Twin Light) RP - Radar Traffic Pole SLA - Street Light Aluminum SLAT - Street Light Aluminum (Twin Light) SLF - Street Light Fiberglass SLFT - Street Light Fiberglass (Twin Light) SM - Structure Mounted SMP - Strawberry Mansion Bridge Pole SNP - Sign Pole SWP - Span Wire Pole TP - Trolley Pole WP - Wood Pole WPT - Wood Pole (Twin Light) CTP - Chinatown Pole SSP - South Street Tower Pole SMB - Septa Millennia Bridge Pole JMB - JFK Blvd Millennia Bridge Pole MMB - Market St Millennia Bridge Pole CMB - Chestnut St Millennia Bridge Pole WMB - Walnut St Millennia Bridge Pole SMAB - Strawberry Mansion Arch Bridge Pole FB - Falls Bridge Pole RLP - Red Light Camera Pole TCB - Traffic Control Box AASP - Avenue of the Arts Signal Pole CP - Carrier Pole"
     },
     {
       "name": "nlumin",
@@ -202,27 +210,33 @@
     },
     {
       "name": "pole_date",
-      "type": "timestamp[us]"
+      "type": "timestamp[us]",
+      "description": "creation date"
     },
     {
       "name": "up_date",
-      "type": "timestamp[us]"
+      "type": "timestamp[us]",
+      "description": "data update date"
     },
     {
       "name": "owner",
-      "type": "string"
+      "type": "string",
+      "description": "pole owner"
     },
     {
       "name": "tap_id",
-      "type": "int32"
+      "type": "int32",
+      "description": "identifies the poles tap pole"
     },
     {
       "name": "block",
-      "type": "string"
+      "type": "string",
+      "description": "References a map that was used to plot Alley (AEL) Poles"
     },
     {
       "name": "plate",
-      "type": "string"
+      "type": "string",
+      "description": "References a map that was used to plot Alley (AEL) Poles"
     },
     {
       "name": "objectid",

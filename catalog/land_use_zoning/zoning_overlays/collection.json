@@ -51,6 +51,12 @@
       "href": "https://opendataphilly.org/datasets/zoning-overlays/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543864920583086178c4e89/representationdetails/55438a899b989a05172d0d09/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "stac_extensions": [
@@ -75,39 +81,48 @@
     },
     {
       "name": "overlay_symbol",
-      "type": "string"
+      "type": "string",
+      "description": "Symbol that denotes the Overlay District"
     },
     {
       "name": "type",
-      "type": "string"
+      "type": "string",
+      "description": "Specifies if the overlay is an Overlay District, Supplemental Control, or Wissahickon Watershed Impervious Coverage Restriction"
     },
     {
       "name": "code_section",
-      "type": "string"
+      "type": "string",
+      "description": "Reference to the section of the Zoning Code describing the Overlay District"
     },
     {
       "name": "code_section_link",
-      "type": "string"
+      "type": "string",
+      "description": "Hyperlink to the section of code of the Philadelphia Zoning Code on the American Legal website referencing the specific overlay district or supplemental control"
     },
     {
       "name": "sunset_date",
-      "type": "timestamp[us]"
+      "type": "timestamp[us]",
+      "description": "Date on which a particular Overlay District is to end and cease to be law."
     },
     {
       "name": "pending",
-      "type": "string"
+      "type": "string",
+      "description": "States whether there is a pending bill proposing a zoning change for the zoning base district"
     },
     {
       "name": "pendingbill",
-      "type": "string"
+      "type": "string",
+      "description": "Notes the bill number of a zoning base district that has a pending bill associated with it"
     },
     {
       "name": "pendingbillurl",
-      "type": "string"
+      "type": "string",
+      "description": "Link to the bill of a zoning base district that has a pending bill associated with it"
     },
     {
       "name": "sunsetbillnum",
-      "type": "string"
+      "type": "string",
+      "description": "The number of the zoning bill that passed the sunset date."
     },
     {
       "name": "sunsetbilllink",

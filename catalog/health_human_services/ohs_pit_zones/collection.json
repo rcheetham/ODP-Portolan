@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "ohs_pit_zones"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/6aa0616b96d10104db1f21dc/representationdetails/6aa0616b96d10104db1f21f4/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "instore_program"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543867c20583086178c4f5c/representationdetails/567aef39b7ea7ea14f85bd02/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

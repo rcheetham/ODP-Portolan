@@ -25,7 +25,7 @@ Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 One point is one Mini City Hall. The description says there is one in each of the 10 Council districts.
 
 - `facility_name`, `address` — the location.
-- `ac_no` — a number from 1 to 10. Each `contact_email` holds the same number, such as `NCACDistrict4@phila.gov`. The source does not define the column.
+- `ac_no` — a number from 1 to 10. Each `contact_email` holds the same number, such as `NCACDistrict4@phila.gov`. The City metadata catalog defines it as the "AC (Action Center) Number, corresponding to local Council District".
 - `community_mgr`, `contact_email`, `contact_phone` — the contact.
 
 ## Example queries

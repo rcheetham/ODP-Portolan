@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "neighborhood_resources"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5e62aa9a455613001756d098/representationdetails/5e62aa9b455613001756d09c/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -200,15 +206,18 @@
     },
     {
       "name": "foreclosure",
-      "type": "string"
+      "type": "string",
+      "description": "Service offered at a Housing Counseling Agency"
     },
     {
       "name": "pre_purchase",
-      "type": "string"
+      "type": "string",
+      "description": "Service offered at a Housing Counseling Agency"
     },
     {
       "name": "specialty",
-      "type": "string"
+      "type": "string",
+      "description": "Service offered at a Housing Counseling Agency"
     },
     {
       "name": "nac_coordinator",
@@ -220,15 +229,18 @@
     },
     {
       "name": "nac",
-      "type": "string"
+      "type": "string",
+      "description": "Neighborhood Advisory Committee"
     },
     {
       "name": "nec",
-      "type": "string"
+      "type": "string",
+      "description": "Neighborhood Energy Center"
     },
     {
       "name": "hca",
-      "type": "string"
+      "type": "string",
+      "description": "Housing Counseling Agency"
     },
     {
       "name": "languages",

@@ -221,7 +221,11 @@ def add_version(
     doc["odp:source_updated"] = source_updated
     doc["odp:update_frequency"] = update_frequency
     doc["odp:update_frequency_source"] = frequency_source
-    doc["table:columns"] = facts["columns"]
+    # Keep the column descriptions that tools/city_metadata.py wrote.
+    described = {c["name"]: c["description"] for c in doc.get("table:columns", [])
+                 if c.get("description")}
+    doc["table:columns"] = [{**c, "description": described[c["name"]]}
+                            if c["name"] in described else c for c in facts["columns"]]
     if year:
         year_totals(doc, collection)
     else:

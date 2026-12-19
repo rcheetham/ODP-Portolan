@@ -94,6 +94,12 @@
       "href": "https://opendataphilly.org/datasets/real-estate-tax-balances/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/57d9643afab162fe2708224e/representationdetails/667c43c3f72e5400289959e5/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -153,43 +159,53 @@
     },
     {
       "name": "council_district",
-      "type": "string"
+      "type": "string",
+      "description": "The census tract in which the properties are located."
     },
     {
       "name": "num_props",
-      "type": "double"
+      "type": "double",
+      "description": "The number of properties with a balance."
     },
     {
       "name": "min_period",
-      "type": "int16"
+      "type": "int16",
+      "description": "The earliest outstanding period where a balance is owed."
     },
     {
       "name": "max_period",
-      "type": "int16"
+      "type": "int16",
+      "description": "The most recent outstanding period where a balance is owed."
     },
     {
       "name": "principal",
-      "type": "double"
+      "type": "double",
+      "description": "The amount of principal due."
     },
     {
       "name": "interest",
-      "type": "double"
+      "type": "double",
+      "description": "The amount of interest due."
     },
     {
       "name": "penalty",
-      "type": "double"
+      "type": "double",
+      "description": "The penalty amount due."
     },
     {
       "name": "other",
-      "type": "double"
+      "type": "double",
+      "description": "Additional charges owner owes."
     },
     {
       "name": "balance",
-      "type": "double"
+      "type": "double",
+      "description": "The total amount owed. An overdue balance means a property owner owes a balance in the current tax year (March 31 - December 31) but it is not yet considered delinquent. Tax delinquencies are those that are delinquent from previous tax years. An account is delinquent when the real estate tax is still unpaid on January 1 of the following year that the tax was due."
     },
     {
       "name": "avg_balance",
-      "type": "double"
+      "type": "double",
+      "description": "The average total amount owed."
     }
   ]
 }

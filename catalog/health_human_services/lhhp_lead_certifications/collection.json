@@ -93,6 +93,12 @@
       "href": "https://opendataphilly.org/datasets/lead-paint-certs/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/67e305ddcd04851f076dc40f/representationdetails/67e305ddcd04851f076dc422/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -148,19 +154,23 @@
   "table:columns": [
     {
       "name": "opa_account",
-      "type": "string"
+      "type": "string",
+      "description": "A unique property ID created and used by the Office of Property Assessment for tax assessment purposes, and adopted by various other city departments to track distinct properties. Lead certifications submitted to the Lead and Healthy Homes Program are recorded by the property's OPA Account Number. This dataset contains records for all currently valid OPA Account Numbers as well as any OPA Account Numbers provided by a landlord to LHHP on their certification/exemption."
     },
     {
       "name": "retired_opa_flag",
-      "type": "int16"
+      "type": "int16",
+      "description": "This flag indicates whether the certification information submitted to LHHP was tied to an OPA Account Number that is no longer active. The listed account number on the record will be that retired account, but some supplemental property details may be available if a related current account could be traced. OPA Account Numbers are most commonly retired due to a property split (one property becomes multiple separate properties - ex a building converted to multiple condo units), consolidation (multiple separate properties combined into one - ex multiple lots are combined to use for one larger building), or administrative changes, such as a significant change in property use classification. True False"
     },
     {
       "name": "address",
-      "type": "string"
+      "type": "string",
+      "description": "The property address as recorded by the Office of Property Assessment. For certifications linked to a retired OPA account, this is the base address for a currently active account with lineage to the listed OPA account, provided for reference only. For instance, if a property consisting of a 3-floor building split into apartments was converted into 3 separate condo units, the address will reflect the address (minus any unit numbers) of one of those current condo unit accounts. The certification, however, is only valid for the scope of the property reflected by the original OPA account."
     },
     {
       "name": "zip_code",
-      "type": "string"
+      "type": "string",
+      "description": "The property's five-digit ZIP code as recorded by the Office of Property Assessment"
     },
     {
       "name": "lhhp_property_type",
@@ -168,27 +178,33 @@
     },
     {
       "name": "lhhp_certification_status",
-      "type": "string"
+      "type": "string",
+      "description": "The current certification status of the property, updated daily. However, eClipse does have access to the most recent changes for the purposes of license applications. If a property has a pending Lead-Free certification but a complete Lead-Safe certification, this will show the property Certified (with type Lead-Safe); if the entire property has been certified Lead-Free and was not previously certified Lead-Safe, the property will show Pending (with type Lead-Free). If any of the units have expired certification (and the property is not exempt), this will show Expired. If a property is exempt but has nonetheless supplied valid certification details, this will show Certified; if that certification is Pending or Expired, this will show Exempt. Certified Pending Expired Exempt Not Certified Unknown"
     },
     {
       "name": "lhhp_status_type",
-      "type": "string"
+      "type": "string",
+      "description": "The type of certification or exemption. If a property has a mix of Lead-Free and Lead-Safe certifications among the units on the property, this will show Lead-Safe. Lead-Free certification meets and exceeds the requirements for Lead-Safe certification, so this reflects the certification that applies to the property as a whole. Lead-Safe Lead-Free Built after 1978 Dorm Hotel Retired None"
     },
     {
       "name": "lhhp_cert_date",
-      "type": "timestamp[ms, tz=UTC]"
+      "type": "timestamp[ms, tz=UTC]",
+      "description": "The date the certification or exemption initialized. This will usually be the date of the passing inspection, or the date the exemption statement was submitted and/or verified."
     },
     {
       "name": "lhhp_cert_expiration_date",
-      "type": "timestamp[ms, tz=UTC]"
+      "type": "timestamp[ms, tz=UTC]",
+      "description": "The date the certification expires. Lead-Safe certifications expire 4 years after the certification date. Lead-Free certifications and exemptions do not expire."
     },
     {
       "name": "lhhp_certified_units",
-      "type": "int32"
+      "type": "int32",
+      "description": "The number of units certified or exempt as reported to LHHP. This must match the number of units on the rental license in order to be compliant. For rental properties that are owner-occupied, this number exempts a separate owner-occupied unit."
     },
     {
       "name": "lhhp_status_details",
-      "type": "string"
+      "type": "string",
+      "description": "A reader-friendly summary of the property's certification status."
     },
     {
       "name": "status_details_type",
@@ -204,87 +220,108 @@
     },
     {
       "name": "opa_year_built",
-      "type": "string"
+      "type": "string",
+      "description": "The actual or estimated year the property was built, according to the Office of Property Assessment. Properties built after 1978 do not require lead certification or inspection, but still must file a statement of exemption in order to obtain a rental license."
     },
     {
       "name": "opa_owner_1",
-      "type": "string"
+      "type": "string",
+      "description": "The first listed owner of the property according to the Office of Property Assessment"
     },
     {
       "name": "opa_owner_2",
-      "type": "string"
+      "type": "string",
+      "description": "The second listed owner of the property, if one exists, according to the Office of Property Assessment"
     },
     {
       "name": "opa_building_code_description",
-      "type": "string"
+      "type": "string",
+      "description": "The property building code description assigned to this OPA Account Number by the Office of Property Assessment, included here for reference."
     },
     {
       "name": "opa_building_category",
-      "type": "string"
+      "type": "string",
+      "description": "The property building category assigned for this OPA Account Number by the Office of Property Assessment, included here for reference."
     },
     {
       "name": "opa_land_use_category",
-      "type": "string"
+      "type": "string",
+      "description": "The land use category assigned to this OPA Account Number by the Office of Property Assessment, included here for reference. This field may not always be up to date and is considered the least current of the three descriptive OPA classifications for the property."
     },
     {
       "name": "li_rl_status",
-      "type": "string"
+      "type": "string",
+      "description": "The current status of any Rental license linked to this OPA account number. If any active rental licenses are on file, this status = 'Active'. If no active rental licenses are on file, this reports the status of the most recently issued nonactive rental license, if any exist. Active Closed Expired Inactive Revoked Suspended None"
     },
     {
       "name": "li_rl_license",
-      "type": "string"
+      "type": "string",
+      "description": "The license number of any Rental license linked to this OPA account number. If any active rental licenses are on file, this reports the license number of the most recently issued active rental license. If no active rental licenses are on file, this reports the license number of the most recently issued nonactive rental license, if any exist."
     },
     {
       "name": "li_rl_category",
-      "type": "string"
+      "type": "string",
+      "description": "The rental category of the Rental license number reported in li_rl_license, if one exists. Dormitories Residential Dwellings Assisted Living Rooming House / Boarding House Hotel"
     },
     {
       "name": "li_rl_units",
-      "type": "double"
+      "type": "double",
+      "description": "The number of units for rent on the Rental license reported in li_rl_license, if one exists. If the property has multiple units and one is owner-occupied, this number is one less than the total units on the property. Once a rental license is issued, this number cannot be changed except by obtaining a new rental license."
     },
     {
       "name": "li_rl_owner_occupied",
-      "type": "string"
+      "type": "string",
+      "description": "The owner occupancy status of the Rental license reported in li_rl_license, if one exists. Yes No"
     },
     {
       "name": "li_rl_init_issue_date",
-      "type": "date32[day]"
+      "type": "date32[day]",
+      "description": "The date the Rental license number reported in li_rl_license was initially issued, if one exists."
     },
     {
       "name": "li_rl_mrec_issue_date",
-      "type": "date32[day]"
+      "type": "date32[day]",
+      "description": "The date the Rental license number reported in li_rl_license was most recently issued (or renewed), if one exists."
     },
     {
       "name": "li_rl_expiration_date",
-      "type": "date32[day]"
+      "type": "date32[day]",
+      "description": "The expiration date of the Rental license number reported in li_rl_license, if one exists."
     },
     {
       "name": "active_rental_license_count",
-      "type": "int64"
+      "type": "int64",
+      "description": "Count of the total number of currently active rental licenses for this OPA account number. Having multiple active rental licenses is most common when a property is sold and the new owner obtains a new rental license before the prior license expires. Some properties obtain multiple rental licenses concurrently, grouped by building or individual units."
     },
     {
       "name": "active_rental_licensee_count",
-      "type": "int64"
+      "type": "int64",
+      "description": "Count of the total number of distinct licensees (license holders) with active rental licenses linked to this OPA account number. This can help distinguish between properties with multiple concurrent licenses vs properties where use or ownership has changed over."
     },
     {
       "name": "li_cc_status",
-      "type": "string"
+      "type": "string",
+      "description": "The current status of any Child Care Facility license linked to this OPA account number. If any active CCF licenses are on file, this status = 'Active'. If no active CCF licenses are on file, this reports the status of the most recently issued nonactive CCF license, if any exist. Active Closed Expired Inactive Revoked Suspended None"
     },
     {
       "name": "li_cc_license",
-      "type": "string"
+      "type": "string",
+      "description": "The license number of any Child Care Facility license linked to this OPA account number. If any active CCF licenses are on file, this reports the license number of the most recently issued active CCF license. If no active CCF licenses are on file, this reports the license number of the most recently issued nonactive CCF license, if any exist."
     },
     {
       "name": "li_cc_init_issue_date",
-      "type": "date32[day]"
+      "type": "date32[day]",
+      "description": "The date the Child Care Facility license number reported in li_cc_license was initially issued, if one exists."
     },
     {
       "name": "li_cc_mrec_issue_date",
-      "type": "date32[day]"
+      "type": "date32[day]",
+      "description": "The date the Child Care Facility license number reported in li_cc_license was most recently issued (or renewed), if one exists."
     },
     {
       "name": "li_cc_expiration_date",
-      "type": "date32[day]"
+      "type": "date32[day]",
+      "description": "The expiration date of the Child Care Facility license number reported in li_cc_license, if one exists."
     },
     {
       "name": "objectid",

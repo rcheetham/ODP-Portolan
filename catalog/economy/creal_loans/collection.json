@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "creal_loans"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/6841f4f00a303102cebacd0f/representationdetails/6841f4f00a303102cebacd27/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

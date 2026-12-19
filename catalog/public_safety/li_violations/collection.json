@@ -104,6 +104,12 @@
       "pmtiles:layers": [
         "li_violations"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543ca7a5c4ae4cd66d3ff86/representationdetails/5e99bab227c80700158695b0/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -541,115 +547,143 @@
     },
     {
       "name": "posse_jobid",
-      "type": "string"
+      "type": "string",
+      "description": "Objectid and join field for related records."
     },
     {
       "name": "addressobjectid",
-      "type": "string"
+      "type": "string",
+      "description": "Unique identifier for each address."
     },
     {
       "name": "parcel_id_num",
-      "type": "string"
+      "type": "string",
+      "description": "Unique identifier for each parcel assigned by Philadelphia Water Department."
     },
     {
       "name": "casenumber",
-      "type": "string"
+      "type": "string",
+      "description": "The unique identifier of an L&I case. L&I cases are typically created upon response to a public complaint. The generation of an L&I case is not meant to indicate there are or were code violations found, just that an investigation was or will be conducted. The case can either be against a property due to suspected building or property violation, or against a business/license holder due to suspected breach of license contract. L&I will issue subsequent violations on a case upon the discovery of active code violations."
     },
     {
       "name": "casecreateddate",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "The date that the case was created."
     },
     {
       "name": "casecompleteddate",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "The date that the case was closed."
     },
     {
       "name": "council_district",
-      "type": "string"
+      "type": "string",
+      "description": "City Council District."
     },
     {
       "name": "casetype",
-      "type": "string"
+      "type": "string",
+      "description": "Type of case."
     },
     {
       "name": "casestatus",
-      "type": "string"
+      "type": "string",
+      "description": "Status of the case, which is different than the status of individual related violations."
     },
     {
       "name": "caseresponsibility",
-      "type": "string"
+      "type": "string",
+      "description": "Used to assign which unit is responsible for the case going forward."
     },
     {
       "name": "caseprioritydesc",
-      "type": "string"
+      "type": "string",
+      "description": "Priority type of the case."
     },
     {
       "name": "violationnumber",
-      "type": "string"
+      "type": "string",
+      "description": "The unique identifier for each individual violation written."
     },
     {
       "name": "violationdate",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "Date of violation."
     },
     {
       "name": "violationcode",
-      "type": "string"
+      "type": "string",
+      "description": "Categorical code of violation."
     },
     {
       "name": "violationcodetitle",
-      "type": "string"
+      "type": "string",
+      "description": "Title of code of violation."
     },
     {
       "name": "violationstatus",
-      "type": "string"
+      "type": "string",
+      "description": "Status of a violation."
     },
     {
       "name": "violationresolutiondate",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "The date the violation was resolved."
     },
     {
       "name": "violationresolutioncode",
-      "type": "string"
+      "type": "string",
+      "description": "Reason why this violation was resolved."
     },
     {
       "name": "mostrecentinvestigation",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "Date of the most recent investigation on the case."
     },
     {
       "name": "publicnov",
-      "type": "string"
+      "type": "string",
+      "description": "URL hosting the public Notice of Violation document when one is available. For violations issued prior to July 1, 2024, please visit https://www.phila.gov/services/permits-violations-licenses/get-a-copy-of-a-license-permit-or-violation/ to get a notice of violation report."
     },
     {
       "name": "opa_account_num",
-      "type": "string"
+      "type": "string",
+      "description": "Office of Property Assessment Account Number' Every land parcel within the City of Philadelphia is assigned a unique account number from OPA. This number stays with the property for as long as the deed is held by the same owner. Once a property transfers ownership, it is assigned a new OPA account number and the old one is retired. This field can be used as a join key for various city datasets. It is also sometimes known as the 'BRT' number or within some datasets coming directly from OPA is also called the 'PARCEL_NUMBER'. (Other departments may use different internal 'Parcel Numbers', so please verify before using)."
     },
     {
       "name": "address",
-      "type": "string"
+      "type": "string",
+      "description": "Address"
     },
     {
       "name": "unit_type",
-      "type": "string"
+      "type": "string",
+      "description": "Sub-designation type. Suite, apartment, or any other additional unit type designation."
     },
     {
       "name": "unit_num",
-      "type": "string"
+      "type": "string",
+      "description": "Sub-designation identifier. Suite number, apartment number, or any other additional address designation."
     },
     {
       "name": "zip",
-      "type": "string"
+      "type": "string",
+      "description": "ZIP+4 or postal code of the address."
     },
     {
       "name": "censustract",
-      "type": "string"
+      "type": "string",
+      "description": "Census tract of the address."
     },
     {
       "name": "opa_owner",
-      "type": "string"
+      "type": "string",
+      "description": "Office of Property Assessment's ownership from the current deed for the property."
     },
     {
       "name": "systemofrecord",
-      "type": "string"
+      "type": "string",
+      "description": "The L&I system where this record originates. Possible values: HANSEN (1/1/2007-3/13/2020), ECLIPSE (3/16/2020-present)."
     },
     {
       "name": "geocode_x",
@@ -665,7 +699,8 @@
     },
     {
       "name": "underappeal",
-      "type": "string"
+      "type": "string",
+      "description": "Indicates whether a case is under appeal."
     },
     {
       "name": "geometry",

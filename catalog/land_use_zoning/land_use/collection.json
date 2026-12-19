@@ -51,6 +51,12 @@
       "href": "https://opendataphilly.org/datasets/land-use/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543864420583086178c4e74/representationdetails/55438a7f9b989a05172d0cf3/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "stac_extensions": [
@@ -79,7 +85,8 @@
     },
     {
       "name": "c_dig1desc",
-      "type": "string"
+      "type": "string",
+      "description": "1 - Residential 2 - Commercial 3 - Industrial 4 - Civic/Institution 5 - Transportation 6 - Culture/Recreation 7 - Park/Open Space 8 - Water 9 - Vacant or Other"
     },
     {
       "name": "c_dig2",
@@ -87,7 +94,8 @@
     },
     {
       "name": "c_dig2desc",
-      "type": "string"
+      "type": "string",
+      "description": "11 - Residential Low 12 - Residential Medium 13 - Residential High 21 - Commercial Consumer 22 - Commercial Business/Professional 23 - Commercial Mixed Residential 31 - Industrial 41 - Civic/Institution 51 - Transportation 61 - Culture/Amusement 62 - Active Recreation 71 - Park/Open Space 72 - Cemetery 81 - Water 91 - Vacant 92 - Other/Unknown"
     },
     {
       "name": "c_dig3",
@@ -95,7 +103,8 @@
     },
     {
       "name": "c_dig3desc",
-      "type": "string"
+      "type": "string",
+      "description": "111 - Residential Detached 112 - Residential SemiDetached 113 - Residential Condo 1 to 1.5 stry 119 - Other RLD 121 - Residential Rowhouse 122 - Residential Detached Converted to Apts LT 3stry LT 5 units 123 - Residential SemiDetached Converted to Apts LT 3stry LT 5 units 124 - Residential Rowhouse Converted to Apts LT 3st LT 5 units 125 - Apt House or Condo LT 5 units incl Duplex or Quad LT 3stry 129 - Other RMD 131 - Apt House GT or equal to 5 units 132 - Residential Detached or SemiDetached Converted to Apts GT 3stry LT 5 units 133 - Residential Rowhouse Converted to Apts or Apts or Condos GT 3stry LT 5 units 135 - Hotel Motel 136 - Residential Care Facility 137 - Dormitory 138 - Correctional Facility 139 - Other RHD 211 - Commercial Store 212 - Commercial Food Service and Drinking 213 - Commercial Auto 219 - Other CC 221 - Commercial Office 222 - Commercial Service 229 - Other CBP 231 - Commercial Store or Office with Apts 232 - Rowhouse Store or Office with Apts 233 - Detached or SemiDetached with Store or Office 239 - Other CMR 311 - Manufacturing food beverages textiles apparel 312 - Manufacturing wood paper printing petroleum chemicals plastics rubber 313 - Manufacturing metal machinery computer electronics transp equip furniture 314 - Utilities 315 - Construction 316 - Wholesale Trade 317 - Warehousing and Distribution 318 - Other production distribution repair maintenance 319 - Other Industrial 411 - Heath Care 412 - Day Care 413 - Education 414 - Library 415 - Courts 416 - Public Safety 417 - Worship 418 - Fraternal Organizations and Social Clubs 419 - Other Civic 511 - Transportation Street and Sidewalk ROW 512 - Transportation Rail ROW Yards Stations 513 - Transportation Truck Bus Taxi 514 - Transportation Parking 515 - Transportation Parking Commercial Mix 516 - Transportation Marine 517 - Transportation Aviation 518 - Transportation Pipeline 519 - Other Trans 611 - Performing Arts 612 - Cultural and Natural History 613 - Amusement 619 - Other Cultural Amusement 621 - Active Recreation 711 - Park Open Space 721 - Cemetery 719 - Other POS 811 - Water 819 - Other Water 911 - Vacant Parcels 921 - Other Unknown"
     },
     {
       "name": "year",

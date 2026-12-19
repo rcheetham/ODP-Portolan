@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "zero_fare_trips_hex"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/6a456a46824fcde93014c714/representationdetails/6a456a46824fcde93014c9c7/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

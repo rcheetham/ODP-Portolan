@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "leaf_collection_areas_arc"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/555f812af15fcb6c6ed4410b/representationdetails/5571b1b6e4fb1d91393c2142/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -176,15 +182,18 @@
     },
     {
       "name": "seg_id",
-      "type": "int32"
+      "type": "int32",
+      "description": "The unique identifier"
     },
     {
       "name": "schedule",
-      "type": "string"
+      "type": "string",
+      "description": "The dates that correspond with the week number of collection"
     },
     {
       "name": "bd_name",
-      "type": "string"
+      "type": "string",
+      "description": "The street name"
     },
     {
       "name": "objectid",

@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "ppr_help_locators"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/63f7a3977f13210029c1bba4/representationdetails/63f7a3977f13210029c1bbb5/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -176,27 +182,33 @@
     },
     {
       "name": "locator_id",
-      "type": "string"
+      "type": "string",
+      "description": "Unique identifier of the help locator."
     },
     {
       "name": "locator_status",
-      "type": "string"
+      "type": "string",
+      "description": "Current status of the help locator."
     },
     {
       "name": "address_911",
-      "type": "string"
+      "type": "string",
+      "description": "The NextGen 911-compliant street address for this help locator."
     },
     {
       "name": "access_address_911",
-      "type": "string"
+      "type": "string",
+      "description": "The NextGen 911-compliant street address for the closest vehicular access point for this help locator."
     },
     {
       "name": "trail_system",
-      "type": "string"
+      "type": "string",
+      "description": "The name of the trail system this help locator is part of."
     },
     {
       "name": "comments",
-      "type": "string"
+      "type": "string",
+      "description": "Any additional information about the help locator"
     },
     {
       "name": "objectid",

@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "zip_codes"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/555f813af15fcb6c6ed44153/representationdetails/5589aa52b80410802d7e643b/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -179,11 +185,13 @@
     },
     {
       "name": "code",
-      "type": "string"
+      "type": "string",
+      "description": "Zip code for each polygon (string format)"
     },
     {
       "name": "cod",
-      "type": "int32"
+      "type": "int32",
+      "description": "Zip code for each polygon (integer format)"
     },
     {
       "name": "Shape__Area",

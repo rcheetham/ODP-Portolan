@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "hiv_testing_sites"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5bdb18d8ebc0c27822442a83/representationdetails/5bdb18d9ebc0c27822442a8a/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -179,47 +185,58 @@
     },
     {
       "name": "SITE_NAME",
-      "type": "string"
+      "type": "string",
+      "description": "Site name"
     },
     {
       "name": "SUB_NAME",
-      "type": "string"
+      "type": "string",
+      "description": "Additional name specification"
     },
     {
       "name": "ADDRESS",
-      "type": "string"
+      "type": "string",
+      "description": "Address"
     },
     {
       "name": "LOCATION_DETAIL",
-      "type": "string"
+      "type": "string",
+      "description": "Additional information about locating the site"
     },
     {
       "name": "CITY",
-      "type": "string"
+      "type": "string",
+      "description": "City"
     },
     {
       "name": "STATE",
-      "type": "string"
+      "type": "string",
+      "description": "State"
     },
     {
       "name": "ZIP_CODE",
-      "type": "double"
+      "type": "double",
+      "description": "Zip code"
     },
     {
       "name": "PHONE",
-      "type": "string"
+      "type": "string",
+      "description": "Phone number"
     },
     {
       "name": "PHONE_EXTENSION",
-      "type": "string"
+      "type": "string",
+      "description": "Phone number extension"
     },
     {
       "name": "HOURS",
-      "type": "string"
+      "type": "string",
+      "description": "Site hours"
     },
     {
       "name": "ADDTL_INFO",
-      "type": "string"
+      "type": "string",
+      "description": "Additional information about the site"
     },
     {
       "name": "bbox",

@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "streets_composite"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/555f8126f15fcb6c6ed440f9/representationdetails/56b8d547048f6c43577c6d13/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -183,15 +189,18 @@
     },
     {
       "name": "f_name",
-      "type": "string"
+      "type": "string",
+      "description": "this is the feature name"
     },
     {
       "name": "seg_id",
-      "type": "int32"
+      "type": "int32",
+      "description": "is the ID of the segment"
     },
     {
       "name": "st_code",
-      "type": "int32"
+      "type": "int32",
+      "description": "Street code is the unique number given to the street segment"
     },
     {
       "name": "f_source",

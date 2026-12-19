@@ -103,6 +103,12 @@
       "pmtiles:layers": [
         "empowerment_zones"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5b733548521ec353db055db9/representationdetails/5b73354e521ec353db055dc9/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -181,15 +187,18 @@
     },
     {
       "name": "PERIMETER",
-      "type": "double"
+      "type": "double",
+      "description": "Perimeter of the zone"
     },
     {
       "name": "EMPZN_ID",
-      "type": "int32"
+      "type": "int32",
+      "description": "Empowerment Zone identification number"
     },
     {
       "name": "ZONE_NAME",
-      "type": "string"
+      "type": "string",
+      "description": "Empowerment Zone name"
     },
     {
       "name": "Shape__Area",

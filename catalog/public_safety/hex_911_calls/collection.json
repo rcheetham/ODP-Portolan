@@ -10,7 +10,7 @@
     "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "911 Emergency Calls by Hex Bins",
-  "description": "The number of 911 calls received categorized by priority and aggregated into hex bins.\n\nSource: [911 Emergency Calls by Hex Bins](https://opendataphilly.org/datasets/911-calls-by-hex-bin/) on OpenDataPhilly.",
+  "description": "The number of 911 calls received, categorized by priority and aggregated using the H3 resolution 8 hex bins for visualization for PhillyStat 360.\n\nSource: [911 Emergency Calls by Hex Bins](https://opendataphilly.org/datasets/911-calls-by-hex-bin/) on OpenDataPhilly.",
   "keywords": [
     "Public Safety"
   ],
@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "hex_911_calls"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/6759fb2f4d01be031ac17d45/representationdetails/6759fb2f4d01be031ac17d52/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

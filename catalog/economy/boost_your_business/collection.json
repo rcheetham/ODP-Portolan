@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "boost_your_business"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/66319847f87cd90028649038/representationdetails/66319847f87cd90028649060/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

@@ -10,7 +10,7 @@
     "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Air Monitoring Stations",
-  "description": "Street location and types of pollutants sampled at each PDPH air monitoring station.\n\nSource: [Air Monitoring Stations](https://opendataphilly.org/datasets/air-monitoring-stations/) on OpenDataPhilly.",
+  "description": "Street location and types of pollutants sampled at each PDPH air monitoring station. The pollutant fields indicate whether or not that pollutant is tested for at that monitoring station. The City metadata catalog dates the list to July 2015.\n\nSource: [Air Monitoring Stations](https://opendataphilly.org/datasets/air-monitoring-stations/) on OpenDataPhilly.",
   "keywords": [
     "Health / Human Services",
     "Environment"
@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "air_monitoring_stations"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5554b3720eb18d837ab45ae2/representationdetails/5554b78cecbb7bb358453714/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -244,7 +250,8 @@
     },
     {
       "name": "tsp_metals",
-      "type": "string"
+      "type": "string",
+      "description": "Be, Cr, Mn, Ni, As, Cd, Pb"
     },
     {
       "name": "tsp_lead",
@@ -260,7 +267,8 @@
     },
     {
       "name": "community_air_toxics",
-      "type": "string"
+      "type": "string",
+      "description": "Open path"
     },
     {
       "name": "bbox",

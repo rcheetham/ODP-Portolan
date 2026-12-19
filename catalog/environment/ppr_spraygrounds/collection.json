@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "ppr_spraygrounds"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5d35ebf988c50300165e5076/representationdetails/5d35ebfc88c50300165e507f/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -175,27 +181,33 @@
     },
     {
       "name": "park_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of the PPR site that the sprayground is located within."
     },
     {
       "name": "date_installed",
-      "type": "timestamp[us]"
+      "type": "timestamp[us]",
+      "description": "Approximate date when the sprayground was installed."
     },
     {
       "name": "spray_status",
-      "type": "string"
+      "type": "string",
+      "description": "Current status of the sprayground. Active Inactive"
     },
     {
       "name": "comments",
-      "type": "string"
+      "type": "string",
+      "description": "Any additional information related to sprayground location."
     },
     {
       "name": "data_source",
-      "type": "string"
+      "type": "string",
+      "description": "The source of the data about the sprayground location."
     },
     {
       "name": "spray_type",
-      "type": "string"
+      "type": "string",
+      "description": "Type of Sprayground"
     },
     {
       "name": "objectid",

@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "political_divisions"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543866f20583086178c4f25/representationdetails/55438ab79b989a05172d0d5c/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -180,11 +186,13 @@
     },
     {
       "name": "short_div_num",
-      "type": "string"
+      "type": "string",
+      "description": "Number includes only the division number"
     },
     {
       "name": "division_num",
-      "type": "string"
+      "type": "string",
+      "description": "Includes ward and division number"
     },
     {
       "name": "Shape__Area",

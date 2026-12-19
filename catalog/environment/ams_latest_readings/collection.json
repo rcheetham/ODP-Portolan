@@ -107,6 +107,12 @@
       "pmtiles:layers": [
         "ams_latest_readings"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5554b3720eb18d837ab45ae2/representationdetails/626ae9dc25c384001f0247cd/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -197,27 +203,33 @@
     },
     {
       "name": "carbon_monoxide_ppm",
-      "type": "double"
+      "type": "double",
+      "description": "Carbon monoxide concentration in parts per million"
     },
     {
       "name": "nitrogen_dioxide_ppm",
-      "type": "double"
+      "type": "double",
+      "description": "Nitrogen dioxide concentration in parts per million"
     },
     {
       "name": "ozone_ppb",
-      "type": "double"
+      "type": "double",
+      "description": "Ozone concentration in parts per billion"
     },
     {
       "name": "pm10_ug_m3",
-      "type": "double"
+      "type": "double",
+      "description": "Particulate matter (diameter"
     },
     {
       "name": "pm25_ug_m3",
-      "type": "double"
+      "type": "double",
+      "description": "Particulate matter (diameter"
     },
     {
       "name": "sulfur_dioxide_ppb",
-      "type": "double"
+      "type": "double",
+      "description": "Sulfur dioxide concentration in parts per billon"
     },
     {
       "name": "sample_timestamp",
@@ -225,7 +237,8 @@
     },
     {
       "name": "sample_hour",
-      "type": "string"
+      "type": "string",
+      "description": "Hour interval of measurement (current time zone) H - H"
     },
     {
       "name": "objectid",

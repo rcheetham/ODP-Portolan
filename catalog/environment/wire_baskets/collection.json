@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "wire_baskets"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/555f813af15fcb6c6ed44150/representationdetails/55438ad79b989a05172d0d8e/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -179,11 +185,13 @@
     },
     {
       "name": "address",
-      "type": "string"
+      "type": "string",
+      "description": "Verified city address"
     },
     {
       "name": "cornerside",
-      "type": "string"
+      "type": "string",
+      "description": "Corner or side of street for waste basket location"
     },
     {
       "name": "bbox",

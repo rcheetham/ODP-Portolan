@@ -103,6 +103,12 @@
       "pmtiles:layers": [
         "ppr_urban_agriculture_projects"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/6176ecc6ddaefc00212c9124/representationdetails/6176ecc6ddaefc00212c9128/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -181,43 +187,53 @@
     },
     {
       "name": "project_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of urban agriculture project"
     },
     {
       "name": "park_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of the PPR site that the urban agriculture project is in"
     },
     {
       "name": "address",
-      "type": "string"
+      "type": "string",
+      "description": "Address of the urban agriculture project"
     },
     {
       "name": "city",
-      "type": "string"
+      "type": "string",
+      "description": "City where the urban agriculture project is located"
     },
     {
       "name": "state",
-      "type": "string"
+      "type": "string",
+      "description": "State where the urban agriculture project is located"
     },
     {
       "name": "zip_code",
-      "type": "string"
+      "type": "string",
+      "description": "Zip Code for the address of the urban agriculture project"
     },
     {
       "name": "contact_email",
-      "type": "string"
+      "type": "string",
+      "description": "Email address of the contact person for the urban agriculture project"
     },
     {
       "name": "contact_website",
-      "type": "string"
+      "type": "string",
+      "description": "Website of the urban agriculture project"
     },
     {
       "name": "public_hours",
-      "type": "string"
+      "type": "string",
+      "description": "Public hours of the urban agriculture project"
     },
     {
       "name": "project_alias",
-      "type": "string"
+      "type": "string",
+      "description": "Any other names the urban agriculture project is known as"
     },
     {
       "name": "site_description",
@@ -225,19 +241,23 @@
     },
     {
       "name": "project_status",
-      "type": "string"
+      "type": "string",
+      "description": "The current status of the urban agriculture project"
     },
     {
       "name": "program",
-      "type": "string"
+      "type": "string",
+      "description": "Name of any program affiliated with the urban agriculture project"
     },
     {
       "name": "council_district",
-      "type": "string"
+      "type": "string",
+      "description": "City Council District where the urban agriculture project is located"
     },
     {
       "name": "comments",
-      "type": "string"
+      "type": "string",
+      "description": "Any additional information about the urban agriculture project"
     },
     {
       "name": "bbox",

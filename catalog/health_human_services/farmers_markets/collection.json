@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "farmers_markets"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543864320583086178c4e6d/representationdetails/55438a7c9b989a05172d0cec/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -215,7 +221,8 @@
     },
     {
       "name": "contact_website",
-      "type": "string"
+      "type": "string",
+      "description": "Website of the market"
     },
     {
       "name": "contact_phone",

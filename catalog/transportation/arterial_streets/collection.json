@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "arterial_streets"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/555f8124f15fcb6c6ed440f2/representationdetails/5571b1a5e4fb1d91393c2105/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -231,7 +237,8 @@
     },
     {
       "name": "st_code",
-      "type": "int32"
+      "type": "int32",
+      "description": "Unique Street ID Code"
     },
     {
       "name": "l_hundred",
@@ -243,7 +250,8 @@
     },
     {
       "name": "seg_id",
-      "type": "int32"
+      "type": "int32",
+      "description": "Unique Street Segment ID code"
     },
     {
       "name": "oneway",
@@ -251,7 +259,8 @@
     },
     {
       "name": "class",
-      "type": "int16"
+      "type": "int16",
+      "description": "Street class of arc: 1-Expressways 2-Major Arterial 3-Minor Arterial 4-Collector 5-Local"
     },
     {
       "name": "responsibility",
@@ -275,7 +284,8 @@
     },
     {
       "name": "stname",
-      "type": "string"
+      "type": "string",
+      "description": "Concatenated field consisting of Pre_dir, St_name, St_type, Suf_dir items"
     },
     {
       "name": "facilityid",

@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "pwd_sewersheds"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5d9ca890f062300010d99a25/representationdetails/5d9ca890f062300010d99a29/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -180,7 +186,8 @@
     },
     {
       "name": "cso_outfalls",
-      "type": "string"
+      "type": "string",
+      "description": "This is the designation of the combined sewer outfall to which the area drains."
     },
     {
       "name": "Shape__Area",

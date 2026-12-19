@@ -93,6 +93,12 @@
       "href": "https://opendataphilly.org/datasets/licenses-and-inspections-outstanding-fees-fines/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/69d3d821a778ecdbc224c3c0/representationdetails/69d3d821a778ecdbc224c519/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -134,23 +140,28 @@
     },
     {
       "name": "jobid",
-      "type": "string"
+      "type": "string",
+      "description": "Unique identifier for the case that the fees/fines are related to."
     },
     {
       "name": "casenumber",
-      "type": "string"
+      "type": "string",
+      "description": "Case number is the common name used to refer to a specific case."
     },
     {
       "name": "addressobjectid",
-      "type": "string"
+      "type": "string",
+      "description": "Objectid of the related case address."
     },
     {
       "name": "outstandingfees",
-      "type": "double"
+      "type": "double",
+      "description": "The combined total fees and fines due on a case."
     },
     {
       "name": "feetypes",
-      "type": "string"
+      "type": "string",
+      "description": "Names of the fee/fine types that are owed on the case."
     },
     {
       "name": "feeissueddate",

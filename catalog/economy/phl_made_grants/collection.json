@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "phl_made_grants"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/683e06735679e40300ab525d/representationdetails/683e06735679e40300ab5276/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

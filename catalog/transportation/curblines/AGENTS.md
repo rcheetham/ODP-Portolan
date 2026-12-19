@@ -25,7 +25,7 @@ Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 One line is one curb line.
 
 - `CL_ID` — the curb line. A few values repeat.
-- `FCODE` — a feature code such as `1000`, `1001` or `1002`. The source does not define it.
+- `FCODE` — a feature code such as `1000`, `1001` or `1002`. The City metadata catalog defines `1001` as hidden, and codes from `1010` to `1032` as concrete islands, shoulders and grass islands on state, FAM and City routes. It does not define `1000` or `1002`.
 - `UPDATE_` — the last edit. Null on most rows.
 - `FNODE_`, `TNODE_`, `LPOLY_`, `RPOLY_`, `LENGTH`, `CURBS_`, `CURBS_ID`, `ADD_DATE`, `CHG_SRC` — null on every row.
 

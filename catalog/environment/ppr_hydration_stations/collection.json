@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "ppr_hydration_stations"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5c38b6ee1726020857ac5473/representationdetails/5c38b6f01726020857ac5477/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -175,35 +181,43 @@
     },
     {
       "name": "amenity_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of the PPR building/structure that the hydration station or fountain resides in or just outside of. If it is an outdoor hydration station or fountain resides that is not near any PPR buildings/structures, this should be the same as PARK_NAME."
     },
     {
       "name": "park_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of the Park the hydration station is located within."
     },
     {
       "name": "display_label",
-      "type": "string"
+      "type": "string",
+      "description": "Optimal display name to identify location of the hydration station or water fountain."
     },
     {
       "name": "station_type",
-      "type": "string"
+      "type": "string",
+      "description": "The type of hydration station at location. FOUNTAIN - Water Fountain HYDRATION - Hydration Station"
     },
     {
       "name": "location",
-      "type": "string"
+      "type": "string",
+      "description": "Physical location of the hydration station or water fountain. INDOOR - located inside a building or structure OUTDOOR - located outside a building or structure"
     },
     {
       "name": "display_type",
-      "type": "string"
+      "type": "string",
+      "description": "Utilized to determine optimal display purposes (cartography). ALL - location appears on all maps PARKS - location appears only on park maps TRAILS - location appears only on trail maps"
     },
     {
       "name": "comments",
-      "type": "string"
+      "type": "string",
+      "description": "Any detailed information about the hydration station/fountain."
     },
     {
       "name": "data_source",
-      "type": "string"
+      "type": "string",
+      "description": "Source of the data (if applicable)."
     },
     {
       "name": "objectid",

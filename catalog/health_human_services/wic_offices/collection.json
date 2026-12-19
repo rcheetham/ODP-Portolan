@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "wic_offices"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/557f30c7dcec614c29ce8b73/representationdetails/557f30e4c579ea311699bb50/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "zoning_steep_slope"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/557f30c6dcec614c29ce8b6f/representationdetails/557f30e3c579ea311699bb4c/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

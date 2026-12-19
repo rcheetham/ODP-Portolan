@@ -51,6 +51,12 @@
       "href": "https://opendataphilly.org/datasets/vacant-property-indicators/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/58078697d414285d25b14e3c/representationdetails/58078a80b9e3a26d110fa20e/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "stac_extensions": [
@@ -75,43 +81,53 @@
     },
     {
       "name": "address",
-      "type": "string"
+      "type": "string",
+      "description": "Property's address from the Office of Property Assessment"
     },
     {
       "name": "owner1",
-      "type": "string"
+      "type": "string",
+      "description": "First owner listed by the Office of Property Assessment"
     },
     {
       "name": "owner2",
-      "type": "string"
+      "type": "string",
+      "description": "Second owner listed by the Office of Property Assessment (if applicable)"
     },
     {
       "name": "bldg_desc",
-      "type": "string"
+      "type": "string",
+      "description": "Building description from the Office of Property Assessment"
     },
     {
       "name": "opa_id",
-      "type": "string"
+      "type": "string",
+      "description": "Unique identifier from the Office of Property Assessment"
     },
     {
       "name": "lniaddresskey",
-      "type": "string"
+      "type": "string",
+      "description": "Unique identifier from Licenses + Inspections (if applicable)"
     },
     {
       "name": "councildistrict",
-      "type": "string"
+      "type": "string",
+      "description": "City council district number"
     },
     {
       "name": "zoningbasedistrict",
-      "type": "string"
+      "type": "string",
+      "description": "Zoning code (eg., RSA-5) from PCPC's zoning layer"
     },
     {
       "name": "zipcode",
-      "type": "string"
+      "type": "string",
+      "description": "Zip code in which property resides"
     },
     {
       "name": "land_rank",
-      "type": "double"
+      "type": "double",
+      "description": "The percent value of the summary score based on highest score of indicators allowed. Only values above and equal to 50% are included in this dataset."
     },
     {
       "name": "date_update",

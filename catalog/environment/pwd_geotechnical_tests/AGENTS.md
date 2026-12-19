@@ -25,7 +25,7 @@ Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 One point is one soil test by the Water Department.
 
 - `facilityid` — the test, as a UUID. It is unique.
-- `testtype` — a code such as `BOR` or `MODBORHLPERC`. The source does not define the codes.
+- `testtype` — a code such as `BOR` or `MODBORHLPERC`. The City metadata catalog describes six test types: Double Ring Infiltrometer, Modified Borehole Percolation, Borehole Infiltration Bentonite Casing, Borehole Infiltration Direct Push Casing, Infiltration Column Permeability, and Boring. It does not map them to the codes.
 - `testdate` — the test date. Null on some rows.
 - `testdepth` — the depth of the test.
 - `testhead`, `testheadtype` — the test head. Mostly null.

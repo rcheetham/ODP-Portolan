@@ -10,7 +10,7 @@
     "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Street Lane Closure Emergency Utility Network",
-  "description": "This layer shows the Philadelphia Gas Works (PGW) Emergency Utility Network (EUN) with Excavation points.\n\nSource: [Street Lane Closure Emergency Utility Network](https://opendataphilly.org/datasets/street-lane-closure-emergency-utility-network/) on OpenDataPhilly.",
+  "description": "This layer shows the Emergency Utility Notification with Excavation points throughout the city. It shows the dates and numbers of the permits issued, and the status and purpose of each permit. This data only indicates the permission to close a lane, and does not mean that the lane is actually closed.\n\nSource: [Street Lane Closure Emergency Utility Network](https://opendataphilly.org/datasets/street-lane-closure-emergency-utility-network/) on OpenDataPhilly.",
   "keywords": [
     "Transportation"
   ],
@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "lane_closures_utility"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/555f812af15fcb6c6ed44109/representationdetails/557f3547959b78676555c6d9/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -175,23 +181,28 @@
     },
     {
       "name": "permittype",
-      "type": "string"
+      "type": "string",
+      "description": "The type of permit"
     },
     {
       "name": "occupancytype",
-      "type": "string"
+      "type": "string",
+      "description": "For example, Full or Partial"
     },
     {
       "name": "permitnumber",
-      "type": "string"
+      "type": "string",
+      "description": "Number for permit"
     },
     {
       "name": "effectivedate",
-      "type": "string"
+      "type": "string",
+      "description": "When the permit for the lane closure starts"
     },
     {
       "name": "expirationdate",
-      "type": "string"
+      "type": "string",
+      "description": "When the permit for the lane closure expire"
     },
     {
       "name": "raindate",
@@ -199,11 +210,13 @@
     },
     {
       "name": "status",
-      "type": "string"
+      "type": "string",
+      "description": "For example, Current or Future"
     },
     {
       "name": "purpose",
-      "type": "string"
+      "type": "string",
+      "description": "The reason for the lane closure permit"
     },
     {
       "name": "srx",
@@ -215,7 +228,8 @@
     },
     {
       "name": "objectid",
-      "type": "int64"
+      "type": "int64",
+      "description": "ID"
     },
     {
       "name": "bbox",

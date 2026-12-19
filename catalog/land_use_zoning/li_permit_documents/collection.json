@@ -103,6 +103,12 @@
       "pmtiles:layers": [
         "li_permit_documents"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/699741913d4799933dab34fb/representationdetails/699741913d4799933dab3512/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -181,67 +187,83 @@
     },
     {
       "name": "jobid",
-      "type": "string"
+      "type": "string",
+      "description": "Jobid of the related permit."
     },
     {
       "name": "permitnumber",
-      "type": "string"
+      "type": "string",
+      "description": "Number of the related permit."
     },
     {
       "name": "documenttype",
-      "type": "string"
+      "type": "string",
+      "description": "Three document types are included: certificates of occupancy, variances, and denials. Certificates of occupancy are available for all eCLIPSE-era permits that have been completed and required a certificate of occupancy. Variances are only available when related to completed permits that were initially denied by the Board of Building Standards (BBS) or Plumbing Advisory Board (PAB). Similarly, denial documents are only available for BBS or PAB denials related to completed permits."
     },
     {
       "name": "documentdate",
-      "type": "timestamp[us]"
+      "type": "timestamp[us]",
+      "description": "Date the document was created."
     },
     {
       "name": "documentlink",
-      "type": "string"
+      "type": "string",
+      "description": "Link to the document itself."
     },
     {
       "name": "specificlocation",
-      "type": "string"
+      "type": "string",
+      "description": "Detailed location description provided on related permit. This is not always available, and there are null values as a result."
     },
     {
       "name": "addressobjectid",
-      "type": "string"
+      "type": "string",
+      "description": "Objectid of the address related to the permit."
     },
     {
       "name": "opa_account_num",
-      "type": "string"
+      "type": "string",
+      "description": "OPA account number at the location of the related permit."
     },
     {
       "name": "opa_owner",
-      "type": "string"
+      "type": "string",
+      "description": "Owner indicated by OPA records at the location of the related permit."
     },
     {
       "name": "address",
-      "type": "string"
+      "type": "string",
+      "description": "Address of the permit related to the document."
     },
     {
       "name": "unit_num",
-      "type": "string"
+      "type": "string",
+      "description": "The unit number segment of the address of the location of the related permit."
     },
     {
       "name": "unit_type",
-      "type": "string"
+      "type": "string",
+      "description": "The unit type segment of the address of the location of the related permit."
     },
     {
       "name": "zip",
-      "type": "string"
+      "type": "string",
+      "description": "Zip code of the address of the location of the related permit"
     },
     {
       "name": "geocode_x",
-      "type": "double"
+      "type": "double",
+      "description": "X coordinate of the permit location"
     },
     {
       "name": "geocode_y",
-      "type": "double"
+      "type": "double",
+      "description": "Y coordinate of the related permit location"
     },
     {
       "name": "permitstatus",
-      "type": "string"
+      "type": "string",
+      "description": "Status of the related permit."
     },
     {
       "name": "bbox",

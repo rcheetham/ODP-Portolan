@@ -103,6 +103,12 @@
       "pmtiles:layers": [
         "pwd_stream_sampling_locations"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5601853b077169215719b5ce/representationdetails/5618031f275ce6a93cac81be/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -181,15 +187,18 @@
     },
     {
       "name": "site_id",
-      "type": "string"
+      "type": "string",
+      "description": "Unique Site ID"
     },
     {
       "name": "loc_desc",
-      "type": "string"
+      "type": "string",
+      "description": "Monitoring Location Description"
     },
     {
       "name": "creekname",
-      "type": "string"
+      "type": "string",
+      "description": "Name of Creek"
     },
     {
       "name": "bbox",

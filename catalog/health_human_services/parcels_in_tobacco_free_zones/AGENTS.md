@@ -26,7 +26,7 @@ One polygon is one parcel inside a tobacco-free school zone.
 
 - `parcelid` — the parcel. It is unique.
 - `brt_id` — the OPA account number. Almost all match `parcel_number` in `opa_properties_public`.
-- `tencode` — another parcel code. The source does not define it.
+- `tencode` — another parcel code. The City metadata catalog calls it the "OPA Tencode" and gives no more.
 - `address` — the parcel address.
 
 ## Example queries

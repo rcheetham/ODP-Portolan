@@ -95,6 +95,12 @@
       "href": "https://opendataphilly.org/datasets/street-place-names/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/555f8135f15fcb6c6ed4413d/representationdetails/5600448e98921a80119fa28b/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -136,11 +142,13 @@
     },
     {
       "name": "alias",
-      "type": "string"
+      "type": "string",
+      "description": "The alias name of the real address"
     },
     {
       "name": "address",
-      "type": "string"
+      "type": "string",
+      "description": "The real address of the Alias name"
     }
   ],
   "table:row_count": 5996

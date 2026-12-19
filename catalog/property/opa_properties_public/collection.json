@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "opa_properties_public"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543865f20583086178c4ee5/representationdetails/55d624fdad35c7e854cb21a4/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -175,11 +181,13 @@
     },
     {
       "name": "assessment_date",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "The date the assessment was last changed. This is only year month the day is zero, at this time."
     },
     {
       "name": "basements",
-      "type": "string"
+      "type": "string",
+      "description": "0. None – Indicates no basement. A. Full Finished – Occupies the entire area under the first floor. B. Full Semi-Finished – Could have some finish to include a floor covering, and ceiling. It looks more like a living area rather than a basement. C. Full Unfinished – Is a typical basement with unfinished concrete floor, either rubble stone or cement over stone or concrete walls and would have exposed wood joist ceilings. D. Full – Unknown Finish E. Partial Finished – Occupies a portion under the first floor. Be careful of areas under sheds and porches. If there is a garage at basement level then it is a partial basement. F. Partial Semi-Finished – One or more finished areas. G. Partial Unfinished H. Partial - Unknown Finish I. Unknown Size - Finished J. Unknown Size - Unfinished"
     },
     {
       "name": "beginning_point",
@@ -187,11 +195,13 @@
     },
     {
       "name": "book_and_page",
-      "type": "string"
+      "type": "string",
+      "description": "This shows the order documents were received."
     },
     {
       "name": "building_code",
-      "type": "string"
+      "type": "string",
+      "description": "This is a five-character code. It is a mixture of letters (alpha) and/or numbers (numeric). The two low order digits are not used at this time."
     },
     {
       "name": "building_code_description",
@@ -199,7 +209,8 @@
     },
     {
       "name": "category_code",
-      "type": "string"
+      "type": "string",
+      "description": "1. Residential 2. Hotels and Apartments 3. Store with Dwelling 4. Commercial 5. Industrial 6. Vacant Land"
     },
     {
       "name": "category_code_description",
@@ -207,15 +218,18 @@
     },
     {
       "name": "census_tract",
-      "type": "string"
+      "type": "string",
+      "description": "Census tract is a defined area established by the Census Bureau."
     },
     {
       "name": "central_air",
-      "type": "string"
+      "type": "string",
+      "description": "“Y” indicates there is central air. N – None space"
     },
     {
       "name": "cross_reference",
-      "type": "string"
+      "type": "string",
+      "description": "This is the last Account Number for transferred accounts."
     },
     {
       "name": "date_exterior_condition",
@@ -223,31 +237,38 @@
     },
     {
       "name": "depth",
-      "type": "int32"
+      "type": "int32",
+      "description": "The depth is measured from the principal street back to the rear property line or secondary street. In the case of different depths of parallel side lines, take an average. In the case of irregular, take the deepest measurement. On corner sites, use the second street frontage as the depth."
     },
     {
       "name": "exempt_building",
-      "type": "double"
+      "type": "double",
+      "description": "Exempt building assessment at certification."
     },
     {
       "name": "exempt_land",
-      "type": "double"
+      "type": "double",
+      "description": "Exempt land assessment at certification."
     },
     {
       "name": "exterior_condition",
-      "type": "string"
+      "type": "string",
+      "description": "Relates to how the exterior appears based on observation. 0. Not Applicable 1. NEWER CONSTRUCTION – Noticeably newer construction then surrounding properties in the GMA. 2. REHABILITATED – Property is superior to most other properties on the block. Usually the following exterior improvements can be observed: New full or partial brick or other material front New windows, doors New concrete sidewalks, steps, porch, patio or decks If you are not certain, use ABOVE AVERAGE. 3. ABOVE AVERAGE – A well-maintained property where the owner does preventive maintenance on an on going basis and reacts to any deferred maintenance as it starts to occur. Exterior physical condition is better than average and less than 4. REHABILITATED. 5. AVERAGE – This is the typical and most common physical condition observed at the exterior of most properties on the subject block. No significant concrete work, pointing, painting, carpentry or work to trim exterior walls, doors, windows or bay is required. No obvious defects. Majority of properties in the block or GMA are in this condition. 6. BELOW AVERAGE – Excessive deferred maintenance, wear and tear, abuse, and/or minor vandalism, or unrepaired minor fire damage. These items are starting to add up and take their toll. 7. VACANT – No occupancy. FHA, VA, FNMA signs may be on the property. Property has been secured with fresh plywood over doors and windows. 8. SEALED – Doors and windows have been covered over by plywood, tin, concrete block or stucco. No interior access. 9. STRUCTURALLY COMPROMISED, OPEN TO THE WEATHER - Some or no windows, no door or door open, evidence of past abuse by vandals such as graffiti, missing railings, deteriorated wood and metal, etc. Scorch marks and/or fire and water damage to exterior brick, siding, bays, etc. Broken windows with blackened and charred interior."
     },
     {
       "name": "fireplaces",
-      "type": "int32"
+      "type": "int32",
+      "description": "Most properties in the City of Philadelphia don‟t have fireplaces. If there are no fireplaces, leave blank. If there are fireplaces, indicate the number. Check for a fireplace chimney. Wood burning stoves are not considered fireplaces."
     },
     {
       "name": "frontage",
-      "type": "double"
+      "type": "double",
+      "description": "When looking towards the site, this relates to the width of the lot as it abuts the principal street"
     },
     {
       "name": "fuel",
-      "type": "string"
+      "type": "string",
+      "description": "Heating fuel a. Natural Gas b. Oil heat c. Electric (usually in excess of 150 amps) d. Coal e. Solar f. Wood g. Other h. None"
     },
     {
       "name": "garage_spaces",
@@ -255,7 +276,8 @@
     },
     {
       "name": "garage_type",
-      "type": "string"
+      "type": "string",
+      "description": "Off street parking is parking on the subject site. There are two types: Garage/carport or off street open spaces. Garage/carport is sheltered parking where you can park one or more vehicles. Off street open space(s) relates to a parking pad or lot and is an open-air parking space. Sheltered Parking could be any of the following: 0. None A. Basement / Built-In - Built into the front or rear basement of the dwelling or built into the first floor of the dwelling. B. Attached Garage - Connected to the dwelling. C. Detached Garage - A separate building that is not attached to the dwelling or any other building. F. Converted S. Self Park T. Attendant"
     },
     {
       "name": "general_construction",
@@ -263,7 +285,8 @@
     },
     {
       "name": "geographic_ward",
-      "type": "string"
+      "type": "string",
+      "description": "This is the original ward prior to forming the pseudo wards 77, 78 and 88."
     },
     {
       "name": "homestead_exemption",
@@ -271,51 +294,63 @@
     },
     {
       "name": "house_extension",
-      "type": "string"
+      "type": "string",
+      "description": "In a range of property address numbers for a specific property, this would be the highest number. Example: 6500-08 N. 2nd St. The 08 is the extension."
     },
     {
       "name": "house_number",
-      "type": "string"
+      "type": "string",
+      "description": "A five-digit field which indicates a specific property address on a block. Odd numbers are normally on the North or East side of a street. Even numbers are on the South or West side of a street."
     },
     {
       "name": "interior_condition",
-      "type": "string"
+      "type": "string",
+      "description": "This could indicate the overall condition of the interior. 0. Not Applicable. 2. New / Rehabbed – Noticeably new construction then surrounding properties in the GMA. Property is superior to most other properties on the block. Usually the following exterior improvements can be observed. 3. Above Average - would indicate that some work had been done or the level of maintenance has been beyond what is typical for the area. The interior would show very well and be in move in condition. 4. Average – would be typical. 5. Below Average – would be the opposite. It could appear that maintenance has been let go and things normally were not repaired or replace on a regular basis. 6. Vacant – No occupancy. FHA, VA, FNMA signs may be on the property. Property has been secured with fresh plywood over doors and windows. 7. Sealed / Structurally Compromised, Open to the Weather – Doors and windows have been covered over by plywood, tin, concrete block or stucco. No interior access. Some or no windows, no door or door open, evidence of past abuse by vandals such as graffiti, missing railings, deteriorated wood and metal, etc. Scorch marks and/or fire and water damage to exterior brick, siding, bays, etc. Broken windows with blackened and charred interior."
     },
     {
       "name": "location",
-      "type": "string"
+      "type": "string",
+      "description": "This is the decoded location, using the house number, street code, unit number and house extension."
     },
     {
       "name": "mailing_address_1",
-      "type": "string"
+      "type": "string",
+      "description": "Mailing address line 1"
     },
     {
       "name": "mailing_address_2",
-      "type": "string"
+      "type": "string",
+      "description": "Mailing address line 2"
     },
     {
       "name": "mailing_care_of",
-      "type": "string"
+      "type": "string",
+      "description": "Mailing address \"Care of\" line"
     },
     {
       "name": "mailing_city_state",
-      "type": "string"
+      "type": "string",
+      "description": "Mailing address city state"
     },
     {
       "name": "mailing_street",
-      "type": "string"
+      "type": "string",
+      "description": "Mailing address street"
     },
     {
       "name": "mailing_zip",
-      "type": "string"
+      "type": "string",
+      "description": "Mailing address zip"
     },
     {
       "name": "market_value",
-      "type": "int32"
+      "type": "int32",
+      "description": "The certified market value of the property."
     },
     {
       "name": "market_value_date",
-      "type": "string"
+      "type": "string",
+      "description": "The date the market value was last reviewed. This is only year month the day is zero, at this time."
     },
     {
       "name": "number_of_bathrooms",
@@ -323,15 +358,18 @@
     },
     {
       "name": "number_of_bedrooms",
-      "type": "int32"
+      "type": "int32",
+      "description": "The total number of sleeping rooms."
     },
     {
       "name": "number_of_rooms",
-      "type": "int32"
+      "type": "int32",
+      "description": "The total number of rooms in the structure. The following are considered to be rooms: Enclosed heated sunporch is normally located at the front of the dwelling. It is enclosed and appears to have been constructed with the same materials as the original dwelling. It is heated and is considered to be a room. It is usually close to square in shape. Unheated frame enclosed porches are not rooms. Living Room - is the room that is normally occupied the majority of the day for family living. The entrance to the dwelling may be into this room. Dining Room - is normally off the living room. It can be between the living room and kitchen. This is the room normally used for daily dining or formal dining. Living/Dining Room Combination - this would be a dwelling where the partitions have been removed that separate the living and dining rooms. It is in effect one large room. This would be considered two rooms. Family/Recreation Room - This is normally found in newer type dwellings. This would be the place where the family would spend much of their time. It is like a combination family, entertainment and playroom. This area could be found normally at a lower level and may have a fireplace. Dens/Studies/Library - This is a room that is characterized by not being any of the other rooms mentioned. This could be an in-dwelling office, study room or whatever. Kitchen - This would be a room where meals are prepared. You should note if there is more than one kitchen. This could indicate the possibility that the property is more than just a one-family dwelling. If one family dwelling with two (2) or more kitchens, indicate extra kitchens in comments section. Bedrooms - Bedrooms are rooms where occupants would spend their sleeping hours. The number is typically three in a row house. However, it can vary from two to four. These are normally found on the second floor. Once in a while a bedroom can be found at a lower level or even in the basement. If in the basement, it should not be considered a bedroom. Bathroom - This is not considered a room. Other - This would include any other type of rooms that could be found that the occupant does identity as a room. Do not include sheds."
     },
     {
       "name": "number_stories",
-      "type": "int32"
+      "type": "int32",
+      "description": "This relates to elevation. In the case of a residential property it is the number of stories above basement level. Normally, basements would be partially or fully below the level of the front sidewalk or steps. On some post WWII dwellings, the basement may be on grade at front or rear. Where you have a building that is part one-story and part another story, take the predominant height. Only measure in half stories, which should be expressed as decimal (.5). Raised ranchers are normally one story and basement. If there is a rear recreation room or finished basement, it is not a 1 ½ story. It would be a one story with a part finished basement. In condominiums, this would relate to floor level."
     },
     {
       "name": "off_street_open",
@@ -339,19 +377,23 @@
     },
     {
       "name": "other_building",
-      "type": "string"
+      "type": "string",
+      "description": "In most cases there will be only one building or dwelling on the site. In this case it should be left blank. However, on deep lots, it is possible there could be a main dwelling and there could be a rear dwelling which may have been the servants‟ quarters, carriage-type house, apartments above garages, a court of trinity dwellings, or other buildings in the form of shops, warehouses, storage buildings, etc. If any of the above are found then indicate “Y”."
     },
     {
       "name": "owner_1",
-      "type": "string"
+      "type": "string",
+      "description": "The first name in the grantee section of the deed."
     },
     {
       "name": "owner_2",
-      "type": "string"
+      "type": "string",
+      "description": "The second name in the grantee section of the deed."
     },
     {
       "name": "parcel_number",
-      "type": "string"
+      "type": "string",
+      "description": "This is a unique nine-digit parcel identifier/account number created by the Board of Revision of Taxes Staff to identify a specific property."
     },
     {
       "name": "parcel_shape",
@@ -359,27 +401,33 @@
     },
     {
       "name": "quality_grade",
-      "type": "string"
+      "type": "string",
+      "description": "Quality grade relates to building workmanship and materials. 1. LOW 2. BELOW AVERAGE This building workmanship and materials is not found that often because of City Code. This could relate to amateur construction, etc. 3. AVERAGE Most properties in the City of Philadelphia are of average quality materials and workmanship. 4. ABOVE AVERAGE From the exterior you may note that the exterior material could be face brick, cut stone or there could be any other materials which could appear to be above average. 5. SUPERIOR 6. HIGHEST Ø NONE"
     },
     {
       "name": "recording_date",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "The date the deed was presented to records."
     },
     {
       "name": "registry_number",
-      "type": "string"
+      "type": "string",
+      "description": "Identification number for plot map."
     },
     {
       "name": "sale_date",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "The date the deed was transferred."
     },
     {
       "name": "sale_price",
-      "type": "int32"
+      "type": "int32",
+      "description": "This is the sale price or consideration in the deed, the fair market value on the affidavit in the deed or the projected consideration."
     },
     {
       "name": "separate_utilities",
-      "type": "string"
+      "type": "string",
+      "description": "(For 2 to 4 Apartment Units only) a. Central (one heater, hot water tank, electrical service and gas service). b. Part separate - not central or all separate. c. All Separate (except water) - All utilities such as cooking gas, gas for hot water, gas for heat, electric."
     },
     {
       "name": "sewer",
@@ -395,7 +443,8 @@
     },
     {
       "name": "street_code",
-      "type": "string"
+      "type": "string",
+      "description": "This is a five-digit number originally established by the Water Department. This list is expanded and maintained by BRT Data Processing. See file."
     },
     {
       "name": "street_designation",
@@ -411,19 +460,23 @@
     },
     {
       "name": "suffix",
-      "type": "string"
+      "type": "string",
+      "description": "This is an extension of the address. In past years, because of improper planning, no space may have been left between addresses or because the width of the lot was narrow, an address with ½ was created. This is no longer permitted."
     },
     {
       "name": "taxable_building",
-      "type": "double"
+      "type": "double",
+      "description": "Building assessment at certification."
     },
     {
       "name": "taxable_land",
-      "type": "double"
+      "type": "double",
+      "description": "Land assessment at certification."
     },
     {
       "name": "topography",
-      "type": "string"
+      "type": "string",
+      "description": "Most lots in the City are at street level. This is a site that would be at street or sidewalk grade or level with a slight contour to permit drainage away from the property. This is typical and should be indicated as „F‟ or level. Use one of the following that is most appropriate. a. Above Street Level - This would be topography where you would have to walk up over two (2) flights of steps from the front and rear or is hilly or slopes upward sharply. This could pose a problem for development. b. Below Street Level - This relates to topography that is below the level of the sidewalk and street. You have to go down steps or an embankment. This could pose a problem for drainage and development. c. Flood Plain - This is a site that falls within an identified Zone A flood hazard zone. This is normally found in close proximity to flowing water or a high water table. Typically it can be found in South and S.W. Phila., and along the rivers, streams, creeks, etc. It could include wetlands or land under water. d. Rocky - This relates to areas of the City that have very rocky soil or sub-soil conditions that could have an adverse effect on site grading, construction or installation of sewers and water mains. This is normally found in Philly areas, such as N.W. Philadelphia. e. Relates to anything not identified here that may be observed that may have some effect on value. Indicate what it is in the comments section of this form. f. Level."
     },
     {
       "name": "total_area",
@@ -435,15 +488,18 @@
     },
     {
       "name": "type_heater",
-      "type": "string"
+      "type": "string",
+      "description": "Type of heater or heating system. a. Hot air (ducts) b. Hot water (radiators or baseboards) c. Electric baseboard d. Heat pump (outside unit). e. Other g. Radiant h. Undetermined  None"
     },
     {
       "name": "unfinished",
-      "type": "string"
+      "type": "string",
+      "description": "This is an unfinished status code. “U” indicates an unfinished status for construction."
     },
     {
       "name": "unit",
-      "type": "string"
+      "type": "string",
+      "description": "This is either the specific condominium unit number in a condominium building, complex, etc. or where there are several rear, air, or subterranean properties."
     },
     {
       "name": "utility",
@@ -455,19 +511,23 @@
     },
     {
       "name": "year_built",
-      "type": "string"
+      "type": "string",
+      "description": "This is the year the property was built."
     },
     {
       "name": "year_built_estimate",
-      "type": "string"
+      "type": "string",
+      "description": "Indicate yes if the year built has been estimated."
     },
     {
       "name": "zip_code",
-      "type": "string"
+      "type": "string",
+      "description": "This is a nine-digit field which identifies the full zip code."
     },
     {
       "name": "zoning",
-      "type": "string"
+      "type": "string",
+      "description": "This is a code which identifies the legal uses that are permitted at the property. It is usually a mixture of letters and numbers. It can be found in the zoning maps at the Department of Licenses and Inspections. This field only updates yearly; see the Licenses and Inspections data for the latest zoning records."
     },
     {
       "name": "pin",

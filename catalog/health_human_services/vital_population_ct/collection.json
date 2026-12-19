@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "vital_population_ct"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/61c23fb963d616001ef54695/representationdetails/61eb230b3675cd001e28a23c/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -179,59 +185,73 @@
     },
     {
       "name": "geography_name",
-      "type": "string"
+      "type": "string",
+      "description": "The name of the geographic area for the reported metric."
     },
     {
       "name": "year",
-      "type": "int32"
+      "type": "int32",
+      "description": "Reporting year 2012-2023 (Deaths) 2011-2023 (Births) 2000-2023 (Citywide Population) 2010, 2020 (Census Tract and Planning District Population) 2010, 2014, 2019, 2020, 2021, 2022 (Social Determinants of Health)"
     },
     {
       "name": "geography",
-      "type": "string"
+      "type": "string",
+      "description": "The geographic level of the reported metric."
     },
     {
       "name": "count_all_races_ethnicities",
-      "type": "int32"
+      "type": "int32",
+      "description": "Total population count - all races and ethnicities included (NH Asian PI, NH Black, Hispanic, NH White, NH Multiracial, and other races/ethnicities that do not fit into these categories). Total population count is larger than the sum of the four race/ethnicity-specific population counts."
     },
     {
       "name": "count_asian_pi_nh",
-      "type": "int32"
+      "type": "int32",
+      "description": "Count of Non-Hispanic Asian Pacific Islander Population"
     },
     {
       "name": "count_black_nh",
-      "type": "int32"
+      "type": "int32",
+      "description": "Count of Non-Hispanic Black Population"
     },
     {
       "name": "count_hispanic",
-      "type": "int32"
+      "type": "int32",
+      "description": "Count of Hispanic Population"
     },
     {
       "name": "count_multiracial_nh",
-      "type": "int32"
+      "type": "int32",
+      "description": "Count of Non-Hispanic Multiracial Population"
     },
     {
       "name": "count_white_nh",
-      "type": "int32"
+      "type": "int32",
+      "description": "Count of Non-Hispanic White Population"
     },
     {
       "name": "percent_asian_pi_nh",
-      "type": "double"
+      "type": "double",
+      "description": "Percent of Population Non-Hispanic Asian Pacific Islander"
     },
     {
       "name": "percent_black_nh",
-      "type": "double"
+      "type": "double",
+      "description": "Percent of Population Non-Hispanic Black"
     },
     {
       "name": "percent_hispanic",
-      "type": "double"
+      "type": "double",
+      "description": "Percent of Population Hispanic"
     },
     {
       "name": "percent_multiracial_nh",
-      "type": "double"
+      "type": "double",
+      "description": "Percent of Population Non-Hispanic Multiracial"
     },
     {
       "name": "percent_white_nh",
-      "type": "double"
+      "type": "double",
+      "description": "Percent of Population Non-Hispanic White"
     },
     {
       "name": "Shape__Area",

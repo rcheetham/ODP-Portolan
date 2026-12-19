@@ -107,6 +107,12 @@
       "pmtiles:layers": [
         "census_block_groups_2000"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543867720583086178c4f46/representationdetails/557ae8ce97f2dbd87e7cc271/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

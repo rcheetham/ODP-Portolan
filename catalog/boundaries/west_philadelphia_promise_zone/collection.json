@@ -104,6 +104,12 @@
       "pmtiles:layers": [
         "west_philadelphia_promise_zone"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/55f9b0fc10e850c854d2eff8/representationdetails/56279fe7c8393fce6caca842/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

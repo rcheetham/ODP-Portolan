@@ -10,7 +10,7 @@
     "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Street Nodes",
-  "description": "The street nodes layer was developed for use by agencies citywide including PWD, PCPC, Police, BRT, Health, etc.\n\nSource: [Street Nodes](https://opendataphilly.org/datasets/street-nodes/) on OpenDataPhilly.",
+  "description": "The street nodes layer represents intersections of the segments that make up the street centerline. The street centerline represents all drivable streets within the city of Philadelphia, public and private, as well as some walkways that have addressed properties. The layer was developed for use by agencies citywide, including PWD, PCPC, Police, BRT and Health.\n\nSource: [Street Nodes](https://opendataphilly.org/datasets/street-nodes/) on OpenDataPhilly.",
   "keywords": [
     "Economy",
     "Planning / Zoning",
@@ -104,6 +104,12 @@
       "pmtiles:layers": [
         "street_nodes"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/555f8134f15fcb6c6ed44138/representationdetails/5571b1c4e4fb1d91393c2182/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -194,19 +200,23 @@
     },
     {
       "name": "node_id",
-      "type": "int32"
+      "type": "int32",
+      "description": "Unique identifier for each node"
     },
     {
       "name": "int_id",
-      "type": "int32"
+      "type": "int32",
+      "description": "Value of lowest node_id in multiple node intersections"
     },
     {
       "name": "update_",
-      "type": "timestamp[us]"
+      "type": "timestamp[us]",
+      "description": "Date of most recent update to feature"
     },
     {
       "name": "intersecti",
-      "type": "string"
+      "type": "string",
+      "description": "The intersection name as represented by the street names on two of the attached arcs. They will be the first two names in alphabetical order"
     },
     {
       "name": "x_coord",

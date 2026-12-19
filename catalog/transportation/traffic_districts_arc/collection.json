@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "traffic_districts_arc"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/555f8138f15fcb6c6ed44147/representationdetails/5571b1c8e4fb1d91393c21aa/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

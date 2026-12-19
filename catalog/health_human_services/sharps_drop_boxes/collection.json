@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "sharps_drop_boxes"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5be0715cbcb5f50859f6266b/representationdetails/5be0715cbcb5f50859f6266f/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -183,15 +189,18 @@
     },
     {
       "name": "site_name",
-      "type": "string"
+      "type": "string",
+      "description": "Site name"
     },
     {
       "name": "sub_name",
-      "type": "string"
+      "type": "string",
+      "description": "Additional name specification"
     },
     {
       "name": "address",
-      "type": "string"
+      "type": "string",
+      "description": "Address"
     },
     {
       "name": "location_d",
@@ -199,15 +208,18 @@
     },
     {
       "name": "city",
-      "type": "string"
+      "type": "string",
+      "description": "City"
     },
     {
       "name": "state",
-      "type": "string"
+      "type": "string",
+      "description": "State"
     },
     {
       "name": "zip_code",
-      "type": "int32"
+      "type": "int32",
+      "description": "Zip code"
     },
     {
       "name": "bbox",

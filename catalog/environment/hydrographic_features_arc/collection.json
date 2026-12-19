@@ -103,6 +103,12 @@
       "pmtiles:layers": [
         "hydrographic_features_arc"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/557f30c6dcec614c29ce8b6d/representationdetails/557f30e3c579ea311699bb49/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -181,107 +187,133 @@
     },
     {
       "name": "creek_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of the stream or waterbody"
     },
     {
       "name": "muni",
-      "type": "string"
+      "type": "string",
+      "description": "Name of the municipality within which the feature is located. For features that are located in multiple municipalities, the municipality assigned is: (1) \"Philadelphia city\" when the feature intersects any part of Philadelphia; or (2) the municipality in which the majority of the feature's area intersects."
     },
     {
       "name": "county",
-      "type": "string"
+      "type": "string",
+      "description": "Name of the county within which the feature is located. For features that are located in multiple counties, the municipality assigned is: (1) \"Philadelphia County\" when the feature intersects any part of Philadelphia; or (2) the county in which the majority of the feature's area intersects."
     },
     {
       "name": "watershed",
-      "type": "string"
+      "type": "string",
+      "description": "Major watershed within which the feature is located"
     },
     {
       "name": "subshed",
-      "type": "string"
+      "type": "string",
+      "description": "Subwatershed in which the feature is located"
     },
     {
       "name": "label",
-      "type": "string"
+      "type": "string",
+      "description": "Label of feature intended for cartographic labeling"
     },
     {
       "name": "segment_id",
-      "type": "string"
+      "type": "string",
+      "description": "Fluvial geomorphology (FGM) survey segment ID. Segments span the length between FGM survey cross-sections."
     },
     {
       "name": "reach_id",
-      "type": "string"
+      "type": "string",
+      "description": "Fluvial geomorphology (FGM) survey reach ID. Reaches span midpoint between one pair of FGM cross-sections to the next midpoint between FGM cross-sections."
     },
     {
       "name": "inf1",
-      "type": "string"
+      "type": "string",
+      "description": "Infrastucture types including; None(Natural Stream), Bridged, Culverted, Impoundment (Lake, Pond, Reservior)"
     },
     {
       "name": "inf2",
-      "type": "string"
+      "type": "string",
+      "description": "Indicates whether the feature is channelized"
     },
     {
       "name": "inf3",
-      "type": "string"
+      "type": "string",
+      "description": "Downstream Channel Position including: Left Bank, Right Bank, Bottom, Both Banks, All Sides, Left Bank and Bottom, Right Bank and Bottom"
     },
     {
       "name": "inf4",
-      "type": "string"
+      "type": "string",
+      "description": "Inpoundment type. Values include: Connected to Stream Network; Disconnected from Stream Network; Positioned at HeadwatersType of Impoundment"
     },
     {
       "name": "inf_id",
-      "type": "string"
+      "type": "string",
+      "description": "Infrastructure ID as encountered in the field/stream"
     },
     {
       "name": "source",
-      "type": "string"
+      "type": "string",
+      "description": "Source of Orthophotography or Survey"
     },
     {
       "name": "gnis_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of waterway in National Hydrography Dataset (NHD)"
     },
     {
       "name": "gnis_id",
-      "type": "string"
+      "type": "string",
+      "description": "ID of waterway in National Hydrography Dataset (NHD)"
     },
     {
       "name": "mon_id",
-      "type": "string"
+      "type": "string",
+      "description": "ID of next downstream PWD monitoring location"
     },
     {
       "name": "restoration_id",
-      "type": "string"
+      "type": "string",
+      "description": "PWD restoration project ID"
     },
     {
       "name": "order_shreve",
-      "type": "int16"
+      "type": "int16",
+      "description": "Stream order using Shreve Method"
     },
     {
       "name": "order_strahler",
-      "type": "int16"
+      "type": "int16",
+      "description": "Stream order using Strahler Method"
     },
     {
       "name": "ureachid",
-      "type": "string"
+      "type": "string",
+      "description": "Upper Reach ID"
     },
     {
       "name": "facilityid",
-      "type": "string"
+      "type": "string",
+      "description": "Facility ID"
     },
     {
       "name": "editor",
-      "type": "string"
+      "type": "string",
+      "description": "Last editor of the feature"
     },
     {
       "name": "edit_date",
-      "type": "timestamp[us]"
+      "type": "timestamp[us]",
+      "description": "Last edit date of the feature"
     },
     {
       "name": "notes",
-      "type": "string"
+      "type": "string",
+      "description": "Field notes for feature"
     },
     {
       "name": "rivermile",
-      "type": "double"
+      "type": "double",
+      "description": "River mile for feature"
     },
     {
       "name": "Shape__Length",

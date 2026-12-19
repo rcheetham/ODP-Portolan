@@ -92,6 +92,12 @@
       "href": "https://opendataphilly.org/datasets/voter-turnout/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/6633fd84caf00b00299deb53/representationdetails/66340816d6478f0028e18ab7/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -129,43 +135,53 @@
   "table:columns": [
     {
       "name": "election_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of the election"
     },
     {
       "name": "election_date",
-      "type": "string"
+      "type": "string",
+      "description": "Date of election in YYYY-MM-DD format"
     },
     {
       "name": "precinct_code",
-      "type": "string"
+      "type": "string",
+      "description": "The political ward and political division, in format WWDD"
     },
     {
       "name": "precinct_name",
-      "type": "string"
+      "type": "string",
+      "description": "The political ward and political division, in more human-readable format WW-DD"
     },
     {
       "name": "ward",
-      "type": "string"
+      "type": "string",
+      "description": "Political ward, in format WW. As of 2024, there are 66 wards in Philadelphia. For political maps and additional explanation, see https://vote.phila.gov/resources-data/election-resources/political-maps/"
     },
     {
       "name": "division",
-      "type": "string"
+      "type": "string",
+      "description": "For the purpose of coordinating our elections, Philadelphia is divided up into 1703 divisions which are the fundamental geographic areas which become the building blocks of all other voting districts in the City. Divisions are grouped into 66 wards, each containing no fewer than 11 and no more than 51 divisions. For political maps and additional explanation, see https://vote.phila.gov/resources-data/election-resources/political-maps/"
     },
     {
       "name": "total_votes",
-      "type": "int32"
+      "type": "int32",
+      "description": "The number of people who cast a ballot in a particular area in a specific election In the 2020 Primary as a result of the COVID-19 pandemic, the voting machines were programmed to allow voters from multiple divisions to vote on the same machine. The Election Board Workers were instructed to select the correct division for the voter based on their division of registration. However, the Election Board Worker could bring up any division extant on that machine. Therefore, the number of ballots cast in a particular division may not perfectly correspond to the number of voters from that division who cast ballots in that election, leading to minor discrepancies in calculated voter turnout. There was no effect on the actual votes cast and all voters were qualified and eligible to vote on those machines."
     },
     {
       "name": "registered_voters_as_of",
-      "type": "string"
+      "type": "string",
+      "description": "The date in YYYY-MM-DD format on which the number of eligible voters in a particular area was captured"
     },
     {
       "name": "registered_voters",
-      "type": "int32"
+      "type": "int32",
+      "description": "The number of registered voters in a particular area"
     },
     {
       "name": "turnout",
-      "type": "int32"
+      "type": "int32",
+      "description": "The total votes cast in a particular area divided by the number of voters registered there at the time of the election. 1.00 would mean that the number of votes from an area equaled the number of voters, i.e. everyone voted."
     },
     {
       "name": "objectid",

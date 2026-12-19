@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "overdose_outreach_zip"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/68d434b047092c02d871831f/representationdetails/68d434b047092c02d871832d/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

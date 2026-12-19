@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "li_bee_investigations"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/6989fdabd04cbaa404192898/representationdetails/6989fdabd04cbaa4041928af/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

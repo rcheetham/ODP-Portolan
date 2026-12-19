@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "ryan_white_hiv_treatment_centers"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/555a509c0ae7565761d95789/representationdetails/555d6c11e2f9e21021746ee0/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -179,43 +185,53 @@
     },
     {
       "name": "site_name",
-      "type": "string"
+      "type": "string",
+      "description": "Site name"
     },
     {
       "name": "sub_name",
-      "type": "string"
+      "type": "string",
+      "description": "Additional name specification"
     },
     {
       "name": "address",
-      "type": "string"
+      "type": "string",
+      "description": "Address"
     },
     {
       "name": "location_detail",
-      "type": "string"
+      "type": "string",
+      "description": "Additional information about locating the site"
     },
     {
       "name": "city",
-      "type": "string"
+      "type": "string",
+      "description": "City"
     },
     {
       "name": "state",
-      "type": "string"
+      "type": "string",
+      "description": "State"
     },
     {
       "name": "zip_code",
-      "type": "double"
+      "type": "double",
+      "description": "Zip code"
     },
     {
       "name": "phone",
-      "type": "string"
+      "type": "string",
+      "description": "Phone number"
     },
     {
       "name": "phone_extension",
-      "type": "string"
+      "type": "string",
+      "description": "Phone number extension"
     },
     {
       "name": "addtl_info",
-      "type": "string"
+      "type": "string",
+      "description": "Additional information about the site"
     },
     {
       "name": "bbox",

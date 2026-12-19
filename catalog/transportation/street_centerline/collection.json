@@ -10,7 +10,7 @@
     "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Street Centerlines",
-  "description": "The Streets Department's street centerline, used citywide as a base layer. It is for reference only and does not represent exact engineering specifications.\n\nSource: [Street Centerlines](https://opendataphilly.org/datasets/street-centerlines/) on OpenDataPhilly.",
+  "description": "The Streets Department's street centerline, used citywide as a base layer for many purposes and applications. It represents streets and walkways dedicated to the city, some private streets and walkways, and additional segments. It is for reference only and does not represent exact engineering specifications. The Streets Department makes no guarantees as to the accuracy of the layer.\n\nSource: [Street Centerlines](https://opendataphilly.org/datasets/street-centerlines/) on OpenDataPhilly.",
   "keywords": [
     "Planning / Zoning",
     "Real Estate / Land Records",
@@ -103,6 +103,12 @@
       "pmtiles:layers": [
         "street_centerline"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/555f8133f15fcb6c6ed44132/representationdetails/556dd4da3da941e307401194/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -205,71 +211,88 @@
     },
     {
       "name": "pre_dir",
-      "type": "string"
+      "type": "string",
+      "description": "Directional prefix of complete street name"
     },
     {
       "name": "st_name",
-      "type": "string"
+      "type": "string",
+      "description": "Street name"
     },
     {
       "name": "st_type",
-      "type": "string"
+      "type": "string",
+      "description": "Street type designation"
     },
     {
       "name": "suf_dir",
-      "type": "string"
+      "type": "string",
+      "description": "Directional suffix of complete street name"
     },
     {
       "name": "zip_left",
-      "type": "int32"
+      "type": "int32",
+      "description": "Zip code on left side of arc"
     },
     {
       "name": "zip_right",
-      "type": "int32"
+      "type": "int32",
+      "description": "Zip code on right side of arc"
     },
     {
       "name": "l_f_add",
-      "type": "int32"
+      "type": "int32",
+      "description": "\"From\" address attribute on left side of arc"
     },
     {
       "name": "l_t_add",
-      "type": "int32"
+      "type": "int32",
+      "description": "\"To\" address attribute on left side of arc"
     },
     {
       "name": "r_f_add",
-      "type": "int32"
+      "type": "int32",
+      "description": "\"From\" address attribute on right side of arc"
     },
     {
       "name": "r_t_add",
-      "type": "int32"
+      "type": "int32",
+      "description": "\"To\" address attribute on right side of arc"
     },
     {
       "name": "st_code",
-      "type": "int32"
+      "type": "int32",
+      "description": "street code"
     },
     {
       "name": "l_hundred",
-      "type": "int32"
+      "type": "int32",
+      "description": "address hundred block on left side of arc"
     },
     {
       "name": "r_hundred",
-      "type": "int32"
+      "type": "int32",
+      "description": "address hundred block on right side of arc"
     },
     {
       "name": "seg_id",
-      "type": "int32"
+      "type": "int32",
+      "description": "unique identifier of arc"
     },
     {
       "name": "oneway",
-      "type": "string"
+      "type": "string",
+      "description": "Denotes travel direction of arc in conjunction with arc direction"
     },
     {
       "name": "class",
-      "type": "int16"
+      "type": "int16",
+      "description": "Street class of arc: 0-Navy Yard 1-Expressways 2-Major Arterial 3-Minor Arterial 4-Collector 5-Local 6-Driveway 9-Low Speed Ramps 10-High Speed Ramps 12-Non Travable 14-City Boundary 15-Walking Connector 18-Traffic Controlled Crosswalks"
     },
     {
       "name": "responsibl",
-      "type": "string"
+      "type": "string",
+      "description": "Responsibility of street arc. Responsibility may include snow removal, paving, and sanitation needs. ' '– City of Philadelphia is assumed unless otherwise noted 'AIRPORT'– Philadelphia International Airport 'BCBC'– Burlington County Bridge Commission (ex: Tacony Palmyra Bridge) 'DRPA' – Delaware River Port Authority (ex: Benjamin Franklin Bridge) 'FAIRMOUNT PARK'– Fairmount Park system, including paths or trails within parks 'FAM'– Federal Aid Management from PENNDOT 'PHA' – Philadelphia Housing Authority 'PIDC'– Philadelphia Industrial Development Corporation (ex: Navy Yard) 'PRIVATE'– Privately owned streets 'SEPTA' – SEPTA (South East Pennsylvania Transportation Authority) 'STATE'– State of Pennsylvania 'STRICKEN'– The street no longer exists and is not the city’s responsibility 'TOWNSHIP'– The surrounding township’s responsibility, streets located along the boundary of the city limits"
     },
     {
       "name": "update_",
@@ -289,7 +312,8 @@
     },
     {
       "name": "stname",
-      "type": "string"
+      "type": "string",
+      "description": "Concatenated field consisting of Pre_dir, St_name, St_type, Suf_dir items"
     },
     {
       "name": "objectid",

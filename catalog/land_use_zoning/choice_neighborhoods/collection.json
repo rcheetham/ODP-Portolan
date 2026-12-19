@@ -10,7 +10,7 @@
     "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Choice Neighborhoods",
-  "description": "The Choice Neighborhoods program is administered by the U.S. Department of Housing and Urban Development (HUD).\n\nSource: [Choice Neighborhoods](https://opendataphilly.org/datasets/choice-neighborhoods/) on OpenDataPhilly.",
+  "description": "The Choice Neighborhoods program is administered by the U.S. Department of Housing and Urban Development (HUD). It supports locally driven strategies to address struggling neighborhoods with distressed public or HUD-assisted housing through a comprehensive approach to neighborhood transformation.\n\nSource: [Choice Neighborhoods](https://opendataphilly.org/datasets/choice-neighborhoods/) on OpenDataPhilly.",
   "keywords": [
     "Planning / Zoning",
     "Real Estate / Land Records",
@@ -103,6 +103,12 @@
       "pmtiles:layers": [
         "choice_neighborhoods"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/55808d24dfcdf42045114d25/representationdetails/55808dbff83b8f5a79560eea/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

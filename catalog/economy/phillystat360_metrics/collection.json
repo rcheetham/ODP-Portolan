@@ -97,6 +97,12 @@
       "href": "https://opendataphilly.org/datasets/phillystat360-metrics/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/67816250143893030c99c35d/representationdetails/67816250143893030c99c36c/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "city_owned_bridges"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/555f8126f15fcb6c6ed440f8/representationdetails/55438a959b989a05172d0d22/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -179,19 +185,23 @@
     },
     {
       "name": "bridge_num",
-      "type": "string"
+      "type": "string",
+      "description": "States the Bridge Number"
     },
     {
       "name": "source",
-      "type": "string"
+      "type": "string",
+      "description": "Tells that it is the editted version of the Bridge Locations layer"
     },
     {
       "name": "status",
-      "type": "string"
+      "type": "string",
+      "description": "Indicates if the layer has been reviewed for accuracy"
     },
     {
       "name": "qaqc",
-      "type": "int32"
+      "type": "int32",
+      "description": "Indicates how many times this attribute/bridge was reviewed"
     },
     {
       "name": "date_",
@@ -203,35 +213,43 @@
     },
     {
       "name": "indicator",
-      "type": "string"
+      "type": "string",
+      "description": "Indicates whether the bridge is active or closed."
     },
     {
       "name": "carrying",
-      "type": "string"
+      "type": "string",
+      "description": "What road/path/street the bridge is carrying"
     },
     {
       "name": "location",
-      "type": "string"
+      "type": "string",
+      "description": "The location of the bridge"
     },
     {
       "name": "max__posti",
-      "type": "string"
+      "type": "string",
+      "description": "Max weight allowance for the bridge"
     },
     {
       "name": "posting_re",
-      "type": "string"
+      "type": "string",
+      "description": "Any comments in regards to that bridge (ie, closed, 35T COMB, etc.)"
     },
     {
       "name": "minimum_cl",
-      "type": "string"
+      "type": "string",
+      "description": "States the minimum clearance height for that bridge"
     },
     {
       "name": "type",
-      "type": "string"
+      "type": "string",
+      "description": "The type of building material that is used for the bridge"
     },
     {
       "name": "maintenanc",
-      "type": "string"
+      "type": "string",
+      "description": "Tells who is responsible for maintaining the bridge."
     },
     {
       "name": "bridge_n_1",

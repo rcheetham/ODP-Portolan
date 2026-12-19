@@ -10,7 +10,7 @@
     "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "COVID-19 Test Sites",
-  "description": "A dataset of COVID-19 testing sites.\n\nSource: [COVID-19 Test Sites](https://opendataphilly.org/datasets/covid-19-test-sites/) on OpenDataPhilly.",
+  "description": "A dataset of free COVID-19 testing sites. The City directs people looking for a test to its Testing Sites locator app.\n\nSource: [COVID-19 Test Sites](https://opendataphilly.org/datasets/covid-19-test-sites/) on OpenDataPhilly.",
   "keywords": [
     "Economy",
     "Health / Human Services"
@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "covid19_testing_sites"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5f68a6d5aaef9300168fdf0c/representationdetails/5f68a6d5aaef9300168fdf10/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -208,7 +214,8 @@
     },
     {
       "name": "Status",
-      "type": "string"
+      "type": "string",
+      "description": "Whether the site is actively providing COVID-19 testing."
     },
     {
       "name": "ProviderURL",
@@ -216,23 +223,28 @@
     },
     {
       "name": "Visibility",
-      "type": "string"
+      "type": "string",
+      "description": "Whether this is a publicly-accessible testing site."
     },
     {
       "name": "Monday",
-      "type": "string"
+      "type": "string",
+      "description": "Hours the location offers testing on Mondays."
     },
     {
       "name": "Tuesday",
-      "type": "string"
+      "type": "string",
+      "description": "Hours the location offers testing on Tuesdays."
     },
     {
       "name": "Wednesday",
-      "type": "string"
+      "type": "string",
+      "description": "Hours the location offers testing on Wednesdays."
     },
     {
       "name": "Thursday",
-      "type": "string"
+      "type": "string",
+      "description": "Hours the location offers testing on Thursdays."
     },
     {
       "name": "Friday",
@@ -240,11 +252,13 @@
     },
     {
       "name": "Saturday",
-      "type": "string"
+      "type": "string",
+      "description": "Hours the location offers testing on Saturdays."
     },
     {
       "name": "Sunday",
-      "type": "string"
+      "type": "string",
+      "description": "Hours the location offers testing on Sundays."
     },
     {
       "name": "zipcode",
@@ -252,15 +266,18 @@
     },
     {
       "name": "Neighborhood",
-      "type": "string"
+      "type": "string",
+      "description": "The neighborhood in which the site is located."
     },
     {
       "name": "Referral",
-      "type": "string"
+      "type": "string",
+      "description": "Whether the site requires a referral in order to go for testing."
     },
     {
       "name": "City",
-      "type": "string"
+      "type": "string",
+      "description": "The city that the testing site is located in."
     },
     {
       "name": "TestingLocation2",
@@ -268,15 +285,18 @@
     },
     {
       "name": "Notes",
-      "type": "string"
+      "type": "string",
+      "description": "NoApp and SchedApp"
     },
     {
       "name": "Age",
-      "type": "string"
+      "type": "string",
+      "description": "The age restrictions for testing at the site, i.e. 18 and older, or whether they offer pediatric testing."
     },
     {
       "name": "Symptoms",
-      "type": "string"
+      "type": "string",
+      "description": "Whether the patient must be exhibiting symptoms in order to be eligible for testing at the site."
     },
     {
       "name": "Language_Spoken",

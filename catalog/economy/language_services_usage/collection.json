@@ -93,6 +93,12 @@
       "href": "https://opendataphilly.org/datasets/language-services-usage/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/634eac83dc2dee002120a9bc/representationdetails/634eac86dc2dee002120a9f3/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -142,15 +148,18 @@
     },
     {
       "name": "quarter",
-      "type": "string"
+      "type": "string",
+      "description": "The City of Philadelphia runs on a fiscal year cycle from July 1 to June 30th of the next year. Each fiscal year is split into 4 quarters: Q1: July 1 to September 30 Q2: Oct 1 to December 30 Q3: January 1 to March 30 Q4: April 1 to June 30"
     },
     {
       "name": "month",
-      "type": "int16"
+      "type": "int16",
+      "description": "The calendar month that the data represents."
     },
     {
       "name": "day",
-      "type": "int16"
+      "type": "int16",
+      "description": "The calendar day that the data represents."
     },
     {
       "name": "transaction_id",
@@ -158,7 +167,8 @@
     },
     {
       "name": "vendor",
-      "type": "string"
+      "type": "string",
+      "description": "The contracted vendor's name providing language services in the contracted year."
     },
     {
       "name": "service_type",
@@ -178,7 +188,8 @@
     },
     {
       "name": "language",
-      "type": "string"
+      "type": "string",
+      "description": "This field shows the language of the services provided. The data team standardized this list of languages to reconcile multiple spellings of languages across vendors."
     },
     {
       "name": "transactions_count",
@@ -190,7 +201,8 @@
     },
     {
       "name": "description",
-      "type": "string"
+      "type": "string",
+      "description": "A detailed description of the service provided. For the translated documents, it is the name of the actual file or the project. For interpretation, it's a description from OIA of the service type."
     },
     {
       "name": "calendar_year",

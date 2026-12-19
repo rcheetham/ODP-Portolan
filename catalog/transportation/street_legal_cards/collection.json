@@ -103,6 +103,12 @@
       "pmtiles:layers": [
         "street_legal_cards"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/555f812bf15fcb6c6ed4410d/representationdetails/570ea321cd5aa2101d396eab/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -177,15 +183,18 @@
     },
     {
       "name": "objectid",
-      "type": "int64"
+      "type": "int64",
+      "description": "Object ID used for ArcMap mapping purposes"
     },
     {
       "name": "link",
-      "type": "string"
+      "type": "string",
+      "description": "The filepath to where the image is located"
     },
     {
       "name": "st_name",
-      "type": "string"
+      "type": "string",
+      "description": "Street Name"
     },
     {
       "name": "image_",
@@ -193,23 +202,28 @@
     },
     {
       "name": "l_hundred",
-      "type": "int32"
+      "type": "int32",
+      "description": "The left side of the hundred block"
     },
     {
       "name": "r_hundred",
-      "type": "int32"
+      "type": "int32",
+      "description": "The right side of the hundred block"
     },
     {
       "name": "moddate",
-      "type": "timestamp[us]"
+      "type": "timestamp[us]",
+      "description": "The date and time the legal card was last modified"
     },
     {
       "name": "status",
-      "type": "string"
+      "type": "string",
+      "description": "Indicates whether the record's GIS and images have been verified by the Streets department's City Plans Unit."
     },
     {
       "name": "seg_id",
-      "type": "int32"
+      "type": "int32",
+      "description": "Allows the layer to be connected to the Streets Centerline"
     },
     {
       "name": "Shape__Length",

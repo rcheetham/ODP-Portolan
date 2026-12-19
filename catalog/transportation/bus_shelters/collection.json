@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "bus_shelters"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/66280c993fb90f002972f51b/representationdetails/66280c993fb90f002972f546/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -180,27 +186,33 @@
     },
     {
       "name": "site",
-      "type": "string"
+      "type": "string",
+      "description": "Installed site of the shelter. The first part should correspond to SEPTA's stop name in their GTFS data; it may be appended with internal shelter numbering schemes."
     },
     {
       "name": "siteid",
-      "type": "string"
+      "type": "string",
+      "description": "Site ID of the shelter as used by Intersection and the City. Each physical shelter is associated with a unique site ID."
     },
     {
       "name": "stopid",
-      "type": "string"
+      "type": "string",
+      "description": "Stop ID of the shelter as sourced from SEPTA GTFS/GIS data. Stop IDs with multiple shelters are appended with letters. Shelters used by NJ Transit and not SEPTA are prefixed with \"NJT\"."
     },
     {
       "name": "lat",
-      "type": "double"
+      "type": "double",
+      "description": "Latitude coordinates"
     },
     {
       "name": "long",
-      "type": "double"
+      "type": "double",
+      "description": "Longitude coordinates"
     },
     {
       "name": "productgroup",
-      "type": "string"
+      "type": "string",
+      "description": "Differentiates between advertising panel type."
     },
     {
       "name": "bbox",

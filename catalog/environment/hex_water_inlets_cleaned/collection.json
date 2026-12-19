@@ -10,7 +10,7 @@
     "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Cleaned Water Inlets by Hex Bin",
-  "description": "Count of water inlets cleaned, aggregated using the H3 resolution 9 hex bins for visualization for Philly Stat 360.\n\nSource: [Cleaned Water Inlets by Hex Bin](https://opendataphilly.org/datasets/pwd-inlets-cleaned/) on OpenDataPhilly.",
+  "description": "Count of water inlets cleaned, aggregated using the H3 resolution 9 hex bins for visualization for PhillyStat 360.\n\nSource: [Cleaned Water Inlets by Hex Bin](https://opendataphilly.org/datasets/pwd-inlets-cleaned/) on OpenDataPhilly.",
   "keywords": [
     "Environment"
   ],
@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "hex_water_inlets_cleaned"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/6a074e0d1cc14c5f41b4de46/representationdetails/6a074e0e1cc14c5f41b4fe13/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

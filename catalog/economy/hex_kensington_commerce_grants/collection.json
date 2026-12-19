@@ -103,6 +103,12 @@
       "pmtiles:layers": [
         "hex_kensington_commerce_grants"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/6ad66432dcefe62032c1c97f/representationdetails/6ad66432dcefe62032c1c992/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

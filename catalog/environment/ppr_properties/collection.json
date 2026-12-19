@@ -103,6 +103,12 @@
       "pmtiles:layers": [
         "ppr_properties"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5dc1aeb93741fa001504b10b/representationdetails/5dc1aeb93741fa001504b10f/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -177,67 +183,83 @@
     },
     {
       "name": "nested",
-      "type": "string"
+      "type": "string",
+      "description": "Whether the property is nested within a larger property."
     },
     {
       "name": "official_name",
-      "type": "string"
+      "type": "string",
+      "description": "Officially designated name for the property."
     },
     {
       "name": "label",
-      "type": "string"
+      "type": "string",
+      "description": "Short version of the name approved for use in cartographic purposes for the property."
     },
     {
       "name": "alias",
-      "type": "string"
+      "type": "string",
+      "description": "Other names or aliases for the property."
     },
     {
       "name": "address_911",
-      "type": "string"
+      "type": "string",
+      "description": "NG911 address for the property, correlates to the City's street centerline network to determine optimal access point to property."
     },
     {
       "name": "zip_code",
-      "type": "string"
+      "type": "string",
+      "description": "Zip code for the property."
     },
     {
       "name": "alias_address",
-      "type": "string"
+      "type": "string",
+      "description": "All other addresses that are related to the property."
     },
     {
       "name": "acreage",
-      "type": "double"
+      "type": "double",
+      "description": "Calculated acreage from the GIS geometry square footage."
     },
     {
       "name": "property_classification",
-      "type": "string"
+      "type": "string",
+      "description": "PPR property classification."
     },
     {
       "name": "ppr_use",
-      "type": "string"
+      "type": "string",
+      "description": "Primary use of the property."
     },
     {
       "name": "ppr_prog_district",
-      "type": "string"
+      "type": "string",
+      "description": "The PPR Program Districts that the property is in."
     },
     {
       "name": "ppr_ops_district",
-      "type": "string"
+      "type": "string",
+      "description": "The PPR Operations Districts that the property is in."
     },
     {
       "name": "council_district",
-      "type": "string"
+      "type": "string",
+      "description": "The Philadelphia City Council Districts that the property is in."
     },
     {
       "name": "police_district",
-      "type": "string"
+      "type": "string",
+      "description": "The Philadelphia Police Department Districts that the property is in."
     },
     {
       "name": "program_sites",
-      "type": "string"
+      "type": "string",
+      "description": "Display filter to show properties related to programming sites."
     },
     {
       "name": "comments",
-      "type": "string"
+      "type": "string",
+      "description": "Any additional information about the property."
     },
     {
       "name": "objectid",
@@ -245,27 +267,33 @@
     },
     {
       "name": "site_name",
-      "type": "string"
+      "type": "string",
+      "description": "PPR accepted site name."
     },
     {
       "name": "park_name",
-      "type": "string"
+      "type": "string",
+      "description": "PPR accepted park name. Largest parent park property that the site is located within/related to."
     },
     {
       "name": "ppr_ranger_district",
-      "type": "string"
+      "type": "string",
+      "description": "The PPR Ranger District that the property is in."
     },
     {
       "name": "ppr_park_id",
-      "type": "string"
+      "type": "string",
+      "description": "PPR Park Unique ID"
     },
     {
       "name": "ppr_site_id",
-      "type": "string"
+      "type": "string",
+      "description": "PPR Site Unique ID"
     },
     {
       "name": "ppr_asset_id",
-      "type": "string"
+      "type": "string",
+      "description": "PPR Asset Unique ID"
     },
     {
       "name": "Shape__Area",

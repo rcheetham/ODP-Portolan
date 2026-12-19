@@ -94,6 +94,12 @@
       "href": "https://opendataphilly.org/datasets/licenses-and-inspections-dumpsters/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/69fdfba5c9020029d9ca5fa4/representationdetails/69fdfba5c9020029d9ca5fb9/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -131,35 +137,43 @@
   "table:columns": [
     {
       "name": "objectid",
-      "type": "int32"
+      "type": "int32",
+      "description": "Unique identifier"
     },
     {
       "name": "medallionid",
-      "type": "string"
+      "type": "string",
+      "description": "Each dumpster has its own unique RFID medallion. Each RFID medallion has a unique medallion ID."
     },
     {
       "name": "dumpstertype",
-      "type": "string"
+      "type": "string",
+      "description": "Type of dumpster: Recycle or Trash."
     },
     {
       "name": "dumpstersize",
-      "type": "string"
+      "type": "string",
+      "description": "Text description of the approximate size of the dumpster."
     },
     {
       "name": "ishistoric",
-      "type": "string"
+      "type": "string",
+      "description": "When ishistoric = 'Y', the dumpster predates eCLIPSE and is not relatable to a dumpster business license."
     },
     {
       "name": "createddate",
-      "type": "timestamp[ms, tz=UTC]"
+      "type": "timestamp[ms, tz=UTC]",
+      "description": "Date the dumpster data object was created."
     },
     {
       "name": "lastupdateddate",
-      "type": "timestamp[ms, tz=UTC]"
+      "type": "timestamp[ms, tz=UTC]",
+      "description": "Date the dumpster data object was most recently updated."
     },
     {
       "name": "licenseid",
-      "type": "int32"
+      "type": "int32",
+      "description": "Refers to the dumpster business license ID that the dumpster is related to. This can be used to join dumpsters to their related business licenses and obtain an approximate location for the dumpsters."
     }
   ],
   "table:row_count": 35357

@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "health_centers"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543867320583086178c4f36/representationdetails/55438ac19b989a05172d0d6c/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

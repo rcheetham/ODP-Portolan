@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "ppr_prog_districts"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/57c9fe0829250a01219e87a9/representationdetails/663e342b6500f800291042e3/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -180,11 +186,13 @@
     },
     {
       "name": "ppr_prog_district",
-      "type": "string"
+      "type": "string",
+      "description": "PPR Program District Number"
     },
     {
       "name": "comments",
-      "type": "string"
+      "type": "string",
+      "description": "Comments in reference to a PPR Program District."
     },
     {
       "name": "Shape__Area",

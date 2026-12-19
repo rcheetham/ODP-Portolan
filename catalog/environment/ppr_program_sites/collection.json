@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "ppr_program_sites"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/61e1923f91ab020021d65679/representationdetails/61e1924091ab020021d6567d/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -176,39 +182,48 @@
     },
     {
       "name": "park_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of the PPR Program Site Location"
     },
     {
       "name": "dpp_asset_id",
-      "type": "int32"
+      "type": "int32",
+      "description": "ID Number provided by DPP for the Program Site."
     },
     {
       "name": "program_type",
-      "type": "string"
+      "type": "string",
+      "description": "The type of programming done at the site. PPR_REC - PPR Recreation Site NON_PPR_REC - Non-PPR Recreation Site POOL - Pool Only Site OLDER_ADULT_CENTER - Older Adult Center ENVIRONMENTAL_EDUCATION_CENTER - Environmental Education Center"
     },
     {
       "name": "site_class",
-      "type": "string"
+      "type": "string",
+      "description": "PPR program site classification. A - Class A (larger site usually with many amenities) B - Class B (slightly smaller site with less amenities) C - Class C (site that is very small and has very few amenities) D - Class D (site that is more passive and has almost no amenities) S - Class Special (non-traditional program site, like Older Adult Center or Environmental Center)"
     },
     {
       "name": "building",
-      "type": "string"
+      "type": "string",
+      "description": "Is there a building on site?"
     },
     {
       "name": "gym",
-      "type": "string"
+      "type": "string",
+      "description": "Is there a gym on site?"
     },
     {
       "name": "label_number",
-      "type": "string"
+      "type": "string",
+      "description": "Site numbering for shortened labels."
     },
     {
       "name": "comments",
-      "type": "string"
+      "type": "string",
+      "description": "Any additional information about the site."
     },
     {
       "name": "data_source",
-      "type": "string"
+      "type": "string",
+      "description": "Any source of information where the data originated from."
     },
     {
       "name": "objectid",

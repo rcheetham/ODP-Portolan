@@ -10,7 +10,7 @@
     "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Fire Department Facilities",
-  "description": "Locations of Philadelphia Fire Department stations. Data originates from the City of Philadelphia Fire Department.\n\nSource: [Fire Department Facilities](https://opendataphilly.org/datasets/fire-department-facilities/) on OpenDataPhilly.",
+  "description": "Locations of Philadelphia Fire Department stations, from the Fire Department. The layer contains all the facilities which belong to the Fire Department. The data includes Fire Station Number, Engine Number, Ladder Number, Battalion Chief Number, EMS Number, Specifications, and Addresses.\n\nSource: [Fire Department Facilities](https://opendataphilly.org/datasets/fire-department-facilities/) on OpenDataPhilly.",
   "keywords": [
     "Public Safety"
   ],
@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "fire_dept_facilities"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543867120583086178c4f2b/representationdetails/55438abb9b989a05172d0d62/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -179,47 +185,58 @@
     },
     {
       "name": "firesta_",
-      "type": "int32"
+      "type": "int32",
+      "description": "Station Identifier"
     },
     {
       "name": "eng",
-      "type": "int16"
+      "type": "int16",
+      "description": "Engine Identifier"
     },
     {
       "name": "lad",
-      "type": "int16"
+      "type": "int16",
+      "description": "Ladder Number"
     },
     {
       "name": "bc",
-      "type": "int16"
+      "type": "int16",
+      "description": "Battalion Chief Identifier"
     },
     {
       "name": "med",
-      "type": "string"
+      "type": "string",
+      "description": "Medic"
     },
     {
       "name": "spcl",
-      "type": "string"
+      "type": "string",
+      "description": "AU - Air Unit D1HQ - Deputy 1 Headquarter D2HQ - Deputy 2 Headquarter EMSHQ - EMS Headquarter FAB - Fire Administration Building FMUS - Fire Museum FOAM - Specialized Engine (Carrying Foam) FTA - Fire Training Academy GARTS - Graphic Arts Division GF - Grass Fire HAZMT - Hazmat Unit LT - Ladder Tower MA - Small Marine Unit (Boat) MD - Mass Decontamination MU - Marine Unit PIPE - Pipe Lines QUINT - Specialized Engine or Ladder (Quint) R - Rescue SHOP- Maintenance Shop SNORK - Specialized Ladder (Snork) SQRT - Specialized Engine (Squrt) SQUAD - Specialized Engine (Squad) WHSE - Warehouse"
     },
     {
       "name": "spcl2",
-      "type": "string"
+      "type": "string",
+      "description": "AU - Air Unit D1HQ - Deputy 1 Headquarter D2HQ - Deputy 2 Headquarter EMSHQ - EMS Headquarter FAB - Fire Administration Building FMUS - Fire Museum FOAM - Specialized Engine (Carrying Foam) FTA - Fire Training Academy GARTS - Graphic Arts Division GF - Grass Fire HAZMT - Hazmat Unit LT - Ladder Tower MA - Small Marine Unit (Boat) MD - Mass Decontamination MU - Marine Unit PIPE - Pipe Lines QUINT - Specialized Engine or Ladder (Quint) R - Rescue SHOP- Maintenance Shop SNORK - Specialized Ladder (Snork) SQRT - Specialized Engine (Squrt) SQUAD - Specialized Engine (Squad) WHSE - Warehouse"
     },
     {
       "name": "spcl3",
-      "type": "string"
+      "type": "string",
+      "description": "AU - Air Unit D1HQ - Deputy 1 Headquarter D2HQ - Deputy 2 Headquarter EMSHQ - EMS Headquarter FAB - Fire Administration Building FMUS - Fire Museum FOAM - Specialized Engine (Carrying Foam) FTA - Fire Training Academy GARTS - Graphic Arts Division GF - Grass Fire HAZMT - Hazmat Unit LT - Ladder Tower MA - Small Marine Unit (Boat) MD - Mass Decontamination MU - Marine Unit PIPE - Pipe Lines QUINT - Specialized Engine or Ladder (Quint) R - Rescue SHOP- Maintenance Shop SNORK - Specialized Ladder (Snork) SQRT - Specialized Engine (Squrt) SQUAD - Specialized Engine (Squad) WHSE - Warehouse"
     },
     {
       "name": "location",
-      "type": "string"
+      "type": "string",
+      "description": "Facility address"
     },
     {
       "name": "rad",
-      "type": "string"
+      "type": "string",
+      "description": "Radio Band Indentifier N - Radio Band Works for North Fire S - Radio Band Works for South Fire"
     },
     {
       "name": "active",
-      "type": "string"
+      "type": "string",
+      "description": "Field Not Being Used"
     },
     {
       "name": "bbox",

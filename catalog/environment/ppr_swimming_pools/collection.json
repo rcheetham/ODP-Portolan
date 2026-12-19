@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "ppr_swimming_pools"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5d35e6b36d677c001141e1f3/representationdetails/5d35e6b46d677c001141e1f7/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -180,115 +186,143 @@
     },
     {
       "name": "pool_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of Pool"
     },
     {
       "name": "site_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of PPR Site."
     },
     {
       "name": "park_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of the PPR Park that the swimming pool is located within."
     },
     {
       "name": "official_name",
-      "type": "string"
+      "type": "string",
+      "description": "Official name of the Pool"
     },
     {
       "name": "label",
-      "type": "string"
+      "type": "string",
+      "description": "Pool name designed for cartographic labelling."
     },
     {
       "name": "alias",
-      "type": "string"
+      "type": "string",
+      "description": "Former or socially known names for Pool."
     },
     {
       "name": "address_911",
-      "type": "string"
+      "type": "string",
+      "description": "The street address that coincides with the nearest access point to the swimming pool."
     },
     {
       "name": "zip_code",
-      "type": "string"
+      "type": "string",
+      "description": "Zip code that corresponds with the street address for the swimming pool."
     },
     {
       "name": "pool_type",
-      "type": "string"
+      "type": "string",
+      "description": "Type of swimming pool. Indoor Outdoor"
     },
     {
       "name": "pool_status",
-      "type": "string"
+      "type": "string",
+      "description": "Current status of the swimming pool provided by PPR Aquatics. Active Inactive"
     },
     {
       "name": "pool_open_date",
-      "type": "timestamp[us]"
+      "type": "timestamp[us]",
+      "description": "Date the pool is scheduled to be open in the current or upcoming season."
     },
     {
       "name": "pool_maxdepth_ft",
-      "type": "double"
+      "type": "double",
+      "description": "Maximum depth of pool in feet."
     },
     {
       "name": "pool_mindepth_ft",
-      "type": "double"
+      "type": "double",
+      "description": "Minimum Depth of pool in feet."
     },
     {
       "name": "ada_lift",
-      "type": "string"
+      "type": "string",
+      "description": "Is there an ADA Lift available at the pool."
     },
     {
       "name": "ada_access",
-      "type": "string"
+      "type": "string",
+      "description": "Is the pool area ADA Accessible."
     },
     {
       "name": "ada_restrooms",
-      "type": "string"
+      "type": "string",
+      "description": "Are the pool restrooms ADA accessible"
     },
     {
       "name": "gender_neutral_restrooms",
-      "type": "string"
+      "type": "string",
+      "description": "Is there a gender neutral restroom available at the pool"
     },
     {
       "name": "ppr_prog_district",
-      "type": "string"
+      "type": "string",
+      "description": "PPR Program District the pool is located in."
     },
     {
       "name": "ppr_ops_district",
-      "type": "string"
+      "type": "string",
+      "description": "PPR Operations District the pool is located in."
     },
     {
       "name": "council_district",
-      "type": "string"
+      "type": "string",
+      "description": "City Council District pool is located in."
     },
     {
       "name": "police_district",
-      "type": "string"
+      "type": "string",
+      "description": "Police District the pool is located in."
     },
     {
       "name": "ppr_ranger_district",
-      "type": "string"
+      "type": "string",
+      "description": "PPR Rangers District pool is located in."
     },
     {
       "name": "comments",
-      "type": "string"
+      "type": "string",
+      "description": "Any additional information related to swimming pool location."
     },
     {
       "name": "ppr_park_id",
-      "type": "string"
+      "type": "string",
+      "description": "PPR Park ID"
     },
     {
       "name": "ppr_site_id",
-      "type": "string"
+      "type": "string",
+      "description": "PPR Site ID"
     },
     {
       "name": "ppr_building_id",
-      "type": "string"
+      "type": "string",
+      "description": "PPR Building ID"
     },
     {
       "name": "ppr_amenity_id",
-      "type": "string"
+      "type": "string",
+      "description": "PPR Amenity ID"
     },
     {
       "name": "ppr_asset_id",
-      "type": "string"
+      "type": "string",
+      "description": "PPR Asset ID"
     },
     {
       "name": "bbox",

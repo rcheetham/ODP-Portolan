@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "tcb_clean_corridors"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/66256b83105fb100283b593f/representationdetails/66256b83105fb100283b596a/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -192,7 +198,8 @@
     },
     {
       "name": "website",
-      "type": "string"
+      "type": "string",
+      "description": "Community-based non-profit website"
     },
     {
       "name": "dist_name",

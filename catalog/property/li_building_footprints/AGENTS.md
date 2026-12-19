@@ -25,7 +25,7 @@ Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 ## Schema & field notes
 
 - `bin` — Building Identification Number. Unique across all rows, so it is a safe primary key.
-- `fcode` — feature code. The published key defines `1810 = Building` and `1830 = Tank`. Nearly every row is a building. A small share of rows carry `0`, which the key does not define.
+- `fcode` — feature code. The published key defines `1810 = Building` and `1830 = Tank`. The City metadata catalog instead gives `1830` as "Skywalk (Pedestrian connection between buildings, usually over a road)". The two sources disagree. Nearly every row is a building. A small share of rows carry `0`, which the key does not define.
 - `approx_hgt` — approximate height in feet above base.
 - `max_hgt` — maximum elevation of non-ground points within the footprint, minus the base measurement.
 - `base_elevation` — ground elevation at the footprint.

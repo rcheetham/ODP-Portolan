@@ -10,7 +10,7 @@
     "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Police Athletic League (PAL) Centers",
-  "description": "This data was developed for cartographic use -- specifically, as reference information for the Police Athletic League.\n\nSource: [Police Athletic League](https://opendataphilly.org/datasets/police-athletic-league-pal-centers/) on OpenDataPhilly.",
+  "description": "Points for the Police Athletic League (PAL) Centers in Philadelphia. The data was developed for cartographic use, as reference information for the Police Athletic League.\n\nSource: [Police Athletic League](https://opendataphilly.org/datasets/police-athletic-league-pal-centers/) on OpenDataPhilly.",
   "keywords": [
     "Parks / Recreation",
     "Public Safety"
@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "pal_centers"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543867420583086178c4f3a/representationdetails/55438ac49b989a05172d0d70/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -176,51 +182,63 @@
     },
     {
       "name": "objectid",
-      "type": "int64"
+      "type": "int64",
+      "description": "Object ID"
     },
     {
       "name": "id",
-      "type": "double"
+      "type": "double",
+      "description": "ID"
     },
     {
       "name": "center_nam",
-      "type": "string"
+      "type": "string",
+      "description": "Name"
     },
     {
       "name": "center_own",
-      "type": "string"
+      "type": "string",
+      "description": "Owner"
     },
     {
       "name": "center_num",
-      "type": "double"
+      "type": "double",
+      "description": "Number"
     },
     {
       "name": "address",
-      "type": "string"
+      "type": "string",
+      "description": "Address"
     },
     {
       "name": "telephone",
-      "type": "string"
+      "type": "string",
+      "description": "Phone Number"
     },
     {
       "name": "director",
-      "type": "string"
+      "type": "string",
+      "description": "Director"
     },
     {
       "name": "x_coord",
-      "type": "double"
+      "type": "double",
+      "description": "X Coordination"
     },
     {
       "name": "y_coord",
-      "type": "double"
+      "type": "double",
+      "description": "Y Coordination"
     },
     {
       "name": "district",
-      "type": "double"
+      "type": "double",
+      "description": "District"
     },
     {
       "name": "division",
-      "type": "string"
+      "type": "string",
+      "description": "Division"
     },
     {
       "name": "bbox",

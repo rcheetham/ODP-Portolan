@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "ocf_assets_kensington"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/6967ede901763b83ce0b222a/representationdetails/6967ede901763b83ce0b2238/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

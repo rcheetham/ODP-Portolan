@@ -104,6 +104,12 @@
       "pmtiles:layers": [
         "vending_prohibition_exceptions"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/63ea7b833a6d260011344674/representationdetails/63ea7b833a6d260011344683/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

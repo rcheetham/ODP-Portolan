@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "polling_places"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543867e20583086178c4f68/representationdetails/5571b1bce4fb1d91393c2157/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -175,11 +181,13 @@
     },
     {
       "name": "ward",
-      "type": "int32"
+      "type": "int32",
+      "description": "Political ward, in format WW. As of 2024, there are 66 wards in Philadelphia. For political maps and additional explanation, see https://vote.phila.gov/resources-data/election-resources/political-maps/"
     },
     {
       "name": "division",
-      "type": "int32"
+      "type": "int32",
+      "description": "Division - the last two digits of the precinct are the division"
     },
     {
       "name": "precinct",
@@ -187,23 +195,28 @@
     },
     {
       "name": "placename",
-      "type": "string"
+      "type": "string",
+      "description": "The name of the polling place."
     },
     {
       "name": "street_address",
-      "type": "string"
+      "type": "string",
+      "description": "Mailing address of the polling place."
     },
     {
       "name": "zip_code",
-      "type": "string"
+      "type": "string",
+      "description": "The zip code of the polling place."
     },
     {
       "name": "accessibility_code",
-      "type": "string"
+      "type": "string",
+      "description": "Assigned code to denote the accessibility of the polling place. Building Code Look Up Type: A - Alternate Entrance B - Building Substantially Accessible F - Building Fully Accessible M - Building Accessibility Modified N - Building Not Accessible R - Building Accessible With Ramp"
     },
     {
       "name": "parking_code",
-      "type": "string"
+      "type": "string",
+      "description": "Assigned code to denote the availability of parking. Parking Code Look Up Type Code Description N No Parking G General Parking L Loading Zone H Handicap Parking"
     },
     {
       "name": "gdb_geomattr_data",

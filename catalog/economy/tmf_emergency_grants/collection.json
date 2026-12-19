@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "tmf_emergency_grants"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/68361f5034da4c03018436be/representationdetails/68361f5234da4c03018436db/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

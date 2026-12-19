@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "mini_city_halls"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/68c022a767290502ffa66e3e/representationdetails/68c022a867290502ffa66e4e/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -187,7 +193,8 @@
     },
     {
       "name": "community_mgr",
-      "type": "string"
+      "type": "string",
+      "description": "Designated Office of Community Engagement staffer."
     },
     {
       "name": "contact_email",
@@ -195,7 +202,8 @@
     },
     {
       "name": "ac_no",
-      "type": "int16"
+      "type": "int16",
+      "description": "AC (Action Center) Number, corresponding to local Council District."
     },
     {
       "name": "contact_phone",

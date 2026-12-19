@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "citywide_cleaning_tasks"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/6917689526eaa11f9bd24a7c/representationdetails/6917689526eaa11f9bd24a8a/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -179,7 +185,8 @@
     },
     {
       "name": "task",
-      "type": "string"
+      "type": "string",
+      "description": "The task completed. Includes the following values: Sanitation Block Cleaning (after) Sanitation Block Cleaning (before) Exterior Property Maintenance Vacant Lot Cleanup Commercial Corridor Cleanup Graffiti Removal (Before) Vacant Lot Cleanup (Before) Graffiti Removal Nuisance Property Cited Abandoned Vehicle Removal CLIP Doors & Windows (After) Nuisance Property Sealed CLIP Doors & Windows (Before) Tree Planting Powerwashing Exterior Property Maintenance (Before) Short Dumping Park Cleanup Vacant Lot Pollinator Transformation School Cleanup Mural Arts Project Green Stormwater Infrastructure Cleanup Tree Pruning (After) Big Belly Installation"
     },
     {
       "name": "created_date",

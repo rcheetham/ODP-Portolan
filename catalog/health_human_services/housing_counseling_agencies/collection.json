@@ -103,6 +103,12 @@
       "pmtiles:layers": [
         "housing_counseling_agencies"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5654bc6d38317f7a1b7d0bdb/representationdetails/565ca9c095ee49602a610a7f/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -181,7 +187,8 @@
     },
     {
       "name": "agency",
-      "type": "string"
+      "type": "string",
+      "description": "The name of the agency that offers housing counseling."
     },
     {
       "name": "field",
@@ -189,31 +196,38 @@
     },
     {
       "name": "street_address",
-      "type": "string"
+      "type": "string",
+      "description": "The street address of the housing counseling agency."
     },
     {
       "name": "zip_code",
-      "type": "string"
+      "type": "string",
+      "description": "The zip code of the housing counseling agency."
     },
     {
       "name": "phone_number",
-      "type": "string"
+      "type": "string",
+      "description": "The phone number of the housing counseling agency."
     },
     {
       "name": "website_url",
-      "type": "string"
+      "type": "string",
+      "description": "The website URL of the housing counseling agency."
     },
     {
       "name": "foreclosure",
-      "type": "string"
+      "type": "string",
+      "description": "Identifies whether the housing counseling agency offers foreclosure counseling."
     },
     {
       "name": "pre_purchase",
-      "type": "string"
+      "type": "string",
+      "description": "Identifies whether the housing counseling agency offers home pre-purchase counseling."
     },
     {
       "name": "specialty",
-      "type": "string"
+      "type": "string",
+      "description": "Identifies whether the housing counseling agency offers specialty counseling services for specific populations, i.e. seniors, renters, or persons with disabilities."
     },
     {
       "name": "id",

@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "market_value_analysis"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5818ba4510bbee7149c4f156/representationdetails/66e1bbd6d512b802c4f26074/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -175,115 +181,143 @@
     },
     {
       "name": "geoid",
-      "type": "string"
+      "type": "string",
+      "description": "Block Group ID"
     },
     {
       "name": "split",
-      "type": "int32"
+      "type": "int32",
+      "description": "1 if the block group is split; 0 if it is not"
     },
     {
       "name": "clusterletter",
-      "type": "string"
+      "type": "string",
+      "description": "MVA Market Cluster. Hex values are: A #9D83C7 B #C0AAE6 C #5578B1 D #93F0F8 E #A3C3F0 F #F5E380 G #FEE6CE H #FFBB83 I #F59400"
     },
     {
       "name": "csp2022",
-      "type": "int32"
+      "type": "int32",
+      "description": "Count of residential sales 2020 to 2022"
     },
     {
       "name": "msp2022",
-      "type": "double"
+      "type": "double",
+      "description": "Median residential sales prices 2020 to 2022"
     },
     {
       "name": "mspxcnd2022",
-      "type": "double"
+      "type": "double",
+      "description": "Median residential sales prices 2020 to 2022, excluding condos"
     },
     {
       "name": "msp2022cadj",
-      "type": "double"
+      "type": "double",
+      "description": "Higher of two median residential sales prices"
     },
     {
       "name": "cov2022",
-      "type": "double"
+      "type": "double",
+      "description": "Coefficient of variance of residential sales prices 2020 to 2022"
     },
     {
       "name": "cpermmajor2022",
-      "type": "int32"
+      "type": "int32",
+      "description": "Count of properties with permits for major renovations 2020 to 2022Q2"
     },
     {
       "name": "ppermmajor",
-      "type": "double"
+      "type": "double",
+      "description": "Percent of residential parcels with major renovation permits"
     },
     {
       "name": "cnconstr1822",
-      "type": "int32"
+      "type": "int32",
+      "description": "Count of new construction 2018 to 2022Q2"
     },
     {
       "name": "pnconstr1822",
-      "type": "double"
+      "type": "double",
+      "description": "Residential parcels with permits for new construction"
     },
     {
       "name": "cvac_r1",
-      "type": "int32"
+      "type": "int32",
+      "description": "Count of residential parcels with vacant homes or vacant land"
     },
     {
       "name": "pvac_r1",
-      "type": "double"
+      "type": "double",
+      "description": "Count of residential parcels, including residential land"
     },
     {
       "name": "allfcl",
-      "type": "int32"
+      "type": "int32",
+      "description": "Count of foreclosures 2019 to 2021"
     },
     {
       "name": "pfclallfc1921",
-      "type": "double"
+      "type": "double",
+      "description": "Foreclosures as a share of sales"
     },
     {
       "name": "chhoo",
-      "type": "int32"
+      "type": "int32",
+      "description": "Count of owner occupied households"
     },
     {
       "name": "chh",
-      "type": "int32"
+      "type": "int32",
+      "description": "Count of all households"
     },
     {
       "name": "phhoo",
-      "type": "double"
+      "type": "double",
+      "description": "Percent of owner occupied households"
     },
     {
       "name": "csuballv3xeld",
-      "type": "double"
+      "type": "double",
+      "description": "Count of subsidized rental housing as share of renter-occupied households, includes LIHTC, public housing, Housing Choice Vouchers, excludes units reserved for older adults"
     },
     {
       "name": "chhro",
-      "type": "int32"
+      "type": "int32",
+      "description": "Count of renter occupied households"
     },
     {
       "name": "psuballv3xeld",
-      "type": "double"
+      "type": "double",
+      "description": "Percent of renters in subsidized housing (excluding renters in elderly subsidized units)"
     },
     {
       "name": "chu_all",
-      "type": "int32"
+      "type": "int32",
+      "description": "Count of all housing units"
     },
     {
       "name": "res_acres",
-      "type": "double"
+      "type": "double",
+      "description": "Area (in square feet) of all residential parcels"
     },
     {
       "name": "tot_area_acres",
-      "type": "double"
+      "type": "double",
+      "description": "Area (in square feet) of all parcels"
     },
     {
       "name": "presacres",
-      "type": "double"
+      "type": "double",
+      "description": "Percent of land with residential use"
     },
     {
       "name": "clni_viols_nopha",
-      "type": "int32"
+      "type": "int32",
+      "description": "Count of residential parcels with a code violation, excluding PHA properties"
     },
     {
       "name": "pcodeviol_nopha",
-      "type": "double"
+      "type": "double",
+      "description": "Percent of residential parcels with a code violation, excluding PHA properties"
     },
     {
       "name": "objectid",
@@ -291,19 +325,23 @@
     },
     {
       "name": "mvadrr",
-      "type": "string"
+      "type": "string",
+      "description": "Intersection of MVA category and dDRR1822; Strong Markets are A,B; Middle Markets are C,D,E,F; Weak Markets are G,H, I. High Pressure Markets are dDRR1822 > 1.1; Stable Markets are dDRR1922 between -1 and 1; Lagging Markets are dDRR1822 < 1.1"
     },
     {
       "name": "drr1819",
-      "type": "double"
+      "type": "double",
+      "description": "Displacement Risk Ratio, 2018-19"
     },
     {
       "name": "drr2122",
-      "type": "double"
+      "type": "double",
+      "description": "Displacement Risk Ratio, 2021-22"
     },
     {
       "name": "ddrr1822",
-      "type": "double"
+      "type": "double",
+      "description": "Displacement Risk Ratio change from 2018 to 2022 [DRR2122] - [DRR1819]"
     },
     {
       "name": "shape_leng",

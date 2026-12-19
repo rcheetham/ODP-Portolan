@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "historic_streets_poly"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/555f8129f15fcb6c6ed44105/representationdetails/5571b1b3e4fb1d91393c2139/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -184,27 +190,33 @@
     },
     {
       "name": "on_street",
-      "type": "string"
+      "type": "string",
+      "description": "Street Name"
     },
     {
       "name": "from_stree",
-      "type": "string"
+      "type": "string",
+      "description": "Intersection that begins segment"
     },
     {
       "name": "to_street",
-      "type": "string"
+      "type": "string",
+      "description": "poly"
     },
     {
       "name": "st_code",
-      "type": "double"
+      "type": "double",
+      "description": "poly"
     },
     {
       "name": "seg_id",
-      "type": "double"
+      "type": "double",
+      "description": "Unique Street Segment ID code"
     },
     {
       "name": "oneway",
-      "type": "string"
+      "type": "string",
+      "description": "Type of traffic"
     },
     {
       "name": "class",
@@ -216,19 +228,23 @@
     },
     {
       "name": "l_hundred",
-      "type": "double"
+      "type": "double",
+      "description": "Left hundred block"
     },
     {
       "name": "r_hundred",
-      "type": "double"
+      "type": "double",
+      "description": "Right hundred block"
     },
     {
       "name": "blocknumbe",
-      "type": "double"
+      "type": "double",
+      "description": "Block number for each street segment"
     },
     {
       "name": "primaryroa",
-      "type": "string"
+      "type": "string",
+      "description": "Identifies the building material for each segment"
     },
     {
       "name": "buff_dist",

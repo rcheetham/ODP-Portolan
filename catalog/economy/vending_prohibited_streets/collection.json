@@ -10,7 +10,7 @@
     "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Vending Prohibited Streets",
-  "description": "Streets where vending is prohibited. Used citywide as base layer for many purposes/applications.\n\nSource: [Vending Prohibited Streets](https://opendataphilly.org/datasets/vending-prohibited-streets/) on OpenDataPhilly.",
+  "description": "Street segments within the City of Philadelphia where vending is explicitly prohibited. The purpose of this dataset is to help guide licensing of street vendors. The City updates it as governing legislation changes.\n\nSource: [Vending Prohibited Streets](https://opendataphilly.org/datasets/vending-prohibited-streets/) on OpenDataPhilly.",
   "keywords": [
     "Economy",
     "Food",
@@ -103,6 +103,12 @@
       "pmtiles:layers": [
         "vending_prohibited_streets"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543867520583086178c4f3d/representationdetails/55438ac69b989a05172d0d73/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -181,35 +187,43 @@
     },
     {
       "name": "st_type",
-      "type": "string"
+      "type": "string",
+      "description": "Street Suffix Field (Ave, Lane, Road etc.)"
     },
     {
       "name": "stname",
-      "type": "string"
+      "type": "string",
+      "description": "Name of street with prefix direction included"
     },
     {
       "name": "name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of street with no prefix included"
     },
     {
       "name": "st_side",
-      "type": "string"
+      "type": "string",
+      "description": "What side of the street vending is prohibited"
     },
     {
       "name": "code_ref",
-      "type": "string"
+      "type": "string",
+      "description": "Which section of the City Charter/Code the ordinace is found"
     },
     {
       "name": "cross_ref",
-      "type": "string"
+      "type": "string",
+      "description": "Additional location of City Charter/Code ordinance (sometimes there are multiple locations)"
     },
     {
       "name": "remarks",
-      "type": "string"
+      "type": "string",
+      "description": "Additional information pertaining to the prohibited location"
     },
     {
       "name": "area_1",
-      "type": "string"
+      "type": "string",
+      "description": "Description of the prohibited vending area"
     },
     {
       "name": "code__section_link",

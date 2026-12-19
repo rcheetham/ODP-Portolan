@@ -93,6 +93,12 @@
       "href": "https://opendataphilly.org/datasets/licenses-and-inspections-building-certifications/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/60998d8277b3d7001b1362d3/representationdetails/60998d8377b3d7001b1362d9/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -130,51 +136,63 @@
   "table:columns": [
     {
       "name": "address",
-      "type": "string"
+      "type": "string",
+      "description": "Base address of property where certification was performed."
     },
     {
       "name": "unit_type",
-      "type": "string"
+      "type": "string",
+      "description": "Unit prefix for unit number in property address (only exists where applicable)."
     },
     {
       "name": "unit_num",
-      "type": "string"
+      "type": "string",
+      "description": "Unit number in address (where applicable)."
     },
     {
       "name": "zip",
-      "type": "string"
+      "type": "string",
+      "description": "Zip code for property"
     },
     {
       "name": "buildingcertnumber",
-      "type": "string"
+      "type": "string",
+      "description": "Unique ID for certification filed with L&I"
     },
     {
       "name": "buildingcerttype",
-      "type": "string"
+      "type": "string",
+      "description": "Type of certification approved"
     },
     {
       "name": "inspectiondate",
-      "type": "timestamp[ms, tz=UTC]"
+      "type": "timestamp[ms, tz=UTC]",
+      "description": "Date inspection was performed by 3rd party inspection agency"
     },
     {
       "name": "inspectionresult",
-      "type": "string"
+      "type": "string",
+      "description": "Pass/fail status of certification"
     },
     {
       "name": "expirationdate",
-      "type": "timestamp[ms, tz=UTC]"
+      "type": "timestamp[ms, tz=UTC]",
+      "description": "Certification expire x number of years from inspection date. The number of years is determined based of the type of certification."
     },
     {
       "name": "bin",
-      "type": "string"
+      "type": "string",
+      "description": "Unique ID of building structure where certification was applied"
     },
     {
       "name": "contractorname",
-      "type": "string"
+      "type": "string",
+      "description": "Name of 3rd party contractor performing certification"
     },
     {
       "name": "contractoraddress",
-      "type": "string"
+      "type": "string",
+      "description": "Mailing address of contractor performing certification"
     },
     {
       "name": "council_district",
@@ -182,7 +200,8 @@
     },
     {
       "name": "posse_jobid",
-      "type": "string"
+      "type": "string",
+      "description": "Objectid and join field for related records"
     },
     {
       "name": "objectid",

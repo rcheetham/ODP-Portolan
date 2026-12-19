@@ -104,6 +104,12 @@
       "pmtiles:layers": [
         "registered_community_gardens"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/6176edbec7cecf001e606149/representationdetails/6176edbfc7cecf001e60614d/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -178,51 +184,63 @@
     },
     {
       "name": "garden_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name that the community garden is registered as"
     },
     {
       "name": "park_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of the PPR site that the community garden is located within"
     },
     {
       "name": "address",
-      "type": "string"
+      "type": "string",
+      "description": "Address of community garden"
     },
     {
       "name": "city",
-      "type": "string"
+      "type": "string",
+      "description": "City where the community garden is located"
     },
     {
       "name": "state",
-      "type": "string"
+      "type": "string",
+      "description": "State where the community garden is located"
     },
     {
       "name": "zip_code",
-      "type": "string"
+      "type": "string",
+      "description": "Zip Code for the address of the community garden"
     },
     {
       "name": "contact_email",
-      "type": "string"
+      "type": "string",
+      "description": "Email address of the contact person for the community garden"
     },
     {
       "name": "contact_website",
-      "type": "string"
+      "type": "string",
+      "description": "Website of the community garden"
     },
     {
       "name": "garden_alias",
-      "type": "string"
+      "type": "string",
+      "description": "Any other names the community garden is known as"
     },
     {
       "name": "garden_description",
-      "type": "string"
+      "type": "string",
+      "description": "Description of this community garden"
     },
     {
       "name": "hours_sunday",
-      "type": "string"
+      "type": "string",
+      "description": "This community garden’s hours on Sunday"
     },
     {
       "name": "hours_monday",
-      "type": "string"
+      "type": "string",
+      "description": "This community garden’s hours on Monday"
     },
     {
       "name": "hours_tuesday",
@@ -230,35 +248,43 @@
     },
     {
       "name": "hours_wednesday",
-      "type": "string"
+      "type": "string",
+      "description": "This community garden’s hours on Wednesday"
     },
     {
       "name": "hours_thursday",
-      "type": "string"
+      "type": "string",
+      "description": "This community garden’s hours on Thursday"
     },
     {
       "name": "hours_friday",
-      "type": "string"
+      "type": "string",
+      "description": "This community garden’s hours on Friday"
     },
     {
       "name": "hours_saturday",
-      "type": "string"
+      "type": "string",
+      "description": "This community garden’s hours on Saturday"
     },
     {
       "name": "garden_status",
-      "type": "string"
+      "type": "string",
+      "description": "The current status of the community garden"
     },
     {
       "name": "ppr_land",
-      "type": "string"
+      "type": "string",
+      "description": "Whether the community garden is located on a PPR site"
     },
     {
       "name": "council_district",
-      "type": "string"
+      "type": "string",
+      "description": "City Council District where the community garden is located"
     },
     {
       "name": "comments",
-      "type": "string"
+      "type": "string",
+      "description": "Any additional information about the community garden"
     },
     {
       "name": "objectid",

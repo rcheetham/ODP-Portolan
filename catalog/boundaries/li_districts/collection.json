@@ -103,6 +103,12 @@
       "pmtiles:layers": [
         "li_districts"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/55676856609f65a12174370b/representationdetails/5567692969e261cf61e0d589/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -181,27 +187,33 @@
     },
     {
       "name": "DISTRICT",
-      "type": "string"
+      "type": "string",
+      "description": "Name of district"
     },
     {
       "name": "OPS_ADDR",
-      "type": "string"
+      "type": "string",
+      "description": "The location of the Operations office responsible for the district."
     },
     {
       "name": "OPS_PHONE",
-      "type": "string"
+      "type": "string",
+      "description": "Phone number for reaching Operations district office"
     },
     {
       "name": "OPS_EMAIL",
-      "type": "string"
+      "type": "string",
+      "description": "Email address for contacting Operations district"
     },
     {
       "name": "CONS_ADDR",
-      "type": "string"
+      "type": "string",
+      "description": "See DISTRICTS_BROAD.ADDRESS"
     },
     {
       "name": "CONS_PHONE",
-      "type": "string"
+      "type": "string",
+      "description": "See DISTRICTS_BROAD.PHONE"
     },
     {
       "name": "CONS_EMAIL",

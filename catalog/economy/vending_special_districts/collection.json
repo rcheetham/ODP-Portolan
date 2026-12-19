@@ -105,6 +105,12 @@
       "pmtiles:layers": [
         "vending_special_districts"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543ca715c4ae4cd66d3ff61/representationdetails/570557e74276844c1ff3ce3c/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -183,11 +189,13 @@
     },
     {
       "name": "neigh_busi",
-      "type": "string"
+      "type": "string",
+      "description": "Name of special vending district"
     },
     {
       "name": "code_ref",
-      "type": "string"
+      "type": "string",
+      "description": "Code Citation from the City Code"
     },
     {
       "name": "location",

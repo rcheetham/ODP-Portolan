@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "li_district_offices"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5d264d8353325f0010bac4de/representationdetails/5d264d8453325f0010bac4e2/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -184,7 +190,8 @@
     },
     {
       "name": "DISTRICT",
-      "type": "string"
+      "type": "string",
+      "description": "Name of L&I District served"
     },
     {
       "name": "STREET_ADDRESS",
@@ -192,7 +199,8 @@
     },
     {
       "name": "UNIT",
-      "type": "string"
+      "type": "string",
+      "description": "The Inspection Unit housed in that office: -Code Enforcement (also widely referred to as Operations) -->This unit is responsible for property maintenance, fire code, and business license compliance -Building (also widely referred to as Construction Services) -->This unit is responsible for construction zone/building permit compliance."
     },
     {
       "name": "ZIP_CODE",
@@ -204,7 +212,8 @@
     },
     {
       "name": "EMAIL",
-      "type": "string"
+      "type": "string",
+      "description": "Office email address"
     },
     {
       "name": "bbox",

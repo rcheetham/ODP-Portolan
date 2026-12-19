@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "nac_offices"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/56537f150c82f165614f3075/representationdetails/5d5b143a05c1fa0010df9988/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -180,31 +186,38 @@
     },
     {
       "name": "organization",
-      "type": "string"
+      "type": "string",
+      "description": "The organizational name of the neighborhood advisory committee (NAC)."
     },
     {
       "name": "street_address",
-      "type": "string"
+      "type": "string",
+      "description": "The street address of the neighborhood advisory committee (NAC)."
     },
     {
       "name": "zip_code",
-      "type": "string"
+      "type": "string",
+      "description": "The zip code of the neighborhood advisory committee (NAC)."
     },
     {
       "name": "nac_coordinator",
-      "type": "string"
+      "type": "string",
+      "description": "The name of the neighborhood advisory committee (NAC) coordinator."
     },
     {
       "name": "phone_number",
-      "type": "string"
+      "type": "string",
+      "description": "The phone number of the neighborhood advisory committee (NAC)."
     },
     {
       "name": "email_address",
-      "type": "string"
+      "type": "string",
+      "description": "The email address of the neighborhood advisory committee (NAC) coordinator."
     },
     {
       "name": "website_url",
-      "type": "string"
+      "type": "string",
+      "description": "The website URL of the neighborhood advisory committee (NAC)."
     },
     {
       "name": "bbox",

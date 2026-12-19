@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "vacant_block_percent_combined"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/589b73c13137e2175f6e3169/representationdetails/589b75c1418c8e8c5bc5aabf/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -180,15 +186,18 @@
     },
     {
       "name": "parcelcount",
-      "type": "int16"
+      "type": "int16",
+      "description": "Total number of PWD Stormwater Billing parcels in the blockTotal number of parcels in the block"
     },
     {
       "name": "combinedvaccount",
-      "type": "int16"
+      "type": "int16",
+      "description": "Total number of PWD Stormwater Billing parcels in the block with a significant composite building or land vacancy rank in the Vacant Property Indicators Model"
     },
     {
       "name": "combinedvacpercentage",
-      "type": "double"
+      "type": "double",
+      "description": "Percentage of PWD Stormwater Billing parcels in the block with a significant composite building or land vacancy rank in the Vacant Property Indicators Model"
     },
     {
       "name": "date_update",

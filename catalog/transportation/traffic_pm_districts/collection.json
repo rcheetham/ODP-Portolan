@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "traffic_pm_districts"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/555f8138f15fcb6c6ed4414a/representationdetails/5571b1c8e4fb1d91393c21af/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -188,11 +194,13 @@
     },
     {
       "name": "sub_dist",
-      "type": "string"
+      "type": "string",
+      "description": "Referenced subdistrict number"
     },
     {
       "name": "pm_dist",
-      "type": "string"
+      "type": "string",
+      "description": "Unique identifier"
     },
     {
       "name": "Shape__Area",

@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "piers"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/6765dd4b57353502cad20b98/representationdetails/6765dd4b57353502cad20ba7/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -180,23 +186,28 @@
     },
     {
       "name": "pier_id",
-      "type": "string"
+      "type": "string",
+      "description": "Unique ID. Each pier has its own distinct pier_id."
     },
     {
       "name": "address",
-      "type": "string"
+      "type": "string",
+      "description": "Address of the PWD parcel that the pier is located on or address of the nearest PWD parcel if the pier is located outside of a PWD parcel."
     },
     {
       "name": "pier_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of the pier. People applying for pier certifications can use the pier name to search for their pier."
     },
     {
       "name": "parcel_id_num",
-      "type": "string"
+      "type": "string",
+      "description": "The parcel ID of the parcel that the pier is located on or the parcel ID of the nearest parcel if the pier is located outside of PWD parcels."
     },
     {
       "name": "parcel_id_source",
-      "type": "string"
+      "type": "string",
+      "description": "This indicates how the address and parcel_id_num were determined. MANUAL indicates that GIS staff manually entered the information. PWD indicates that the info was inherited from a PWD parcel. DOR indicates that it was inherited from a DOR parcel."
     },
     {
       "name": "Shape__Area",

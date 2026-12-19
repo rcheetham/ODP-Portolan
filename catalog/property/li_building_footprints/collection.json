@@ -51,6 +51,12 @@
       "href": "https://opendataphilly.org/datasets/building-footprints/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543864f20583086178c4ea5/representationdetails/595e8e85ac27025c82c53c7c/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "stac_extensions": [
@@ -75,47 +81,58 @@
     },
     {
       "name": "bin",
-      "type": "string"
+      "type": "string",
+      "description": "Building Identification Number A unique identifier for all individual building structures within the City of Philadelphia"
     },
     {
       "name": "fcode",
-      "type": "int16"
+      "type": "int16",
+      "description": "Planimetric Surface Code: 1810-Building 1830-Skywalk (Pedestrian connection between buildings, usually over a road)"
     },
     {
       "name": "address",
-      "type": "string"
+      "type": "string",
+      "description": "Building addresses originate from the parcel where it's centroid sits. Building addresses may be manually updated to reflect a specific address assigned to the building if it differs from the parcel."
     },
     {
       "name": "building_name",
-      "type": "string"
+      "type": "string",
+      "description": "New in Fall 2018 Update Commonly known name of building"
     },
     {
       "name": "base_elevation",
-      "type": "double"
+      "type": "double",
+      "description": "New in Fall 2018 Update Ground elevation of building, calculated as the lowest ground elevation point within building outline. Vertical Datum: NAVD88 height - Geoid12B (ftUS) Units: Feet"
     },
     {
       "name": "approx_hgt",
-      "type": "int16"
+      "type": "int16",
+      "description": "New in Fall 2018 Update Approximate height of building roof. Calculated in an attempt to exclude chimneys, towers, spires, ect. from measurement. This height is only an estimate and should not be considered authoritative. Vertical Datum: NAVD88 height - Geoid12B (ftUS) Units: Feet"
     },
     {
       "name": "max_hgt",
-      "type": "double"
+      "type": "double",
+      "description": "Height of tallest point on building Vertical Datum: NAVD88 height - Geoid12B (ftUS) Units: Feet"
     },
     {
       "name": "parcel_id_num",
-      "type": "string"
+      "type": "string",
+      "description": "This field relates back to a parcel value from the dataset as specified in PARCEL_ID_SOURCE"
     },
     {
       "name": "parcel_id_source",
-      "type": "string"
+      "type": "string",
+      "description": "Parcel dataset the building's parcel id relates to: PWD: GIS_WATER.PWD_PARCELS (This is the default) DOR: GIS_DOR.DOR_PARCELS LI: These are unique ids created by L&I the correspond with the field CHILD_OF from GIS_PPR.PPR_ASSETS (Park Locations). The lookup table for this data is available for download under the attachments on this metadata page."
     },
     {
       "name": "dor_alternate_addr",
-      "type": "string"
+      "type": "string",
+      "description": "A \"DOR_ALTERNATE_ADDR\" value is only provided when a deed shows that a building has more than one official address. This is rare but can occur when a building fronts two different streets and contains multiple units."
     },
     {
       "name": "square_ft",
-      "type": "int32"
+      "type": "int32",
+      "description": "Approximate square footage of the building footprint."
     },
     {
       "name": "Shape__Area",

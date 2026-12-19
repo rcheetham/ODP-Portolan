@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "city_limits"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543868820583086178c4f89/representationdetails/55438ada9b989a05172d0d92/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

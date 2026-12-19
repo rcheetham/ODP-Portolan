@@ -10,7 +10,7 @@
     "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "ARCHIVED: Healthy Chinese Takeout",
-  "description": "This is archived and no longer an ongoing PDPH program. Data available as a point in time snapshot in 2015.\n\nSource: [ARCHIVED: Healthy Chinese Takeout](https://opendataphilly.org/datasets/healthy-chinese-takeout/) on OpenDataPhilly.",
+  "description": "The participants in the Healthy Chinese Takeout program in July 2015. The Philadelphia Healthy Chinese Take-out Initiative worked to prevent and control high blood pressure by reducing the sodium content in Chinese take-out dishes and decreasing access to tobacco products. This is archived and no longer an ongoing PDPH program.\n\nSource: [ARCHIVED: Healthy Chinese Takeout](https://opendataphilly.org/datasets/healthy-chinese-takeout/) on OpenDataPhilly.",
   "keywords": [
     "Health / Human Services",
     "Food"
@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "healthy_chinese_takeout"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/555d710ffc0eee467ebcedd8/representationdetails/555d7150e23ac33e7ed09122/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

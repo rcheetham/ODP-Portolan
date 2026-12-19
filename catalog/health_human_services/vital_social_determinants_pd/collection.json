@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "vital_social_determinants_pd"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/61c23fb963d616001ef54695/representationdetails/62756c9f81fda7001ee99c16/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -179,27 +185,33 @@
     },
     {
       "name": "geography_name",
-      "type": "string"
+      "type": "string",
+      "description": "The name of the geographic area for the reported metric."
     },
     {
       "name": "metric_name",
-      "type": "string"
+      "type": "string",
+      "description": "The name of the metric being reported. Please refer to the Technical Notes attachment to view a contents table of metric names and their descriptions."
     },
     {
       "name": "year",
-      "type": "int32"
+      "type": "int32",
+      "description": "Reporting year 2012-2023 (Deaths) 2011-2023 (Births) 2000-2023 (Citywide Population) 2010, 2020 (Census Tract and Planning District Population) 2010, 2014, 2019, 2020, 2021, 2022 (Social Determinants of Health)"
     },
     {
       "name": "metric_value",
-      "type": "double"
+      "type": "double",
+      "description": "The value of the metric being reported. Refer to the METRIC_NAME field for whether value is a count, rate, or percent. A value of -99999 indicates that the metric value is suppressed. Refer to the QUALITY_FLAG field for flag on reliability and suppression."
     },
     {
       "name": "source",
-      "type": "string"
+      "type": "string",
+      "description": "Source of population data or social determinant metric"
     },
     {
       "name": "geography",
-      "type": "string"
+      "type": "string",
+      "description": "The geographic level of the reported metric."
     },
     {
       "name": "Shape__Area",

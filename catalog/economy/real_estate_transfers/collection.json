@@ -105,6 +105,12 @@
       "pmtiles:layers": [
         "real_estate_transfers"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5a04b8d39202605970a7457d/representationdetails/5a04b8d39202605970a74581/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -1099,23 +1105,28 @@
     },
     {
       "name": "document_id",
-      "type": "int64"
+      "type": "int64",
+      "description": "The id of the real estate transfer document which relates documents, properties and owners."
     },
     {
       "name": "document_type",
-      "type": "string"
+      "type": "string",
+      "description": "Type of real estate transfer document (i.e. deed, mortgage). Sourced from CRIS_Documents."
     },
     {
       "name": "display_date",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "This field is used to ensure a sensible date for the record. The document date is used when present and sensible on the original document, otherwise the document recording date is used. Derived from document_date/recording date."
     },
     {
       "name": "street_address",
-      "type": "string"
+      "type": "string",
+      "description": "The standardized address. For documents prior to December, 2015, this is the Passyunk standardized concatenated CRIS_Properties address components. For documents recorded from December, 2015 to present this is the AIS matched address, either by standardized concatenated address components or REG_MAP_ID if no match is made on address."
     },
     {
       "name": "zip_code",
-      "type": "string"
+      "type": "string",
+      "description": "The zip code of the property referenced in the document. This is derived by GSG."
     },
     {
       "name": "ward",
@@ -1123,111 +1134,138 @@
     },
     {
       "name": "grantors",
-      "type": "string"
+      "type": "string",
+      "description": "List of grantors associated with the document. Derived from CRIS_Owners by aggregating by R_NUM."
     },
     {
       "name": "grantees",
-      "type": "string"
+      "type": "string",
+      "description": "List of grantees associated with the document. Derived from CRIS_Owners by aggregating by R_NUM."
     },
     {
       "name": "cash_consideration",
-      "type": "double"
+      "type": "double",
+      "description": "A monetary payment by the grantee(s) to the grantor(s) associated with a document, provided in exchange for a property. Sourced from CRIS_Documents."
     },
     {
       "name": "other_consideration",
-      "type": "double"
+      "type": "double",
+      "description": "Any other non-cash payments made by the grantee(s) to the grantor(s) associated with a document, provided in exchange for a property. Sourced from CRIS_Documents."
     },
     {
       "name": "total_consideration",
-      "type": "double"
+      "type": "double",
+      "description": "The total amount of consideration paid (cash consideration plus other consideration)."
     },
     {
       "name": "assessed_value",
-      "type": "double"
+      "type": "double",
+      "description": "The assessed value as determined by the Office of Property Assessments. Sourced from CRIS_Documents."
     },
     {
       "name": "common_level_ratio",
-      "type": "double"
+      "type": "double",
+      "description": "This is the average ratio between the assessed value and fair market value of real estate in Philadelphia County. If the transfer is not exempt from tax, the tax is calculated based on the greater of (a) the actual consideration for the transfer, and (b) the product of the assessed value and the common level ratio factor. The common level ratio is set each July 1 by the State Tax Equalization Board. Sourced from CRIS_Documents."
     },
     {
       "name": "fair_market_value",
-      "type": "double"
+      "type": "double",
+      "description": "The product of the assessed value of a property multiplied by the then-applicable common level ratio for Philadelphia County. Sourced from CRIS_Documents."
     },
     {
       "name": "state_tax_amount",
-      "type": "double"
+      "type": "double",
+      "description": "The amount of Pennsylvania realty transfer tax paid. If the transaction is exempt from state realty transfer tax, then this amount will be $0. Sourced from CRIS_Documents."
     },
     {
       "name": "state_tax_percent",
-      "type": "double"
+      "type": "double",
+      "description": "The percentage of the transaction that is taxable under the state transfer tax, but for an applicable tax exemption. By way of example, there are transactions where this percentage will be 100 percent, but the “State Tax Amount” will be $0. This is because the individual recording the deed represented that the transaction was exempt (i.e., non-taxable) under the state transfer tax. Additionally, there are transactions where the “State Tax Percent” will be 0 percent. This is because the individual recording the document represented that the transaction was exempt from state transfer tax, but not from local transfer tax. Sourced from CRIS_Documents."
     },
     {
       "name": "local_tax_amount",
-      "type": "double"
+      "type": "double",
+      "description": "The amount of local (Philadelphia county) realty transfer tax paid. If the transaction is exempt from local realty transfer tax, then this amount will be $0. Sourced from CRIS_Documents."
     },
     {
       "name": "local_tax_percent",
-      "type": "double"
+      "type": "double",
+      "description": "The percentage of the transaction that is taxable under the local transfer tax, but for an applicable tax exemption. By way of example, there are transactions where this percentage will be 100 percent, but the “Local Tax Amount” will be $0. This is because the individual recording the deed represented that the transaction was exempt (i.e., non-taxable) under the local transfer tax. Additionally, there are transactions where the “Local Tax Percent” will be 0 percent. This is because the individual recording the document represented that the transaction was exempt from local transfer tax, but not from state transfer tax. Sourced from CRIS_Documents."
     },
     {
       "name": "adjusted_cash_consideration",
-      "type": "double"
+      "type": "double",
+      "description": "Derived: ADJUSTED_CASH_CONSIDERATION / PROPERTY_COUNT"
     },
     {
       "name": "adjusted_other_consideration",
-      "type": "double"
+      "type": "double",
+      "description": "Derived: ADJUSTED_OTHER_CONSIDERATION / PROPERTY_COUNT"
     },
     {
       "name": "adjusted_total_consideration",
-      "type": "double"
+      "type": "double",
+      "description": "Derived: ADJUSTED_TOTAL_CONSIDERATION / PROPERTY_COUNT"
     },
     {
       "name": "adjusted_assessed_value",
-      "type": "double"
+      "type": "double",
+      "description": "Derived: ADJUSTED_ASSESSED_VALUE / PROPERTY_COUNT"
     },
     {
       "name": "adjusted_fair_market_value",
-      "type": "double"
+      "type": "double",
+      "description": "Derived: ADJUSTED_FAIR_MARKET_VALUE / PROPERTY_COUNT"
     },
     {
       "name": "adjusted_state_tax_amount",
-      "type": "double"
+      "type": "double",
+      "description": "Derived: ADJUSTED_STATE_TAX_AMOUNT / PROPERTY_COUNT"
     },
     {
       "name": "adjusted_local_tax_amount",
-      "type": "double"
+      "type": "double",
+      "description": "Derived: ADJUSTED_LOCAL_TAX_AMOUNT / PROPERTY_COUNT"
     },
     {
       "name": "receipt_num",
-      "type": "string"
+      "type": "string",
+      "description": "The DOR counter number when the document was received."
     },
     {
       "name": "receipt_date",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "The date the document was received."
     },
     {
       "name": "recording_date",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "The date the document was recorded."
     },
     {
       "name": "document_date",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "The date on the document."
     },
     {
       "name": "condo_name",
-      "type": "string"
+      "type": "string",
+      "description": "Common name of condo, sourced from CRIS_Properties."
     },
     {
       "name": "unit_num",
-      "type": "string"
+      "type": "string",
+      "description": "The unit number of the address, sourced from CRIS_Properties."
     },
     {
       "name": "address_low",
-      "type": "int32"
+      "type": "int32",
+      "description": "Address low number component. Sourced from CRIS_Properties."
     },
     {
       "name": "address_low_suffix",
-      "type": "string"
+      "type": "string",
+      "description": "Address low number suffix component. Sourced from CRIS_Properties."
     },
     {
       "name": "address_low_frac",
@@ -1235,7 +1273,8 @@
     },
     {
       "name": "address_high",
-      "type": "int32"
+      "type": "int32",
+      "description": "Address high number (for ranged addresses). Sourced from CRIS_Properties."
     },
     {
       "name": "street_predir",
@@ -1255,11 +1294,13 @@
     },
     {
       "name": "reg_map_id",
-      "type": "string"
+      "type": "string",
+      "description": "The DOR parcel (REGMAP) ID sourced from CRIS_Properties."
     },
     {
       "name": "matched_regmap",
-      "type": "string"
+      "type": "string",
+      "description": "The dor parcel (REGMAP) ID that has been matched to the address by the geocoder. Derived by ULRS/AIS."
     },
     {
       "name": "opa_account_num",
@@ -1267,15 +1308,18 @@
     },
     {
       "name": "legal_remarks",
-      "type": "string"
+      "type": "string",
+      "description": "Any legal remarks about the property, i.e. any notes on legal discrepancies like missing measurements on a property. Sourced from CRIS_PROPERTIES."
     },
     {
       "name": "discrepancy",
-      "type": "string"
+      "type": "string",
+      "description": "Indicates whether a Deed has been identified as having a discrepancy between the legal description of the parcel(s) included in the deed and the official legal description of the parcel(s) contained in the City’s tax registry maps : TRUE/FALSE (only populated for deed documents). The Department of Records sends written notice to owners where such a discrepancy exists, so that the owner may record a Deed of Correction that corrects the legal description in the deed."
     },
     {
       "name": "property_count",
-      "type": "double"
+      "type": "double",
+      "description": "The number of properties associated with a document. Derived/calculated."
     },
     {
       "name": "record_id",
@@ -1287,7 +1331,8 @@
     },
     {
       "name": "objectid",
-      "type": "int32"
+      "type": "int32",
+      "description": "Derived to satisfy feature-class requirement."
     },
     {
       "name": "geometry",

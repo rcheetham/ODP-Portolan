@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "wmof_traffic_box"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/55d493905b182fd73e3b0428/representationdetails/55d494ecbdffa7cf3e3899a6/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

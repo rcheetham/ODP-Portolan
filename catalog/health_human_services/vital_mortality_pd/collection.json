@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "vital_mortality_pd"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/61c23fb963d616001ef54695/representationdetails/61c2413b499c45001e4561c6/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -179,47 +185,58 @@
     },
     {
       "name": "geography_name",
-      "type": "string"
+      "type": "string",
+      "description": "The name of the geographic area for the reported metric."
     },
     {
       "name": "year",
-      "type": "int32"
+      "type": "int32",
+      "description": "Reporting year 2012-2023 (Deaths) 2011-2023 (Births) 2000-2023 (Citywide Population) 2010, 2020 (Census Tract and Planning District Population) 2010, 2014, 2019, 2020, 2021, 2022 (Social Determinants of Health)"
     },
     {
       "name": "geography",
-      "type": "string"
+      "type": "string",
+      "description": "The geographic level of the reported metric."
     },
     {
       "name": "sex",
-      "type": "string"
+      "type": "string",
+      "description": "Reported sex Male Female All sexes"
     },
     {
       "name": "race_ethnicity",
-      "type": "string"
+      "type": "string",
+      "description": "Category of reported race/ethnicity. NH stands for Non-Hispanic. Please refer to the Technical Notes attachment for more information on race categories. Hispanic White (NH) Black (NH) Asian or Pacific Islander (NH) Multiracial (NH) All races/ethnicities"
     },
     {
       "name": "age_category",
-      "type": "string"
+      "type": "string",
+      "description": "Mortality: Category of age at time of death. Age categories differ by metric reported. Leading Cause of Death 0-4 5-14 15-24 25-44 45-64 65+ All ages Life Expectancy Less than 1 1-4 5-9 10-14 15-19 20-24 25-29 30-34 35-39 40-44 45-49 50-54 55-59 60-64 65-69 70-74 75-79 80-84 85+ All ages Perinatal Mortality Less than 1 Smoking-Attributable Mortality 35+ Natality: Category of birthing person's age at time of giving birth. Age categories differ by metric reported. Natality Metrics (Except Births and Teen Births) 10-14 15-17 18-19 20-24 25-19 30-34 35-39 40-44 45+ All Ages Births 10-14 15-19 20-24 25-19 30-34 35-39 40-44 45+ All Ages Teen Births 15-19"
     },
     {
       "name": "leading_cause_death",
-      "type": "string"
+      "type": "string",
+      "description": "The leading cause of death of the metric being reported."
     },
     {
       "name": "metric_name",
-      "type": "string"
+      "type": "string",
+      "description": "The name of the metric being reported. Please refer to the Technical Notes attachment to view a contents table of metric names and their descriptions."
     },
     {
       "name": "metric_value",
-      "type": "double"
+      "type": "double",
+      "description": "The value of the metric being reported. Refer to the METRIC_NAME field for whether value is a count, rate, or percent. A value of -99999 indicates that the metric value is suppressed. Refer to the QUALITY_FLAG field for flag on reliability and suppression."
     },
     {
       "name": "quality_flag",
-      "type": "string"
+      "type": "string",
+      "description": "Flag variable for whether the metric being reported is unreliable - a rate based on a count from 10 to 19, or suppressed - a count less than 10 or rate based on a count less than 10"
     },
     {
       "name": "estimate_type",
-      "type": "string"
+      "type": "string",
+      "description": "Values of \"Final\" or \"Preliminary\" distinguish whether the estimate is generated from final data (which has gone through a validation process) or preliminary data (which has not gone through a validation process). Use caution when relying on a preliminary estimate."
     },
     {
       "name": "Shape__Area",

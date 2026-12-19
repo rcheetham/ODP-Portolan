@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "sanitation_areas"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/555f812ff15fcb6c6ed4411f/representationdetails/55438a869b989a05172d0d02/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -180,7 +186,8 @@
     },
     {
       "name": "sanarea",
-      "type": "int16"
+      "type": "int16",
+      "description": "Sanitation Area ID"
     },
     {
       "name": "Shape__Area",

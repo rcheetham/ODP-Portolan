@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "phs_landcare"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/6500c9581b759d0028f878fc/representationdetails/6500c9581b759d0028f8793a/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -176,35 +182,43 @@
     },
     {
       "name": "address",
-      "type": "string"
+      "type": "string",
+      "description": "Street address of LandCare parcel"
     },
     {
       "name": "addr_range",
-      "type": "string"
+      "type": "string",
+      "description": "Address range of LandCare parcel"
     },
     {
       "name": "zipcode",
-      "type": "int32"
+      "type": "int32",
+      "description": "Zip code of LandCare parcel"
     },
     {
       "name": "district",
-      "type": "string"
+      "type": "string",
+      "description": "Council District of LandCare parcel"
     },
     {
       "name": "year",
-      "type": "string"
+      "type": "string",
+      "description": "Year parcel was added to the LandCare Program"
     },
     {
       "name": "season",
-      "type": "string"
+      "type": "string",
+      "description": "Season parcel was added to the LandCare Program"
     },
     {
       "name": "program",
-      "type": "string"
+      "type": "string",
+      "description": "The LandCare Program service the parcel is currently receiving. Program descriptions included below. Philadelphia LandCare Maintenance (PLC): parcels have undergone a stabilization process that clears out the entire vacant lot, levels the ground, plants grass, installs a post and rail fence, and possibly plants trees. PLC parcels are contracted out to be cut two times per month from April through October. PHDC LandBank (PHDC): parcels are maintained one time per month from April through October. Community LandCare (CLC): parcels are contracted out to local community organizations. These parcels are non-stabilized lots that are maintained two times per month from April through October. CLC Additional Rounds are also in partnership with the community organizations but are funded differently than CLC. PHS Maintenance Only Program (MO): parcels are rewarded to contractors who hire graduates of the Roots to Reentry (R2R) Bootcamp. They are non-stabilized parcels that are maintained one time per month. Deeply Rooted: a community-academic collaborative that uses the healing power of nature to promote health and well-being in Black and other minority Philadelphia neighborhoods. The treatment for stabilization includes debris removal, regrading, seeding, fencing, planting trees and maintenance."
     },
     {
       "name": "stabilized",
-      "type": "string"
+      "type": "string",
+      "description": "Yes, if the vacant parcels have received the \"Clean and Green\" stabilization treatment (clears out the entire vacant lot, levels the ground, plants grass, installs a post and rail fence, and possibly plants trees)."
     },
     {
       "name": "numparcelssite",
@@ -212,7 +226,8 @@
     },
     {
       "name": "parcelarea",
-      "type": "double"
+      "type": "double",
+      "description": "Area of parcel"
     },
     {
       "name": "objectid",

@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "highway_subsections_arc"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/555f8128f15fcb6c6ed44103/representationdetails/5571b1b2e4fb1d91393c2136/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -175,7 +181,8 @@
     },
     {
       "name": "OBJECTID",
-      "type": "int64"
+      "type": "int64",
+      "description": "ID"
     },
     {
       "name": "FNODE_",
@@ -247,7 +254,8 @@
     },
     {
       "name": "DISTSECTSUB",
-      "type": "string"
+      "type": "string",
+      "description": "Unique Identifier"
     },
     {
       "name": "SECTSUB",

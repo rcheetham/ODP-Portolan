@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "hospitals"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543867420583086178c4f38/representationdetails/55438ac29b989a05172d0d6e/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -179,31 +185,38 @@
     },
     {
       "name": "hospital_name",
-      "type": "string"
+      "type": "string",
+      "description": "The name of the hospital."
     },
     {
       "name": "street_address",
-      "type": "string"
+      "type": "string",
+      "description": "The street address of the hospital."
     },
     {
       "name": "city",
-      "type": "string"
+      "type": "string",
+      "description": "The city the hospital is in."
     },
     {
       "name": "state",
-      "type": "string"
+      "type": "string",
+      "description": "The state the hospital is in."
     },
     {
       "name": "zip_code",
-      "type": "double"
+      "type": "double",
+      "description": "The zip code of the hospital."
     },
     {
       "name": "phone_number",
-      "type": "string"
+      "type": "string",
+      "description": "The phone number for the hospital."
     },
     {
       "name": "hospital_type",
-      "type": "string"
+      "type": "string",
+      "description": "Type of hospital: general medical, behavioral health, long term care, rehabilitation."
     },
     {
       "name": "bbox",

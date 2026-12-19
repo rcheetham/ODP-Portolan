@@ -34,7 +34,7 @@ One polygon is one 2010 census block group.
 
 ## Data quality & usage notes
 
-The `hpss` and `lpss` names are abbreviations of the report terms. The layer itself does not define them.
+The `hpss` and `lpss` names are abbreviations of the report terms: high-produce supply stores and low-produce supply stores. The City metadata catalog defines each column. `collection.json` carries those definitions in `table:columns`.
 
 ## Example queries
 

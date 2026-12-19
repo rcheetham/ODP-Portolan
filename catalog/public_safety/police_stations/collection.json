@@ -10,7 +10,7 @@
     "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Police Stations",
-  "description": "Locations of Police Stations.\n\nSource: [Police Stations](https://opendataphilly.org/datasets/police-stations/) on OpenDataPhilly.",
+  "description": "Point locations of the Police District Headquarters in Philadelphia.\n\nSource: [Police Stations](https://opendataphilly.org/datasets/police-stations/) on OpenDataPhilly.",
   "keywords": [
     "Public Safety"
   ],
@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "police_stations"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543864720583086178c4e7f/representationdetails/55438a849b989a05172d0cff/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

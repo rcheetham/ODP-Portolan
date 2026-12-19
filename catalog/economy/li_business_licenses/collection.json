@@ -103,6 +103,12 @@
       "pmtiles:layers": [
         "li_business_licenses"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543865a20583086178c4ed2/representationdetails/5e985a5e344ed50018936bb8/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -181,11 +187,13 @@
     },
     {
       "name": "posse_jobid",
-      "type": "string"
+      "type": "string",
+      "description": "Objectid and join field for related records"
     },
     {
       "name": "addressobjectid",
-      "type": "int32"
+      "type": "int32",
+      "description": "Unique identifier for each address."
     },
     {
       "name": "council_district",
@@ -193,55 +201,68 @@
     },
     {
       "name": "address",
-      "type": "string"
+      "type": "string",
+      "description": "Address"
     },
     {
       "name": "unit_type",
-      "type": "string"
+      "type": "string",
+      "description": "Sub-designation type. Suite, apartment, or any other additional unit type designation."
     },
     {
       "name": "unit_num",
-      "type": "string"
+      "type": "string",
+      "description": "Sub-designation identifier. Suite number, apartment number, or any other additional address designation."
     },
     {
       "name": "zip",
-      "type": "string"
+      "type": "string",
+      "description": "ZIP+4 or postal code of the address."
     },
     {
       "name": "censustract",
-      "type": "string"
+      "type": "string",
+      "description": "Census tract of the address."
     },
     {
       "name": "parcel_id_num",
-      "type": "string"
+      "type": "string",
+      "description": "Uniqe identifier for each parcel assigned by Philadelphia Water Department."
     },
     {
       "name": "opa_account_num",
-      "type": "string"
+      "type": "string",
+      "description": "Office of Property Assessment Account Number' Every land parcel within the City of Philadelphia is assigned a unique account number from OPA. This number stays with the property for as long as the deed is held by the same owner. Once a property transfers ownership, it is assigned a new OPA account number and the old one is retired. This field can be used as a join key for various city datasets. It is also sometimes known as the 'BRT' number or within some datasets coming directly from OPA is also called the 'PARCEL_NUMBER'. (Other departments may use different internal 'Parcel Numbers', so please verify before using)."
     },
     {
       "name": "opa_owner",
-      "type": "string"
+      "type": "string",
+      "description": "Office of Property Assessment's ownership from the current deed for the property."
     },
     {
       "name": "owneroccupied",
-      "type": "string"
+      "type": "string",
+      "description": "Applies to rental licenses only. Applicant indicates whether the property owner lives at the property."
     },
     {
       "name": "addressed_license",
-      "type": "string"
+      "type": "string",
+      "description": "some licenses do not pertain to a specific address, if addressed license = yes, then the license pertains to an address, if it equals no, then it does not."
     },
     {
       "name": "licensenum",
-      "type": "string"
+      "type": "string",
+      "description": "Unique ID for each license."
     },
     {
       "name": "revenuecode",
-      "type": "string"
+      "type": "string",
+      "description": "Internal code for license type."
     },
     {
       "name": "licensetype",
-      "type": "string"
+      "type": "string",
+      "description": "Specific category of license type."
     },
     {
       "name": "rentalcategory",
@@ -249,51 +270,63 @@
     },
     {
       "name": "initialissuedate",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "Date license with specific number was initially issued to owner, whether or not it has been renewed since."
     },
     {
       "name": "mostrecentissuedate",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "Most recent issuance of a license. This may be when it was initially issued or when it was most recently renewed."
     },
     {
       "name": "expirationdate",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "Date license expires."
     },
     {
       "name": "inactivedate",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "Date license became permanently inactive."
     },
     {
       "name": "licensestatus",
-      "type": "string"
+      "type": "string",
+      "description": "Active - Currently active, valid license Expired - License has expired but still eligible for renewal Inactive - License is permanently inactive and cannot be renewed"
     },
     {
       "name": "numberofunits",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of building units/subdivisions covered by the license."
     },
     {
       "name": "legalfirstname",
-      "type": "string"
+      "type": "string",
+      "description": "Legal first name of the owner."
     },
     {
       "name": "legallastname",
-      "type": "string"
+      "type": "string",
+      "description": "Legal last name of the owner."
     },
     {
       "name": "legalname",
-      "type": "string"
+      "type": "string",
+      "description": "Legal name of the business owner if the owner is a company, not an individual."
     },
     {
       "name": "legalentitytype",
-      "type": "string"
+      "type": "string",
+      "description": "Type of Legal Entity that has the license."
     },
     {
       "name": "business_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of business associated with the license. This is not the name of the owner of the company."
     },
     {
       "name": "business_mailing_address",
-      "type": "string"
+      "type": "string",
+      "description": "Mailing address of the business owner."
     },
     {
       "name": "ownercontact1name",
@@ -337,11 +370,13 @@
     },
     {
       "name": "geocode_x",
-      "type": "double"
+      "type": "double",
+      "description": "X Coordinate of the location (State Plane PA South projection)"
     },
     {
       "name": "geocode_y",
-      "type": "double"
+      "type": "double",
+      "description": "Y Coordinate of the location (State Plane PA South projection)"
     },
     {
       "name": "gdb_geomattr_data",
@@ -349,15 +384,18 @@
     },
     {
       "name": "ownerismanagingagentinphilly",
-      "type": "string"
+      "type": "string",
+      "description": "Indicates whether the business license owner is a managing agent operating in Philadelphia. Values are \"Yes\", \"No\" or null."
     },
     {
       "name": "cal_number",
-      "type": "string"
+      "type": "string",
+      "description": "Any person or legal entity that does business in Philadelphia needs a commercial activity license (CAL). This field shows the CAL that the business is associated with."
     },
     {
       "name": "effectivedate",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "The effective date is the date used to calculate the expiration date."
     },
     {
       "name": "geometry",

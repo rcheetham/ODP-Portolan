@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "political_wards"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543866f20583086178c4f26/representationdetails/55438ab89b989a05172d0d5d/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

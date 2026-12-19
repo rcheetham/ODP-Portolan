@@ -92,6 +92,12 @@
       "href": "https://opendataphilly.org/datasets/complaints-against-police/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5a3827b4b9464c55711a0816/representationdetails/5a3827b6b9464c55711a081a/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -141,39 +147,48 @@
     },
     {
       "name": "complaint_id",
-      "type": "string"
+      "type": "string",
+      "description": "The complaint ID number."
     },
     {
       "name": "officer_id",
-      "type": "int64"
+      "type": "int64",
+      "description": "The anonymized ID associated with the accused police officer."
     },
     {
       "name": "po_race",
-      "type": "string"
+      "type": "string",
+      "description": "The race of the accused police officer."
     },
     {
       "name": "po_sex",
-      "type": "string"
+      "type": "string",
+      "description": "The sex of the accused police officer."
     },
     {
       "name": "po_assigned_unit",
-      "type": "string"
+      "type": "string",
+      "description": "The district to which the officer is assigned."
     },
     {
       "name": "allegations_investigated",
-      "type": "string"
+      "type": "string",
+      "description": "How the complaint was classified when first received: Civil rights complaint Criminal allegation Departmental violations Disciplinary code violation Domestic Drugs Harassment Investigation OnGoing Lack of service Other Misconduct Non-investigatory incident Physical abuse Sexual crime/misconduct Unprofessional conduct Verbal abuse"
     },
     {
       "name": "investigative_findings",
-      "type": "string"
+      "type": "string",
+      "description": "The determination or findings from an investigation of allegations, may include: Sustained - An investigation reveals that one or more of the allegations filed in the complaint are supported. Sustained could also mean other or departmental violations were discovered during the course of the investigation Other than Sustained - Numerous findings are categorized as “Other Than Sustained.” These would include when allegations could not be proven, allegations that did not occur or actions that occurred, but were correct, lawful and complied with departmental policies. Pending - the investigation is still in process The investigation examines the original complaint. There may be additional findings if other violations are discovered or the investigation shows other officers are involved. It is important to note that, for transparency, allegations are submitted and published the way they are received, as filed by the Complainant. Details discovered through investigation may impact the final classification of a complaint. For example, a complaint that is originally filed as ‘lack of service’ may be sustained as ‘verbal abuse’ after an investigation. The original classification will not be changed. However the finding would reflect what actually was found to have occurred. Complaint allegations can be sustained or not sustained through the internal affairs investigation. They can be sustained or not sustained in full or in part. Sustained findings are referred to the Police Board of Inquiry (PBI) to determine what if any disciplinary action is appropriate. The PBI makes its disciplinary recommendations to the police commissioner. The police commissioner issues final disciplinary decisions. If no complaint allegations are sustained, policy violations that were not specified in the complaint, but found during the investigation could result in disciplinary action."
     },
     {
       "name": "disciplinary_findings",
-      "type": "string"
+      "type": "string",
+      "description": "The final findings from the investigation: PENDING GUILTY NOT GUILTY TRAINING & COUNSELING - the PBI may recommend that the police officer receive training and/or counseling. For more information about the official complaint process visit http://phillypolice.com/forms/official-complaint-process/"
     },
     {
       "name": "objectid",
-      "type": "int64"
+      "type": "int64",
+      "description": "Record ID"
     }
   ]
 }

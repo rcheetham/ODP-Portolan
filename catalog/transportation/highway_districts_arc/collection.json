@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "highway_districts_arc"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/555f8128f15fcb6c6ed440ff/representationdetails/5571b1b2e4fb1d91393c2134/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -184,7 +190,8 @@
     },
     {
       "name": "f_name",
-      "type": "string"
+      "type": "string",
+      "description": "Street Name"
     },
     {
       "name": "st_code",
@@ -204,7 +211,8 @@
     },
     {
       "name": "district",
-      "type": "string"
+      "type": "string",
+      "description": "Unique Identifier"
     },
     {
       "name": "shape_leng",

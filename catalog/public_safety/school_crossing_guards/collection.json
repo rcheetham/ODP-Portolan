@@ -103,6 +103,12 @@
       "pmtiles:layers": [
         "school_crossing_guards"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/555f8130f15fcb6c6ed44126/representationdetails/570ead5d07ccfaed686d88ca/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -181,11 +187,13 @@
     },
     {
       "name": "address",
-      "type": "string"
+      "type": "string",
+      "description": "Intersection location"
     },
     {
       "name": "node_id",
-      "type": "int32"
+      "type": "int32",
+      "description": "reference data source identification number of street node"
     },
     {
       "name": "bbox",

@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "neighborhood_funding_stream"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/6888f266358e8502fd9e93ae/representationdetails/6888f267358e8502fd9e93bd/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

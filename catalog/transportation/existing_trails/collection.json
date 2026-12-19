@@ -103,6 +103,12 @@
       "pmtiles:layers": [
         "existing_trails"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/562799b5897abe296aa188a5/representationdetails/56279d34861b441e2c36986f/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

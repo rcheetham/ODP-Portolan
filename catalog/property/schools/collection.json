@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "schools"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543866320583086178c4ef1/representationdetails/6446a22a1d2543002851798d/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -176,7 +182,8 @@
     },
     {
       "name": "aun",
-      "type": "double"
+      "type": "double",
+      "description": "The unique identifier for charter, private and archdiocesan schools. All the public schools have a same AUN number. (Source: State Department of Education)"
     },
     {
       "name": "school_num",
@@ -188,7 +195,8 @@
     },
     {
       "name": "school_name",
-      "type": "string"
+      "type": "string",
+      "description": "The name of the school"
     },
     {
       "name": "school_name_label",
@@ -196,35 +204,43 @@
     },
     {
       "name": "street_address",
-      "type": "string"
+      "type": "string",
+      "description": "Address of the school"
     },
     {
       "name": "zip_code",
-      "type": "string"
+      "type": "string",
+      "description": "Zip code of the school"
     },
     {
       "name": "phone_number",
-      "type": "string"
+      "type": "string",
+      "description": "Phone number of the school"
     },
     {
       "name": "grade_level",
-      "type": "string"
+      "type": "string",
+      "description": "Generalized description of grade levels such as kindergarten, elementary, middle or high school"
     },
     {
       "name": "grade_org",
-      "type": "string"
+      "type": "string",
+      "description": "Grade Organization Levels - estimate of grade levels range at the school, e.g., K-5"
     },
     {
       "name": "enrollment",
-      "type": "int32"
+      "type": "int32",
+      "description": "Enrollment of the school. This data is only available for public and charter schools. For more information, contact the school directly."
     },
     {
       "name": "type",
-      "type": "int32"
+      "type": "int32",
+      "description": "Institution Type - public, charter, private (including archdiocesan)"
     },
     {
       "name": "type_specific",
-      "type": "string"
+      "type": "string",
+      "description": "Institution Type in Greater Details - public, charter, private or archdiocesan"
     },
     {
       "name": "objectid",

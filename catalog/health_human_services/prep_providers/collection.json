@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "prep_providers"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5bc5139052f3553adb2f162c/representationdetails/5bc5139652f3553adb2f1634/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -179,43 +185,53 @@
     },
     {
       "name": "SITE_NAME",
-      "type": "string"
+      "type": "string",
+      "description": "Site name"
     },
     {
       "name": "SUB_NAME",
-      "type": "string"
+      "type": "string",
+      "description": "Additional name specification"
     },
     {
       "name": "ADDRESS",
-      "type": "string"
+      "type": "string",
+      "description": "Address"
     },
     {
       "name": "LOCATION_DETAIL",
-      "type": "string"
+      "type": "string",
+      "description": "Additional information about locating the site"
     },
     {
       "name": "CITY",
-      "type": "string"
+      "type": "string",
+      "description": "City"
     },
     {
       "name": "STATE",
-      "type": "string"
+      "type": "string",
+      "description": "State"
     },
     {
       "name": "ZIP_CODE",
-      "type": "double"
+      "type": "double",
+      "description": "Zip code"
     },
     {
       "name": "PHONE",
-      "type": "string"
+      "type": "string",
+      "description": "Phone number"
     },
     {
       "name": "PHONE_EXTENSION",
-      "type": "string"
+      "type": "string",
+      "description": "Phone number extension"
     },
     {
       "name": "ADDTL_INFO",
-      "type": "string"
+      "type": "string",
+      "description": "Additional information about the site"
     },
     {
       "name": "bbox",

@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "intersection_controls"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/555f812af15fcb6c6ed44108/representationdetails/560037a4a1ae355c7e07a0a0/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -179,15 +185,18 @@
     },
     {
       "name": "stoptype",
-      "type": "string"
+      "type": "string",
+      "description": "The different stop types are All way, Conventional, or Signalized"
     },
     {
       "name": "node_id",
-      "type": "int32"
+      "type": "int32",
+      "description": "The id of the node associated with the stop type."
     },
     {
       "name": "led_status",
-      "type": "string"
+      "type": "string",
+      "description": "Whether LED has been installed"
     },
     {
       "name": "bbox",

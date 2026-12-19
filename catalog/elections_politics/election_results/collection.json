@@ -94,6 +94,12 @@
       "href": "https://opendataphilly.org/datasets/election-results/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/6567c3a834e16e001ee12823/representationdetails/6567c3a934e16e001ee1284e/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -347,67 +353,83 @@
   "table:columns": [
     {
       "name": "election_name",
-      "type": "string"
+      "type": "string",
+      "description": "Year and type of election (primary, general, special)"
     },
     {
       "name": "election_date",
-      "type": "string"
+      "type": "string",
+      "description": "YYYY-MM-DD format of election date"
     },
     {
       "name": "precinct_code",
-      "type": "string"
+      "type": "string",
+      "description": "4-digit text representation of precinct"
     },
     {
       "name": "precinct_name",
-      "type": "string"
+      "type": "string",
+      "description": "Precinct in standard text format"
     },
     {
       "name": "ward",
-      "type": "string"
+      "type": "string",
+      "description": "Ward - the first two digits of the precinct are the ward"
     },
     {
       "name": "division",
-      "type": "string"
+      "type": "string",
+      "description": "Division - the last two digits of the precinct are the division"
     },
     {
       "name": "recount_status",
-      "type": "string"
+      "type": "string",
+      "description": "Null, or 'RECOUNT' if a record was certified as part of a later recount. Either way, all records have been certified as official. A recount process will only target specific contests in a specific election"
     },
     {
       "name": "contest_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of election contest (position) in an election"
     },
     {
       "name": "contest_type",
-      "type": "string"
+      "type": "string",
+      "description": "Type of contest 'General Contest' allows individuals with any party affiliation to participate, while 'Democratic Contest' and 'Republican Contest' occur in the primaries and only voters registered with those parties may participate. Null for records that were not a true contest, such as ballot tabulation records."
     },
     {
       "name": "candidate_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of candidate in contest. For retention elections, candidate names will be YES/NO and the name of the individual up for retention election will appear in the contest_name"
     },
     {
       "name": "candidate_party",
-      "type": "string"
+      "type": "string",
+      "description": "Party of candidate in three-letter abbreviation, Null if not applicable"
     },
     {
       "name": "total_votes",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of votes received for a candidate in a contest in a precinct in an election. Will equal the sum of election_day_votes, mail_votes, provisional_votes, and absentee_votes (if applicable in an election)"
     },
     {
       "name": "election_day_votes",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of votes received on election day"
     },
     {
       "name": "mail_votes",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of votes received by mail"
     },
     {
       "name": "provisional_votes",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of provisional votes received"
     },
     {
       "name": "absentee_votes",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of absentee votes received"
     },
     {
       "name": "objectid",

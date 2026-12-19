@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "curblines"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/557f30c5dcec614c29ce8b69/representationdetails/6423095a9ac8f900295f95ec/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -175,7 +181,8 @@
     },
     {
       "name": "OBJECTID",
-      "type": "int64"
+      "type": "int64",
+      "description": "ID"
     },
     {
       "name": "FNODE_",
@@ -207,19 +214,23 @@
     },
     {
       "name": "FCODE",
-      "type": "double"
+      "type": "double",
+      "description": "Classification of a curb polygon and whether it consists of parcels, islands, medians etc; and also its visibility. Hidden FCODE = 1001 Travelways Concrete Island: On State Route=1010; On Fam Route=1011; On City Street=1012 Shoulder: On State Route = 1020; On Fam Route = 1021; On City Street = 1022 Grass Island: On State Route = 1030; On Fam Route = 1031; On City Street = 1032"
     },
     {
       "name": "UPDATE_",
-      "type": "timestamp[us]"
+      "type": "timestamp[us]",
+      "description": "Date that the curb segment was last modified"
     },
     {
       "name": "ADD_DATE",
-      "type": "timestamp[us]"
+      "type": "timestamp[us]",
+      "description": "If curb segment did not exist in original version of curbline layer, the date that it was added."
     },
     {
       "name": "CHG_SRC",
-      "type": "int16"
+      "type": "int16",
+      "description": "A code indicating reason that a segment had been edited."
     },
     {
       "name": "CL_ID",

@@ -92,6 +92,12 @@
       "href": "https://opendataphilly.org/datasets/covid-deaths/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5eb30f62d4c4600016078aad/representationdetails/5eb30f63d4c4600016078ab3/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -129,7 +135,8 @@
   "table:columns": [
     {
       "name": "week_of_death",
-      "type": "string"
+      "type": "string",
+      "description": "the week the deaths occurred."
     },
     {
       "name": "count_",
@@ -137,7 +144,8 @@
     },
     {
       "name": "etl_timestamp",
-      "type": "timestamp[ms, tz=UTC]"
+      "type": "timestamp[ms, tz=UTC]",
+      "description": "Date and time when file was last updated from source. Please note that this is in UTC (coordinated universal time), indicated by the Z at the end of each value. UTC time is 4 (in Spring/Summer) to 5 hours later depending on daylight savings."
     },
     {
       "name": "objectid",

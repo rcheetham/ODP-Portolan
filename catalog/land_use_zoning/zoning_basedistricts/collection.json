@@ -51,6 +51,12 @@
       "href": "https://opendataphilly.org/datasets/zoning-base-districts/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543864920583086178c4e88/representationdetails/55438a899b989a05172d0d08/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "stac_extensions": [
@@ -71,7 +77,8 @@
     },
     {
       "name": "code",
-      "type": "string"
+      "type": "string",
+      "description": "Zoning code without the dash (often used for labeling maps at small scales)"
     },
     {
       "name": "citycor",
@@ -79,31 +86,38 @@
     },
     {
       "name": "long_code",
-      "type": "string"
+      "type": "string",
+      "description": "The Zoning code with the dash included"
     },
     {
       "name": "zoninggroup",
-      "type": "string"
+      "type": "string",
+      "description": "Generalized group of zoning codes (i.e. Residential/Residential Mixed-Use, Commercial/Commercial Mixed-Use, Industrial/Industrial Mixed-Use, Special Purpose)"
     },
     {
       "name": "pending",
-      "type": "string"
+      "type": "string",
+      "description": "States whether there is a pending bill proposing a zoning change for the zoning base district"
     },
     {
       "name": "pendingbill",
-      "type": "string"
+      "type": "string",
+      "description": "Notes the bill number of a zoning base district that has a pending bill associated with it"
     },
     {
       "name": "pendingbillurl",
-      "type": "string"
+      "type": "string",
+      "description": "Link to the bill of a zoning base district that has a pending bill associated with it"
     },
     {
       "name": "sunset_date",
-      "type": "timestamp[us]"
+      "type": "timestamp[us]",
+      "description": "Field noting the sunset date."
     },
     {
       "name": "sunsetbillnum",
-      "type": "string"
+      "type": "string",
+      "description": "Date on which a particular zoning change is to end and cease to be law"
     },
     {
       "name": "sunsetbilllink",
