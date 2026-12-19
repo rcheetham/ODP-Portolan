@@ -2,7 +2,7 @@
   "type": "Collection",
   "id": "vacant_indicators_bldg",
   "stac_version": "1.1.0",
-  "description": "Parcels across Philadelphia that the city's Vacant Property Indicators model flags as holding a likely vacant building. It is the structural counterpart to [vacant_indicators_land](../vacant_indicators_land), built by the same inter-agency model.\n\nEach parcel carries a `build_rank` between 0.5 and 1.0, measuring how many administrative signals agree the building is empty. Most parcels score 0.5 and few reach 1.0, so full agreement is rarer here than for vacant land.\n\n`bldg_desc` describes the structure, and `councildistrict` and `zoningbasedistrict` are carried through for aggregation without a spatial join.\n\nSource: [Vacant Property Indicators](https://opendataphilly.org/datasets/vacant-property-indicators/) on OpenDataPhilly.",
+  "description": "Parcels across Philadelphia that the city's Vacant Property Indicators model flags as holding a likely vacant building. It is the structural counterpart to [vacant_indicators_land](https://browser.portolan-sdi.org/#/external/data.source.coop/opendataphilly/odp-portolan/property/vacant_indicators_land/collection.json), built by the same inter-agency model.\n\nEach parcel carries a `build_rank` between 0.5 and 1.0, measuring how many administrative signals agree the building is empty. Most parcels score 0.5 and few reach 1.0, so full agreement is rarer here than for vacant land.\n\n`bldg_desc` describes the structure, and `councildistrict` and `zoningbasedistrict` are carried through for aggregation without a spatial join.\n\nSource: [Vacant Property Indicators](https://opendataphilly.org/datasets/vacant-property-indicators/) on OpenDataPhilly.",
   "links": [
     {
       "rel": "root",
