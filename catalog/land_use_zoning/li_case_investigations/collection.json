@@ -8,7 +8,8 @@
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://schemas.portolan-sdi.org/incubating/partition/v1.0.0/schema.json",
     "https://stac-extensions.github.io/storage/v2.0.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Licenses and Inspections: Case Investigations",
   "description": "All investigations completed on a property with property maintenance violations by an inspector of the Department of Licenses & Inspections.\n\nSource: [Licenses and Inspections: Case Investigations](https://opendataphilly.org/datasets/licenses-and-inspections-case-investigations/) on OpenDataPhilly.\n\nOne GeoParquet file per year of `investigationcompleted`. Read every year at once with the glob `s3://opendataphilly/odp-portolan/land_use_zoning/li_case_investigations/year=*/li_case_investigations.parquet`.",
@@ -38,18 +39,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.274275,
+          39.875131,
+          -74.958785,
+          40.137298
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-19T17:48:28Z",
+          "2026-12-19T17:48:28Z"
         ]
       ]
     }
@@ -121,7 +122,9 @@
       "title": "li_case_investigations (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 9722137,
+      "file:checksum": "1220636f24690823e0cba4c05e479047dcfe2614824949d441d9cdb2338ff65eb442"
     },
     "documentation": {
       "href": "./README.md",
@@ -129,6 +132,808 @@
       "roles": [
         "documentation"
       ]
+    },
+    "li_case_investigations-1933": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Licenses and Inspections: Case Investigations, 1933",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_case_investigations/year=1933/li_case_investigations.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 1,
+      "odp:bbox": [
+        -75.167,
+        39.989589,
+        -75.167,
+        39.989589
+      ],
+      "odp:content_hash": "12967522930707098805:1",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 4385,
+      "file:checksum": "1220e23be774e551f1e8d84c908c76f531f22053ac51d61e7fd00a015bd3f660da3a"
+    },
+    "li_case_investigations-1994": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Licenses and Inspections: Case Investigations, 1994",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_case_investigations/year=1994/li_case_investigations.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 2,
+      "odp:bbox": [
+        -75.212397,
+        39.939792,
+        -75.212357,
+        39.939814
+      ],
+      "odp:content_hash": "13969876380074202662:2",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 4718,
+      "file:checksum": "1220d295e1b434f5b179cf7d809faefc89c01d9ac0b6bd2265b8a2a89b81965cef46"
+    },
+    "li_case_investigations-1995": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Licenses and Inspections: Case Investigations, 1995",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_case_investigations/year=1995/li_case_investigations.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 2,
+      "odp:bbox": [
+        -75.154086,
+        39.921441,
+        -75.152498,
+        39.999822
+      ],
+      "odp:content_hash": "6920088672124867663:2",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 4637,
+      "file:checksum": "12203b49ea50767c6b64df9bf2281a491dd3dcf8075564a2ae3b4192e60ab1d10f2d"
+    },
+    "li_case_investigations-1997": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Licenses and Inspections: Case Investigations, 1997",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_case_investigations/year=1997/li_case_investigations.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 3,
+      "odp:bbox": [
+        -75.181238,
+        39.93329,
+        -75.173619,
+        39.996665
+      ],
+      "odp:content_hash": "22822836739258282124:3",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 4831,
+      "file:checksum": "122030bf502951fa0903b1e24094ec9a7e9370c9907a53c294be3c07de8e1657a3ba"
+    },
+    "li_case_investigations-1998": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Licenses and Inspections: Case Investigations, 1998",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_case_investigations/year=1998/li_case_investigations.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 5,
+      "odp:bbox": [
+        -75.239968,
+        39.923053,
+        -75.07347,
+        40.046389
+      ],
+      "odp:content_hash": "51388559365549571511:5",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 5387,
+      "file:checksum": "12203b59a9d2d09aa772ed729fb814fc39543b4104f00baee4623cbf25a3ab052d0a"
+    },
+    "li_case_investigations-1999": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Licenses and Inspections: Case Investigations, 1999",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_case_investigations/year=1999/li_case_investigations.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 8,
+      "odp:bbox": [
+        -75.230452,
+        39.923053,
+        -75.151095,
+        40.038873
+      ],
+      "odp:content_hash": "47779892822222027082:8",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 5892,
+      "file:checksum": "1220d6ca810f3f541b65f5ff63d6ac47a45fe1e02dc8267f26184104b4200c856098"
+    },
+    "li_case_investigations-2000": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Licenses and Inspections: Case Investigations, 2000",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_case_investigations/year=2000/li_case_investigations.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 52,
+      "odp:bbox": [
+        -75.234394,
+        39.912854,
+        -75.105615,
+        40.046946
+      ],
+      "odp:content_hash": "519893347462809628373:52",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 10381,
+      "file:checksum": "122076c8175e53f8560d39a59062141883fc349503656971d040a8309574832eb452"
+    },
+    "li_case_investigations-2001": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Licenses and Inspections: Case Investigations, 2001",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_case_investigations/year=2001/li_case_investigations.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 39,
+      "odp:bbox": [
+        -75.245219,
+        39.913378,
+        -75.116966,
+        40.002966
+      ],
+      "odp:content_hash": "322438413332379241960:39",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 9691,
+      "file:checksum": "1220b78772937fdce967fea310cb6a2aeacf195c336541d012f79b7ccdc8d7fa06e0"
+    },
+    "li_case_investigations-2002": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Licenses and Inspections: Case Investigations, 2002",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_case_investigations/year=2002/li_case_investigations.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 4270,
+      "odp:bbox": [
+        -75.264627,
+        39.897383,
+        -74.967088,
+        40.133905
+      ],
+      "odp:content_hash": "39446854716887676887383:4270",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 24,
+      "odp:emptied_geometries": 0,
+      "file:size": 370711,
+      "file:checksum": "1220efbd0f4fe4e2e5568d451c91d67b65e769e6d5e7efbb09335d962ee7f2116ee5"
+    },
+    "li_case_investigations-2003": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Licenses and Inspections: Case Investigations, 2003",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_case_investigations/year=2003/li_case_investigations.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 22459,
+      "odp:bbox": [
+        -75.27257,
+        39.903937,
+        -74.961474,
+        40.133052
+      ],
+      "odp:content_hash": "206717855465445341664858:22459",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 13,
+      "odp:emptied_geometries": 0,
+      "file:size": 1413944,
+      "file:checksum": "1220ab0a5f32f999aed4e4144dbc871ee9d80f62144752e5c347d1c37e337d6e227d"
+    },
+    "li_case_investigations-2004": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Licenses and Inspections: Case Investigations, 2004",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_case_investigations/year=2004/li_case_investigations.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 21918,
+      "odp:bbox": [
+        -75.271656,
+        39.903994,
+        -74.960666,
+        40.133166
+      ],
+      "odp:content_hash": "202695967335301082559463:21918",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 18,
+      "odp:emptied_geometries": 0,
+      "file:size": 1295862,
+      "file:checksum": "122016b3c7ba7d043d438781ae180dcf78d8e9a0c8f308895714bd898525410399ab"
+    },
+    "li_case_investigations-2005": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Licenses and Inspections: Case Investigations, 2005",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_case_investigations/year=2005/li_case_investigations.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 23965,
+      "odp:bbox": [
+        -75.271951,
+        39.884087,
+        -74.962724,
+        40.137298
+      ],
+      "odp:content_hash": "220820375724602272425707:23965",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 34,
+      "odp:emptied_geometries": 0,
+      "file:size": 1507407,
+      "file:checksum": "1220f53787d03c27b57427b7a443884d8ab5f4f635f8761e31920040ef8d1c3b5c9c"
+    },
+    "li_case_investigations-2006": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Licenses and Inspections: Case Investigations, 2006",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_case_investigations/year=2006/li_case_investigations.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 69405,
+      "odp:bbox": [
+        -75.274212,
+        39.880338,
+        -74.961283,
+        40.137052
+      ],
+      "odp:content_hash": "639199634632321456554235:69405",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 41,
+      "odp:emptied_geometries": 0,
+      "file:size": 3738855,
+      "file:checksum": "12207c4d248b7bdff816d164a784d0cf5253f66b4362c56b2e151fd778b4103d5aed"
+    },
+    "li_case_investigations-2007": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Licenses and Inspections: Case Investigations, 2007",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_case_investigations/year=2007/li_case_investigations.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 79957,
+      "odp:bbox": [
+        -75.273511,
+        39.880338,
+        -74.959958,
+        40.135231
+      ],
+      "odp:content_hash": "741136020912002197374589:79957",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 23,
+      "odp:emptied_geometries": 0,
+      "file:size": 4114470,
+      "file:checksum": "1220551d0d26da5edd33306ee3d8c4e35c050d9ccb94d9f80e9934430f6f381243f2"
+    },
+    "li_case_investigations-2008": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Licenses and Inspections: Case Investigations, 2008",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_case_investigations/year=2008/li_case_investigations.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 79708,
+      "odp:bbox": [
+        -75.274212,
+        39.875131,
+        -74.959341,
+        40.134256
+      ],
+      "odp:content_hash": "736276974655734412622050:79708",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 36,
+      "odp:emptied_geometries": 0,
+      "file:size": 4159997,
+      "file:checksum": "12205623128366054d80f3d7f182361c9d150784e852994bd2302d99775fcac43291"
+    },
+    "li_case_investigations-2009": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Licenses and Inspections: Case Investigations, 2009",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_case_investigations/year=2009/li_case_investigations.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 81636,
+      "odp:bbox": [
+        -75.27313,
+        39.880338,
+        -74.959341,
+        40.137298
+      ],
+      "odp:content_hash": "754081732300949481342576:81636",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 10,
+      "odp:emptied_geometries": 0,
+      "file:size": 4242001,
+      "file:checksum": "1220b47bd3a0dd9266d1a0e11bbf0e2c2dc0b970480b989f34df9da372b6d941f406"
+    },
+    "li_case_investigations-2010": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Licenses and Inspections: Case Investigations, 2010",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_case_investigations/year=2010/li_case_investigations.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 92472,
+      "odp:bbox": [
+        -75.274212,
+        39.880338,
+        -74.961283,
+        40.135818
+      ],
+      "odp:content_hash": "853276970367107093774874:92472",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 24,
+      "odp:emptied_geometries": 0,
+      "file:size": 4343398,
+      "file:checksum": "1220679e273985c350f95f73f01c20036e20c9cb92612843d64f259095108b59588f"
+    },
+    "li_case_investigations-2011": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Licenses and Inspections: Case Investigations, 2011",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_case_investigations/year=2011/li_case_investigations.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 105068,
+      "odp:bbox": [
+        -75.274212,
+        39.880338,
+        -74.959341,
+        40.135818
+      ],
+      "odp:content_hash": "969512976999593878317839:105068",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 21,
+      "odp:emptied_geometries": 0,
+      "file:size": 4821265,
+      "file:checksum": "122058a793b51a7fe09ea19775e91cf00488011e4db69b8d3cec1bf4cd9a258b13f9"
+    },
+    "li_case_investigations-2012": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Licenses and Inspections: Case Investigations, 2012",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_case_investigations/year=2012/li_case_investigations.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 110419,
+      "odp:bbox": [
+        -75.273647,
+        39.880338,
+        -74.959341,
+        40.137298
+      ],
+      "odp:content_hash": "1017934598054901166211881:110419",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 39,
+      "odp:emptied_geometries": 0,
+      "file:size": 5065523,
+      "file:checksum": "12202f63566e228ee5168141ceecf6e6bd5dc6982e317d11eb5b660b4269dad3b312"
+    },
+    "li_case_investigations-2013": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Licenses and Inspections: Case Investigations, 2013",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_case_investigations/year=2013/li_case_investigations.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 102623,
+      "odp:bbox": [
+        -75.27416,
+        39.875131,
+        -74.959958,
+        40.137298
+      ],
+      "odp:content_hash": "945891255038264657622908:102623",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 19,
+      "odp:emptied_geometries": 0,
+      "file:size": 4696219,
+      "file:checksum": "1220f7e2a322987f1aafdef9ca55d307d833ef5a4782e6f2581e85c18bed76913f2c"
+    },
+    "li_case_investigations-2014": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Licenses and Inspections: Case Investigations, 2014",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_case_investigations/year=2014/li_case_investigations.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 101619,
+      "odp:bbox": [
+        -75.274275,
+        39.875131,
+        -74.959958,
+        40.132943
+      ],
+      "odp:content_hash": "937520021357341518368539:101619",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 24,
+      "odp:emptied_geometries": 0,
+      "file:size": 4414164,
+      "file:checksum": "12204f7a13a34bd68653cd34dcf0c10e0541139aa683fd1c9fe981c0ff3d60f925de"
+    },
+    "li_case_investigations-2015": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Licenses and Inspections: Case Investigations, 2015",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_case_investigations/year=2015/li_case_investigations.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 96618,
+      "odp:bbox": [
+        -75.273624,
+        39.887979,
+        -74.959958,
+        40.132943
+      ],
+      "odp:content_hash": "889740835434936432948476:96618",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 24,
+      "odp:emptied_geometries": 0,
+      "file:size": 4261018,
+      "file:checksum": "122041d157e7751c544e0e011e998dac12c52e9174554ef5315249bab9f96b2f577b"
+    },
+    "li_case_investigations-2016": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Licenses and Inspections: Case Investigations, 2016",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_case_investigations/year=2016/li_case_investigations.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 96550,
+      "odp:bbox": [
+        -75.27416,
+        39.887593,
+        -74.961283,
+        40.135281
+      ],
+      "odp:content_hash": "891505217147433105445745:96550",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 13,
+      "odp:emptied_geometries": 0,
+      "file:size": 4212388,
+      "file:checksum": "12209a0af4920689f964edaf2fd5258389c5578af672aacab93034f785d96b26d200"
+    },
+    "li_case_investigations-2017": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Licenses and Inspections: Case Investigations, 2017",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_case_investigations/year=2017/li_case_investigations.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 96417,
+      "odp:bbox": [
+        -75.27416,
+        39.880338,
+        -74.962769,
+        40.135281
+      ],
+      "odp:content_hash": "889438241915743930403092:96417",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 16,
+      "odp:emptied_geometries": 0,
+      "file:size": 4189568,
+      "file:checksum": "1220103534f007b0906f069a918f45fd99e5beba6992bb83f88db963972963ef2fd6"
+    },
+    "li_case_investigations-2018": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Licenses and Inspections: Case Investigations, 2018",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_case_investigations/year=2018/li_case_investigations.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 93927,
+      "odp:bbox": [
+        -75.272434,
+        39.880338,
+        -74.963207,
+        40.135281
+      ],
+      "odp:content_hash": "866073561095430076592011:93927",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 40,
+      "odp:emptied_geometries": 0,
+      "file:size": 4075180,
+      "file:checksum": "12206e981053bfa278c5941992595368b59b53ebcc49b85dec99eb6144fcdb1ad83c"
+    },
+    "li_case_investigations-2019": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Licenses and Inspections: Case Investigations, 2019",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_case_investigations/year=2019/li_case_investigations.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 81563,
+      "odp:bbox": [
+        -75.273598,
+        39.883871,
+        -74.961283,
+        40.135412
+      ],
+      "odp:content_hash": "749213782710914194706038:81563",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 25,
+      "odp:emptied_geometries": 0,
+      "file:size": 3722898,
+      "file:checksum": "12209ee30a1b8c57601b76569fa4ffbc44bcec4de21bd6086390ce78a94adac2458b"
+    },
+    "li_case_investigations-2020": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Licenses and Inspections: Case Investigations, 2020",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_case_investigations/year=2020/li_case_investigations.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 77505,
+      "odp:bbox": [
+        -75.273647,
+        39.889107,
+        -74.962554,
+        40.135435
+      ],
+      "odp:content_hash": "716740924733815983257307:77505",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 1587,
+      "odp:emptied_geometries": 0,
+      "file:size": 4461966,
+      "file:checksum": "12209b5cc9e31f338aae25743637a7fc478e978559b348965aa9b8b8dbcd5d042d43"
+    },
+    "li_case_investigations-2021": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Licenses and Inspections: Case Investigations, 2021",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_case_investigations/year=2021/li_case_investigations.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 99093,
+      "odp:bbox": [
+        -75.274214,
+        39.883871,
+        -74.963207,
+        40.135412
+      ],
+      "odp:content_hash": "913423103196619777966258:99093",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 1085,
+      "odp:emptied_geometries": 0,
+      "file:size": 5412417,
+      "file:checksum": "1220e0858cbda046d0db9f2a485b67ebb561a24caadf3ff395b2c4180ba074b61849"
+    },
+    "li_case_investigations-2022": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Licenses and Inspections: Case Investigations, 2022",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_case_investigations/year=2022/li_case_investigations.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 105960,
+      "odp:bbox": [
+        -75.274214,
+        39.884087,
+        -74.960227,
+        40.136463
+      ],
+      "odp:content_hash": "976890300584548671302879:105960",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 1132,
+      "odp:emptied_geometries": 0,
+      "file:size": 5875544,
+      "file:checksum": "1220089aff32baa3e619f7659527a6664689cf287de30b6a2d3e378b413b3c10773f"
+    },
+    "li_case_investigations-2023": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Licenses and Inspections: Case Investigations, 2023",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_case_investigations/year=2023/li_case_investigations.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 118714,
+      "odp:bbox": [
+        -75.273598,
+        39.88057,
+        -74.959341,
+        40.134562
+      ],
+      "odp:content_hash": "1094535979691290511136373:118714",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 2732,
+      "odp:emptied_geometries": 0,
+      "file:size": 6498632,
+      "file:checksum": "1220170a3faf035ba00cb7dd6d3ef3371e950fb172e3680068b7b0110ba15fa73492"
+    },
+    "li_case_investigations-2024": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Licenses and Inspections: Case Investigations, 2024",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_case_investigations/year=2024/li_case_investigations.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 131978,
+      "odp:bbox": [
+        -75.274214,
+        39.88057,
+        -74.958965,
+        40.134185
+      ],
+      "odp:content_hash": "1217450082358980213084634:131978",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 2782,
+      "odp:emptied_geometries": 0,
+      "file:size": 7133796,
+      "file:checksum": "12207e739b21d599cec5c52f438851b54d672738c381a4aa4a8789e1173cf33b2e13"
+    },
+    "li_case_investigations-2025": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Licenses and Inspections: Case Investigations, 2025",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_case_investigations/year=2025/li_case_investigations.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 123271,
+      "odp:bbox": [
+        -75.273861,
+        39.878888,
+        -74.958785,
+        40.135281
+      ],
+      "odp:content_hash": "1136166856606856217307006:123271",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 2554,
+      "odp:emptied_geometries": 0,
+      "file:size": 6644796,
+      "file:checksum": "122053494da24ec78f3dc2c58e80b752ccd7e4efe6b7d0b58c42c147e4922349fbc8"
+    },
+    "li_case_investigations-2026": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Licenses and Inspections: Case Investigations, 2026",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_case_investigations/year=2026/li_case_investigations.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 139264,
+      "odp:bbox": [
+        -75.274214,
+        39.878888,
+        -74.958785,
+        40.136592
+      ],
+      "odp:content_hash": "1283655126901167575795446:139264",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 2671,
+      "odp:emptied_geometries": 0,
+      "file:size": 7370857,
+      "file:checksum": "122062acc3d9cfd68aea251bb2ce498e99877298d952d0ddf126ede13d2618a697e3"
+    },
+    "thumbnail": {
+      "href": "./li_case_investigations.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 220201,
+      "file:checksum": "1220f66dabe1fd24a219772b1ab61b266f43cdd8dd4dc8e2849116356f02f0c0a9c3",
+      "title": "Licenses and Inspections: Case Investigations thumbnail"
     }
   },
   "partition:scheme": "hive",
@@ -152,5 +957,122 @@
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "li_case_investigations"
-  ]
+  ],
+  "version": "2026-12-19",
+  "updated": "2026-12-19T17:48:28Z",
+  "odp:source_updated": null,
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-case-investigations/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int64"
+    },
+    {
+      "name": "addressobjectid",
+      "type": "string"
+    },
+    {
+      "name": "parcel_id_num",
+      "type": "string"
+    },
+    {
+      "name": "casenumber",
+      "type": "string"
+    },
+    {
+      "name": "casetype",
+      "type": "string"
+    },
+    {
+      "name": "caseresponsibility",
+      "type": "string"
+    },
+    {
+      "name": "casepriority",
+      "type": "string"
+    },
+    {
+      "name": "investigationprocessid",
+      "type": "int32"
+    },
+    {
+      "name": "investigationtype",
+      "type": "string"
+    },
+    {
+      "name": "investigationcompleted",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "investigationstatus",
+      "type": "string"
+    },
+    {
+      "name": "opa_account_num",
+      "type": "string"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "unit_type",
+      "type": "string"
+    },
+    {
+      "name": "unit_num",
+      "type": "string"
+    },
+    {
+      "name": "zip",
+      "type": "string"
+    },
+    {
+      "name": "censustract",
+      "type": "string"
+    },
+    {
+      "name": "opa_owner",
+      "type": "string"
+    },
+    {
+      "name": "systemofrecord",
+      "type": "string"
+    },
+    {
+      "name": "geocode_x",
+      "type": "double"
+    },
+    {
+      "name": "geocode_y",
+      "type": "double"
+    },
+    {
+      "name": "council_district",
+      "type": "string"
+    },
+    {
+      "name": "posse_jobid",
+      "type": "string"
+    },
+    {
+      "name": "gdb_geomattr_data",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int32"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "partition:file_count": 33,
+  "table:row_count": 2156491
 }

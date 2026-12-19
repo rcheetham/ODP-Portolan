@@ -29,12 +29,24 @@
     "checked": "2026-12-18T01:14:58Z",
     "years": {}
   },
+  "li_case_investigations": {
+    "checked": "2026-12-19T17:48:28Z",
+    "years": {}
+  },
+  "li_complaints": {
+    "checked": "2026-12-19T17:48:28Z",
+    "years": {}
+  },
   "li_permits": {
     "checked": "2026-12-17T14:00:59Z",
     "years": {}
   },
   "li_violations": {
     "checked": "2026-12-17T14:00:59Z",
+    "years": {}
+  },
+  "ppd_car_ped_stops": {
+    "checked": "2026-12-19T17:48:28Z",
     "years": {}
   },
   "real_estate_transfers": {
@@ -57,5 +69,9 @@
       "2025": "2026-12-16T18:42:17Z",
       "2026": "2026-12-17T09:02:03Z"
     }
+  },
+  "streets_code_violation_notices": {
+    "checked": "2026-12-19T17:48:28Z",
+    "years": {}
   }
 }

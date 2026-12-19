@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Licenses and Inspections Trade Licenses",
   "description": "Information regarding individuals who have applied for trades licenses such as General Contractor, Master Plumber, and more. Information includes the individual's name, license number, license status, issue date, expiration date, company name, and revenue code.\n\nSource: [Licenses and Inspections Trade Licenses](https://opendataphilly.org/datasets/licenses-and-inspections-trade-licenses/) on OpenDataPhilly.",
@@ -45,8 +46,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-19T18:08:49Z",
+          "2026-12-19T18:08:49Z"
         ]
       ]
     }
@@ -101,7 +102,17 @@
       "title": "Licenses and Inspections Trade Licenses",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": "2026-12-19T18:08:49Z",
+      "table:row_count": 50728,
+      "odp:content_hash": "467749632947293864899183:50728",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 2076595,
+      "file:checksum": "122062867a64fb098b9d1c35248e45193cfb3950729277ae476c2c1bb4bbf8b6b36b"
     },
     "documentation": {
       "href": "./README.md",
@@ -110,5 +121,81 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-19",
+  "updated": "2026-12-19T17:48:28Z",
+  "odp:source_updated": "2026-12-19T18:08:49Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-trade-licenses/",
+  "table:columns": [
+    {
+      "name": "the_geom",
+      "type": "string"
+    },
+    {
+      "name": "cartodb_id",
+      "type": "int64"
+    },
+    {
+      "name": "the_geom_webmercator",
+      "type": "string"
+    },
+    {
+      "name": "revenuecode",
+      "type": "int64"
+    },
+    {
+      "name": "licensenumber",
+      "type": "string"
+    },
+    {
+      "name": "licensetype",
+      "type": "string"
+    },
+    {
+      "name": "issuedate",
+      "type": "timestamp[us, tz=Etc/UTC]"
+    },
+    {
+      "name": "expirationdate",
+      "type": "timestamp[us, tz=Etc/UTC]"
+    },
+    {
+      "name": "licensestatus",
+      "type": "string"
+    },
+    {
+      "name": "contactname",
+      "type": "string"
+    },
+    {
+      "name": "companyname",
+      "type": "string"
+    },
+    {
+      "name": "icccategory",
+      "type": "string"
+    },
+    {
+      "name": "posse_jobid",
+      "type": "int64"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "licenseelegalentityid",
+      "type": "int64"
+    },
+    {
+      "name": "licensetypeobjectid",
+      "type": "int64"
+    },
+    {
+      "name": "commercialactivitylicense",
+      "type": "string"
+    }
+  ],
+  "table:row_count": 50728
 }

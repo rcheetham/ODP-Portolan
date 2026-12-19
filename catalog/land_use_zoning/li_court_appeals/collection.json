@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "L&I Court Appeals",
   "description": "The Department of Licenses and Inspections accepts appeals of violations, refusals, revocations and denials to the Board of Building Standards, the L&I Review Board and the Zoning Board of Adjustment. This collection holds the appeals that went to court, with the status and results of the court proceedings.\n\nSource: [L&I Court Appeals](https://opendataphilly.org/datasets/licenses-and-inspections-appeals-of-code-violations-and-permit-refusals/) on OpenDataPhilly.",
@@ -46,8 +47,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-19T18:08:47Z",
+          "2026-12-19T18:08:47Z"
         ]
       ]
     }
@@ -102,7 +103,17 @@
       "title": "L&I Court Appeals",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": "2026-12-19T18:08:47Z",
+      "table:row_count": 447,
+      "odp:content_hash": "4128501356442267834835:447",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 16727,
+      "file:checksum": "1220f15842ebbdca6df3bc9dbb4fe628591f923b0a7afa7dfa5b56c9a5ed9bedbc75"
     },
     "documentation": {
       "href": "./README.md",
@@ -111,5 +122,65 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-19",
+  "updated": "2026-12-19T17:48:28Z",
+  "odp:source_updated": "2026-12-19T18:08:47Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-appeals-of-code-violations-and-permit-refusals/",
+  "table:columns": [
+    {
+      "name": "the_geom",
+      "type": "string"
+    },
+    {
+      "name": "cartodb_id",
+      "type": "int64"
+    },
+    {
+      "name": "the_geom_webmercator",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "internaljobid",
+      "type": "double"
+    },
+    {
+      "name": "appealnumber",
+      "type": "string"
+    },
+    {
+      "name": "court",
+      "type": "string"
+    },
+    {
+      "name": "courtactiondate",
+      "type": "timestamp[us, tz=Etc/UTC]"
+    },
+    {
+      "name": "courtcasenumber",
+      "type": "string"
+    },
+    {
+      "name": "courtaction",
+      "type": "string"
+    },
+    {
+      "name": "courtresult",
+      "type": "string"
+    },
+    {
+      "name": "courtproviso",
+      "type": "string"
+    },
+    {
+      "name": "systemofrecord",
+      "type": "string"
+    }
+  ],
+  "table:row_count": 447
 }

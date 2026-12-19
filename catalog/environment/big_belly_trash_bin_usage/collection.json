@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Big Belly Trash Bin Usage",
   "description": "Readings from the City's Big Belly trash bins. Each row has a bin serial number, a stream type, a timestamp and a fill level. The source page does not describe the data.\n\nSource: [Big Belly Trash Bin Usage](https://opendataphilly.org/datasets/big-belly-trash-bin-usage/) on OpenDataPhilly.",
@@ -44,8 +45,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-19T18:13:56Z",
+          "2026-12-19T18:13:56Z"
         ]
       ]
     }
@@ -100,7 +101,17 @@
       "title": "Big Belly Trash Bin Usage",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": "2026-12-19T18:13:56Z",
+      "table:row_count": 53868,
+      "odp:content_hash": "498007592553934635333517:53868",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 528483,
+      "file:checksum": "1220ac7a70b19a5998396abda80e39083ef897925ab941a3faf05e07b33a8b599219"
     },
     "documentation": {
       "href": "./README.md",
@@ -109,5 +120,45 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-19",
+  "updated": "2026-12-19T17:48:28Z",
+  "odp:source_updated": "2026-12-19T18:13:56Z",
+  "odp:update_frequency": "as needed",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/big-belly-trash-bin-usage/",
+  "table:columns": [
+    {
+      "name": "the_geom",
+      "type": "string"
+    },
+    {
+      "name": "cartodb_id",
+      "type": "int64"
+    },
+    {
+      "name": "the_geom_webmercator",
+      "type": "string"
+    },
+    {
+      "name": "sn",
+      "type": "int64"
+    },
+    {
+      "name": "streamtype",
+      "type": "string"
+    },
+    {
+      "name": "timestamp",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "level",
+      "type": "string"
+    },
+    {
+      "name": "invalid_the_geom",
+      "type": "string"
+    }
+  ],
+  "table:row_count": 53868
 }

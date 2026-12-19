@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Water Inlets",
   "description": "This point layer contains all the wastewater and stormwater inlets in Philadelphia with latitude and longitude coordinates.\n\nSource: [Water Inlets](https://opendataphilly.org/datasets/pwd-water-inlets/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.279135,
+          39.858044,
+          -74.9589,
+          40.137721
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-19T18:13:41Z",
+          "2026-12-19T18:13:41Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Water Inlets",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": "2026-12-19T18:13:41Z",
+      "table:row_count": 86902,
+      "odp:content_hash": "801377178619642978849947:86902",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 6751182,
+      "file:checksum": "1220e8effa17bc37161518bfdb2c60d3b30a6470775c175cccef31bf1d769a07ec8e"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "pwd_inlets (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 10867954,
+      "file:checksum": "1220aaa779fc8216cdcec2e4abc567dc17de335e3d3a28f08f8952344f3cd6856eb5"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,108 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pwd_inlets.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 211432,
+      "file:checksum": "1220fcf2e3434ebdaaad5a1738e23932ae70cdb83a6f88ffa5716615a65eb8d4c368",
+      "title": "Water Inlets thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pwd_inlets"
-  ]
+  ],
+  "version": "2026-12-19",
+  "updated": "2026-12-19T17:48:28Z",
+  "odp:source_updated": "2026-12-19T18:13:41Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pwd-water-inlets/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "objectid",
+      "type": "int32"
+    },
+    {
+      "name": "system",
+      "type": "string"
+    },
+    {
+      "name": "monthday_installed",
+      "type": "string"
+    },
+    {
+      "name": "year_installed",
+      "type": "int32"
+    },
+    {
+      "name": "owner",
+      "type": "string"
+    },
+    {
+      "name": "rotation",
+      "type": "int32"
+    },
+    {
+      "name": "subtype",
+      "type": "int32"
+    },
+    {
+      "name": "symbolgroup",
+      "type": "string"
+    },
+    {
+      "name": "x_coord",
+      "type": "double"
+    },
+    {
+      "name": "y_coord",
+      "type": "double"
+    },
+    {
+      "name": "inlettype",
+      "type": "string"
+    },
+    {
+      "name": "gps",
+      "type": "int32"
+    },
+    {
+      "name": "operator",
+      "type": "string"
+    },
+    {
+      "name": "hydraulicid",
+      "type": "string"
+    },
+    {
+      "name": "facilityid",
+      "type": "string"
+    },
+    {
+      "name": "gratetype",
+      "type": "string"
+    },
+    {
+      "name": "gdb_geomattr_data",
+      "type": "string"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 86902
 }

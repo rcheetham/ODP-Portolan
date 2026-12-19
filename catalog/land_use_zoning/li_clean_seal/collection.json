@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Licenses and Inspections Clean and Seal",
   "description": "Address, date of abatement, and more for properties that have been cleaned and sealed by the L&I Clean & Seal Unit.\n\nSource: [Licenses and Inspections Clean and Seal](https://opendataphilly.org/datasets/licenses-and-inspections-clean-and-seal/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.271857,
+          39.891961,
+          -74.959958,
+          40.137298
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-19T18:07:47Z",
+          "2026-12-19T18:07:47Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Licenses and Inspections Clean and Seal",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": "2026-12-19T18:07:47Z",
+      "table:row_count": 107341,
+      "odp:content_hash": "989500769659435010073595:107341",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 31,
+      "odp:emptied_geometries": 0,
+      "file:size": 7757929,
+      "file:checksum": "122025a4abeeba7332aa0611d00d68f883de0b5c6f48ab793f6ac88f29d00aaa65c9"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "li_clean_seal (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 17803199,
+      "file:checksum": "12205501f427c8bf59becaf9ef1d53d296222aa4c908685f1d517afbcd7e26ed04ea"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,144 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./li_clean_seal.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 259326,
+      "file:checksum": "1220ea205d69a8989b3096f03d38a35828e5801860b4648cab169c712eee818d8580",
+      "title": "Licenses and Inspections Clean and Seal thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "li_clean_seal"
-  ]
+  ],
+  "version": "2026-12-19",
+  "updated": "2026-12-19T17:48:28Z",
+  "odp:source_updated": "2026-12-19T18:07:47Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-clean-and-seal/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "addressobjectid",
+      "type": "string"
+    },
+    {
+      "name": "parcel_id_num",
+      "type": "string"
+    },
+    {
+      "name": "casenumber",
+      "type": "string"
+    },
+    {
+      "name": "casepriority",
+      "type": "string"
+    },
+    {
+      "name": "caseresponsibility",
+      "type": "string"
+    },
+    {
+      "name": "casecreateddate",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "casecompleteddate",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "mostrecentinvestigation",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "workordertype",
+      "type": "string"
+    },
+    {
+      "name": "workordercompleteddate",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "workordernumber",
+      "type": "string"
+    },
+    {
+      "name": "workorderstatus",
+      "type": "string"
+    },
+    {
+      "name": "opa_account_num",
+      "type": "string"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "unit_type",
+      "type": "string"
+    },
+    {
+      "name": "unit_num",
+      "type": "string"
+    },
+    {
+      "name": "zip",
+      "type": "string"
+    },
+    {
+      "name": "censustract",
+      "type": "string"
+    },
+    {
+      "name": "opa_owner",
+      "type": "string"
+    },
+    {
+      "name": "systemofrecord",
+      "type": "string"
+    },
+    {
+      "name": "geocode_x",
+      "type": "double"
+    },
+    {
+      "name": "geocode_y",
+      "type": "double"
+    },
+    {
+      "name": "council_district",
+      "type": "string"
+    },
+    {
+      "name": "posse_jobid",
+      "type": "string"
+    },
+    {
+      "name": "gdb_geomattr_data",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int32"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 107341
 }

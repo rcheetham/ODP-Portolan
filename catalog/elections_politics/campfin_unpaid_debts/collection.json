@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Campaign Finance: Unpaid debts",
   "description": "Campaign finance reports from 2019 to the present, filed by candidates and political committees for Philadelphia elections, about their contributions, expenditures and debt. This collection holds the unpaid debts table.\n\nSource: [Campaign Finance: Unpaid debts](https://opendataphilly.org/datasets/campaign-finance-reports/) on OpenDataPhilly.",
@@ -44,8 +45,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-19T18:14:51Z",
+          "2026-12-19T18:14:51Z"
         ]
       ]
     }
@@ -100,7 +101,17 @@
       "title": "Campaign Finance: Unpaid debts",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": "2026-12-19T18:14:51Z",
+      "table:row_count": 3173,
+      "odp:content_hash": "29438514818853269508684:3173",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 143537,
+      "file:checksum": "122007be620fcacf36388168b86bb382962336bf7715df1de4edb7fa242421331f65"
     },
     "documentation": {
       "href": "./README.md",
@@ -109,5 +120,341 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-19",
+  "updated": "2026-12-19T17:48:28Z",
+  "odp:source_updated": "2026-12-19T18:14:51Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/campaign-finance-reports/",
+  "table:columns": [
+    {
+      "name": "the_geom",
+      "type": "string"
+    },
+    {
+      "name": "cartodb_id",
+      "type": "int64"
+    },
+    {
+      "name": "the_geom_webmercator",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "transaction_id",
+      "type": "int64"
+    },
+    {
+      "name": "transaction_date",
+      "type": "timestamp[us, tz=Etc/UTC]"
+    },
+    {
+      "name": "transaction_type",
+      "type": "string"
+    },
+    {
+      "name": "transaction_amount",
+      "type": "double"
+    },
+    {
+      "name": "transaction_description",
+      "type": "string"
+    },
+    {
+      "name": "description_type",
+      "type": "string"
+    },
+    {
+      "name": "filer_name",
+      "type": "string"
+    },
+    {
+      "name": "filer_type",
+      "type": "string"
+    },
+    {
+      "name": "filer_local_flag",
+      "type": "int64"
+    },
+    {
+      "name": "filer_local_flag_desc",
+      "type": "string"
+    },
+    {
+      "name": "pa_pac_registry_name",
+      "type": "string"
+    },
+    {
+      "name": "pa_pac_registry_type",
+      "type": "string"
+    },
+    {
+      "name": "likely_unaffiliated",
+      "type": "bool"
+    },
+    {
+      "name": "creditor_name",
+      "type": "string"
+    },
+    {
+      "name": "creditor_type",
+      "type": "string"
+    },
+    {
+      "name": "creditor_type_detail",
+      "type": "string"
+    },
+    {
+      "name": "creditor_local_flag",
+      "type": "int64"
+    },
+    {
+      "name": "creditor_local_flag_desc",
+      "type": "string"
+    },
+    {
+      "name": "report_year",
+      "type": "int64"
+    },
+    {
+      "name": "report_election_date",
+      "type": "timestamp[us, tz=Etc/UTC]"
+    },
+    {
+      "name": "election_type",
+      "type": "string"
+    },
+    {
+      "name": "filer_id",
+      "type": "int64"
+    },
+    {
+      "name": "filer_city",
+      "type": "string"
+    },
+    {
+      "name": "filer_state",
+      "type": "string"
+    },
+    {
+      "name": "filer_zip",
+      "type": "int64"
+    },
+    {
+      "name": "filer_actv_cand_flag",
+      "type": "string"
+    },
+    {
+      "name": "filer_actv_city_cand_flag",
+      "type": "string"
+    },
+    {
+      "name": "filer_actv_city_cand_desg_flag",
+      "type": "string"
+    },
+    {
+      "name": "filer_candidate_name",
+      "type": "string"
+    },
+    {
+      "name": "candidate_office",
+      "type": "string"
+    },
+    {
+      "name": "office_level",
+      "type": "string"
+    },
+    {
+      "name": "multiple_offices_flag",
+      "type": "string"
+    },
+    {
+      "name": "candidate_party",
+      "type": "string"
+    },
+    {
+      "name": "candidate_district_num",
+      "type": "int64"
+    },
+    {
+      "name": "candidate_district_name",
+      "type": "string"
+    },
+    {
+      "name": "candidate_incumbency",
+      "type": "string"
+    },
+    {
+      "name": "candidate_election_outcome",
+      "type": "string"
+    },
+    {
+      "name": "candidate_endorsement",
+      "type": "string"
+    },
+    {
+      "name": "creditor_id",
+      "type": "string"
+    },
+    {
+      "name": "creditor_name_std",
+      "type": "string"
+    },
+    {
+      "name": "creditor_filer_id",
+      "type": "string"
+    },
+    {
+      "name": "creditor_city",
+      "type": "string"
+    },
+    {
+      "name": "creditor_state",
+      "type": "string"
+    },
+    {
+      "name": "creditor_zip",
+      "type": "string"
+    },
+    {
+      "name": "creditor_zip4",
+      "type": "string"
+    },
+    {
+      "name": "creditor_residency_flag",
+      "type": "string"
+    },
+    {
+      "name": "creditor_naics",
+      "type": "string"
+    },
+    {
+      "name": "creditor_occupation",
+      "type": "string"
+    },
+    {
+      "name": "creditor_employer_name",
+      "type": "string"
+    },
+    {
+      "name": "creditor_employer_address_1",
+      "type": "string"
+    },
+    {
+      "name": "creditor_employer_address_2",
+      "type": "string"
+    },
+    {
+      "name": "creditor_employer_city",
+      "type": "string"
+    },
+    {
+      "name": "creditor_employer_state",
+      "type": "string"
+    },
+    {
+      "name": "creditor_employer_zip",
+      "type": "string"
+    },
+    {
+      "name": "creditor_employer_zip4",
+      "type": "string"
+    },
+    {
+      "name": "report_cycle_code",
+      "type": "string"
+    },
+    {
+      "name": "report_cycle_name",
+      "type": "string"
+    },
+    {
+      "name": "report_cycle_start_date",
+      "type": "timestamp[us, tz=Etc/UTC]"
+    },
+    {
+      "name": "report_cycle_end_date",
+      "type": "timestamp[us, tz=Etc/UTC]"
+    },
+    {
+      "name": "report_cycle_due_date",
+      "type": "timestamp[us, tz=Etc/UTC]"
+    },
+    {
+      "name": "report_doc_type",
+      "type": "string"
+    },
+    {
+      "name": "report_doc_type_detail",
+      "type": "string"
+    },
+    {
+      "name": "report_type",
+      "type": "string"
+    },
+    {
+      "name": "report_certified_date",
+      "type": "timestamp[us, tz=Etc/UTC]"
+    },
+    {
+      "name": "report_filed_by",
+      "type": "string"
+    },
+    {
+      "name": "report_filing_office",
+      "type": "string"
+    },
+    {
+      "name": "report_filing_status",
+      "type": "string"
+    },
+    {
+      "name": "termination_report",
+      "type": "bool"
+    },
+    {
+      "name": "est_trans_count",
+      "type": "double"
+    },
+    {
+      "name": "transaction_supertype",
+      "type": "string"
+    },
+    {
+      "name": "label_total",
+      "type": "string"
+    },
+    {
+      "name": "filing_form_id",
+      "type": "int64"
+    },
+    {
+      "name": "report_id",
+      "type": "int64"
+    },
+    {
+      "name": "report_url",
+      "type": "string"
+    },
+    {
+      "name": "creditor_source_address",
+      "type": "string"
+    },
+    {
+      "name": "creditor_std_address",
+      "type": "string"
+    },
+    {
+      "name": "filer_type_review_status",
+      "type": "string"
+    },
+    {
+      "name": "creditor_type_review_status",
+      "type": "string"
+    }
+  ],
+  "table:row_count": 3173
 }

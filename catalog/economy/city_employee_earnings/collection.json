@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "City Employee Earnings",
   "description": "Earnings for all City employees, including elected officials and Court staff, since 2019 up to the most recent quarter. This data does not necessarily represent current salaries of employees and is intended for informational purposes only.\n\nSource: [City Employee Earnings](https://opendataphilly.org/datasets/city-employee-earnings/) on OpenDataPhilly.",
@@ -45,8 +46,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-19T18:09:27Z",
+          "2026-12-19T18:09:27Z"
         ]
       ]
     }
@@ -101,7 +102,17 @@
       "title": "City Employee Earnings",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": "2026-12-19T18:09:27Z",
+      "table:row_count": 941510,
+      "odp:content_hash": "8684834833034456605568104:941510",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 25053569,
+      "file:checksum": "1220cbb868e1c0567e1ad926c257e2c8ded2463f2ac55b78556fdc30572c16c9b3ee"
     },
     "documentation": {
       "href": "./README.md",
@@ -110,5 +121,109 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-19",
+  "updated": "2026-12-19T17:48:28Z",
+  "odp:source_updated": "2026-12-19T18:09:27Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/city-employee-earnings/",
+  "table:columns": [
+    {
+      "name": "the_geom",
+      "type": "string"
+    },
+    {
+      "name": "cartodb_id",
+      "type": "int64"
+    },
+    {
+      "name": "the_geom_webmercator",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "calendar_year",
+      "type": "int64"
+    },
+    {
+      "name": "quarter",
+      "type": "int64"
+    },
+    {
+      "name": "last_name",
+      "type": "string"
+    },
+    {
+      "name": "first_name",
+      "type": "string"
+    },
+    {
+      "name": "title",
+      "type": "string"
+    },
+    {
+      "name": "job_code",
+      "type": "string"
+    },
+    {
+      "name": "department_name",
+      "type": "string"
+    },
+    {
+      "name": "department_number",
+      "type": "int64"
+    },
+    {
+      "name": "base_salary",
+      "type": "double"
+    },
+    {
+      "name": "salary_type",
+      "type": "string"
+    },
+    {
+      "name": "overtime_gross_pay_qtd",
+      "type": "double"
+    },
+    {
+      "name": "base_gross_pay_qtd",
+      "type": "double"
+    },
+    {
+      "name": "longevity_gross_pay_qtd",
+      "type": "double"
+    },
+    {
+      "name": "post_separation_gross_pay_qtd",
+      "type": "double"
+    },
+    {
+      "name": "miscellaneous_gross_pay_qtd",
+      "type": "double"
+    },
+    {
+      "name": "employee_category",
+      "type": "string"
+    },
+    {
+      "name": "compulsory_union_code",
+      "type": "string"
+    },
+    {
+      "name": "termination_month",
+      "type": "int64"
+    },
+    {
+      "name": "termination_year",
+      "type": "int64"
+    },
+    {
+      "name": "public_id",
+      "type": "int64"
+    }
+  ],
+  "table:row_count": 941510
 }

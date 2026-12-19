@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "L&I Appeals",
   "description": "The Department of Licenses and Inspections accepts appeals of violations, refusals, revocations and denials to the Board of Building Standards, the L&I Review Board and the Zoning Board of Adjustment. This collection holds the appeals.\n\nSource: [L&I Appeals](https://opendataphilly.org/datasets/licenses-and-inspections-appeals-of-code-violations-and-permit-refusals/) on OpenDataPhilly.",
@@ -37,18 +38,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.274212,
+          39.880338,
+          -74.958785,
+          40.137052
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-19T18:08:13Z",
+          "2026-12-19T18:08:13Z"
         ]
       ]
     }
@@ -111,7 +112,17 @@
       "title": "L&I Appeals",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": "2026-12-19T18:08:13Z",
+      "table:row_count": 45185,
+      "odp:content_hash": "416245987035707826610450:45185",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 1539,
+      "odp:emptied_geometries": 0,
+      "file:size": 8406394,
+      "file:checksum": "12205be3396afdb3fbf509ed46d9f46d8473d2e9d01fc5b2d32f6fb5c6e966cd941e"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -128,7 +139,9 @@
       "title": "li_appeals (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 106655072,
+      "file:checksum": "122043dd880abe39c7373c8f841b157ab38373b376ad918bbef0dc52bce41f292dae"
     },
     "documentation": {
       "href": "./README.md",
@@ -136,10 +149,196 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./li_appeals.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 273759,
+      "file:checksum": "122098eab4606edb8bbe51ee3b5599726cccfa2933d03e8e4d198fc46eaba0ef17c9",
+      "title": "L&I Appeals thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "li_appeals"
-  ]
+  ],
+  "version": "2026-12-19",
+  "updated": "2026-12-19T17:48:28Z",
+  "odp:source_updated": "2026-12-19T18:08:13Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-appeals-of-code-violations-and-permit-refusals/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "addressobjectid",
+      "type": "string"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "unit_type",
+      "type": "string"
+    },
+    {
+      "name": "unit_num",
+      "type": "string"
+    },
+    {
+      "name": "zip",
+      "type": "string"
+    },
+    {
+      "name": "opa_account_num",
+      "type": "string"
+    },
+    {
+      "name": "parcel_id_num",
+      "type": "string"
+    },
+    {
+      "name": "censustract",
+      "type": "string"
+    },
+    {
+      "name": "opa_owner",
+      "type": "string"
+    },
+    {
+      "name": "primaryappellant",
+      "type": "string"
+    },
+    {
+      "name": "appellanttype",
+      "type": "string"
+    },
+    {
+      "name": "internaljobid",
+      "type": "int32"
+    },
+    {
+      "name": "appealnumber",
+      "type": "string"
+    },
+    {
+      "name": "acceleratedappeal",
+      "type": "string"
+    },
+    {
+      "name": "createddate",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "completeddate",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "relatedpermit",
+      "type": "string"
+    },
+    {
+      "name": "relatedcasefile",
+      "type": "string"
+    },
+    {
+      "name": "appealstatus",
+      "type": "string"
+    },
+    {
+      "name": "appealtype",
+      "type": "string"
+    },
+    {
+      "name": "agendadescription",
+      "type": "string"
+    },
+    {
+      "name": "applicationtype",
+      "type": "string"
+    },
+    {
+      "name": "meetingnumber",
+      "type": "string"
+    },
+    {
+      "name": "appealgrounds",
+      "type": "string"
+    },
+    {
+      "name": "scheduleddate",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "decision",
+      "type": "string"
+    },
+    {
+      "name": "meetingresult",
+      "type": "string"
+    },
+    {
+      "name": "proviso",
+      "type": "string"
+    },
+    {
+      "name": "decisiondate",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "systemofrecord",
+      "type": "string"
+    },
+    {
+      "name": "geocode_x",
+      "type": "double"
+    },
+    {
+      "name": "geocode_y",
+      "type": "double"
+    },
+    {
+      "name": "council_district",
+      "type": "string"
+    },
+    {
+      "name": "posse_jobid",
+      "type": "string"
+    },
+    {
+      "name": "gdb_geomattr_data",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int32"
+    },
+    {
+      "name": "coordinatingrco",
+      "type": "string"
+    },
+    {
+      "name": "meetinginstructions",
+      "type": "string"
+    },
+    {
+      "name": "simplifiedappealtype",
+      "type": "string"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 45185
 }

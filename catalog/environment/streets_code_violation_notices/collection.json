@@ -8,7 +8,8 @@
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://schemas.portolan-sdi.org/incubating/partition/v1.0.0/schema.json",
     "https://stac-extensions.github.io/storage/v2.0.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Streets Dept Code Violation Notices",
   "description": "A code violation notice is issued from the Streets Department when a person has violated one or more codes in the City of Philadelphia or violated one or more Streets Department rules and regulations. Addresses have been generalized to the hundred-block level. The dataset does not include all notices, because some are issued as paper tickets.\n\nSource: [Streets Dept Code Violation Notices](https://opendataphilly.org/datasets/streets-code-violation-notices/) on OpenDataPhilly.\n\nOne GeoParquet file per year of `date_added`. Read every year at once with the glob `s3://opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=*/streets_code_violation_notices.parquet`.",
@@ -38,18 +39,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.27572,
+          39.888093,
+          -74.957937,
+          40.136806
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-19T17:48:28Z",
+          "2026-12-19T17:48:28Z"
         ]
       ]
     }
@@ -121,7 +122,9 @@
       "title": "streets_code_violation_notices (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 955084,
+      "file:checksum": "122075968c0a3903d377e7dab83af69d363c1c49ba2030577ac43a73b1b9818f2dc9"
     },
     "documentation": {
       "href": "./README.md",
@@ -129,6 +132,448 @@
       "roles": [
         "documentation"
       ]
+    },
+    "streets_code_violation_notices-2009": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Streets Dept Code Violation Notices, 2009",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=2009/streets_code_violation_notices.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 37,
+      "odp:bbox": [
+        -75.153969,
+        39.948775,
+        -75.122923,
+        39.982327
+      ],
+      "odp:content_hash": "274766396614367121489:37",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 6826,
+      "file:checksum": "1220a9a470a3f7c151c6e9f318fdc51af4f4c7bcefe0f728993d920f2346f17cf8ed"
+    },
+    "streets_code_violation_notices-2010": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Streets Dept Code Violation Notices, 2010",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=2010/streets_code_violation_notices.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 70920,
+      "odp:bbox": [
+        -75.273629,
+        39.891316,
+        -74.96005,
+        40.133604
+      ],
+      "odp:content_hash": "656769948737842493841252:70920",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 80,
+      "odp:emptied_geometries": 0,
+      "file:size": 2255377,
+      "file:checksum": "12203c3f0d4b45d5f0811ef5e4cf0cb48326916edc524b4be6573db83e3fa445c793"
+    },
+    "streets_code_violation_notices-2011": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Streets Dept Code Violation Notices, 2011",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=2011/streets_code_violation_notices.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 88789,
+      "odp:bbox": [
+        -75.273629,
+        39.890448,
+        -74.960192,
+        40.134814
+      ],
+      "odp:content_hash": "816726555588717348917095:88789",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 3109088,
+      "file:checksum": "12204c082b40a766ec42802adb6588566cb06d8deee7dd3608a63801c2551e199757"
+    },
+    "streets_code_violation_notices-2012": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Streets Dept Code Violation Notices, 2012",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=2012/streets_code_violation_notices.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 126457,
+      "odp:bbox": [
+        -75.274434,
+        39.90487,
+        -74.957937,
+        40.134461
+      ],
+      "odp:content_hash": "1171598013513268796916928:126457",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 4365011,
+      "file:checksum": "12206582ae2a314fc64a2414f1caf60c0d3d188248cbbaee6fe83ce3ecaa71995637"
+    },
+    "streets_code_violation_notices-2013": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Streets Dept Code Violation Notices, 2013",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=2013/streets_code_violation_notices.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 141575,
+      "odp:bbox": [
+        -75.273559,
+        39.888093,
+        -74.961947,
+        40.136806
+      ],
+      "odp:content_hash": "1303869045614794459236660:141575",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 4805623,
+      "file:checksum": "1220ffcb920e8ace771110fee24e14362f014043f3a5cb204b73bcd9c79ad4b98e91"
+    },
+    "streets_code_violation_notices-2014": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Streets Dept Code Violation Notices, 2014",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=2014/streets_code_violation_notices.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 104704,
+      "odp:bbox": [
+        -75.273629,
+        39.890448,
+        -74.96366,
+        40.129873
+      ],
+      "odp:content_hash": "967636124164931692612631:104704",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 3723885,
+      "file:checksum": "12202ac12d68041941422dd0a68f20e74b4caff4ba95badb5af4e74423851bff2ef2"
+    },
+    "streets_code_violation_notices-2015": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Streets Dept Code Violation Notices, 2015",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=2015/streets_code_violation_notices.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 78459,
+      "odp:bbox": [
+        -75.273629,
+        39.891201,
+        -74.964759,
+        40.129501
+      ],
+      "odp:content_hash": "724638513958562048866291:78459",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 2477491,
+      "file:checksum": "1220b643a921664ab1511fee791f7a563f90430d0e52817a7bdc241e62f77aa7fe16"
+    },
+    "streets_code_violation_notices-2016": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Streets Dept Code Violation Notices, 2016",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=2016/streets_code_violation_notices.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 62235,
+      "odp:bbox": [
+        -75.271999,
+        39.894614,
+        -74.963179,
+        40.129349
+      ],
+      "odp:content_hash": "573028009446094209622659:62235",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 1,
+      "odp:emptied_geometries": 0,
+      "file:size": 1919571,
+      "file:checksum": "12200b67a23d1cf7ff35479c5e145cb13743cd8aa7efbda6874e744dc6281c659d46"
+    },
+    "streets_code_violation_notices-2017": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Streets Dept Code Violation Notices, 2017",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=2017/streets_code_violation_notices.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 68611,
+      "odp:bbox": [
+        -75.273629,
+        39.897804,
+        -74.962593,
+        40.131854
+      ],
+      "odp:content_hash": "633816392857586136518704:68611",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 2179583,
+      "file:checksum": "12204e3fc86d366dd72fd825810d2944fbe9df7bdb8bd6a3a2839aecf98185b2f0ff"
+    },
+    "streets_code_violation_notices-2018": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Streets Dept Code Violation Notices, 2018",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=2018/streets_code_violation_notices.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 34470,
+      "odp:bbox": [
+        -75.271397,
+        39.897749,
+        -74.964708,
+        40.130394
+      ],
+      "odp:content_hash": "317674214472182894347900:34470",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 1148541,
+      "file:checksum": "12200c882bc7b21f53297801a0a63b49f138ad1e60ae1c1ea8027fe82f72e71ee348"
+    },
+    "streets_code_violation_notices-2019": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Streets Dept Code Violation Notices, 2019",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=2019/streets_code_violation_notices.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 25303,
+      "odp:bbox": [
+        -75.273559,
+        39.897625,
+        -74.962996,
+        40.128978
+      ],
+      "odp:content_hash": "234804591971648873848002:25303",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 1029834,
+      "file:checksum": "1220c42860ff2ed23e91b40220c51c143c3247ce20412cb4208e21472440e7d95630"
+    },
+    "streets_code_violation_notices-2020": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Streets Dept Code Violation Notices, 2020",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=2020/streets_code_violation_notices.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 45661,
+      "odp:bbox": [
+        -75.274434,
+        39.893946,
+        -74.959302,
+        40.129233
+      ],
+      "odp:content_hash": "420623502848295172251710:45661",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 1687502,
+      "file:checksum": "12205cef9883d74d90676e54601fb148710123036789519f59733d88601f2a35d506"
+    },
+    "streets_code_violation_notices-2021": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Streets Dept Code Violation Notices, 2021",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=2021/streets_code_violation_notices.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 70660,
+      "odp:bbox": [
+        -75.274434,
+        39.891433,
+        -74.963975,
+        40.128646
+      ],
+      "odp:content_hash": "650619689398590719702995:70660",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 2381605,
+      "file:checksum": "12203f2a029de800bda0d65c1659951270bb41a28e91802632d703c598251c82051d"
+    },
+    "streets_code_violation_notices-2022": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Streets Dept Code Violation Notices, 2022",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=2022/streets_code_violation_notices.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 74684,
+      "odp:bbox": [
+        -75.274434,
+        39.891201,
+        -74.964239,
+        40.13458
+      ],
+      "odp:content_hash": "688955351509961480959410:74684",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 2541760,
+      "file:checksum": "122094cfa93bbd5329f3265fa5cde3974b336bf4358ce959de1b65805875edf77bc6"
+    },
+    "streets_code_violation_notices-2023": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Streets Dept Code Violation Notices, 2023",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=2023/streets_code_violation_notices.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 69259,
+      "odp:bbox": [
+        -75.274434,
+        39.893211,
+        -74.964547,
+        40.132887
+      ],
+      "odp:content_hash": "638014493564009150366885:69259",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 2455304,
+      "file:checksum": "1220c27cca591856c3fbc07898f93003e49cc56d84fcb4171d8ae711a7bc45892da5"
+    },
+    "streets_code_violation_notices-2024": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Streets Dept Code Violation Notices, 2024",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=2024/streets_code_violation_notices.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 77930,
+      "odp:bbox": [
+        -75.272892,
+        39.893946,
+        -74.959288,
+        40.135253
+      ],
+      "odp:content_hash": "720247029658914964732547:77930",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 1,
+      "odp:emptied_geometries": 0,
+      "file:size": 2685700,
+      "file:checksum": "122086a0b4604cb81460ba080f8d455ea9a4ed5440b9401322e3d51ed7e6ce5c58b6"
+    },
+    "streets_code_violation_notices-2025": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Streets Dept Code Violation Notices, 2025",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=2025/streets_code_violation_notices.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 115095,
+      "odp:bbox": [
+        -75.27572,
+        39.890864,
+        -74.962975,
+        40.132242
+      ],
+      "odp:content_hash": "1058463304127076970398323:115095",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 4046651,
+      "file:checksum": "122076cd2956be381f220cf63186ff1056fd857fff3402ca493406f10bb151218b11"
+    },
+    "streets_code_violation_notices-2026": {
+      "type": "application/vnd.apache.parquet",
+      "title": "Streets Dept Code Violation Notices, 2026",
+      "roles": [
+        "data"
+      ],
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=2026/streets_code_violation_notices.parquet",
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 167756,
+      "odp:bbox": [
+        -75.27572,
+        39.893538,
+        -74.959302,
+        40.134698
+      ],
+      "odp:content_hash": "1549597205540854171358045:167756",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 5361684,
+      "file:checksum": "1220ab045902fc3815f4ecce644ccc5a55fa31a27279fb2ae57d7417ec70a7d8bfa9"
+    },
+    "thumbnail": {
+      "href": "./streets_code_violation_notices.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 147523,
+      "file:checksum": "1220efd4c846df0c7ad7bab8a438a8aa3ac095e73c7a985df7d1e1ae2b33b8876c79",
+      "title": "Streets Dept Code Violation Notices thumbnail"
     }
   },
   "partition:scheme": "hive",
@@ -152,5 +597,98 @@
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "streets_code_violation_notices"
-  ]
+  ],
+  "version": "2026-12-19",
+  "updated": "2026-12-19T17:48:28Z",
+  "odp:source_updated": null,
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/streets-code-violation-notices/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int64"
+    },
+    {
+      "name": "ticket_number",
+      "type": "string"
+    },
+    {
+      "name": "property_based",
+      "type": "int16"
+    },
+    {
+      "name": "violation_type",
+      "type": "int32"
+    },
+    {
+      "name": "violation_code",
+      "type": "string"
+    },
+    {
+      "name": "violation_description",
+      "type": "string"
+    },
+    {
+      "name": "fine_amount",
+      "type": "double"
+    },
+    {
+      "name": "warning",
+      "type": "int16"
+    },
+    {
+      "name": "voided",
+      "type": "int16"
+    },
+    {
+      "name": "date_added",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "issued",
+      "type": "int16"
+    },
+    {
+      "name": "comments",
+      "type": "string"
+    },
+    {
+      "name": "evidence_found",
+      "type": "int16"
+    },
+    {
+      "name": "st_name",
+      "type": "string"
+    },
+    {
+      "name": "l_hundred",
+      "type": "int32"
+    },
+    {
+      "name": "r_hundred",
+      "type": "int32"
+    },
+    {
+      "name": "seg_id",
+      "type": "int32"
+    },
+    {
+      "name": "gdb_geomattr_data",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int32"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "partition:file_count": 18,
+  "table:row_count": 1422605
 }

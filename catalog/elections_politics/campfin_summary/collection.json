@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Campaign Finance: Summary of each filer",
   "description": "Campaign finance reports from 2019 to the present, filed by candidates and political committees for Philadelphia elections, about their contributions, expenditures and debt. This collection holds the summary of each filer table.\n\nSource: [Campaign Finance: Summary of each filer](https://opendataphilly.org/datasets/campaign-finance-reports/) on OpenDataPhilly.",
@@ -44,8 +45,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-19T18:14:59Z",
+          "2026-12-19T18:14:59Z"
         ]
       ]
     }
@@ -100,7 +101,17 @@
       "title": "Campaign Finance: Summary of each filer",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": "2026-12-19T18:14:59Z",
+      "table:row_count": 2791,
+      "odp:content_hash": "25648314579213318485292:2791",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 177922,
+      "file:checksum": "1220d9b2dd39ecbd3c6e9eb2698b0964d5934787803812cc937f22389911d87c7124"
     },
     "documentation": {
       "href": "./README.md",
@@ -109,5 +120,197 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-19",
+  "updated": "2026-12-19T17:48:28Z",
+  "odp:source_updated": "2026-12-19T18:14:59Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/campaign-finance-reports/",
+  "table:columns": [
+    {
+      "name": "the_geom",
+      "type": "string"
+    },
+    {
+      "name": "cartodb_id",
+      "type": "int64"
+    },
+    {
+      "name": "the_geom_webmercator",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "filer_id",
+      "type": "int64"
+    },
+    {
+      "name": "filer_name",
+      "type": "string"
+    },
+    {
+      "name": "filer_type",
+      "type": "string"
+    },
+    {
+      "name": "filer_local_flag",
+      "type": "int64"
+    },
+    {
+      "name": "filer_local_flag_desc",
+      "type": "string"
+    },
+    {
+      "name": "report_year",
+      "type": "double"
+    },
+    {
+      "name": "filer_state",
+      "type": "string"
+    },
+    {
+      "name": "filer_city",
+      "type": "string"
+    },
+    {
+      "name": "filer_zip",
+      "type": "string"
+    },
+    {
+      "name": "filer_actv_cand_flag",
+      "type": "string"
+    },
+    {
+      "name": "filer_actv_city_cand_flag",
+      "type": "string"
+    },
+    {
+      "name": "filer_actv_city_cand_desg_flag",
+      "type": "string"
+    },
+    {
+      "name": "filer_candidate_name",
+      "type": "string"
+    },
+    {
+      "name": "candidate_office",
+      "type": "string"
+    },
+    {
+      "name": "office_level",
+      "type": "string"
+    },
+    {
+      "name": "candidate_party",
+      "type": "string"
+    },
+    {
+      "name": "candidate_district_num",
+      "type": "int64"
+    },
+    {
+      "name": "candidate_district_name",
+      "type": "string"
+    },
+    {
+      "name": "candidate_incumbency",
+      "type": "string"
+    },
+    {
+      "name": "candidate_election_outcome",
+      "type": "string"
+    },
+    {
+      "name": "candidate_endorsement",
+      "type": "string"
+    },
+    {
+      "name": "filer_type_review_status",
+      "type": "string"
+    },
+    {
+      "name": "first_report_id",
+      "type": "int64"
+    },
+    {
+      "name": "first_report_date",
+      "type": "timestamp[us, tz=Etc/UTC]"
+    },
+    {
+      "name": "beginning_cash_balance",
+      "type": "double"
+    },
+    {
+      "name": "last_report_id",
+      "type": "int64"
+    },
+    {
+      "name": "last_report_date",
+      "type": "timestamp[us, tz=Etc/UTC]"
+    },
+    {
+      "name": "ending_cash_balance",
+      "type": "double"
+    },
+    {
+      "name": "ending_unpaid_debts",
+      "type": "double"
+    },
+    {
+      "name": "sum_itmz_monetary_contribution",
+      "type": "double"
+    },
+    {
+      "name": "sum_itmz_inkind_contribution",
+      "type": "double"
+    },
+    {
+      "name": "sum_utmz_monetary_contribution",
+      "type": "double"
+    },
+    {
+      "name": "sum_utmz_inkind_contribution",
+      "type": "double"
+    },
+    {
+      "name": "total_monetary_contribution",
+      "type": "double"
+    },
+    {
+      "name": "total_in_kind_donations",
+      "type": "double"
+    },
+    {
+      "name": "total_contributions",
+      "type": "double"
+    },
+    {
+      "name": "total_expenditures",
+      "type": "double"
+    },
+    {
+      "name": "num_contributions",
+      "type": "int64"
+    },
+    {
+      "name": "num_expenditures",
+      "type": "int64"
+    },
+    {
+      "name": "num_digital_filings",
+      "type": "int64"
+    },
+    {
+      "name": "num_paper_filings",
+      "type": "int64"
+    },
+    {
+      "name": "is_terminated_year",
+      "type": "bool"
+    }
+  ],
+  "table:row_count": 2791
 }
