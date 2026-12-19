@@ -136,12 +136,6 @@
     },
     {
       "rel": "child",
-      "href": "./li_board_decisions/collection.json",
-      "type": "application/json",
-      "title": "L&I Board Decisions"
-    },
-    {
-      "rel": "child",
       "href": "./li_court_appeals/collection.json",
       "type": "application/json",
       "title": "L&I Court Appeals"

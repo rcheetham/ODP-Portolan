@@ -21,6 +21,5 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [Licenses and Inspections Complaints](li_complaints/README.md) | `li_complaints` | [AGENTS.md](li_complaints/AGENTS.md) |
 | [Licenses and Inspections Clean and Seal](li_clean_seal/README.md) | `li_clean_seal` | [AGENTS.md](li_clean_seal/AGENTS.md) |
 | [L&I Appeals](li_appeals/README.md) | `li_appeals` | [AGENTS.md](li_appeals/AGENTS.md) |
-| [L&I Board Decisions](li_board_decisions/README.md) | `li_board_decisions` | [AGENTS.md](li_board_decisions/AGENTS.md) |
 | [L&I Court Appeals](li_court_appeals/README.md) | `li_court_appeals` | [AGENTS.md](li_court_appeals/AGENTS.md) |
 | [Licenses and Inspections Trade Licenses](li_trade_licenses/README.md) | `li_trade_licenses` | [AGENTS.md](li_trade_licenses/AGENTS.md) |

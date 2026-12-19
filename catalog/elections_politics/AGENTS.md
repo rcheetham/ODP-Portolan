@@ -10,8 +10,6 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [Voter Election Registration and Turnout (by ward)](election_turnout_ward/README.md) | `election_turnout_ward` | [AGENTS.md](election_turnout_ward/AGENTS.md) |
 | [Voter Election Registration and Turnout (top and bottom wards)](election_turnout_ward_rank_5/README.md) | `election_turnout_ward_rank_5` | [AGENTS.md](election_turnout_ward_rank_5/AGENTS.md) |
 | [Voter Election Registration and Turnout (by division)](election_turnout_division/README.md) | `election_turnout_division` | [AGENTS.md](election_turnout_division/AGENTS.md) |
-| [Campaign Finance: All transactions](campfin_transactions/README.md) | `campfin_transactions` | [AGENTS.md](campfin_transactions/AGENTS.md) |
-| [Campaign Finance: Contributions](campfin_contributions/README.md) | `campfin_contributions` | [AGENTS.md](campfin_contributions/AGENTS.md) |
 | [Campaign Finance: Expenditures](campfin_expenditures/README.md) | `campfin_expenditures` | [AGENTS.md](campfin_expenditures/AGENTS.md) |
 | [Campaign Finance: Unpaid debts](campfin_unpaid_debts/README.md) | `campfin_unpaid_debts` | [AGENTS.md](campfin_unpaid_debts/AGENTS.md) |
 | [Campaign Finance: Balances](campfin_balances/README.md) | `campfin_balances` | [AGENTS.md](campfin_balances/AGENTS.md) |

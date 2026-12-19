@@ -70,18 +70,6 @@
     },
     {
       "rel": "child",
-      "href": "./campfin_transactions/collection.json",
-      "type": "application/json",
-      "title": "Campaign Finance: All transactions"
-    },
-    {
-      "rel": "child",
-      "href": "./campfin_contributions/collection.json",
-      "type": "application/json",
-      "title": "Campaign Finance: Contributions"
-    },
-    {
-      "rel": "child",
       "href": "./campfin_expenditures/collection.json",
       "type": "application/json",
       "title": "Campaign Finance: Expenditures"

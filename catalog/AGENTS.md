@@ -295,7 +295,6 @@ below are tables with no geometry and no PMTiles.
 | `li_complaints` | `land_use_zoning/li_complaints` | Point | Which properties get complaints to L&I, and for what? |
 | `li_clean_seal` | `land_use_zoning/li_clean_seal` | Point | Which properties did the L&I Clean & Seal Unit clean and seal? |
 | `li_appeals` | `land_use_zoning/li_appeals` | Point | Which properties have appeals of L&I violations or permit refusals? |
-| `li_board_decisions` | `land_use_zoning/li_board_decisions` | None | What did the appeal boards decide on an appeal? |
 | `li_court_appeals` | `land_use_zoning/li_court_appeals` | None | Which appeals went to court, and what was the result? |
 | `li_trade_licenses` | `land_use_zoning/li_trade_licenses` | None | Who holds a trade license, and is it current? |
 | `li_com_act_licenses` | `economy/li_com_act_licenses` | None | Which entities hold a Commercial Activity License? |
@@ -303,8 +302,6 @@ below are tables with no geometry and no PMTiles.
 | `streets_code_violation_notices` | `environment/streets_code_violation_notices` | Point | Where does the Streets Department issue code violation notices, and for what? |
 | `pwd_inlets` | `environment/pwd_inlets` | Point | Where are the stormwater and wastewater inlets? |
 | `big_belly_trash_bin_usage` | `environment/big_belly_trash_bin_usage` | None | How full do the Big Belly trash bins get, and how often? |
-| `campfin_transactions` | `elections_politics/campfin_transactions` | None | Who gave and spent money in Philadelphia elections? |
-| `campfin_contributions` | `elections_politics/campfin_contributions` | None | Who contributed to which campaigns? |
 | `campfin_expenditures` | `elections_politics/campfin_expenditures` | None | What did campaigns spend money on? |
 | `campfin_unpaid_debts` | `elections_politics/campfin_unpaid_debts` | None | Which campaigns carry unpaid debt? |
 | `campfin_balances` | `elections_politics/campfin_balances` | None | What balance did each filer report for a cycle? |
