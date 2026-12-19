@@ -102,5 +102,8 @@ Historic streams and the street tree inventory. The datasets are listed under [E
 | [Water Department Grants Disbursed](pwd_soak_it_up_sites/README.md) | `pwd_soak_it_up_sites` | [AGENTS.md](pwd_soak_it_up_sites/AGENTS.md) |
 | [Watercourses Designated for Protection (lines)](watercourses_protected_lines/README.md) | `watercourses_protected_lines` | [AGENTS.md](watercourses_protected_lines/AGENTS.md) |
 | [Watercourses Designated for Protection (polygons)](watercourses_protected_polygons/README.md) | `watercourses_protected_polygons` | [AGENTS.md](watercourses_protected_polygons/AGENTS.md) |
+| [PA Municipal Waste Operations](pa_municipal_waste_operations/README.md) | `pa_municipal_waste_operations` | [AGENTS.md](pa_municipal_waste_operations/AGENTS.md) |
+| [PA Residual Waste Operations](pa_residual_waste_operations/README.md) | `pa_residual_waste_operations` | [AGENTS.md](pa_residual_waste_operations/AGENTS.md) |
+| [Air Quality Index Days](air_quality_index_days/README.md) | `air_quality_index_days` | [AGENTS.md](air_quality_index_days/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

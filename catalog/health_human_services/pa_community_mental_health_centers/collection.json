@@ -1,0 +1,143 @@
+{
+  "type": "Collection",
+  "id": "pa_community_mental_health_centers",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "PA Community Mental Health Centers",
+  "description": "The PA Community Mental Health Centers a database of facilities that provide prevention, treatment, and rehabilitation mental health service, sometimes organized as a practical alternative to the largely custodial care given in mental hospitals. When possible, efforts were made to confirm the rooftop location of each community mental health center.\n\nSource: [PA Community Mental Health Centers](https://opendataphilly.org/datasets/pa-doh-community-mental-health-facilities/) on OpenDataPhilly.",
+  "keywords": [
+    "Health / Human Services"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "Pennsylvania Department of Health",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.health.pa.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Health and Human Services"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=DOH_CommunityMentalHealthCenters202509.xml",
+      "title": "PASDA metadata, use constraints"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.pasda.psu.edu/json/DOH_CommunityMentalHealthCenters202509.geojson",
+      "type": "text/html",
+      "title": "Source GeoJSON file"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/pa-doh-community-mental-health-facilities/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/health_human_services/pa_community_mental_health_centers/pa_community_mental_health_centers.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "pa_community_mental_health_centers"
+      ]
+    }
+  ],
+  "assets": {
+    "pa_community_mental_health_centers": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/health_human_services/pa_community_mental_health_centers/pa_community_mental_health_centers.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "PA Community Mental Health Centers",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "pa_community_mental_health_centers-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/health_human_services/pa_community_mental_health_centers/pa_community_mental_health_centers.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "pa_community_mental_health_centers (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "pa_community_mental_health_centers"
+  ]
+}

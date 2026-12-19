@@ -619,6 +619,24 @@
       "href": "./watercourses_protected_polygons/collection.json",
       "type": "application/json",
       "title": "Watercourses Designated for Protection (polygons)"
+    },
+    {
+      "rel": "child",
+      "href": "./pa_municipal_waste_operations/collection.json",
+      "type": "application/json",
+      "title": "PA Municipal Waste Operations"
+    },
+    {
+      "rel": "child",
+      "href": "./pa_residual_waste_operations/collection.json",
+      "type": "application/json",
+      "title": "PA Residual Waste Operations"
+    },
+    {
+      "rel": "child",
+      "href": "./air_quality_index_days/collection.json",
+      "type": "application/json",
+      "title": "Air Quality Index Days"
     }
   ],
   "updated": "2026-12-19T17:48:28Z"

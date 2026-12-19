@@ -1,0 +1,34 @@
+{
+  "version": 8,
+  "name": "Simple Style",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../pa_municipalities.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 14
+    }
+  },
+  "layers": [
+    {
+      "id": "pa_municipalities-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "pa_municipalities",
+      "paint": {
+        "fill-color": "#4c78a8",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "pa_municipalities-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "pa_municipalities",
+      "paint": {
+        "line-color": "#023047",
+        "line-width": 1
+      }
+    }
+  ]
+}

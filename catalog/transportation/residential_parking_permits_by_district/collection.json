@@ -1,0 +1,113 @@
+{
+  "type": "Collection",
+  "id": "residential_parking_permits_by_district",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "title": "Active Residential Parking Permits by District",
+  "description": "The number of active residential parking permits in each residential permit parking district.\n\nSource: [Active Residential Parking Permits by District](https://opendataphilly.org/datasets/active-residential-parking-permits-by-district/) on OpenDataPhilly.",
+  "keywords": [
+    "Transportation"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Transportation"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://phl.carto.com/api/v2/sql?q=SELECT%20*%20FROM%20active_residential_parking_permits_by_district",
+      "type": "text/html",
+      "title": "Source Carto table: active_residential_parking_permits_by_district"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/active-residential-parking-permits-by-district/",
+      "type": "text/html",
+      "title": "Original source"
+    }
+  ],
+  "assets": {
+    "residential_parking_permits_by_district": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/residential_parking_permits_by_district/residential_parking_permits_by_district.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Active Residential Parking Permits by District",
+      "roles": [
+        "data"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  }
+}

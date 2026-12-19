@@ -127,6 +127,14 @@
       "frequency_source": "https://opendataphilly.org/datasets/air-monitoring-stations/",
       "min_days": 7
     },
+    "air_quality_index_days": {
+      "kind": "table",
+      "update_frequency": "annually",
+      "frequency_source": "https://opendataphilly.org/datasets/air-quality-index-days/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "air_quality_index_days"
+    },
     "ams_latest_readings": {
       "service": "LATEST_CORE_SITE_READINGS",
       "kind": "layer",
@@ -1582,6 +1590,168 @@
       "frequency_source": "https://opendataphilly.org/datasets/phillystat360-overdose-deaths-by-zip/",
       "min_days": 7
     },
+    "pa_ambulatory_surgical_centers": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pa-doh-ambulatory-surgical-centers/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://www.pasda.psu.edu/json/DOH_Ambulatory_Surgery_Centers202509.geojson",
+      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/DOH_Ambulatory_Surgery_Centers\\d{4}_?\\d\\d\\.geojson"
+    },
+    "pa_birth_centers": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pa-doh-birth-centers/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://www.pasda.psu.edu/json/DOH_BirthCenters202609.geojson",
+      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/DOH_BirthCenters\\d{4}_?\\d\\d\\.geojson"
+    },
+    "pa_community_mental_health_centers": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pa-doh-community-mental-health-facilities/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://www.pasda.psu.edu/json/DOH_CommunityMentalHealthCenters202509.geojson",
+      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/DOH_CommunityMentalHealthCenters\\d{4}_?\\d\\d\\.geojson"
+    },
+    "pa_congressional_districts": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pa-dot-congressional-districts/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://www.pasda.psu.edu/json/PaCongressional2026_10.geojson",
+      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/PaCongressional\\d{4}_?\\d\\d\\.geojson"
+    },
+    "pa_drug_alcohol_treatment": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pa-doh-drug-alcohol-treatment-facilities/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://www.pasda.psu.edu/json/DOH_DrugAlcoholTreatmentFacilities202512.geojson",
+      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/DOH_DrugAlcoholTreatmentFacilities\\d{4}_?\\d\\d\\.geojson"
+    },
+    "pa_home_health_agencies": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pa-doh-home-health-agencies/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://www.pasda.psu.edu/json/DOH_HomeHealthAgencies202512.geojson",
+      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/DOH_HomeHealthAgencies\\d{4}_?\\d\\d\\.geojson"
+    },
+    "pa_hospices": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pa-doh-hospices/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://www.pasda.psu.edu/json/DOH_Hospices202609.geojson",
+      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/DOH_Hospices\\d{4}_?\\d\\d\\.geojson"
+    },
+    "pa_hospitals": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pa-doh-hospitals/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://www.pasda.psu.edu/json/DOH_Hospitals202511.geojson",
+      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/DOH_Hospitals\\d{4}_?\\d\\d\\.geojson"
+    },
+    "pa_house_districts": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pa-dot-state-house-of-representatives-districts/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://www.pasda.psu.edu/json/PaHouse2026_10.geojson",
+      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/PaHouse\\d{4}_?\\d\\d\\.geojson"
+    },
+    "pa_intermediate_care_facilities": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pa-doh-intermediate-care-facilities/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://www.pasda.psu.edu/json/DOH_IntermediateCareFacilities202609.geojson",
+      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/DOH_IntermediateCareFacilities\\d{4}_?\\d\\d\\.geojson"
+    },
+    "pa_medical_marijuana_dispensaries": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pa-doh-medical-marijuana-dispensaries/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://www.pasda.psu.edu/json/DOH_MedicalMarijuanaDispensaries202501.geojson",
+      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/DOH_MedicalMarijuanaDispensaries\\d{4}_?\\d\\d\\.geojson"
+    },
+    "pa_municipal_waste_operations": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pa-dep-municipal-waste-operations/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://www.pasda.psu.edu/json/MunicipalWasteOperations2026_10.geojson",
+      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/MunicipalWasteOperations\\d{4}_?\\d\\d\\.geojson"
+    },
+    "pa_municipalities": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pa-dot-municipality-boundaries/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://www.pasda.psu.edu/json/PaMunicipalities2026_10.geojson",
+      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/PaMunicipalities\\d{4}_?\\d\\d\\.geojson"
+    },
+    "pa_nursing_homes": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pa-doh-nursing-homes/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://www.pasda.psu.edu/json/DOH_NursingHome202609.geojson",
+      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/DOH_NursingHome\\d{4}_?\\d\\d\\.geojson"
+    },
+    "pa_physical_speech_therapy": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pa-doh-physical-speech-therapy-facilities/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://www.pasda.psu.edu/json/DOH_PhysicalSpeechTherapyFacilities202512.geojson",
+      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/DOH_PhysicalSpeechTherapyFacilities\\d{4}_?\\d\\d\\.geojson"
+    },
+    "pa_psychiatric_residential_treatment": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pa-doh-psychiatric-residential-treatment-facilities/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://www.pasda.psu.edu/json/DOH_PsychiatricResidentialTreatFacilities202512.geojson",
+      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/DOH_PsychiatricResidentialTreatFacilities\\d{4}_?\\d\\d\\.geojson"
+    },
+    "pa_residual_waste_operations": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pa-dep-residual-waste-operations/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://www.pasda.psu.edu/json/ResidualWasteOperations2026_10.geojson",
+      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/ResidualWasteOperations\\d{4}_?\\d\\d\\.geojson"
+    },
+    "pa_senate_districts": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pa-dot-state-senate-districts/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://www.pasda.psu.edu/json/PaSenatorial2026_10.geojson",
+      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/PaSenatorial\\d{4}_?\\d\\d\\.geojson"
+    },
     "pac_complaints_2009_2012": {
       "service": "PAC_Complaints_2009_2012",
       "kind": "layer",
@@ -2123,6 +2293,14 @@
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/registered-community-gardens/",
       "min_days": 7
+    },
+    "residential_parking_permits_by_district": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/active-residential-parking-permits-by-district/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "active_residential_parking_permits_by_district"
     },
     "ryan_white_hiv_treatment_centers": {
       "service": "RW_HIV_Treatment_Centers",

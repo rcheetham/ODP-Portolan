@@ -283,6 +283,78 @@
       "href": "./ppr_playstreets_centerline/collection.json",
       "type": "application/json",
       "title": "PPR Playstreets Locations (street segments)"
+    },
+    {
+      "rel": "child",
+      "href": "./pa_ambulatory_surgical_centers/collection.json",
+      "type": "application/json",
+      "title": "PA Ambulatory Surgical Centers"
+    },
+    {
+      "rel": "child",
+      "href": "./pa_birth_centers/collection.json",
+      "type": "application/json",
+      "title": "PA Birth Centers"
+    },
+    {
+      "rel": "child",
+      "href": "./pa_community_mental_health_centers/collection.json",
+      "type": "application/json",
+      "title": "PA Community Mental Health Centers"
+    },
+    {
+      "rel": "child",
+      "href": "./pa_drug_alcohol_treatment/collection.json",
+      "type": "application/json",
+      "title": "PA Drug Alcohol Treatment Facilities"
+    },
+    {
+      "rel": "child",
+      "href": "./pa_home_health_agencies/collection.json",
+      "type": "application/json",
+      "title": "PA Home Health Agencies"
+    },
+    {
+      "rel": "child",
+      "href": "./pa_hospices/collection.json",
+      "type": "application/json",
+      "title": "PA Hospices"
+    },
+    {
+      "rel": "child",
+      "href": "./pa_hospitals/collection.json",
+      "type": "application/json",
+      "title": "PA Hospitals"
+    },
+    {
+      "rel": "child",
+      "href": "./pa_intermediate_care_facilities/collection.json",
+      "type": "application/json",
+      "title": "PA Intermediate Care Facilities"
+    },
+    {
+      "rel": "child",
+      "href": "./pa_medical_marijuana_dispensaries/collection.json",
+      "type": "application/json",
+      "title": "PA Medical Marijuana Dispensaries"
+    },
+    {
+      "rel": "child",
+      "href": "./pa_nursing_homes/collection.json",
+      "type": "application/json",
+      "title": "PA Nursing Homes"
+    },
+    {
+      "rel": "child",
+      "href": "./pa_physical_speech_therapy/collection.json",
+      "type": "application/json",
+      "title": "PA Physical Speech Therapy Facilities"
+    },
+    {
+      "rel": "child",
+      "href": "./pa_psychiatric_residential_treatment/collection.json",
+      "type": "application/json",
+      "title": "PA Psychiatric Residential Treatment Facilities"
     }
   ],
   "updated": "2026-12-18T21:57:53Z"

@@ -103,6 +103,24 @@
       "href": "./campfin_contributions/collection.json",
       "type": "application/json",
       "title": "Campaign Finance: Contributions"
+    },
+    {
+      "rel": "child",
+      "href": "./pa_congressional_districts/collection.json",
+      "type": "application/json",
+      "title": "PA U.S. Congressional Districts"
+    },
+    {
+      "rel": "child",
+      "href": "./pa_house_districts/collection.json",
+      "type": "application/json",
+      "title": "PA State House of Representatives Districts"
+    },
+    {
+      "rel": "child",
+      "href": "./pa_senate_districts/collection.json",
+      "type": "application/json",
+      "title": "PA State Senate Districts"
     }
   ],
   "updated": "2026-12-19T19:59:17Z"

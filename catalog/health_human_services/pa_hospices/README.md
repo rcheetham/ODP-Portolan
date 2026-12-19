@@ -1,0 +1,24 @@
+# PA Hospices
+
+Locations of Pennsylvania hospices, according to the PA Department of Health's quality assurance database. A hospice is a home providing care for the sick or terminally ill.
+
+Source: [PA Hospices](https://opendataphilly.org/datasets/pa-doh-hospices/) on OpenDataPhilly. OpenDataPhilly lists it under: Health / Human Services.
+
+## Versions
+
+- `pa_hospices.parquet` is the current extract. `collection.json` names its version in `version`.
+- Each earlier version stays at `versions/<version>.parquet` and never changes. `collection.json` lists every version with its dates and checksum.
+
+`collection.json` lists the columns in `table:columns`. [AGENTS.md](AGENTS.md) describes them and gives queries.
+
+## Processing Notes
+
+The scheduled refresh extracts each version from the newest GeoJSON release that the OpenDataPhilly record links. The first was https://www.pasda.psu.edu/json/DOH_Hospices202609.geojson. It reprojects the geometry to longitude and latitude (CRS84), repairs invalid geometries, sorts the rows along a Hilbert curve, and builds vector tiles.
+
+## License
+
+Pennsylvania Department of Health publishes this data under its [terms](https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=DOH_Hospices202609.xml).
+
+## Citation
+
+Pennsylvania Department of Health. PA Hospices. Retrieved from [OpenDataPhilly](https://opendataphilly.org/datasets/pa-doh-hospices/). Mirrored on Source Cooperative at [opendataphilly/odp-portolan](https://source.coop/opendataphilly/odp-portolan).

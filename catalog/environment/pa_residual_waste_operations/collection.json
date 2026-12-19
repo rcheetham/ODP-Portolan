@@ -1,0 +1,143 @@
+{
+  "type": "Collection",
+  "id": "pa_residual_waste_operations",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "PA Residual Waste Operations",
+  "description": "Point locations and names of Residual Waste Operations, a PA Department of Environmental Protection primary facility type related to the Waste Management Residual Waste Program. Residual waste is waste generated at an industrial, mining, or wastewater treatment facility.\n\nSource: [PA Residual Waste Operations](https://opendataphilly.org/datasets/pa-dep-residual-waste-operations/) on OpenDataPhilly.",
+  "keywords": [
+    "Environment"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "Pennsylvania Department of Environmental Protection",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.dep.pa.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Environment"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=ResidualWasteOperations2026_10.xml",
+      "title": "PASDA metadata, use constraints"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.pasda.psu.edu/json/ResidualWasteOperations2026_10.geojson",
+      "type": "text/html",
+      "title": "Source GeoJSON file"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/pa-dep-residual-waste-operations/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/pa_residual_waste_operations/pa_residual_waste_operations.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "pa_residual_waste_operations"
+      ]
+    }
+  ],
+  "assets": {
+    "pa_residual_waste_operations": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/pa_residual_waste_operations/pa_residual_waste_operations.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "PA Residual Waste Operations",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "pa_residual_waste_operations-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/pa_residual_waste_operations/pa_residual_waste_operations.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "pa_residual_waste_operations (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "pa_residual_waste_operations"
+  ]
+}

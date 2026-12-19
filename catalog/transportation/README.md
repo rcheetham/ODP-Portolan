@@ -52,5 +52,6 @@ Street centerlines, the bike network, and SEPTA routes, stations, stops and ride
 | [Traffic Districts (boundary lines)](traffic_districts_arc/README.md) | `traffic_districts_arc` | [AGENTS.md](traffic_districts_arc/AGENTS.md) |
 | [Vision Zero High Injury Network](vision_zero_high_injury_network/README.md) | `vision_zero_high_injury_network` | [AGENTS.md](vision_zero_high_injury_network/AGENTS.md) |
 | [Traffic Calming Devices by Hexbins](hex_traffic_calming/README.md) | `hex_traffic_calming` | [AGENTS.md](hex_traffic_calming/AGENTS.md) |
+| [Active Residential Parking Permits by District](residential_parking_permits_by_district/README.md) | `residential_parking_permits_by_district` | [AGENTS.md](residential_parking_permits_by_district/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

@@ -1,0 +1,26 @@
+{
+  "version": 8,
+  "name": "Simple Style",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../pa_medical_marijuana_dispensaries.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 14
+    }
+  },
+  "layers": [
+    {
+      "id": "pa_medical_marijuana_dispensaries-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "pa_medical_marijuana_dispensaries",
+      "paint": {
+        "circle-color": "#2a9d8f",
+        "circle-radius": 4.5,
+        "circle-stroke-color": "#ffffff",
+        "circle-stroke-width": 0.5
+      }
+    }
+  ]
+}

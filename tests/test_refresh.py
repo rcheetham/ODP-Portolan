@@ -324,6 +324,47 @@ due, why = decide("x", WEEKLY, SourceState("x", "u", "2026-10-20T07:00:00Z", 5),
 if due:
     errors.append(f"min_days did not run from the last check: {why}")
 
+# A file: the probe takes the newest jkan link and its Last-Modified time,
+# and reports no row count. decide then goes by the edit time only.
+class Reply:
+    def __init__(self, body=b"", headers=None):
+        self.body, self.headers = body, headers or {}
+    def read(self):
+        return self.body
+    def __enter__(self):
+        return self
+    def __exit__(self, *exc):
+        return False
+
+
+opened = []
+def fake_open(request, timeout=None):
+    url = getattr(request, "full_url", request)
+    opened.append(url)
+    if "opendataphilly-jkan" in url:
+        return Reply(b"url: https://p.org/json/H202501.geojson\nurl: https://p.org/json/H202511.geojson")
+    return Reply(headers={"Last-Modified": "Thu, 06 Nov 2025 17:28:48 GMT"})
+
+
+real_open = arcgis.urllib.request.urlopen
+arcgis.urllib.request.urlopen = fake_open
+try:
+    got = arcgis.probe({"collections": {"f": {
+        "source": "file", "url": "https://p.org/json/H202401.geojson",
+        "jkan_match": r"https://p\.org/json/H\d+\.geojson",
+        "frequency_source": "https://opendataphilly.org/datasets/h/", "min_days": 7}}}, "f")
+finally:
+    arcgis.urllib.request.urlopen = real_open
+if (got.layer_url, got.data_last_edit, got.count) != (
+        "https://p.org/json/H202511.geojson", "2025-11-06T17:28:48Z", None):
+    errors.append(f"file probe: {got}")
+due, why = decide("x", WEEKLY, SourceState("x", "u", "2026-10-09T12:00:00Z", None), counted, {}, NOW)
+if due:
+    errors.append(f"unchanged file was due: {why}")
+due, why = decide("x", WEEKLY, SourceState("x", "u", "2026-10-15T00:00:00Z", None), counted, {}, NOW)
+if not due or "row count" in why:
+    errors.append(f"edited file not due by its edit time: {why}")
+
 # --- yearly collections ---------------------------------------------------
 yearly_sources = {"collections": {"y": {"source": "carto", "table": "t", "mode": "yearly",
                                         "date_col": "d", "edit_col": "e", "min_days": 1}}}

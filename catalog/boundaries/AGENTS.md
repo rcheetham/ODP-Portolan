@@ -44,3 +44,4 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [Police Divisions](police_divisions/README.md) | `police_divisions` | [AGENTS.md](police_divisions/AGENTS.md) |
 | [Parks & Recreation Districts (2018)](ppr_districts_2018/README.md) | `ppr_districts_2018` | [AGENTS.md](ppr_districts_2018/AGENTS.md) |
 | [Parks & Recreation Districts (2011)](ppr_districts_2011/README.md) | `ppr_districts_2011` | [AGENTS.md](ppr_districts_2011/AGENTS.md) |
+| [PA Municipality Boundaries](pa_municipalities/README.md) | `pa_municipalities` | [AGENTS.md](pa_municipalities/AGENTS.md) |

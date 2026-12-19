@@ -319,6 +319,12 @@
       "href": "./hex_traffic_calming/collection.json",
       "type": "application/json",
       "title": "Traffic Calming Devices by Hexbins"
+    },
+    {
+      "rel": "child",
+      "href": "./residential_parking_permits_by_district/collection.json",
+      "type": "application/json",
+      "title": "Active Residential Parking Permits by District"
     }
   ],
   "updated": "2026-12-18T21:57:53Z"

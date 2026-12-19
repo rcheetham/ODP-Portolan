@@ -1,9 +1,20 @@
 # Scheduled refresh
 
 `.github/workflows/refresh.yml` keeps the catalog current with its sources.
-The ArcGIS adapter in `tools/arcgis.py` is the only one so far; the Carto and
-file adapters arrive with the collections that need them. Each change at the source becomes a new version. Every
-earlier version stays readable, and the bucket holds one copy of each.
+`tools/arcgis.py` probes three kinds of source, set by `source` in
+`tools/sources.json`:
+
+| `source` | Probe | Extract |
+|---|---|---|
+| none (ArcGIS) | `editingInfo` and `returnCountOnly` | `portolan extract arcgis` |
+| `carto` | `count(*)` and the newest `edit_col` | `gpio extract carto` |
+| `file` | the `Last-Modified` header. A file has no row count | a download, then `gpio convert geoparquet` |
+
+PASDA puts the release month in each file name. A `file` entry with
+`jkan_match` takes the newest matching link in its OpenDataPhilly record, so
+the refresh follows a new release. Each change at the source becomes a new
+version. Every earlier version stays readable, and the bucket holds one copy
+of each.
 
 ## Layout
 

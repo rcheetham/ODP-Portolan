@@ -382,6 +382,26 @@ below are tables with no geometry and no PMTiles.
 | `ops_grant_service_areas` | `public_safety/ops_grant_service_areas` | Polygon | Which areas do the anti-violence and overdose prevention grants serve? |
 | `hex_traffic_calming` | `transportation/hex_traffic_calming` | Polygon | Where do traffic calming devices cluster? |
 | `clip_vacant_lot_cleanups` | `property/clip_vacant_lot_cleanups` | Polygon | Which vacant lots has CLIP cleaned? |
+| `pa_municipal_waste_operations` | `environment/pa_municipal_waste_operations` | Point | Where are the permitted municipal waste facilities in Pennsylvania? |
+| `pa_residual_waste_operations` | `environment/pa_residual_waste_operations` | Point | Where are the permitted residual waste facilities in Pennsylvania? |
+| `pa_ambulatory_surgical_centers` | `health_human_services/pa_ambulatory_surgical_centers` | Point | Where are the licensed ambulatory surgical centers? |
+| `pa_birth_centers` | `health_human_services/pa_birth_centers` | Point | Where are the licensed birth centers? |
+| `pa_community_mental_health_centers` | `health_human_services/pa_community_mental_health_centers` | Point | Where are the community mental health centers in the state list? |
+| `pa_drug_alcohol_treatment` | `health_human_services/pa_drug_alcohol_treatment` | Point | Where are the licensed drug and alcohol treatment facilities? |
+| `pa_home_health_agencies` | `health_human_services/pa_home_health_agencies` | Point | Where are the licensed home health agencies? |
+| `pa_hospices` | `health_human_services/pa_hospices` | Point | Where are the licensed hospices? |
+| `pa_hospitals` | `health_human_services/pa_hospitals` | Point | Where are the licensed hospitals? |
+| `pa_intermediate_care_facilities` | `health_human_services/pa_intermediate_care_facilities` | Point | Where are the licensed intermediate care facilities? |
+| `pa_medical_marijuana_dispensaries` | `health_human_services/pa_medical_marijuana_dispensaries` | Point | Where are the medical marijuana dispensaries? |
+| `pa_nursing_homes` | `health_human_services/pa_nursing_homes` | Point | Where are the licensed nursing homes? |
+| `pa_physical_speech_therapy` | `health_human_services/pa_physical_speech_therapy` | Point | Where are the licensed physical and speech therapy facilities? |
+| `pa_psychiatric_residential_treatment` | `health_human_services/pa_psychiatric_residential_treatment` | Point | Where are the psychiatric residential treatment facilities? |
+| `pa_congressional_districts` | `elections_politics/pa_congressional_districts` | Polygon | Which U.S. congressional district covers a place in Pennsylvania? |
+| `pa_municipalities` | `boundaries/pa_municipalities` | Polygon | Which Pennsylvania municipality is a place in? |
+| `pa_house_districts` | `elections_politics/pa_house_districts` | Polygon | Which state House district covers a place in Pennsylvania? |
+| `pa_senate_districts` | `elections_politics/pa_senate_districts` | Polygon | Which state Senate district covers a place in Pennsylvania? |
+| `air_quality_index_days` | `environment/air_quality_index_days` | None | How many days a year had good, moderate or unhealthy air? |
+| `residential_parking_permits_by_district` | `transportation/residential_parking_permits_by_district` | None | How many active residential parking permits does each district have? |
 
 A collection's files sit under its path: `<path>/<collection>.parquet`.
 

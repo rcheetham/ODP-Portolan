@@ -102,3 +102,6 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [Water Department Grants Disbursed](pwd_soak_it_up_sites/README.md) | `pwd_soak_it_up_sites` | [AGENTS.md](pwd_soak_it_up_sites/AGENTS.md) |
 | [Watercourses Designated for Protection (lines)](watercourses_protected_lines/README.md) | `watercourses_protected_lines` | [AGENTS.md](watercourses_protected_lines/AGENTS.md) |
 | [Watercourses Designated for Protection (polygons)](watercourses_protected_polygons/README.md) | `watercourses_protected_polygons` | [AGENTS.md](watercourses_protected_polygons/AGENTS.md) |
+| [PA Municipal Waste Operations](pa_municipal_waste_operations/README.md) | `pa_municipal_waste_operations` | [AGENTS.md](pa_municipal_waste_operations/AGENTS.md) |
+| [PA Residual Waste Operations](pa_residual_waste_operations/README.md) | `pa_residual_waste_operations` | [AGENTS.md](pa_residual_waste_operations/AGENTS.md) |
+| [Air Quality Index Days](air_quality_index_days/README.md) | `air_quality_index_days` | [AGENTS.md](air_quality_index_days/AGENTS.md) |

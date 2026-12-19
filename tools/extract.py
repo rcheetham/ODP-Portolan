@@ -5,7 +5,8 @@ The steps repeat the processing the catalog first shipped with, so a refresh
 produces the same shape of file:
 
 1. ``portolan extract arcgis --raw --output-crs EPSG:4326``, or
-   ``gpio extract carto`` for an entry with ``"source": "carto"``. The published
+   ``gpio extract carto`` for an entry with ``"source": "carto"``, or a download
+   and ``gpio convert geoparquet`` for ``"source": "file"``. The published
    files are CRS84, so the refresh writes CRS84 too. The table service goes
    through ``arcgis.fetch_table`` instead (portolan-cli#812).
 2. Repair invalid geometries with ``shapely.make_valid`` and its default
@@ -262,6 +263,33 @@ def cast_columns(path: Path, types: dict) -> None:
     pq.write_table(pa.Table.from_arrays(columns, schema=schema), path, compression="zstd")
 
 
+def download_file(url: str, workdir: Path) -> Path:
+    """Download one GeoJSON file and convert it to GeoParquet."""
+    import json
+    import urllib.request
+
+    import pyarrow.parquet as pq
+
+    src = workdir / "source.geojson"
+    with urllib.request.urlopen(url, timeout=600) as response, src.open("wb") as f:
+        shutil.copyfileobj(response, f)
+    raw = workdir / "raw.parquet"
+    run([tool("gpio"), "convert", "geoparquet", str(src), str(raw), "--skip-hilbert", "--force-2d"])
+    # GDAL names the geometry geom and adds a row number, OGC_FID. The other
+    # sources write geometry and no row number.
+    table = pq.read_table(raw)
+    kept = table.schema.metadata
+    geo = json.loads(kept[b"geo"])
+    old = geo["primary_column"]
+    geo["columns"] = {"geometry": geo["columns"].pop(old)}
+    geo["primary_column"] = "geometry"
+    table = table.drop_columns([c for c in ("OGC_FID",) if c in table.column_names])
+    table = table.rename_columns(["geometry" if n == old else n for n in table.column_names])
+    metadata = {**kept, b"geo": json.dumps(geo).encode()}  # rename_columns drops it
+    pq.write_table(table.replace_schema_metadata(metadata), raw, compression="zstd")
+    return raw
+
+
 def drop_columns(path: Path, names: list[str]) -> None:
     """Rewrite the file without the named columns, as plain Parquet."""
     import pyarrow.parquet as pq
@@ -298,7 +326,11 @@ def extract(collection: str, out: Path, sources: dict | None = None,
 
     with tempfile.TemporaryDirectory(prefix=f"extract-{collection}-") as tmp:
         workdir = Path(tmp)
-        if entry.get("source") == "carto":
+        if entry.get("source") == "file":
+            raw = download_file(url, workdir)
+            repaired, nulls, emptied = repair_geometries(raw, entry.get("envelope"))
+            hilbert_sort(raw, out)
+        elif entry.get("source") == "carto":
             raw = workdir / "raw.parquet"
             # gpio reads a table without geometry as CSV and guesses each type
             # from the first rows. "geojson" makes it read GeoJSON, which keeps
@@ -329,7 +361,8 @@ def extract(collection: str, out: Path, sources: dict | None = None,
 
     after = count()
     rows = row_count(out)
-    if not (before == after == rows):
+    # A file reports no row count before the download, so there is nothing to compare.
+    if before is not None and not (before == after == rows):
         raise RuntimeError(
             f"{collection}: wrote {rows} rows, service reported {before} "
             f"before and {after} after; the source changed mid-extract"

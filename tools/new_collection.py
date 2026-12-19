@@ -28,7 +28,10 @@ and ``geometry`` ("polygon", "line" or "point") for a layer. Optional keys:
     org_url        another ArcGIS org's REST services URL
     layer          the FeatureServer layer number, when it is not 0
     source         "carto" for a Carto table. ``service`` is then the
-                   Carto table name. Default "arcgis".
+                   Carto table name. "file" for one GeoJSON file. ``service``
+                   is then its URL. Default "arcgis".
+    jkan_match     for a file, a regex for its URL in the jkan record. The
+                   newest match is the current release (tools/arcgis.py)
     edit_col       for a Carto table, a timestamp column whose newest value
                    shows new rows. Without it the table is due every min_days.
     mode           "yearly" for a large Carto table or ArcGIS table: one file per year of
@@ -115,6 +118,8 @@ def style(s: dict) -> dict:
 def layer_url(s: dict, default_org: str) -> str:
     if s.get("source") == "carto":
         return f"https://phl.carto.com/api/v2/sql?q=SELECT%20*%20FROM%20{s['service']}"
+    if s.get("source") == "file":
+        return s["service"]
     return f"{s.get('org_url', default_org)}/{s['service']}/FeatureServer/{s.get('layer', 0)}"
 
 
@@ -130,6 +135,7 @@ def collection(s: dict, topic_title: str, default_org: str) -> dict:
         {"rel": "describedby", "href": "./README.md", "type": "text/markdown", "title": "Human-readable documentation"},
         {"rel": "via", "href": layer_url(s, default_org), "type": "text/html",
          "title": (f"Source Carto table: {s['service']}" if s.get("source") == "carto"
+                   else "Source GeoJSON file" if s.get("source") == "file"
                    else f"Source ArcGIS {s['kind']}: {s['service']}")},
         {"rel": "via", "href": s["source_page"], "type": "text/html", "title": "Original source"},
     ]
@@ -191,6 +197,8 @@ def readme(s: dict) -> str:
     note = s.get("license_note", f"{producer['name']} publishes this data under its [terms]({lic['href']}).")
     citation = s.get("citation", f"{producer['name']}. {s['title']}. Retrieved from [OpenDataPhilly]({s['source_page']}).")
     origin = (f"`{s['service']}` table on the City's Carto SQL API" if s.get("source") == "carto"
+              else (f"newest GeoJSON release that the OpenDataPhilly record links. The first was {s['service']}"
+                    if s.get("jkan_match") else f"GeoJSON file at {s['service']}") if s.get("source") == "file"
               else f"{s['service']} ArcGIS {'FeatureServer' if s['kind'] == 'layer' else 'table'}")
     steps = (" It reprojects the geometry to longitude and latitude (CRS84), repairs invalid geometries, "
              "sorts the rows along a Hilbert curve, and builds vector tiles.") if s["kind"] == "layer" else ""
@@ -428,7 +436,9 @@ def main() -> int:
             entry["org_url"] = s["org_url"]
         if s.get("source") == "carto":
             entry.update(source="carto", table=entry.pop("service"))
-        for key in ("edit_col", "mode", "date_col", "layer", "geojson"):
+        if s.get("source") == "file":
+            entry.update(source="file", url=entry.pop("service"))
+        for key in ("edit_col", "mode", "date_col", "layer", "geojson", "jkan_match"):
             if key in s:
                 entry[key] = s[key]
         sources["collections"][s["id"]] = entry

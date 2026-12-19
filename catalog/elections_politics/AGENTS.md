@@ -16,3 +16,6 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [Campaign Finance: Summary of each filer](campfin_summary/README.md) | `campfin_summary` | [AGENTS.md](campfin_summary/AGENTS.md) |
 | [Campaign Finance: All transactions](campfin_transactions/README.md) | `campfin_transactions` | [AGENTS.md](campfin_transactions/AGENTS.md) |
 | [Campaign Finance: Contributions](campfin_contributions/README.md) | `campfin_contributions` | [AGENTS.md](campfin_contributions/AGENTS.md) |
+| [PA U.S. Congressional Districts](pa_congressional_districts/README.md) | `pa_congressional_districts` | [AGENTS.md](pa_congressional_districts/AGENTS.md) |
+| [PA State House of Representatives Districts](pa_house_districts/README.md) | `pa_house_districts` | [AGENTS.md](pa_house_districts/AGENTS.md) |
+| [PA State Senate Districts](pa_senate_districts/README.md) | `pa_senate_districts` | [AGENTS.md](pa_senate_districts/AGENTS.md) |

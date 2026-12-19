@@ -271,6 +271,12 @@
       "href": "./ppr_districts_2011/collection.json",
       "type": "application/json",
       "title": "Parks & Recreation Districts (2011)"
+    },
+    {
+      "rel": "child",
+      "href": "./pa_municipalities/collection.json",
+      "type": "application/json",
+      "title": "PA Municipality Boundaries"
     }
   ],
   "updated": "2026-12-18T21:57:53Z"

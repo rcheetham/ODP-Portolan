@@ -87,8 +87,10 @@ def decide(collection: str, entry: dict, probe: arcgis.SourceState,
         state.get(collection, {}).get("source_updated"),
     ]), default=None)
     # Carto records no edit time, so a changed row count is also an edit.
+    # A file reports no row count, so only its edit time decides.
     old_count = current.get("table:row_count", probe.count)
-    if known and probe.data_last_edit <= known and probe.count == old_count:
+    count = old_count if probe.count is None else probe.count
+    if known and probe.data_last_edit <= known and count == old_count:
         return False, f"source unchanged since {known}"
     # min_days runs from the last check, so a source that always reports a
     # new edit time is extracted once per min_days, not daily.
@@ -98,8 +100,8 @@ def decide(collection: str, entry: dict, probe: arcgis.SourceState,
     if now < due:
         return False, (f"source edited {probe.data_last_edit}, but the current "
                        f"version is {last:%Y-%m-%d}; next due {due:%Y-%m-%d}")
-    if probe.count != old_count:
-        return True, f"row count changed from {old_count} to {probe.count}"
+    if count != old_count:
+        return True, f"row count changed from {old_count} to {count}"
     return True, f"source edited {probe.data_last_edit}"
 
 

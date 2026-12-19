@@ -14,6 +14,9 @@ An entry with ``"source": "carto"`` is a table on the City's Carto SQL API.
 ``edit_col``, the newest value in that column. Carto records no edit time of
 its own. ``gpio extract carto`` extracts it (see ``extract.py``).
 
+An entry with ``"source": "file"`` is one GeoJSON file at ``url``.
+``file_probe`` reads its Last-Modified header and reports no row count.
+
 A collection with ``kind: table`` has no geometry. ``portolan extract arcgis``
 reports "0/0 layers" for a table (portolan-cli#812), so ``fetch_table`` pages
 the query endpoint here instead.
@@ -23,6 +26,7 @@ Standard library only, apart from pyarrow in ``fetch_table``.
 from __future__ import annotations
 
 import json
+import re
 import time
 import urllib.parse
 import urllib.request
@@ -49,7 +53,7 @@ class SourceState:
     collection: str
     layer_url: str
     data_last_edit: str
-    count: int
+    count: int | None  # None for a file: its rows are known only after a download
     # For a yearly collection: {year: {"count": n, "edited": iso or None}}.
     years: dict | None = None
 
@@ -60,6 +64,8 @@ def load_sources(path: Path = SOURCES) -> dict:
 
 def layer_url(sources: dict, collection: str) -> str:
     entry = sources["collections"][collection]
+    if entry.get("source") == "file":
+        return file_url(entry)
     if entry.get("source") == "carto":
         return f"{CARTO_SQL}?q=SELECT%20*%20FROM%20{entry['table']}"
     # An entry from another publisher, such as SEPTA, names its own org_url.
@@ -87,6 +93,40 @@ def get_json(url: str, params: dict[str, str] | None = None) -> dict:
                 raise
             time.sleep(5 * attempt)
     raise AssertionError("unreachable")
+
+
+JKAN_RECORD = "https://raw.githubusercontent.com/opendataphilly/opendataphilly-jkan/main/_datasets/{}.md"
+
+
+def file_url(entry: dict) -> str:
+    """The current URL of a file entry.
+
+    PASDA puts the release month in the file name, such as
+    DOH_Hospitals202511.geojson. The jkan record links the newest release,
+    so the newest link that matches ``jkan_match`` wins over ``url``.
+    """
+    pattern = entry.get("jkan_match")
+    if not pattern:
+        return entry["url"]
+    slug = entry["frequency_source"].rstrip("/").rsplit("/", 1)[1]
+    try:
+        with urllib.request.urlopen(JKAN_RECORD.format(slug), timeout=TIMEOUT) as response:
+            text = response.read().decode("utf-8", "replace")
+    except OSError:
+        return entry["url"]
+    # The names differ only in the date, so the greatest string is the newest.
+    return max(re.findall(pattern, text), default=entry["url"])
+
+
+def file_probe(sources: dict, collection: str) -> SourceState:
+    """The Last-Modified time of a file. A file reports no row count."""
+    url = file_url(sources["collections"][collection])
+    request = urllib.request.Request(url, method="HEAD")
+    with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
+        modified = response.headers.get("Last-Modified")
+    edited = (datetime.strptime(modified, "%a, %d %b %Y %H:%M:%S GMT").strftime("%Y-%m-%dT%H:%M:%SZ")
+              if modified else datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
+    return SourceState(collection, url, edited, None)
 
 
 def iso_from_ms(ms: int) -> str:
@@ -148,6 +188,8 @@ def probe(sources: dict, collection: str) -> SourceState:
     """The service's data edit time and row count for one collection."""
     if sources["collections"][collection].get("source") == "carto":
         return carto_probe(sources, collection)
+    if sources["collections"][collection].get("source") == "file":
+        return file_probe(sources, collection)
     url = layer_url(sources, collection)
     info = get_json(url)
     editing = info.get("editingInfo") or {}
@@ -264,4 +306,4 @@ if __name__ == "__main__":
     names = sys.argv[1:] or sorted(data["collections"])
     for name in names:
         state = probe(data, name)
-        print(f"{name:24} {state.data_last_edit}  {state.count:>8} rows")
+        print(f"{name:24} {state.data_last_edit}  {state.count if state.count is not None else '?':>8} rows")

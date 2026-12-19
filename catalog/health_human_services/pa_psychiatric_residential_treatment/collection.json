@@ -1,0 +1,143 @@
+{
+  "type": "Collection",
+  "id": "pa_psychiatric_residential_treatment",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "PA Psychiatric Residential Treatment Facilities",
+  "description": "The PA Psychiatric Residential Treatment Facilities dataset includes facilities that provide out-of-home psychiatric care to children, adolescents, and young adults in a non-hospital, highly structured setting. When possible, efforts were made to confirm the rooftop location of each psychiatric residential treatment facility.\n\nSource: [PA Psychiatric Residential Treatment Facilities](https://opendataphilly.org/datasets/pa-doh-psychiatric-residential-treatment-facilities/) on OpenDataPhilly.",
+  "keywords": [
+    "Health / Human Services"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "Pennsylvania Department of Health",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.health.pa.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Health and Human Services"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=DOH_PsychiatricResidentialTreatFacilities202512.xml",
+      "title": "PASDA metadata, use constraints"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.pasda.psu.edu/json/DOH_PsychiatricResidentialTreatFacilities202512.geojson",
+      "type": "text/html",
+      "title": "Source GeoJSON file"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/pa-doh-psychiatric-residential-treatment-facilities/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/health_human_services/pa_psychiatric_residential_treatment/pa_psychiatric_residential_treatment.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "pa_psychiatric_residential_treatment"
+      ]
+    }
+  ],
+  "assets": {
+    "pa_psychiatric_residential_treatment": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/health_human_services/pa_psychiatric_residential_treatment/pa_psychiatric_residential_treatment.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "PA Psychiatric Residential Treatment Facilities",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "pa_psychiatric_residential_treatment-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/health_human_services/pa_psychiatric_residential_treatment/pa_psychiatric_residential_treatment.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "pa_psychiatric_residential_treatment (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "pa_psychiatric_residential_treatment"
+  ]
+}
