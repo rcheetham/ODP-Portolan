@@ -40,6 +40,55 @@ have a null `year`.
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+The City's definition of each column is its `description` in `table:columns` in `collection.json`, from the [City metadata catalog](https://metadata.phila.gov/).
+
+- `date_added` — the date of the notice. It sets the year file.
+- `ticket_number` — the notice. It is unique on every 2025 row.
+- `violation_code`, `violation_description` — the code section and its text, such as `107141` with `Premises not litter free`. `violation_type` — null on every 2025 row.
+- `fine_amount` — `0`, `50`, `75`, `150` or `300` dollars in 2025. The City metadata catalog gives a maximum of $300.
+- `warning`, `voided`, `issued`, `property_based` — `0` or `1`. `evidence_found` — `0` on every 2025 row.
+- `comments` — the inspector's text.
+- `st_name`, `l_hundred`, `r_hundred` — the hundred block. `seg_id` — the street segment. Every 2025 `seg_id` matches a `seg_id` in `street_centerline`.
+- `gdb_geomattr_data` — null on every row. `cartodb_id`, `objectid` — row ids from the Carto table.
+
+## Data quality & usage notes
+
+The OpenDataPhilly page says the data does not include every notice, because some are paper tickets. The year files run from 2010. The 2009 file holds only a few rows.
+
+The location is the hundred block, not the property.
+
+## Example queries
+
+Notices and fines per violation in 2025, without voided notices:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT violation_description, count(*) AS notices, sum(fine_amount) AS fines
+FROM read_parquet(getvariable('base') || '/environment/streets_code_violation_notices/year=2025/streets_code_violation_notices.parquet')
+WHERE voided = 0
+GROUP BY 1 ORDER BY 2 DESC
+LIMIT 15;
+```
+
+The 2025 notices per street segment, with the street name from the centerline:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT n.seg_id, any_value(s.stname) AS street, count(*) AS notices
+FROM read_parquet(getvariable('base') || '/environment/streets_code_violation_notices/year=2025/streets_code_violation_notices.parquet') n
+JOIN read_parquet(getvariable('base') || '/transportation/street_centerline/street_centerline.parquet') s USING (seg_id)
+GROUP BY 1 ORDER BY 3 DESC
+LIMIT 20;
+```
+
 ## Versions
 
 Each year is versioned on its own. A refresh extracts a year again only when

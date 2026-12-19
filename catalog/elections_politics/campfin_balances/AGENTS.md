@@ -18,6 +18,39 @@ SELECT * FROM read_parquet(
 
 This is a table without geometry.
 
+## Schema & field notes
+
+The City's definition of each column is its `description` in `table:columns` in `collection.json`, from the [City metadata catalog](https://metadata.phila.gov/).
+
+- `report_id` — the report. Each row is one report, and `report_id` is unique on every row.
+- `filer_id`, `filer_name` — the filer.
+- `report_year`, `report_cycle_name`, `election_date` — the cycle of the report.
+- `beginning_cash_balance`, `ending_cash_balance` — the cash at the start and end of the cycle. Both can be negative.
+- `sum_itmz_monetary_contribution`, `sum_itmz_inkind_contribution`, `utmz_monetary_contribution`, `utmz_in_kind_contribution`, `total_monetary_contribution` — the contributions in the cycle, itemized and not itemized.
+- `num_contributions`, `num_expenditures` — the counts in the report. `num_paper_filings` — the paper filings of the filer.
+- `unpaid_debts` — the debts that the filer reported. It is `0` on nearly every row.
+- `the_geom`, `the_geom_webmercator` — empty text columns from the Carto table.
+
+## Data quality & usage notes
+
+The values are as the filers reported them. Some filers report a negative cash balance.
+
+## Example queries
+
+The latest ending balance of each filer:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT filer_id, arg_max(filer_name, report_id) AS filer,
+       arg_max(ending_cash_balance, report_id) AS ending_cash
+FROM read_parquet(getvariable('base') || '/elections_politics/campfin_balances/campfin_balances.parquet')
+GROUP BY 1 ORDER BY 3 DESC
+LIMIT 20;
+```
+
 ## Versions
 
 `campfin_balances.parquet` is always the current extract. Each earlier extract stays at

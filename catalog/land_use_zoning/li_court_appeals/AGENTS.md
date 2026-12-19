@@ -18,6 +18,39 @@ SELECT * FROM read_parquet(
 
 This is a table without geometry.
 
+## Schema & field notes
+
+The City's definition of each column is its `description` in `table:columns` in `collection.json`, from the [City metadata catalog](https://metadata.phila.gov/).
+
+- `appealnumber` — the appeal. It joins to `appealnumber` in `li_appeals`, and nearly every row matches.
+- `court` — `CCP` on all rows but one, which is `CWC`. The source does not expand the codes.
+- `courtactiondate` — the date of the court action. The dates run from 2007 to February 2020.
+- `courtcasenumber` — the court case, as free text in several formats, such as `August Term 2010, No. 00527`.
+- `courtaction`, `courtresult` — such as `GRANTED`, `DENIED`, `WITHDRAWN`, `DISMISSED` or `REMAND`. `courtresult` is null on some rows.
+- `courtproviso` — conditions, as free text. It is null on most rows.
+- `internaljobid` — an internal job id.
+- `systemofrecord` — `HANSEN` on every row. So the table holds no court appeals after the move to ECLIPSE in March 2020.
+- `the_geom`, `the_geom_webmercator` — empty text columns from the Carto table. `cartodb_id`, `objectid` — row ids from the Carto table.
+
+## Data quality & usage notes
+
+The table has no geometry. Join it to `li_appeals` for the place.
+
+## Example queries
+
+Court appeals per result and the board of the appeal:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT a.simplifiedappealtype, c.courtresult, count(*) AS court_appeals
+FROM read_parquet(getvariable('base') || '/land_use_zoning/li_court_appeals/li_court_appeals.parquet') c
+JOIN read_parquet(getvariable('base') || '/land_use_zoning/li_appeals/li_appeals.parquet') a USING (appealnumber)
+GROUP BY 1, 2 ORDER BY 1, 3 DESC;
+```
+
 ## Versions
 
 `li_court_appeals.parquet` is always the current extract. Each earlier extract stays at

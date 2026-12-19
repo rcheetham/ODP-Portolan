@@ -1,6 +1,6 @@
 # Big Belly Trash Bin Usage
 
-Collections of the City's BigBelly trash bins from January 1 to June 17, 2014. Each row has a bin serial number, a stream type, a collection timestamp, and the fill level when the bin was collected. The City metadata catalog also lists latitude and longitude columns. The Carto table does not have them, and its geometry is empty, so the rows have no location.
+Collections of the City's BigBelly trash bins from January 1 to June 17, 2014. Each row has a bin serial number, a stream type, a collection timestamp, and the fill level when the bin was collected. The Carto table has no geometry. Most rows carry the bin location as text in `invalid_the_geom`.
 
 Source: [Big Belly Trash Bin Usage](https://opendataphilly.org/datasets/big-belly-trash-bin-usage/) on OpenDataPhilly. OpenDataPhilly lists it under: Environment.
 

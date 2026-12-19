@@ -40,6 +40,55 @@ have a null `year`.
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+The City's definition of each column is its `description` in `table:columns` in `collection.json`, from the [City metadata catalog](https://metadata.phila.gov/).
+
+- `complaintdate` — the date the complaint came in. It sets the year file. It is a date at local midnight.
+- `complaintnumber` — the complaint, such as `CM-2025-012825`. It is unique on every 2025 row. The City metadata catalog says it was `SERVNO` in the earlier data.
+- `complaintcode`, `complaintcodename` — the complaint type, such as `PME` with `PROPERTY MAINTENANCE COMPLAINT` or `VL` with `VACANT LOT`.
+- `unitresponsible` — the L&I unit, such as `QOL PM EXTERIOR INVESTIGATOR`.
+- `complaintstatus` — such as `CLOSED` or `UNDER INVESTIGATION`. `complaintresolution_date` — null while the complaint is open.
+- `casenumber`, `casestatus`, `posse_jobid` — the case that the complaint opened. They are null when no case was opened.
+- `initialinvestigation_date` — the first completed investigation. It can be in a later year than the complaint.
+- `ticket_num_311` — the 311 ticket. It is null on some rows.
+- `opa_account_num`, `opa_owner` — the OPA account and owner. `address`, `unit_type`, `unit_num`, `zip`, `addressobjectid`, `parcel_id_num`, `censustract`, `council_district` — the place, as in `li_case_investigations`.
+- `geocode_x`, `geocode_y` — projected coordinates, not longitude and latitude. Use `geometry` for maps and joins.
+- `systemofrecord` — `ECLIPSE` on every 2025 row. `gdb_geomattr_data` — null on every row.
+
+## Data quality & usage notes
+
+The year files run from 2007. The 2000, 2004 and 2006 files hold only a few rows each.
+
+Each row is one call. Several calls can share one case. Of the 2025 case numbers in this file, about half appear in the 2025 file of `li_case_investigations`. That file holds the investigations completed in 2025, so a case investigated in another year does not match.
+
+## Example queries
+
+Complaints per type in 2025:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT complaintcodename, count(*) AS complaints
+FROM read_parquet(getvariable('base') || '/land_use_zoning/li_complaints/year=2025/li_complaints.parquet')
+GROUP BY 1 ORDER BY 2 DESC
+LIMIT 15;
+```
+
+The 2025 complaints per council district and status:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT council_district, complaintstatus, count(*) AS complaints
+FROM read_parquet(getvariable('base') || '/land_use_zoning/li_complaints/year=2025/li_complaints.parquet')
+GROUP BY 1, 2 ORDER BY 1, 3 DESC;
+```
+
 ## Versions
 
 Each year is versioned on its own. A refresh extracts a year again only when
