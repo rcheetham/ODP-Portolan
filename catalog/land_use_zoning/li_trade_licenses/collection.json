@@ -93,6 +93,12 @@
       "href": "https://opendataphilly.org/datasets/licenses-and-inspections-trade-licenses/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543ca6e5c4ae4cd66d3ff55/representationdetails/5e9a0865a0da54001b1d5f49/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -142,39 +148,48 @@
     },
     {
       "name": "revenuecode",
-      "type": "int64"
+      "type": "int64",
+      "description": "The license type field is the description of the corresponding revenue code."
     },
     {
       "name": "licensenumber",
-      "type": "string"
+      "type": "string",
+      "description": "The unique ID associated with the trade license."
     },
     {
       "name": "licensetype",
-      "type": "string"
+      "type": "string",
+      "description": "The type of trade license issued."
     },
     {
       "name": "issuedate",
-      "type": "timestamp[us, tz=Etc/UTC]"
+      "type": "timestamp[us, tz=Etc/UTC]",
+      "description": "Date the license was issued."
     },
     {
       "name": "expirationdate",
-      "type": "timestamp[us, tz=Etc/UTC]"
+      "type": "timestamp[us, tz=Etc/UTC]",
+      "description": "The expiration date of the trade license."
     },
     {
       "name": "licensestatus",
-      "type": "string"
+      "type": "string",
+      "description": "The status of the trade license."
     },
     {
       "name": "contactname",
-      "type": "string"
+      "type": "string",
+      "description": "Name of person who is issued the trade license."
     },
     {
       "name": "companyname",
-      "type": "string"
+      "type": "string",
+      "description": "Name of the company associated with individual who was issued a license"
     },
     {
       "name": "icccategory",
-      "type": "string"
+      "type": "string",
+      "description": "Qualifications for special inspectors and/or special inspection agencies."
     },
     {
       "name": "posse_jobid",
@@ -186,11 +201,13 @@
     },
     {
       "name": "licenseelegalentityid",
-      "type": "int64"
+      "type": "int64",
+      "description": "This is the unique identifier for legal entities. Trade licenses can be joined by this field to the legalentityid of the Commercial Activity Licenses dataset."
     },
     {
       "name": "licensetypeobjectid",
-      "type": "int64"
+      "type": "int64",
+      "description": "Unique identifier for specific professional license types"
     },
     {
       "name": "commercialactivitylicense",

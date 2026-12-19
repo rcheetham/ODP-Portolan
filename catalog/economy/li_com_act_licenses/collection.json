@@ -92,6 +92,12 @@
       "href": "https://opendataphilly.org/datasets/licenses-and-inspections-commercial-activity-licenses/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543ca6f5c4ae4cd66d3ff59/representationdetails/5e9a06fb98cc42001606f331/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -145,39 +151,48 @@
     },
     {
       "name": "licensenum",
-      "type": "string"
+      "type": "string",
+      "description": "License Number is a Unique ID"
     },
     {
       "name": "revenuecode",
-      "type": "int64"
+      "type": "int64",
+      "description": "The license type field is the description of the corresponding revenue code."
     },
     {
       "name": "licensetype",
-      "type": "string"
+      "type": "string",
+      "description": "Type of Commercial Activity License"
     },
     {
       "name": "issuedate",
-      "type": "timestamp[us, tz=Etc/UTC]"
+      "type": "timestamp[us, tz=Etc/UTC]",
+      "description": "When the Commercial Activity License was issued."
     },
     {
       "name": "licensestatus",
-      "type": "string"
+      "type": "string",
+      "description": "Status of Commercial Activity License"
     },
     {
       "name": "legalfirstname",
-      "type": "string"
+      "type": "string",
+      "description": "Legal First name of Commercial Activity License issuant."
     },
     {
       "name": "legallastname",
-      "type": "string"
+      "type": "string",
+      "description": "Legal Last name of Commercial Activity License issuant."
     },
     {
       "name": "companyname",
-      "type": "string"
+      "type": "string",
+      "description": "Name of company that holds the Commercial Activity License"
     },
     {
       "name": "legalentitytype",
-      "type": "string"
+      "type": "string",
+      "description": "Type of Legal Entity that holds License"
     },
     {
       "name": "ownercontact1name",
@@ -225,7 +240,8 @@
     },
     {
       "name": "legalentityid",
-      "type": "int64"
+      "type": "int64",
+      "description": "This is the unique identifier for legal entities. Commercial activity licenses can be joined on this field to Trade Licenses via the \"licenseelegalentityid\" field."
     }
   ],
   "table:row_count": 540266

@@ -9,7 +9,7 @@
     "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Big Belly Trash Bin Usage",
-  "description": "Readings from the City's Big Belly trash bins. Each row has a bin serial number, a stream type, a timestamp and a fill level. The source page does not describe the data.\n\nSource: [Big Belly Trash Bin Usage](https://opendataphilly.org/datasets/big-belly-trash-bin-usage/) on OpenDataPhilly.",
+  "description": "Collections of the City's BigBelly trash bins from January 1 to June 17, 2014. Each row has a bin serial number, a stream type, a collection timestamp, and the fill level when the bin was collected. The City metadata catalog also lists latitude and longitude columns. The Carto table does not have them, and its geometry is empty, so the rows have no location.\n\nSource: [Big Belly Trash Bin Usage](https://opendataphilly.org/datasets/big-belly-trash-bin-usage/) on OpenDataPhilly.",
   "keywords": [
     "Environment"
   ],
@@ -92,6 +92,12 @@
       "href": "https://opendataphilly.org/datasets/big-belly-trash-bin-usage/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543866e20583086178c4f1e/representationdetails/55438ab49b989a05172d0d55/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -141,19 +147,23 @@
     },
     {
       "name": "sn",
-      "type": "int64"
+      "type": "int64",
+      "description": "The serial number of the BigBelly on the street. Each BigBelly has a unique SN"
     },
     {
       "name": "streamtype",
-      "type": "string"
+      "type": "string",
+      "description": "The type of material the BigBelly holds. Typically in Philly, they are all Trash, but other customers have Single Stream, Bottles/Cans, Paper, etc."
     },
     {
       "name": "timestamp",
-      "type": "timestamp[us]"
+      "type": "timestamp[us]",
+      "description": "The Date/Time of the collection (Note: SHP, KMZ, and GeoJSON timestamps fields contain only dates. CSV contains full time/date timestamp.)"
     },
     {
       "name": "level",
-      "type": "string"
+      "type": "string",
+      "description": "The fullness of the bin when it was collected at the timestamp. We use a GREEN/YELLOW/RED system. GREEN is fairly empty (about 30 gallons of trash), YELLOW is full (about 90 Gallons) and RED is the highest (about 150 gallons)."
     },
     {
       "name": "invalid_the_geom",

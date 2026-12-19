@@ -105,6 +105,12 @@
       "pmtiles:layers": [
         "li_complaints"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543ca6d5c4ae4cd66d3ff52/representationdetails/5e5d50e0fbc9650019b56025/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -731,87 +737,108 @@
     },
     {
       "name": "addressobjectid",
-      "type": "string"
+      "type": "string",
+      "description": "Unique identifier for each address."
     },
     {
       "name": "address",
-      "type": "string"
+      "type": "string",
+      "description": "Address"
     },
     {
       "name": "unit_type",
-      "type": "string"
+      "type": "string",
+      "description": "Sub-designation type. Suite, apartment, or any other additional unit type designation."
     },
     {
       "name": "unit_num",
-      "type": "string"
+      "type": "string",
+      "description": "Sub-designation identifier. Suite number, apartment number, or any other additional address designation."
     },
     {
       "name": "zip",
-      "type": "string"
+      "type": "string",
+      "description": "ZIP+4 or postal code of the address."
     },
     {
       "name": "censustract",
-      "type": "string"
+      "type": "string",
+      "description": "Census tract of the address."
     },
     {
       "name": "parcel_id_num",
-      "type": "string"
+      "type": "string",
+      "description": "Unique identifier for each parcel assigned by Philadelphia Water Department."
     },
     {
       "name": "opa_account_num",
-      "type": "string"
+      "type": "string",
+      "description": "'Office of Property Assessment Account Number' Every land parcel within the City of Philadelphia is assigned a unique account number from OPA. This number stays with the property for as long as the deed is held by the same owner. Once a property transfers ownership, it is assigned a new OPA account number and the old one is retired. This field can be used as a join key for various city datasets. It is also sometimes known as the 'BRT' number or within some datasets coming directly from OPA is also called the 'PARCEL_NUMBER'. (Other departments may use different internal 'Parcel Numbers', so please verify before using)."
     },
     {
       "name": "opa_owner",
-      "type": "string"
+      "type": "string",
+      "description": "Office of Property Assessment's ownership from the current deed for the property."
     },
     {
       "name": "complaintnumber",
-      "type": "string"
+      "type": "string",
+      "description": "Unique Identifier for L&I complaints. This was labeled as SERVNO in the previous Hansen based datasets."
     },
     {
       "name": "casenumber",
-      "type": "string"
+      "type": "string",
+      "description": "The case file number assigned to the complaint ticket. All complaints and subsequent code violations will be associated to an L&I casefile."
     },
     {
       "name": "complaintcode",
-      "type": "string"
+      "type": "string",
+      "description": "Categorization for the type of complaint"
     },
     {
       "name": "complaintcodename",
-      "type": "string"
+      "type": "string",
+      "description": "A short description of the complaint code. Replaces SR_ProblemDesc field in LI_SERV_REQ (old Hansen-based layer)."
     },
     {
       "name": "unitresponsible",
-      "type": "string"
+      "type": "string",
+      "description": "Assignment of the unit responsible for the case going forward."
     },
     {
       "name": "ticket_num_311",
-      "type": "string"
+      "type": "string",
+      "description": "Ticket number assigned to the complaint by 311's SalesForce intake system. This is the number the user would have received back from 311 both over the phone and from the 311 app. These numbers are only populated if the user did not designate their request as private."
     },
     {
       "name": "complaintdate",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "Date complaint was called into 311."
     },
     {
       "name": "complaintstatus",
-      "type": "string"
+      "type": "string",
+      "description": "Status of the initial complaint."
     },
     {
       "name": "casestatus",
-      "type": "string"
+      "type": "string",
+      "description": "The status of the case."
     },
     {
       "name": "initialinvestigation_date",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "Date of first completed investigation on the complaint. Was called the SR_InspectionDate in Hansen."
     },
     {
       "name": "complaintresolution_date",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "Date the complaint was resolved."
     },
     {
       "name": "systemofrecord",
-      "type": "string"
+      "type": "string",
+      "description": "The L&I system where this record originates. Possible values: HANSEN (1/1/2007-3/13/2020), ECLIPSE (3/16/2020-present)."
     },
     {
       "name": "geocode_x",

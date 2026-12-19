@@ -92,6 +92,12 @@
       "href": "https://opendataphilly.org/datasets/campaign-finance-reports/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543867c20583086178c4f5f/representationdetails/63d19d8a57a407001247959b/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -145,163 +151,203 @@
     },
     {
       "name": "filer_id",
-      "type": "int64"
+      "type": "int64",
+      "description": "Unique ID assigned to the filer. This ID will not change."
     },
     {
       "name": "filer_name",
-      "type": "string"
+      "type": "string",
+      "description": "Reported by the filer. The name of the person or organization whose campaign finance transactions are disclosed in the filed report. Each filer has a unique Filer_ID and filer name."
     },
     {
       "name": "filer_type",
-      "type": "string"
+      "type": "string",
+      "description": "The type of filer assigned by a City analyst based on the information provided by the filer and additional research. FILER_TYPE_REVIEW_STATUS tracks whether this assignment is pending or completed. These categories are for public convenience only and are not legally binding. Business - businesses and organizations affiliated with a specific business (such as a PAC named for a recognizable corporation). Candidate Committee: Designated registered committees for candidates running for elected office. Candidate committees are not limited to spending on their own campaign – they can contribute to other candidates, PACs, and more. For this categorization, these are not limited to City candidates. It can also include committees created by former candidates that are not currently in use as candidate committees. They can spend money when they are not actively running their campaign. See FILER_ACTV_CAND_DESG_FLAG to identify active City candidate committees. Individual - Candidate Individual - Non-candidate Other PAC - A registered political committee that has not been categorized as a Candidate Committee, Union, or Ward. This includes PACs and Independent Expenditure Committees (SuperPACs). Uncategorized - Could not determine categorization Union - Unions and union-affiliated PACs Ward - Organizations representing City ward committees of the Democratic and Republican City committees."
     },
     {
       "name": "filer_local_flag",
-      "type": "int64"
+      "type": "int64",
+      "description": "Calculated based on the zip code provided by the filer, or the state if no valid zip code provided. Corresponds to the categories in FILER_LOCAL_FLAG_DESC, with 1 being most local and 5 being least local. 1 – Philadelphia 2 - Southeast PA: Delaware County, Montgomery County, Chester County, or Bucks County 3 - Pennsylvania: Any other location in Pennsylvania 4 - NJ/DE: New Jersey or Delaware 5 - Any other location"
     },
     {
       "name": "filer_local_flag_desc",
-      "type": "string"
+      "type": "string",
+      "description": "Calculated based on the zip code provided by the filer, or the state if no valid zip code provided. Corresponds to the categories in FILER_LOCAL_FLAG, with 1 being most local and 5 being least local. 1 - Philadelphia 2 - Southeast PA: Delaware County, Montgomery County, Chester County, or Bucks County 3 - Pennsylvania: Any other location in Pennsylvania 4 - NJ/DE: New Jersey or Delaware 5 - Any other location"
     },
     {
       "name": "report_year",
-      "type": "double"
+      "type": "double",
+      "description": "Year of the reporting cycle for which the report is filed. This reflects the date of the reporting period, not the date the report was submitted."
     },
     {
       "name": "filer_state",
-      "type": "string"
+      "type": "string",
+      "description": "Reported by the filer. State where the filer resides."
     },
     {
       "name": "filer_city",
-      "type": "string"
+      "type": "string",
+      "description": "Reported by the filer. City where the filer resides."
     },
     {
       "name": "filer_zip",
-      "type": "string"
+      "type": "string",
+      "description": "Reported by the filer. Zip code where the filer resides."
     },
     {
       "name": "filer_actv_cand_flag",
-      "type": "string"
+      "type": "string",
+      "description": "For filers affiliated with a candidate only: Identifies that the candidate is currently running for office during the time period of the filed report. This field will be blank (null) if the filer is not affiliated with a candidate. This affiliation is provided for public convenience only and is not legally binding."
     },
     {
       "name": "filer_actv_city_cand_flag",
-      "type": "string"
+      "type": "string",
+      "description": "For filers affiliated with a candidate only: Identifies that the candidate is currently running for City office during the time period of the filed report. The filer may or may not be the designated candidate committee for that candidate. This field will be blank (null) if the filer is not affiliated with a candidate. This affiliation is provided for public convenience only and is not legally binding."
     },
     {
       "name": "filer_actv_city_cand_desg_flag",
-      "type": "string"
+      "type": "string",
+      "description": "Not currently populated."
     },
     {
       "name": "filer_candidate_name",
-      "type": "string"
+      "type": "string",
+      "description": "For filers affiliated with a candidate only: Name of the candidate running for elected office that is affiliated with the filer, if the filer is affiliated with a candidate, as assessed by a City analyst based on the information provided by the filer and additional research. The candidate may or may not be currently running for office at the time of the filed report. This field will be blank (null) if the filer is not affiliated with a candidate. This affiliation is provided for public convenience only and is not legally binding."
     },
     {
       "name": "candidate_office",
-      "type": "string"
+      "type": "string",
+      "description": "For filers affiliated with a candidate only: Machine-friendly version of the name of the office sought by the candidate running for elected office. This field will be blank (null) if the filer is not affiliated with a candidate. This affiliation is provided for public convenience only and is not legally binding."
     },
     {
       "name": "office_level",
-      "type": "string"
+      "type": "string",
+      "description": "For filers affiliated with a candidate only: The level of elected office the candidate is seeking (at the time of the report cycle). This field will be blank (null) if the filer is not affiliated with a candidate. This affiliation is provided for public convenience only and is not legally binding. local - City of Philadelphia office (Mayor, City Councilmember, District Attorney, etc.) state - State of Pennsylvania office (Governor, Attorney General, State House, State Senate, Judges, etc.) federal - US federal government office (President, US Congress, US Senate, etc.)"
     },
     {
       "name": "candidate_party",
-      "type": "string"
+      "type": "string",
+      "description": "For filers affiliated with a candidate only: Party affiliation during the reported election of the candidate running for elected office. This field will be blank (null) if the filer is not affiliated with a candidate. This affiliation is provided for public convenience only and is not legally binding."
     },
     {
       "name": "candidate_district_num",
-      "type": "int64"
+      "type": "int64",
+      "description": "For filers affiliated with a candidate only: Numeric value of the district the candidate running for elected office is seeking to represent. For offices that do not have conventional districts (either citywide or statewide offices like Mayor or Governor), this number is 0. This field will be blank (null) if the filer is not affiliated with a candidate. This affiliation is provided for public convenience only and is not legally binding."
     },
     {
       "name": "candidate_district_name",
-      "type": "string"
+      "type": "string",
+      "description": "For filers affiliated with a candidate only: Name of the district the candidate running for elected office is seeking to represent (i.e. City Council District 5). For offices that do not have conventional districts (either citywide or statewide offices like Mayor or Governor), the name of that jurisdiction is used (ex: City of Philadelphia, State of Pennsylvania). This field will be blank (null) if the filer is not affiliated with a candidate. This affiliation is provided for public convenience only and is not legally binding."
     },
     {
       "name": "candidate_incumbency",
-      "type": "string"
+      "type": "string",
+      "description": "Not currently populated."
     },
     {
       "name": "candidate_election_outcome",
-      "type": "string"
+      "type": "string",
+      "description": "Not currently populated."
     },
     {
       "name": "candidate_endorsement",
-      "type": "string"
+      "type": "string",
+      "description": "Not currently populated."
     },
     {
       "name": "filer_type_review_status",
-      "type": "string"
+      "type": "string",
+      "description": "Indicates the status of manual review for the FILER_TYPE field. completed - the review has been completed; a filer_type is assigned pending - the review is in progress or not completed; no filer_type is assigned"
     },
     {
       "name": "first_report_id",
-      "type": "int64"
+      "type": "int64",
+      "description": "The REPORT_ID of the first report submitted by the filer that year."
     },
     {
       "name": "first_report_date",
-      "type": "timestamp[us, tz=Etc/UTC]"
+      "type": "timestamp[us, tz=Etc/UTC]",
+      "description": "The start date of the first report submitted by the filer that year (REPORT_START_DATE)."
     },
     {
       "name": "beginning_cash_balance",
-      "type": "double"
+      "type": "double",
+      "description": "The filer's cash balance at the beginning of the reporting cycle"
     },
     {
       "name": "last_report_id",
-      "type": "int64"
+      "type": "int64",
+      "description": "The REPORT_ID of the last report submitted by the filer so far that year."
     },
     {
       "name": "last_report_date",
-      "type": "timestamp[us, tz=Etc/UTC]"
+      "type": "timestamp[us, tz=Etc/UTC]",
+      "description": "The end date of the last report submitted by the filer so far that year (REPORT_END_DATE)."
     },
     {
       "name": "ending_cash_balance",
-      "type": "double"
+      "type": "double",
+      "description": "Calculated from fields reported by the filer. The filer's cash balance at the end of the reporting cycle (REPORT_CYCLE_END_DATE). In the SUMMARY table, this is the ending cash balance of the last report submitted by the filer that year. Calculation: Beginning Cash Balance + Total Contributions - Total Expenditures"
     },
     {
       "name": "ending_unpaid_debts",
-      "type": "double"
+      "type": "double",
+      "description": "Calculated from fields reported by the filer. The filer's total value of unpaid debt as of the end of the reporting cycle (REPORT_CYCLE_END_DATE). In the SUMMARY table, this is the unpaid debt as of the last report submitted by the filer that year."
     },
     {
       "name": "sum_itmz_monetary_contribution",
-      "type": "double"
+      "type": "double",
+      "description": "Calculated from fields reported by the filer. Total value of all itemized monetary contributions received during the applicable period. In the BALANCES table this is per REPORT_ID. In the SUMMARY table this is per year."
     },
     {
       "name": "sum_itmz_inkind_contribution",
-      "type": "double"
+      "type": "double",
+      "description": "Calculated from fields reported by the filer. Total value of all itemized in-kind contributions received during the applicable period. In the BALANCES table this is per REPORT_ID. In the SUMMARY table this is per year."
     },
     {
       "name": "sum_utmz_monetary_contribution",
-      "type": "double"
+      "type": "double",
+      "description": "Calculated from fields reported by the filer. Total value of all unitemized monetary contributions received during the applicable period. In the BALANCES table this is per REPORT_ID. In the SUMMARY table this is per year."
     },
     {
       "name": "sum_utmz_inkind_contribution",
-      "type": "double"
+      "type": "double",
+      "description": "Calculated from fields reported by the filer. Total value of all unitemized in-kind contributions received during the applicable period. In the BALANCES table this is per REPORT_ID. In the SUMMARY table this is per year."
     },
     {
       "name": "total_monetary_contribution",
-      "type": "double"
+      "type": "double",
+      "description": "Calculated from fields reported by the filer. Total value of all monetary contributions received during the applicable period, including itemized and unitemized. In the BALANCES table this is per REPORT_ID. In the SUMMARY table this is per year."
     },
     {
       "name": "total_in_kind_donations",
-      "type": "double"
+      "type": "double",
+      "description": "Calculated from fields reported by the filer. Total value of all in-kind contributions received during the applicable period, including itemized and unitemized. In the BALANCES table this is per REPORT_ID. In the SUMMARY table this is per year."
     },
     {
       "name": "total_contributions",
-      "type": "double"
+      "type": "double",
+      "description": "Calculated from fields reported by the filer. Total value of all contributions received during the applicable period, including monetary and in-kind contributions, itemized and unitemized. In the BALANCES table this is per REPORT_ID. In the SUMMARY table this is per year."
     },
     {
       "name": "total_expenditures",
-      "type": "double"
+      "type": "double",
+      "description": "Calculated from fields reported by the filer. Total value of all expenditures paid during the applicable period. In the BALANCES table this is per REPORT_ID. In the SUMMARY table this is per year."
     },
     {
       "name": "num_contributions",
-      "type": "int64"
+      "type": "int64",
+      "description": "The total number of contribution transactions reported by the filer (both monetary and in-kind) during the applicable reporting period. In the BALANCES table, this is per REPORT_ID. In the SUMMARY table, this is per year."
     },
     {
       "name": "num_expenditures",
-      "type": "int64"
+      "type": "int64",
+      "description": "The total number of expenditure transactions reported by the filer during the applicable reporting period. In the BALANCES table, this is per REPORT_ID. In the SUMMARY table, this is per year."
     },
     {
       "name": "num_digital_filings",
-      "type": "int64"
+      "type": "int64",
+      "description": "The total number of digital filings (reports; REPORT_IDs) filed by the filer during the applicable reporting period. In the BALANCES table, this is per REPORT_ID. In the SUMMARY table, this is per year."
     },
     {
       "name": "num_paper_filings",
@@ -309,7 +355,8 @@
     },
     {
       "name": "is_terminated_year",
-      "type": "bool"
+      "type": "bool",
+      "description": "Indicates whether the filer filed a termination report that year. A termination report can only be submitted when the filer's cash balance and unpaid debt balance are zero. Termination report means that the filer's account/committee is being terminated and that will be the filer's final report."
     }
   ],
   "table:row_count": 2791

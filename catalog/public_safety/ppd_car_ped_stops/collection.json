@@ -103,6 +103,12 @@
       "pmtiles:layers": [
         "ppd_car_ped_stops"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/571787614fc865407e3cf2b4/representationdetails/571787614fc865407e3cf2b8/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -493,47 +499,58 @@
     },
     {
       "name": "datetimeoccur",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "The date and time at which the investigation occurred. For datasets downloaded from carto (with 'carto' in the url), this field shows the date and time when the file was last updated from source. Please note that this is in UTC (coordinated universal time), indicated by the Z at the end of each value. UTC time is 4 (in Spring/Summer) to 5 hours later depending on daylight savings."
     },
     {
       "name": "weekday",
-      "type": "string"
+      "type": "string",
+      "description": "The weekday on which the investigation occurred."
     },
     {
       "name": "location",
-      "type": "string"
+      "type": "string",
+      "description": "Location of the incident generalized to the street hundred block"
     },
     {
       "name": "districtoccur",
-      "type": "string"
+      "type": "string",
+      "description": "The police district in which the investigation occurred."
     },
     {
       "name": "psa",
-      "type": "string"
+      "type": "string",
+      "description": "The Police Service Area boundary in which the investigation occurred."
     },
     {
       "name": "stopcode",
-      "type": "int32"
+      "type": "int32",
+      "description": "The stop code indicating either a pedestrian stop (2701) or a vehicular stop (2702)."
     },
     {
       "name": "stoptype",
-      "type": "string"
+      "type": "string",
+      "description": "The stop type - i.e. pedestrian or vehicular."
     },
     {
       "name": "inside_or_outside",
-      "type": "string"
+      "type": "string",
+      "description": "Whether the investigation took place inside or outside."
     },
     {
       "name": "gender",
-      "type": "string"
+      "type": "string",
+      "description": "The gender of the individual investigated."
     },
     {
       "name": "race",
-      "type": "string"
+      "type": "string",
+      "description": "The race of the individual investigated. This field also indicates Latino ethnicity."
     },
     {
       "name": "age",
-      "type": "int32"
+      "type": "int32",
+      "description": "The age of the individual investigated."
     },
     {
       "name": "vehicle_year",
@@ -549,55 +566,68 @@
     },
     {
       "name": "individual_frisked",
-      "type": "int32"
+      "type": "int32",
+      "description": "Whether the police officer frisked the individual during the investigation."
     },
     {
       "name": "individual_searched",
-      "type": "int32"
+      "type": "int32",
+      "description": "Whether the police officer search the individual during the investigation."
     },
     {
       "name": "individual_arrested",
-      "type": "int32"
+      "type": "int32",
+      "description": "Whether the police officer arrested the individual during the investigation."
     },
     {
       "name": "individual_contraband",
-      "type": "int32"
+      "type": "int32",
+      "description": "Whether the police officer found contraband on the individual during the investigation."
     },
     {
       "name": "vehicle_frisked",
-      "type": "int32"
+      "type": "int32",
+      "description": "Whether the police officer frisked the vehicle during the investigation."
     },
     {
       "name": "vehicle_searched",
-      "type": "int32"
+      "type": "int32",
+      "description": "Whether the police officer searched the vehicle during the investigation."
     },
     {
       "name": "vehicle_contraband",
-      "type": "int32"
+      "type": "int32",
+      "description": "Whether the police officer found contraband in the vehicle during the investigation."
     },
     {
       "name": "vehicle_contraband_list",
-      "type": "string"
+      "type": "string",
+      "description": "Displays a list of contraband found in a vehicle during a stop"
     },
     {
       "name": "individual_contraband_list",
-      "type": "string"
+      "type": "string",
+      "description": "Displays a list of contraband found during a pedestrian stop"
     },
     {
       "name": "mvc_code",
-      "type": "string"
+      "type": "string",
+      "description": "Moving violation code"
     },
     {
       "name": "mvc_reason",
-      "type": "string"
+      "type": "string",
+      "description": "Moving violation reason"
     },
     {
       "name": "mvc_code_sec",
-      "type": "string"
+      "type": "string",
+      "description": "Moving violation code sec"
     },
     {
       "name": "mvc_code_sec_reason",
-      "type": "string"
+      "type": "string",
+      "description": "Moving violation sec reason"
     },
     {
       "name": "ticket_issued",
@@ -609,11 +639,13 @@
     },
     {
       "name": "point_x",
-      "type": "double"
+      "type": "double",
+      "description": "Longitude of location of the investigation."
     },
     {
       "name": "point_y",
-      "type": "double"
+      "type": "double",
+      "description": "Latitude of crime location of the investigation."
     },
     {
       "name": "gdb_geomattr_data",

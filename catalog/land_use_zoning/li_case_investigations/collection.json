@@ -104,6 +104,12 @@
       "pmtiles:layers": [
         "li_case_investigations"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543ca785c4ae4cd66d3ff80/representationdetails/5e986970b2c39b001522fb9d/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -970,75 +976,93 @@
     },
     {
       "name": "addressobjectid",
-      "type": "string"
+      "type": "string",
+      "description": "Unique identifier for each address."
     },
     {
       "name": "parcel_id_num",
-      "type": "string"
+      "type": "string",
+      "description": "Unique identifier for each parcel assigned by Philadelphia Water Department."
     },
     {
       "name": "casenumber",
-      "type": "string"
+      "type": "string",
+      "description": "The number of a case. A case is generated once it has been decided that the complaint requires a site investigation."
     },
     {
       "name": "casetype",
-      "type": "string"
+      "type": "string",
+      "description": "Outlines the type of violation that will be issued."
     },
     {
       "name": "caseresponsibility",
-      "type": "string"
+      "type": "string",
+      "description": "Assignment of the unit responsible for the case going forward."
     },
     {
       "name": "casepriority",
-      "type": "string"
+      "type": "string",
+      "description": "Provides priority of the violations found."
     },
     {
       "name": "investigationprocessid",
-      "type": "int32"
+      "type": "int32",
+      "description": "Unique process identifier for investigations."
     },
     {
       "name": "investigationtype",
-      "type": "string"
+      "type": "string",
+      "description": "Type of investigation."
     },
     {
       "name": "investigationcompleted",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "The date that the investigation was completed."
     },
     {
       "name": "investigationstatus",
-      "type": "string"
+      "type": "string",
+      "description": "Status of the investigation."
     },
     {
       "name": "opa_account_num",
-      "type": "string"
+      "type": "string",
+      "description": "Office of Property Assessment Account Number' Every land parcel within the City of Philadelphia is assigned a unique account number from OPA. This number stays with the property for as long as the deed is held by the same owner. Once a property transfers ownership, it is assigned a new OPA account number and the old one is retired. This field can be used as a join key for various city datasets. It is also sometimes known as the 'BRT' number or within some datasets coming directly from OPA is also called the 'PARCEL_NUMBER'. (Other departments may use different internal 'Parcel Numbers', so please verify before using)."
     },
     {
       "name": "address",
-      "type": "string"
+      "type": "string",
+      "description": "Address"
     },
     {
       "name": "unit_type",
-      "type": "string"
+      "type": "string",
+      "description": "Sub-designation type. Suite, apartment, or any other additional unit type designation."
     },
     {
       "name": "unit_num",
-      "type": "string"
+      "type": "string",
+      "description": "Sub-designation identifier. Suite number, apartment number, or any other additional address designation."
     },
     {
       "name": "zip",
-      "type": "string"
+      "type": "string",
+      "description": "ZIP+4 or postal code of the address."
     },
     {
       "name": "censustract",
-      "type": "string"
+      "type": "string",
+      "description": "Census tract of the address."
     },
     {
       "name": "opa_owner",
-      "type": "string"
+      "type": "string",
+      "description": "Office of Property Assessment's ownership from the current deed for the property."
     },
     {
       "name": "systemofrecord",
-      "type": "string"
+      "type": "string",
+      "description": "The L&I system where this record originates. Possible values: HANSEN (1/1/2007-3/13/2020), ECLIPSE (3/16/2020-present)."
     },
     {
       "name": "geocode_x",

@@ -104,6 +104,12 @@
       "pmtiles:layers": [
         "streets_code_violation_notices"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543865120583086178c4ead/representationdetails/55438a969b989a05172d0d23/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -610,39 +616,48 @@
     },
     {
       "name": "ticket_number",
-      "type": "string"
+      "type": "string",
+      "description": "Ticket number"
     },
     {
       "name": "property_based",
-      "type": "int16"
+      "type": "int16",
+      "description": "Whether or not the ticket is for a property-based violation (boolean)"
     },
     {
       "name": "violation_type",
-      "type": "int32"
+      "type": "int32",
+      "description": "Violation type ID"
     },
     {
       "name": "violation_code",
-      "type": "string"
+      "type": "string",
+      "description": "Section of Philadelphia Code where violation is defined. Lookup at phillycode.com"
     },
     {
       "name": "violation_description",
-      "type": "string"
+      "type": "string",
+      "description": "Violation description"
     },
     {
       "name": "fine_amount",
-      "type": "double"
+      "type": "double",
+      "description": "Amount of the penalty/fine (max $300.00)"
     },
     {
       "name": "warning",
-      "type": "int16"
+      "type": "int16",
+      "description": "Whether or not it was a warning (boolean)"
     },
     {
       "name": "voided",
-      "type": "int16"
+      "type": "int16",
+      "description": "Whether or not it was voided (boolean)"
     },
     {
       "name": "date_added",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "Date of CVN"
     },
     {
       "name": "issued",
@@ -650,11 +665,13 @@
     },
     {
       "name": "comments",
-      "type": "string"
+      "type": "string",
+      "description": "Details of violation type"
     },
     {
       "name": "evidence_found",
-      "type": "int16"
+      "type": "int16",
+      "description": "Whether or not evidence was found (boolean)"
     },
     {
       "name": "st_name",
@@ -662,15 +679,18 @@
     },
     {
       "name": "l_hundred",
-      "type": "int32"
+      "type": "int32",
+      "description": "Numeric portion of hundred-block address"
     },
     {
       "name": "r_hundred",
-      "type": "int32"
+      "type": "int32",
+      "description": "Numeric portion of hundred-block address"
     },
     {
       "name": "seg_id",
-      "type": "int32"
+      "type": "int32",
+      "description": "Segment ID, which can be used to link to street centerline"
     },
     {
       "name": "gdb_geomattr_data",

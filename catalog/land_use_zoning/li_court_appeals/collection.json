@@ -94,6 +94,12 @@
       "href": "https://opendataphilly.org/datasets/licenses-and-inspections-appeals-of-code-violations-and-permit-refusals/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5982021bae62375051e8e369/representationdetails/5e98979c1c7151001706ef09/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -147,39 +153,48 @@
     },
     {
       "name": "internaljobid",
-      "type": "double"
+      "type": "double",
+      "description": "Join key used for internal applications."
     },
     {
       "name": "appealnumber",
-      "type": "string"
+      "type": "string",
+      "description": "Unique record identifier for the appeal record. This number may be a unique number to the application or the case file/permit number of which the appeal is being filed."
     },
     {
       "name": "court",
-      "type": "string"
+      "type": "string",
+      "description": "Type of court for the appeal."
     },
     {
       "name": "courtactiondate",
-      "type": "timestamp[us, tz=Etc/UTC]"
+      "type": "timestamp[us, tz=Etc/UTC]",
+      "description": "Date court appeal was held."
     },
     {
       "name": "courtcasenumber",
-      "type": "string"
+      "type": "string",
+      "description": "Unique identifier for the court case."
     },
     {
       "name": "courtaction",
-      "type": "string"
+      "type": "string",
+      "description": "Outcome of the court process."
     },
     {
       "name": "courtresult",
-      "type": "string"
+      "type": "string",
+      "description": "Result of court hearing on the appeal."
     },
     {
       "name": "courtproviso",
-      "type": "string"
+      "type": "string",
+      "description": "Proviso provided by the court."
     },
     {
       "name": "systemofrecord",
-      "type": "string"
+      "type": "string",
+      "description": "The L&I system where this record originates. Possible values: HANSEN (1/1/2007-3/13/2020), ECLIPSE (3/16/2020-present)."
     }
   ],
   "table:row_count": 447

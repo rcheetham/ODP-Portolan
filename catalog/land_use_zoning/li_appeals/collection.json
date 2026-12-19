@@ -103,6 +103,12 @@
       "pmtiles:layers": [
         "li_appeals"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543864d20583086178c4e9c/representationdetails/5e9751361ed3930016d62645/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -177,123 +183,153 @@
     },
     {
       "name": "addressobjectid",
-      "type": "string"
+      "type": "string",
+      "description": "Unique identifier for each address"
     },
     {
       "name": "address",
-      "type": "string"
+      "type": "string",
+      "description": "Address"
     },
     {
       "name": "unit_type",
-      "type": "string"
+      "type": "string",
+      "description": "Sub-designation type. Suite, apartment, or any other additional unit type designation."
     },
     {
       "name": "unit_num",
-      "type": "string"
+      "type": "string",
+      "description": "Sub-designation identifier. Suite number, apartment number, or any other additional address designation."
     },
     {
       "name": "zip",
-      "type": "string"
+      "type": "string",
+      "description": "ZIP+4 or postal code of the address."
     },
     {
       "name": "opa_account_num",
-      "type": "string"
+      "type": "string",
+      "description": "Office of Property Assessment Account Number' Every land parcel within the City of Philadelphia is assigned a unique account number from OPA. This number stays with the property for as long as the deed is held by the same owner. Once a property transfers ownership, it is assigned a new OPA account number and the old one is retired. This field can be used as a join key for various city datasets. It is also sometimes known as the 'BRT' number or within some datasets coming directly from OPA is also called the 'PARCEL_NUMBER'. (Other departments may use different internal 'Parcel Numbers', so please verify before using)"
     },
     {
       "name": "parcel_id_num",
-      "type": "string"
+      "type": "string",
+      "description": "** Unique identifier for each parcel. This parcel ID originates from the PWD Parcel dataset, which is maintained by the Philadelphia Water Department. This is used as a parcel indicator in Eclipse as this dataset is the closest geospatial representation to a tax parcel dataset in the city's GIS inventory. Older Hansen data in this dataset was geocoded with a PWD Parcel ID to the best of our ability, but cannot guarantee complete accuracy on those records."
     },
     {
       "name": "censustract",
-      "type": "string"
+      "type": "string",
+      "description": "Census tract of the address"
     },
     {
       "name": "opa_owner",
-      "type": "string"
+      "type": "string",
+      "description": "Office of Property Assessment's ownership from the current deed for the property."
     },
     {
       "name": "primaryappellant",
-      "type": "string"
+      "type": "string",
+      "description": "The applicant identified as the primary point of contact for an appeal."
     },
     {
       "name": "appellanttype",
-      "type": "string"
+      "type": "string",
+      "description": "The role of the applicant in the appeal process. Must be in the system defined list of Capacity codes."
     },
     {
       "name": "internaljobid",
-      "type": "int32"
+      "type": "int32",
+      "description": "Join key used for internal applications."
     },
     {
       "name": "appealnumber",
-      "type": "string"
+      "type": "string",
+      "description": "Unique record identifier for the appeal record. This number may be a unique number to the application or the case file/permit number of which the appeal is being filed."
     },
     {
       "name": "acceleratedappeal",
-      "type": "string"
+      "type": "string",
+      "description": "Indicates if the appeal application is a standard track or accelerated."
     },
     {
       "name": "createddate",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "Date appeal record was recorded in L&I's record-keeping systems."
     },
     {
       "name": "completeddate",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "Date appeal process was completed."
     },
     {
       "name": "relatedpermit",
-      "type": "string"
+      "type": "string",
+      "description": "Permit file associated with appeal application (when applicable). On older Hansen based records, this is a longer text value which may include a permit or case number."
     },
     {
       "name": "relatedcasefile",
-      "type": "string"
+      "type": "string",
+      "description": "Casefile associated with appeal application (when applicable). On older Hansen records, this value will be located within the related permit field."
     },
     {
       "name": "appealstatus",
-      "type": "string"
+      "type": "string",
+      "description": "Status of the appeal."
     },
     {
       "name": "appealtype",
-      "type": "string"
+      "type": "string",
+      "description": "Type of appeal"
     },
     {
       "name": "agendadescription",
-      "type": "string"
+      "type": "string",
+      "description": "Description of meeting agenda."
     },
     {
       "name": "applicationtype",
-      "type": "string"
+      "type": "string",
+      "description": "The system-defined appeal application type. Includes BBS (Building Board Appeals), LIRB (L&I Review Board), and ZBA (Zoning Board)."
     },
     {
       "name": "meetingnumber",
-      "type": "string"
+      "type": "string",
+      "description": "Unique identifier for appeal meeting."
     },
     {
       "name": "appealgrounds",
-      "type": "string"
+      "type": "string",
+      "description": "Applicant comments."
     },
     {
       "name": "scheduleddate",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "Date when Appeal will be heard."
     },
     {
       "name": "decision",
-      "type": "string"
+      "type": "string",
+      "description": "The decision of the review board."
     },
     {
       "name": "meetingresult",
-      "type": "string"
+      "type": "string",
+      "description": "The result of a meeting on the associated hearing appeal."
     },
     {
       "name": "proviso",
-      "type": "string"
+      "type": "string",
+      "description": "Proviso of the review board."
     },
     {
       "name": "decisiondate",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "Date decision was made by the review board."
     },
     {
       "name": "systemofrecord",
-      "type": "string"
+      "type": "string",
+      "description": "The L&I system where this record originates. Possible values: HANSEN (1/1/2007-3/13/2020), ECLIPSE (3/16/2020-present)."
     },
     {
       "name": "geocode_x",
@@ -309,7 +345,8 @@
     },
     {
       "name": "posse_jobid",
-      "type": "string"
+      "type": "string",
+      "description": "Objectid and join field for related records"
     },
     {
       "name": "gdb_geomattr_data",
@@ -321,7 +358,8 @@
     },
     {
       "name": "coordinatingrco",
-      "type": "string"
+      "type": "string",
+      "description": "Affected registered community organization (RCO) assigned as coordinator for the zoning appeal."
     },
     {
       "name": "meetinginstructions",
@@ -329,7 +367,8 @@
     },
     {
       "name": "simplifiedappealtype",
-      "type": "string"
+      "type": "string",
+      "description": "A simplification of the more precise appealtype field. BBS = Board of Building Standards BSFP = Board of Fire Safety and Prevention LIRB = L&I Review Board PAB = Plumbing Advisory Board TRB = Tax Review Board ZBA = Zoning Board of Adjustment"
     },
     {
       "name": "geometry",

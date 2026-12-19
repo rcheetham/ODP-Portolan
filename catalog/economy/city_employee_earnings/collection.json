@@ -93,6 +93,12 @@
       "href": "https://opendataphilly.org/datasets/city-employee-earnings/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543865520583086178c4ebd/representationdetails/604284dc49a209001d746460/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -146,79 +152,98 @@
     },
     {
       "name": "calendar_year",
-      "type": "int64"
+      "type": "int64",
+      "description": "The calendar year that the data represents."
     },
     {
       "name": "quarter",
-      "type": "int64"
+      "type": "int64",
+      "description": "Indicates which quarter of the calendar year the data represents. Q1 = January, February, March Q2 = April, May, June Q3 = July, August, September Q4 = October, November, December"
     },
     {
       "name": "last_name",
-      "type": "string"
+      "type": "string",
+      "description": "The last name of the employee."
     },
     {
       "name": "first_name",
-      "type": "string"
+      "type": "string",
+      "description": "The first name of the employee."
     },
     {
       "name": "title",
-      "type": "string"
+      "type": "string",
+      "description": "The job title of the employee."
     },
     {
       "name": "job_code",
-      "type": "string"
+      "type": "string",
+      "description": "The unique ID associated with the job title, known as ‘job code. Note that employees with the same job code across different departments may receive different compensation due to differences in workload and other influencing factors."
     },
     {
       "name": "department_name",
-      "type": "string"
+      "type": "string",
+      "description": "The City department for which the employee works. Department names won’t match the previous data; department names change over time and between datasets. Department number is the best way to compare departments across time and datasets. The Division of Aviation within Commerce makes up a significant portion of compensation and so has been identified as ‘Commerce - Division of Aviation’ under this field. To see the total for Commerce, including the Division of Aviation, use the Department Code (42). Some employees might sit in one department and be paid by and work for another. For example, certain attorneys within the Law Department’s organizational structure may be both paid for and hired by discrete operating departments other than the Law Department. In the data, these employees show as being in the Law department, despite working in and being paid for by other departments."
     },
     {
       "name": "department_number",
-      "type": "int64"
+      "type": "int64",
+      "description": "The unique ID associated with the City department for which the employee works. Department number is the best way to compare departments across time and datasets since department names can change over time and between datasets."
     },
     {
       "name": "base_salary",
-      "type": "double"
+      "type": "double",
+      "description": "The total base salary for the employee. When this field is left blank, the record is for a non-salaried employee. In the previous dataset, this field was called ANNUAL_SALARY, but has been renamed for clarity. Please note that base salary is not the same as gross pay. The data in the BASE_SALARY field is not how much someone has taken home in their paycheck. It is the amount that the City has agreed to pay them under all normal conditions. For this and other reasons, one should not compare the sum of all employees’ BASE_SALARY to the total budgeted amount in other budget data. An employee’s BASE_GROSS_PAY_QTD field may be more than what's listed in the BASE_SALARY column if they work out of class/rank. This means that they fill the role of a vacant position that’s above their current pay grade and are therefore eligible for increased earnings. There might be people who are still employees of the City but who are inactive for various reasons, such as for a leave of absence, sometimes for long periods of time, and therefore won’t actually receive their salary even though their BASE_SALARY might still appear in the data. These employees will, most likely, not have any gross pay earnings during the quarters in which they are not active. If, however, an employee was present for part of the quarter, they will have partial earnings included under the relevant gross_pay fields. Employees who have separated from the City (i.e. they are no longer employed with the City) will show up in the data during the quarter in which they left the City. They may also appear after their separation date if they received any post-separation payments. If they received a post-separation payment, the dataset will show their last BASE_SALARY even if they are not actually still receiving that salary. Some employees may receive post separation payments after their separation date but during a quarter in which they were still employed with the City. For more information on post-separation payments, see the POST_SEPARATION_GROSS_PAY_QTD field description."
     },
     {
       "name": "salary_type",
-      "type": "string"
+      "type": "string",
+      "description": "This field denotes whether an employee is salaried or non-salaried. Non-salaried employees include, for example, people who work on boards and commissions, temporary workers, and some emergency workers, or seasonal employees who might be paid by the hour. Non-salaried employees will have no numeric value listed as their BASE_SALARY because they do not receive a salary. They will however have gross pay and may have other compensation, which is included in other relevant fields."
     },
     {
       "name": "overtime_gross_pay_qtd",
-      "type": "double"
+      "type": "double",
+      "description": "Quarter-to-date gross overtime pay for an employee. Not all employees are eligible for overtime. Please note that some overtime is not paid for with City funds. There is not yet a way in the OnePhilly system to separate out non-City funded overtime from the overtime the City does pay for. Therefore, if you add up overtime from the salaries dataset, it will be more than the overtime in the City budget figures. For example, privately funded overtime for police is included in the overtime gross pay category. Private funding might, for example, pay overtime for police during the Super Bowl. Negative numbers may appear in this field. These often relate to overpayment recoveries. Temporary overpayment can result from updating timesheets (i.e. to account for unexpected sick leave) that are later corrected or OnePhilly technical errors that are identified through payroll review processes."
     },
     {
       "name": "base_gross_pay_qtd",
-      "type": "double"
+      "type": "double",
+      "description": "Quarter-to-date gross base pay for the employee. This is an employee’s base pay (regular pay + paid leave) without any type of bonuses. There are times where this field will not equal the BASE_SALARY field. For example, if someone took unpaid leave during the year, their BASE_GROSS_PAY_QTD would be less than what’s listed in the BASE_SALARY field. If they received a raise during the year, this field would show more than what is in the BASE_SALARY field. Also, an employee may make more in the BASE_GROSS_PAY_QTD field than what's listed in the BASE_SALARY column if they work out of class/rank. This means that they fill the role of a vacant position that’s above their current pay grade and are therefore eligible for increased earnings. Negative numbers may appear in this field as well. These often relate to overpayment recoveries. Temporary overpayment can result from updating timesheets (i.e. to account for unexpected sick leave) that are later corrected or OnePhilly technical errors that are identified through payroll review processes."
     },
     {
       "name": "longevity_gross_pay_qtd",
-      "type": "double"
+      "type": "double",
+      "description": "Quarter-to-date gross longevity pay for an employee. This is additional compensation associated with an employee’s length of service. The unions and the mayoral administration negotiate the longevity payments. Negative numbers may appear in this field. These often relate to overpayment recoveries. Temporary overpayment can result from updating timesheets (i.e. to account for unexpected sick leave) that are later corrected or OnePhilly technical errors that are identified through payroll review processes."
     },
     {
       "name": "post_separation_gross_pay_qtd",
-      "type": "double"
+      "type": "double",
+      "description": "Quarter-to-date gross separation payments for an employee. This includes various payments that employees might receive after they have left City employment such as vacation payout or any other payments that the City owes the employee but didn’t pay while the employee was still working for the City. This isn’t pension information. Negative numbers may appear in this field. These often relate to overpayment recoveries. Temporary overpayment can result from updating timesheets (i.e. to account for unexpected sick leave) that are later corrected or OnePhilly technical errors that are identified through payroll review processes."
     },
     {
       "name": "miscellaneous_gross_pay_qtd",
-      "type": "double"
+      "type": "double",
+      "description": "Quarter-to-date gross miscellaneous pay for an employee. This category includes all other compensation categories such as stress pay, premium pay, and bonuses. Negative numbers may appear in this field. These often relate to overpayment recoveries. Temporary overpayment can result from updating timesheets (i.e. to account for unexpected sick leave) that are later corrected or OnePhilly technical errors that are identified through payroll review processes. For internal data management, City staff should know that this field is the sum of the following OnePhilly fields: Premium_pay_QTD Additional_pay_QTD Shift_differential_QTD Specialpay_bonuspay_QTD"
     },
     {
       "name": "employee_category",
-      "type": "string"
+      "type": "string",
+      "description": "This field indicates whether an employee is part of the civil service or is exempt, i.e. not a part of the civil service. For internal data management, City staff should know that this field is derived from the job code field and is not the same as the EMPLOYEE_CATEGORY field in the OnePhilly system."
     },
     {
       "name": "compulsory_union_code",
-      "type": "string"
+      "type": "string",
+      "description": "This code Indicates an employee’s union affiliation. See OHR’s union/FLSA code information site for more information about the various unions: https://www.phila.gov/personnel/Codes.html"
     },
     {
       "name": "termination_month",
-      "type": "int64"
+      "type": "int64",
+      "description": "The calendar month in which an employee separated from the City. Employees who have separated from the City (i.e. they are no longer employed with the City) will show up in the data during the quarter in which they left the City. They may also appear after their separation date if they received any post-separation payments. If they received a post-separation payment, the dataset will show their last BASE_SALARY even if they are not actually still receiving that salary. Some employees may receive post separation payments after their separation date but during a quarter in which they were still employed with the City. For more information on post separation payments, see the POST_SEPARATION_GROSS_PAY_QTD field description."
     },
     {
       "name": "termination_year",
-      "type": "int64"
+      "type": "int64",
+      "description": "The calendar year in which an employee separated from the City."
     },
     {
       "name": "public_id",
