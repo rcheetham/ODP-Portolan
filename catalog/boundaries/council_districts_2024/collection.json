@@ -2,7 +2,7 @@
   "type": "Collection",
   "id": "council_districts_2024",
   "stac_version": "1.1.0",
-  "description": "The ten Philadelphia City Council districts as redrawn after the 2020 census. Each district elects one council member, and the city also seats seven at-large members who represent no district.\n\nUse these boundaries to aggregate any other collection in this catalog by council district. The vacancy collections already carry a `councildistrict` column, so they need no spatial join. See [AGENTS.md](AGENTS.md) for both approaches.\n\nSource: [City Council Districts](https://opendataphilly.org/datasets/city-council-districts/) on OpenDataPhilly.",
+  "description": "The ten Philadelphia City Council districts as redrawn after the 2020 census. Each district elects one council member, and the city also seats seven at-large members who represent no district.\n\nUse these boundaries to aggregate any other collection in this catalog by council district. The vacancy collections already carry a `councildistrict` column, so they need no spatial join. See [AGENTS.md](https://data.source.coop/opendataphilly/odp-portolan/boundaries/council_districts_2024/AGENTS.md) for both approaches.\n\nSource: [City Council Districts](https://opendataphilly.org/datasets/city-council-districts/) on OpenDataPhilly.",
   "links": [
     {
       "rel": "root",

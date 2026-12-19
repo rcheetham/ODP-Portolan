@@ -6,7 +6,7 @@
   ],
   "id": "arts_culture_history",
   "title": "Arts, Culture and History",
-  "description": "The City's inventory of cultural landmarks. Mirrored from [Arts / Culture / History](https://opendataphilly.org/categories/arts-culture-history/) on OpenDataPhilly. Read the [AGENTS.md](AGENTS.md) agent guide before you query.",
+  "description": "The City's inventory of cultural landmarks. Mirrored from [Arts / Culture / History](https://opendataphilly.org/categories/arts-culture-history/) on OpenDataPhilly. Read the [AGENTS.md](https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/AGENTS.md) agent guide before you query.",
   "links": [
     {
       "rel": "root",

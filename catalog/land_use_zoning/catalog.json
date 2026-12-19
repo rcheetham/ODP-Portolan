@@ -6,7 +6,7 @@
   ],
   "id": "land_use_zoning",
   "title": "Land Use and Zoning",
-  "description": "Land use, zoning base districts, zoning overlays, and the lookup table that decodes zoning codes. Mirrored from [Planning & Zoning](https://opendataphilly.org/categories/planning-zoning/) on OpenDataPhilly. Read the [AGENTS.md](AGENTS.md) agent guide before you query.",
+  "description": "Land use, zoning base districts, zoning overlays, and the lookup table that decodes zoning codes. Mirrored from [Planning & Zoning](https://opendataphilly.org/categories/planning-zoning/) on OpenDataPhilly. Read the [AGENTS.md](https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/AGENTS.md) agent guide before you query.",
   "links": [
     {
       "rel": "root",

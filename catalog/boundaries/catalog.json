@@ -6,7 +6,7 @@
   ],
   "id": "boundaries",
   "title": "Boundaries",
-  "description": "Political, administrative and census boundaries: city limits, council districts in every published vintage, wards and divisions, and census tracts, block groups and blocks. Mirrored from [Boundaries](https://opendataphilly.org/categories/boundaries/) on OpenDataPhilly. Read the [AGENTS.md](AGENTS.md) agent guide before you query.",
+  "description": "Political, administrative and census boundaries: city limits, council districts in every published vintage, wards and divisions, and census tracts, block groups and blocks. Mirrored from [Boundaries](https://opendataphilly.org/categories/boundaries/) on OpenDataPhilly. Read the [AGENTS.md](https://data.source.coop/opendataphilly/odp-portolan/boundaries/AGENTS.md) agent guide before you query.",
   "links": [
     {
       "rel": "root",

@@ -339,7 +339,7 @@ def new_topic(s: dict) -> None:
         "type": "Catalog", "stac_version": "1.1.0", "stac_extensions": [EXT[0]],
         "id": topic, "title": title,
         "description": f"{lead} Mirrored from [{cat}]({page}) on OpenDataPhilly. "
-                       "Read the [AGENTS.md](AGENTS.md) agent guide before you query.",
+                       f"Read the [AGENTS.md]({BASE}/{topic}/AGENTS.md) agent guide before you query.",
         "links": [
             {"rel": "root", "href": "../catalog.json", "type": "application/json", "title": "OpenDataPhilly in Portolan"},
             {"rel": "parent", "href": "../catalog.json", "type": "application/json", "title": "OpenDataPhilly in Portolan"},

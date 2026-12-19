@@ -6,7 +6,7 @@
   ],
   "id": "transportation",
   "title": "Transportation",
-  "description": "Street centerlines, the bike network, and SEPTA routes, stations, stops and ridership. Mirrored from [Transportation](https://opendataphilly.org/categories/transportation/) on OpenDataPhilly. Read the [AGENTS.md](AGENTS.md) agent guide before you query.",
+  "description": "Street centerlines, the bike network, and SEPTA routes, stations, stops and ridership. Mirrored from [Transportation](https://opendataphilly.org/categories/transportation/) on OpenDataPhilly. Read the [AGENTS.md](https://data.source.coop/opendataphilly/odp-portolan/transportation/AGENTS.md) agent guide before you query.",
   "links": [
     {
       "rel": "root",

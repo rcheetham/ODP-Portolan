@@ -2,7 +2,7 @@
   "type": "Collection",
   "id": "land_use",
   "stac_version": "1.1.0",
-  "description": "Land use assigned to each parcel in Philadelphia, maintained by the City Planning Commission. Land use records the activity on the ground, such as residential, commercial, or industrial, rather than what zoning permits.\n\nEvery parcel gets one of nine major classifications in `c_dig1`, and where possible a narrower sub-classification in `c_dig2` and `c_dig3`. Residential parcels dominate, followed by vacant and then commercial.\n\nCompare this against [zoning_basedistricts](../zoning_basedistricts) to find parcels used differently from how they are zoned. See [AGENTS.md](AGENTS.md) for the query.\n\nSource: [Land Use](https://opendataphilly.org/datasets/land-use/) on OpenDataPhilly.",
+  "description": "Land use assigned to each parcel in Philadelphia, maintained by the City Planning Commission. Land use records the activity on the ground, such as residential, commercial, or industrial, rather than what zoning permits.\n\nEvery parcel gets one of nine major classifications in `c_dig1`, and where possible a narrower sub-classification in `c_dig2` and `c_dig3`. Residential parcels dominate, followed by vacant and then commercial.\n\nCompare this against [zoning_basedistricts](../zoning_basedistricts) to find parcels used differently from how they are zoned. See [AGENTS.md](https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/land_use/AGENTS.md) for the query.\n\nSource: [Land Use](https://opendataphilly.org/datasets/land-use/) on OpenDataPhilly.",
   "links": [
     {
       "rel": "root",

@@ -6,7 +6,7 @@
   ],
   "id": "odp-portolan",
   "title": "OpenDataPhilly in Portolan",
-  "description": "Cloud-native copies of widely used [OpenDataPhilly](https://opendataphilly.org/) datasets: property, zoning, licenses and inspections, public safety, 311, boundaries, census geography, elections, transportation, and environment. The data is published by the City of Philadelphia and other agencies. This catalog is a mirror that a scheduled job refreshes when the source changes. Read the [AGENTS.md](AGENTS.md) agent guide before you query.",
+  "description": "Cloud-native copies of widely used [OpenDataPhilly](https://opendataphilly.org/) datasets: property, zoning, licenses and inspections, public safety, 311, boundaries, census geography, elections, transportation, and environment. The data is published by the City of Philadelphia and other agencies. This catalog is a mirror that a scheduled job refreshes when the source changes. Read the [AGENTS.md](https://data.source.coop/opendataphilly/odp-portolan/AGENTS.md) agent guide before you query.",
   "links": [
     {
       "rel": "root",

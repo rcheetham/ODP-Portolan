@@ -6,7 +6,7 @@
   ],
   "id": "health_human_services",
   "title": "Health and Human Services",
-  "description": "Lead paint certifications for rental properties. Mirrored from [Health / Human Services](https://opendataphilly.org/categories/health-human-services/) on OpenDataPhilly. Read the [AGENTS.md](AGENTS.md) agent guide before you query.",
+  "description": "Lead paint certifications for rental properties. Mirrored from [Health / Human Services](https://opendataphilly.org/categories/health-human-services/) on OpenDataPhilly. Read the [AGENTS.md](https://data.source.coop/opendataphilly/odp-portolan/health_human_services/AGENTS.md) agent guide before you query.",
   "links": [
     {
       "rel": "root",

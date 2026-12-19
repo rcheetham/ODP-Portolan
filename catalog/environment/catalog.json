@@ -6,7 +6,7 @@
   ],
   "id": "environment",
   "title": "Environment",
-  "description": "Historic streams and the street tree inventory. Mirrored from [Environment](https://opendataphilly.org/categories/environment/) on OpenDataPhilly. Read the [AGENTS.md](AGENTS.md) agent guide before you query.",
+  "description": "Historic streams and the street tree inventory. Mirrored from [Environment](https://opendataphilly.org/categories/environment/) on OpenDataPhilly. Read the [AGENTS.md](https://data.source.coop/opendataphilly/odp-portolan/environment/AGENTS.md) agent guide before you query.",
   "links": [
     {
       "rel": "root",

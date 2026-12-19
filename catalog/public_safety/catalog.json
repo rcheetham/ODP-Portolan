@@ -6,7 +6,7 @@
   ],
   "id": "public_safety",
   "title": "Public Safety",
-  "description": "Shooting victims, complaints against police, and the buildings the City declared unsafe or imminently dangerous. Mirrored from [Public Safety](https://opendataphilly.org/categories/public-safety/) on OpenDataPhilly. Read the [AGENTS.md](AGENTS.md) agent guide before you query.",
+  "description": "Shooting victims, complaints against police, and the buildings the City declared unsafe or imminently dangerous. Mirrored from [Public Safety](https://opendataphilly.org/categories/public-safety/) on OpenDataPhilly. Read the [AGENTS.md](https://data.source.coop/opendataphilly/odp-portolan/public_safety/AGENTS.md) agent guide before you query.",
   "links": [
     {
       "rel": "root",

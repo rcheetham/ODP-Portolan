@@ -6,7 +6,7 @@
   ],
   "id": "elections_politics",
   "title": "Elections / Politics",
-  "description": "Polling places. Mirrored from [Elections / Politics](https://opendataphilly.org/categories/elections-politics/) on OpenDataPhilly. Read the [AGENTS.md](AGENTS.md) agent guide before you query.",
+  "description": "Polling places. Mirrored from [Elections / Politics](https://opendataphilly.org/categories/elections-politics/) on OpenDataPhilly. Read the [AGENTS.md](https://data.source.coop/opendataphilly/odp-portolan/elections_politics/AGENTS.md) agent guide before you query.",
   "links": [
     {
       "rel": "root",

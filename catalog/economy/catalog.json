@@ -6,7 +6,7 @@
   ],
   "id": "economy",
   "title": "Economy",
-  "description": "Building demolitions and business licenses. Mirrored from [Economy](https://opendataphilly.org/categories/economy/) on OpenDataPhilly. Read the [AGENTS.md](AGENTS.md) agent guide before you query.",
+  "description": "Building demolitions and business licenses. Mirrored from [Economy](https://opendataphilly.org/categories/economy/) on OpenDataPhilly. Read the [AGENTS.md](https://data.source.coop/opendataphilly/odp-portolan/economy/AGENTS.md) agent guide before you query.",
   "links": [
     {
       "rel": "root",
