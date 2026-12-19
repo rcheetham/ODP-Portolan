@@ -14,5 +14,7 @@ Polling places. The datasets are listed under [Elections / Politics](https://ope
 | [Campaign Finance: Unpaid debts](campfin_unpaid_debts/README.md) | `campfin_unpaid_debts` | [AGENTS.md](campfin_unpaid_debts/AGENTS.md) |
 | [Campaign Finance: Balances](campfin_balances/README.md) | `campfin_balances` | [AGENTS.md](campfin_balances/AGENTS.md) |
 | [Campaign Finance: Summary of each filer](campfin_summary/README.md) | `campfin_summary` | [AGENTS.md](campfin_summary/AGENTS.md) |
+| [Campaign Finance: All transactions](campfin_transactions/README.md) | `campfin_transactions` | [AGENTS.md](campfin_transactions/AGENTS.md) |
+| [Campaign Finance: Contributions](campfin_contributions/README.md) | `campfin_contributions` | [AGENTS.md](campfin_contributions/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

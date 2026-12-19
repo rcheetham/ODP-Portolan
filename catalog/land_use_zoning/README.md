@@ -23,5 +23,6 @@ Land use, zoning base districts, zoning overlays, and the lookup table that deco
 | [L&I Appeals](li_appeals/README.md) | `li_appeals` | [AGENTS.md](li_appeals/AGENTS.md) |
 | [L&I Court Appeals](li_court_appeals/README.md) | `li_court_appeals` | [AGENTS.md](li_court_appeals/AGENTS.md) |
 | [Licenses and Inspections Trade Licenses](li_trade_licenses/README.md) | `li_trade_licenses` | [AGENTS.md](li_trade_licenses/AGENTS.md) |
+| [L&I Board Decisions](li_board_decisions/README.md) | `li_board_decisions` | [AGENTS.md](li_board_decisions/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

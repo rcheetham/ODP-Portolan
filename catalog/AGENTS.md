@@ -306,6 +306,9 @@ below are tables with no geometry and no PMTiles.
 | `campfin_unpaid_debts` | `elections_politics/campfin_unpaid_debts` | None | Which campaigns carry unpaid debt? |
 | `campfin_balances` | `elections_politics/campfin_balances` | None | What balance did each filer report for a cycle? |
 | `campfin_summary` | `elections_politics/campfin_summary` | None | Which filers report, and over what dates? |
+| `li_board_decisions` | `land_use_zoning/li_board_decisions` | None | What did the appeal boards decide on an appeal? |
+| `campfin_transactions` | `elections_politics/campfin_transactions` | None | Who gave and spent money in Philadelphia elections? |
+| `campfin_contributions` | `elections_politics/campfin_contributions` | None | Who contributed to which campaigns? |
 
 A collection's files sit under its path: `<path>/<collection>.parquet`.
 

@@ -94,6 +94,17 @@
       "source": "carto",
       "table": "campfin_balances"
     },
+    "campfin_contributions": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/campaign-finance-reports/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "campfin_contributions",
+      "mode": "yearly",
+      "date_col": "transaction_date",
+      "geojson": true
+    },
     "campfin_expenditures": {
       "kind": "table",
       "update_frequency": "not stated",
@@ -109,6 +120,17 @@
       "min_days": 7,
       "source": "carto",
       "table": "campfin_summary"
+    },
+    "campfin_transactions": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/campaign-finance-reports/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "campfin_transactions",
+      "mode": "yearly",
+      "date_col": "transaction_date",
+      "geojson": true
     },
     "campfin_unpaid_debts": {
       "kind": "table",
@@ -909,6 +931,15 @@
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-bee-investigations/",
       "min_days": 7
+    },
+    "li_board_decisions": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-appeals-of-code-violations-and-permit-refusals/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "board_decisions",
+      "geojson": true
     },
     "li_building_cert_summary": {
       "service": "BUILDING_CERT_SUMMARY",

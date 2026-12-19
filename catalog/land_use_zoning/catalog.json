@@ -145,6 +145,12 @@
       "href": "./li_trade_licenses/collection.json",
       "type": "application/json",
       "title": "Licenses and Inspections Trade Licenses"
+    },
+    {
+      "rel": "child",
+      "href": "./li_board_decisions/collection.json",
+      "type": "application/json",
+      "title": "L&I Board Decisions"
     }
   ],
   "updated": "2026-12-19T17:48:28Z"

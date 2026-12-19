@@ -262,6 +262,16 @@ def cast_columns(path: Path, types: dict) -> None:
     pq.write_table(pa.Table.from_arrays(columns, schema=schema), path, compression="zstd")
 
 
+def drop_columns(path: Path, names: list[str]) -> None:
+    """Rewrite the file without the named columns, as plain Parquet."""
+    import pyarrow.parquet as pq
+
+    table = pq.read_table(path)
+    table = table.drop_columns([n for n in names if n in table.column_names])
+    metadata = {k: v for k, v in (table.schema.metadata or {}).items() if k != b"geo"}
+    pq.write_table(table.replace_schema_metadata(metadata), path, compression="zstd")
+
+
 def extract(collection: str, out: Path, sources: dict | None = None,
             year: str | None = None) -> ExtractResult:
     """Extract, repair, sort and check one collection, writing ``out``.
@@ -290,7 +300,12 @@ def extract(collection: str, out: Path, sources: dict | None = None,
         workdir = Path(tmp)
         if entry.get("source") == "carto":
             raw = workdir / "raw.parquet"
-            shape = "--geometry" if entry["kind"] == "layer" else "--no-geometry"
+            # gpio reads a table without geometry as CSV and guesses each type
+            # from the first rows. "geojson" makes it read GeoJSON, which keeps
+            # text as text: board_decisions turns from digits to "ZP-2021-..."
+            # after row 45,000.
+            geojson = entry["kind"] == "layer" or entry.get("geojson")
+            shape = "--geometry" if geojson else "--no-geometry"
             run([tool("gpio"), "extract", "carto", CARTO_SQL, entry["table"], str(raw),
                  shape, "--skip-hilbert", "--timeout", "1800",
                  *(["--where", where] if where else [])])
@@ -300,6 +315,8 @@ def extract(collection: str, out: Path, sources: dict | None = None,
                 repaired, nulls, emptied = repair_geometries(raw, entry.get("envelope"))
                 hilbert_sort(raw, out)
             else:
+                if geojson:  # a table: drop the empty geometry and bbox gpio adds
+                    drop_columns(raw, ["geometry", "bbox"])
                 shutil.move(raw, out)
                 repaired = nulls = emptied = 0
         elif entry["kind"] == "table":

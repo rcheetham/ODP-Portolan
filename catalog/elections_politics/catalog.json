@@ -91,6 +91,18 @@
       "href": "./campfin_summary/collection.json",
       "type": "application/json",
       "title": "Campaign Finance: Summary of each filer"
+    },
+    {
+      "rel": "child",
+      "href": "./campfin_transactions/collection.json",
+      "type": "application/json",
+      "title": "Campaign Finance: All transactions"
+    },
+    {
+      "rel": "child",
+      "href": "./campfin_contributions/collection.json",
+      "type": "application/json",
+      "title": "Campaign Finance: Contributions"
     }
   ],
   "updated": "2026-12-19T17:48:28Z"

@@ -34,6 +34,8 @@ and ``geometry`` ("polygon", "line" or "point") for a layer. Optional keys:
     mode           "yearly" for a large Carto table or ArcGIS table: one file per year of
                    ``date_col``, versioned year by year (docs/refresh.md)
     example_year   for a yearly table, the year the AGENTS.md example reads (default 2025)
+    geojson        true for a Carto table without geometry whose types the CSV
+                   sample guesses wrong. gpio then reads GeoJSON (tools/extract.py)
     date_col       for a yearly table, the date column that sets the year (a
                    timestamp on Carto, a timestamp or "YYYY-MM-DD" text on ArcGIS)
     producer       {"name": ..., "url": ...}; default the City of Philadelphia
@@ -426,7 +428,7 @@ def main() -> int:
             entry["org_url"] = s["org_url"]
         if s.get("source") == "carto":
             entry.update(source="carto", table=entry.pop("service"))
-        for key in ("edit_col", "mode", "date_col", "layer"):
+        for key in ("edit_col", "mode", "date_col", "layer", "geojson"):
             if key in s:
                 entry[key] = s[key]
         sources["collections"][s["id"]] = entry
