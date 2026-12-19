@@ -94,6 +94,12 @@
       "href": "https://opendataphilly.org/datasets/licenses-and-inspections-appeals-of-code-violations-and-permit-refusals/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5981e6ae90e53c5054148db1/representationdetails/5e9864449452850017b87407/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -139,43 +145,53 @@
     },
     {
       "name": "internaljobid",
-      "type": "int32"
+      "type": "int32",
+      "description": "Join key used for internal applications."
     },
     {
       "name": "appealnumber",
-      "type": "string"
+      "type": "string",
+      "description": "Unique record identifier for the appeal record. This number may be a unique number to the application or the case file/permit number of which the appeal is being filed."
     },
     {
       "name": "meetingitemnumber",
-      "type": "string"
+      "type": "string",
+      "description": "Unique identifier for the meeting."
     },
     {
       "name": "scheduleddate",
-      "type": "timestamp[us, tz=Etc/UTC]"
+      "type": "timestamp[us, tz=Etc/UTC]",
+      "description": "Date of the meeting."
     },
     {
       "name": "meetingstatus",
-      "type": "string"
+      "type": "string",
+      "description": "Status of the meeting."
     },
     {
       "name": "decision",
-      "type": "string"
+      "type": "string",
+      "description": "The decision of the review board."
     },
     {
       "name": "meetingremarks",
-      "type": "string"
+      "type": "string",
+      "description": "Remarks made by the board regarding the outcome of the meeting."
     },
     {
       "name": "location",
-      "type": "string"
+      "type": "string",
+      "description": "Location of the meeting that is being held."
     },
     {
       "name": "decisiondate",
-      "type": "timestamp[us, tz=Etc/UTC]"
+      "type": "timestamp[us, tz=Etc/UTC]",
+      "description": "The date the decision was made by the review board."
     },
     {
       "name": "systemofrecord",
-      "type": "string"
+      "type": "string",
+      "description": "The L&I system where this record originates. Possible values: HANSEN (1/1/2007-3/13/2020), ECLIPSE (3/16/2020-present)."
     },
     {
       "name": "council_district",

@@ -36,6 +36,37 @@ GROUP BY year ORDER BY year;
 on `year` reads only the files of that year. Rows without a `transaction_date`
 have a null `year`.
 
+## Schema & field notes
+
+The table holds every transaction type in one table: contributions, expenditures, other receipts and unpaid debts. The City's definition of each column is its `description` in `table:columns` in `collection.json`, from the [City metadata catalog](https://metadata.phila.gov/). Several columns are "Not currently populated", and they are null on every row.
+
+- `transaction_id` — the transaction. It is unique in each year file.
+- `transaction_type` — such as `Monetary Contributions`, `Expenditures`, `Other Receipts` or `Unpaid Debts`. Monetary contributions are most rows.
+- `transaction_date` — as the filer reported it. It sets the year file.
+- `transaction_amount`, `transaction_description` — the amount and the filer's text.
+- `entity_name`, `entity_type` and the other `entity_*` columns — the other party: the donor of a contribution or the payee of an expenditure. `entity_type` is `Not Specified` on most rows.
+- `filer_*`, `candidate_*`, `report_*`, `election_type` — as in `campfin_expenditures`.
+
+## Data quality & usage notes
+
+The year files from 1989 to 2018, and the 2029 file, hold a few unpaid debts each, with dates as the filers reported them. The reports start in 2019.
+
+Each contribution in `campfin_contributions` is also a row here, and so is each expenditure in `campfin_expenditures`. Use one table, not both. A debt repeats in each report that lists it, as in `campfin_unpaid_debts`.
+
+## Example queries
+
+Amounts per transaction type in 2025:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT transaction_type, count(*) AS transactions, round(sum(transaction_amount)) AS amount
+FROM read_parquet(getvariable('base') || '/elections_politics/campfin_transactions/year=2025/campfin_transactions.parquet')
+GROUP BY 1 ORDER BY 3 DESC;
+```
+
 ## Versions
 
 Each year is versioned on its own. A refresh extracts a year again only when

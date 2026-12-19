@@ -94,6 +94,12 @@
       "href": "https://opendataphilly.org/datasets/campaign-finance-reports/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543867c20583086178c4f5f/representationdetails/63d19340cc776c0013d77bb7/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -287,295 +293,368 @@
     },
     {
       "name": "transaction_date",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "Reported by the filer. Date when the transaction occurred. See campaign finance regulations for details of the appropriate disclosure dates depending on the type and circumstances of the transaction."
     },
     {
       "name": "transaction_type",
-      "type": "string"
+      "type": "string",
+      "description": "Reported by the filer. Classification of the transaction: Monetary Contributions - Donations of money received by the filer In-Kind Contributions - Donations of goods, services, or other valuable things received by the filer Other Receipts - Money received by the filer that is not a donation or a loan. Example: cancelled check Expenditures - Payments by the filer to someone else for goods or services Unpaid Debts - Loans or unpaid bills owed by the filer to someone else Unitemized Monetary Contributions - Total amount of unitemized monetary contributions reported for the applicable cycle. Contributions may only be submitted as part of an unitemized total if the value of a contribution was $50 or less. Filers are still required to retain the required details for each donor and ensure no individual donor exceeds contribution limits. Unitemized In-Kind Contributions - Total amount of unitemized in-kind donations received during the applicable cycle. The same requirements described for monetary contributions apply."
     },
     {
       "name": "transaction_amount",
-      "type": "int32"
+      "type": "int32",
+      "description": "Reported by the filer. Exact monetary amount of the transaction(s). For monetary contributions, other receipts, unpaid debts, and expenditures, this is the amount in dollars of the transaction that occurred. For in-kind donations, this is an estimated value."
     },
     {
       "name": "transaction_description",
-      "type": "string"
+      "type": "string",
+      "description": "Reported by the filer. Open-ended description of the transaction that took place. Required for expenditures and in-kind contributions, optional for monetary contributions."
     },
     {
       "name": "description_type",
-      "type": "string"
+      "type": "string",
+      "description": "Not currently populated."
     },
     {
       "name": "filer_name",
-      "type": "string"
+      "type": "string",
+      "description": "Reported by the filer. The name of the person or organization whose campaign finance transactions are disclosed in the filed report. Each filer has a unique Filer_ID and filer name."
     },
     {
       "name": "filer_type",
-      "type": "string"
+      "type": "string",
+      "description": "The type of filer assigned by a City analyst based on the information provided by the filer and additional research. FILER_TYPE_REVIEW_STATUS tracks whether this assignment is pending or completed. These categories are for public convenience only and are not legally binding. Business - businesses and organizations affiliated with a specific business (such as a PAC named for a recognizable corporation). Candidate Committee: Designated registered committees for candidates running for elected office. Candidate committees are not limited to spending on their own campaign – they can contribute to other candidates, PACs, and more. For this categorization, these are not limited to City candidates. It can also include committees created by former candidates that are not currently in use as candidate committees. They can spend money when they are not actively running their campaign. See FILER_ACTV_CAND_DESG_FLAG to identify active City candidate committees. Individual - Candidate Individual - Non-candidate Other PAC - A registered political committee that has not been categorized as a Candidate Committee, Union, or Ward. This includes PACs and Independent Expenditure Committees (SuperPACs). Uncategorized - Could not determine categorization Union - Unions and union-affiliated PACs Ward - Organizations representing City ward committees of the Democratic and Republican City committees."
     },
     {
       "name": "filer_local_flag",
-      "type": "string"
+      "type": "string",
+      "description": "Calculated based on the zip code provided by the filer, or the state if no valid zip code provided. Corresponds to the categories in FILER_LOCAL_FLAG_DESC, with 1 being most local and 5 being least local. 1 – Philadelphia 2 - Southeast PA: Delaware County, Montgomery County, Chester County, or Bucks County 3 - Pennsylvania: Any other location in Pennsylvania 4 - NJ/DE: New Jersey or Delaware 5 - Any other location"
     },
     {
       "name": "filer_local_flag_desc",
-      "type": "string"
+      "type": "string",
+      "description": "Calculated based on the zip code provided by the filer, or the state if no valid zip code provided. Corresponds to the categories in FILER_LOCAL_FLAG, with 1 being most local and 5 being least local. 1 - Philadelphia 2 - Southeast PA: Delaware County, Montgomery County, Chester County, or Bucks County 3 - Pennsylvania: Any other location in Pennsylvania 4 - NJ/DE: New Jersey or Delaware 5 - Any other location"
     },
     {
       "name": "pa_pac_registry_name",
-      "type": "string"
+      "type": "string",
+      "description": "For filers who could be matched with a committee in the State of PA Political Committee Registry, the name they are registered as with the state. If this field is blank, that should not be assumed to mean that the filer cannot be found in the state registry. This affiliation between the City and State registrations is provided to the public for convenience only and is not legally binding."
     },
     {
       "name": "pa_pac_registry_type",
-      "type": "string"
+      "type": "string",
+      "description": "For filers who could be matched with a committee in the State of PA Political Committee Registry, the type of committee they are classified as in that registry. If this field is blank, that should not be assumed to mean that the filer cannot be found in the state registry. This affiliation between the City and State registrations is provided to the public for convenience only and is not legally binding."
     },
     {
       "name": "likely_unaffiliated",
-      "type": "string"
+      "type": "string",
+      "description": "Based on information provided by the filer and additional research. Assigned by a City analyst. This field will be blank (null) if the filer is not affiliated with a candidate. This affiliation is provided for public convenience only and is not legally binding. Y - Filer not yet identified by a City analyst as being directly affiliated with a candidate. Updated review of filter types will likely happen on a monthly basis."
     },
     {
       "name": "donor_name",
-      "type": "string"
+      "type": "string",
+      "description": "Reported by the filer. The name of the donor involved in the transaction with the filer."
     },
     {
       "name": "donor_type",
-      "type": "string"
+      "type": "string",
+      "description": "Reported by the filer. The type of donor, classified as one of these: Individual Committee Organization"
     },
     {
       "name": "donor_type_detail",
-      "type": "string"
+      "type": "string",
+      "description": "Not currently populated."
     },
     {
       "name": "donor_local_flag",
-      "type": "int32"
+      "type": "int32",
+      "description": "Calculated based on the zip code provided for the donor's address, or the state if no valid zip code provided. Corresponds to the categories in DONOR_LOCAL_FLAG_DESC, with 1 being most local and 5 being least local. 1 – Philadelphia 2 - Southeast PA: Delaware County, Montgomery County, Chester County, or Bucks County 3 - Pennsylvania: Any other location in Pennsylvania 4 - NJ/DE: New Jersey or Delaware 5 - Any other location"
     },
     {
       "name": "donor_local_flag_desc",
-      "type": "string"
+      "type": "string",
+      "description": "Calculated based on the zip code provided for the donor's address by the filer, or the state if no valid zip code provided. Corresponds to the categories in ENTITY_LOCAL_FLAG, with 1 being most local and 5 being least local. 1 – Philadelphia 2 - Southeast PA: Delaware County, Montgomery County, Chester County, or Bucks County 3 - Pennsylvania: Any other location in Pennsylvania 4 - NJ/DE: New Jersey or Delaware 5 - Any other location"
     },
     {
       "name": "report_year",
-      "type": "int32"
+      "type": "int32",
+      "description": "Year of the reporting cycle for which the report is filed. This reflects the date of the reporting period, not the date the report was submitted."
     },
     {
       "name": "report_election_date",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "Date of the election that the report is filed in relation to. Corresponds to the reporting cycle for which the report is filed."
     },
     {
       "name": "election_type",
-      "type": "string"
+      "type": "string",
+      "description": "Classification of the applicable election reported in the campaign finance report. General - Scheduled election that decides who will assume offices. Primary - Scheduled election in which political parties decide who will represent them in the general election. Special – A special election can happen at any time after an office is vacated. However, they are often scheduled on the same date as the next primary or general election. This is an election that takes place for a specific office that would not usually occur during the scheduled general or primary elections for that office (i.e. to fill a vacant office midway through its term). A special election can happen during a primary or general election that the office would not have usually been a part of or take place on a date other than when the primary or general are scheduled."
     },
     {
       "name": "filer_id",
-      "type": "int32"
+      "type": "int32",
+      "description": "Unique ID assigned to the filer. This ID will not change."
     },
     {
       "name": "filer_city",
-      "type": "string"
+      "type": "string",
+      "description": "Reported by the filer. City where the filer resides."
     },
     {
       "name": "filer_state",
-      "type": "string"
+      "type": "string",
+      "description": "Reported by the filer. State where the filer resides."
     },
     {
       "name": "filer_zip",
-      "type": "string"
+      "type": "string",
+      "description": "Reported by the filer. Zip code where the filer resides."
     },
     {
       "name": "filer_actv_cand_flag",
-      "type": "string"
+      "type": "string",
+      "description": "For filers affiliated with a candidate only: Identifies that the candidate is currently running for office during the time period of the filed report. This field will be blank (null) if the filer is not affiliated with a candidate. This affiliation is provided for public convenience only and is not legally binding."
     },
     {
       "name": "filer_actv_city_cand_flag",
-      "type": "string"
+      "type": "string",
+      "description": "For filers affiliated with a candidate only: Identifies that the candidate is currently running for City office during the time period of the filed report. The filer may or may not be the designated candidate committee for that candidate. This field will be blank (null) if the filer is not affiliated with a candidate. This affiliation is provided for public convenience only and is not legally binding."
     },
     {
       "name": "filer_actv_city_cand_desg_flag",
-      "type": "string"
+      "type": "string",
+      "description": "Not currently populated."
     },
     {
       "name": "filer_candidate_name",
-      "type": "string"
+      "type": "string",
+      "description": "For filers affiliated with a candidate only: Name of the candidate running for elected office that is affiliated with the filer, if the filer is affiliated with a candidate, as assessed by a City analyst based on the information provided by the filer and additional research. The candidate may or may not be currently running for office at the time of the filed report. This field will be blank (null) if the filer is not affiliated with a candidate. This affiliation is provided for public convenience only and is not legally binding."
     },
     {
       "name": "candidate_office",
-      "type": "string"
+      "type": "string",
+      "description": "For filers affiliated with a candidate only: Machine-friendly version of the name of the office sought by the candidate running for elected office. This field will be blank (null) if the filer is not affiliated with a candidate. This affiliation is provided for public convenience only and is not legally binding."
     },
     {
       "name": "office_level",
-      "type": "string"
+      "type": "string",
+      "description": "For filers affiliated with a candidate only: The level of elected office the candidate is seeking (at the time of the report cycle). This field will be blank (null) if the filer is not affiliated with a candidate. This affiliation is provided for public convenience only and is not legally binding. local - City of Philadelphia office (Mayor, City Councilmember, District Attorney, etc.) state - State of Pennsylvania office (Governor, Attorney General, State House, State Senate, Judges, etc.) federal - US federal government office (President, US Congress, US Senate, etc.)"
     },
     {
       "name": "multiple_offices_flag",
-      "type": "string"
+      "type": "string",
+      "description": "Calculated based on whether the candidate associated with the filer (if applicable) was running for more than one elected office during the election related to the filed report. Most commonly this would apply to an incumbent who is both seeking reelection to their current office and running for a new position. Y - Filer is directly affiliated with a candidate who is seeking two or more elected offices during the same election. The fields for candidate and office details will be delimited to include all offices sought."
     },
     {
       "name": "candidate_party",
-      "type": "string"
+      "type": "string",
+      "description": "For filers affiliated with a candidate only: Party affiliation during the reported election of the candidate running for elected office. This field will be blank (null) if the filer is not affiliated with a candidate. This affiliation is provided for public convenience only and is not legally binding."
     },
     {
       "name": "candidate_district_num",
-      "type": "string"
+      "type": "string",
+      "description": "For filers affiliated with a candidate only: Numeric value of the district the candidate running for elected office is seeking to represent. For offices that do not have conventional districts (either citywide or statewide offices like Mayor or Governor), this number is 0. This field will be blank (null) if the filer is not affiliated with a candidate. This affiliation is provided for public convenience only and is not legally binding."
     },
     {
       "name": "candidate_district_name",
-      "type": "string"
+      "type": "string",
+      "description": "For filers affiliated with a candidate only: Name of the district the candidate running for elected office is seeking to represent (i.e. City Council District 5). For offices that do not have conventional districts (either citywide or statewide offices like Mayor or Governor), the name of that jurisdiction is used (ex: City of Philadelphia, State of Pennsylvania). This field will be blank (null) if the filer is not affiliated with a candidate. This affiliation is provided for public convenience only and is not legally binding."
     },
     {
       "name": "candidate_incumbency",
-      "type": "string"
+      "type": "string",
+      "description": "Not currently populated."
     },
     {
       "name": "candidate_election_outcome",
-      "type": "string"
+      "type": "string",
+      "description": "Not currently populated."
     },
     {
       "name": "candidate_endorsement",
-      "type": "string"
+      "type": "string",
+      "description": "Not currently populated."
     },
     {
       "name": "donor_id",
-      "type": "int32"
+      "type": "int32",
+      "description": "Not currently populated."
     },
     {
       "name": "donor_name_std",
-      "type": "string"
+      "type": "string",
+      "description": "Not currently populated."
     },
     {
       "name": "donor_filer_id",
-      "type": "int32"
+      "type": "int32",
+      "description": "Not currently populated."
     },
     {
       "name": "donor_city",
-      "type": "string"
+      "type": "string",
+      "description": "Reported by the filer. City where the donor resides."
     },
     {
       "name": "donor_state",
-      "type": "string"
+      "type": "string",
+      "description": "Reported by the filer. The state where the donor resides."
     },
     {
       "name": "donor_zip",
-      "type": "string"
+      "type": "string",
+      "description": "Reported by the filer. Zip code where the donor resides."
     },
     {
       "name": "donor_zip4",
-      "type": "string"
+      "type": "string",
+      "description": "Reported by the filer. Zip4 code where the donor resides."
     },
     {
       "name": "donor_residency_flag",
-      "type": "string"
+      "type": "string",
+      "description": "Not currently populated."
     },
     {
       "name": "donor_naics",
-      "type": "string"
+      "type": "string",
+      "description": "Not currently populated."
     },
     {
       "name": "donor_occupation",
-      "type": "string"
+      "type": "string",
+      "description": "Reported by the filer. Job occupation provided by the donor."
     },
     {
       "name": "donor_employer_name",
-      "type": "string"
+      "type": "string",
+      "description": "Reported by the filer. Name of the donor's employer."
     },
     {
       "name": "donor_employer_address_1",
-      "type": "string"
+      "type": "string",
+      "description": "Reported by the filer. Line 1 of the address where the donor's employer is located."
     },
     {
       "name": "donor_employer_address_2",
-      "type": "string"
+      "type": "string",
+      "description": "Reported by the filer. Line 2 of the address where the donor's employer is located."
     },
     {
       "name": "donor_employer_city",
-      "type": "string"
+      "type": "string",
+      "description": "Reported by the filer. City where the donor's employer is located. Collected for contributions over $250 only. This DOES NOT mean that the employer contributed this amount to a filer, it is simply the name of the employer of the donor that has contributed."
     },
     {
       "name": "donor_employer_state",
-      "type": "string"
+      "type": "string",
+      "description": "Reported by the filer. State where the donor's employer is located."
     },
     {
       "name": "donor_employer_zip",
-      "type": "string"
+      "type": "string",
+      "description": "Reported by the filer. Zip code where the donor's employer is located."
     },
     {
       "name": "donor_employer_zip4",
-      "type": "string"
+      "type": "string",
+      "description": "Reported by the filer. Zip4 code where the donor's employer is located."
     },
     {
       "name": "report_cycle_code",
-      "type": "string"
+      "type": "string",
+      "description": "Reported by filer. The filing cycle the submitted report applies to. This code corresponds with the descriptive name provided by REPORT_CYCLE_NAME. The election cycle is the period of time for which campaign finance activity is being disclosed (all contributions received, expenditures made, and unpaid debts held during this period of time). There are seven cycles in a year, plus 24-hour reports in the two weeks leading up to the primary election, and 24-hour reports in the two weeks leading up to the general election. Prior to 2016 the 24-Hour Report periods were Cycle 8 & 9. From 2016 onward the 24-Hour Report periods are Cycle 10 & 11.) 1(report cycle code): Sixth Tuesday Pre-Primary (report cycle name) 101: Fourth Tuesday Pre-Primary 10a: 24-Hour Pre-Primary - Contributions 10b: 24-Hour Pre-Primary - Expenditures 11a: 24-Hour Pre-General - Contributions 11b: 24-Hour Pre-General - Expenditures 2: Second Friday Pre-Primary 201: Final Tuesday Pre-Primary 201: Last Tuesday Pre-Primary 202: Final Friday Pre-Primary 202: Last Friday Pre-Primary 3: Thirty Day Post-Primary 4: Sixth Tuesday Pre-General 401: Fourth Tuesday Pre-General 5: Second Friday Pre-General 501: Final Tuesday Pre-General 501: Last Tuesday Pre-General 502: Final Friday Pre-General 502: Last Friday Pre-General 6: Thirty Day Post-General 7: Annual Report 8: Special Second Friday Pre-Election 8.1: Special Second Friday Pre-Election (11/8/22) 9: Special Thirty Day Post-Election 9.1: Special Thirty Day Post-Election (11/8/22) 9a: Special Thirty Day Post-Election (5/21/19)"
     },
     {
       "name": "report_cycle_name",
-      "type": "string"
+      "type": "string",
+      "description": "Reported by filer. The filing cycle the submitted report applies to. This code corresponds with the descriptive name provided by REPORT_CYCLE_NAME. The election cycle is the period of time for which campaign finance activity is being disclosed (all contributions received, expenditures made, and unpaid debts held during this period of time). There are seven cycles in a year, plus 24-hour reports in the two weeks leading up to the primary election, and 24-hour reports in the two weeks leading up to the general election. Prior to 2016 the 24-Hour Report periods were Cycle 8 & 9. From 2016 onward the 24-Hour Report periods are Cycle 10 & 11.) 1(report cycle code): Sixth Tuesday Pre-Primary (report cycle name) 101: Fourth Tuesday Pre-Primary 10a: 24-Hour Pre-Primary - Contributions 10b: 24-Hour Pre-Primary - Expenditures 11a: 24-Hour Pre-General - Contributions 11b: 24-Hour Pre-General - Expenditures 2: Second Friday Pre-Primary 201: Final Tuesday Pre-Primary 201: Last Tuesday Pre-Primary 202: Final Friday Pre-Primary 202: Last Friday Pre-Primary 3: Thirty Day Post-Primary 4: Sixth Tuesday Pre-General 401: Fourth Tuesday Pre-General 5: Second Friday Pre-General 501: Final Tuesday Pre-General 501: Last Tuesday Pre-General 502: Final Friday Pre-General 502: Last Friday Pre-General 6: Thirty Day Post-General 7: Annual Report 8: Special Second Friday Pre-Election 8.1: Special Second Friday Pre-Election (11/8/22) 9: Special Thirty Day Post-Election 9.1: Special Thirty Day Post-Election (11/8/22) 9a: Special Thirty Day Post-Election (5/21/19)"
     },
     {
       "name": "report_cycle_start_date",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "Date that defines the beginning of the reporting cycle."
     },
     {
       "name": "report_cycle_end_date",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "Date that defines the end of the reporting cycle."
     },
     {
       "name": "report_cycle_due_date",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "Due date the campaign finance report for the applicable cycle is legally required to be submitted. Typically 30 days after the end of the cycle."
     },
     {
       "name": "report_doc_type",
-      "type": "string"
+      "type": "string",
+      "description": "The section of the campaign finance report where the transaction is listed. Schedule I - Contributions & Receipts Schedule II – In-kind Contributions Schedule III – Expenditures Schedule IV – Unpaid Debt"
     },
     {
       "name": "report_doc_type_detail",
-      "type": "string"
+      "type": "string",
+      "description": "The subsection of the campaign finance report where the transaction is listed."
     },
     {
       "name": "report_type",
-      "type": "string"
+      "type": "string",
+      "description": "The type of report filed. Includes the following values: 24-Hour Report - Contributions 24-Hour Report - Expenditures Independent Expenditure Report Campaign Finance Report Campaign Statement"
     },
     {
       "name": "report_certified_date",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "Date the campaign finance report was submitted and certified to the Board of Ethics. This date will reflect the date of the most recent amendment to that report, if applicable."
     },
     {
       "name": "report_filed_by",
-      "type": "string"
+      "type": "string",
+      "description": "Reported by the filer. Name of the person certifying the submission of the report. This will reflect the most recent amendment, if applicable."
     },
     {
       "name": "report_filing_office",
-      "type": "string"
+      "type": "string",
+      "description": "The city department with whom the report was filed: BOE - Board of Ethics CCO - City Commissioners Office"
     },
     {
       "name": "report_filing_status",
-      "type": "string"
+      "type": "string",
+      "description": "The filing status of the report: Filed Amended Statement Filed Filed Independent Expenditure Report Filed Statement Filed Amendment"
     },
     {
       "name": "termination_report",
-      "type": "string"
+      "type": "string",
+      "description": "The report where the filer indicates the termination of the entity (i.e. committee). Once the entity is no longer active, the entity no longer has to file an annual report. An entity can only file a termination report once they no longer have any debt or cash balance."
     },
     {
       "name": "est_trans_count",
-      "type": "int32"
+      "type": "int32",
+      "description": "This field is used to calculate the minimum number of unitemized donors, in order to determine average donations for each candidate."
     },
     {
       "name": "transaction_supertype",
-      "type": "string"
+      "type": "string",
+      "description": "Calculated from TRANSACTION_TYPE reported by the filer. Classification of the transaction: Contributions (Monetary Contributions, In-Kind Contributions, Unitemized Monetary Contributions, Unitemized In-Kind Contributions) Other Receipts Expenditures Unpaid Debts See TRANSACTION_TYPE for descriptions of each classification."
     },
     {
       "name": "label_total",
-      "type": "string"
+      "type": "string",
+      "description": "A field for labeling in the dashboard based on TRANSACTION_TYPE."
     },
     {
       "name": "filing_form_id",
-      "type": "int32"
+      "type": "int32",
+      "description": "**Unique ID for the filing form created by the campaign finance filing system. Filing Form ID does not change when a report is amended."
     },
     {
       "name": "report_id",
-      "type": "int32"
+      "type": "int32",
+      "description": "Unique ID for the campaign finance report created by the campaign finance filing system. This ID will change if the report is amended but can be used to group all transactions filed as part of the same report by the same filer."
     },
     {
       "name": "report_url",
-      "type": "string"
+      "type": "string",
+      "description": "URL generated by the campaign finance filing system for a PDF version of the campaign finance report. This PDF is generated by the database from the information submitted digitally, not an original or separate paper copy. PDF only available if it has been requested for download through that system."
     },
     {
       "name": "donor_source_address",
@@ -587,11 +666,13 @@
     },
     {
       "name": "filer_type_review_status",
-      "type": "string"
+      "type": "string",
+      "description": "Indicates the status of manual review for the FILER_TYPE field. completed - the review has been completed; a filer_type is assigned pending - the review is in progress or not completed; no filer_type is assigned"
     },
     {
       "name": "donor_type_review_status",
-      "type": "string"
+      "type": "string",
+      "description": "Not currently populated."
     }
   ],
   "partition:file_count": 8,

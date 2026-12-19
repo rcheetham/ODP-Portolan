@@ -36,6 +36,36 @@ GROUP BY year ORDER BY year;
 on `year` reads only the files of that year. Rows without a `transaction_date`
 have a null `year`.
 
+## Schema & field notes
+
+The City's definition of each column is its `description` in `table:columns` in `collection.json`, from the [City metadata catalog](https://metadata.phila.gov/). Several columns are "Not currently populated", and they are null on every row.
+
+- `transaction_id` — the contribution. It is unique in each year file. Each one is also a row in `campfin_transactions`.
+- `transaction_type` — `Monetary Contributions`, `Other Receipts`, `Unitemized Monetary Contributions`, `In-Kind Contributions` or `Unitemized In-Kind Contributions`.
+- `transaction_date` — as the filer reported it. It sets the year file.
+- `transaction_amount` — the amount. Small amounts, such as `5`, `10` and `25`, are the most common.
+- `donor_name`, `donor_type` and the other `donor_*` columns — who gave. `donor_occupation` and the `donor_employer_*` columns hold what the filer reported.
+- `filer_*`, `candidate_*`, `report_*`, `election_type` — as in `campfin_expenditures`.
+
+## Data quality & usage notes
+
+The data runs from 2019. Payment processors such as ActBlue and Stripe appear as donors on many rows. Unitemized contributions are totals, not one gift each.
+
+## Example queries
+
+The filers that received the most in 2025:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT filer_name, count(*) AS contributions, round(sum(transaction_amount)) AS amount
+FROM read_parquet(getvariable('base') || '/elections_politics/campfin_contributions/year=2025/campfin_contributions.parquet')
+GROUP BY 1 ORDER BY 3 DESC
+LIMIT 20;
+```
+
 ## Versions
 
 Each year is versioned on its own. A refresh extracts a year again only when
