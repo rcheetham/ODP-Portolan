@@ -12,7 +12,8 @@ the root Catalog and of every Collection. It fails on:
 - a thousands-separated number (608,085) or a percentage (94%)
 - any row count or geometry count that a collection.json records for any
   version, with or without separators, from 100 up. This catches a count
-  copied from the data even when it is small ("195 overlays").
+  copied from the data even when it is small ("195 overlays"). A number
+  inside inline code is not checked this way.
 
 It cannot recognise every count, such as "39 rows", so review those by hand.
 ALLOWED lists the few numbers that are configuration, not data.
@@ -37,7 +38,12 @@ SMALLEST = 100
 ALLOWED = {
     "200,000",  # tippecanoe's per-tile feature limit
     "150",  # li_building_footprints: the City's smallest captured footprint, in square feet
+    "100",  # the top of a percent scale ("from 0 to 100")
 }
+# Inline code holds example values and identifiers, such as `9-203(7)` or
+# `4300 Kensington Ave.`. A recorded count that only matches one of those is
+# a coincidence, so the copied-count check skips inline code.
+INLINE_CODE = re.compile(r"`[^`\n]*`")
 
 
 def recorded_counts() -> set[int]:
@@ -76,8 +82,10 @@ copied = count_pattern(counts) if counts else None
 for path, prose in docs:
     hits = [m for m in PATTERN.finditer(prose) if m.group(0) not in ALLOWED]
     if copied:
+        code = [c.span() for c in INLINE_CODE.finditer(prose)]
         hits += [m for m in copied.finditer(prose) if m.group(0) not in ALLOWED
-                 and not any(h.start() == m.start() for h in hits)]
+                 and not any(h.start() == m.start() for h in hits)
+                 and not any(a <= m.start() < b for a, b in code)]
     for match in sorted(hits, key=lambda m: m.start()):
         line = prose[:match.start()].count("\n") + 1
         errors.append(f"{path.relative_to(ROOT)}:{line}: {match.group(0)}")
