@@ -41,6 +41,12 @@
       "title": "Issue tracker"
     },
     {
+      "rel": "data",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/collections.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Catalogs and collections as GeoParquet"
+    },
+    {
       "rel": "child",
       "href": "./property/catalog.json",
       "type": "application/json",

@@ -186,6 +186,7 @@ jobs:
           if [ -n "$(find "$PUBLISH_DATA_DIR" -type f -print -quit)" ]; then
             python tools/upload_data.py --confirm
           fi
+          python tools/catalog_index.py --check
           python tools/publish.py --confirm
 
       # Every documented query against what is now public.

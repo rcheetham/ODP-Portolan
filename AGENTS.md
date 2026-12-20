@@ -36,6 +36,15 @@ Run the refresh only from `main`. When a run publishes and then fails to
 commit, git falls behind the bucket, and the next run stops. Commit the run's
 `refreshed-metadata` artifact first.
 
+### The catalog index
+
+`tools/catalog_index.py` writes `catalog/collections.parquet` just before
+each publish. It has one row for each catalog and collection, in the layout
+of the portolan-spec incubating STAC-GeoParquet catalog index. A client
+searches every collection with one query. The root `catalog.json` links to
+it with `rel: "data"`. The file is generated in CI and never committed. Its
+href is absolute, because the file is not on disk in a checkout.
+
 ### Topic subcatalogs
 
 Each collection lives at `catalog/<topic>/<coll>/`, and the bucket mirrors

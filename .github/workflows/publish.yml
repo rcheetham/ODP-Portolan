@@ -80,7 +80,9 @@ jobs:
       - name: Publish the metadata
         env:
           AWS_ENDPOINT_URL_S3: https://data.source.coop
-        run: python tools/publish.py --confirm
+        run: |
+          python tools/catalog_index.py --check
+          python tools/publish.py --confirm
 
       # Every documented query against what is now public.
       - name: Check the published catalog
