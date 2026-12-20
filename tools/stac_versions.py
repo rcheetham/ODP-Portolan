@@ -176,6 +176,7 @@ def add_version(
     update_frequency: str,
     frequency_source: str,
     year: str | None = None,
+    span: str | None = None,
 ) -> None:
     """Make ``parquet`` the current version and archive the one before.
 
@@ -193,9 +194,11 @@ def add_version(
 
     key = f"{collection}-{year}" if year else collection
     if key not in assets:
-        span = "rows with no date" if year == NULL_YEAR else year
-        assets[key] = {"type": PARQUET, "title": f"{doc['title']}, {span}", "roles": ["data"]}
+        assets[key] = {"type": PARQUET, "roles": ["data"]}
     old = assets[key]
+    if year and (span or "title" not in old):
+        span = span or ("rows with no date" if year == NULL_YEAR else year)
+        old["title"] = f"{doc['title']}, {span}"
     if "version" in old:
         archive_asset(assets, key, public_base, folder, year)
 

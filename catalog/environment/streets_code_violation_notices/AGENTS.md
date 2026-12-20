@@ -55,7 +55,7 @@ The City's definition of each column is its `description` in `table:columns` in 
 
 ## Data quality & usage notes
 
-The OpenDataPhilly page says the data does not include every notice, because some are paper tickets. The year files run from 2010. The 2009 file holds only a few rows.
+The OpenDataPhilly page says the data does not include every notice, because some are paper tickets. The year files run from 2010. The `year=2010` file also holds the few notices dated 2009. Filter on `date_added` to separate them.
 
 The location is the hundred block, not the property.
 

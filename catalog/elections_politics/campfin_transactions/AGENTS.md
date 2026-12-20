@@ -49,7 +49,7 @@ The table holds every transaction type in one table: contributions, expenditures
 
 ## Data quality & usage notes
 
-The year files from 1989 to 2018, and the 2029 file, hold a few unpaid debts each, with dates as the filers reported them. The reports start in 2019.
+The reports start in 2019. The `year=2018` file holds every transaction dated 2018 or earlier, back to 1989. They are a few unpaid debts, with dates as the filers reported them. The 2029 file holds a debt with a future date. Filter on `transaction_date` to separate the years.
 
 Each contribution in `campfin_contributions` is also a row here, and so is each expenditure in `campfin_expenditures`. Use one table, not both. A debt repeats in each report that lists it, as in `campfin_unpaid_debts`.
 

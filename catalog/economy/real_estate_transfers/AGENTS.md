@@ -59,7 +59,7 @@ Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 
 A year file holds one calendar year in UTC, not in Philadelphia time. So the 2025 file starts with rows from the evening of 31 December 2024, local time. Filter on the timestamp column itself when the local day matters.
 
-The files start in 1974. A few rows have no `recording_date`, and they are in the
+The `year=1999` file holds every document recorded in 1999 or earlier, back to 1974. The City publishes the documents recorded since December 1999, so the earlier rows are a small part of what was recorded. Filter on `recording_date` to separate the years. A few rows have no `recording_date`, and they are in the
 no-date file. Rows without a matched address have no geometry.
 
 For 2025, nearly every row with an `opa_account_num` matches a `parcel_number` in

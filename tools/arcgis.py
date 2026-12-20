@@ -30,7 +30,7 @@ import re
 import time
 import urllib.parse
 import urllib.request
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from datetime import datetime, timezone
 
 from stac_versions import NULL_YEAR
@@ -184,8 +184,33 @@ def utc(value: str | None) -> str | None:
     return moment.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+def fold_early(years: dict, through: int) -> dict:
+    """Merge every year up to ``through`` into the year ``through``.
+
+    A few rows before the source's real start are often wrong dates, such as
+    one complaint in 2000. ``early_through`` in sources.json keeps them in
+    one file, labelled with its last year, not in one file per year.
+    """
+    folded: dict = {}
+    for year, row in years.items():
+        key = str(through) if year != NULL_YEAR and int(year) <= through else year
+        if key in folded:
+            edits = [e for e in (folded[key]["edited"], row["edited"]) if e]
+            folded[key] = {"count": folded[key]["count"] + row["count"],
+                           "edited": max(edits, default=None)}
+        else:
+            folded[key] = dict(row)
+    return folded
+
+
 def probe(sources: dict, collection: str) -> SourceState:
     """The service's data edit time and row count for one collection."""
+    through = sources["collections"][collection].get("early_through")
+    if through:
+        state = probe(dict(sources, collections={collection: {
+            k: v for k, v in sources["collections"][collection].items() if k != "early_through"}}),
+            collection)
+        return replace(state, years=fold_early(state.years, through))
     if sources["collections"][collection].get("source") == "carto":
         return carto_probe(sources, collection)
     if sources["collections"][collection].get("source") == "file":

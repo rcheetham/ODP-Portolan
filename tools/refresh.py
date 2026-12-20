@@ -394,6 +394,7 @@ def refresh_years(ctx: Context, collection: str, probe: arcgis.SourceState,
             make_pmtiles(current, pmtiles, collection)
         stac.add_version(
             catalog=ctx.catalog, collection=collection, version=label, year=year,
+            span=(f"{year} and earlier" if year == str(entry.get("early_through")) else None),
             parquet=current, pmtiles=pmtiles, public_base=ctx.public_base,
             source_updated=probe.years[year]["edited"], created=ctx.stamp,
             extra={"odp:content_hash": result.content_hash,

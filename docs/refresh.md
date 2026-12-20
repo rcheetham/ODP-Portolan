@@ -79,6 +79,13 @@ Portolan formats spec:
   `deletions.txt` in the staged folder. `tools/upload_data.py` deletes the
   current file only after it finds the archive in the bucket.
 
+A source often holds a few rows dated years before its real start, such as
+one case investigation in 1933. `early_through` in the entry keeps them in
+one file. The probe folds every year up to `early_through` into that year, and
+the extract takes every row before the end of it. The asset title reads
+"<YYYY> and earlier". The year stays a whole number, so a filter on `year`
+still works. List the year files that the fold replaces in `retire_years`.
+
 Every Carto probe and extract skips a row with no value except its ids
 (`cartodb_id`, `objectid`). The probe and the extract use the same SQL
 condition, so their row counts agree. Crime incidents held one such row,

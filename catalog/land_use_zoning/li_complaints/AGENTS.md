@@ -58,7 +58,7 @@ The City's definition of each column is its `description` in `table:columns` in 
 
 ## Data quality & usage notes
 
-The year files run from 2007. The 2000, 2004 and 2006 files hold only a few rows each.
+The year files run from 2007. The `year=2006` file holds every complaint dated 2006 or earlier. There are only a few, and their dates are doubtful. Filter on `complaintdate` to separate them.
 
 Each row is one call. Several calls can share one case. Of the 2025 case numbers in this file, about half appear in the 2025 file of `li_case_investigations`. That file holds the investigations completed in 2025, so a case investigated in another year does not match.
 

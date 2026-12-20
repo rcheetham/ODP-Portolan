@@ -209,12 +209,14 @@ def row_count(path: Path) -> int:
     return pq.ParquetFile(path).metadata.num_rows
 
 
-def year_filter(date_col: str, year: str) -> str:
+def year_filter(date_col: str, year: str, early_through: int | None = None) -> str:
     """The SQL condition for one year. It compares in the Carto session's time
     zone, as the probe's ``extract(year ...)`` does, so the counts agree. On
     ArcGIS it compares a text date such as ``2019-11-05``, as the probe does."""
     if year == NULL_YEAR:
         return f"{date_col} IS NULL"
+    if early_through and int(year) == early_through:  # the year holds every earlier row too
+        return f"{date_col} < '{int(year) + 1}-01-01'"
     return f"{date_col} >= '{year}-01-01' AND {date_col} < '{int(year) + 1}-01-01'"
 
 
@@ -312,7 +314,7 @@ def extract(collection: str, out: Path, sources: dict | None = None,
     carto = entry.get("source") == "carto"
     where = nonempty(entry["table"]) if carto else None
     if year:
-        where = " AND ".join(f"({w})" for w in (year_filter(entry["date_col"], year), where) if w)
+        where = " AND ".join(f"({w})" for w in (year_filter(entry["date_col"], year, entry.get("early_through")), where) if w)
 
     def count() -> int:
         if carto:

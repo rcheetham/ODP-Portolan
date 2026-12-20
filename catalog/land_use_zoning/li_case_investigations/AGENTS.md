@@ -61,7 +61,7 @@ The City's definition of each column is its `description` in `table:columns` in 
 
 A year file holds one calendar year in UTC, not in Philadelphia time. Filter on `investigationcompleted` itself when the local day matters.
 
-The year files before 2002 hold only a few rows each, and one is dated 1933. Treat those dates as doubtful.
+The `year=2001` file holds every investigation completed in 2001 or earlier, one of them dated 1933. There are few rows, and their dates are doubtful. The 2002 file is a partial year. Filter on `investigationcompleted` to separate the years.
 
 For 2025, nearly every row with an `opa_account_num` matches a `parcel_number` in `opa_properties_public`. A few rows have no address, and they have no geometry.
 

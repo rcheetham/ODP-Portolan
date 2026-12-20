@@ -380,6 +380,24 @@ if got.count != 7 or got.data_last_edit != "2026-12-15T10:00:00Z" or \
         got.years[stac.NULL_YEAR] != {"count": 1, "edited": None}:
     errors.append(f"yearly probe: {got}")
 
+# early_through folds the early years into one year, labelled with its last.
+early_sources = {"collections": {"y": dict(yearly_sources["collections"]["y"], early_through=2025)}}
+arcgis.get_json = lambda url, params: {"fields": {"a": {}}} if params["q"].endswith("LIMIT 0") else {"rows": [
+    {"y": 2019, "n": 3, "edited": None}, {"y": 2025, "n": 4, "edited": "2025-12-30T00:00:00Z"},
+    {"y": 2026, "n": 2, "edited": "2026-12-15T05:00:00-05:00"}, {"y": None, "n": 1, "edited": None}]}
+try:
+    got = arcgis.probe(early_sources, "y")
+finally:
+    arcgis.get_json = real_get_json
+if got.years != {"2025": {"count": 7, "edited": "2025-12-30T00:00:00Z"},
+                 "2026": {"count": 2, "edited": "2026-12-15T10:00:00Z"},
+                 stac.NULL_YEAR: {"count": 1, "edited": None}} or got.count != 10:
+    errors.append(f"early_through probe: {got}")
+from extract import year_filter  # noqa: E402
+if year_filter("d", "2025", 2025) != "d < '2026-01-01'" or \
+        year_filter("d", "2026", 2025) != "d >= '2026-01-01' AND d < '2027-01-01'":
+    errors.append("early_through year filter")
+
 # An ArcGIS service without editingInfo reports the current time, so it is
 # due every min_days.
 arcgis.get_json = lambda url, params=None: {"count": 9} if params else {"fields": []}
@@ -451,6 +469,15 @@ with tempfile.TemporaryDirectory() as tmp:
           "the collection counts the rows and files of every year")
     check(stac.versions(catalog, "y") == ["2026-12-01", "2026-12-08"], "versions lists each label once")
     check(stac.newest_data(coll, "y")["href"].endswith("year=2026/y.parquet"), "newest_data is the newest year")
+    check(coll["assets"]["y-2025"]["title"] == "Y, 2025", "a year asset is titled with its year")
+    f = tmp / "early.parquet"
+    pq.write_table(pa.table({"id": [0, 1, 2]}), f)
+    stac.add_version(catalog=catalog, collection="y", version="2026-12-09", year="2025", span="2025 and earlier",
+                     parquet=f, pmtiles=None, public_base=BASE, source_updated=None,
+                     created="2026-12-09T07:00:00Z", extra={"odp:content_hash": "h0"},
+                     update_frequency="daily", frequency_source="s")
+    check(stac.load(catalog, "y")["assets"]["y-2025"]["title"] == "Y, 2025 and earlier",
+          "an early_through year is retitled")
 
     # The collection bbox is the union of the year bboxes, so it shrinks.
     (catalog / "z").mkdir()
