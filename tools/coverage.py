@@ -10,8 +10,9 @@ route, the first that applies:
   ArcGIS Hub download of one
 - ``carto``: a resource is a phl.carto.com SQL query
 - ``file``: a resource is a CSV, shapefile, GeoJSON, spreadsheet or other file
-- ``raster``: a resource is imagery, a raster or a point cloud, by its format
-  or by a name that says GRID, raster or imagery
+- ``raster``: a resource is imagery, a raster or a point cloud, by its format,
+  by a name that says GRID, raster or imagery, or by an ArcGIS service on an
+  imagery host, an ArcGIS tile cache or an ImageServer
 - ``none``: only web pages, PDFs, feeds or live APIs
 
 A dataset in ``OVERRIDE`` takes the route given there, before any other test.
@@ -61,6 +62,7 @@ OVERRIDE = {
 # Datasets that hold a second kind of data: slug -> (route, what). The dataset
 # keeps its own route and is also listed under this one.
 ALSO = {"aerial-photography": ("raster", "aerial imagery; the Tile_Index layers are its vector index")}
+IMAGERY = re.compile(r"//imagery\.|//tiles\.arcgis\.com/|/ImageServer", re.I)
 ROUTES = ("mirrored", "arcgis", "carto", "file", "raster", "none")
 
 
@@ -90,7 +92,11 @@ def route(record: dict, pages: set, services: set, tables: set) -> tuple[str, st
                or RASTER_NAME.search(str(r.get("name") or ""))}
     files = {str(r.get("format") or "").strip().upper() for r in resources
              if not RASTER_NAME.search(str(r.get("name") or ""))} & FILES
-    arcgis = sorted({m.group(1) for u in urls if (m := ARCGIS.search(u))})
+    # An imagery host, an ArcGIS tile cache or an ImageServer serves images, not features.
+    imagery = [u for u in urls if IMAGERY.search(u)]
+    if imagery:
+        rasters.add("ArcGIS imagery service")
+    arcgis = sorted({m.group(1) for u in urls if (m := ARCGIS.search(u)) and u not in imagery})
     hub = sorted({m.group(1) for u in urls if (m := HUB.search(u))})
     carto = sorted({m.group(1).lower() for u in urls
                     if (m := CARTO.search(urllib.parse.unquote_plus(u)))})
