@@ -28,8 +28,11 @@ and ``geometry`` ("polygon", "line" or "point") for a layer. Optional keys:
     org_url        another ArcGIS org's REST services URL
     layer          the FeatureServer layer number, when it is not 0
     source         "carto" for a Carto table. ``service`` is then the
-                   Carto table name. "file" for one GeoJSON file. ``service``
-                   is then its URL. Default "arcgis".
+                   Carto table name. "file" for one GeoJSON, zipped shapefile,
+                   CSV or XLSX file. ``service`` is then its URL. Default "arcgis".
+    crs            for a zipped shapefile without a .prj, its CRS, such as "EPSG:2272"
+    member         for a ZIP with several shapefiles, the file name of the one to read
+    sheet          for an XLSX file, the sheet to read, when it is not the first
     jkan_match     for a file, a regex for its URL in the jkan record. The
                    newest match is the current release (tools/arcgis.py)
     edit_col       for a Carto table, a timestamp column whose newest value
@@ -115,6 +118,15 @@ def style(s: dict) -> dict:
             "layers": layers}
 
 
+FILE_KINDS = {".zip": "zipped shapefile", ".csv": "CSV file", ".xlsx": "Excel workbook"}
+
+
+def file_kind(url: str) -> str:
+    """What a file URL serves, from the extension of its path."""
+    from urllib.parse import urlparse
+    return FILE_KINDS.get(Path(urlparse(url).path).suffix.lower(), "GeoJSON file")
+
+
 def layer_url(s: dict, default_org: str) -> str:
     if s.get("source") == "carto":
         return f"https://phl.carto.com/api/v2/sql?q=SELECT%20*%20FROM%20{s['service']}"
@@ -135,7 +147,7 @@ def collection(s: dict, topic_title: str, default_org: str) -> dict:
         {"rel": "describedby", "href": "./README.md", "type": "text/markdown", "title": "Human-readable documentation"},
         {"rel": "via", "href": layer_url(s, default_org), "type": "text/html",
          "title": (f"Source Carto table: {s['service']}" if s.get("source") == "carto"
-                   else "Source GeoJSON file" if s.get("source") == "file"
+                   else f"Source {file_kind(s['service'])}" if s.get("source") == "file"
                    else f"Source ArcGIS {s['kind']}: {s['service']}")},
         {"rel": "via", "href": s["source_page"], "type": "text/html", "title": "Original source"},
     ]
@@ -199,7 +211,7 @@ def readme(s: dict) -> str:
     citation = s.get("citation", f"{producer['name']}. {s['title']}. Retrieved from [OpenDataPhilly]({s['source_page']}).")
     origin = (f"`{s['service']}` table on the City's Carto SQL API" if s.get("source") == "carto"
               else (f"newest GeoJSON release that the OpenDataPhilly record links. The first was {s['service']}"
-                    if s.get("jkan_match") else f"GeoJSON file at {s['service']}") if s.get("source") == "file"
+                    if s.get("jkan_match") else f"{file_kind(s['service'])} at {s['service']}") if s.get("source") == "file"
               else f"{s['service']} ArcGIS {'FeatureServer' if s['kind'] == 'layer' else 'table'}")
     steps = (" It reprojects the geometry to longitude and latitude (CRS84), repairs invalid geometries, "
              "sorts the rows along a Hilbert curve, and builds vector tiles.") if s["kind"] == "layer" else ""
@@ -440,7 +452,8 @@ def main() -> int:
             entry.update(source="carto", table=entry.pop("service"))
         if s.get("source") == "file":
             entry.update(source="file", url=entry.pop("service"))
-        for key in ("edit_col", "mode", "date_col", "layer", "geojson", "jkan_match"):
+        for key in ("edit_col", "mode", "date_col", "layer", "geojson", "jkan_match",
+                    "crs", "member", "sheet", "envelope"):
             if key in s:
                 entry[key] = s[key]
         sources["collections"][s["id"]] = entry

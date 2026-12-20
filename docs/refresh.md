@@ -8,7 +8,22 @@
 |---|---|---|
 | none (ArcGIS) | `editingInfo` and `returnCountOnly` | `portolan extract arcgis` |
 | `carto` | `count(*)` and the newest `edit_col` | `gpio extract carto` |
-| `file` | the `Last-Modified` header. A file has no row count | a download, then `gpio convert geoparquet` |
+| `file` | the `Last-Modified` header. A file has no row count | a download, then `gpio convert geoparquet` for a layer, or DuckDB for a table |
+
+A `file` entry reads what the extension of its URL names:
+
+- `.geojson`: a layer.
+- `.zip`: a layer from the one shapefile in the ZIP. `member` names the
+  shapefile when the ZIP holds several. `crs` gives the CRS when the ZIP has
+  no `.prj`, such as `"EPSG:2272"`.
+- `.csv` or `.xlsx`: a table with `"kind": "table"`. DuckDB sets each column
+  type from every row, so a column that turns from digits to text late in the
+  file stays text. `sheet` names the sheet of a workbook when it is not the
+  first.
+
+A host that sends no `Last-Modified`, such as raw.githubusercontent.com,
+makes the file due every `min_days`. The row hash then decides whether a new
+version is published.
 
 PASDA puts the release month in each file name. A `file` entry with
 `jkan_match` takes the newest matching link in its OpenDataPhilly record, so

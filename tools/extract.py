@@ -267,16 +267,71 @@ def cast_columns(path: Path, types: dict) -> None:
     pq.write_table(pa.Table.from_arrays(columns, schema=schema), path, compression="zstd")
 
 
-def download_file(url: str, workdir: Path) -> Path:
-    """Download one GeoJSON file and convert it to GeoParquet."""
-    import json
+def fetch(url: str, workdir: Path) -> Path:
+    """Download ``url`` into ``workdir``, keeping the extension of its path."""
+    import urllib.parse
     import urllib.request
+
+    suffix = Path(urllib.parse.urlparse(url).path).suffix.lower() or ".geojson"
+    src = workdir / f"source{suffix}"
+    with urllib.request.urlopen(url, timeout=600) as response, src.open("wb") as f:
+        shutil.copyfileobj(response, f)
+    return src
+
+
+def unzip_shapefile(src: Path, workdir: Path, member: str | None, crs: str | None) -> Path:
+    """The shapefile in a ZIP. Write its .prj from ``crs`` when the ZIP has none."""
+    import zipfile
+
+    folder = workdir / "unzipped"
+    with zipfile.ZipFile(src) as archive:
+        archive.extractall(folder)
+    shapes = sorted(folder.rglob("*.shp"))
+    if member:
+        shapes = [s for s in shapes if s.name == member]
+    if len(shapes) != 1:
+        raise RuntimeError(f"{src.name}: expected one shapefile, found {[s.name for s in shapes]}; "
+                           "set member in sources.json")
+    prj = shapes[0].with_suffix(".prj")
+    if not prj.exists():
+        if not crs:
+            raise RuntimeError(f"{shapes[0].name} has no .prj; set crs in sources.json")
+        import pyproj
+        prj.write_text(pyproj.CRS(crs).to_wkt("WKT1_ESRI"))
+    return shapes[0]
+
+
+def download_table(url: str, workdir: Path, out: Path, sheet: str | None = None) -> None:
+    """Download one CSV or XLSX file and write it as Parquet, with no geometry."""
+    import duckdb
+
+    src = fetch(url, workdir)
+    con = duckdb.connect()
+    if src.suffix == ".xlsx":
+        # read_xlsx guesses each type from the first rows. Read text, then let
+        # read_csv set the types from every row, as for a CSV.
+        con.execute("INSTALL excel; LOAD excel")
+        csv = workdir / "sheet.csv"
+        sheet_arg = f", sheet = '{sheet}'" if sheet else ""
+        con.execute(f"COPY (SELECT * FROM read_xlsx('{src.as_posix()}', all_varchar = true{sheet_arg})) "
+                    f"TO '{csv.as_posix()}' (HEADER)")
+        src = csv
+    # Every row sets the types, so a column that turns from digits to text
+    # late in the file stays text.
+    read = f"read_csv('{src.as_posix()}', sample_size = -1)"
+    con.execute(f"COPY (SELECT * FROM {read}) TO '{out.as_posix()}' (FORMAT parquet, COMPRESSION zstd)")
+
+
+def download_file(url: str, workdir: Path, entry: dict | None = None) -> Path:
+    """Download one GeoJSON file or zipped shapefile and convert it to GeoParquet."""
+    import json
 
     import pyarrow.parquet as pq
 
-    src = workdir / "source.geojson"
-    with urllib.request.urlopen(url, timeout=600) as response, src.open("wb") as f:
-        shutil.copyfileobj(response, f)
+    entry = entry or {}
+    src = fetch(url, workdir)
+    if src.suffix == ".zip":
+        src = unzip_shapefile(src, workdir, entry.get("member"), entry.get("crs"))
     raw = workdir / "raw.parquet"
     run([tool("gpio"), "convert", "geoparquet", str(src), str(raw), "--skip-hilbert", "--force-2d"])
     # PASDA serves some files in Web Mercator, named in the GeoJSON "crs" member.
@@ -336,8 +391,11 @@ def extract(collection: str, out: Path, sources: dict | None = None,
 
     with tempfile.TemporaryDirectory(prefix=f"extract-{collection}-") as tmp:
         workdir = Path(tmp)
-        if entry.get("source") == "file":
-            raw = download_file(url, workdir)
+        if entry.get("source") == "file" and entry["kind"] == "table":
+            download_table(url, workdir, out, entry.get("sheet"))
+            repaired = nulls = emptied = 0
+        elif entry.get("source") == "file":
+            raw = download_file(url, workdir, entry)
             repaired, nulls, emptied = repair_geometries(raw, entry.get("envelope"))
             hilbert_sort(raw, out)
         elif entry.get("source") == "carto":

@@ -606,4 +606,35 @@ with tempfile.TemporaryDirectory() as tmp:
 if errors:
     print("\n".join(f"error  {e}" for e in errors))
     raise SystemExit(1)
+# A file table: every row sets the types, and a ZIP without a .prj needs crs.
+import tempfile  # noqa: E402
+import zipfile  # noqa: E402
+
+import duckdb  # noqa: E402
+
+with tempfile.TemporaryDirectory() as tmp:
+    tmp = Path(tmp)
+    csv = tmp / "late.csv"
+    csv.write_text("code,n\n" + "".join(f"{i},{i}\n" for i in range(5000)) + "ZP-1,7\n")
+    out = tmp / "late.parquet"
+    extractor.download_table(csv.as_uri(), tmp, out)
+    kinds = dict(duckdb.sql(f"SELECT column_name, column_type FROM (DESCRIBE '{out.as_posix()}')").fetchall())
+    assert kinds == {"code": "VARCHAR", "n": "BIGINT"}, kinds
+    archive = tmp / "shape.zip"
+    with zipfile.ZipFile(archive, "w") as z:
+        z.writestr("a/roads.shp", b"")
+        z.writestr("a/roads.dbf", b"")
+    try:
+        extractor.unzip_shapefile(archive, tmp, None, None)
+        raise AssertionError("a shapefile without .prj and without crs must fail")
+    except RuntimeError as e:
+        assert "set crs" in str(e), e
+    try:
+        import pyproj  # noqa: F401  (the refresh installs it with gpio. CI does not.)
+    except ImportError:
+        pass
+    else:
+        shp = extractor.unzip_shapefile(archive, tmp / "w2", None, "EPSG:2272")
+        assert "Pennsylvania_South" in shp.with_suffix(".prj").read_text()
+
 print("OK: refresh contract holds")
