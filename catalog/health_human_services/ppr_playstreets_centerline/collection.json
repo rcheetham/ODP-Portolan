@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "ppr_playstreets_centerline"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5f650e12864f2d0016b813e5/representationdetails/5f650e12864f2d0016b813ea/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -184,15 +190,18 @@
     },
     {
       "name": "block_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of the street block participating in Playstreets Program."
     },
     {
       "name": "zip_code",
-      "type": "string"
+      "type": "string",
+      "description": "Zip code of the designated Playstreet."
     },
     {
       "name": "year",
-      "type": "string"
+      "type": "string",
+      "description": "Year that the street participated in the Playstreets Program."
     },
     {
       "name": "date_time",
@@ -200,11 +209,13 @@
     },
     {
       "name": "comments",
-      "type": "string"
+      "type": "string",
+      "description": "Any additional information about the designated Playstreet."
     },
     {
       "name": "data_source",
-      "type": "string"
+      "type": "string",
+      "description": "Any source of information where the data originated from."
     },
     {
       "name": "objectid",

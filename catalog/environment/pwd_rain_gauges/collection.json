@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "pwd_rain_gauges"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5601852f077169215719b5c5/representationdetails/5612c96db96c129517118d00/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

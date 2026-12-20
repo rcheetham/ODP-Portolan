@@ -20,6 +20,60 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+The City's definition of each column is its `description` in `table:columns` in `collection.json`, from the [City metadata catalog](https://metadata.phila.gov/).
+
+GSI is green stormwater infrastructure. The `smp_*` and practice columns count the stormwater management practices of each project.
+
+- `tracking` — such as `FY21-SAFS-6465-01`, `FY22-SHAR-6952-01` or `2005-0010-01`.
+- `name` — such as `8800 Tinicum Boulevard` or `Community College of Philadelphia`.
+- `trackingnumber` — such as `FY21-SAFS-6465-01`, `FY22-SHAR-6952-01` or `2005-0010-01`.
+- `projectname` — such as `TD Bank`, `8800 Tinicum Boulevard` or `Frankford Ave`.
+- `overallstatuscategory` — such as `Verified`, `Complete` or `Construction`. `Verified` is most rows.
+- `approvaldate` — from 2005 to 2026.
+- `surface_infiltration_basin` — such as `0`, `1` or `2`. `0` is most rows.
+- `subsurface_infiltration_basin` — from `0` to `88`.
+- `surface_detention_basin` — such as `0`, `1` or `3`. `0` is most rows.
+- `subsurface_detention_basin` — such as `0`, `1` or `2`. `0` is most rows.
+- `bioinfiltration` — such as `0`, `1` or `2`. `0` is most rows.
+- `bioretention` — from `0` to `31`.
+- `cistern` — such as `0`, `1` or `2`. `0` is most rows.
+- `green_roof` — from `0` to `23`.
+- `wq_treatment_device` — such as `0`, `1` or `2`. `0` is most rows.
+- `program`, `porous_pavement` — each holds one value on every row, so they carry no information.
+- `objectid` — row ids from the source. They are not stable across versions.
+
+## Data quality & usage notes
+
+The geometry is point.
+
+## Example queries
+
+Rows per `overallstatuscategory`:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT "overallstatuscategory", count(*) AS n
+FROM read_parquet(getvariable('base') || '/environment/pwd_gsi_private_regs/pwd_gsi_private_regs.parquet')
+GROUP BY 1 ORDER BY 2 DESC;
+```
+
+The features in a box of about one kilometre around City Hall:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT count(*) AS n
+FROM read_parquet(getvariable('base') || '/environment/pwd_gsi_private_regs/pwd_gsi_private_regs.parquet')
+WHERE ST_Intersects(geometry, ST_MakeEnvelope(-75.1695, 39.9481, -75.1577, 39.9571));
+```
+
 ## Versions
 
 `pwd_gsi_private_regs.parquet` is always the current extract. Each earlier extract stays at

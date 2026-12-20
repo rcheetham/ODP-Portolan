@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "pwd_gsi_public_points"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543864320583086178c4e6f/representationdetails/56eac56fa61763ac0512c9f4/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -179,115 +185,143 @@
     },
     {
       "name": "projectid",
-      "type": "int32"
+      "type": "int32",
+      "description": "Unique ID number assigned automatically by the system when the project is created. Used to link to other data tables."
     },
     {
       "name": "projectname",
-      "type": "string"
+      "type": "string",
+      "description": "Name of the green project"
     },
     {
       "name": "worknumber",
-      "type": "string"
+      "type": "string",
+      "description": "Unique ID assigned from the database. Used to link to other data tables."
     },
     {
       "name": "statuscategory",
-      "type": "string"
+      "type": "string",
+      "description": "Larger categories of the overall project status phases. Values consist of: In Design, In Contract Management, In Construction, Constructed"
     },
     {
       "name": "primaryprogramname",
-      "type": "string"
+      "type": "string",
+      "description": "Green Program to which the project is assigned: Facilities Open Space Parking Schools Streets Vacant Land"
     },
     {
       "name": "locationtype",
-      "type": "string"
+      "type": "string",
+      "description": "The way the project is recorded into GIS. For the Points layer, only values of \"Point\" or \"Parcel\" are included. For the Streets layer, only the value of \"Segment\" is included."
     },
     {
       "name": "x",
-      "type": "double"
+      "type": "double",
+      "description": "X-coordinate of project location in NAD 1983 PA South state plane coordinate system"
     },
     {
       "name": "y",
-      "type": "double"
+      "type": "double",
+      "description": "Y-coordinate of project location in NAD 1983 PA South state plane coordinate system"
     },
     {
       "name": "smp_treetrench",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of tree trench stormwater management practices at the project location"
     },
     {
       "name": "smp_planter",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of planter stormwater management practices at the project location"
     },
     {
       "name": "smp_bumpout",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of bumpout stormwater management practices at the project location"
     },
     {
       "name": "smp_raingarden",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of rain garden stormwater management practices at the project location"
     },
     {
       "name": "smp_basin",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of basin stormwater management practices at the project location"
     },
     {
       "name": "smp_infiltrationstoragetrench",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of infiltration storage trench stormwater management practices at the project location"
     },
     {
       "name": "smp_perviouspaving",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of pervious paving stormwater management practices at the project location"
     },
     {
       "name": "smp_swale",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of swale stormwater management practices at the project location"
     },
     {
       "name": "smp_wetland",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of wetland stormwater management practices at the project location"
     },
     {
       "name": "smp_cisternrainbarrel",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of cistern or rain barrel stormwater management practices at the project location"
     },
     {
       "name": "smp_greenroof",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of green roof stormwater management practices at the project location"
     },
     {
       "name": "smp_stormwatertree",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of stormwater tree stormwater management practices at the project location"
     },
     {
       "name": "smp_drainagewell",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of drainage well stormwater management practices at the project location"
     },
     {
       "name": "smp_greengutter",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of green gutter stormwater management practices at the project location"
     },
     {
       "name": "smp_blueroof",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of blue roof stormwater management practices at the project location"
     },
     {
       "name": "smp_depaving",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of depaving stormwater management practices at the project location"
     },
     {
       "name": "smp_inletdisconnection",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of inlet disconnections at the project location"
     },
     {
       "name": "status",
-      "type": "string"
+      "type": "string",
+      "description": "Status category from design through completion. These categories are more granular than those in the \"Status Category\" field."
     },
     {
       "name": "smpdata_phase",
-      "type": "string"
+      "type": "string",
+      "description": "Phase of the metrics data. Values consist of: Estimated, Designed, Built, Maintained"
     },
     {
       "name": "worktype",
-      "type": "string"
+      "type": "string",
+      "description": "The type of work being done at the project location"
     },
     {
       "name": "project_type",
@@ -295,27 +329,33 @@
     },
     {
       "name": "zip_code",
-      "type": "string"
+      "type": "string",
+      "description": "ZIP code(s) at the project location"
     },
     {
       "name": "council_district",
-      "type": "string"
+      "type": "string",
+      "description": "City council district(s) at the project location"
     },
     {
       "name": "gsiip_district",
-      "type": "string"
+      "type": "string",
+      "description": "PWD GSI Planning district(s) at the project location. Applies only to projects within the combined sewer service (CSS) area. Projects outside the CSS area are marked as \"MS4\"."
     },
     {
       "name": "outreach_contact",
-      "type": "string"
+      "type": "string",
+      "description": "PWD Public Affairs outreach specialist(s) assigned to the GSI Planning district at the project location. Applies only to projects within the combined sewer service (CSS) area and to work numbers beginning with \"5\". All other projects are referred to the PWD Water Info line."
     },
     {
       "name": "outreach_email",
-      "type": "string"
+      "type": "string",
+      "description": "Email address(es) of the PWD outreach specialist(s) assigned to the GSI Planning district at the project location. Applies only to projects within the combined sewer service (CSS) area and to work numbers beginning with \"5\". All other projects are referred to the PWD Water Info line."
     },
     {
       "name": "project_page_link",
-      "type": "string"
+      "type": "string",
+      "description": "Link to PWD website page for the project"
     },
     {
       "name": "bbox",

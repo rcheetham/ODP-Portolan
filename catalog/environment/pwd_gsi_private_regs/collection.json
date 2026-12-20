@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "pwd_gsi_private_regs"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543864320583086178c4e6f/representationdetails/56eacd1e6025b39f1faada86/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -187,63 +193,78 @@
     },
     {
       "name": "trackingnumber",
-      "type": "string"
+      "type": "string",
+      "description": "Unique ID assigned to the project. Used to link to other data tables."
     },
     {
       "name": "projectname",
-      "type": "string"
+      "type": "string",
+      "description": "Name of the green project"
     },
     {
       "name": "overallstatuscategory",
-      "type": "string"
+      "type": "string",
+      "description": "Larger categories of the overall project status phases. Values consist of: Active Review, Approved, Construction, Complete, Verified"
     },
     {
       "name": "approvaldate",
-      "type": "timestamp[us]"
+      "type": "timestamp[us]",
+      "description": "Date of stormwater plan review approval"
     },
     {
       "name": "program",
-      "type": "string"
+      "type": "string",
+      "description": "The type of development at the site. For the Regulations layer, only the value of \"Regulation\" is included. For the Retrofits layer, only the value of \"Retrofit\" is included."
     },
     {
       "name": "surface_infiltration_basin",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of surface infiltration basins at the project location"
     },
     {
       "name": "subsurface_infiltration_basin",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of subsurface infiltration basins at the project location"
     },
     {
       "name": "surface_detention_basin",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of surface detention basins at the project location"
     },
     {
       "name": "subsurface_detention_basin",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of subsurface detention basins at the project location"
     },
     {
       "name": "bioinfiltration",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of bioinfiltration structures at the project location"
     },
     {
       "name": "bioretention",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of bioretention structures at the project location"
     },
     {
       "name": "cistern",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of cisterns at the project location"
     },
     {
       "name": "green_roof",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of green roofs at the project location"
     },
     {
       "name": "porous_pavement",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of porous pavings at the project location"
     },
     {
       "name": "wq_treatment_device",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of water quality treatment devices at the project location"
     },
     {
       "name": "bbox",

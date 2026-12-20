@@ -103,6 +103,12 @@
       "pmtiles:layers": [
         "pwd_major_watersheds_regional"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543864520583086178c4e78/representationdetails/55438a819b989a05172d0cf8/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "crashes_2020_2024"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543865420583086178c4eba/representationdetails/68ae0feae3c7df02c27bfe7b/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -332,7 +338,8 @@
     },
     {
       "name": "intersect_type",
-      "type": "double"
+      "type": "double",
+      "description": "Code that defines the Intersection Type - 00 – Mid-block 01 – Four-way intersection 02 – “T” intersection 03 – “Y” intersection 04 – Traffic Circle/Roundabout (EXPIRED 1/1/18) 05 – Multi-leg intersection 06 – Ramp End 07 – Ramp Begin 08 – Crossover 09 – Railroad crossing 10 – Other 11 – “L” Intersection 12 – Traffic Circle 13 - Roundabout 99 – Unknown"
     },
     {
       "name": "lane_closed",
@@ -356,7 +363,8 @@
     },
     {
       "name": "max_severity_level",
-      "type": "double"
+      "type": "double",
+      "description": "Maximum injury severity level of the crash - 0 - Property Damage Only 1 - Fatal 2 - Suspected Serious Injury 3 - Suspected Minor Injury 4 - Possible Injury 5 - Died Prior to Crash 8 - Injury/ Unknown Severity 9 - Unknown"
     },
     {
       "name": "mcycle_death_count",
@@ -816,7 +824,8 @@
     },
     {
       "name": "intersection",
-      "type": "double"
+      "type": "double",
+      "description": "Crash took place at an intersection 0 = No, 1 = Yes"
     },
     {
       "name": "intersection_related_y",

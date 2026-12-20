@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "litter_index_blocks"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/555f812bf15fcb6c6ed44110/representationdetails/5d0d300ef71c9f000a28758e/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -176,115 +182,143 @@
     },
     {
       "name": "year",
-      "type": "int32"
+      "type": "int32",
+      "description": "Year of survey collection 2017: Surveys collected Jan 2017 - Jan 2018 2018: Surveys collected Aug 2018 - Apr 2019 2023: Surveys collected Apr 2023 - May 2024 2024: Surveys collected Apr 2024 - July 2025"
     },
     {
       "name": "seg_id",
-      "type": "int32"
+      "type": "int32",
+      "description": "Unique id for the street segment. Ties back to the Street Centerline."
     },
     {
       "name": "lr_hundred_block",
-      "type": "string"
+      "type": "string",
+      "description": "Name and hundred-block range (ex: 500 MARKET ST, 1900 FAIRMOUNT AVE)"
     },
     {
       "name": "hundred_block_score",
-      "type": "double"
+      "type": "double",
+      "description": "Litter Index score calculated from a weighted average of surveys on this block. Ranges from 1-4. Scores of 0 or Null means the block was not surveyed."
     },
     {
       "name": "streets_hundred_block_score",
-      "type": "double"
+      "type": "double",
+      "description": "Litter Index score calculated from a simple average of only surveys by the Streets/Sanitation Department, Office of Clean and Green, or TCB on that block (surveys of the street and right of way). Ranges from 1-4. Scores of 0 or Null means the block was not surveyed by one of these groups. 2023-onward only"
     },
     {
       "name": "street_class",
-      "type": "int32"
+      "type": "int32",
+      "description": "Numeric code indicating the categorization of the street by the Streets department; corresponds to the STREET_CLASS_NAME description"
     },
     {
       "name": "street_class_name",
-      "type": "string"
+      "type": "string",
+      "description": "Classification of the street type: Expressway Major Arterial Minor Arterial Collector Local Driveway Low Speed Ramp High Speed Ramp Non Travable City Boundary Walking Connector"
     },
     {
       "name": "score_color",
-      "type": "string"
+      "type": "string",
+      "description": "Binned categorization of scores"
     },
     {
       "name": "litter_type_oversized",
-      "type": "int32"
+      "type": "int32",
+      "description": "Anything oversized (larger than a basketball) Litter type fields flag whether each type of litter was observed in any survey on that block in the given year. Only calculated for 2023-2024."
     },
     {
       "name": "litter_type_vehicular",
-      "type": "int32"
+      "type": "int32",
+      "description": "Cars or car parts Litter type fields flag whether each type of litter was observed in any survey on that block in the given year. Only calculated for 2023-2024."
     },
     {
       "name": "litter_type_textile",
-      "type": "int32"
+      "type": "int32",
+      "description": "Clothing, towels, or other fabric (includes shoes, hats, backpacks) Litter type fields flag whether each type of litter was observed in any survey on that block in the given year. Only calculated for 2023-2024."
     },
     {
       "name": "litter_type_construction",
-      "type": "int32"
+      "type": "int32",
+      "description": "Construction debris (includes wood, piping, insulation, bricks/blocks, carpeting, scrap metal) Litter type fields flag whether each type of litter was observed in any survey on that block in the given year. Only calculated for 2023-2024."
     },
     {
       "name": "litter_type_takeout_beverage",
-      "type": "int32"
+      "type": "int32",
+      "description": "Disposable cups, lids, or straws Litter type fields flag whether each type of litter was observed in any survey on that block in the given year. Only calculated for 2023-2024."
     },
     {
       "name": "litter_type_bottles_cans",
-      "type": "int32"
+      "type": "int32",
+      "description": "Drink bottle or can (includes plastic, glass, or metal) Litter type fields flag whether each type of litter was observed in any survey on that block in the given year. Only calculated for 2023-2024."
     },
     {
       "name": "litter_type_furniture",
-      "type": "int32"
+      "type": "int32",
+      "description": "Furniture or mattress Litter type fields flag whether each type of litter was observed in any survey on that block in the given year. Only calculated for 2023-2024."
     },
     {
       "name": "litter_type_food",
-      "type": "int32"
+      "type": "int32",
+      "description": "Food waste Litter type fields flag whether each type of litter was observed in any survey on that block in the given year. Only calculated for 2023-2024."
     },
     {
       "name": "litter_type_paper_product",
-      "type": "int32"
+      "type": "int32",
+      "description": "Paper or cardboard Litter type fields flag whether each type of litter was observed in any survey on that block in the given year. Only calculated for 2023-2024."
     },
     {
       "name": "litter_type_pet_waste",
-      "type": "int32"
+      "type": "int32",
+      "description": "Pet waste bags Litter type fields flag whether each type of litter was observed in any survey on that block in the given year. Only calculated for 2023-2024."
     },
     {
       "name": "litter_type_plastic_bags",
-      "type": "int32"
+      "type": "int32",
+      "description": "Plastic bags Litter type fields flag whether each type of litter was observed in any survey on that block in the given year. Only calculated for 2023-2024."
     },
     {
       "name": "litter_type_ppe",
-      "type": "int32"
+      "type": "int32",
+      "description": "Disposable gloves, masks (2022-onward) Litter type fields flag whether each type of litter was observed in any survey on that block in the given year. Only calculated for 2023-2024."
     },
     {
       "name": "litter_type_food_wrappers",
-      "type": "int32"
+      "type": "int32",
+      "description": "Snack bags or wrappers Litter type fields flag whether each type of litter was observed in any survey on that block in the given year. Only calculated for 2023-2024."
     },
     {
       "name": "litter_type_syringes",
-      "type": "int32"
+      "type": "int32",
+      "description": "Syringes Litter type fields flag whether each type of litter was observed in any survey on that block in the given year. Only calculated for 2023-2024."
     },
     {
       "name": "litter_type_takeout",
-      "type": "int32"
+      "type": "int32",
+      "description": "Takeout containers or disposable plates/bowls Litter type fields flag whether each type of litter was observed in any survey on that block in the given year. Only calculated for 2023-2024."
     },
     {
       "name": "litter_type_tires",
-      "type": "int32"
+      "type": "int32",
+      "description": "Tires or inner tubes Litter type fields flag whether each type of litter was observed in any survey on that block in the given year. Only calculated for 2023-2024."
     },
     {
       "name": "litter_type_trash_bags",
-      "type": "int32"
+      "type": "int32",
+      "description": "Trash bags Litter type fields flag whether each type of litter was observed in any survey on that block in the given year. Only calculated for 2023-2024."
     },
     {
       "name": "litter_type_none",
-      "type": "int32"
+      "type": "int32",
+      "description": "No types of litter reported by surveyors on this block. Litter type fields flag whether each type of litter was observed in any survey on that block in the given year. Only calculated for 2023-2024."
     },
     {
       "name": "mid_x",
-      "type": "double"
+      "type": "double",
+      "description": "X-coordinate of the midpoint of the block"
     },
     {
       "name": "mid_y",
-      "type": "double"
+      "type": "double",
+      "description": "Y-coordinate of the midpoint of the block"
     },
     {
       "name": "objectid",

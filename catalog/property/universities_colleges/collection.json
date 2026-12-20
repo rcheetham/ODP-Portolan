@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "universities_colleges"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/56ccbdb319eb87e11e04a201/representationdetails/56ccbdb319eb87e11e04a203/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -191,11 +197,13 @@
     },
     {
       "name": "type",
-      "type": "string"
+      "type": "string",
+      "description": "Public or Private"
     },
     {
       "name": "sub_type",
-      "type": "string"
+      "type": "string",
+      "description": "More specific type"
     },
     {
       "name": "pin",

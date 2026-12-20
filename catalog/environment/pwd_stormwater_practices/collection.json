@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "pwd_stormwater_practices"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543864320583086178c4e6f/representationdetails/56eaddf28597748205e975da/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -175,39 +181,48 @@
     },
     {
       "name": "gsi_system_id",
-      "type": "string"
+      "type": "string",
+      "description": "The unique identifier for each Green Stormwater Infrastructure SMP (referred to interchangeably as “systems” in this layer)."
     },
     {
       "name": "gsi_system_type",
-      "type": "string"
+      "type": "string",
+      "description": "The type of Green Stormwater Infrastructure system: Basin Blue Roof Bumpout Cistern Depaving Drainage Well Green Gutter Green Roof Permeable Pavement Planter Porous Surface Rain Garden Stormwater Tree Subsurface Basin Swale Tree Trench Trench Wetland Pending System Type"
     },
     {
       "name": "status",
-      "type": "string"
+      "type": "string",
+      "description": "The status of each Green Stormwater Infrastructure system: Complete Construction Pre-Construction Design"
     },
     {
       "name": "project_number",
-      "type": "string"
+      "type": "string",
+      "description": "The PWD project number applied to groups of Green Stormwater Infrastructure systems designed and constructed at the same time. Public project numbers are typically a five-digit number. Private project numbers are typically formatted as XX##-XXXX-####-##."
     },
     {
       "name": "year_installed",
-      "type": "int32"
+      "type": "int32",
+      "description": "The year the Green Stormwater Infrastructure system was installed"
     },
     {
       "name": "zip_code",
-      "type": "string"
+      "type": "string",
+      "description": "The ZIP Code the Green Stormwater Infrastructure system falls within."
     },
     {
       "name": "council_district",
-      "type": "string"
+      "type": "string",
+      "description": "The Council District the Green Stormwater Infrastructure system falls within."
     },
     {
       "name": "gsi_planning_district",
-      "type": "string"
+      "type": "string",
+      "description": "The PWD GSI Planning District the Green Stormwater Infrastructure system falls within. These districts are used internally within PWD for planning and public outreach purposes."
     },
     {
       "name": "project_type",
-      "type": "string"
+      "type": "string",
+      "description": "A combination of the Green Stormwater Infrastructure system’s ownership, status, and project type. Used for symbolizing the systems on a publicly shared map: Public – Upcoming Public – Complete Private – Regulations Private - Retrofit"
     },
     {
       "name": "objectid",

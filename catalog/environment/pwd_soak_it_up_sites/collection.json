@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "pwd_soak_it_up_sites"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543867620583086178c4f43/representationdetails/5618025d210ba1dc0238ce6c/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -179,35 +185,43 @@
     },
     {
       "name": "gsi_system_id",
-      "type": "string"
+      "type": "string",
+      "description": "Unique ID of the GSI system"
     },
     {
       "name": "gsi_system_type",
-      "type": "string"
+      "type": "string",
+      "description": "Type of GSI system installed at the site"
     },
     {
       "name": "project_number",
-      "type": "string"
+      "type": "string",
+      "description": "Unique ID assigned to the project"
     },
     {
       "name": "project_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of the green project"
     },
     {
       "name": "partner_organization",
-      "type": "string"
+      "type": "string",
+      "description": "Name of the organization adopting the GSI system"
     },
     {
       "name": "zip_code",
-      "type": "string"
+      "type": "string",
+      "description": "ZIP code at the installation site"
     },
     {
       "name": "council_district",
-      "type": "string"
+      "type": "string",
+      "description": "City council district at the installation location"
     },
     {
       "name": "gsi_planning_district",
-      "type": "string"
+      "type": "string",
+      "description": "PWD GSI Planning district at the project location. Applies only to projects within the combined sewer service (CSS) area. Projects outside the CSS area are marked as \"MS4\"."
     },
     {
       "name": "bbox",

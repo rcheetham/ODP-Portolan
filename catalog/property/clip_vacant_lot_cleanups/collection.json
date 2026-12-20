@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "clip_vacant_lot_cleanups"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/69d663f818c7de0d0ff59934/representationdetails/69d663f918c7de0d0ff59945/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -176,11 +182,13 @@
     },
     {
       "name": "grid_id",
-      "type": "string"
+      "type": "string",
+      "description": "The unique ID for each r9 hex bin."
     },
     {
       "name": "unique_count",
-      "type": "int32"
+      "type": "int32",
+      "description": "The count of CLIP vacant lot activities."
     },
     {
       "name": "objectid",

@@ -103,6 +103,12 @@
       "pmtiles:layers": [
         "pwd_gsi_planning_parcels"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/607da9bb6959cc001bf451b4/representationdetails/607da9d06959cc001bf451ce/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -181,79 +187,98 @@
     },
     {
       "name": "parcelid",
-      "type": "int32"
+      "type": "int32",
+      "description": "Unique Identifier for parcel features (from PWD Stormwater Billing Parcels dataset)"
     },
     {
       "name": "tencode",
-      "type": "string"
+      "type": "string",
+      "description": "Concatenation of 5-digit street code (from Streets Department), and 5-digit house number padded out with leading zeros (as needed). Example: 330 DOMINO LN TENCODE: 2884000330 28840 is the 5-digit street code 00330 is the 5-digit house number with leading zeros"
     },
     {
       "name": "address",
-      "type": "string"
+      "type": "string",
+      "description": "Parcel Address (from PWD Stormwater Billing Parcels dataset)"
     },
     {
       "name": "owner1",
-      "type": "string"
+      "type": "string",
+      "description": "Primary Parcel Owner (from PWD Stormwater Billing Parcels dataset)"
     },
     {
       "name": "owner2",
-      "type": "string"
+      "type": "string",
+      "description": "Secondary Parcel Owner (from PWD Stormwater Billing Parcels dataset)"
     },
     {
       "name": "bldg_desc",
-      "type": "string"
+      "type": "string",
+      "description": "Description of parcel's land use (from Office of Property Assessment data)"
     },
     {
       "name": "imperv_area",
-      "type": "int32"
+      "type": "int32",
+      "description": "Total area in square feet of impervious area on parcel (from PWD Stormwater Billing Parcels dataset) Some parcels < 5,000 sq ft in size reflect estimated impervious area, as per the following general rules: Developed lot = 85% of parcel GROSS_AREA Vacant/Undeveloped lot = 25% of GROSS_AREA Use IMP_TOTAL field for actual impervious area square footage"
     },
     {
       "name": "bc_landuse",
-      "type": "string"
+      "type": "string",
+      "description": "General land use category, based on BLDG_DESC field. Possible Values: Building Cemetery Garage Lot Park Parking Playground PowerStation Scrapyard"
     },
     {
       "name": "bc_type",
-      "type": "string"
+      "type": "string",
+      "description": "Property Type, based on BLDG_DESC field Possible values: Airport Apartment 5+ Units / Condo Auto Lot / Auto Repair / Gas Station Bank Cemetery / Golf Hospital Hotel Industry Laundry Office Other Park / Rec Center Parking Pier Public Religious Restaurant / Nightclub / Entertainment School Scrapyard Shopping Center Store Supermarket Transportation Utility Vacant"
     },
     {
       "name": "imp_roof",
-      "type": "double"
+      "type": "double",
+      "description": "Area in square feet of impervious roof on parcel"
     },
     {
       "name": "imp_ground",
-      "type": "double"
+      "type": "double",
+      "description": "Area in square feet of ground level impervious cover on parcel"
     },
     {
       "name": "imp_total",
-      "type": "double"
+      "type": "double",
+      "description": "Total actual area in square feet of impervious area on parcel Does NOT use estimated impervious area formulas for parcels < 5,000 square feet in gross area (See IMPERV_AREA field metadata for more info)"
     },
     {
       "name": "natural_ground",
-      "type": "double"
+      "type": "double",
+      "description": "Area in square feet of pervious cover on parcel"
     },
     {
       "name": "total_ground",
-      "type": "double"
+      "type": "double",
+      "description": "Total area in square feet of ground cover on parcel (includes both pervious and impervious cover)"
     },
     {
       "name": "council_district",
-      "type": "string"
+      "type": "string",
+      "description": "Philadelphia City Council District"
     },
     {
       "name": "pcpc_district",
-      "type": "string"
+      "type": "string",
+      "description": "Philadelphia City Planning Commission District"
     },
     {
       "name": "public_private",
-      "type": "string"
+      "type": "string",
+      "description": "Ownership generalized. CITY = City Owned Property PUBLIC_NONCITY = City affiliated agency owned PRIVATE = Privately Owned"
     },
     {
       "name": "program",
-      "type": "string"
+      "type": "string",
+      "description": "GSI Planning Program Possible Values: CAMPUS COMMERCIAL_INDUSTRIAL FACILITY PARK RESIDENTIAL SCHOOL VACANT LAND"
     },
     {
       "name": "owner_category",
-      "type": "string"
+      "type": "string",
+      "description": "Simplified owner name acronym or general category to define type of owner"
     },
     {
       "name": "Shape__Area",

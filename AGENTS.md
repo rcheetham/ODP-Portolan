@@ -102,6 +102,14 @@ columns, or after a new collection's first refresh. Its report lists the
 columns without a definition. A field note quotes these definitions. When a
 definition disagrees with the data, the field note says so.
 
+### Drafting field notes
+
+`tools/draft_field_notes.py` measures each column of a published file and
+drafts the "Schema & field notes", "Data quality & usage notes" and
+"Example queries" sections. Each statement in a draft is measured. Read the
+draft, add what the columns mean, then splice it with `--splice`. Run every
+query before you commit.
+
 ### The links back to this repository
 
 `catalog/catalog.json` carries a `vcs` link and an `issues` link to this

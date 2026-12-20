@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "pwd_rain_check_sites"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5617d44a99b28d6875595bee/representationdetails/561805edf061d8707502e48a/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -179,23 +185,28 @@
     },
     {
       "name": "pwd_fiscal_year",
-      "type": "string"
+      "type": "string",
+      "description": "The PWD fiscal year (July 1 - June 30) of the installation"
     },
     {
       "name": "address",
-      "type": "string"
+      "type": "string",
+      "description": "The address of the installation site"
     },
     {
       "name": "zip_code",
-      "type": "string"
+      "type": "string",
+      "description": "ZIP code at the installation site"
     },
     {
       "name": "tool_installed",
-      "type": "string"
+      "type": "string",
+      "description": "Type of stormwater management tool installed on site"
     },
     {
       "name": "council_district",
-      "type": "string"
+      "type": "string",
+      "description": "City council district at the installation location"
     },
     {
       "name": "bbox",

@@ -18,6 +18,21 @@ SELECT * FROM read_parquet(
 
 This is a table without geometry.
 
+## Schema & field notes
+
+This is a table. Its `the_geom` columns are null on every row.
+
+- `district` — unique on every row, such as `1`.
+- `total_permits` — unique on every row, such as `12`.
+- `the_geom`, `the_geom_webmercator` — null on every row.
+- `cartodb_id` — row ids from the source. They are not stable across versions.
+
+## Data quality & usage notes
+
+The table has no geometry.
+
+## Example queries
+
 ## Versions
 
 `residential_parking_permits_by_district.parquet` is always the current extract. Each earlier extract stays at

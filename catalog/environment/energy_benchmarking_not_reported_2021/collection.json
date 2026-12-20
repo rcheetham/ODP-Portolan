@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "energy_benchmarking_not_reported_2021"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543865220583086178c4eb2/representationdetails/63e6b2d0a0991b00100bef5f/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -184,15 +190,18 @@
     },
     {
       "name": "STREET_ADDRESS",
-      "type": "string"
+      "type": "string",
+      "description": "Location of property"
     },
     {
       "name": "OPA_NUMBER",
-      "type": "string"
+      "type": "string",
+      "description": "Tax parcel ID number also known as Philadelphia Building ID in the Energy Star Portfolio Manager, the system in which building owners enter and report energy benchmarking data to the City of Philadelphia."
     },
     {
       "name": "OPA_SQUARE_FOOTAGE",
-      "type": "string"
+      "type": "string",
+      "description": "Official square footage determined by the Office of Property Assessment."
     },
     {
       "name": "X_COORD",

@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "hex_traffic_calming"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/65284a481de51d0028f8720e/representationdetails/675a0c777cd90802cb96d7ae/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

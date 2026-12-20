@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "energy_benchmarking_not_reported_2024"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543865220583086178c4eb2/representationdetails/69c58575f603ea173c884b89/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -212,11 +218,13 @@
     },
     {
       "name": "compliance_type",
-      "type": "string"
+      "type": "string",
+      "description": "States whether the building is required to comply or voluntarily complied."
     },
     {
       "name": "benchmarking_status",
-      "type": "string"
+      "type": "string",
+      "description": "States how the building complied with benchmarking requirements: Failed Needs Improvement Questionable Vacancy Exemption Permanent Exemption Change of Ownership"
     },
     {
       "name": "data_year",

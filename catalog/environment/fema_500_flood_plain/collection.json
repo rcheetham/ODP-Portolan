@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "fema_500_flood_plain"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/55773916220d94f32b210704/representationdetails/56ccbb1df041bd4d03549350/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -180,59 +186,73 @@
     },
     {
       "name": "fld_ar_id",
-      "type": "string"
+      "type": "string",
+      "description": "Primary key for table lookup."
     },
     {
       "name": "fld_zone",
-      "type": "string"
+      "type": "string",
+      "description": "This is a flood zone designation. These zones are used by FEMA to designate the SFHAs and for insurance rating purposes. NOTE: The symbol '%' is a reserved symbol in most software packages so the word 'percent' was abbreviated to 'PCT'. A = Zone A is the flood insurance rate zone that corresponds to the 1-percent annual chance floodplains that are determined in the Flood Insurance Study by approximate methods of analysis. Because detailed hydraulic analyses are not performed for such areas, no Base Flood Elevations or depths are shown within this zone. Mandatory flood insurance purchase requirements apply. AE and A1-A30 = Zones AE and A1-A30 are the flood insurance rate zones that correspond to the 1-percent annual chance floodplains that are determined in the Flood Insurance Study by detailed methods of analysis. In most instances, Base Flood Elevations derived from the detailed hydraulic analyses are shown at selected intervals within this zone. Mandatory flood insurance purchase requirements apply. AH = Zone AH is the flood insurance rate zone that corresponds to the areas of 1-percent annual chance shallow flooding with a constant water-surface elevation (usually areas of ponding) where average depths are between 1 and 3 feet. The Base Flood Elevations derived from the detailed hydraulic analyses are shown at selected intervals within this zone. Mandatory flood insurance purchase requirements apply. AO = Zone AO is the flood insurance rate zone that corresponds to the areas of 1-percent shallow flooding (usually sheet flow on sloping terrain) where average depths are between 1 and 3 feet. Average flood depths derived from the detailed hydraulic analyses are shown within this zone. In addition, alluvial fan flood hazards are shown as Zone AO on the Flood Insurance Rate Map. Mandatory flood insurance purchase requirements apply. AR = Zone AR is the flood insurance rate zone used to depict areas protected from flood hazards by flood control structures, such as a levee, that are being restored. FEMA will consider using the Zone AR designation for a community if the flood protection system has been deemed restorable by a Federal agency in consultation with a local project sponsor; a minimum level of flood protection is still provided to the community by the system; and restoration of the flood protection system is scheduled to begin within a designated time period and in accordance with a progress plan negotiated between the community and FEMA. Mandatory purchase requirements for flood insurance will apply in Zone AR, but the rate will not exceed the rate for an unnumbered Zone A if the structure is built in compliance with Zone AR floodplain management regulations. A99 = Zone A99 is the flood insurance rate zone that corresponds to areas within the 1-percent annual chance floodplain that will be protected by a Federal flood protection system where construction has reached specified statutory milestones. No Base Flood Elevations or depths are shown within this zone. Mandatory flood insurance purchase requirements apply. D = The Zone D designation is used for areas where there are possible but undetermined flood hazards. In areas designated as Zone D, no analysis of flood hazards has been conducted. Mandatory flood insurance purchase requirements do not apply, but coverage is available. The flood insurance rates for properties in Zone D are commensurate with the uncertainty of the flood risk. V = Zone V is the flood insurance rate zone that corresponds to areas within the 1-percent annual chance coastal floodplains that have additional hazards associated with storm waves. Because approximate hydraulic analyses are performed for such areas, no Base Flood Elevations are shown within this zone. Mandatory flood insurance purchase requirements apply. VE = Zone VE is the flood insurance rate zone that corresponds to areas within the 1-percent annual chance coastal floodplain that have additional hazards associated with storm waves. Base Flood Elevations derived from the detailed hydraulic analyses are shown at selected intervals within this zone. Mandatory flood insurance purchase requirements apply. B, C, and X = Zones B, C, and X are the flood insurance rate zones that correspond to areas outside the 1-percent annual chance floodplain, areas of 1-percent annual chance sheet flow flooding where average depths are less than 1 foot, areas of 1-percent annual chance stream flooding where the contributing drainage area is less than 1 square mile, or areas protected from the 1-percent annual chance flood by levees. No Base Flood Elevations or depths are shown within this zone. Insurance purchase is not required in these zones."
     },
     {
       "name": "floodway",
-      "type": "string"
+      "type": "string",
+      "description": "Floodway areas are designated by FEMA and adopted by communities to provide an area that will remain free of development to moderate increases in flood heights due to encroachment on the floodplain. Normal floodway areas are 'floodway'. Special cases will have a note on the hardcopy FIRM. If the corresponding area is not designated as a floodway, this field is null."
     },
     {
       "name": "sfha_tf",
-      "type": "string"
+      "type": "string",
+      "description": "If the area is within SFHA this field would be True. This field will be true for any area that is coded for any A or V zone flood areas. It should be false for any X or D zone flood areas. Enter \"T\" for true or \"F\" for false."
     },
     {
       "name": "static_bfe",
-      "type": "double"
+      "type": "double",
+      "description": "For areas of constant Base Flood Elevation (BFE), the BFE value is shown beneath the zone label rather than on a BFE line. In this situation the same BFE applies to the entire polygon. This is normally occurs in lakes or coastal zones. This field is only populated where a static BFE is shown on the FIRM."
     },
     {
       "name": "v_datum",
-      "type": "string"
+      "type": "string",
+      "description": "The vertical datum indicates the reference surface from which the flood elevations are measured. Normally this would be North American Vertical Datum of 1988 for new studies. This field is only populated if the STATIC_BFE field is populated."
     },
     {
       "name": "depth",
-      "type": "double"
+      "type": "double",
+      "description": "This is shown beneath the zone label on the FIRM. This field is only populated if a depth is shown on the FIRM."
     },
     {
       "name": "len_unit",
-      "type": "string"
+      "type": "string",
+      "description": "This unit indicates the measurement system used for the BFEs and/or depths. Normally this would be feet. This field is only populated if the STATIC_BFE or DEPTH field is populated."
     },
     {
       "name": "velocity",
-      "type": "double"
+      "type": "double",
+      "description": "This is shown beneath the zone label on the FIRM for alluvial fan areas (certain Zone AO areas). This value represents the velocity of the flood flow in this area. This field is only populated when a velocity is shown on the FIRM."
     },
     {
       "name": "vel_unit",
-      "type": "string"
+      "type": "string",
+      "description": "This is shown in the legend where alluvial fans are present. This field is only populated if the VELOCITY field is populated."
     },
     {
       "name": "ar_revert",
-      "type": "string"
+      "type": "string",
+      "description": "If the area is Zone AR, this field would hold the zone that the area would revert to if the AR zone were removed. This field is only populated if the corresponding area is Zone AR."
     },
     {
       "name": "bfe_revert",
-      "type": "double"
+      "type": "double",
+      "description": "If Zone is Zone AR, this field would hold the static base flood elevation for the reverted zone. This field is populated when Zone equals AR and the reverted zone has a static BFE."
     },
     {
       "name": "dep_revert",
-      "type": "double"
+      "type": "double",
+      "description": "If Zone is Zone AR, this field would hold that flood depth for the reverted zone. This field is populated when Zone equals AR and the reverted zone has a depth assigned."
     },
     {
       "name": "source_cit",
-      "type": "string"
+      "type": "string",
+      "description": "Abbreviation used in the metadata file when describing the source information for the S_Fld_Haz_Ar table. Normally, the flood hazard area polygon will be divided to distinguish areas modified by the most recent revision from areas based on the effective FIRM prior to the most recent revision. Revisions and sources prior to the most recent revision will not be tracked for individual polygons in the flood hazard areas table in the standard database."
     },
     {
       "name": "Shape__Area",

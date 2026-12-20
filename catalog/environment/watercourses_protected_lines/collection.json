@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "watercourses_protected_lines"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5589c611d2b75b7a58b238fa/representationdetails/55438ac69b989a05172d0d75/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -180,75 +186,93 @@
     },
     {
       "name": "CREEK_NAME",
-      "type": "string"
+      "type": "string",
+      "description": "Creek or water feature name"
     },
     {
       "name": "MUNI",
-      "type": "string"
+      "type": "string",
+      "description": "Municipal Boundary"
     },
     {
       "name": "COUNTY",
-      "type": "string"
+      "type": "string",
+      "description": "County Name"
     },
     {
       "name": "WATERSHED",
-      "type": "string"
+      "type": "string",
+      "description": "Major Watershed"
     },
     {
       "name": "SUBSHED",
-      "type": "string"
+      "type": "string",
+      "description": "Subshed or Basin"
     },
     {
       "name": "LABEL",
-      "type": "string"
+      "type": "string",
+      "description": "Use field for map labeling"
     },
     {
       "name": "SEGMENT_ID",
-      "type": "string"
+      "type": "string",
+      "description": "Corresponds to the FGM survey cross section location. Streams are segmented at survey cross section location. Segment IDs are given a suffix of the numeric value between two cross section locations, usually an odd number."
     },
     {
       "name": "REACH_ID",
-      "type": "string"
+      "type": "string",
+      "description": "Corresponds to the FGM survey cross section location. Streams are segmented at the distance halfway upstream and halfway downstream to next survey cross section location. Reach IDs are given the ID of the cross section location they surround, usually an even number."
     },
     {
       "name": "INF1",
-      "type": "string"
+      "type": "string",
+      "description": "Infrastructure types including; None(Natural Stream) Bridged Culverted Impoundment (Lake, Pond, Reservoir)"
     },
     {
       "name": "INF2",
-      "type": "string"
+      "type": "string",
+      "description": "Channelized stream: Yes No"
     },
     {
       "name": "INF3",
-      "type": "string"
+      "type": "string",
+      "description": "Downstream Channel Position including: Left Bank Right Bank Bottom Both Banks All Sides Left Bank and Bottom Right Bank and Bottom"
     },
     {
       "name": "INF4",
-      "type": "string"
+      "type": "string",
+      "description": "Type of Impoundment"
     },
     {
       "name": "INF_ID",
-      "type": "string"
+      "type": "string",
+      "description": "Corresponds to internal Infrastructure ID"
     },
     {
       "name": "SOURCE",
-      "type": "string"
+      "type": "string",
+      "description": "Source: Orthophotography or Survey"
     },
     {
       "name": "GNIS_NAME",
-      "type": "string"
+      "type": "string",
+      "description": "Name of waterway in USGS National Hydrography Dataset if applicable"
     },
     {
       "name": "GNIS_ID",
-      "type": "string"
+      "type": "string",
+      "description": "ID of waterway in USGS National Hydrography Dataset if applicable"
     },
     {
       "name": "MON_ID",
-      "type": "string"
+      "type": "string",
+      "description": "Corresponds to internal Monitoring ID (upstream of Monitoring location)"
     },
     {
       "name": "RESTORATION_ID",
-      "type": "string"
+      "type": "string",
+      "description": "Corresponds to internal Restoration Project ID"
     },
     {
       "name": "ORDER_SHREVE",
@@ -256,23 +280,28 @@
     },
     {
       "name": "ORDER_STRAHLER",
-      "type": "int16"
+      "type": "int16",
+      "description": "Stream Order - Strahler Method"
     },
     {
       "name": "UREACHID",
-      "type": "string"
+      "type": "string",
+      "description": "Upper Reach ID"
     },
     {
       "name": "FACILITYID",
-      "type": "string"
+      "type": "string",
+      "description": "Facility ID"
     },
     {
       "name": "EDITOR",
-      "type": "string"
+      "type": "string",
+      "description": "Editor"
     },
     {
       "name": "EDIT_DATE",
-      "type": "timestamp[us]"
+      "type": "timestamp[us]",
+      "description": "Date Edited"
     },
     {
       "name": "NOTES",
@@ -280,11 +309,13 @@
     },
     {
       "name": "RIVERMILE",
-      "type": "double"
+      "type": "double",
+      "description": "Rivermile"
     },
     {
       "name": "CLASS",
-      "type": "string"
+      "type": "string",
+      "description": "Waterway Classification"
     },
     {
       "name": "Shape__Length",

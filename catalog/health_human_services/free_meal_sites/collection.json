@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "free_meal_sites"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/67228437020f2e02bd334618/representationdetails/67228438020f2e02bd334692/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -191,7 +197,8 @@
     },
     {
       "name": "category",
-      "type": "string"
+      "type": "string",
+      "description": "Meal provider"
     },
     {
       "name": "zip_code",
@@ -203,7 +210,8 @@
     },
     {
       "name": "category_type",
-      "type": "string"
+      "type": "string",
+      "description": "Type of site. Options include Food Site (supplemental food and groceries), General Meal Site (ready-to-eat meals), Older Adult Meal Site, Student Meal Site, and Food Assistance/Benefits"
     },
     {
       "name": "site_key",
@@ -215,7 +223,8 @@
     },
     {
       "name": "website",
-      "type": "string"
+      "type": "string",
+      "description": "Website of meal provider"
     },
     {
       "name": "x",
@@ -227,147 +236,183 @@
     },
     {
       "name": "hours_mon_start1",
-      "type": "string"
+      "type": "string",
+      "description": "Hours of Operation - Monday start time"
     },
     {
       "name": "hours_mon_end1",
-      "type": "string"
+      "type": "string",
+      "description": "Hours of Operation - Monday end time"
     },
     {
       "name": "hours_mon_start2",
-      "type": "string"
+      "type": "string",
+      "description": "Hours of Operation - Monday session 2 start time (if applicable)"
     },
     {
       "name": "hours_mon_end2",
-      "type": "string"
+      "type": "string",
+      "description": "Hours of Operation - Monday session 2 end time (if applicable)"
     },
     {
       "name": "hours_mon_exceptions",
-      "type": "string"
+      "type": "string",
+      "description": "Exceptions to hours of operation. For example, some sites are open on specific Mondays in the month."
     },
     {
       "name": "hours_tues_start1",
-      "type": "string"
+      "type": "string",
+      "description": "Hours of Operation - Tuesday start time"
     },
     {
       "name": "hours_tues_end1",
-      "type": "string"
+      "type": "string",
+      "description": "Hours of Operation - Tuesday end time"
     },
     {
       "name": "hours_tues_start2",
-      "type": "string"
+      "type": "string",
+      "description": "Hours of Operation - Tuesday session 2 start time (if applicable)"
     },
     {
       "name": "hours_tues_end2",
-      "type": "string"
+      "type": "string",
+      "description": "Hours of Operation - Tuesday session 2 end time (if applicable)"
     },
     {
       "name": "hours_tues_exceptions",
-      "type": "string"
+      "type": "string",
+      "description": "Exceptions to hours of operation. For example, some sites are open on specific Tuesdays in the month."
     },
     {
       "name": "hours_wed_start1",
-      "type": "string"
+      "type": "string",
+      "description": "Hours of Operation - Wednesday start time"
     },
     {
       "name": "hours_wed_end1",
-      "type": "string"
+      "type": "string",
+      "description": "Hours of Operation - Wednesday end time"
     },
     {
       "name": "hours_wed_start2",
-      "type": "string"
+      "type": "string",
+      "description": "Hours of Operation - Wednesday session 2 start time (if applicable)"
     },
     {
       "name": "hours_wed_end2",
-      "type": "string"
+      "type": "string",
+      "description": "Hours of Operation - Wednesday session 2 end time (if applicable)"
     },
     {
       "name": "hours_wed_exceptions",
-      "type": "string"
+      "type": "string",
+      "description": "Exceptions to hours of operation. For example, some sites are open on specific Wednesdays in the month."
     },
     {
       "name": "hours_thurs_start1",
-      "type": "string"
+      "type": "string",
+      "description": "Hours of Operation - Thursday start time"
     },
     {
       "name": "hours_thurs_end1",
-      "type": "string"
+      "type": "string",
+      "description": "Hours of Operation - Thursday end time"
     },
     {
       "name": "hours_thurs_start2",
-      "type": "string"
+      "type": "string",
+      "description": "Hours of Operation - Thursday session 2 start time (if applicable)"
     },
     {
       "name": "hours_thurs_end2",
-      "type": "string"
+      "type": "string",
+      "description": "Hours of Operation - Thursday session 2 end time (if applicable)"
     },
     {
       "name": "hours_thurs_exceptions",
-      "type": "string"
+      "type": "string",
+      "description": "Exceptions to hours of operation. For example, some sites are open on specific Thursdays in the month."
     },
     {
       "name": "hours_fri_start1",
-      "type": "string"
+      "type": "string",
+      "description": "Hours of Operation - Friday start time"
     },
     {
       "name": "hours_fri_end1",
-      "type": "string"
+      "type": "string",
+      "description": "Hours of Operation - Friday end time"
     },
     {
       "name": "hours_fri_start2",
-      "type": "string"
+      "type": "string",
+      "description": "Hours of Operation - Friday session 2 start time (if applicable)"
     },
     {
       "name": "hours_fri_end2",
-      "type": "string"
+      "type": "string",
+      "description": "Hours of Operation - Friday session 2 end time (if applicable)"
     },
     {
       "name": "hours_fri_exceptions",
-      "type": "string"
+      "type": "string",
+      "description": "Exceptions to hours of operation. For example, some sites are open on specific Fridays in the month."
     },
     {
       "name": "hours_sat_start1",
-      "type": "string"
+      "type": "string",
+      "description": "Hours of Operation - Saturday start time"
     },
     {
       "name": "hours_sat_end1",
-      "type": "string"
+      "type": "string",
+      "description": "Hours of Operation - Saturday end time"
     },
     {
       "name": "hours_sat_start2",
-      "type": "string"
+      "type": "string",
+      "description": "Hours of Operation - Saturday session 2 start time (if applicable)"
     },
     {
       "name": "hours_sat_end2",
-      "type": "string"
+      "type": "string",
+      "description": "Hours of Operation - Saturday session 2 end time (if applicable)"
     },
     {
       "name": "hours_sat_exceptions",
-      "type": "string"
+      "type": "string",
+      "description": "Exceptions to hours of operation. For example, some sites are open on specific Saturdays in the month."
     },
     {
       "name": "hours_sun_start1",
-      "type": "string"
+      "type": "string",
+      "description": "Hours of Operation - Sunday start time"
     },
     {
       "name": "hours_sun_end1",
-      "type": "string"
+      "type": "string",
+      "description": "Hours of Operation - Sunday session 2 end time (if applicable)"
     },
     {
       "name": "hours_sun_start2",
-      "type": "string"
+      "type": "string",
+      "description": "Hours of Operation - Sunday end time"
     },
     {
       "name": "hours_sun_end2",
-      "type": "string"
+      "type": "string",
+      "description": "Hours of Operation - Sunday session 2 start time (if applicable)"
     },
     {
       "name": "hours_sun_exceptions",
-      "type": "string"
+      "type": "string",
+      "description": "Exceptions to hours of operation. For example, some sites are open on specific Sundays in the month."
     },
     {
       "name": "email",
-      "type": "string"
+      "type": "string",
+      "description": "Contact email of meal provider"
     },
     {
       "name": "seasonally_closed",

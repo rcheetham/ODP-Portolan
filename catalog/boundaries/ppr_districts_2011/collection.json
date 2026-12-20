@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "ppr_districts_2011"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/57c9fe0829250a01219e87a9/representationdetails/57c9fe0829250a01219e87ad/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -180,11 +186,13 @@
     },
     {
       "name": "DISTRICT",
-      "type": "string"
+      "type": "string",
+      "description": "District number/identifier"
     },
     {
       "name": "REGION",
-      "type": "string"
+      "type": "string",
+      "description": "Regions are divided into NORTH and SOUTH. District boundaries are nested into regions"
     },
     {
       "name": "REGIONS",

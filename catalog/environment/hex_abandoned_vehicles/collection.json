@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "hex_abandoned_vehicles"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543864d20583086178c4e98/representationdetails/675a0c727cd90802cb96d6dc/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

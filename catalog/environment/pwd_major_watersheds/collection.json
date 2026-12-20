@@ -103,6 +103,12 @@
       "pmtiles:layers": [
         "pwd_major_watersheds"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543864520583086178c4e78/representationdetails/56ccb526a7b14521241eff3b/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -181,19 +187,23 @@
     },
     {
       "name": "watershed",
-      "type": "string"
+      "type": "string",
+      "description": "Watershed abbreviation"
     },
     {
       "name": "watershed_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of major watershed"
     },
     {
       "name": "sq_miles",
-      "type": "double"
+      "type": "double",
+      "description": "Area in square miles"
     },
     {
       "name": "acres",
-      "type": "double"
+      "type": "double",
+      "description": "Area in acres"
     },
     {
       "name": "Shape__Area",

@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "pwd_rain_barrels"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543866120583086178c4eeb/representationdetails/561804f9f061d8707502e475/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -179,19 +185,23 @@
     },
     {
       "name": "id",
-      "type": "double"
+      "type": "double",
+      "description": "Unique ID"
     },
     {
       "name": "address",
-      "type": "string"
+      "type": "string",
+      "description": "Address of installation site"
     },
     {
       "name": "zip",
-      "type": "string"
+      "type": "string",
+      "description": "Zip code"
     },
     {
       "name": "lat",
-      "type": "double"
+      "type": "double",
+      "description": "Latitude in NAD 1983"
     },
     {
       "name": "long_",

@@ -20,6 +20,50 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+The City's definition of each column is its `description` in `table:columns` in `collection.json`, from the [City metadata catalog](https://metadata.phila.gov/).
+
+Each row is one flood hazard area from the FEMA flood insurance rate map. `fld_zone` is the FEMA zone.
+
+- `fld_ar_id` — unique on every row, such as `100`.
+- `source_cit` — one of `FIS1`, `FIS2` or `LOMC1`. `FIS1` is most rows.
+- `fld_zone`, `floodway`, `sfha_tf`, `static_bfe`, `v_datum`, `depth`, `len_unit`, `velocity`, `vel_unit`, `ar_revert`, `bfe_revert`, `dep_revert` — each holds one value on every row, so they carry no information.
+- `Shape__Area`, `Shape__Length` — computed by the source in its own coordinate system. The units are not stated. Measure the geometry instead.
+- `objectid` — row ids from the source. They are not stable across versions.
+
+## Data quality & usage notes
+
+The geometry is polygon.
+
+`static_bfe` is `-9999` where no base flood elevation is set. Treat it as null.
+
+## Example queries
+
+Rows per `source_cit`:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT "source_cit", count(*) AS n
+FROM read_parquet(getvariable('base') || '/environment/fema_500_flood_plain/fema_500_flood_plain.parquet')
+GROUP BY 1 ORDER BY 2 DESC;
+```
+
+The features in a box of about one kilometre around City Hall:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT count(*) AS n
+FROM read_parquet(getvariable('base') || '/environment/fema_500_flood_plain/fema_500_flood_plain.parquet')
+WHERE ST_Intersects(geometry, ST_MakeEnvelope(-75.1695, 39.9481, -75.1577, 39.9571));
+```
+
 ## Versions
 
 `fema_500_flood_plain.parquet` is always the current extract. Each earlier extract stays at

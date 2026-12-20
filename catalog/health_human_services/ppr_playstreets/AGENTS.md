@@ -20,6 +20,49 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+The City's definition of each column is its `description` in `table:columns` in `collection.json`, from the [City metadata catalog](https://metadata.phila.gov/).
+
+Each row is one block closed to traffic for the summer Playstreets program in a year.
+
+- `block_name` — such as `1200 Block of E DURHAM ST`, `1300 Block of N DOVER ST` or `1300 Block of N MYRTLEWOOD ST`.
+- `zip_code` — such as `19132`, `19140` or `19121`.
+- `year` — such as `2017`, `2018` or `2019`.
+- `comments` — such as `Split Block` or `0-99 Street Range`. Null on most rows.
+- `data_source` — such as `2017 Playstreets Program`, `2018 Playstreets Program` or `2019 Playstreets Program`.
+- `objectid` — row ids from the source. They are not stable across versions.
+
+## Data quality & usage notes
+
+The geometry is point.
+
+## Example queries
+
+Rows per `year`:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT "year", count(*) AS n
+FROM read_parquet(getvariable('base') || '/health_human_services/ppr_playstreets/ppr_playstreets.parquet')
+GROUP BY 1 ORDER BY 2 DESC;
+```
+
+The features in a box of about one kilometre around City Hall:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT count(*) AS n
+FROM read_parquet(getvariable('base') || '/health_human_services/ppr_playstreets/ppr_playstreets.parquet')
+WHERE ST_Intersects(geometry, ST_MakeEnvelope(-75.1695, 39.9481, -75.1577, 39.9571));
+```
+
 ## Versions
 
 `ppr_playstreets.parquet` is always the current extract. Each earlier extract stays at

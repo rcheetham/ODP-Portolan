@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "crashes_2019_2023"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543865420583086178c4eba/representationdetails/66ed761b43967602c0cb98ed/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -244,11 +250,13 @@
     },
     {
       "name": "crash_year",
-      "type": "double"
+      "type": "double",
+      "description": "Year in which the crash occurred."
     },
     {
       "name": "day_of_week",
-      "type": "double"
+      "type": "double",
+      "description": "Day of the Week code when crash occurred- 1 - Sunday 2 - Monday 3 - Tuesday 4 - Wednesday 5 - Thursday 6 - Friday 7 - Saturday"
     },
     {
       "name": "dec_lat",
@@ -316,11 +324,13 @@
     },
     {
       "name": "hour_of_day",
-      "type": "string"
+      "type": "string",
+      "description": "The hour of the day when the crash occurred - 00 to 23"
     },
     {
       "name": "illumination",
-      "type": "double"
+      "type": "double",
+      "description": "Code that defines lighting at crash scene - 1 – Daylight 2 – Dark – no street lights 3 – Dark – street lights 4 – Dusk 5 – Dawn 6 – Dark – unknown roadway lighting 8 – Other 9 – Unknown (expired)"
     },
     {
       "name": "injury_count",
@@ -328,7 +338,8 @@
     },
     {
       "name": "intersect_type",
-      "type": "string"
+      "type": "string",
+      "description": "Code that defines the Intersection Type - 00 – Mid-block 01 – Four-way intersection 02 – “T” intersection 03 – “Y” intersection 04 – Traffic Circle/Roundabout (EXPIRED 1/1/18) 05 – Multi-leg intersection 06 – Ramp End 07 – Ramp Begin 08 – Crossover 09 – Railroad crossing 10 – Other 11 – “L” Intersection 12 – Traffic Circle 13 - Roundabout 99 – Unknown"
     },
     {
       "name": "intersection_related",
@@ -356,7 +367,8 @@
     },
     {
       "name": "max_severity_level",
-      "type": "double"
+      "type": "double",
+      "description": "Maximum injury severity level of the crash - 0 - Property Damage Only 1 - Fatal 2 - Suspected Serious Injury 3 - Suspected Minor Injury 4 - Possible Injury 5 - Died Prior to Crash 8 - Injury/ Unknown Severity 9 - Unknown"
     },
     {
       "name": "mcycle_death_count",
@@ -468,7 +480,8 @@
     },
     {
       "name": "tcd_type",
-      "type": "double"
+      "type": "double",
+      "description": "Code that defines the Traffic Control Device - 0 – Not applicable 1 – Flashing traffic signal 2 – Traffic signal 3 – Stop sign 4 – Yield sign 5 – Active RR crossing controls 6 – Passive RR crossing controls 7 – Police officer or flagman 8 – Other Type TCD 9 – Unknown"
     },
     {
       "name": "tfc_detour_ind",
@@ -784,7 +797,8 @@
     },
     {
       "name": "intersection",
-      "type": "double"
+      "type": "double",
+      "description": "Crash took place at an intersection 0 = No, 1 = Yes"
     },
     {
       "name": "interstate",

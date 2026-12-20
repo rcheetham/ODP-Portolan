@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "energy_benchmarking_reported_2019"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543865220583086178c4eb2/representationdetails/61fc15ede1f076001eb7d8b3/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -180,7 +186,8 @@
     },
     {
       "name": "PORTFOLIO_MANAGER_ID",
-      "type": "int32"
+      "type": "int32",
+      "description": "This is a unique ID assigned by the Portfolio Manager tool to each property."
     },
     {
       "name": "STREET_ADDRESS",
@@ -188,7 +195,8 @@
     },
     {
       "name": "PROPERTY_NAME",
-      "type": "string"
+      "type": "string",
+      "description": "Name of property as reported by property owner."
     },
     {
       "name": "PHILADELPHIA_BUILDING_ID",
@@ -196,15 +204,18 @@
     },
     {
       "name": "POSTAL_CODE",
-      "type": "string"
+      "type": "string",
+      "description": "Zip code of property address."
     },
     {
       "name": "NUM_OF_BUILDINGS",
-      "type": "int32"
+      "type": "int32",
+      "description": "The total number of buildings that are located on a multi-building property."
     },
     {
       "name": "YEAR_BUILT",
-      "type": "int32"
+      "type": "int32",
+      "description": "The year in which the property was constructed as reported by property owner."
     },
     {
       "name": "PRIMARY_PROP_TYPE_EPA_CALC",
@@ -212,39 +223,48 @@
     },
     {
       "name": "TOTAL_FLOOR_AREA_BLD_PK_FT2",
-      "type": "int32"
+      "type": "int32",
+      "description": "Property floor area (ft2) is the gross floor area of the property including parking. Gross floor area is the total size, as measured between the principal exterior surfaces of the enclosing fixed walls of the building(s) including all areas inside the building."
     },
     {
       "name": "ELECTRICITY_USE_KBTU",
-      "type": "double"
+      "type": "double",
+      "description": "Annual electricity consumption for the property from the grid (reported from utility bills) plus the total amount energy produced from onsite solar panels or wind turbines (if applicable)."
     },
     {
       "name": "NATURAL_GAS_USE_KBTU",
-      "type": "double"
+      "type": "double",
+      "description": "Annual natural gas consumption for the property as reported from utility bills."
     },
     {
       "name": "FUEL_OIL_02_USE_KBTU",
-      "type": "double"
+      "type": "double",
+      "description": "Annual heating oil consumption for the property as reported from utility bills."
     },
     {
       "name": "STEAM_USE_KBTU",
-      "type": "double"
+      "type": "double",
+      "description": "Annual district steam consumption for the property as reported from utility bills."
     },
     {
       "name": "ENERGY_STAR_SCORE",
-      "type": "int32"
+      "type": "int32",
+      "description": "The 1-100 ENERGY STAR score was developed by the Environmental Protection Agency (EPA) and provides a metric for comparison with other similar buildings across the country. The score accounts for differences in climate, occupancy and operating hours. A score of 50 represents median energy performance, while a score of 75 or better indicates a building is a top performer."
     },
     {
       "name": "SITE_EUI_KBTUFT2",
-      "type": "double"
+      "type": "double",
+      "description": "Site energy use intensity (EUI) is the annual amount of all the energy a property consumes on-site divided by property floor area."
     },
     {
       "name": "SOURCE_EUI_KBTUFT2",
-      "type": "double"
+      "type": "double",
+      "description": "The total amount of all the raw fuel consumed on-site, including losses that take place during generation, transmission, and distribution of the energy divided by property floor area."
     },
     {
       "name": "WATER_USE_ALL_KGAL",
-      "type": "double"
+      "type": "double",
+      "description": "The annual consumption of water associated, across all water meters of all types represented in thousand gallons (kgal)."
     },
     {
       "name": "WATER_SCORE",
@@ -252,11 +272,13 @@
     },
     {
       "name": "TOTAL_GHG_EMISSIONS_MTCO2E",
-      "type": "double"
+      "type": "double",
+      "description": "The annual carbon dioxide (CO2), methane (CH4), and nitrous oxide (N2O) gases released into the atmosphere as a result of energy consumption at the property. GHG emissions are expressed in metric tons carbon dioxide equivalent (MtCO2e)."
     },
     {
       "name": "NOTES",
-      "type": "string"
+      "type": "string",
+      "description": "Additional information on building provided by building owners or operators."
     },
     {
       "name": "X_COORD",

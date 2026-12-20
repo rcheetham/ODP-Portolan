@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "ppr_districts_2018"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/57c9fe0829250a01219e87a9/representationdetails/5ad75528b3a57726ff0dc00c/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -180,15 +186,18 @@
     },
     {
       "name": "DISTRICTID",
-      "type": "int32"
+      "type": "int32",
+      "description": "District Number/Identifier"
     },
     {
       "name": "LABEL",
-      "type": "string"
+      "type": "string",
+      "description": "District label to use for mapping/presentation purposes."
     },
     {
       "name": "COMMENTS",
-      "type": "string"
+      "type": "string",
+      "description": "Any additional information or comments about the district."
     },
     {
       "name": "Shape__Area",

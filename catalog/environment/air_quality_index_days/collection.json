@@ -93,6 +93,12 @@
       "href": "https://opendataphilly.org/datasets/air-quality-index-days/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/55f6ddb7486f67ee03d23200/representationdetails/55f7396b4ce634b5155fa5eb/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

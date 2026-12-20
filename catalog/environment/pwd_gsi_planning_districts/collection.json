@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "pwd_gsi_planning_districts"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/557f30c5dcec614c29ce8b6c/representationdetails/603500035a6419001b751794/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -179,47 +185,58 @@
     },
     {
       "name": "gsiip_district",
-      "type": "string"
+      "type": "string",
+      "description": "Planning District"
     },
     {
       "name": "pcpc_district",
-      "type": "string"
+      "type": "string",
+      "description": "PCPC District"
     },
     {
       "name": "public_acres",
-      "type": "double"
+      "type": "double",
+      "description": "Public Acres"
     },
     {
       "name": "private_acres",
-      "type": "double"
+      "type": "double",
+      "description": "Private Acres"
     },
     {
       "name": "council_districts",
-      "type": "string"
+      "type": "string",
+      "description": "City Council District(s)"
     },
     {
       "name": "pub_imp_acres",
-      "type": "double"
+      "type": "double",
+      "description": "Public Impervious Acres"
     },
     {
       "name": "priv_imp_acres",
-      "type": "double"
+      "type": "double",
+      "description": "Private Impervious Acres"
     },
     {
       "name": "total_imp_acres",
-      "type": "double"
+      "type": "double",
+      "description": "Total Impervious Acres"
     },
     {
       "name": "percent_imp",
-      "type": "double"
+      "type": "double",
+      "description": "Percent Impervious"
     },
     {
       "name": "acres",
-      "type": "double"
+      "type": "double",
+      "description": "Total Acres"
     },
     {
       "name": "globalid",
-      "type": "string"
+      "type": "string",
+      "description": "Global ID"
     },
     {
       "name": "Shape__Area",

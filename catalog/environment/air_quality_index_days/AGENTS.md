@@ -18,6 +18,25 @@ SELECT * FROM read_parquet(
 
 This is a table without geometry.
 
+## Schema & field notes
+
+This is a table. Its `the_geom` columns are null on every row.
+
+- `year` — unique on every row, such as `1990`.
+- `good` — from `71` to `185`.
+- `moderate` — from `147` to `228`.
+- `unhealthy` — from `5` to `109`.
+- `the_geom`, `the_geom_webmercator` — null on every row.
+- `cartodb_id` — row ids from the source. They are not stable across versions.
+
+## Data quality & usage notes
+
+The table has no geometry.
+
+Each row is one year. `good`, `moderate` and `unhealthy` count the days in each air quality index class.
+
+## Example queries
+
 ## Versions
 
 `air_quality_index_days.parquet` is always the current extract. Each earlier extract stays at

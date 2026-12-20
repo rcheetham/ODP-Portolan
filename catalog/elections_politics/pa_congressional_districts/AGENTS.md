@@ -20,6 +20,57 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+The source is a PennDOT shapefile, so each column name is cut to ten characters, such as `MUNICIPAL1` or `C_LASTNAME`.
+
+Each row is one legislative district with its legislator, as PennDOT recorded them. The names change after each election.
+
+- `MSLINK` — unique on every row, such as `1`.
+- `LEG_DISTRI` — unique on every row, such as `1`.
+- `C_LASTNAME` — unique on every row, such as `Boyle`.
+- `C_FIRSTNAM` — unique on every row, such as `Brendan F.`.
+- `HOME_COUNT` — such as `Allegheny`, `Luzerne` or `Philadelphia`.
+- `PARTY` — one of `R` or `D`. `R` is most rows.
+- `URL` — unique on every row, such as `https://boyle.house.gov`.
+- `GPID` — unique on every row, such as `563`.
+- `X_VALUE`, `Y_VALUE`, `AREA`, `LEN` — each holds one value on every row, so they carry no information.
+- `GIS_UPDATE`, `GIS_GEOMET` — null on every row.
+- `Shape_Leng`, `Shape_Area` — computed by the source in its own coordinate system. The units are not stated. Measure the geometry instead.
+- `FID` — row ids from the source. They are not stable across versions.
+
+## Data quality & usage notes
+
+The geometry is polygon.
+
+The rows cover the whole of Pennsylvania. Filter to Philadelphia before you map the city.
+
+## Example queries
+
+Rows per `HOME_COUNT`:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT "HOME_COUNT", count(*) AS n
+FROM read_parquet(getvariable('base') || '/elections_politics/pa_congressional_districts/pa_congressional_districts.parquet')
+GROUP BY 1 ORDER BY 2 DESC;
+```
+
+The features that cover City Hall:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT "MSLINK", "LEG_DISTRI", "C_LASTNAME", "C_FIRSTNAM", "HOME_COUNT", "PARTY", "URL"
+FROM read_parquet(getvariable('base') || '/elections_politics/pa_congressional_districts/pa_congressional_districts.parquet')
+WHERE ST_Contains(geometry, ST_Point(-75.1636, 39.9526));
+```
+
 ## Versions
 
 `pa_congressional_districts.parquet` is always the current extract. Each earlier extract stays at

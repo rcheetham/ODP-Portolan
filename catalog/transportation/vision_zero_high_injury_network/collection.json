@@ -105,6 +105,12 @@
       "pmtiles:layers": [
         "vision_zero_high_injury_network"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/59d24a6eb267a12113d99ba8/representationdetails/68dbdd57c4637202dc7bc7b6/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -183,11 +189,13 @@
     },
     {
       "name": "stname",
-      "type": "string"
+      "type": "string",
+      "description": "The name of the street on the High Injury Network. Note there are some streets that have been grouped under one name because they are continous (eg. Torresdale Ave and Erie Ave are grouped as \"Erie\")"
     },
     {
       "name": "length_ft",
-      "type": "double"
+      "type": "double",
+      "description": "The total length (in feet) of the street on the High Injury Network."
     },
     {
       "name": "Shape__Length",
