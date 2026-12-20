@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Air Quality Index Days",
   "description": "Number of bad AQI (air quality index) days, dating back to 1990.\n\nSource: [Air Quality Index Days](https://opendataphilly.org/datasets/air-quality-index-days/) on OpenDataPhilly.",
@@ -45,8 +46,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-20T04:50:31Z",
+          "2026-12-20T04:50:31Z"
         ]
       ]
     }
@@ -101,7 +102,17 @@
       "title": "Air Quality Index Days",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-12-20T04:50:31Z",
+      "table:row_count": 25,
+      "odp:content_hash": "264169256203895078592:25",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 2553,
+      "file:checksum": "12206883b0ccf995bde7e681814f35807784d12ef3c433d6c737400a5db2830ddaee"
     },
     "documentation": {
       "href": "./README.md",
@@ -110,5 +121,41 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2026-12-20T04:50:31Z",
+  "odp:update_frequency": "annually",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/air-quality-index-days/",
+  "table:columns": [
+    {
+      "name": "the_geom",
+      "type": "string"
+    },
+    {
+      "name": "cartodb_id",
+      "type": "int64"
+    },
+    {
+      "name": "the_geom_webmercator",
+      "type": "string"
+    },
+    {
+      "name": "year",
+      "type": "int64"
+    },
+    {
+      "name": "good",
+      "type": "int64"
+    },
+    {
+      "name": "moderate",
+      "type": "int64"
+    },
+    {
+      "name": "unhealthy",
+      "type": "int64"
+    }
+  ],
+  "table:row_count": 25
 }

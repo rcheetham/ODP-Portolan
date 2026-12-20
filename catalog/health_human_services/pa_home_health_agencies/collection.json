@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PA Home Health Agencies",
   "description": "Locations of home health care agencies in Pennsylvania, according to the PA Department of Health's Quality Assurance Database. Home Health care agencies specialize in providing skilled nursing services, home health aides, and other therapeutic services, such as physical therapy, in patients' homes.\n\nSource: [PA Home Health Agencies](https://opendataphilly.org/datasets/pa-doh-home-health-agencies/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -80.45,
+          39.8,
+          -74.79,
+          42.21
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-01-16T18:01:56Z",
+          "2026-01-16T18:01:56Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "PA Home Health Agencies",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-01-16T18:01:56Z",
+      "table:row_count": 642,
+      "odp:content_hash": "6006661410520483452437:642",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 37603,
+      "file:checksum": "1220fe9ae5eb1633a550e010939b85f5c15a186a4723e424489bf9fb1d0f8eef2e48"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "pa_home_health_agencies (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 264103,
+      "file:checksum": "1220e03ba163f76a7bd7fe8a1ccc7ddd21011ad17b106ee7cff45fa92ca6b5f936f7"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,80 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pa_home_health_agencies.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 87018,
+      "file:checksum": "12205345d34b2e58f881413e9270e1582564ab9891f3505947e9e6f68615b4ada7b0",
+      "title": "PA Home Health Agencies thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pa_home_health_agencies"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2026-01-16T18:01:56Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pa-doh-home-health-agencies/",
+  "table:columns": [
+    {
+      "name": "FID",
+      "type": "int32"
+    },
+    {
+      "name": "ID",
+      "type": "int32"
+    },
+    {
+      "name": "LONGITUDE",
+      "type": "double"
+    },
+    {
+      "name": "LATITUDE",
+      "type": "double"
+    },
+    {
+      "name": "GEOCODING_",
+      "type": "int32"
+    },
+    {
+      "name": "NAME",
+      "type": "string"
+    },
+    {
+      "name": "STREET",
+      "type": "string"
+    },
+    {
+      "name": "CITY",
+      "type": "string"
+    },
+    {
+      "name": "ZIP_CODE",
+      "type": "int32"
+    },
+    {
+      "name": "COUNTY",
+      "type": "string"
+    },
+    {
+      "name": "TELEPHONE",
+      "type": "string"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 642
 }

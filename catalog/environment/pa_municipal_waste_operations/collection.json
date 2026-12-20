@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PA Municipal Waste Operations",
   "description": "Data includes point-locations and names of Municipal Waste Operations, or a PA Department of Environmental Protection primary facility type related to the Waste Management Municipal Waste Program. Related subtypes included are composting facilities, abandoned landfills, active landfills, and transfer stations.\n\nSource: [PA Municipal Waste Operations](https://opendataphilly.org/datasets/pa-dep-municipal-waste-operations/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -80.5775,
+          39.6999999997,
+          -74.7134694718,
+          42.2416666672
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-10-01T15:58:51Z",
+          "2026-10-01T15:58:51Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "PA Municipal Waste Operations",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-10-01T15:58:51Z",
+      "table:row_count": 3175,
+      "odp:content_hash": "29282546047024977205797:3175",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 12,
+      "file:size": 313050,
+      "file:checksum": "1220665e3d644a3ba5dcf9f36080c4b443b4e205733d72f8806f929bd28ffb2a7782"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "pa_municipal_waste_operations (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 1647538,
+      "file:checksum": "122012f601d2331c57fc9acca4ed5029ec9c7ad69e8661bfc9d4ed11e92d6be4602f"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,116 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pa_municipal_waste_operations.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 133361,
+      "file:checksum": "12206350efd7dbd1efced978723fe719d2d1af6064d90a2c6aa4c8b12f1977dad1a6",
+      "title": "PA Municipal Waste Operations thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pa_municipal_waste_operations"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2026-10-01T15:58:51Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pa-dep-municipal-waste-operations/",
+  "table:columns": [
+    {
+      "name": "FID",
+      "type": "int32"
+    },
+    {
+      "name": "ORGANIZATI",
+      "type": "string"
+    },
+    {
+      "name": "CLIENT_NAM",
+      "type": "string"
+    },
+    {
+      "name": "SITE_NAME",
+      "type": "string"
+    },
+    {
+      "name": "PRIMARY_FA",
+      "type": "string"
+    },
+    {
+      "name": "CLIENT_ID",
+      "type": "int32"
+    },
+    {
+      "name": "SITE_ID",
+      "type": "int32"
+    },
+    {
+      "name": "PRIMARY__1",
+      "type": "int32"
+    },
+    {
+      "name": "SUB_FACILI",
+      "type": "string"
+    },
+    {
+      "name": "SUB_FACI_1",
+      "type": "int32"
+    },
+    {
+      "name": "PRIMARY__2",
+      "type": "string"
+    },
+    {
+      "name": "PRIMARY__3",
+      "type": "string"
+    },
+    {
+      "name": "OTHER_FACI",
+      "type": "string"
+    },
+    {
+      "name": "SUB_FACI_2",
+      "type": "string"
+    },
+    {
+      "name": "SOTHER_FID",
+      "type": "string"
+    },
+    {
+      "name": "CLIENT_REL",
+      "type": "string"
+    },
+    {
+      "name": "SITE_STATU",
+      "type": "string"
+    },
+    {
+      "name": "PRIMARY__4",
+      "type": "string"
+    },
+    {
+      "name": "SUB_FACI_3",
+      "type": "string"
+    },
+    {
+      "name": "COMPLIANCE",
+      "type": "string"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 3175
 }

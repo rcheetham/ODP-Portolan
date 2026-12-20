@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Green Stormwater Infrastructure (GSI) Planning Parcels",
   "description": "PWD Parcels with fields added that help categorize parcels by Green Stormwater Infrastructure (GSI) Planning program and standardize ownership or ownership category and summarize impervious cover by surface type.\n\nSource: [Green Stormwater Infrastructure](https://opendataphilly.org/datasets/pwd-green-stormwater-infrastructure-gsi-planning-parcels/) on OpenDataPhilly.",
@@ -37,18 +38,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2802691307,
+          39.8717298989,
+          -74.9557605644,
+          40.1378591266
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-02T17:37:14Z",
+          "2026-12-02T17:37:14Z"
         ]
       ]
     }
@@ -111,7 +112,17 @@
       "title": "Green Stormwater Infrastructure (GSI) Planning Parcels",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-12-02T17:37:14Z",
+      "table:row_count": 547425,
+      "odp:content_hash": "5046344441280008932165720:547425",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 72467104,
+      "file:checksum": "12207bcd721d21be90a46f19b29426e83f19b9ca421bbb9c9603622edb4638813d37"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -128,7 +139,9 @@
       "title": "pwd_gsi_planning_parcels (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 180396843,
+      "file:checksum": "1220634ae65f5aec7cbe564e259a3a812991783444830bae117e56b8a9ace11ad6e0"
     },
     "documentation": {
       "href": "./README.md",
@@ -136,10 +149,124 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pwd_gsi_planning_parcels.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 449910,
+      "file:checksum": "1220c1c4045859f458337ec2d9b8a8e6ceff9fe8569a88dd13d80ff2aade34f8db4e",
+      "title": "Green Stormwater Infrastructure (GSI) Planning Parcels thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pwd_gsi_planning_parcels"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2026-12-02T17:37:14Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pwd-green-stormwater-infrastructure-gsi-planning-parcels/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "parcelid",
+      "type": "int32"
+    },
+    {
+      "name": "tencode",
+      "type": "string"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "owner1",
+      "type": "string"
+    },
+    {
+      "name": "owner2",
+      "type": "string"
+    },
+    {
+      "name": "bldg_desc",
+      "type": "string"
+    },
+    {
+      "name": "imperv_area",
+      "type": "int32"
+    },
+    {
+      "name": "bc_landuse",
+      "type": "string"
+    },
+    {
+      "name": "bc_type",
+      "type": "string"
+    },
+    {
+      "name": "imp_roof",
+      "type": "double"
+    },
+    {
+      "name": "imp_ground",
+      "type": "double"
+    },
+    {
+      "name": "imp_total",
+      "type": "double"
+    },
+    {
+      "name": "natural_ground",
+      "type": "double"
+    },
+    {
+      "name": "total_ground",
+      "type": "double"
+    },
+    {
+      "name": "council_district",
+      "type": "string"
+    },
+    {
+      "name": "pcpc_district",
+      "type": "string"
+    },
+    {
+      "name": "public_private",
+      "type": "string"
+    },
+    {
+      "name": "program",
+      "type": "string"
+    },
+    {
+      "name": "owner_category",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 547425
 }

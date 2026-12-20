@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Rain Barrels",
   "description": "Rain Barrels installed under PWD's Rain Barrel Workshop and Installation program, which ran from 2006 to 2014.\n\nSource: [Rain Barrels](https://opendataphilly.org/datasets/pwd-rain-barrels/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.7509789766,
+          39.8940399372,
+          -74.7955106698,
+          40.3966071576
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-08-20T18:05:00Z",
+          "2025-08-20T18:05:00Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Rain Barrels",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2025-08-20T18:05:00Z",
+      "table:row_count": 4300,
+      "odp:content_hash": "39662349355621965821375:4300",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 271092,
+      "file:checksum": "122012087bbdecd98dec29175a5f7f738e432fa2f96c13055f666c43e4bb8fb93cad"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "pwd_rain_barrels (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 1717726,
+      "file:checksum": "1220dc3f2278ec20fadfeff98e30d99fd8614871c4ae14ee4a222ad0b9a9c31023af"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,60 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pwd_rain_barrels.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 161834,
+      "file:checksum": "12205fdff152ce468243f4ccff3029ff20f855dae6a72b884a896ce78c37eb5ebb00",
+      "title": "Rain Barrels thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pwd_rain_barrels"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2025-08-20T18:05:00Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pwd-rain-barrels/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "id",
+      "type": "double"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "zip",
+      "type": "string"
+    },
+    {
+      "name": "lat",
+      "type": "double"
+    },
+    {
+      "name": "long_",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 4300
 }

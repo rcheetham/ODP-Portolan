@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PA Birth Centers",
   "description": "The PA Birth Centers includes the locations of birth facilities in Pennsylvania. A birth center is a medical facility, specializing in childbirth, that is less restrictive and more homelike than a hospital.\n\nSource: [PA Birth Centers](https://opendataphilly.org/datasets/pa-doh-birth-centers/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -79.974933,
+          39.937643,
+          -75.94085,
+          40.457506
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-09-15T14:09:08Z",
+          "2026-09-15T14:09:08Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "PA Birth Centers",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-09-15T14:09:08Z",
+      "table:row_count": 4,
+      "odp:content_hash": "27920681157318499086:4",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 3860,
+      "file:checksum": "1220e01f10b9b500fb1f44ad8e11746d7ad97975c6dc39ab81e41b779f59949d571c"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "pa_birth_centers (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 3772,
+      "file:checksum": "1220b402d84f951ec800e2533fe9cbca82bcea478ab575646752a39b447e5197e3cd"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,88 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pa_birth_centers.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 77779,
+      "file:checksum": "1220b1d0b72faa086235627bc56471d3f3accf2f0ab145aa123f2d958a74a2c5dc9d",
+      "title": "PA Birth Centers thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pa_birth_centers"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2026-09-15T14:09:08Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pa-doh-birth-centers/",
+  "table:columns": [
+    {
+      "name": "FID",
+      "type": "int32"
+    },
+    {
+      "name": "ID",
+      "type": "string"
+    },
+    {
+      "name": "LONGITUDE",
+      "type": "double"
+    },
+    {
+      "name": "LATITUDE",
+      "type": "double"
+    },
+    {
+      "name": "WEBSITE",
+      "type": "string"
+    },
+    {
+      "name": "CERTAINTY",
+      "type": "string"
+    },
+    {
+      "name": "NAME",
+      "type": "string"
+    },
+    {
+      "name": "STREET",
+      "type": "string"
+    },
+    {
+      "name": "CITY",
+      "type": "string"
+    },
+    {
+      "name": "STATE",
+      "type": "string"
+    },
+    {
+      "name": "ZIP_CODE",
+      "type": "int32"
+    },
+    {
+      "name": "COUNTY",
+      "type": "string"
+    },
+    {
+      "name": "TELEPHONE",
+      "type": "string"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 4
 }

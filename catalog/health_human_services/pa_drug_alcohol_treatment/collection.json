@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PA Drug Alcohol Treatment Facilities",
   "description": "The PA Drug Alcohol Treatment Facilities dataset includes facilities that specialize in the evaluation and treatment of drug addiction, alcoholism and associated disorders. When possible, efforts were made to confirm the rooftop location of each drug and alcohol treatment facility.\n\nSource: [PA Drug Alcohol Treatment Facilities](https://opendataphilly.org/datasets/pa-doh-drug-alcohol-treatment-facilities/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -80.49256028,
+          39.72241214,
+          -74.78670942,
+          42.16519535
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-01-16T18:01:56Z",
+          "2026-01-16T18:01:56Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "PA Drug Alcohol Treatment Facilities",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-01-16T18:01:56Z",
+      "table:row_count": 802,
+      "odp:content_hash": "7276406725291852566433:802",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 77874,
+      "file:checksum": "1220636d1516aaf001a9ef48a48f972aa171e597a5ffa5ca52a5b17f701d13252dee"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "pa_drug_alcohol_treatment (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 486281,
+      "file:checksum": "1220bf8f0741375e62b27c14618d822d657d6646f40a024f5b44d1f819502a3c1f4e"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,88 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pa_drug_alcohol_treatment.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 103196,
+      "file:checksum": "1220d29dafcfc59f164920bed970fdd6beed9d82f250ae9a221645573a8ce5f52129",
+      "title": "PA Drug Alcohol Treatment Facilities thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pa_drug_alcohol_treatment"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2026-01-16T18:01:56Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pa-doh-drug-alcohol-treatment-facilities/",
+  "table:columns": [
+    {
+      "name": "FID",
+      "type": "int32"
+    },
+    {
+      "name": "FID_",
+      "type": "int32"
+    },
+    {
+      "name": "Longitude",
+      "type": "double"
+    },
+    {
+      "name": "Latitude",
+      "type": "double"
+    },
+    {
+      "name": "GEOCODING_",
+      "type": "int32"
+    },
+    {
+      "name": "FACILITY_I",
+      "type": "string"
+    },
+    {
+      "name": "FACILITY_N",
+      "type": "string"
+    },
+    {
+      "name": "STREET",
+      "type": "string"
+    },
+    {
+      "name": "STREET_2",
+      "type": "string"
+    },
+    {
+      "name": "CITY_OR_BO",
+      "type": "string"
+    },
+    {
+      "name": "ZIP_CODE",
+      "type": "int32"
+    },
+    {
+      "name": "TELEPHONE_",
+      "type": "string"
+    },
+    {
+      "name": "COUNTY",
+      "type": "string"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 802
 }

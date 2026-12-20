@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Large Building Energy Benchmarking Data (reported 2021)",
   "description": "This dataset contains annual building and performance data for those properties required to report. Property data is pulled from the Office of Property Assessment. This collection mirrors the `Properties_Reported_2021` service of the dataset.\n\nSource: [Large Building Energy Benchmarking Data](https://opendataphilly.org/datasets/large-building-energy-benchmarking-data/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2837903849,
+          39.8664076045,
+          -74.9621973807,
+          40.1331815699
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2024-05-10T15:44:16Z",
+          "2024-05-10T15:44:16Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Large Building Energy Benchmarking Data (reported 2021)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2024-05-10T15:44:16Z",
+      "table:row_count": 1435,
+      "odp:content_hash": "13266813475618827824612:1435",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 8,
+      "odp:emptied_geometries": 0,
+      "file:size": 169473,
+      "file:checksum": "12202cfbba016d65c4a153c547bf962080a9583216f5d5c9e260aaf138f14e434b68"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "energy_benchmarking_reported_2021 (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 1656350,
+      "file:checksum": "1220af932896989dbff6831bb0367306f4ff1541d5b6e800a3648b427f71b15882ac"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,124 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./energy_benchmarking_reported_2021.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 171746,
+      "file:checksum": "1220533d234342658b572c9aa1227309db940dee7b046332f014c83a5f90b98bc3a6",
+      "title": "Large Building Energy Benchmarking Data (reported 2021) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "energy_benchmarking_reported_2021"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2024-05-10T15:44:16Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/large-building-energy-benchmarking-data/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "PORTFOLIO_MANAGER_ID",
+      "type": "int32"
+    },
+    {
+      "name": "ADDRESS",
+      "type": "string"
+    },
+    {
+      "name": "PROPERTY_NAME",
+      "type": "string"
+    },
+    {
+      "name": "PHILADELPHIA_BUILDING_ID",
+      "type": "string"
+    },
+    {
+      "name": "POSTAL_CODE",
+      "type": "string"
+    },
+    {
+      "name": "NUM_OF_BUILDINGS",
+      "type": "int32"
+    },
+    {
+      "name": "YEAR_BUILT",
+      "type": "int32"
+    },
+    {
+      "name": "PRIMARY_PROP_TYPE_EPA_CALC",
+      "type": "string"
+    },
+    {
+      "name": "ELECTRIC_USE_KBTU",
+      "type": "double"
+    },
+    {
+      "name": "NATURAL_GAS_USE_KBTU",
+      "type": "double"
+    },
+    {
+      "name": "FUEL_OIL_02_USE_KBTU",
+      "type": "double"
+    },
+    {
+      "name": "STEAM_USE_KBTU",
+      "type": "double"
+    },
+    {
+      "name": "ENERGY_STAR_SCORE",
+      "type": "int32"
+    },
+    {
+      "name": "SITE_EUI_KBTUFT2",
+      "type": "double"
+    },
+    {
+      "name": "SOURCE_EUI_KBTUFT2",
+      "type": "double"
+    },
+    {
+      "name": "WATER_USE_ALL_KGAL",
+      "type": "double"
+    },
+    {
+      "name": "TOTAL_GHG_EMISSIONS_MTCO2E",
+      "type": "double"
+    },
+    {
+      "name": "WATER_SCORE",
+      "type": "int32"
+    },
+    {
+      "name": "Y_COORD",
+      "type": "double"
+    },
+    {
+      "name": "X_COORD",
+      "type": "double"
+    },
+    {
+      "name": "TOTAL_FLOOR_AREA_BLD_PK_FT2",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 1435
 }

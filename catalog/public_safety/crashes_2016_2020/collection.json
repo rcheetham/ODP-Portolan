@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Crashes data (2016 to 2020)",
   "description": "This data set contains crash data for many years from the Pennsylvania Department of Transportation (Penn DOT). This is a subset of the annual Crash Data compiled and released by Penn DOT for the entire state. This collection mirrors the `COLLISION_CRASH_2016_2020` service of the dataset.\n\nSource: [Crashes data](https://opendataphilly.org/datasets/crashes/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2804999997,
+          39.8756000002,
+          -74.9576,
+          40.1356999997
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2022-01-20T20:58:46Z",
+          "2022-01-20T20:58:46Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Crashes data (2016 to 2020)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2022-01-20T20:58:46Z",
+      "table:row_count": 45308,
+      "odp:content_hash": "416525492206553865293815:45308",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 1519350,
+      "file:checksum": "12200961e8173ca6a12a32a1ed1feb609b9772513fcd80ea2825947047437f38ad45"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "crashes_2016_2020 (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 26663666,
+      "file:checksum": "1220e560089d6eecf781c64cbd849a2522b703896cd7fbea92132d023d637666360b"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,288 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./crashes_2016_2020.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 163853,
+      "file:checksum": "122001d0e8dfb8706872727e36e459d837c7f4e6467bd48742cf99c00a475fa8c10e",
+      "title": "Crashes data (2016 to 2020) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "crashes_2016_2020"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2022-01-20T20:58:46Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/crashes/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "CRN",
+      "type": "int32"
+    },
+    {
+      "name": "DISTRICT",
+      "type": "int32"
+    },
+    {
+      "name": "COUNTY",
+      "type": "int32"
+    },
+    {
+      "name": "MUNICIPALI",
+      "type": "int32"
+    },
+    {
+      "name": "CRASH_YEAR",
+      "type": "int32"
+    },
+    {
+      "name": "CRASH_MONT",
+      "type": "int32"
+    },
+    {
+      "name": "DAY_OF_WEE",
+      "type": "int32"
+    },
+    {
+      "name": "TIME_OF_DA",
+      "type": "int32"
+    },
+    {
+      "name": "HOUR_OF_DA",
+      "type": "int32"
+    },
+    {
+      "name": "ILLUMINATI",
+      "type": "int32"
+    },
+    {
+      "name": "WEATHER",
+      "type": "int32"
+    },
+    {
+      "name": "ROAD_CONDI",
+      "type": "int32"
+    },
+    {
+      "name": "COLLISION_",
+      "type": "int32"
+    },
+    {
+      "name": "RELATION_T",
+      "type": "int32"
+    },
+    {
+      "name": "INTERSECT_",
+      "type": "int32"
+    },
+    {
+      "name": "TCD_TYPE",
+      "type": "int32"
+    },
+    {
+      "name": "LOCATION_T",
+      "type": "int32"
+    },
+    {
+      "name": "URBAN_RURA",
+      "type": "int32"
+    },
+    {
+      "name": "FATAL_COUN",
+      "type": "int32"
+    },
+    {
+      "name": "INJURY_COU",
+      "type": "int32"
+    },
+    {
+      "name": "PERSON_COU",
+      "type": "int32"
+    },
+    {
+      "name": "TOTAL_UNIT",
+      "type": "int32"
+    },
+    {
+      "name": "LATITUDE",
+      "type": "string"
+    },
+    {
+      "name": "LONGITUDE",
+      "type": "string"
+    },
+    {
+      "name": "TCD_FUNC_C",
+      "type": "int32"
+    },
+    {
+      "name": "VEHICLE_CO",
+      "type": "int32"
+    },
+    {
+      "name": "AUTOMOBILE",
+      "type": "int32"
+    },
+    {
+      "name": "MOTORCYCLE",
+      "type": "int32"
+    },
+    {
+      "name": "BUS_COUNT",
+      "type": "int32"
+    },
+    {
+      "name": "SMALL_TRUC",
+      "type": "int32"
+    },
+    {
+      "name": "HEAVY_TRUC",
+      "type": "int32"
+    },
+    {
+      "name": "SUV_COUNT",
+      "type": "int32"
+    },
+    {
+      "name": "VAN_COUNT",
+      "type": "int32"
+    },
+    {
+      "name": "BICYCLE_CO",
+      "type": "int32"
+    },
+    {
+      "name": "SUSP_SERIO",
+      "type": "int32"
+    },
+    {
+      "name": "SUSP_MINOR",
+      "type": "int32"
+    },
+    {
+      "name": "POSSIBLE_I",
+      "type": "int32"
+    },
+    {
+      "name": "TOT_INJ_CO",
+      "type": "int32"
+    },
+    {
+      "name": "UNK_INJ_DE",
+      "type": "int32"
+    },
+    {
+      "name": "UNK_INJ_PE",
+      "type": "int32"
+    },
+    {
+      "name": "DRIVER_COU",
+      "type": "int32"
+    },
+    {
+      "name": "DRIVER_C_1",
+      "type": "int32"
+    },
+    {
+      "name": "DRIVER_C_2",
+      "type": "int32"
+    },
+    {
+      "name": "DRIVER_C_3",
+      "type": "int32"
+    },
+    {
+      "name": "DRIVER_C_4",
+      "type": "int32"
+    },
+    {
+      "name": "DRIVER_C_5",
+      "type": "int32"
+    },
+    {
+      "name": "DRIVER_C_6",
+      "type": "int32"
+    },
+    {
+      "name": "DRIVER_C_7",
+      "type": "int32"
+    },
+    {
+      "name": "UNBELTED_O",
+      "type": "int32"
+    },
+    {
+      "name": "UNB_DEATH_",
+      "type": "int32"
+    },
+    {
+      "name": "BELTED_DEA",
+      "type": "int32"
+    },
+    {
+      "name": "MCYCLE_DEA",
+      "type": "int32"
+    },
+    {
+      "name": "MCYCLE_SUS",
+      "type": "int32"
+    },
+    {
+      "name": "BICYCLE_DE",
+      "type": "int32"
+    },
+    {
+      "name": "BICYCLE_SU",
+      "type": "int32"
+    },
+    {
+      "name": "PED_COUNT",
+      "type": "int32"
+    },
+    {
+      "name": "PED_DEATH_",
+      "type": "int32"
+    },
+    {
+      "name": "PED_SUSP_S",
+      "type": "int32"
+    },
+    {
+      "name": "MAX_SEVERI",
+      "type": "int32"
+    },
+    {
+      "name": "COMM_VEH_C",
+      "type": "int32"
+    },
+    {
+      "name": "DEC_LAT",
+      "type": "double"
+    },
+    {
+      "name": "DEC_LONG",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 45308
 }

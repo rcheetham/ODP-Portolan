@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PWD Stormwater Billing Parcels",
   "description": "The primary purpose of PWD_PARCEL layer is to calculate parcel-based stormwater charges for PWD customers under the new parcel-based stormwater billing program. The layer was created from the DOR_PARCELS layer in 2005 after it was decided that none of the other City parcel layers could meet the needs of PWD's stormwater billing program.\n\nSource: [PWD Stormwater Billing Parcels](https://opendataphilly.org/datasets/pwd-stormwater-billing-parcels/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2802691309,
+          39.8717298986,
+          -74.9557605646,
+          40.1378591269
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-18T09:09:48Z",
+          "2026-12-18T09:09:48Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "PWD Stormwater Billing Parcels",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-12-18T09:09:48Z",
+      "table:row_count": 547428,
+      "odp:content_hash": "5052032064668273430959398:547428",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 68602920,
+      "file:checksum": "12204ecbc3d44949d5d09f2c73e0c97fad86c6e311eaf33f23df88e718de5a7c9339"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "pwd_parcels (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 165106183,
+      "file:checksum": "122044a58a428ace6303362b79c066833d15c17d802c74e6058755d85ed5e49ba121"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,100 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pwd_parcels.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 454600,
+      "file:checksum": "1220d8ec150b90759d717eca163188df3b68804eef9d3bcf2796bf5b72956695a8d9",
+      "title": "PWD Stormwater Billing Parcels thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pwd_parcels"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2026-12-18T09:09:48Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pwd-stormwater-billing-parcels/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "parcelid",
+      "type": "int32"
+    },
+    {
+      "name": "tencode",
+      "type": "string"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "owner1",
+      "type": "string"
+    },
+    {
+      "name": "owner2",
+      "type": "string"
+    },
+    {
+      "name": "bldg_code",
+      "type": "string"
+    },
+    {
+      "name": "bldg_desc",
+      "type": "string"
+    },
+    {
+      "name": "brt_id",
+      "type": "string"
+    },
+    {
+      "name": "num_brt",
+      "type": "int32"
+    },
+    {
+      "name": "num_accounts",
+      "type": "int32"
+    },
+    {
+      "name": "gross_area",
+      "type": "int32"
+    },
+    {
+      "name": "pin",
+      "type": "int32"
+    },
+    {
+      "name": "parcel_id",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 547428
 }

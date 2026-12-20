@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Litter Index (blocks)",
   "description": "The Litter Index is used to compare the relative cleanliness of different areas of the city of Philadelphia. This data will be updated annually. This collection mirrors the `Litter_Index_Blocks` service of the dataset.\n\nSource: [Litter Index](https://opendataphilly.org/datasets/litter-index/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2811297736,
+          39.8578708966,
+          -74.9575234887,
+          40.1384671762
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-09-23T17:09:22Z",
+          "2026-09-23T17:09:22Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Litter Index (blocks)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-09-23T17:09:22Z",
+      "table:row_count": 183832,
+      "odp:content_hash": "1695246904281121039577578:183832",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 1694,
+      "odp:emptied_geometries": 0,
+      "file:size": 5365832,
+      "file:checksum": "1220d4a1b75eeae140e4e46032f937347670f4deba11a10950923545991ee2eb5101"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "litter_index_blocks (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 33527218,
+      "file:checksum": "122006e66a47563c8acea01cc917d20f9ab31631550844438a8dbe730c2c1a1c51d6"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,156 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./litter_index_blocks.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 301597,
+      "file:checksum": "12204ee3d26725975cff273047fa2984260e9653f59076b7355f5a36ec619f26b966",
+      "title": "Litter Index (blocks) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "litter_index_blocks"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2026-09-23T17:09:22Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/litter-index/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "year",
+      "type": "int32"
+    },
+    {
+      "name": "seg_id",
+      "type": "int32"
+    },
+    {
+      "name": "lr_hundred_block",
+      "type": "string"
+    },
+    {
+      "name": "hundred_block_score",
+      "type": "double"
+    },
+    {
+      "name": "streets_hundred_block_score",
+      "type": "double"
+    },
+    {
+      "name": "street_class",
+      "type": "int32"
+    },
+    {
+      "name": "street_class_name",
+      "type": "string"
+    },
+    {
+      "name": "score_color",
+      "type": "string"
+    },
+    {
+      "name": "litter_type_oversized",
+      "type": "int32"
+    },
+    {
+      "name": "litter_type_vehicular",
+      "type": "int32"
+    },
+    {
+      "name": "litter_type_textile",
+      "type": "int32"
+    },
+    {
+      "name": "litter_type_construction",
+      "type": "int32"
+    },
+    {
+      "name": "litter_type_takeout_beverage",
+      "type": "int32"
+    },
+    {
+      "name": "litter_type_bottles_cans",
+      "type": "int32"
+    },
+    {
+      "name": "litter_type_furniture",
+      "type": "int32"
+    },
+    {
+      "name": "litter_type_food",
+      "type": "int32"
+    },
+    {
+      "name": "litter_type_paper_product",
+      "type": "int32"
+    },
+    {
+      "name": "litter_type_pet_waste",
+      "type": "int32"
+    },
+    {
+      "name": "litter_type_plastic_bags",
+      "type": "int32"
+    },
+    {
+      "name": "litter_type_ppe",
+      "type": "int32"
+    },
+    {
+      "name": "litter_type_food_wrappers",
+      "type": "int32"
+    },
+    {
+      "name": "litter_type_syringes",
+      "type": "int32"
+    },
+    {
+      "name": "litter_type_takeout",
+      "type": "int32"
+    },
+    {
+      "name": "litter_type_tires",
+      "type": "int32"
+    },
+    {
+      "name": "litter_type_trash_bags",
+      "type": "int32"
+    },
+    {
+      "name": "litter_type_none",
+      "type": "int32"
+    },
+    {
+      "name": "mid_x",
+      "type": "double"
+    },
+    {
+      "name": "mid_y",
+      "type": "double"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 183832
 }

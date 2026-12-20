@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Aerial Photography (imagery) (2014 tile index)",
   "description": "Data includes aerial photography of the City of Philadelphia. This collection mirrors the `Tile_Index_2014` service of the dataset.\n\nSource: [Aerial Photography](https://opendataphilly.org/datasets/aerial-photography/) on OpenDataPhilly.",
@@ -37,18 +38,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2895487271,
+          39.8552205356,
+          -74.9479287453,
+          40.1459625675
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2021-06-14T19:43:46Z",
+          "2021-06-14T19:43:46Z"
         ]
       ]
     }
@@ -111,7 +112,17 @@
       "title": "Aerial Photography (imagery) (2014 tile index)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2021-06-14T19:43:46Z",
+      "table:row_count": 764,
+      "odp:content_hash": "7050302661232147636998:764",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 81578,
+      "file:checksum": "1220685d65fdad5c08ac772dc3e86d52f838fdcfa11f698e260e5c073e329bbd3e73"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -128,7 +139,9 @@
       "title": "aerial_tile_index_2014 (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 236571,
+      "file:checksum": "122046c3e421496f811f29ee61a1a921e3bcbfcfd8c6ed03e5252012859248fe710c"
     },
     "documentation": {
       "href": "./README.md",
@@ -136,10 +149,112 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./aerial_tile_index_2014.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 246921,
+      "file:checksum": "1220aa2222a633e4ee9798ee0c8eeb3fe9d955425d77acc2dc17d175949e3edf910c",
+      "title": "Aerial Photography (imagery) (2014 tile index) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "aerial_tile_index_2014"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2021-06-14T19:43:46Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/aerial-photography/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "NAME",
+      "type": "string"
+    },
+    {
+      "name": "MINPS",
+      "type": "double"
+    },
+    {
+      "name": "MAXPS",
+      "type": "double"
+    },
+    {
+      "name": "LOWPS",
+      "type": "double"
+    },
+    {
+      "name": "HIGHPS",
+      "type": "double"
+    },
+    {
+      "name": "CATEGORY",
+      "type": "int32"
+    },
+    {
+      "name": "TAG",
+      "type": "string"
+    },
+    {
+      "name": "GROUPNAME",
+      "type": "string"
+    },
+    {
+      "name": "PRODUCTNAM",
+      "type": "string"
+    },
+    {
+      "name": "CENTERX",
+      "type": "double"
+    },
+    {
+      "name": "CENTERY",
+      "type": "double"
+    },
+    {
+      "name": "ZORDER",
+      "type": "int32"
+    },
+    {
+      "name": "TYPEID",
+      "type": "int32"
+    },
+    {
+      "name": "ITEMTS",
+      "type": "double"
+    },
+    {
+      "name": "URIHASH",
+      "type": "string"
+    },
+    {
+      "name": "SHAPE_LENG",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 764
 }

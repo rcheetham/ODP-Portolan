@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "311 Abandoned Vehicles by Hex Bins",
   "description": "Count of 311 reports for abandoned vehicles aggregated hex bins for visualization for Philly Stat 360. Each hexbin is approximately 659 feet on each side or approximately 0.04 sq miles or 4 city blocks.\n\nSource: [311 Abandoned Vehicles by Hex Bins](https://opendataphilly.org/datasets/311-abandoned-vehicles-by-hex-bin/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.276769281,
+          39.888535536,
+          -74.9612458487,
+          40.1394027788
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-19T10:43:26Z",
+          "2026-12-19T10:43:26Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "311 Abandoned Vehicles by Hex Bins",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-12-19T10:43:26Z",
+      "table:row_count": 2284,
+      "odp:content_hash": "20595234718299368540173:2284",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 198840,
+      "file:checksum": "1220b32f8c7247873fead98e6cc365739270b13ce24a6008b86c460e45405d3942d1"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "hex_abandoned_vehicles (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 281130,
+      "file:checksum": "122021eee46d84196f0c543f64ce0c30d19f867383c7ed46dacef48c3af22be20e4b"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,56 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./hex_abandoned_vehicles.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 278424,
+      "file:checksum": "1220364a6529a066a2929de2045f7129a8f2aefc9dff43223050c1439a0755826804",
+      "title": "311 Abandoned Vehicles by Hex Bins thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "hex_abandoned_vehicles"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2026-12-19T10:43:26Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/311-abandoned-vehicles-by-hex-bin/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "grid_id",
+      "type": "string"
+    },
+    {
+      "name": "count_",
+      "type": "int32"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 2284
 }

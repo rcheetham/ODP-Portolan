@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PPR Playstreets Locations (street segments)",
   "description": "The streets involved in the PPR Playstreets Program. This program closes designated streets to traffic so that kids have a safe place to play when school is out. This collection mirrors the `ppr_play_streets_centerline` service of the dataset.\n\nSource: [PPR Playstreets Locations](https://opendataphilly.org/datasets/ppr-playstreets-locations/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2650388674,
+          39.9108872579,
+          -74.9948642282,
+          40.0890155605
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-07-03T15:18:43Z",
+          "2026-07-03T15:18:43Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "PPR Playstreets Locations (street segments)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-07-03T15:18:43Z",
+      "table:row_count": 2921,
+      "odp:content_hash": "26863462843171084507214:2921",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 110295,
+      "file:checksum": "122067022bd2967bd10eb9cf3b52e545930c5aa3632d8f3eff26b0734cf982cb3419"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "ppr_playstreets_centerline (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 347853,
+      "file:checksum": "12202b7601ac1da1729b022b199695928076ab4bc13e289e9f819cbb57f7a74d43b6"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,76 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./ppr_playstreets_centerline.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 160595,
+      "file:checksum": "122061a17f2990dac3ceda58143f106167bec3643cef15e154e13abb3477d5cc6d9d",
+      "title": "PPR Playstreets Locations (street segments) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "ppr_playstreets_centerline"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2026-07-03T15:18:43Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/ppr-playstreets-locations/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "street_name",
+      "type": "string"
+    },
+    {
+      "name": "street_code",
+      "type": "int32"
+    },
+    {
+      "name": "block_name",
+      "type": "string"
+    },
+    {
+      "name": "zip_code",
+      "type": "string"
+    },
+    {
+      "name": "year",
+      "type": "string"
+    },
+    {
+      "name": "date_time",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "comments",
+      "type": "string"
+    },
+    {
+      "name": "data_source",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 2921
 }

@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Rain Gauges",
   "description": "The purpose of this data is to describe the Rain Gauges both locationally and via their attributes. This data shows the location and attributes of Rain Gauges throughout the City of Philadelphia.\n\nSource: [Rain Gauges](https://opendataphilly.org/datasets/pwd-rain-gauges/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.3218214656,
+          39.8895794486,
+          -74.9719707803,
+          40.1665990795
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-08-20T18:32:06Z",
+          "2025-08-20T18:32:06Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Rain Gauges",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2025-08-20T18:32:06Z",
+      "table:row_count": 37,
+      "odp:content_hash": "357306403538813044631:37",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 5690,
+      "file:checksum": "1220f8f5a0ee46bb9a83d3f455a1d34d11a72078c760d5f82d90fab948407825c837"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "pwd_rain_gauges (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 14589,
+      "file:checksum": "1220ffec6c3ea80b851b2d54bd09a692515698128800925ae86dd55674308920537b"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,64 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pwd_rain_gauges.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 213914,
+      "file:checksum": "1220f6b36064b8173203e5492cb2748f207d5514e4bf54f3965c0a4c2026b979d581",
+      "title": "Rain Gauges thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pwd_rain_gauges"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2025-08-20T18:32:06Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pwd-rain-gauges/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "system",
+      "type": "string"
+    },
+    {
+      "name": "owner",
+      "type": "string"
+    },
+    {
+      "name": "x_coord",
+      "type": "double"
+    },
+    {
+      "name": "y_coord",
+      "type": "double"
+    },
+    {
+      "name": "facilityname",
+      "type": "string"
+    },
+    {
+      "name": "facilityid",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 37
 }

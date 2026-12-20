@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "FEMA Flood Plain (100-year)",
   "description": "Federal Emergency Management Administration (FEMA) data clipped to Philadelphia. Please note, FEMA is moving away from solely using '100-year' and '500-year' flood terminology by emphasizing the more accurate and technical phrase '1-percent annual chance flood' for a 100-year flood and '0.2-percent annual chance flood' for a 500-year flood, focusing on the probability of occurrence rather than the time frame implied by the 'year' designation. This collection mirrors the `FEMA_100_flood_Plain` service of the dataset.\n\nSource: [FEMA Flood Plain](https://opendataphilly.org/datasets/fema-flood-plain/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2803067223,
+          39.8700891118,
+          -74.9557486678,
+          40.1323238116
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-05-15T18:49:54Z",
+          "2025-05-15T18:49:54Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "FEMA Flood Plain (100-year)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2025-05-15T18:49:54Z",
+      "table:row_count": 380,
+      "odp:content_hash": "3602699291798164820431:380",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 3991411,
+      "file:checksum": "1220c10b0890cb71eb422b00b5f47caf6216b1499644a0031bea8e6b0b76cc099059"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "fema_100_flood_plain (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 1051341,
+      "file:checksum": "1220e4017b85d7850e751899fe5c71c6849e4a630c6a2e0de5f3601c7a58876847d0"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,104 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./fema_100_flood_plain.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 235553,
+      "file:checksum": "1220dd0ee1e2901881810b53a4e8d8e2e32731c17dba618110840ae21a87878b6e55",
+      "title": "FEMA Flood Plain (100-year) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "fema_100_flood_plain"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2025-05-15T18:49:54Z",
+  "odp:update_frequency": "as released by fema",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/fema-flood-plain/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "fld_ar_id",
+      "type": "string"
+    },
+    {
+      "name": "fld_zone",
+      "type": "string"
+    },
+    {
+      "name": "floodway",
+      "type": "string"
+    },
+    {
+      "name": "sfha_tf",
+      "type": "string"
+    },
+    {
+      "name": "static_bfe",
+      "type": "double"
+    },
+    {
+      "name": "v_datum",
+      "type": "string"
+    },
+    {
+      "name": "depth",
+      "type": "double"
+    },
+    {
+      "name": "len_unit",
+      "type": "string"
+    },
+    {
+      "name": "velocity",
+      "type": "double"
+    },
+    {
+      "name": "vel_unit",
+      "type": "string"
+    },
+    {
+      "name": "ar_revert",
+      "type": "string"
+    },
+    {
+      "name": "bfe_revert",
+      "type": "double"
+    },
+    {
+      "name": "dep_revert",
+      "type": "double"
+    },
+    {
+      "name": "source_cit",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 380
 }

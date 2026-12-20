@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "OPS Anti Violence and Overdose Prevention Grants (service areas)",
   "description": "This dataset represents anti-violence and overdose prevention grants administered by the Office of Public Safety. Data includes the program location and ZIP codes served. This collection mirrors the `ops_grants_service_areas` service of the dataset.\n\nSource: [OPS Anti Violence and Overdose Prevention Grants](https://opendataphilly.org/datasets/ops-anti-violence-and-overdose-prevention-grants/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.280306754,
+          39.8674718625,
+          -74.9557485624,
+          40.1379348402
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-06-17T13:59:28Z",
+          "2026-06-17T13:59:28Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "OPS Anti Violence and Overdose Prevention Grants (service areas)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-06-17T13:59:28Z",
+      "table:row_count": 220,
+      "odp:content_hash": "2173893126083234152564:220",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 236779,
+      "file:checksum": "1220dee91ee55156824bfd49497171d5a22dbfa5bfc70149789649d42d52959c4ecd"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "ops_grant_service_areas (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 376699,
+      "file:checksum": "12209b2383be2e1236233bda9a7b6fbf661bf69b5c72cdcb694fc08d72c146b0495c"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,88 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./ops_grant_service_areas.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 203304,
+      "file:checksum": "1220438e2fb4f66c5e8e5915a33beca868ba30adaa080ec388b2da50f763cb879807",
+      "title": "OPS Anti Violence and Overdose Prevention Grants (service areas) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "ops_grant_service_areas"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2026-06-17T13:59:28Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/ops-anti-violence-and-overdose-prevention-grants/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "id",
+      "type": "int32"
+    },
+    {
+      "name": "program_name",
+      "type": "string"
+    },
+    {
+      "name": "org_name",
+      "type": "string"
+    },
+    {
+      "name": "program_areas_served",
+      "type": "string"
+    },
+    {
+      "name": "grant_type",
+      "type": "string"
+    },
+    {
+      "name": "grant_grouping",
+      "type": "string"
+    },
+    {
+      "name": "status",
+      "type": "string"
+    },
+    {
+      "name": "start_award_date",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "end_award_date",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "grant_amount",
+      "type": "int32"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 220
 }

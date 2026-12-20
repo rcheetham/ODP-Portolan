@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Rain Check Installation Sites",
   "description": "Rain Check is a Philadelphia Water Department program that helps residents manage stormwater and beautify their homes.\n\nSource: [Rain Check Installation Sites](https://opendataphilly.org/datasets/pwd-rain-check-installation-sites/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2718847207,
+          39.8932515796,
+          -74.9621444895,
+          40.1350491667
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-09-29T19:31:22Z",
+          "2026-09-29T19:31:22Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Rain Check Installation Sites",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-09-29T19:31:22Z",
+      "table:row_count": 7590,
+      "odp:content_hash": "69964346941409660061783:7590",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 355971,
+      "file:checksum": "1220550bbd5e218cfc85a13432b9285597df402e20e57d85051830c3eb153a0235ab"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "pwd_rain_check_sites (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 1403148,
+      "file:checksum": "122031618c7f0075450db170ec31b9675e324bad0cdb2d68b6581b651542514b5cb9"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,60 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pwd_rain_check_sites.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 155972,
+      "file:checksum": "12207f87f6baa35587626d27844051fc6d795b3fd0e31edd668d4d097dab73a8b5a6",
+      "title": "Rain Check Installation Sites thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pwd_rain_check_sites"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2026-09-29T19:31:22Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pwd-rain-check-installation-sites/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "pwd_fiscal_year",
+      "type": "string"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "zip_code",
+      "type": "string"
+    },
+    {
+      "name": "tool_installed",
+      "type": "string"
+    },
+    {
+      "name": "council_district",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 7590
 }

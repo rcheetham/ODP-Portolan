@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Green Stormwater Infrastructure Private Projects (regulations)",
   "description": "Private Green Stormwater Infrastructure Project data in a tabular relational database. Location point data is digitized manually with a tracking number. This collection mirrors the `GSI_Private_Projects_Regs` service of the dataset.\n\nSource: [Green Stormwater Infrastructure Private Projects](https://opendataphilly.org/datasets/pwd-green-stormwater-infrastructure-private-projects/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2702641515,
+          39.8733940632,
+          -74.9629816263,
+          40.1348928925
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-03T14:17:38Z",
+          "2026-12-03T14:17:38Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Green Stormwater Infrastructure Private Projects (regulations)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-12-03T14:17:38Z",
+      "table:row_count": 1609,
+      "odp:content_hash": "14952606083332374971272:1609",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 152682,
+      "file:checksum": "1220108777b62428e82d68d67b00ead6feb2962b82225204f2728420d691d3ad3031"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "pwd_gsi_private_regs (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 744969,
+      "file:checksum": "122056da5282ea2f196eaad3677c7126f3df12063f8220cd2900e6fa612cd0ba151d"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,108 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pwd_gsi_private_regs.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 132348,
+      "file:checksum": "1220730cd8f485fed5f0613d604c160f278248a5dadbbce774097505d3c811fe123d",
+      "title": "Green Stormwater Infrastructure Private Projects (regulations) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pwd_gsi_private_regs"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2026-12-03T14:17:38Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pwd-green-stormwater-infrastructure-private-projects/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "tracking",
+      "type": "string"
+    },
+    {
+      "name": "name",
+      "type": "string"
+    },
+    {
+      "name": "trackingnumber",
+      "type": "string"
+    },
+    {
+      "name": "projectname",
+      "type": "string"
+    },
+    {
+      "name": "overallstatuscategory",
+      "type": "string"
+    },
+    {
+      "name": "approvaldate",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "program",
+      "type": "string"
+    },
+    {
+      "name": "surface_infiltration_basin",
+      "type": "int32"
+    },
+    {
+      "name": "subsurface_infiltration_basin",
+      "type": "int32"
+    },
+    {
+      "name": "surface_detention_basin",
+      "type": "int32"
+    },
+    {
+      "name": "subsurface_detention_basin",
+      "type": "int32"
+    },
+    {
+      "name": "bioinfiltration",
+      "type": "int32"
+    },
+    {
+      "name": "bioretention",
+      "type": "int32"
+    },
+    {
+      "name": "cistern",
+      "type": "int32"
+    },
+    {
+      "name": "green_roof",
+      "type": "int32"
+    },
+    {
+      "name": "porous_pavement",
+      "type": "int32"
+    },
+    {
+      "name": "wq_treatment_device",
+      "type": "int32"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 1609
 }

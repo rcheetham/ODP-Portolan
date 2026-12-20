@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PA Hospitals",
   "description": "The PA Hospitals layer contains the latitude and longitude coordinates of hospitals in Pennsylvania. A hospital is an institution in which sick or injured persons are given medical or surgical treatment.\n\nSource: [PA Hospitals](https://opendataphilly.org/datasets/pa-doh-hospitals/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -80.496215,
+          39.751633,
+          -74.867036,
+          42.134027
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-11-06T17:28:48Z",
+          "2025-11-06T17:28:48Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "PA Hospitals",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2025-11-06T17:28:48Z",
+      "table:row_count": 226,
+      "odp:content_hash": "2086789416602417096697:226",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 30840,
+      "file:checksum": "1220256f2e3604997f386fa82561a4744796b66f14dab4b94deb0a76a68217853fac"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "pa_hospitals (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 178541,
+      "file:checksum": "12200ebc9405571358d3641d6e918cba677f7de514f8d21e76353120ad9089b36865"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,92 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pa_hospitals.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 80350,
+      "file:checksum": "1220eb6c38dfdc451c30e501fd8b77591ed16d21f7dde04065ab6ba84a4b9d2ffc9a",
+      "title": "PA Hospitals thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pa_hospitals"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2025-11-06T17:28:48Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pa-doh-hospitals/",
+  "table:columns": [
+    {
+      "name": "FID",
+      "type": "int32"
+    },
+    {
+      "name": "LONGITUDE",
+      "type": "double"
+    },
+    {
+      "name": "LATITUDE",
+      "type": "double"
+    },
+    {
+      "name": "STREET",
+      "type": "string"
+    },
+    {
+      "name": "ZIP_CODE",
+      "type": "int32"
+    },
+    {
+      "name": "COUNTY",
+      "type": "string"
+    },
+    {
+      "name": "ID_NUMBER",
+      "type": "string"
+    },
+    {
+      "name": "WEBSITE",
+      "type": "string"
+    },
+    {
+      "name": "CERTAINTY",
+      "type": "string"
+    },
+    {
+      "name": "NAME",
+      "type": "string"
+    },
+    {
+      "name": "CITY",
+      "type": "string"
+    },
+    {
+      "name": "TELEPHONE",
+      "type": "string"
+    },
+    {
+      "name": "EXEC_NAME",
+      "type": "string"
+    },
+    {
+      "name": "EXEC_TITLE",
+      "type": "string"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 226
 }

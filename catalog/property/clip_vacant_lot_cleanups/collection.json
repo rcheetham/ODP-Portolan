@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Vacant Lot Cleanups",
   "description": "Dates and locations of when lots were cleaned (removing weeds, debris, etc.) through the City of Philadelphia's Community Life Improvement Program.\n\nSource: [Vacant Lot Cleanups](https://opendataphilly.org/datasets/vacant-lot-cleanups/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2509257514,
+          39.8886663083,
+          -74.9962969286,
+          40.088635352
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-19T08:27:19Z",
+          "2026-12-19T08:27:19Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Vacant Lot Cleanups",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-12-19T08:27:19Z",
+      "table:row_count": 696,
+      "odp:content_hash": "6342634279197276437975:696",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 68239,
+      "file:checksum": "1220b95438b38d501d850ce293576cd7c083e6083596a7ce4a2a8d4681428cc47401"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "clip_vacant_lot_cleanups (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 90881,
+      "file:checksum": "1220f50ca788b94d9e9f6b4a0c97d0234a0f053b781927a8b92853b0b204ed572982"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,56 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./clip_vacant_lot_cleanups.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 231530,
+      "file:checksum": "12201a139b9fe04587a2f9a75eeba076f189cc6c9b5b5b6feec0267e1f252bc11f0b",
+      "title": "Vacant Lot Cleanups thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "clip_vacant_lot_cleanups"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2026-12-19T08:27:19Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/vacant-lot-cleanups/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "grid_id",
+      "type": "string"
+    },
+    {
+      "name": "unique_count",
+      "type": "int32"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 696
 }

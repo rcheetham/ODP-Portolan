@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Traffic Calming Devices by Hexbins",
   "description": "Count of traffic calming devices aggregated into hex bins for visualization for Philly Stat 360.\n\nSource: [Traffic Calming Devices by Hexbins](https://opendataphilly.org/datasets/traffic-calming-devices-by-hex-bins/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2560836839,
+          39.8910359222,
+          -74.9657756351,
+          40.134315342
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-20T03:32:27Z",
+          "2026-12-20T03:32:27Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Traffic Calming Devices by Hexbins",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-12-20T03:32:27Z",
+      "table:row_count": 743,
+      "odp:content_hash": "7023407541665282092307:743",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 80744,
+      "file:checksum": "12209ad9be6914332381b187090ed442b8f58baadb0a29db9aee974685a4b7529e0b"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "hex_traffic_calming (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 95501,
+      "file:checksum": "12203102e684c9dce8c949822095152f10191a19c852d79ed30338d2b611974db9dd"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,56 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./hex_traffic_calming.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 251699,
+      "file:checksum": "1220f89083c620a3bace78dc3806ea61d8857f22ed557b657c561a8ee596b0ed916c",
+      "title": "Traffic Calming Devices by Hexbins thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "hex_traffic_calming"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2026-12-20T03:32:27Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/traffic-calming-devices-by-hex-bins/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "grid_id",
+      "type": "string"
+    },
+    {
+      "name": "count_",
+      "type": "int32"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 743
 }

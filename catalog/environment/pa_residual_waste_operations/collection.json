@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PA Residual Waste Operations",
   "description": "Point locations and names of Residual Waste Operations, a PA Department of Environmental Protection primary facility type related to the Waste Management Residual Waste Program. Residual waste is waste generated at an industrial, mining, or wastewater treatment facility.\n\nSource: [PA Residual Waste Operations](https://opendataphilly.org/datasets/pa-dep-residual-waste-operations/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -80.517259534,
+          39.7249999997,
+          -74.7374299443,
+          42.2183333333
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-10-01T16:01:28Z",
+          "2026-10-01T16:01:28Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "PA Residual Waste Operations",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-10-01T16:01:28Z",
+      "table:row_count": 2126,
+      "odp:content_hash": "19708297639001180233638:2126",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 8,
+      "file:size": 232054,
+      "file:checksum": "122048a565f775643aa798005efb91b58c249ba11c06b22f33766b288b3e21add9df"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "pa_residual_waste_operations (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 1283134,
+      "file:checksum": "1220b1f1926c16725091d2e1a69813e2f3a3e31a99f89d9c7e0561626c1976791c02"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,116 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pa_residual_waste_operations.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 132907,
+      "file:checksum": "1220718f2fedb0692b548cab6537eba2f7f83338fcff1ec943b1d790168a7c7ccf8f",
+      "title": "PA Residual Waste Operations thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pa_residual_waste_operations"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2026-10-01T16:01:28Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pa-dep-residual-waste-operations/",
+  "table:columns": [
+    {
+      "name": "FID",
+      "type": "int32"
+    },
+    {
+      "name": "ORGANIZATI",
+      "type": "string"
+    },
+    {
+      "name": "CLIENT_NAM",
+      "type": "string"
+    },
+    {
+      "name": "SITE_NAME",
+      "type": "string"
+    },
+    {
+      "name": "PRIMARY_FA",
+      "type": "string"
+    },
+    {
+      "name": "CLIENT_ID",
+      "type": "int32"
+    },
+    {
+      "name": "SITE_ID",
+      "type": "int32"
+    },
+    {
+      "name": "PRIMARY__1",
+      "type": "int32"
+    },
+    {
+      "name": "SUB_FACILI",
+      "type": "string"
+    },
+    {
+      "name": "SUB_FACI_1",
+      "type": "int32"
+    },
+    {
+      "name": "PRIMARY__2",
+      "type": "string"
+    },
+    {
+      "name": "PRIMARY__3",
+      "type": "string"
+    },
+    {
+      "name": "OTHER_FACI",
+      "type": "string"
+    },
+    {
+      "name": "SUB_FACI_2",
+      "type": "string"
+    },
+    {
+      "name": "SOTHER_FID",
+      "type": "string"
+    },
+    {
+      "name": "CLIENT_REL",
+      "type": "string"
+    },
+    {
+      "name": "SITE_STATU",
+      "type": "string"
+    },
+    {
+      "name": "PRIMARY__4",
+      "type": "string"
+    },
+    {
+      "name": "SUB_FACI_3",
+      "type": "string"
+    },
+    {
+      "name": "COMPLIANCE",
+      "type": "string"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 2126
 }

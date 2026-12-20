@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Philadelphia Universities and Colleges",
   "description": "The purpose of this dataset is to provide the geographic locations of the college and universities in Philadelphia along with their attribute data attached to each polygon.\n\nSource: [Philadelphia Universities and Colleges](https://opendataphilly.org/datasets/philadelphia-universities-and-colleges/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2514613002,
+          39.9396899983,
+          -74.9773515553,
+          40.1065357934
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-06-25T19:01:41Z",
+          "2026-06-25T19:01:41Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Philadelphia Universities and Colleges",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-06-25T19:01:41Z",
+      "table:row_count": 644,
+      "odp:content_hash": "5930527698716806993994:644",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 324089,
+      "file:checksum": "1220c41f43941aaf9c149ee8a72581ef437749c1fceaad603a404c97ed0cdfc35cd4"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "universities_colleges (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 310386,
+      "file:checksum": "1220ac00503ab346603f984aa02adf43b7eff57f9673cd80f33dca89c98ae8fd92b0"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,72 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./universities_colleges.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 177067,
+      "file:checksum": "1220c71fb080a9604f97e23921eefb68121bff65a21f7ddeb4503eb499e1546f5843",
+      "title": "Philadelphia Universities and Colleges thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "universities_colleges"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2026-06-25T19:01:41Z",
+  "odp:update_frequency": "as needed",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/philadelphia-universities-and-colleges/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "university_name",
+      "type": "string"
+    },
+    {
+      "name": "building_name",
+      "type": "string"
+    },
+    {
+      "name": "type",
+      "type": "string"
+    },
+    {
+      "name": "sub_type",
+      "type": "string"
+    },
+    {
+      "name": "pin",
+      "type": "int32"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 644
 }

@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PA Nursing Homes",
   "description": "The PA Nursing Homes dataset includes facilities for people who don't need to be in a hospital but can't be cared for at home. When possible, efforts were made to confirm the rooftop location of each nursing home.\n\nSource: [PA Nursing Homes](https://opendataphilly.org/datasets/pa-doh-nursing-homes/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -80.491662508,
+          39.734144,
+          -74.709292,
+          42.173797
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-09-15T14:09:09Z",
+          "2026-09-15T14:09:09Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "PA Nursing Homes",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-09-15T14:09:09Z",
+      "table:row_count": 660,
+      "odp:content_hash": "6084798435313151812902:660",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 83491,
+      "file:checksum": "1220a9e946e1e8de5cc483d91623029cbb726ddb331a8cfb6b3ccd4e6a108f399efe"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "pa_nursing_homes (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 480060,
+      "file:checksum": "12205450b59b8a021d19992d60546a2df062898968cec381b7b0011455a7f9a7ea05"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,96 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pa_nursing_homes.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 106423,
+      "file:checksum": "122075b2dd585ad6b045c000c54d5292827e228043830f3cd17992902bfcdefd4a40",
+      "title": "PA Nursing Homes thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pa_nursing_homes"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2026-09-15T14:09:09Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pa-doh-nursing-homes/",
+  "table:columns": [
+    {
+      "name": "FID",
+      "type": "int32"
+    },
+    {
+      "name": "ID",
+      "type": "string"
+    },
+    {
+      "name": "LONGITUDE",
+      "type": "double"
+    },
+    {
+      "name": "LATITUDE",
+      "type": "double"
+    },
+    {
+      "name": "WEBSITE",
+      "type": "string"
+    },
+    {
+      "name": "CERTAINTY",
+      "type": "string"
+    },
+    {
+      "name": "NAME",
+      "type": "string"
+    },
+    {
+      "name": "STREET",
+      "type": "string"
+    },
+    {
+      "name": "CITY",
+      "type": "string"
+    },
+    {
+      "name": "STATE",
+      "type": "string"
+    },
+    {
+      "name": "ZIP_CODE",
+      "type": "string"
+    },
+    {
+      "name": "COUNTY",
+      "type": "string"
+    },
+    {
+      "name": "TELEPHONE",
+      "type": "string"
+    },
+    {
+      "name": "EXEC_NAME",
+      "type": "string"
+    },
+    {
+      "name": "EXEC_EMAIL",
+      "type": "string"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 660
 }

@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PA State House of Representatives Districts",
   "description": "Data includes boundaries of Pennsylvania House of Representatives Legislative Districts, along with name and party affiliation of each district's legislator.\n\nSource: [PA State House of Representatives Districts](https://opendataphilly.org/datasets/pa-dot-state-house-of-representatives-districts/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -80.5193850783,
+          39.7198192956,
+          -74.6895606794,
+          42.2693497828
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-14T23:14:16Z",
+          "2026-12-14T23:14:16Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "PA State House of Representatives Districts",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-12-14T23:14:16Z",
+      "table:row_count": 203,
+      "odp:content_hash": "1843680462049066379596:203",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 4342820,
+      "file:checksum": "12205efce91e550272778b05c446a184a635dba90674d0d5345b8b86a354e05dfeff"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "pa_house_districts (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 1458200,
+      "file:checksum": "1220988a20efda64ef72881ef0059d70a13b2b8a84cb2ab34df1785ba6a0f8bafa0a"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,104 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pa_house_districts.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 138913,
+      "file:checksum": "12204aba9b615529990b2807dfda8d845d7941bf709b2e3213d5ef8afcf1f08e41e7",
+      "title": "PA State House of Representatives Districts thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pa_house_districts"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2026-12-14T23:14:16Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pa-dot-state-house-of-representatives-districts/",
+  "table:columns": [
+    {
+      "name": "FID",
+      "type": "int32"
+    },
+    {
+      "name": "MSLINK",
+      "type": "int32"
+    },
+    {
+      "name": "LEG_DISTRI",
+      "type": "int32"
+    },
+    {
+      "name": "H_LASTNAME",
+      "type": "string"
+    },
+    {
+      "name": "H_FIRSTNAM",
+      "type": "string"
+    },
+    {
+      "name": "HOME_COUNT",
+      "type": "string"
+    },
+    {
+      "name": "PARTY",
+      "type": "string"
+    },
+    {
+      "name": "X_VALUE",
+      "type": "string"
+    },
+    {
+      "name": "Y_VALUE",
+      "type": "string"
+    },
+    {
+      "name": "URL",
+      "type": "string"
+    },
+    {
+      "name": "GIS_UPDATE",
+      "type": "string"
+    },
+    {
+      "name": "GIS_GEOMET",
+      "type": "string"
+    },
+    {
+      "name": "GPID",
+      "type": "int32"
+    },
+    {
+      "name": "AREA",
+      "type": "int32"
+    },
+    {
+      "name": "LEN",
+      "type": "int32"
+    },
+    {
+      "name": "Shape_Leng",
+      "type": "double"
+    },
+    {
+      "name": "Shape_Area",
+      "type": "double"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 203
 }

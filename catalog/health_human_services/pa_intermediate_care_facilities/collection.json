@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PA Intermediate Care Facilities",
   "description": "The PA Intermediate Care Facilities dataset includes facilities where care is provided to acute care patients who are medically stable but too unstable to be treated in alternative healthcare settings such as home, ambulatory, or traditional skilled long term care. When possible, efforts were made to confirm the rooftop location of each intermediate care facility.\n\nSource: [PA Intermediate Care Facilities](https://opendataphilly.org/datasets/pa-doh-intermediate-care-facilities/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -80.462142,
+          39.841166271,
+          -74.79927,
+          42.085877
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-09-15T14:09:08Z",
+          "2026-09-15T14:09:08Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "PA Intermediate Care Facilities",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-09-15T14:09:08Z",
+      "table:row_count": 147,
+      "odp:content_hash": "1360508905208871940197:147",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 17632,
+      "file:checksum": "122037be4fa8705db4e9a5b0373c78d2bc64d2e242b3709ce0fc2ef000fd6db6fe2f"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "pa_intermediate_care_facilities (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 101794,
+      "file:checksum": "12204208130391e113048a5605e7c2604d660d3341abf13c1df3d33066994d960e1b"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,84 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pa_intermediate_care_facilities.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 72334,
+      "file:checksum": "1220b3f55f072d5c402286e9f9c9011ea6535ce4db558fb1ff38c458325a522ab553",
+      "title": "PA Intermediate Care Facilities thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pa_intermediate_care_facilities"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2026-09-15T14:09:08Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pa-doh-intermediate-care-facilities/",
+  "table:columns": [
+    {
+      "name": "FID",
+      "type": "int32"
+    },
+    {
+      "name": "ID",
+      "type": "string"
+    },
+    {
+      "name": "LONGITUDE",
+      "type": "double"
+    },
+    {
+      "name": "LATITUDE",
+      "type": "double"
+    },
+    {
+      "name": "CERTAINTY",
+      "type": "string"
+    },
+    {
+      "name": "NAME",
+      "type": "string"
+    },
+    {
+      "name": "STREET",
+      "type": "string"
+    },
+    {
+      "name": "CITY",
+      "type": "string"
+    },
+    {
+      "name": "STATE",
+      "type": "string"
+    },
+    {
+      "name": "ZIP_CODE",
+      "type": "string"
+    },
+    {
+      "name": "TELEPHONE",
+      "type": "string"
+    },
+    {
+      "name": "COUNTY",
+      "type": "string"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 147
 }

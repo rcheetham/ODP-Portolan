@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Stormwater Outfalls",
   "description": "This point layer contains all the stormwater outfalls. The Purpose of this data is to describe the asset both locationally and via its attributes which are extensive for a GIS dataset and which are maintained.\n\nSource: [Stormwater Outfalls](https://opendataphilly.org/datasets/pwd-stormwater-outfalls/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2797552574,
+          39.8572429831,
+          -74.9570621845,
+          40.1375902733
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-11-29T05:23:11Z",
+          "2026-11-29T05:23:11Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Stormwater Outfalls",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-11-29T05:23:11Z",
+      "table:row_count": 1292,
+      "odp:content_hash": "11664700756938443324517:1292",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 107515,
+      "file:checksum": "122034795dbc8e32bcd93fb75b52b2f9452af3b606992ae1790bdb4b753032b48fae"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "pwd_stormwater_outfalls (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 943750,
+      "file:checksum": "122058e0435d807ccc77b9a0969b8999fc62ce54d0960e95950a04690a825a7b1d21"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,84 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pwd_stormwater_outfalls.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 111799,
+      "file:checksum": "1220a986c0eeafb1ba2ca59b57db5bab598eae0c5f4ebb6d2de7ed4aa08ae2211598",
+      "title": "Stormwater Outfalls thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pwd_stormwater_outfalls"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2026-11-29T05:23:11Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pwd-stormwater-outfalls/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "system",
+      "type": "string"
+    },
+    {
+      "name": "monthday_installed",
+      "type": "string"
+    },
+    {
+      "name": "year_installed",
+      "type": "int32"
+    },
+    {
+      "name": "owner",
+      "type": "string"
+    },
+    {
+      "name": "rotation",
+      "type": "int32"
+    },
+    {
+      "name": "subtype",
+      "type": "int32"
+    },
+    {
+      "name": "symbolgroup",
+      "type": "string"
+    },
+    {
+      "name": "x_coord",
+      "type": "double"
+    },
+    {
+      "name": "y_coord",
+      "type": "double"
+    },
+    {
+      "name": "outfall_type",
+      "type": "string"
+    },
+    {
+      "name": "facilityid",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 1292
 }

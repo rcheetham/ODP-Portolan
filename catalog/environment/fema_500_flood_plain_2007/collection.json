@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "FEMA Flood Plain (500-year, 2007)",
   "description": "Federal Emergency Management Administration (FEMA) data clipped to Philadelphia. Please note, FEMA is moving away from solely using '100-year' and '500-year' flood terminology by emphasizing the more accurate and technical phrase '1-percent annual chance flood' for a 100-year flood and '0.2-percent annual chance flood' for a 500-year flood, focusing on the probability of occurrence rather than the time frame implied by the 'year' designation. This collection mirrors the `FEMA_500_Flood_Plain_2007` service of the dataset.\n\nSource: [FEMA Flood Plain](https://opendataphilly.org/datasets/fema-flood-plain/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2800240834,
+          39.8770590109,
+          -74.9565127626,
+          40.1324086364
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-05-16T18:12:18Z",
+          "2025-05-16T18:12:18Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "FEMA Flood Plain (500-year, 2007)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2025-05-16T18:12:18Z",
+      "table:row_count": 510,
+      "odp:content_hash": "4768827339689435987175:510",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 5766066,
+      "file:checksum": "1220f2047d93c1ec1d72845b9e71c574d79aeacf9fe99cb7f1c265edea98d5d3c2e8"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "fema_500_flood_plain_2007 (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 1333406,
+      "file:checksum": "12206cc19fd67e5174f29457fb87abe8f4be8358b0e391bed19888afcef5da06a334"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,124 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./fema_500_flood_plain_2007.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 230740,
+      "file:checksum": "1220f190f23bd8c63e96d1cca11dff2961e8beaaa45a351789c60a6caface9cf1344",
+      "title": "FEMA Flood Plain (500-year, 2007) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "fema_500_flood_plain_2007"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2025-05-16T18:12:18Z",
+  "odp:update_frequency": "as released by fema",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/fema-flood-plain/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "perimeter",
+      "type": "double"
+    },
+    {
+      "name": "fp500_",
+      "type": "int32"
+    },
+    {
+      "name": "fp500_id",
+      "type": "int32"
+    },
+    {
+      "name": "fld_ar_id",
+      "type": "string"
+    },
+    {
+      "name": "fld_zone",
+      "type": "string"
+    },
+    {
+      "name": "floodway",
+      "type": "string"
+    },
+    {
+      "name": "sfha_tf",
+      "type": "string"
+    },
+    {
+      "name": "v_datum",
+      "type": "string"
+    },
+    {
+      "name": "len_unit",
+      "type": "string"
+    },
+    {
+      "name": "vel_unit",
+      "type": "string"
+    },
+    {
+      "name": "ar_revert",
+      "type": "string"
+    },
+    {
+      "name": "source_cit",
+      "type": "string"
+    },
+    {
+      "name": "hydro_id",
+      "type": "string"
+    },
+    {
+      "name": "cst_mdl_id",
+      "type": "string"
+    },
+    {
+      "name": "depth",
+      "type": "double"
+    },
+    {
+      "name": "velocity",
+      "type": "double"
+    },
+    {
+      "name": "bfe_revert",
+      "type": "double"
+    },
+    {
+      "name": "dep_revert",
+      "type": "double"
+    },
+    {
+      "name": "static_bfe",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 510
 }

@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Large Building Energy Benchmarking Data (not reported 2022)",
   "description": "This dataset contains annual building and performance data for those properties required to report. Property data is pulled from the Office of Property Assessment. This collection mirrors the `Properties_Not_Reported_2022` service of the dataset.\n\nSource: [Large Building Energy Benchmarking Data](https://opendataphilly.org/datasets/large-building-energy-benchmarking-data/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2534947861,
+          39.8852070469,
+          -74.9593295789,
+          40.1474568283
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2024-06-12T19:52:42Z",
+          "2024-06-12T19:52:42Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Large Building Energy Benchmarking Data (not reported 2022)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2024-06-12T19:52:42Z",
+      "table:row_count": 705,
+      "odp:content_hash": "6447036992022779672465:705",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 53277,
+      "file:checksum": "12204246e6c6fb22d64c19e9e390af68bf2057c70a3439c07a16f01d42c274dbc754"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "energy_benchmarking_not_reported_2022 (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 321750,
+      "file:checksum": "1220345487ed47785eda5dd31ca7dc14081db4c951fe1f60610413c2ea812f83ba50"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,68 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./energy_benchmarking_not_reported_2022.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 238578,
+      "file:checksum": "1220db77a2a0dbb9d0fa0168d3228e0c907514a7d00b5929601cda12480d7d2beb3c",
+      "title": "Large Building Energy Benchmarking Data (not reported 2022) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "energy_benchmarking_not_reported_2022"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2024-06-12T19:52:42Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/large-building-energy-benchmarking-data/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "x_coord",
+      "type": "double"
+    },
+    {
+      "name": "y_coord",
+      "type": "double"
+    },
+    {
+      "name": "street_address",
+      "type": "string"
+    },
+    {
+      "name": "philadelphia_building_id",
+      "type": "string"
+    },
+    {
+      "name": "opa_square_footage",
+      "type": "int32"
+    },
+    {
+      "name": "compliance_type",
+      "type": "string"
+    },
+    {
+      "name": "benchmarking_status",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 705
 }

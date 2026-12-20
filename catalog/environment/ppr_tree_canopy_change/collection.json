@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PPR Tree Canopy",
   "description": "2018 data: This dataset was developed as part of an Urban Tree Canopy (UTC) assessment for Philadelphia,Pennsylvania. It shows how tree canopy changed during the period 2008-2018, highlighting trees that were gained or lost during the 10-year period.\n\nSource: [PPR Tree Canopy](https://opendataphilly.org/datasets/ppr-tree-canopy/) on OpenDataPhilly.",
@@ -37,18 +38,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2803003127,
+          39.8718949805,
+          -74.9557478677,
+          40.137872731
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-09-23T15:50:17Z",
+          "2025-09-23T15:50:17Z"
         ]
       ]
     }
@@ -111,7 +112,17 @@
       "title": "PPR Tree Canopy",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2025-09-23T15:50:17Z",
+      "table:row_count": 665748,
+      "odp:content_hash": "6132813196959695894049825:665748",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 389915838,
+      "file:checksum": "12207bf79fe3e226beb74c576d124b122dd90b4897129e4290657f41b5a3594eda64"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -128,7 +139,9 @@
       "title": "ppr_tree_canopy_change (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 215925388,
+      "file:checksum": "122030a637a7379f4435625c92a389982ba9d590c0a4981cf1c34750af487272415d"
     },
     "documentation": {
       "href": "./README.md",
@@ -136,10 +149,52 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./ppr_tree_canopy_change.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 419424,
+      "file:checksum": "12204bbd9d608dc844e8c39511b0e642bb3d7126e9d06153cfde4ff9df30273d8867",
+      "title": "PPR Tree Canopy thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "ppr_tree_canopy_change"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2025-09-23T15:50:17Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/ppr-tree-canopy/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "CLASS_NAME",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 665748
 }

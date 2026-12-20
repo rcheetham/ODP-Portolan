@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Philadelphia Free Food and Meal Sites",
   "description": "The City of Philadelphia Office of Children and Families (OCF) partners with local food banks to find locations in the city for meal sites. The food banks provide information such as address, hours of operation, and eligibility that OCF enters to feed the meal site finder application.\n\nSource: [Philadelphia Free Food and Meal Sites](https://opendataphilly.org/datasets/free-food-and-meal-sites/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2517861096,
+          39.8976676898,
+          -74.9755128911,
+          40.1225481851
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-17T20:23:57Z",
+          "2026-12-17T20:23:57Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Philadelphia Free Food and Meal Sites",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-12-17T20:23:57Z",
+      "table:row_count": 403,
+      "odp:content_hash": "3803667474933449817279:403",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 60227,
+      "file:checksum": "1220c4389d29a173fde9d0b4d8d1c3840146d6447a19280720598c31f1bbd30a8c70"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "free_meal_sites (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 297378,
+      "file:checksum": "1220009dab666033664fe6d6b2fb649c71f9008b783124880351ecf194ba80a2c66b"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,296 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./free_meal_sites.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 218881,
+      "file:checksum": "122010b3b95d835702cafc8324b5562d470338f3926f3f6b47efee21b69675a93df1",
+      "title": "Philadelphia Free Food and Meal Sites thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "free_meal_sites"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2026-12-17T20:23:57Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/free-food-and-meal-sites/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "site_name",
+      "type": "string"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "phone_number",
+      "type": "string"
+    },
+    {
+      "name": "category",
+      "type": "string"
+    },
+    {
+      "name": "zip_code",
+      "type": "string"
+    },
+    {
+      "name": "temporary_closure",
+      "type": "string"
+    },
+    {
+      "name": "category_type",
+      "type": "string"
+    },
+    {
+      "name": "site_key",
+      "type": "string"
+    },
+    {
+      "name": "status",
+      "type": "string"
+    },
+    {
+      "name": "website",
+      "type": "string"
+    },
+    {
+      "name": "x",
+      "type": "double"
+    },
+    {
+      "name": "y",
+      "type": "double"
+    },
+    {
+      "name": "hours_mon_start1",
+      "type": "string"
+    },
+    {
+      "name": "hours_mon_end1",
+      "type": "string"
+    },
+    {
+      "name": "hours_mon_start2",
+      "type": "string"
+    },
+    {
+      "name": "hours_mon_end2",
+      "type": "string"
+    },
+    {
+      "name": "hours_mon_exceptions",
+      "type": "string"
+    },
+    {
+      "name": "hours_tues_start1",
+      "type": "string"
+    },
+    {
+      "name": "hours_tues_end1",
+      "type": "string"
+    },
+    {
+      "name": "hours_tues_start2",
+      "type": "string"
+    },
+    {
+      "name": "hours_tues_end2",
+      "type": "string"
+    },
+    {
+      "name": "hours_tues_exceptions",
+      "type": "string"
+    },
+    {
+      "name": "hours_wed_start1",
+      "type": "string"
+    },
+    {
+      "name": "hours_wed_end1",
+      "type": "string"
+    },
+    {
+      "name": "hours_wed_start2",
+      "type": "string"
+    },
+    {
+      "name": "hours_wed_end2",
+      "type": "string"
+    },
+    {
+      "name": "hours_wed_exceptions",
+      "type": "string"
+    },
+    {
+      "name": "hours_thurs_start1",
+      "type": "string"
+    },
+    {
+      "name": "hours_thurs_end1",
+      "type": "string"
+    },
+    {
+      "name": "hours_thurs_start2",
+      "type": "string"
+    },
+    {
+      "name": "hours_thurs_end2",
+      "type": "string"
+    },
+    {
+      "name": "hours_thurs_exceptions",
+      "type": "string"
+    },
+    {
+      "name": "hours_fri_start1",
+      "type": "string"
+    },
+    {
+      "name": "hours_fri_end1",
+      "type": "string"
+    },
+    {
+      "name": "hours_fri_start2",
+      "type": "string"
+    },
+    {
+      "name": "hours_fri_end2",
+      "type": "string"
+    },
+    {
+      "name": "hours_fri_exceptions",
+      "type": "string"
+    },
+    {
+      "name": "hours_sat_start1",
+      "type": "string"
+    },
+    {
+      "name": "hours_sat_end1",
+      "type": "string"
+    },
+    {
+      "name": "hours_sat_start2",
+      "type": "string"
+    },
+    {
+      "name": "hours_sat_end2",
+      "type": "string"
+    },
+    {
+      "name": "hours_sat_exceptions",
+      "type": "string"
+    },
+    {
+      "name": "hours_sun_start1",
+      "type": "string"
+    },
+    {
+      "name": "hours_sun_end1",
+      "type": "string"
+    },
+    {
+      "name": "hours_sun_start2",
+      "type": "string"
+    },
+    {
+      "name": "hours_sun_end2",
+      "type": "string"
+    },
+    {
+      "name": "hours_sun_exceptions",
+      "type": "string"
+    },
+    {
+      "name": "email",
+      "type": "string"
+    },
+    {
+      "name": "seasonally_closed",
+      "type": "string"
+    },
+    {
+      "name": "zip_code_exceptions",
+      "type": "string"
+    },
+    {
+      "name": "hours_mon_start3",
+      "type": "string"
+    },
+    {
+      "name": "hours_mon_end3",
+      "type": "string"
+    },
+    {
+      "name": "hours_tues_start3",
+      "type": "string"
+    },
+    {
+      "name": "hours_tues_end3",
+      "type": "string"
+    },
+    {
+      "name": "hours_wed_start3",
+      "type": "string"
+    },
+    {
+      "name": "hours_wed_end3",
+      "type": "string"
+    },
+    {
+      "name": "hours_thurs_start3",
+      "type": "string"
+    },
+    {
+      "name": "hours_thurs_end3",
+      "type": "string"
+    },
+    {
+      "name": "hours_fri_start3",
+      "type": "string"
+    },
+    {
+      "name": "hours_fri_end3",
+      "type": "string"
+    },
+    {
+      "name": "hours_sat_start3",
+      "type": "string"
+    },
+    {
+      "name": "hours_sat_end3",
+      "type": "string"
+    },
+    {
+      "name": "hours_sun_start3",
+      "type": "string"
+    },
+    {
+      "name": "hours_sun_end3",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 403
 }

@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PA State Senate Districts",
   "description": "Data includes polygon boundaries of Pennsylvania Senate Legislative Districts, along with name and party affiliation of each district's legislator.\n\nSource: [PA State Senate Districts](https://opendataphilly.org/datasets/pa-dot-state-senate-districts/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -80.5193850783,
+          39.7198192956,
+          -74.6895606794,
+          42.2693497828
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-14T23:13:13Z",
+          "2026-12-14T23:13:13Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "PA State Senate Districts",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-12-14T23:13:13Z",
+      "table:row_count": 50,
+      "odp:content_hash": "419838829686310335264:50",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 2124372,
+      "file:checksum": "122091c781334f10e5ac1980934e4f5d671c18bcb55634e00bccce10eaa0514abe4c"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "pa_senate_districts (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 754406,
+      "file:checksum": "12202ec1b57d4833b0a1fb2ab77e2657983ce4a7ba6176acbc671a8f71db0436771f"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,104 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pa_senate_districts.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 102638,
+      "file:checksum": "1220a921ceedaac7e09dcc7ad36ede6dc2170aa53e7d29834dca2e1c9941713858ae",
+      "title": "PA State Senate Districts thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pa_senate_districts"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2026-12-14T23:13:13Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pa-dot-state-senate-districts/",
+  "table:columns": [
+    {
+      "name": "FID",
+      "type": "int32"
+    },
+    {
+      "name": "MSLINK",
+      "type": "int32"
+    },
+    {
+      "name": "LEG_DISTRI",
+      "type": "int32"
+    },
+    {
+      "name": "S_LASTNAME",
+      "type": "string"
+    },
+    {
+      "name": "S_FIRSTNAM",
+      "type": "string"
+    },
+    {
+      "name": "HOME_COUNT",
+      "type": "string"
+    },
+    {
+      "name": "PARTY",
+      "type": "string"
+    },
+    {
+      "name": "X_VALUE",
+      "type": "string"
+    },
+    {
+      "name": "Y_VALUE",
+      "type": "string"
+    },
+    {
+      "name": "URL",
+      "type": "string"
+    },
+    {
+      "name": "GIS_UPDATE",
+      "type": "string"
+    },
+    {
+      "name": "GIS_GEOMET",
+      "type": "string"
+    },
+    {
+      "name": "GPID",
+      "type": "int32"
+    },
+    {
+      "name": "AREA",
+      "type": "int32"
+    },
+    {
+      "name": "LEN",
+      "type": "int32"
+    },
+    {
+      "name": "Shape_Leng",
+      "type": "double"
+    },
+    {
+      "name": "Shape_Area",
+      "type": "double"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 50
 }

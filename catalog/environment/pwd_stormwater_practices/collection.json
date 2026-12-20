@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Stormwater Management Practice Polygons",
   "description": "This layer represents Green Stormwater Infrastructure Stormwater Management Practice types. Integrating Green Stormwater Infrastructure (GSI) into a highly developed area such as Philadelphia requires a decentralized and creative approach to planning and design.\n\nSource: [Stormwater Management Practice Polygons](https://opendataphilly.org/datasets/pwd-stormwater-management-practice-polygons/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2709078697,
+          39.8733803401,
+          -74.9587474138,
+          40.1350718946
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-20T02:52:23Z",
+          "2026-12-20T02:52:23Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Stormwater Management Practice Polygons",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-12-20T02:52:23Z",
+      "table:row_count": 9207,
+      "odp:content_hash": "84634676707817659855484:9207",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 4708441,
+      "file:checksum": "1220fa247a0ecf7c1fb41f66f791bce89bcbdc0339142000dae9c76a55aab98f3056"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "pwd_stormwater_practices (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 6542908,
+      "file:checksum": "1220a0d98574b186a513414edb3c75b95e68724739e433a56e5e26d59c1d0c88a2c6"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,84 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pwd_stormwater_practices.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 194360,
+      "file:checksum": "122031d24260cde3a4fd958ca25a8644aa512640a089e79e7f37c24a260d2a336a3c",
+      "title": "Stormwater Management Practice Polygons thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pwd_stormwater_practices"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2026-12-20T02:52:23Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pwd-stormwater-management-practice-polygons/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "gsi_system_id",
+      "type": "string"
+    },
+    {
+      "name": "gsi_system_type",
+      "type": "string"
+    },
+    {
+      "name": "status",
+      "type": "string"
+    },
+    {
+      "name": "project_number",
+      "type": "string"
+    },
+    {
+      "name": "year_installed",
+      "type": "int32"
+    },
+    {
+      "name": "zip_code",
+      "type": "string"
+    },
+    {
+      "name": "council_district",
+      "type": "string"
+    },
+    {
+      "name": "gsi_planning_district",
+      "type": "string"
+    },
+    {
+      "name": "project_type",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 9207
 }

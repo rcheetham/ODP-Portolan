@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Major Watersheds - Philadelphia",
   "description": "Polygon feature class representing major watersheds in Philadelphia. Data was developed originally from either USGS and the 2004 Sanborn DEM (digital elevation model) using ArcHydro watershed extraction tools.\n\nSource: [Major Watersheds - Philadelphia](https://opendataphilly.org/datasets/pwd-major-watersheds-philadelphia/) on OpenDataPhilly.",
@@ -37,18 +38,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.280306755,
+          39.8715003797,
+          -74.9557485614,
+          40.137934841
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-05-29T21:20:19Z",
+          "2025-05-29T21:20:19Z"
         ]
       ]
     }
@@ -111,7 +112,17 @@
       "title": "Major Watersheds - Philadelphia",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2025-05-29T21:20:19Z",
+      "table:row_count": 11,
+      "odp:content_hash": "103992607365854390713:11",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 208657,
+      "file:checksum": "122069db622cb32dfccbe47d5808a13aa392e06c1791ec062b5ffce6b7b717bdede5"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -128,7 +139,9 @@
       "title": "pwd_major_watersheds (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 75163,
+      "file:checksum": "1220d6397a6894d2ff9b7ae9cf338673b9e78b24f88d6fc1f523b1d1a10e392c31ae"
     },
     "documentation": {
       "href": "./README.md",
@@ -136,10 +149,64 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pwd_major_watersheds.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 216797,
+      "file:checksum": "1220b54479ed82a03f85e875bf2ca113b0ec06f378057240e936d0c25682af9c03bb",
+      "title": "Major Watersheds - Philadelphia thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pwd_major_watersheds"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2025-05-29T21:20:19Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pwd-major-watersheds-philadelphia/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "watershed",
+      "type": "string"
+    },
+    {
+      "name": "watershed_name",
+      "type": "string"
+    },
+    {
+      "name": "sq_miles",
+      "type": "double"
+    },
+    {
+      "name": "acres",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 11
 }

@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PA Physical Speech Therapy Facilities",
   "description": "The PA Physical Speech Therapy Facilities dataset includes facilities where the assessment and treatment for communication problems and speech disorders are performed. When possible, efforts were made to confirm the rooftop location of each physical speech therapists.\n\nSource: [PA Physical Speech Therapy Facilities](https://opendataphilly.org/datasets/pa-doh-physical-speech-therapy-facilities/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -80.366718,
+          39.825159838,
+          -74.909085,
+          42.13181
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-01-16T18:01:55Z",
+          "2026-01-16T18:01:55Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "PA Physical Speech Therapy Facilities",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-01-16T18:01:55Z",
+      "table:row_count": 91,
+      "odp:content_hash": "842572814533060035865:91",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 13666,
+      "file:checksum": "12209400026823cf3a8b96f1427be344731905af2047a167fee7671fd846daf0da9a"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "pa_physical_speech_therapy (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 46911,
+      "file:checksum": "122090e8504692f2850bb49ff2bb3cad8fe4bc28fcdb1c2f6ce7ef1e68c85d7a2911"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,88 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pa_physical_speech_therapy.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 69463,
+      "file:checksum": "1220b61234fb6f603979722ffa082a5cf60f9aa152fa43c95f44274ebb41e86d01d4",
+      "title": "PA Physical Speech Therapy Facilities thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pa_physical_speech_therapy"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2026-01-16T18:01:55Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pa-doh-physical-speech-therapy-facilities/",
+  "table:columns": [
+    {
+      "name": "FID",
+      "type": "int32"
+    },
+    {
+      "name": "FACILITY_I",
+      "type": "string"
+    },
+    {
+      "name": "LONGITUDE",
+      "type": "double"
+    },
+    {
+      "name": "LATITUDE",
+      "type": "double"
+    },
+    {
+      "name": "FACILITY_U",
+      "type": "string"
+    },
+    {
+      "name": "GEOCODING_",
+      "type": "string"
+    },
+    {
+      "name": "NAME",
+      "type": "string"
+    },
+    {
+      "name": "SYREET",
+      "type": "string"
+    },
+    {
+      "name": "CITY",
+      "type": "string"
+    },
+    {
+      "name": "ZIP_CODE",
+      "type": "int32"
+    },
+    {
+      "name": "COUNTY",
+      "type": "string"
+    },
+    {
+      "name": "STATE",
+      "type": "string"
+    },
+    {
+      "name": "TELEPHONE",
+      "type": "string"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 91
 }

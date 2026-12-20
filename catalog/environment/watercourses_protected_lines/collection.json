@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Watercourses Designated for Protection (lines)",
   "description": "Hydrographic features included in Philadelphia Hydrology Map. This map was officially adopted by City Council as the official map of Philadelphia Watercourses Designated for Protection on September 13th, 2012. This collection mirrors the `Zoning_Hydrology_Line_2012` service of the dataset.\n\nSource: [Watercourses Designated for Protection](https://opendataphilly.org/datasets/pwd-watercourses-designated-for-protection/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2803040723,
+          39.8676462195,
+          -74.9557248968,
+          40.1331291184
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2018-10-10T15:14:28Z",
+          "2018-10-10T15:14:28Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Watercourses Designated for Protection (lines)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2018-10-10T15:14:28Z",
+      "table:row_count": 2052,
+      "odp:content_hash": "18777115932342820342364:2052",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 572926,
+      "file:checksum": "12206efda0f0abbdeb434ae69c8641e6716028ab25eae4471d7a9561368d3ca94087"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "watercourses_protected_lines (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 836533,
+      "file:checksum": "12209ce956b596228e640959504f37e0c123732ab18f2f38182f86f0313cc450399e"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,152 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./watercourses_protected_lines.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 108110,
+      "file:checksum": "12208ec4b53b1fde216b873d4a30795bbed3332ee55977becb69226771c743659965",
+      "title": "Watercourses Designated for Protection (lines) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "watercourses_protected_lines"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2018-10-10T15:14:28Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pwd-watercourses-designated-for-protection/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "CREEK_NAME",
+      "type": "string"
+    },
+    {
+      "name": "MUNI",
+      "type": "string"
+    },
+    {
+      "name": "COUNTY",
+      "type": "string"
+    },
+    {
+      "name": "WATERSHED",
+      "type": "string"
+    },
+    {
+      "name": "SUBSHED",
+      "type": "string"
+    },
+    {
+      "name": "LABEL",
+      "type": "string"
+    },
+    {
+      "name": "SEGMENT_ID",
+      "type": "string"
+    },
+    {
+      "name": "REACH_ID",
+      "type": "string"
+    },
+    {
+      "name": "INF1",
+      "type": "string"
+    },
+    {
+      "name": "INF2",
+      "type": "string"
+    },
+    {
+      "name": "INF3",
+      "type": "string"
+    },
+    {
+      "name": "INF4",
+      "type": "string"
+    },
+    {
+      "name": "INF_ID",
+      "type": "string"
+    },
+    {
+      "name": "SOURCE",
+      "type": "string"
+    },
+    {
+      "name": "GNIS_NAME",
+      "type": "string"
+    },
+    {
+      "name": "GNIS_ID",
+      "type": "string"
+    },
+    {
+      "name": "MON_ID",
+      "type": "string"
+    },
+    {
+      "name": "RESTORATION_ID",
+      "type": "string"
+    },
+    {
+      "name": "ORDER_SHREVE",
+      "type": "int16"
+    },
+    {
+      "name": "ORDER_STRAHLER",
+      "type": "int16"
+    },
+    {
+      "name": "UREACHID",
+      "type": "string"
+    },
+    {
+      "name": "FACILITYID",
+      "type": "string"
+    },
+    {
+      "name": "EDITOR",
+      "type": "string"
+    },
+    {
+      "name": "EDIT_DATE",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "NOTES",
+      "type": "string"
+    },
+    {
+      "name": "RIVERMILE",
+      "type": "double"
+    },
+    {
+      "name": "CLASS",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 2052
 }

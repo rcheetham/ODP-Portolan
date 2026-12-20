@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "OPS Anti Violence and Overdose Prevention Grants (awards)",
   "description": "This dataset represents anti-violence and overdose prevention grants administered by the Office of Public Safety. Data includes the program location and ZIP codes served. This collection mirrors the `ops_all_grant_awards_data` service of the dataset.\n\nSource: [OPS Anti Violence and Overdose Prevention Grants](https://opendataphilly.org/datasets/ops-anti-violence-and-overdose-prevention-grants/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2506737159,
+          39.8906483188,
+          -75.0351592967,
+          40.0802728226
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-06-15T21:38:37Z",
+          "2026-06-15T21:38:37Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "OPS Anti Violence and Overdose Prevention Grants (awards)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-06-15T21:38:37Z",
+      "table:row_count": 221,
+      "odp:content_hash": "2200620850682687610550:221",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 2,
+      "odp:emptied_geometries": 0,
+      "file:size": 29253,
+      "file:checksum": "122090d3c6bd64883ce8bdccbd51f9efc03bff0fda8c1581eae15c220b1a8fe5f30c"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "ops_grant_awards (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 142561,
+      "file:checksum": "1220d5478ecc7b92069d652cb6c320f27bfe7ca3eea1bd6018b5c38b14d6e80b2022"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,136 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./ops_grant_awards.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 196492,
+      "file:checksum": "122025990abfc4275f681f6a150fbdb93bbc9a3cd7b55f9453f3af9eb9b6851d668d",
+      "title": "OPS Anti Violence and Overdose Prevention Grants (awards) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "ops_grant_awards"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2026-06-15T21:38:37Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/ops-anti-violence-and-overdose-prevention-grants/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "id",
+      "type": "int32"
+    },
+    {
+      "name": "program_name",
+      "type": "string"
+    },
+    {
+      "name": "org_name",
+      "type": "string"
+    },
+    {
+      "name": "program_address",
+      "type": "string"
+    },
+    {
+      "name": "location_description",
+      "type": "string"
+    },
+    {
+      "name": "program_city",
+      "type": "string"
+    },
+    {
+      "name": "program_areas_served",
+      "type": "string"
+    },
+    {
+      "name": "program_zip",
+      "type": "int32"
+    },
+    {
+      "name": "center_city_zipcodes",
+      "type": "string"
+    },
+    {
+      "name": "north_philly_zipcodes",
+      "type": "string"
+    },
+    {
+      "name": "northeast_philly_zipcodes",
+      "type": "string"
+    },
+    {
+      "name": "northwest_philly_zipcodes",
+      "type": "string"
+    },
+    {
+      "name": "south_philly_zipcodes",
+      "type": "string"
+    },
+    {
+      "name": "southwest_philly_zipcodes",
+      "type": "string"
+    },
+    {
+      "name": "west_philly_zipcodes",
+      "type": "string"
+    },
+    {
+      "name": "grant_grouping",
+      "type": "string"
+    },
+    {
+      "name": "grant_type",
+      "type": "string"
+    },
+    {
+      "name": "status",
+      "type": "string"
+    },
+    {
+      "name": "start_award_date",
+      "type": "string"
+    },
+    {
+      "name": "end_award_date",
+      "type": "string"
+    },
+    {
+      "name": "grant_amount",
+      "type": "int32"
+    },
+    {
+      "name": "community_and_family_healing",
+      "type": "int32"
+    },
+    {
+      "name": "substance_use_prevention",
+      "type": "int32"
+    },
+    {
+      "name": "overdose_prevention",
+      "type": "int32"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 221
 }

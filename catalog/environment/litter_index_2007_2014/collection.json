@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "ARCHIVED: 2007-2015 Litter Index (2007 to 2014)",
   "description": "The datasets below have been archived and will not receive further updates, but remain available for reference. The up-to-date and more comprehensive Litter Index is available here and will be updated annually going forward. This collection mirrors the `Litter_Index_before_2015` service of the dataset.\n\nSource: [ARCHIVED: 2007-2015 Litter Index](https://opendataphilly.org/datasets/archived-2007-2015-litter-index/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2803067523,
+          39.867013444,
+          -74.9557485625,
+          40.1379348419
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2016-12-21T19:41:03Z",
+          "2016-12-21T19:41:03Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "ARCHIVED: 2007-2015 Litter Index (2007 to 2014)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2016-12-21T19:41:03Z",
+      "table:row_count": 111,
+      "odp:content_hash": "992496940603757045982:111",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 150455,
+      "file:checksum": "1220fec7e6ec69d607e912efb16335ecdc06a91c956715fabcff235a3cbec44b8d7b"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "litter_index_2007_2014 (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 100086,
+      "file:checksum": "1220c468b9264068ca5fb8c8d1fe48347daf8405586368fd1bb36b269fc89423d929"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,120 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./litter_index_2007_2014.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 231669,
+      "file:checksum": "12205a5a84309607490b2c3de9d86444229b3461eedbe7cb5fb437838a7d78df8d8a",
+      "title": "ARCHIVED: 2007-2015 Litter Index (2007 to 2014) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "litter_index_2007_2014"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2016-12-21T19:41:03Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/archived-2007-2015-litter-index/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "PD_DAY",
+      "type": "string"
+    },
+    {
+      "name": "PD",
+      "type": "int16"
+    },
+    {
+      "name": "COLLDAY",
+      "type": "string"
+    },
+    {
+      "name": "DIST_NUM",
+      "type": "double"
+    },
+    {
+      "name": "SCORE1207",
+      "type": "double"
+    },
+    {
+      "name": "SCORE0308",
+      "type": "double"
+    },
+    {
+      "name": "SCORE0708",
+      "type": "double"
+    },
+    {
+      "name": "SCORE1108",
+      "type": "double"
+    },
+    {
+      "name": "SCORE0309",
+      "type": "double"
+    },
+    {
+      "name": "SCORE1009",
+      "type": "double"
+    },
+    {
+      "name": "SCORE0410",
+      "type": "double"
+    },
+    {
+      "name": "SCORE0311",
+      "type": "double"
+    },
+    {
+      "name": "SCORE1011",
+      "type": "double"
+    },
+    {
+      "name": "SCORE0412",
+      "type": "double"
+    },
+    {
+      "name": "SCORE1012_PARTIAL",
+      "type": "double"
+    },
+    {
+      "name": "SCORE1112",
+      "type": "double"
+    },
+    {
+      "name": "SCORE0913",
+      "type": "double"
+    },
+    {
+      "name": "SCORE0614",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 111
 }

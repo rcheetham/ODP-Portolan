@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "ARCHIVED: 2007-2015 Litter Index (2015)",
   "description": "The datasets below have been archived and will not receive further updates, but remain available for reference. The up-to-date and more comprehensive Litter Index is available here and will be updated annually going forward. This collection mirrors the `Litter_Index` service of the dataset.\n\nSource: [ARCHIVED: 2007-2015 Litter Index](https://opendataphilly.org/datasets/archived-2007-2015-litter-index/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2803067522,
+          39.8670134438,
+          -74.9557485624,
+          40.1379348417
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2017-02-16T18:49:00Z",
+          "2017-02-16T18:49:00Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "ARCHIVED: 2007-2015 Litter Index (2015)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2017-02-16T18:49:00Z",
+      "table:row_count": 111,
+      "odp:content_hash": "950765459477601140007:111",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 144184,
+      "file:checksum": "122028b66c0ae92704af0967d333c4593754e66dd60e0f99b4643d1d1f54e30f916a"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "litter_index_2015 (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 68944,
+      "file:checksum": "12200abdc922f928b2acd56665eac1c8386fd0285401e47e8893ec00b4816f0238e6"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,52 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./litter_index_2015.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 231656,
+      "file:checksum": "12205c36acb7d62dd66f5a600e8267b7cbc8ba36375c8d4c586e609faa256174221c",
+      "title": "ARCHIVED: 2007-2015 Litter Index (2015) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "litter_index_2015"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2017-02-16T18:49:00Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/archived-2007-2015-litter-index/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "SCORE",
+      "type": "float"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 111
 }

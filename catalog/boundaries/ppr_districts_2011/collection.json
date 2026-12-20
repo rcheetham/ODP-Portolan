@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Parks & Recreation Districts (2011)",
   "description": "Polygon boundaries of Philadelphia Parks and Recreation (PPR) operational districts as established by PPR's GIS staff and reviewed, revised, and approved by PPR's executive staff. These boundaries were revised from boundaries that were in place in prior years. This collection mirrors the `PPR_Districts_2011` service of the dataset.\n\nSource: [Parks & Recreation Districts](https://opendataphilly.org/datasets/parks-recreation-districts/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2836787755,
+          39.8670120462,
+          -74.9558243186,
+          40.138002022
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2022-11-17T20:43:14Z",
+          "2022-11-17T20:43:14Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Parks & Recreation Districts (2011)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2022-11-17T20:43:14Z",
+      "table:row_count": 8,
+      "odp:content_hash": "81075817336973243107:8",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 63994,
+      "file:checksum": "1220de3d9b89d17b210451a6c80be02941d7fedc52209f794813ac46ee476985903c"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "ppr_districts_2011 (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 23668,
+      "file:checksum": "122002d2d479f9a5c39ffebddafc61b0a7d5b7900b8d6ecc211c743a47124925e755"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,60 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./ppr_districts_2011.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 212422,
+      "file:checksum": "122009a92f27ff04b6701700c090b8c925add23022a089b62916879dccb946b0cc45",
+      "title": "Parks & Recreation Districts (2011) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "ppr_districts_2011"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2022-11-17T20:43:14Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/parks-recreation-districts/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "DISTRICT",
+      "type": "string"
+    },
+    {
+      "name": "REGION",
+      "type": "string"
+    },
+    {
+      "name": "REGIONS",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 8
 }

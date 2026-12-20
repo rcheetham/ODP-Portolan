@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Green Stormwater Infrastructure Planning Districts",
   "description": "District planning areas for Green City, Clean Waters stormwater management strategic planning.\n\nSource: [Green Stormwater Infrastructure Planning Districts](https://opendataphilly.org/datasets/pwd-green-stormwater-infrastructure-planning-districts/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2791691313,
+          39.891108738,
+          -75.0048177803,
+          40.0827148382
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-05-16T20:03:18Z",
+          "2025-05-16T20:03:18Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Green Stormwater Infrastructure Planning Districts",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2025-05-16T20:03:18Z",
+      "table:row_count": 16,
+      "odp:content_hash": "138773450983242383535:16",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 112549,
+      "file:checksum": "1220cd14f70b6c470735f665a1c1f94bc8580a47a601d793d06fac199efe77acd6c9"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "pwd_gsi_planning_districts (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 62097,
+      "file:checksum": "1220b483f7a1ec43f20a6a43cb05c247ce2e1988714092f990dc70f0a19a8ba57c67"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,92 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pwd_gsi_planning_districts.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 199479,
+      "file:checksum": "1220e2ab5bae6b786ab78c0a1dbcb54f1cad1b908f85ae21d9a227c83a13ebb9d0bb",
+      "title": "Green Stormwater Infrastructure Planning Districts thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pwd_gsi_planning_districts"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2025-05-16T20:03:18Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pwd-green-stormwater-infrastructure-planning-districts/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "gsiip_district",
+      "type": "string"
+    },
+    {
+      "name": "pcpc_district",
+      "type": "string"
+    },
+    {
+      "name": "public_acres",
+      "type": "double"
+    },
+    {
+      "name": "private_acres",
+      "type": "double"
+    },
+    {
+      "name": "council_districts",
+      "type": "string"
+    },
+    {
+      "name": "pub_imp_acres",
+      "type": "double"
+    },
+    {
+      "name": "priv_imp_acres",
+      "type": "double"
+    },
+    {
+      "name": "total_imp_acres",
+      "type": "double"
+    },
+    {
+      "name": "percent_imp",
+      "type": "double"
+    },
+    {
+      "name": "acres",
+      "type": "double"
+    },
+    {
+      "name": "globalid",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 16
 }

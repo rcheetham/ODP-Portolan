@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PA Psychiatric Residential Treatment Facilities",
   "description": "The PA Psychiatric Residential Treatment Facilities dataset includes facilities that provide out-of-home psychiatric care to children, adolescents, and young adults in a non-hospital, highly structured setting. When possible, efforts were made to confirm the rooftop location of each psychiatric residential treatment facility.\n\nSource: [PA Psychiatric Residential Treatment Facilities](https://opendataphilly.org/datasets/pa-doh-psychiatric-residential-treatment-facilities/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -80.170689156,
+          39.749497,
+          -75.155472,
+          42.161621
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-01-16T18:01:55Z",
+          "2026-01-16T18:01:55Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "PA Psychiatric Residential Treatment Facilities",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-01-16T18:01:55Z",
+      "table:row_count": 67,
+      "odp:content_hash": "632902822106751595264:67",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 3,
+      "file:size": 8369,
+      "file:checksum": "12202c5025307a11b57a9db22ea7f0a04de0c31af5ec43f92bf5dbf9eb1599518fc2"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "pa_psychiatric_residential_treatment (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 74385,
+      "file:checksum": "12207f27dc1806dcebba9be08487761c5e3805e6eb20e9a48e140fbec7bb373a9d15"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,84 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pa_psychiatric_residential_treatment.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 121261,
+      "file:checksum": "12207f3d1662d72d0f5a2ef989ef5cfc93910ae6e249a13f6695f96ed4a6d107b55c",
+      "title": "PA Psychiatric Residential Treatment Facilities thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pa_psychiatric_residential_treatment"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2026-01-16T18:01:55Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pa-doh-psychiatric-residential-treatment-facilities/",
+  "table:columns": [
+    {
+      "name": "FID",
+      "type": "int32"
+    },
+    {
+      "name": "ID_NUMBER",
+      "type": "string"
+    },
+    {
+      "name": "LONGITUDE",
+      "type": "double"
+    },
+    {
+      "name": "LATITUDE",
+      "type": "double"
+    },
+    {
+      "name": "CERTAINTY",
+      "type": "string"
+    },
+    {
+      "name": "NAME",
+      "type": "string"
+    },
+    {
+      "name": "ADDRESS",
+      "type": "string"
+    },
+    {
+      "name": "CITY",
+      "type": "string"
+    },
+    {
+      "name": "STATE",
+      "type": "string"
+    },
+    {
+      "name": "ZIP_CODE",
+      "type": "int32"
+    },
+    {
+      "name": "COUNTY",
+      "type": "string"
+    },
+    {
+      "name": "TELEPHONE",
+      "type": "string"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 67
 }

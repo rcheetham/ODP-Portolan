@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PA Medical Marijuana Dispensaries",
   "description": "The PA Medical Marijuana Dispensaries dataset includes facilities where medical marijuana is dispensed. When possible, efforts were made to confirm the rooftop location of each medical marijuana dispensary.\n\nSource: [PA Medical Marijuana Dispensaries](https://opendataphilly.org/datasets/pa-doh-medical-marijuana-dispensaries/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -80.4574944797,
+          39.79088804,
+          -74.8871627897,
+          42.1104469004
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-06-16T16:06:48Z",
+          "2026-06-16T16:06:48Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "PA Medical Marijuana Dispensaries",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-06-16T16:06:48Z",
+      "table:row_count": 181,
+      "odp:content_hash": "1733454058970865234512:181",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 21442,
+      "file:checksum": "1220aad7c00e90fb76f851d45bf4ed1f626035ebc1bc7ac026a4c9aa0a5b723773d4"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "pa_medical_marijuana_dispensaries (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 109215,
+      "file:checksum": "12202f5f5983d1e33abb4aa08fab110cacf5ec0027d2c2d1cbe77fb12fa7a55bec28"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,76 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pa_medical_marijuana_dispensaries.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 74764,
+      "file:checksum": "12204dbd13706dc665524b2d18943ee0293e5fb1a031bffbda3150e5de94a6248b73",
+      "title": "PA Medical Marijuana Dispensaries thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pa_medical_marijuana_dispensaries"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2026-06-16T16:06:48Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pa-doh-medical-marijuana-dispensaries/",
+  "table:columns": [
+    {
+      "name": "FACILITY_N",
+      "type": "string"
+    },
+    {
+      "name": "LONGITUDE",
+      "type": "double"
+    },
+    {
+      "name": "LATITUDE",
+      "type": "double"
+    },
+    {
+      "name": "FACILITY_U",
+      "type": "string"
+    },
+    {
+      "name": "GEOCODING_",
+      "type": "string"
+    },
+    {
+      "name": "STREET",
+      "type": "string"
+    },
+    {
+      "name": "TELEPHONE_",
+      "type": "string"
+    },
+    {
+      "name": "OPENED_ON",
+      "type": "string"
+    },
+    {
+      "name": "CITY",
+      "type": "string"
+    },
+    {
+      "name": "ZIP_CODE",
+      "type": "string"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 181
 }

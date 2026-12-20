@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PA Municipality Boundaries",
   "description": "Boundaries of municipalities within Pennsylvania as delineated for the PennDOT Type 10 general highway maps. Additional information comes from the Pennsylvania Bureau of Municipal Services.\n\nSource: [PA Municipality Boundaries](https://opendataphilly.org/datasets/pa-dot-municipality-boundaries/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -80.5193850783,
+          39.7198192956,
+          -74.6895606821,
+          42.2693497834
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-14T23:13:16Z",
+          "2026-12-14T23:13:16Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "PA Municipality Boundaries",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-12-14T23:13:16Z",
+      "table:row_count": 2567,
+      "odp:content_hash": "23569262326062135749229:2567",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 1,
+      "odp:emptied_geometries": 0,
+      "file:size": 10527541,
+      "file:checksum": "1220e2b1b7932db2e8f866047d708f43513f9bc7710b4bb9b8e6461b2255faef5a34"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "pa_municipalities (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 7726762,
+      "file:checksum": "12204144a3cd5a1190a87a7e65c01ae07eacfcf0070225e0599d497c4d16bc0b518e"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,172 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pa_municipalities.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 271488,
+      "file:checksum": "1220f0360dd508ff056284bf0ca7b86a27775ab2d16322964aa500887d6d4eacb920",
+      "title": "PA Municipality Boundaries thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pa_municipalities"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2026-12-14T23:13:16Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pa-dot-municipality-boundaries/",
+  "table:columns": [
+    {
+      "name": "FID",
+      "type": "int32"
+    },
+    {
+      "name": "MSLINK",
+      "type": "int32"
+    },
+    {
+      "name": "COUNTY",
+      "type": "string"
+    },
+    {
+      "name": "MUNICIPAL_",
+      "type": "string"
+    },
+    {
+      "name": "MUNICIPAL1",
+      "type": "string"
+    },
+    {
+      "name": "FIPS_MUN_C",
+      "type": "string"
+    },
+    {
+      "name": "FED_AID_UR",
+      "type": "string"
+    },
+    {
+      "name": "FIPS_COUNT",
+      "type": "string"
+    },
+    {
+      "name": "FIPS_AREA_",
+      "type": "string"
+    },
+    {
+      "name": "FIPS_AREA1",
+      "type": "string"
+    },
+    {
+      "name": "FIPS_SQ_MI",
+      "type": "double"
+    },
+    {
+      "name": "FED_ID_NUM",
+      "type": "string"
+    },
+    {
+      "name": "CLASS_OF_M",
+      "type": "string"
+    },
+    {
+      "name": "ANSI_CODE",
+      "type": "string"
+    },
+    {
+      "name": "COUNTY_NAM",
+      "type": "string"
+    },
+    {
+      "name": "DCED_ID",
+      "type": "string"
+    },
+    {
+      "name": "DISTRICT_N",
+      "type": "string"
+    },
+    {
+      "name": "GEOID",
+      "type": "string"
+    },
+    {
+      "name": "FIPS_STATE",
+      "type": "string"
+    },
+    {
+      "name": "GNIS_PPL",
+      "type": "int64"
+    },
+    {
+      "name": "PLANNING_P",
+      "type": "string"
+    },
+    {
+      "name": "CTY_MUN_CO",
+      "type": "string"
+    },
+    {
+      "name": "FIPS_MUN_P",
+      "type": "int32"
+    },
+    {
+      "name": "FIPS_MUN_1",
+      "type": "int32"
+    },
+    {
+      "name": "PSD_CODE",
+      "type": "string"
+    },
+    {
+      "name": "PSD_CODE_2",
+      "type": "string"
+    },
+    {
+      "name": "PSD_CODE_3",
+      "type": "string"
+    },
+    {
+      "name": "GIS_UPDATE",
+      "type": "string"
+    },
+    {
+      "name": "GIS_GEOMET",
+      "type": "int64"
+    },
+    {
+      "name": "GPID",
+      "type": "int32"
+    },
+    {
+      "name": "AREA",
+      "type": "int32"
+    },
+    {
+      "name": "LEN",
+      "type": "int32"
+    },
+    {
+      "name": "Shape_Leng",
+      "type": "double"
+    },
+    {
+      "name": "Shape_Area",
+      "type": "double"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 2567
 }

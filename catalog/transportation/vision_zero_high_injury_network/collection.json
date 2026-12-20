@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Vision Zero High Injury Network",
   "description": "This data contains the High Injury Network. It is derived using spatial data analysis of crash data from the Pennsylvania Department of Transportation.\n\nSource: [Vision Zero High Injury Network](https://opendataphilly.org/datasets/vision-zero-high-injury-network/) on OpenDataPhilly.",
@@ -39,18 +40,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2585695401,
+          39.8837292858,
+          -74.9587628842,
+          40.1330886685
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-12-10T17:29:32Z",
+          "2025-12-10T17:29:32Z"
         ]
       ]
     }
@@ -113,7 +114,17 @@
       "title": "Vision Zero High Injury Network",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2025-12-10T17:29:32Z",
+      "table:row_count": 162,
+      "odp:content_hash": "1488833267596626169750:162",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 120887,
+      "file:checksum": "1220c5766c8424680320446bc1079e293357f9c535f75443ce224e960e576d9f87ab"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -130,7 +141,9 @@
       "title": "vision_zero_high_injury_network (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 169716,
+      "file:checksum": "122086e75ccb57465f835b493670af2f0aa112bbb2c7fa0beaa84f9e586713ec8023"
     },
     "documentation": {
       "href": "./README.md",
@@ -138,10 +151,52 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./vision_zero_high_injury_network.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 236110,
+      "file:checksum": "1220bc9d8f511612a9189ffe5c0e7abe97d260e43bb041745cca2dcd5c4f04c233fb",
+      "title": "Vision Zero High Injury Network thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "vision_zero_high_injury_network"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2025-12-10T17:29:32Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/vision-zero-high-injury-network/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "stname",
+      "type": "string"
+    },
+    {
+      "name": "length_ft",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 162
 }

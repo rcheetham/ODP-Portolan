@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Large Building Energy Benchmarking Data (not reported 2024)",
   "description": "This dataset contains annual building and performance data for those properties required to report. Property data is pulled from the Office of Property Assessment. This collection mirrors the `properties_not_reported_2024` service of the dataset.\n\nSource: [Large Building Energy Benchmarking Data](https://opendataphilly.org/datasets/large-building-energy-benchmarking-data/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2640853913,
+          39.8851506597,
+          -74.959365766,
+          40.1292574267
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-09-23T16:27:52Z",
+          "2026-09-23T16:27:52Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Large Building Energy Benchmarking Data (not reported 2024)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-09-23T16:27:52Z",
+      "table:row_count": 717,
+      "odp:content_hash": "6586449117901616583054:717",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 62308,
+      "file:checksum": "12208fde51115b4c2df82f8f24871baf4b12fca288c5cf2995f18dc6e2516fc8412e"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "energy_benchmarking_not_reported_2024 (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 503972,
+      "file:checksum": "122015d397d96e8777aa674cdf2a14381bf32238afaa3466b8ecce9069760c607910"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,84 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./energy_benchmarking_not_reported_2024.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 231530,
+      "file:checksum": "12206683cc1d0b74fa493b0bd5f039a0fa4fcf5766edfc3dc587e67670bb9e55ceae",
+      "title": "Large Building Energy Benchmarking Data (not reported 2024) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "energy_benchmarking_not_reported_2024"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2026-09-23T16:27:52Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/large-building-energy-benchmarking-data/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "x",
+      "type": "double"
+    },
+    {
+      "name": "y",
+      "type": "double"
+    },
+    {
+      "name": "y_lat",
+      "type": "string"
+    },
+    {
+      "name": "x_lon",
+      "type": "string"
+    },
+    {
+      "name": "opa_number",
+      "type": "string"
+    },
+    {
+      "name": "address_line_1",
+      "type": "string"
+    },
+    {
+      "name": "zip_code",
+      "type": "int32"
+    },
+    {
+      "name": "opa_square_footage",
+      "type": "int32"
+    },
+    {
+      "name": "compliance_type",
+      "type": "string"
+    },
+    {
+      "name": "benchmarking_status",
+      "type": "string"
+    },
+    {
+      "name": "data_year",
+      "type": "int64"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 717
 }

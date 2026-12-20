@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Crashes data (2020 to 2024)",
   "description": "This data set contains crash data for many years from the Pennsylvania Department of Transportation (Penn DOT). This is a subset of the annual Crash Data compiled and released by Penn DOT for the entire state. This collection mirrors the `collision_crash_2020_2024` service of the dataset.\n\nSource: [Crashes data](https://opendataphilly.org/datasets/crashes/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2791698094,
+          39.0000079142,
+          -74.0000013471,
+          40.1372701074
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-09-30T17:46:53Z",
+          "2025-09-30T17:46:53Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Crashes data (2020 to 2024)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2025-09-30T17:46:53Z",
+      "table:row_count": 36303,
+      "odp:content_hash": "334558481688983314157568:36303",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 2381219,
+      "file:checksum": "12204246252b6fd34d0450a76044baf9664a6e51e336f027e888a01515274a6b6cb6"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "crashes_2020_2024 (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 41232587,
+      "file:checksum": "122030cca0d7242fc3c61da4a8a27220b23935433a062073ae77d277c33155f38fe9"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,952 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./crashes_2020_2024.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 149363,
+      "file:checksum": "12205570aaa290ccfc149ce3003434e922d9c2539197b03515bf1d777062602a49b4",
+      "title": "Crashes data (2020 to 2024) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "crashes_2020_2024"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2025-09-30T17:46:53Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/crashes/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "crn",
+      "type": "double"
+    },
+    {
+      "name": "arrival_tm",
+      "type": "string"
+    },
+    {
+      "name": "automobile_count",
+      "type": "double"
+    },
+    {
+      "name": "belted_death_count",
+      "type": "double"
+    },
+    {
+      "name": "belted_susp_serious_inj_count",
+      "type": "double"
+    },
+    {
+      "name": "bicycle_count",
+      "type": "double"
+    },
+    {
+      "name": "bicycle_death_count",
+      "type": "double"
+    },
+    {
+      "name": "bicycle_susp_serious_inj_count",
+      "type": "double"
+    },
+    {
+      "name": "bus_count",
+      "type": "double"
+    },
+    {
+      "name": "chldpas_death_count",
+      "type": "double"
+    },
+    {
+      "name": "chldpas_susp_serious_inj_count",
+      "type": "double"
+    },
+    {
+      "name": "collision_type",
+      "type": "double"
+    },
+    {
+      "name": "comm_veh_count",
+      "type": "double"
+    },
+    {
+      "name": "cons_zone_spd_lim",
+      "type": "double"
+    },
+    {
+      "name": "county",
+      "type": "double"
+    },
+    {
+      "name": "crash_month",
+      "type": "double"
+    },
+    {
+      "name": "crash_year",
+      "type": "double"
+    },
+    {
+      "name": "day_of_week",
+      "type": "double"
+    },
+    {
+      "name": "dec_latitude",
+      "type": "double"
+    },
+    {
+      "name": "dec_longitude",
+      "type": "double"
+    },
+    {
+      "name": "dispatch_tm",
+      "type": "string"
+    },
+    {
+      "name": "district",
+      "type": "double"
+    },
+    {
+      "name": "driver_count_16yr",
+      "type": "double"
+    },
+    {
+      "name": "driver_count_17yr",
+      "type": "double"
+    },
+    {
+      "name": "driver_count_18yr",
+      "type": "double"
+    },
+    {
+      "name": "driver_count_19yr",
+      "type": "double"
+    },
+    {
+      "name": "driver_count_20yr",
+      "type": "double"
+    },
+    {
+      "name": "driver_count_50_64yr",
+      "type": "double"
+    },
+    {
+      "name": "driver_count_65_74yr",
+      "type": "double"
+    },
+    {
+      "name": "driver_count_75plus",
+      "type": "double"
+    },
+    {
+      "name": "est_hrs_closed",
+      "type": "double"
+    },
+    {
+      "name": "fatal_count",
+      "type": "double"
+    },
+    {
+      "name": "heavy_truck_count",
+      "type": "double"
+    },
+    {
+      "name": "horse_buggy_count",
+      "type": "double"
+    },
+    {
+      "name": "hour_of_day",
+      "type": "string"
+    },
+    {
+      "name": "illumination",
+      "type": "string"
+    },
+    {
+      "name": "injury_count",
+      "type": "double"
+    },
+    {
+      "name": "intersection_related_x",
+      "type": "string"
+    },
+    {
+      "name": "intersect_type",
+      "type": "double"
+    },
+    {
+      "name": "lane_closed",
+      "type": "string"
+    },
+    {
+      "name": "latitude",
+      "type": "string"
+    },
+    {
+      "name": "ln_close_dir",
+      "type": "double"
+    },
+    {
+      "name": "location_type",
+      "type": "double"
+    },
+    {
+      "name": "longitude",
+      "type": "string"
+    },
+    {
+      "name": "max_severity_level",
+      "type": "double"
+    },
+    {
+      "name": "mcycle_death_count",
+      "type": "double"
+    },
+    {
+      "name": "mcycle_susp_serious_inj_count",
+      "type": "double"
+    },
+    {
+      "name": "motorcycle_count",
+      "type": "double"
+    },
+    {
+      "name": "municipality",
+      "type": "double"
+    },
+    {
+      "name": "nonmotr_count",
+      "type": "double"
+    },
+    {
+      "name": "nonmotr_death_count",
+      "type": "double"
+    },
+    {
+      "name": "nonmotr_susp_serious_inj_count",
+      "type": "double"
+    },
+    {
+      "name": "ntfy_hiwy_maint",
+      "type": "string"
+    },
+    {
+      "name": "ped_count",
+      "type": "double"
+    },
+    {
+      "name": "ped_death_count",
+      "type": "double"
+    },
+    {
+      "name": "ped_susp_serious_inj_count",
+      "type": "double"
+    },
+    {
+      "name": "person_count",
+      "type": "double"
+    },
+    {
+      "name": "police_agcy",
+      "type": "string"
+    },
+    {
+      "name": "possible_inj_count",
+      "type": "double"
+    },
+    {
+      "name": "rdwy_surf_type_cd",
+      "type": "double"
+    },
+    {
+      "name": "relation_to_road",
+      "type": "double"
+    },
+    {
+      "name": "roadway_cleared",
+      "type": "double"
+    },
+    {
+      "name": "road_condition",
+      "type": "double"
+    },
+    {
+      "name": "sch_bus_ind",
+      "type": "string"
+    },
+    {
+      "name": "sch_zone_ind",
+      "type": "string"
+    },
+    {
+      "name": "secondary_crash",
+      "type": "string"
+    },
+    {
+      "name": "small_truck_count",
+      "type": "double"
+    },
+    {
+      "name": "spec_juris_cd",
+      "type": "double"
+    },
+    {
+      "name": "susp_minor_inj_count",
+      "type": "double"
+    },
+    {
+      "name": "susp_serious_inj_count",
+      "type": "double"
+    },
+    {
+      "name": "suv_count",
+      "type": "double"
+    },
+    {
+      "name": "tcd_func_cd",
+      "type": "double"
+    },
+    {
+      "name": "tcd_type",
+      "type": "double"
+    },
+    {
+      "name": "tfc_detour_ind",
+      "type": "string"
+    },
+    {
+      "name": "time_of_day",
+      "type": "string"
+    },
+    {
+      "name": "total_units",
+      "type": "double"
+    },
+    {
+      "name": "tot_inj_count",
+      "type": "double"
+    },
+    {
+      "name": "unbelted_occ_count",
+      "type": "double"
+    },
+    {
+      "name": "unb_death_count",
+      "type": "double"
+    },
+    {
+      "name": "unb_susp_serious_inj_count",
+      "type": "double"
+    },
+    {
+      "name": "unk_inj_deg_count",
+      "type": "double"
+    },
+    {
+      "name": "unk_inj_per_count",
+      "type": "double"
+    },
+    {
+      "name": "urban_rural",
+      "type": "double"
+    },
+    {
+      "name": "van_count",
+      "type": "double"
+    },
+    {
+      "name": "vehicle_count",
+      "type": "double"
+    },
+    {
+      "name": "weather1",
+      "type": "string"
+    },
+    {
+      "name": "weather2",
+      "type": "string"
+    },
+    {
+      "name": "workers_pres",
+      "type": "string"
+    },
+    {
+      "name": "work_zone_ind",
+      "type": "string"
+    },
+    {
+      "name": "work_zone_loc",
+      "type": "double"
+    },
+    {
+      "name": "work_zone_type",
+      "type": "double"
+    },
+    {
+      "name": "wz_close_detour",
+      "type": "string"
+    },
+    {
+      "name": "wz_flagger",
+      "type": "string"
+    },
+    {
+      "name": "wz_law_offcr_ind",
+      "type": "string"
+    },
+    {
+      "name": "wz_ln_closure",
+      "type": "string"
+    },
+    {
+      "name": "wz_moving",
+      "type": "string"
+    },
+    {
+      "name": "wz_other",
+      "type": "string"
+    },
+    {
+      "name": "wz_shlder_mdn",
+      "type": "string"
+    },
+    {
+      "name": "wz_workers_inj_killed",
+      "type": "string"
+    },
+    {
+      "name": "aggressive_driving",
+      "type": "double"
+    },
+    {
+      "name": "alcohol_related",
+      "type": "double"
+    },
+    {
+      "name": "angle_crash",
+      "type": "double"
+    },
+    {
+      "name": "atv",
+      "type": "double"
+    },
+    {
+      "name": "atv_route",
+      "type": "double"
+    },
+    {
+      "name": "backup_congestion",
+      "type": "double"
+    },
+    {
+      "name": "backup_nonrecurring",
+      "type": "double"
+    },
+    {
+      "name": "backup_prior",
+      "type": "double"
+    },
+    {
+      "name": "bicycle",
+      "type": "double"
+    },
+    {
+      "name": "cell_phone",
+      "type": "double"
+    },
+    {
+      "name": "child_passenger",
+      "type": "double"
+    },
+    {
+      "name": "comm_vehicle",
+      "type": "double"
+    },
+    {
+      "name": "core_network",
+      "type": "double"
+    },
+    {
+      "name": "cross_median",
+      "type": "double"
+    },
+    {
+      "name": "curved_road",
+      "type": "double"
+    },
+    {
+      "name": "curve_dvr_error",
+      "type": "double"
+    },
+    {
+      "name": "deer_related",
+      "type": "double"
+    },
+    {
+      "name": "distracted",
+      "type": "double"
+    },
+    {
+      "name": "drinking_driver",
+      "type": "double"
+    },
+    {
+      "name": "driver_16yr",
+      "type": "double"
+    },
+    {
+      "name": "driver_17yr",
+      "type": "double"
+    },
+    {
+      "name": "driver_18yr",
+      "type": "double"
+    },
+    {
+      "name": "driver_19yr",
+      "type": "double"
+    },
+    {
+      "name": "driver_20yr",
+      "type": "double"
+    },
+    {
+      "name": "driver_50_64yr",
+      "type": "double"
+    },
+    {
+      "name": "driver_65_74yr",
+      "type": "double"
+    },
+    {
+      "name": "driver_75plus",
+      "type": "double"
+    },
+    {
+      "name": "drugged_driver",
+      "type": "double"
+    },
+    {
+      "name": "drug_related",
+      "type": "double"
+    },
+    {
+      "name": "fatal",
+      "type": "double"
+    },
+    {
+      "name": "fatal_or_susp_serious_inj",
+      "type": "double"
+    },
+    {
+      "name": "fatigue_asleep",
+      "type": "double"
+    },
+    {
+      "name": "federal_aid_route",
+      "type": "double"
+    },
+    {
+      "name": "fire_in_vehicle",
+      "type": "double"
+    },
+    {
+      "name": "hazardous_truck",
+      "type": "double"
+    },
+    {
+      "name": "hit_barrier",
+      "type": "double"
+    },
+    {
+      "name": "hit_bridge",
+      "type": "double"
+    },
+    {
+      "name": "hit_deer",
+      "type": "double"
+    },
+    {
+      "name": "hit_embankment",
+      "type": "double"
+    },
+    {
+      "name": "hit_fixed_object",
+      "type": "double"
+    },
+    {
+      "name": "hit_gdrail",
+      "type": "double"
+    },
+    {
+      "name": "hit_gdrail_end",
+      "type": "double"
+    },
+    {
+      "name": "hit_parked_vehicle",
+      "type": "double"
+    },
+    {
+      "name": "hit_pole",
+      "type": "double"
+    },
+    {
+      "name": "hit_roadway_equipment",
+      "type": "double"
+    },
+    {
+      "name": "hit_run",
+      "type": "double"
+    },
+    {
+      "name": "hit_temp_construction_barrier",
+      "type": "double"
+    },
+    {
+      "name": "hit_traffic_island",
+      "type": "double"
+    },
+    {
+      "name": "hit_tree_shrub",
+      "type": "double"
+    },
+    {
+      "name": "hit_utility_pole",
+      "type": "double"
+    },
+    {
+      "name": "horse_buggy",
+      "type": "double"
+    },
+    {
+      "name": "ho_oppdir_sdswp",
+      "type": "double"
+    },
+    {
+      "name": "hvy_truck_related",
+      "type": "double"
+    },
+    {
+      "name": "icy_road",
+      "type": "double"
+    },
+    {
+      "name": "illegal_drug_related",
+      "type": "double"
+    },
+    {
+      "name": "illumination_dark",
+      "type": "double"
+    },
+    {
+      "name": "impaired_driver",
+      "type": "double"
+    },
+    {
+      "name": "impaired_nonmotorist",
+      "type": "double"
+    },
+    {
+      "name": "injury",
+      "type": "double"
+    },
+    {
+      "name": "injury_or_fatal",
+      "type": "double"
+    },
+    {
+      "name": "intersection",
+      "type": "double"
+    },
+    {
+      "name": "intersection_related_y",
+      "type": "double"
+    },
+    {
+      "name": "interstate",
+      "type": "double"
+    },
+    {
+      "name": "lane_departure",
+      "type": "double"
+    },
+    {
+      "name": "left_turn",
+      "type": "double"
+    },
+    {
+      "name": "limit_65mph",
+      "type": "double"
+    },
+    {
+      "name": "limit_70mph",
+      "type": "double"
+    },
+    {
+      "name": "local_road",
+      "type": "double"
+    },
+    {
+      "name": "local_road_only",
+      "type": "double"
+    },
+    {
+      "name": "marijuana_drugged_driver",
+      "type": "double"
+    },
+    {
+      "name": "marijuana_related",
+      "type": "double"
+    },
+    {
+      "name": "mature_driver",
+      "type": "double"
+    },
+    {
+      "name": "mc_drinking_driver",
+      "type": "double"
+    },
+    {
+      "name": "motorcycle",
+      "type": "double"
+    },
+    {
+      "name": "multiple_vehicle",
+      "type": "double"
+    },
+    {
+      "name": "nhtsa_agg_driving",
+      "type": "double"
+    },
+    {
+      "name": "non_intersection",
+      "type": "double"
+    },
+    {
+      "name": "no_clearance",
+      "type": "double"
+    },
+    {
+      "name": "opioid_related",
+      "type": "double"
+    },
+    {
+      "name": "other_freeway_expressway",
+      "type": "double"
+    },
+    {
+      "name": "overturned",
+      "type": "double"
+    },
+    {
+      "name": "pedestrian",
+      "type": "double"
+    },
+    {
+      "name": "phantom_vehicle",
+      "type": "double"
+    },
+    {
+      "name": "possible_injury",
+      "type": "double"
+    },
+    {
+      "name": "property_damage_only",
+      "type": "double"
+    },
+    {
+      "name": "psp_reported",
+      "type": "double"
+    },
+    {
+      "name": "ramp",
+      "type": "double"
+    },
+    {
+      "name": "ramp_segment",
+      "type": "double"
+    },
+    {
+      "name": "ramp_terminal",
+      "type": "double"
+    },
+    {
+      "name": "rear_end",
+      "type": "double"
+    },
+    {
+      "name": "roundabout",
+      "type": "double"
+    },
+    {
+      "name": "running_red_lt",
+      "type": "double"
+    },
+    {
+      "name": "running_stop_sign",
+      "type": "double"
+    },
+    {
+      "name": "rural",
+      "type": "double"
+    },
+    {
+      "name": "school_bus",
+      "type": "double"
+    },
+    {
+      "name": "school_bus_related",
+      "type": "double"
+    },
+    {
+      "name": "school_bus_unit",
+      "type": "double"
+    },
+    {
+      "name": "school_zone",
+      "type": "double"
+    },
+    {
+      "name": "shldr_related",
+      "type": "double"
+    },
+    {
+      "name": "signalized_int",
+      "type": "double"
+    },
+    {
+      "name": "single_vehicle",
+      "type": "double"
+    },
+    {
+      "name": "snowmobile",
+      "type": "double"
+    },
+    {
+      "name": "snow_slush_road",
+      "type": "double"
+    },
+    {
+      "name": "speeding",
+      "type": "double"
+    },
+    {
+      "name": "speeding_related",
+      "type": "double"
+    },
+    {
+      "name": "speed_change_lane",
+      "type": "double"
+    },
+    {
+      "name": "state_road",
+      "type": "double"
+    },
+    {
+      "name": "stop_controlled_int",
+      "type": "double"
+    },
+    {
+      "name": "sudden_deer",
+      "type": "double"
+    },
+    {
+      "name": "suspected_minor_injury",
+      "type": "double"
+    },
+    {
+      "name": "suspected_serious_injury",
+      "type": "double"
+    },
+    {
+      "name": "sv_run_off_rd",
+      "type": "double"
+    },
+    {
+      "name": "tailgating",
+      "type": "double"
+    },
+    {
+      "name": "train",
+      "type": "double"
+    },
+    {
+      "name": "train_trolley",
+      "type": "double"
+    },
+    {
+      "name": "trolley",
+      "type": "double"
+    },
+    {
+      "name": "turnpike",
+      "type": "double"
+    },
+    {
+      "name": "unbelted",
+      "type": "double"
+    },
+    {
+      "name": "underage_drnk_drv",
+      "type": "double"
+    },
+    {
+      "name": "unlicensed",
+      "type": "double"
+    },
+    {
+      "name": "unsignalized_int",
+      "type": "double"
+    },
+    {
+      "name": "urban",
+      "type": "double"
+    },
+    {
+      "name": "vehicle_failure",
+      "type": "double"
+    },
+    {
+      "name": "vehicle_towed",
+      "type": "double"
+    },
+    {
+      "name": "vulnerable_road_user",
+      "type": "double"
+    },
+    {
+      "name": "vulnerable_road_user_fatal",
+      "type": "double"
+    },
+    {
+      "name": "wet_road",
+      "type": "double"
+    },
+    {
+      "name": "work_zone",
+      "type": "double"
+    },
+    {
+      "name": "young_driver",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 36303
 }

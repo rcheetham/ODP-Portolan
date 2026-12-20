@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Water Department Grants Disbursed",
   "description": "Collection Process: This data set reflects the recipients, award amounts, and project sites for grant money disbursed by the Philadelphia Water Department. It includes the Stormwater Management Incentive Program, the Soak It Up!\n\nSource: [Water Department Grants Disbursed](https://opendataphilly.org/datasets/pwd-water-department-grants-disbursed/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2460914138,
+          39.9127110617,
+          -75.0837824137,
+          40.0190384445
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-09-29T21:08:09Z",
+          "2026-09-29T21:08:09Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Water Department Grants Disbursed",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-09-29T21:08:09Z",
+      "table:row_count": 100,
+      "odp:content_hash": "903211217700238918955:100",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 9104,
+      "file:checksum": "12204fb85012b7e1bc0e7a9ed09f0c95b0c0c7377bc895a3bb5b44497c6824793a1e"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "pwd_soak_it_up_sites (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 40212,
+      "file:checksum": "122050bc64c05fe9beb6846577c91ce413314e4adf7bb7c1ca9940527f3513ca17bf"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,72 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pwd_soak_it_up_sites.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 160651,
+      "file:checksum": "1220582be0fead73ad9965855b38b464ead6703f0d356aae6f40a43e07e506ebb943",
+      "title": "Water Department Grants Disbursed thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pwd_soak_it_up_sites"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2026-09-29T21:08:09Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pwd-water-department-grants-disbursed/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "gsi_system_id",
+      "type": "string"
+    },
+    {
+      "name": "gsi_system_type",
+      "type": "string"
+    },
+    {
+      "name": "project_number",
+      "type": "string"
+    },
+    {
+      "name": "project_name",
+      "type": "string"
+    },
+    {
+      "name": "partner_organization",
+      "type": "string"
+    },
+    {
+      "name": "zip_code",
+      "type": "string"
+    },
+    {
+      "name": "council_district",
+      "type": "string"
+    },
+    {
+      "name": "gsi_planning_district",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 100
 }

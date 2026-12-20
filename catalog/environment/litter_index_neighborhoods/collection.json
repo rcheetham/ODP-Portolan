@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Litter Index (neighborhoods)",
   "description": "The Litter Index is used to compare the relative cleanliness of different areas of the city of Philadelphia. This data will be updated annually. This collection mirrors the `Litter_Index_Neighborhoods` service of the dataset.\n\nSource: [Litter Index](https://opendataphilly.org/datasets/litter-index/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.280306754,
+          39.8674808914,
+          -74.9557424319,
+          40.1379348402
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-09-23T17:07:32Z",
+          "2026-09-23T17:07:32Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Litter Index (neighborhoods)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-09-23T17:07:32Z",
+      "table:row_count": 8468,
+      "odp:content_hash": "78324409651563958045333:8468",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 706489,
+      "file:checksum": "122094f356bb80abc3fcf90425056d61e5515d02db41f5733814f9debebb8c4c7f9f"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "litter_index_neighborhoods (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 1873290,
+      "file:checksum": "12201867e66ee8fcc919e641b9cd9c39408c14a18b763b9e9c77ee8042f50e5a4598"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,68 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./litter_index_neighborhoods.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 70039,
+      "file:checksum": "1220f846c66a3ab50fe8b387b9c70b04e6497ee973f7b6cb1b6444270474495154f6",
+      "title": "Litter Index (neighborhoods) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "litter_index_neighborhoods"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2026-09-23T17:07:32Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/litter-index/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "division_num",
+      "type": "string"
+    },
+    {
+      "name": "division_score",
+      "type": "double"
+    },
+    {
+      "name": "streets_division_score",
+      "type": "double"
+    },
+    {
+      "name": "blocks_averaged",
+      "type": "int64"
+    },
+    {
+      "name": "year",
+      "type": "int32"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "Shape__Area",
+      "type": "double"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 8468
 }

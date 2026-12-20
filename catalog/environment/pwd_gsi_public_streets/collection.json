@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Green Stormwater Infrastructure Public Projects (streets)",
   "description": "Point and line geometric features representing planned and completed Green Stormwater Infrastructure (GSI). This collection mirrors the `GSI_Public_Projects_Street` service of the dataset.\n\nSource: [Green Stormwater Infrastructure Public Projects](https://opendataphilly.org/datasets/pwd-green-stormwater-infrastructure-public-projects/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2559270226,
+          39.905642415,
+          -75.0178336733,
+          40.0830462187
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-03T14:07:27Z",
+          "2026-12-03T14:07:27Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Green Stormwater Infrastructure Public Projects (streets)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-12-03T14:07:27Z",
+      "table:row_count": 594,
+      "odp:content_hash": "5740515520639139418241:594",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 138209,
+      "file:checksum": "1220cd8423a752d5727efc4cdb465113112b815f16f1986eb033831299d14e31c633"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "pwd_gsi_public_streets (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 356640,
+      "file:checksum": "122068f1f56bc71802edfea52ebbf57874186aedd3eaf2b0b315ad5307df1fd0bba4"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,176 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pwd_gsi_public_streets.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 220313,
+      "file:checksum": "122002440838ff9fdf707e84f87cc76ba40c692cf16f8d22f55b99d9d8b2a8e264b2",
+      "title": "Green Stormwater Infrastructure Public Projects (streets) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pwd_gsi_public_streets"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T04:10:04Z",
+  "odp:source_updated": "2026-12-03T14:07:27Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pwd-green-stormwater-infrastructure-public-projects/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "projectid",
+      "type": "int32"
+    },
+    {
+      "name": "projectname",
+      "type": "string"
+    },
+    {
+      "name": "worknumber",
+      "type": "string"
+    },
+    {
+      "name": "statuscategory",
+      "type": "string"
+    },
+    {
+      "name": "primaryprogramname",
+      "type": "string"
+    },
+    {
+      "name": "locationtype",
+      "type": "string"
+    },
+    {
+      "name": "smp_treetrench",
+      "type": "int32"
+    },
+    {
+      "name": "smp_planter",
+      "type": "int32"
+    },
+    {
+      "name": "smp_bumpout",
+      "type": "int32"
+    },
+    {
+      "name": "smp_raingarden",
+      "type": "int32"
+    },
+    {
+      "name": "smp_basin",
+      "type": "int32"
+    },
+    {
+      "name": "smp_infiltrationstoragetrench",
+      "type": "int32"
+    },
+    {
+      "name": "smp_perviouspaving",
+      "type": "int32"
+    },
+    {
+      "name": "smp_swale",
+      "type": "int32"
+    },
+    {
+      "name": "smp_wetland",
+      "type": "int32"
+    },
+    {
+      "name": "smp_cisternrainbarrel",
+      "type": "int32"
+    },
+    {
+      "name": "smp_greenroof",
+      "type": "int32"
+    },
+    {
+      "name": "smp_stormwatertree",
+      "type": "int32"
+    },
+    {
+      "name": "smp_drainagewell",
+      "type": "int32"
+    },
+    {
+      "name": "smp_greengutter",
+      "type": "int32"
+    },
+    {
+      "name": "smp_blueroof",
+      "type": "int32"
+    },
+    {
+      "name": "smp_depaving",
+      "type": "int32"
+    },
+    {
+      "name": "smp_inletdisconnection",
+      "type": "int32"
+    },
+    {
+      "name": "status",
+      "type": "string"
+    },
+    {
+      "name": "smpdata_phase",
+      "type": "string"
+    },
+    {
+      "name": "worktype",
+      "type": "string"
+    },
+    {
+      "name": "project_type",
+      "type": "string"
+    },
+    {
+      "name": "zip_code",
+      "type": "string"
+    },
+    {
+      "name": "council_district",
+      "type": "string"
+    },
+    {
+      "name": "gsiip_district",
+      "type": "string"
+    },
+    {
+      "name": "outreach_contact",
+      "type": "string"
+    },
+    {
+      "name": "outreach_email",
+      "type": "string"
+    },
+    {
+      "name": "project_page_link",
+      "type": "string"
+    },
+    {
+      "name": "Shape__Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 594
 }
