@@ -61,6 +61,18 @@
       "href": "./historic_streets_poly/collection.json",
       "type": "application/json",
       "title": "Historic Streets (areas)"
+    },
+    {
+      "rel": "child",
+      "href": "./monument_lab_2017/collection.json",
+      "type": "application/json",
+      "title": "Speculative Monuments for Philadelphia: 2017 Citywide Exhibition"
+    },
+    {
+      "rel": "child",
+      "href": "./monument_lab_2015/collection.json",
+      "type": "application/json",
+      "title": "Speculative Monuments for Philadelphia: 2015 Discovery Phase"
     }
   ],
   "updated": "2026-12-18T21:57:53Z"

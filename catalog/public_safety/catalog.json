@@ -229,6 +229,24 @@
       "href": "./ops_grant_service_areas/collection.json",
       "type": "application/json",
       "title": "OPS Anti Violence and Overdose Prevention Grants (service areas)"
+    },
+    {
+      "rel": "child",
+      "href": "./police_complaints_2018_07/collection.json",
+      "type": "application/json",
+      "title": "Philadelphia Police Complaint Archive: Complaints (July 2018)"
+    },
+    {
+      "rel": "child",
+      "href": "./police_complaint_findings_2018_07/collection.json",
+      "type": "application/json",
+      "title": "Philadelphia Police Complaint Archive: Findings (July 2018)"
+    },
+    {
+      "rel": "child",
+      "href": "./police_complaint_complainants_2018_07/collection.json",
+      "type": "application/json",
+      "title": "Philadelphia Police Complaint Archive: Complainants (July 2018)"
     }
   ],
   "updated": "2026-12-20T04:10:04Z"

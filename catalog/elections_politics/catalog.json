@@ -121,6 +121,18 @@
       "href": "./pa_senate_districts/collection.json",
       "type": "application/json",
       "title": "PA State Senate Districts"
+    },
+    {
+      "rel": "child",
+      "href": "./bullet_voting_2015_democratic/collection.json",
+      "type": "application/json",
+      "title": "Bullet Voting 2015: Democratic Primary"
+    },
+    {
+      "rel": "child",
+      "href": "./bullet_voting_2015_republican/collection.json",
+      "type": "application/json",
+      "title": "Bullet Voting 2015: Republican Primary"
     }
   ],
   "updated": "2026-12-20T04:10:04Z"

@@ -408,6 +408,26 @@ below are tables with no geometry and no PMTiles.
 | `bike_network_2012` | `transportation/bike_network_2012` | Line | What did the bike network look like in 2012? |
 | `bike_regional_connections_2012` | `transportation/bike_regional_connections_2012` | Line | Which routes connect the city's bike network to the region? |
 | `bike_trails_sidepaths_2012` | `transportation/bike_trails_sidepaths_2012` | Line | Where are the trails and sidepaths in the 2012 bike network? |
+| `philadelphia_neighborhoods` | `boundaries/philadelphia_neighborhoods` | Polygon | Which neighborhood is a place in? |
+| `pennypack_park_trails` | `environment/pennypack_park_trails` | Line | Where are the trails in Pennypack Park? |
+| `monument_lab_2017` | `arts_culture_history/monument_lab_2017` | Point | What monuments did people propose in the 2017 exhibition, and where? |
+| `monument_lab_2015` | `arts_culture_history/monument_lab_2015` | Point | What monuments did people propose in the 2015 discovery phase, and where? |
+| `historic_zoning_base_2001` | `land_use_zoning/historic_zoning_base_2001` | Polygon | Which zoning district covered a parcel in 2001? |
+| `historic_zoning_base_2009` | `land_use_zoning/historic_zoning_base_2009` | Polygon | Which zoning district covered a parcel in 2009? |
+| `historic_zoning_base_2012` | `land_use_zoning/historic_zoning_base_2012` | Polygon | Which zoning district covered a parcel in 2012, before the new zoning code? |
+| `historic_zoning_overlays_2012` | `land_use_zoning/historic_zoning_overlays_2012` | Polygon | Which zoning overlays covered a place in 2012? |
+| `land_bank_projects` | `property/land_bank_projects` | None | Which projects has the Land Bank approved, and for whom? |
+| `land_bank_properties` | `property/land_bank_properties` | None | Which properties does the Land Bank hold or convey? |
+| `bullet_voting_2015_democratic` | `elections_politics/bullet_voting_2015_democratic` | None | How often did voters bullet-vote in the 2015 Democratic primary? |
+| `bullet_voting_2015_republican` | `elections_politics/bullet_voting_2015_republican` | None | How often did voters bullet-vote in the 2015 Republican primary? |
+| `cha_2017_planning_districts` | `health_human_services/cha_2017_planning_districts` | None | How do health indicators differ between planning districts? |
+| `cha_2017_racial_disparity` | `health_human_services/cha_2017_racial_disparity` | None | How do health indicators differ by race and ethnicity? |
+| `cha_2017_citywide_over_time` | `health_human_services/cha_2017_citywide_over_time` | None | How did citywide health indicators change over time? |
+| `cha_2017_top_10_cities` | `health_human_services/cha_2017_top_10_cities` | None | How does Philadelphia compare with the ten largest US cities? |
+| `community_services` | `health_human_services/community_services` | None | Which community service organizations are listed, and what do they offer? |
+| `police_complaints_2018_07` | `public_safety/police_complaints_2018_07` | None | Which complaints against police did the City publish in July 2018? |
+| `police_complaint_findings_2018_07` | `public_safety/police_complaint_findings_2018_07` | None | What findings and discipline followed each complaint in the July 2018 data? |
+| `police_complaint_complainants_2018_07` | `public_safety/police_complaint_complainants_2018_07` | None | Who filed the complaints in the July 2018 data? |
 
 A collection's files sit under its path: `<path>/<collection>.parquet`.
 

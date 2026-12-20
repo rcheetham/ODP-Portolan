@@ -1,0 +1,144 @@
+{
+  "type": "Collection",
+  "id": "historic_zoning_base_2012",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "Historic Zoning Base Map (2012)",
+  "description": "The City of Philadelphia made a major revision of the zoning code and base maps in 2012. These shapefiles provide a few historic versions of zoning data up to the time of the zoning code change.\n\nSource: [Historic Zoning Base Map](https://opendataphilly.org/datasets/historic-philadelphia-zoning/) on OpenDataPhilly.",
+  "keywords": [
+    "Planning / Zoning",
+    "Real Estate / Land Records"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Land Use and Zoning"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://raw.githubusercontent.com/opendataphilly/odp-data-storage/master/philadelphia-zoning/zoning-base-philadelphia-2012-08.zip",
+      "type": "text/html",
+      "title": "Source zipped shapefile"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/historic-philadelphia-zoning/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/historic_zoning_base_2012/historic_zoning_base_2012.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "historic_zoning_base_2012"
+      ]
+    }
+  ],
+  "assets": {
+    "historic_zoning_base_2012": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/historic_zoning_base_2012/historic_zoning_base_2012.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Historic Zoning Base Map (2012)",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "historic_zoning_base_2012-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/historic_zoning_base_2012/historic_zoning_base_2012.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "historic_zoning_base_2012 (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "historic_zoning_base_2012"
+  ]
+}

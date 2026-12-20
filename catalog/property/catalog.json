@@ -175,6 +175,18 @@
       "href": "./clip_vacant_lot_cleanups/collection.json",
       "type": "application/json",
       "title": "Vacant Lot Cleanups"
+    },
+    {
+      "rel": "child",
+      "href": "./land_bank_projects/collection.json",
+      "type": "application/json",
+      "title": "Philadelphia Land Bank Projects"
+    },
+    {
+      "rel": "child",
+      "href": "./land_bank_properties/collection.json",
+      "type": "application/json",
+      "title": "Philadelphia Land Bank Properties"
     }
   ],
   "updated": "2026-12-20T04:10:04Z"

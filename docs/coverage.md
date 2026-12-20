@@ -22,21 +22,21 @@ own route. A dataset is counted under its first category.
 
 | Category | Datasets | mirrored | arcgis | carto | file | raster | none |
 |---|---|---|---|---|---|---|---|
-| Arts / Culture / History | 19 | 2 | 0 | 3 | 1 | 0 | 13 |
+| Arts / Culture / History | 19 | 3 | 0 | 3 | 0 | 0 | 13 |
 | Boundaries | 36 | 23 | 12 | 0 | 0 | 0 | 1 |
 | Budget / Finance | 13 | 4 | 0 | 6 | 3 | 0 | 0 |
 | Economy | 58 | 47 | 1 | 5 | 3 | 0 | 2 |
 | Education | 24 | 4 | 0 | 2 | 15 | 0 | 3 |
-| Elections / Politics | 16 | 8 | 0 | 1 | 4 | 0 | 3 |
+| Elections / Politics | 16 | 9 | 0 | 1 | 3 | 0 | 3 |
 | Environment | 79 | 53 | 1 | 6 | 9 | 5 | 5 |
 | Food | 3 | 2 | 0 | 0 | 0 | 0 | 1 |
-| Health / Human Services | 55 | 46 | 0 | 2 | 3 | 0 | 4 |
-| Parks / Recreation | 13 | 8 | 2 | 0 | 1 | 1 | 1 |
-| Planning / Zoning | 35 | 28 | 3 | 1 | 2 | 0 | 1 |
-| Public Safety | 45 | 23 | 13 | 2 | 2 | 0 | 5 |
-| Real Estate / Land Records | 13 | 4 | 1 | 1 | 1 | 0 | 6 |
+| Health / Human Services | 55 | 48 | 0 | 2 | 1 | 0 | 4 |
+| Parks / Recreation | 13 | 9 | 2 | 0 | 0 | 1 | 1 |
+| Planning / Zoning | 35 | 30 | 3 | 1 | 0 | 0 | 1 |
+| Public Safety | 45 | 24 | 13 | 2 | 1 | 0 | 5 |
+| Real Estate / Land Records | 13 | 5 | 1 | 1 | 0 | 0 | 6 |
 | Transportation | 61 | 22 | 2 | 4 | 19 | 0 | 14 |
-| **All** | **470** | **274** | **35** | **33** | **63** | **6** | **59** |
+| **All** | **470** | **283** | **35** | **33** | **54** | **6** | **59** |
 
 ## Route: arcgis
 
@@ -120,7 +120,6 @@ own route. A dataset is counted under its first category.
 
 | Category | Dataset | Publisher | Source | Record updated |
 |---|---|---|---|---|
-| Arts / Culture / History | [Speculative Monuments for Philadelphia](https://opendataphilly.org/datasets/speculative-monuments-for-philadelphia/) | Monument Lab | CSV, GEOJSON, KML, SHP | 2026-12-13 |
 | Budget / Finance | [Commodities Contracts](https://opendataphilly.org/datasets/commodities-contracts/) | City of Philadelphia | CSV | 2026-12-17 |
 | Budget / Finance | [Philadelphia Budget Data](https://opendataphilly.org/datasets/acouch-philadelphia-budget-data/) | Volunteer | CSV | 2026-12-17 |
 | Budget / Finance | [Professional Services Contracts](https://opendataphilly.org/datasets/professional-services-contracts/) | City of Philadelphia | CSV | 2026-12-17 |
@@ -142,7 +141,6 @@ own route. A dataset is counted under its first category.
 | Education | [School Performance](https://opendataphilly.org/datasets/sdp-school-performance/) | School District of Philadelphia | CSV, XLSX, ZIP | 2026-12-18 |
 | Education | [School Selection Information](https://opendataphilly.org/datasets/sdp-school-selection-information/) | School District of Philadelphia | CSV | 2026-12-17 |
 | Education | [Youth Risk Behavior Survey (YRBS)](https://opendataphilly.org/datasets/sdp-youth-risk-behavior-survey/) | School District of Philadelphia | XLSX | 2026-05-03 |
-| Elections / Politics | [Bullet Voting 2015](https://opendataphilly.org/datasets/bullet-voting-2015/) | City of Philadelphia | CSV | 2026-12-13 |
 | Elections / Politics | [Civus: Philadelphia Public Record](https://opendataphilly.org/datasets/civus-philadelphia-public-record/) | Civus | JSON | 2026-12-16 |
 | Elections / Politics | [Historic Political Wards & Divisions](https://opendataphilly.org/datasets/historic-political-wards-divisions/) | OpenDataPhilly | SHP | 2026-12-13 |
 | Elections / Politics | [Philadelphia Code and Home Rule Charter](https://opendataphilly.org/datasets/philadelphia-code-and-home-rule-charter/) | City of Philadelphia | TXT | 2026-12-13 |
@@ -155,15 +153,8 @@ own route. A dataset is counted under its first category.
 | Environment | [PA Tornadoes, 1950-2004](https://opendataphilly.org/datasets/pa-noaa-tornadoes-1950-2004/) | Storm Prediction Center | CSV, SHP | 2026-12-15 |
 | Environment | [Riparian Buffers](https://opendataphilly.org/datasets/riparian-buffers/) | Heritage Conservancy | CSV, SHP | 2026-12-15 |
 | Environment | [Topographic Contours](https://opendataphilly.org/datasets/topographic-contours/) | City of Philadelphia | SHP | 2026-12-17 |
-| Health / Human Services | [Community Health Assessment, Philadelphia Department of Public Health](https://opendataphilly.org/datasets/community-health-assessment-philadelphia-department-of-public-health/) | City of Philadelphia | CSV | 2026-12-13 |
-| Health / Human Services | [Community Services](https://opendataphilly.org/datasets/community-services/) | Code for Philly | CSV | 2026-12-13 |
 | Health / Human Services | [PA Community Mental Health Centers](https://opendataphilly.org/datasets/pa-doh-community-mental-health-facilities/) | PA Department of Health | CSV, GEOJSON, SHP | 2026-12-15 |
-| Parks / Recreation | [Pennypack Park Trail Map](https://opendataphilly.org/datasets/pennypack-park-trail-map/) | Volunteer | GEOJSON, SHP | 2026-12-17 |
-| Planning / Zoning | [Historic Zoning Base Maps](https://opendataphilly.org/datasets/historic-philadelphia-zoning/) | OpenDataPhilly | SHP | 2026-12-13 |
-| Planning / Zoning | [Philadelphia Neighborhoods](https://opendataphilly.org/datasets/philadelphia-neighborhoods/) | OpenDataPhilly | GEOJSON, SHP | 2026-12-17 |
 | Public Safety | [2020 Census to Police District Crosswalk](https://opendataphilly.org/datasets/2020-census-police-district-crosswalk/) | Villanova University | CSV | 2026-12-12 |
-| Public Safety | [Philadelphia Police Complaint Archive](https://opendataphilly.org/datasets/philadelphia-police-complaint-archive/) | Philly Declaration | CSV | 2026-12-15 |
-| Real Estate / Land Records | [Philadelphia Land Bank Projects and Properties](https://opendataphilly.org/datasets/philadelphia-land-bank-projects-and-properties/) | Build Philly Now | CSV | 2026-12-16 |
 | Transportation | [PA At-Grade Intersections](https://opendataphilly.org/datasets/pa-dot-at-grade-intersections/) | PA Department of Transportation | GEOJSON, SHP | 2026-12-15 |
 | Transportation | [PA Bridges](https://opendataphilly.org/datasets/pa-dot-bridges/) | PA Department of Transportation | GEOJSON, SHP | 2026-12-15 |
 | Transportation | [PA Interstate Mile Markers](https://opendataphilly.org/datasets/pa-dot-interstate-mile-markers/) | PA Department of Transportation | GEOJSON, SHP | 2026-12-15 |

@@ -1,0 +1,143 @@
+{
+  "type": "Collection",
+  "id": "monument_lab_2015",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "Speculative Monuments for Philadelphia: 2015 Discovery Phase",
+  "description": "This data describes proposals for future monuments collected from Philadelphia residents and visitors to during Monument Lab events in May 2015 and Autumn 2017. Each proposal was transcribed and analyzed by the Monument Lab team, and is identified with the location of the proposed monument.\n\nSource: [Speculative Monuments for Philadelphia: 2015 Discovery Phase](https://opendataphilly.org/datasets/speculative-monuments-for-philadelphia/) on OpenDataPhilly.",
+  "keywords": [
+    "Arts / Culture / History"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "Monument Lab",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://monumentlab.com/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Arts, Culture and History"
+    },
+    {
+      "rel": "license",
+      "href": "https://opendataphilly.org/datasets/speculative-monuments-for-philadelphia/",
+      "title": "No license stated. Listed on OpenDataPhilly"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://raw.githubusercontent.com/MonumentLab/Philadelphia-2015-data/refs/heads/main/monument_lab_master.geojson",
+      "type": "text/html",
+      "title": "Source GeoJSON file"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/speculative-monuments-for-philadelphia/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/monument_lab_2015/monument_lab_2015.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "monument_lab_2015"
+      ]
+    }
+  ],
+  "assets": {
+    "monument_lab_2015": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/monument_lab_2015/monument_lab_2015.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Speculative Monuments for Philadelphia: 2015 Discovery Phase",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "monument_lab_2015-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/monument_lab_2015/monument_lab_2015.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "monument_lab_2015 (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "monument_lab_2015"
+  ]
+}

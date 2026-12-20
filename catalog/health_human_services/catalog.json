@@ -349,6 +349,36 @@
       "href": "./pa_psychiatric_residential_treatment/collection.json",
       "type": "application/json",
       "title": "PA Psychiatric Residential Treatment Facilities"
+    },
+    {
+      "rel": "child",
+      "href": "./cha_2017_planning_districts/collection.json",
+      "type": "application/json",
+      "title": "Community Health Assessment 2017: Planning Districts"
+    },
+    {
+      "rel": "child",
+      "href": "./cha_2017_racial_disparity/collection.json",
+      "type": "application/json",
+      "title": "Community Health Assessment 2017: Citywide Disparity"
+    },
+    {
+      "rel": "child",
+      "href": "./cha_2017_citywide_over_time/collection.json",
+      "type": "application/json",
+      "title": "Community Health Assessment 2017: Citywide Over Time"
+    },
+    {
+      "rel": "child",
+      "href": "./cha_2017_top_10_cities/collection.json",
+      "type": "application/json",
+      "title": "Community Health Assessment 2017: Ten Largest US Cities"
+    },
+    {
+      "rel": "child",
+      "href": "./community_services/collection.json",
+      "type": "application/json",
+      "title": "Community Services"
     }
   ],
   "updated": "2026-12-20T04:10:04Z"

@@ -37,3 +37,6 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [Crashes data (2016 to 2020)](crashes_2016_2020/README.md) | `crashes_2016_2020` | [AGENTS.md](crashes_2016_2020/AGENTS.md) |
 | [OPS Anti Violence and Overdose Prevention Grants (awards)](ops_grant_awards/README.md) | `ops_grant_awards` | [AGENTS.md](ops_grant_awards/AGENTS.md) |
 | [OPS Anti Violence and Overdose Prevention Grants (service areas)](ops_grant_service_areas/README.md) | `ops_grant_service_areas` | [AGENTS.md](ops_grant_service_areas/AGENTS.md) |
+| [Philadelphia Police Complaint Archive: Complaints (July 2018)](police_complaints_2018_07/README.md) | `police_complaints_2018_07` | [AGENTS.md](police_complaints_2018_07/AGENTS.md) |
+| [Philadelphia Police Complaint Archive: Findings (July 2018)](police_complaint_findings_2018_07/README.md) | `police_complaint_findings_2018_07` | [AGENTS.md](police_complaint_findings_2018_07/AGENTS.md) |
+| [Philadelphia Police Complaint Archive: Complainants (July 2018)](police_complaint_complainants_2018_07/README.md) | `police_complaint_complainants_2018_07` | [AGENTS.md](police_complaint_complainants_2018_07/AGENTS.md) |

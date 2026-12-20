@@ -1,0 +1,114 @@
+{
+  "type": "Collection",
+  "id": "land_bank_projects",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "title": "Philadelphia Land Bank Projects",
+  "description": "Projects and properties that the Philadelphia Land Bank has been asked to sell or transfer, followed from the Board agenda to the closing. Build Philly Now compiles the data from Land Bank Board agendas, meeting packages and minutes, City Council resolutions, recorded deeds and Land Bank settlement records, and updates it when new meeting records arrive, usually monthly.\n\nSource: [Philadelphia Land Bank Projects](https://opendataphilly.org/datasets/philadelphia-land-bank-projects-and-properties/) on OpenDataPhilly.",
+  "keywords": [
+    "Real Estate / Land Records",
+    "Planning / Zoning"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "Build Philly Now",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://buildphillynow.org/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Property"
+    },
+    {
+      "rel": "license",
+      "href": "https://opendataphilly.org/datasets/philadelphia-land-bank-projects-and-properties/",
+      "title": "No license stated. Listed on OpenDataPhilly"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://map.buildphillynow.org/landbankwatch/projects.csv",
+      "type": "text/html",
+      "title": "Source CSV file"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/philadelphia-land-bank-projects-and-properties/",
+      "type": "text/html",
+      "title": "Original source"
+    }
+  ],
+  "assets": {
+    "land_bank_projects": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/property/land_bank_projects/land_bank_projects.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Philadelphia Land Bank Projects",
+      "roles": [
+        "data"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  }
+}

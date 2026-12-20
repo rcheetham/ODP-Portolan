@@ -19,3 +19,5 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [PA U.S. Congressional Districts](pa_congressional_districts/README.md) | `pa_congressional_districts` | [AGENTS.md](pa_congressional_districts/AGENTS.md) |
 | [PA State House of Representatives Districts](pa_house_districts/README.md) | `pa_house_districts` | [AGENTS.md](pa_house_districts/AGENTS.md) |
 | [PA State Senate Districts](pa_senate_districts/README.md) | `pa_senate_districts` | [AGENTS.md](pa_senate_districts/AGENTS.md) |
+| [Bullet Voting 2015: Democratic Primary](bullet_voting_2015_democratic/README.md) | `bullet_voting_2015_democratic` | [AGENTS.md](bullet_voting_2015_democratic/AGENTS.md) |
+| [Bullet Voting 2015: Republican Primary](bullet_voting_2015_republican/README.md) | `bullet_voting_2015_republican` | [AGENTS.md](bullet_voting_2015_republican/AGENTS.md) |

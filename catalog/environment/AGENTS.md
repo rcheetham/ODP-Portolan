@@ -108,3 +108,4 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [Topographic Change in Philadelphia: Fault Lines](usgs_topo_faults/README.md) | `usgs_topo_faults` | [AGENTS.md](usgs_topo_faults/AGENTS.md) |
 | [Topographic Change in Philadelphia: Fill Areas](usgs_topo_fill_areas/README.md) | `usgs_topo_fill_areas` | [AGENTS.md](usgs_topo_fill_areas/AGENTS.md) |
 | [Topographic Change in Philadelphia: Geology](usgs_topo_geology/README.md) | `usgs_topo_geology` | [AGENTS.md](usgs_topo_geology/AGENTS.md) |
+| [Pennypack Park Trail Map](pennypack_park_trails/README.md) | `pennypack_park_trails` | [AGENTS.md](pennypack_park_trails/AGENTS.md) |

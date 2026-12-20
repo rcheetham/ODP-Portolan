@@ -151,6 +151,30 @@
       "href": "./li_board_decisions/collection.json",
       "type": "application/json",
       "title": "L&I Board Decisions"
+    },
+    {
+      "rel": "child",
+      "href": "./historic_zoning_base_2001/collection.json",
+      "type": "application/json",
+      "title": "Historic Zoning Base Map (2001)"
+    },
+    {
+      "rel": "child",
+      "href": "./historic_zoning_base_2009/collection.json",
+      "type": "application/json",
+      "title": "Historic Zoning Base Map (2009)"
+    },
+    {
+      "rel": "child",
+      "href": "./historic_zoning_base_2012/collection.json",
+      "type": "application/json",
+      "title": "Historic Zoning Base Map (2012)"
+    },
+    {
+      "rel": "child",
+      "href": "./historic_zoning_overlays_2012/collection.json",
+      "type": "application/json",
+      "title": "Historic Zoning Overlay Districts (2012)"
     }
   ],
   "updated": "2026-12-19T19:59:17Z"

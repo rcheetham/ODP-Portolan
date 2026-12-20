@@ -232,6 +232,22 @@
       "frequency_source": "https://opendataphilly.org/datasets/bridge-locations/",
       "min_days": 7
     },
+    "bullet_voting_2015_democratic": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/bullet-voting-2015/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/bullet-voting/gh-pages/data/Democratic%20Bullet%20Voting.csv"
+    },
+    "bullet_voting_2015_republican": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/bullet-voting-2015/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/bullet-voting/gh-pages/data/Republican%20Bullet%20Voting.csv"
+    },
     "bus_shelters": {
       "service": "bus_transit_shelters",
       "kind": "layer",
@@ -411,6 +427,38 @@
       "frequency_source": "https://opendataphilly.org/datasets/census-tracts/",
       "min_days": 7
     },
+    "cha_2017_citywide_over_time": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/community-health-assessment-philadelphia-department-of-public-health/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/community-health-explorer/gh-pages/_data/2017/citywide_over_time.csv"
+    },
+    "cha_2017_planning_districts": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/community-health-assessment-philadelphia-department-of-public-health/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/community-health-explorer/gh-pages/_data/2017/planning_district.csv"
+    },
+    "cha_2017_racial_disparity": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/community-health-assessment-philadelphia-department-of-public-health/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/community-health-explorer/gh-pages/_data/2017/racial_disparity.csv"
+    },
+    "cha_2017_top_10_cities": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/community-health-assessment-philadelphia-department-of-public-health/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/community-health-explorer/gh-pages/_data/2017/top_10_cities.csv"
+    },
     "choice_neighborhoods": {
       "service": "ChoiceNeighborhoods",
       "kind": "layer",
@@ -505,6 +553,14 @@
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/community-compost-network-site/",
       "min_days": 7
+    },
+    "community_services": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/community-services/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://raw.githubusercontent.com/CodeForPhilly/RAPper/master/resources.csv"
     },
     "complete_streets": {
       "service": "CompleteStreetsTypesStndrds",
@@ -1115,6 +1171,39 @@
       "frequency_source": "https://opendataphilly.org/datasets/historic-streets/",
       "min_days": 7
     },
+    "historic_zoning_base_2001": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/historic-philadelphia-zoning/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://raw.githubusercontent.com/opendataphilly/odp-data-storage/master/philadelphia-zoning/zoning-base-philadelphia-2001-10.zip",
+      "crs": "EPSG:2272"
+    },
+    "historic_zoning_base_2009": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/historic-philadelphia-zoning/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://raw.githubusercontent.com/opendataphilly/odp-data-storage/master/philadelphia-zoning/zoning-base-philadelphia-2009-12.zip"
+    },
+    "historic_zoning_base_2012": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/historic-philadelphia-zoning/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://raw.githubusercontent.com/opendataphilly/odp-data-storage/master/philadelphia-zoning/zoning-base-philadelphia-2012-08.zip"
+    },
+    "historic_zoning_overlays_2012": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/historic-philadelphia-zoning/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://raw.githubusercontent.com/opendataphilly/odp-data-storage/master/philadelphia-zoning/zoning-overlay-philadelphia-2012-08.zip"
+    },
     "hiv_testing_sites": {
       "service": "HIV_TESTING_SITES",
       "kind": "layer",
@@ -1185,6 +1274,22 @@
       "frequency_source": "https://opendataphilly.org/datasets/lactation-spaces/",
       "min_days": 7,
       "layer": 1
+    },
+    "land_bank_projects": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/philadelphia-land-bank-projects-and-properties/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://map.buildphillynow.org/landbankwatch/projects.csv"
+    },
+    "land_bank_properties": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/philadelphia-land-bank-projects-and-properties/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://map.buildphillynow.org/landbankwatch/properties.csv"
     },
     "land_use": {
       "service": "Land_Use",
@@ -1573,6 +1678,22 @@
       "frequency_source": "https://opendataphilly.org/datasets/mini-city-halls/",
       "min_days": 7
     },
+    "monument_lab_2015": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/speculative-monuments-for-philadelphia/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://raw.githubusercontent.com/MonumentLab/Philadelphia-2015-data/refs/heads/main/monument_lab_master.geojson"
+    },
+    "monument_lab_2017": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/speculative-monuments-for-philadelphia/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://raw.githubusercontent.com/MonumentLab/Philadelphia-2017-data/refs/heads/main/monuments.geojson"
+    },
     "nac_offices": {
       "service": "NAC_Offices",
       "kind": "layer",
@@ -1955,6 +2076,22 @@
       "frequency_source": "https://opendataphilly.org/datasets/pbln-program-grants/",
       "min_days": 7
     },
+    "pennypack_park_trails": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pennypack-park-trail-map/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://raw.githubusercontent.com/opendataphilly/odp-data-storage/master/pennypack-trails/pennypack-trails.geojson"
+    },
+    "philadelphia_neighborhoods": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/philadelphia-neighborhoods/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://raw.githubusercontent.com/opendataphilly/odp-data-storage/master/philadelphia-neighborhoods/philadelphia-neighborhoods.geojson"
+    },
     "phillyrising_boundaries": {
       "service": "PhillyRising_Boundaries",
       "kind": "layer",
@@ -1996,6 +2133,30 @@
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/planning-districts/",
       "min_days": 7
+    },
+    "police_complaint_complainants_2018_07": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/philadelphia-police-complaint-archive/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://raw.githubusercontent.com/PhillyDeclaration/Philadelphia-Police-Accountability-Project/master/ppd_complaint_complainants_7-18_corrected.csv"
+    },
+    "police_complaint_findings_2018_07": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/philadelphia-police-complaint-archive/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://raw.githubusercontent.com/PhillyDeclaration/Philadelphia-Police-Accountability-Project/master/ppd_complaint_disciplines_7-18.csv"
+    },
+    "police_complaints_2018_07": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/philadelphia-police-complaint-archive/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://raw.githubusercontent.com/PhillyDeclaration/Philadelphia-Police-Accountability-Project/master/ppd_complaints_7-18.csv"
     },
     "police_districts": {
       "service": "Boundaries_District",

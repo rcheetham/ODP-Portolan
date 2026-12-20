@@ -9,3 +9,5 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [City Landmarks (aliases)](landmark_alias/README.md) | `landmark_alias` | [AGENTS.md](landmark_alias/AGENTS.md) |
 | [Historic Streets (lines)](historic_streets/README.md) | `historic_streets` | [AGENTS.md](historic_streets/AGENTS.md) |
 | [Historic Streets (areas)](historic_streets_poly/README.md) | `historic_streets_poly` | [AGENTS.md](historic_streets_poly/AGENTS.md) |
+| [Speculative Monuments for Philadelphia: 2017 Citywide Exhibition](monument_lab_2017/README.md) | `monument_lab_2017` | [AGENTS.md](monument_lab_2017/AGENTS.md) |
+| [Speculative Monuments for Philadelphia: 2015 Discovery Phase](monument_lab_2015/README.md) | `monument_lab_2015` | [AGENTS.md](monument_lab_2015/AGENTS.md) |

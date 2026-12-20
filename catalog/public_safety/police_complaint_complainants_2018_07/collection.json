@@ -1,0 +1,113 @@
+{
+  "type": "Collection",
+  "id": "police_complaint_complainants_2018_07",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "title": "Philadelphia Police Complaint Archive: Complainants (July 2018)",
+  "description": "Late last year, the City of Philadelphia began posting online certain data about civilian complaints against the Philadelphia Police Department. The City will only make these data available on a five-year rolling basis, however.\n\nSource: [Philadelphia Police Complaint Archive: Complainants](https://opendataphilly.org/datasets/philadelphia-police-complaint-archive/) on OpenDataPhilly.",
+  "keywords": [
+    "Public Safety"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "Philly Declaration",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://github.com/PhillyDeclaration/Philadelphia-Police-Accountability-Project"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Public Safety"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://raw.githubusercontent.com/PhillyDeclaration/Philadelphia-Police-Accountability-Project/master/ppd_complaint_complainants_7-18_corrected.csv",
+      "type": "text/html",
+      "title": "Source CSV file"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/philadelphia-police-complaint-archive/",
+      "type": "text/html",
+      "title": "Original source"
+    }
+  ],
+  "assets": {
+    "police_complaint_complainants_2018_07": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/police_complaint_complainants_2018_07/police_complaint_complainants_2018_07.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Philadelphia Police Complaint Archive: Complainants (July 2018)",
+      "roles": [
+        "data"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  }
+}

@@ -57,3 +57,8 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [PA Nursing Homes](pa_nursing_homes/README.md) | `pa_nursing_homes` | [AGENTS.md](pa_nursing_homes/AGENTS.md) |
 | [PA Physical Speech Therapy Facilities](pa_physical_speech_therapy/README.md) | `pa_physical_speech_therapy` | [AGENTS.md](pa_physical_speech_therapy/AGENTS.md) |
 | [PA Psychiatric Residential Treatment Facilities](pa_psychiatric_residential_treatment/README.md) | `pa_psychiatric_residential_treatment` | [AGENTS.md](pa_psychiatric_residential_treatment/AGENTS.md) |
+| [Community Health Assessment 2017: Planning Districts](cha_2017_planning_districts/README.md) | `cha_2017_planning_districts` | [AGENTS.md](cha_2017_planning_districts/AGENTS.md) |
+| [Community Health Assessment 2017: Citywide Disparity](cha_2017_racial_disparity/README.md) | `cha_2017_racial_disparity` | [AGENTS.md](cha_2017_racial_disparity/AGENTS.md) |
+| [Community Health Assessment 2017: Citywide Over Time](cha_2017_citywide_over_time/README.md) | `cha_2017_citywide_over_time` | [AGENTS.md](cha_2017_citywide_over_time/AGENTS.md) |
+| [Community Health Assessment 2017: Ten Largest US Cities](cha_2017_top_10_cities/README.md) | `cha_2017_top_10_cities` | [AGENTS.md](cha_2017_top_10_cities/AGENTS.md) |
+| [Community Services](community_services/README.md) | `community_services` | [AGENTS.md](community_services/AGENTS.md) |

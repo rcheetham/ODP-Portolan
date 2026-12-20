@@ -1,0 +1,144 @@
+{
+  "type": "Collection",
+  "id": "pennypack_park_trails",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "Pennypack Park Trail Map",
+  "description": "This is a map of trails in Pennypack Park, Lorimer Park and Pennypack Trust located in Northeast Philadelphia and Montgomery County, PA. Trails were identified and collected using common GPS watches (Garmin, Polar, etc) GPX data and verifying trails visually using high res aerial imagery to accurately adjust to trails.\n\nSource: [Pennypack Park Trail Map](https://opendataphilly.org/datasets/pennypack-park-trail-map/) on OpenDataPhilly.",
+  "keywords": [
+    "Parks / Recreation",
+    "Environment"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "OpenDataPhilly volunteer",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://opendataphilly.org/datasets/pennypack-park-trail-map/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Environment"
+    },
+    {
+      "rel": "license",
+      "href": "https://opendataphilly.org/datasets/pennypack-park-trail-map/",
+      "title": "No license stated. Listed on OpenDataPhilly"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://raw.githubusercontent.com/opendataphilly/odp-data-storage/master/pennypack-trails/pennypack-trails.geojson",
+      "type": "text/html",
+      "title": "Source GeoJSON file"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/pennypack-park-trail-map/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/pennypack_park_trails/pennypack_park_trails.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "pennypack_park_trails"
+      ]
+    }
+  ],
+  "assets": {
+    "pennypack_park_trails": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/pennypack_park_trails/pennypack_park_trails.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Pennypack Park Trail Map",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "pennypack_park_trails-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/pennypack_park_trails/pennypack_park_trails.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "pennypack_park_trails (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "pennypack_park_trails"
+  ]
+}

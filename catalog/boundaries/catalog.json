@@ -277,6 +277,12 @@
       "href": "./pa_municipalities/collection.json",
       "type": "application/json",
       "title": "PA Municipality Boundaries"
+    },
+    {
+      "rel": "child",
+      "href": "./philadelphia_neighborhoods/collection.json",
+      "type": "application/json",
+      "title": "Philadelphia Neighborhoods"
     }
   ],
   "updated": "2026-12-20T04:10:04Z"
