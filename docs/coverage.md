@@ -28,15 +28,15 @@ own route. A dataset is counted under its first category.
 | Economy | 58 | 47 | 1 | 5 | 3 | 0 | 2 |
 | Education | 24 | 4 | 0 | 2 | 15 | 0 | 3 |
 | Elections / Politics | 16 | 8 | 0 | 1 | 4 | 0 | 3 |
-| Environment | 79 | 52 | 2 | 6 | 9 | 5 | 5 |
+| Environment | 79 | 53 | 1 | 6 | 9 | 5 | 5 |
 | Food | 3 | 2 | 0 | 0 | 0 | 0 | 1 |
 | Health / Human Services | 55 | 46 | 0 | 2 | 3 | 0 | 4 |
-| Parks / Recreation | 13 | 7 | 3 | 0 | 1 | 1 | 1 |
+| Parks / Recreation | 13 | 8 | 2 | 0 | 1 | 1 | 1 |
 | Planning / Zoning | 35 | 28 | 3 | 1 | 2 | 0 | 1 |
 | Public Safety | 45 | 23 | 13 | 2 | 2 | 0 | 5 |
 | Real Estate / Land Records | 13 | 4 | 1 | 1 | 1 | 0 | 6 |
 | Transportation | 61 | 22 | 2 | 4 | 19 | 0 | 14 |
-| **All** | **470** | **272** | **37** | **33** | **63** | **6** | **59** |
+| **All** | **470** | **274** | **35** | **33** | **63** | **6** | **59** |
 
 ## Route: arcgis
 
@@ -56,8 +56,6 @@ own route. A dataset is counted under its first category.
 | Boundaries | [Chester County Zip Codes](https://opendataphilly.org/datasets/chester-cty-zipcodes/) | Chester County GIS | Hub item 98861f4883634b28a2dbe95e41f6deaf_0 | 2026-12-17 |
 | Economy | [Health of the City, Philadelphia Department of Public Health](https://opendataphilly.org/datasets/health-of-the-city/) | City of Philadelphia | health_of_the_city | 2026-12-13 |
 | Environment | [Chester County FEMA 100 Year Flood Zones](https://opendataphilly.org/datasets/chester-cty-fema-100-year-flood-zones/) | Chester County GIS | Hub item 053eb2545cff4487b515602cb6b289cf_0 | 2026-12-17 |
-| Environment | [Topographic Change in Philadelphia](https://opendataphilly.org/datasets/topographic-change-in-philadelphia/) | US Geological Survey | USGSPhillyTopographic | 2026-12-15 |
-| Parks / Recreation | [Bike Network - Supporting Datasets](https://opendataphilly.org/datasets/bike-network-supporting-datasets/) | City of Philadelphia | PhiladelphiaBikeNetwork_SupportingDatasets | 2026-12-15 |
 | Parks / Recreation | [Chester County Existing Surfaced Trails](https://opendataphilly.org/datasets/chester-cty-existing-surfaced-trails/) | Chester County GIS | Hub item 50a68bfab71c4ac08eafca413816a802_0 | 2026-12-17 |
 | Parks / Recreation | [Chester County Municipal Recreation](https://opendataphilly.org/datasets/chester-cty-municipal-recreation/) | Chester County GIS | Hub item 60e0672bfaa34ab599cbff96bd85ffcb_0 | 2026-12-17 |
 | Planning / Zoning | [2010 Urbanized Areas Around Chester County PA](https://opendataphilly.org/datasets/chester-cty-2010urbanizedareasaroundchestercountypa/) | Chester County GIS | Hub item 0e728b7df59c40d9a8160ee8cb9cbd1c_0 | 2026-12-17 |

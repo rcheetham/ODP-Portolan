@@ -1,0 +1,34 @@
+{
+  "version": 8,
+  "name": "Simple Style",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../usgs_topo_geology.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 14
+    }
+  },
+  "layers": [
+    {
+      "id": "usgs_topo_geology-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "usgs_topo_geology",
+      "paint": {
+        "fill-color": "#4c78a8",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "usgs_topo_geology-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "usgs_topo_geology",
+      "paint": {
+        "line-color": "#023047",
+        "line-width": 1
+      }
+    }
+  ]
+}

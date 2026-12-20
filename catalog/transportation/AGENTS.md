@@ -53,3 +53,7 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [Vision Zero High Injury Network](vision_zero_high_injury_network/README.md) | `vision_zero_high_injury_network` | [AGENTS.md](vision_zero_high_injury_network/AGENTS.md) |
 | [Traffic Calming Devices by Hexbins](hex_traffic_calming/README.md) | `hex_traffic_calming` | [AGENTS.md](hex_traffic_calming/AGENTS.md) |
 | [Active Residential Parking Permits by District](residential_parking_permits_by_district/README.md) | `residential_parking_permits_by_district` | [AGENTS.md](residential_parking_permits_by_district/AGENTS.md) |
+| [Bike Network Supporting Datasets: Connector Streets (2012)](bike_connector_streets_2012/README.md) | `bike_connector_streets_2012` | [AGENTS.md](bike_connector_streets_2012/AGENTS.md) |
+| [Bike Network Supporting Datasets: Bike Network (2012)](bike_network_2012/README.md) | `bike_network_2012` | [AGENTS.md](bike_network_2012/AGENTS.md) |
+| [Bike Network Supporting Datasets: Regional Connections (2012)](bike_regional_connections_2012/README.md) | `bike_regional_connections_2012` | [AGENTS.md](bike_regional_connections_2012/AGENTS.md) |
+| [Bike Network Supporting Datasets: Trails and Sidepaths (2012)](bike_trails_sidepaths_2012/README.md) | `bike_trails_sidepaths_2012` | [AGENTS.md](bike_trails_sidepaths_2012/AGENTS.md) |

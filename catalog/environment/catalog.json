@@ -637,6 +637,24 @@
       "href": "./air_quality_index_days/collection.json",
       "type": "application/json",
       "title": "Air Quality Index Days"
+    },
+    {
+      "rel": "child",
+      "href": "./usgs_topo_faults/collection.json",
+      "type": "application/json",
+      "title": "Topographic Change in Philadelphia: Fault Lines"
+    },
+    {
+      "rel": "child",
+      "href": "./usgs_topo_fill_areas/collection.json",
+      "type": "application/json",
+      "title": "Topographic Change in Philadelphia: Fill Areas"
+    },
+    {
+      "rel": "child",
+      "href": "./usgs_topo_geology/collection.json",
+      "type": "application/json",
+      "title": "Topographic Change in Philadelphia: Geology"
     }
   ],
   "updated": "2026-12-20T13:06:43Z"

@@ -401,6 +401,13 @@ below are tables with no geometry and no PMTiles.
 | `pa_senate_districts` | `elections_politics/pa_senate_districts` | Polygon | Which state Senate district covers a place in Pennsylvania? |
 | `air_quality_index_days` | `environment/air_quality_index_days` | None | How many days a year had good, moderate or unhealthy air? |
 | `residential_parking_permits_by_district` | `transportation/residential_parking_permits_by_district` | None | How many active residential parking permits does each district have? |
+| `usgs_topo_faults` | `environment/usgs_topo_faults` | Line | Where are the mapped fault lines in north and northwest Philadelphia? |
+| `usgs_topo_fill_areas` | `environment/usgs_topo_fill_areas` | Polygon | Where was land filled during the last century in the Frankford and Germantown quadrangles? |
+| `usgs_topo_geology` | `environment/usgs_topo_geology` | Polygon | Which geologic unit lies under a place in the Frankford and Germantown quadrangles? |
+| `bike_connector_streets_2012` | `transportation/bike_connector_streets_2012` | Line | Which streets connect the bike network? |
+| `bike_network_2012` | `transportation/bike_network_2012` | Line | What did the bike network look like in 2012? |
+| `bike_regional_connections_2012` | `transportation/bike_regional_connections_2012` | Line | Which routes connect the city's bike network to the region? |
+| `bike_trails_sidepaths_2012` | `transportation/bike_trails_sidepaths_2012` | Line | Where are the trails and sidepaths in the 2012 bike network? |
 
 A collection's files sit under its path: `<path>/<collection>.parquet`.
 

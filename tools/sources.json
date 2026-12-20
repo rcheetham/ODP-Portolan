@@ -164,6 +164,16 @@
       "source": "carto",
       "table": "big_belly_trash_bin_usage"
     },
+    "bike_connector_streets_2012": {
+      "service": "PhiladelphiaBikeNetwork_SupportingDatasets",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/bike-network-supporting-datasets/",
+      "min_days": 7,
+      "org_url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda",
+      "layer": 0,
+      "server": "MapServer"
+    },
     "bike_network": {
       "service": "Bike_Network",
       "kind": "layer",
@@ -177,6 +187,36 @@
         ],
         "zoom": 12
       }
+    },
+    "bike_network_2012": {
+      "service": "PhiladelphiaBikeNetwork_SupportingDatasets",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/bike-network-supporting-datasets/",
+      "min_days": 7,
+      "org_url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda",
+      "layer": 1,
+      "server": "MapServer"
+    },
+    "bike_regional_connections_2012": {
+      "service": "PhiladelphiaBikeNetwork_SupportingDatasets",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/bike-network-supporting-datasets/",
+      "min_days": 7,
+      "org_url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda",
+      "layer": 2,
+      "server": "MapServer"
+    },
+    "bike_trails_sidepaths_2012": {
+      "service": "PhiladelphiaBikeNetwork_SupportingDatasets",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/bike-network-supporting-datasets/",
+      "min_days": 7,
+      "org_url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda",
+      "layer": 3,
+      "server": "MapServer"
     },
     "boost_your_business": {
       "service": "boost_your_business",
@@ -2820,6 +2860,36 @@
       "update_frequency": "as needed",
       "frequency_source": "https://opendataphilly.org/datasets/philadelphia-universities-and-colleges/",
       "min_days": 7
+    },
+    "usgs_topo_faults": {
+      "service": "USGSPhillyTopographic",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/topographic-change-in-philadelphia/",
+      "min_days": 7,
+      "org_url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda",
+      "layer": 0,
+      "server": "MapServer"
+    },
+    "usgs_topo_fill_areas": {
+      "service": "USGSPhillyTopographic",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/topographic-change-in-philadelphia/",
+      "min_days": 7,
+      "org_url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda",
+      "layer": 1,
+      "server": "MapServer"
+    },
+    "usgs_topo_geology": {
+      "service": "USGSPhillyTopographic",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/topographic-change-in-philadelphia/",
+      "min_days": 7,
+      "org_url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda",
+      "layer": 2,
+      "server": "MapServer"
     },
     "vacant_block_percent_building": {
       "service": "Vacant_Block_Percent_Building",

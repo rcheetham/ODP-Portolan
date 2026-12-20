@@ -105,5 +105,8 @@ Historic streams and the street tree inventory. The datasets are listed under [E
 | [PA Municipal Waste Operations](pa_municipal_waste_operations/README.md) | `pa_municipal_waste_operations` | [AGENTS.md](pa_municipal_waste_operations/AGENTS.md) |
 | [PA Residual Waste Operations](pa_residual_waste_operations/README.md) | `pa_residual_waste_operations` | [AGENTS.md](pa_residual_waste_operations/AGENTS.md) |
 | [Air Quality Index Days](air_quality_index_days/README.md) | `air_quality_index_days` | [AGENTS.md](air_quality_index_days/AGENTS.md) |
+| [Topographic Change in Philadelphia: Fault Lines](usgs_topo_faults/README.md) | `usgs_topo_faults` | [AGENTS.md](usgs_topo_faults/AGENTS.md) |
+| [Topographic Change in Philadelphia: Fill Areas](usgs_topo_fill_areas/README.md) | `usgs_topo_fill_areas` | [AGENTS.md](usgs_topo_fill_areas/AGENTS.md) |
+| [Topographic Change in Philadelphia: Geology](usgs_topo_geology/README.md) | `usgs_topo_geology` | [AGENTS.md](usgs_topo_geology/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

@@ -325,6 +325,30 @@
       "href": "./residential_parking_permits_by_district/collection.json",
       "type": "application/json",
       "title": "Active Residential Parking Permits by District"
+    },
+    {
+      "rel": "child",
+      "href": "./bike_connector_streets_2012/collection.json",
+      "type": "application/json",
+      "title": "Bike Network Supporting Datasets: Connector Streets (2012)"
+    },
+    {
+      "rel": "child",
+      "href": "./bike_network_2012/collection.json",
+      "type": "application/json",
+      "title": "Bike Network Supporting Datasets: Bike Network (2012)"
+    },
+    {
+      "rel": "child",
+      "href": "./bike_regional_connections_2012/collection.json",
+      "type": "application/json",
+      "title": "Bike Network Supporting Datasets: Regional Connections (2012)"
+    },
+    {
+      "rel": "child",
+      "href": "./bike_trails_sidepaths_2012/collection.json",
+      "type": "application/json",
+      "title": "Bike Network Supporting Datasets: Trails and Sidepaths (2012)"
     }
   ],
   "updated": "2026-12-20T04:10:04Z"
