@@ -709,7 +709,7 @@
     {
       "name": "year",
       "type": "int32",
-      "description": "Year of `complaintdate`. Null for rows without one."
+      "description": "Year of `complaintdate`. Null for rows without one, or with one more than a month ahead."
     }
   ],
   "partition:glob": "s3://opendataphilly/odp-portolan/land_use_zoning/li_complaints/year=*/li_complaints.parquet",

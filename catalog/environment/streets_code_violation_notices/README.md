@@ -6,7 +6,7 @@ Source: [Streets Dept Code Violation Notices](https://opendataphilly.org/dataset
 
 ## Versions
 
-- `year=<YYYY>/streets_code_violation_notices.parquet` holds the rows whose `date_added` falls in that year. Rows without a `date_added` are in `year=__HIVE_DEFAULT_PARTITION__/`.
+- `year=<YYYY>/streets_code_violation_notices.parquet` holds the rows whose `date_added` falls in that year. Rows without a `date_added`, or with one more than a month ahead, are in `year=__HIVE_DEFAULT_PARTITION__/`.
 - The refresh extracts a year again only when it changed. The outgoing file of that year stays at `versions/<YYYY>/<version>.parquet` and never changes. `collection.json` lists every year and every version with its dates and checksum.
 - The vector tiles show the newest year only.
 

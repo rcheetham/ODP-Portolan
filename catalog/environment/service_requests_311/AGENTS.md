@@ -34,8 +34,9 @@ GROUP BY year ORDER BY year;
 ```
 
 `year` comes from the directory name, not from a column in the file. A filter
-on `year` reads only the files of that year. Rows without a `requested_datetime`
-have a null `year`.
+on `year` reads only the files of that year. Rows without a `requested_datetime`,
+or with one more than a month ahead, have a null `year`. The date in the row stays as
+the source gives it.
 
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
@@ -55,6 +56,8 @@ Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 - `cartodb_id`, `objectid` — row ids from the Carto table. They are not stable across versions.
 
 ## Data quality & usage notes
+
+The City's table has no requests from 6 December 2014 to 9 January 2016. The 2014 file holds only some of that year. Its rows grow fewer each month, and none was last updated before 2016. The OpenDataPhilly page says the data covers "all service and information requests since December 8th, 2014". Its 2015 download returns no rows. The mirror cannot fill the gap.
 
 A year file holds one calendar year in UTC, not in Philadelphia time. So the 2025 file starts with rows from the evening of 31 December 2024, local time. Filter on the timestamp column itself when the local day matters.
 

@@ -33,8 +33,9 @@ GROUP BY year ORDER BY year;
 ```
 
 `year` comes from the directory name, not from a column in the file. A filter
-on `year` reads only the files of that year. Rows without a `election_date`
-have a null `year`.
+on `year` reads only the files of that year. Rows without a `election_date`,
+or with one more than a month ahead, have a null `year`. The date in the row stays as
+the source gives it.
 
 ## Schema & field notes
 

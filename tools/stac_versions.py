@@ -196,8 +196,9 @@ def add_version(
     if key not in assets:
         assets[key] = {"type": PARQUET, "roles": ["data"]}
     old = assets[key]
-    if year and (span or "title" not in old):
-        span = span or ("rows with no date" if year == NULL_YEAR else year)
+    if year and (span or year == NULL_YEAR or "title" not in old):
+        span = span or ("rows with no date or a date more than a month ahead"
+                        if year == NULL_YEAR else year)
         old["title"] = f"{doc['title']}, {span}"
     if "version" in old:
         archive_asset(assets, key, public_base, folder, year)

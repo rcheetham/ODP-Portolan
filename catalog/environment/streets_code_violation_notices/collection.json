@@ -588,7 +588,7 @@
     {
       "name": "year",
       "type": "int32",
-      "description": "Year of `date_added`. Null for rows without one."
+      "description": "Year of `date_added`. Null for rows without one, or with one more than a month ahead."
     }
   ],
   "partition:glob": "s3://opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=*/streets_code_violation_notices.parquet",

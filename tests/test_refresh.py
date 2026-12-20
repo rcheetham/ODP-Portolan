@@ -394,6 +394,29 @@ if got.years != {"2025": {"count": 7, "edited": "2025-12-30T00:00:00Z"},
                  stac.NULL_YEAR: {"count": 1, "edited": None}} or got.count != 10:
     errors.append(f"early_through probe: {got}")
 from extract import year_filter  # noqa: E402
+import extract as extract_module  # noqa: E402
+
+# A date more than FUTURE_DAYS ahead goes to the no-date year. The year that
+# holds the cutoff ends at it.
+real_cutoff = extract_module.future_cutoff
+extract_module.future_cutoff = lambda: "2027-01-19"
+try:
+    if year_filter("d", "2027") != "d >= '2027-01-01' AND d < '2027-01-19'" or \
+            year_filter("d", stac.NULL_YEAR) != "(d IS NULL OR d >= '2027-01-19')":
+        errors.append("future cutoff year filter")
+finally:
+    extract_module.future_cutoff = real_cutoff
+arcgis_cutoff = arcgis.future_cutoff
+arcgis.future_cutoff = lambda: "2027-01-19"
+arcgis.get_json = lambda url, params: {"features": [
+    {"attributes": {"d": "2026-05-01", "n": 2}}, {"attributes": {"d": "2029-03-01", "n": 1}},
+    {"attributes": {"d": None, "n": 4}}]}
+try:
+    got = arcgis.arcgis_years("u", {"objectIdField": "oid"}, "d", "2026-12-01T00:00:00Z")
+finally:
+    arcgis.get_json, arcgis.future_cutoff = real_get_json, arcgis_cutoff
+if {y: v["count"] for y, v in got.items()} != {"2026": 2, stac.NULL_YEAR: 5}:
+    errors.append(f"a future date did not go to the no-date year: {got}")
 if year_filter("d", "2025", 2025) != "d < '2026-01-01'" or \
         year_filter("d", "2026", 2025) != "d >= '2026-01-01' AND d < '2027-01-01'":
     errors.append("early_through year filter")
@@ -426,7 +449,7 @@ check(got == {"2019": {"count": 5, "edited": None},
 import extract as extractor  # noqa: E402
 
 if extractor.year_filter("d", "2025") != "d >= '2025-01-01' AND d < '2026-01-01'" or \
-        extractor.year_filter("d", stac.NULL_YEAR) != "d IS NULL":
+        extractor.year_filter("d", stac.NULL_YEAR) != f"(d IS NULL OR d >= '{arcgis.future_cutoff()}')":
     errors.append("year_filter")
 
 with tempfile.TemporaryDirectory() as tmp:

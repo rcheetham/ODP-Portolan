@@ -467,7 +467,7 @@
     {
       "name": "year",
       "type": "int32",
-      "description": "Year of `datetimeoccur`. Null for rows without one."
+      "description": "Year of `datetimeoccur`. Null for rows without one, or with one more than a month ahead."
     }
   ],
   "partition:glob": "s3://opendataphilly/odp-portolan/public_safety/ppd_car_ped_stops/year=*/ppd_car_ped_stops.parquet",

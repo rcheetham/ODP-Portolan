@@ -595,7 +595,7 @@
     {
       "name": "year",
       "type": "int32",
-      "description": "Year of `requested_datetime`. Null for rows without one."
+      "description": "Year of `requested_datetime`. Null for rows without one, or with one more than a month ahead."
     }
   ],
   "partition:glob": "s3://opendataphilly/odp-portolan/environment/service_requests_311/year=*/service_requests_311.parquet",

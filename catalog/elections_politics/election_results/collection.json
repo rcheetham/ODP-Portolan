@@ -333,7 +333,7 @@
     {
       "name": "year",
       "type": "int32",
-      "description": "Year of `election_date`. Null for rows without one."
+      "description": "Year of `election_date`. Null for rows without one, or with one more than a month ahead."
     }
   ],
   "partition:glob": "s3://opendataphilly/odp-portolan/elections_politics/election_results/year=*/election_results.parquet",

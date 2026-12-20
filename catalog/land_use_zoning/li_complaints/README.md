@@ -6,7 +6,7 @@ Source: [Licenses and Inspections Complaints](https://opendataphilly.org/dataset
 
 ## Versions
 
-- `year=<YYYY>/li_complaints.parquet` holds the rows whose `complaintdate` falls in that year. Rows without a `complaintdate` are in `year=__HIVE_DEFAULT_PARTITION__/`.
+- `year=<YYYY>/li_complaints.parquet` holds the rows whose `complaintdate` falls in that year. Rows without a `complaintdate`, or with one more than a month ahead, are in `year=__HIVE_DEFAULT_PARTITION__/`.
 - The refresh extracts a year again only when it changed. The outgoing file of that year stays at `versions/<YYYY>/<version>.parquet` and never changes. `collection.json` lists every year and every version with its dates and checksum.
 - The vector tiles show the newest year only.
 

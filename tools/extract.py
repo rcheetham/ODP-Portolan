@@ -38,7 +38,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from arcgis import CARTO_SQL, fetch_table, get_json, layer_url, load_sources, nonempty, probe  # noqa: E402
+from arcgis import CARTO_SQL, fetch_table, future_cutoff, get_json, layer_url, load_sources, nonempty, probe  # noqa: E402
 from stac_versions import NULL_YEAR  # noqa: E402
 
 
@@ -213,11 +213,13 @@ def year_filter(date_col: str, year: str, early_through: int | None = None) -> s
     """The SQL condition for one year. It compares in the Carto session's time
     zone, as the probe's ``extract(year ...)`` does, so the counts agree. On
     ArcGIS it compares a text date such as ``2019-11-05``, as the probe does."""
-    if year == NULL_YEAR:
-        return f"{date_col} IS NULL"
+    cut = future_cutoff()
+    if year == NULL_YEAR:  # no date, or a date too far ahead (arcgis.FUTURE_DAYS)
+        return f"({date_col} IS NULL OR {date_col} >= '{cut}')"
+    end = min(f"{int(year) + 1}-01-01", cut)
     if early_through and int(year) == early_through:  # the year holds every earlier row too
-        return f"{date_col} < '{int(year) + 1}-01-01'"
-    return f"{date_col} >= '{year}-01-01' AND {date_col} < '{int(year) + 1}-01-01'"
+        return f"{date_col} < '{end}'"
+    return f"{date_col} >= '{year}-01-01' AND {date_col} < '{end}'"
 
 
 def carto_count(table: str, where: str) -> int:

@@ -31,7 +31,7 @@ import time
 import urllib.parse
 import urllib.request
 from dataclasses import dataclass, replace
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 from stac_versions import NULL_YEAR
 from pathlib import Path
@@ -135,6 +135,18 @@ def iso_from_ms(ms: int) -> str:
     return moment.strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+# A date more than this far ahead is a typo, such as a debt dated 2029. Its
+# row goes to the no-date year file, with the date unchanged.
+FUTURE_DAYS = 31
+
+
+def future_cutoff() -> str:
+    """The first date that counts as the future, as YYYY-MM-DD in UTC."""
+    # shortcut: the probe and the extract each compute it, so a run that
+    # crosses midnight UTC can disagree by one day. The count check catches it.
+    return (datetime.now(timezone.utc) + timedelta(days=FUTURE_DAYS)).strftime("%Y-%m-%d")
+
+
 def carto_probe(sources: dict, collection: str) -> SourceState:
     """The row count of a Carto table, and the newest value of its edit_col.
 
@@ -150,7 +162,8 @@ def carto_probe(sources: dict, collection: str) -> SourceState:
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     if entry.get("mode") == "yearly":
         body = get_json(CARTO_SQL, {"q": (
-            f"SELECT extract(year FROM {entry['date_col']})::int AS y, count(*) AS n"
+            f"SELECT CASE WHEN {entry['date_col']} >= '{future_cutoff()}' THEN NULL "
+            f"ELSE extract(year FROM {entry['date_col']})::int END AS y, count(*) AS n"
             f"{newest} FROM {entry['table']}{where} GROUP BY 1")})
         years = {NULL_YEAR if r["y"] is None else str(r["y"]):
                  {"count": int(r["n"]), "edited": utc(r.get("edited"))} for r in body["rows"]}
@@ -250,8 +263,8 @@ def arcgis_years(url: str, info: dict, date_col: str, edited: str) -> dict:
     years: dict[str, int] = {}
     for feature in body["features"]:
         value, n = feature["attributes"][date_col], int(feature["attributes"]["n"])
-        year = (NULL_YEAR if value is None else str(value)[:4] if isinstance(value, str)
-                else iso_from_ms(value)[:4])
+        day = None if value is None else str(value)[:10] if isinstance(value, str) else iso_from_ms(value)[:10]
+        year = NULL_YEAR if day is None or day >= future_cutoff() else day[:4]
         years[year] = years.get(year, 0) + n
     recent = sorted(y for y in years if y != NULL_YEAR)[-2:]
     return {y: {"count": n, "edited": edited if y in recent else None} for y, n in years.items()}

@@ -6,7 +6,7 @@ Source: [L&I Code Violations](https://opendataphilly.org/datasets/licenses-and-i
 
 ## Versions
 
-- `year=<YYYY>/li_violations.parquet` holds the rows whose `violationdate` falls in that year. Rows without a `violationdate` are in `year=__HIVE_DEFAULT_PARTITION__/`.
+- `year=<YYYY>/li_violations.parquet` holds the rows whose `violationdate` falls in that year. Rows without a `violationdate`, or with one more than a month ahead, are in `year=__HIVE_DEFAULT_PARTITION__/`.
 - The refresh extracts a year again only when it changed. The outgoing file of that year stays at `versions/<YYYY>/<version>.parquet` and never changes. `collection.json` lists every year and every version with its dates and checksum.
 - The vector tiles show the newest year only.
 

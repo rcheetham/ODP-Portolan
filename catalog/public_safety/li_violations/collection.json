@@ -513,7 +513,7 @@
     {
       "name": "year",
       "type": "int32",
-      "description": "Year of `violationdate`. Null for rows without one."
+      "description": "Year of `violationdate`. Null for rows without one, or with one more than a month ahead."
     }
   ],
   "partition:glob": "s3://opendataphilly/odp-portolan/public_safety/li_violations/year=*/li_violations.parquet",

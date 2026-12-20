@@ -6,7 +6,7 @@ Source: [Vehicle & Pedestrian Investigations](https://opendataphilly.org/dataset
 
 ## Versions
 
-- `year=<YYYY>/ppd_car_ped_stops.parquet` holds the rows whose `datetimeoccur` falls in that year. Rows without a `datetimeoccur` are in `year=__HIVE_DEFAULT_PARTITION__/`.
+- `year=<YYYY>/ppd_car_ped_stops.parquet` holds the rows whose `datetimeoccur` falls in that year. Rows without a `datetimeoccur`, or with one more than a month ahead, are in `year=__HIVE_DEFAULT_PARTITION__/`.
 - The refresh extracts a year again only when it changed. The outgoing file of that year stays at `versions/<YYYY>/<version>.parquet` and never changes. `collection.json` lists every year and every version with its dates and checksum.
 - The vector tiles show the newest year only.
 

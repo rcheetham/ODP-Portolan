@@ -6,7 +6,7 @@ Source: [Real Estate Transfers](https://opendataphilly.org/datasets/real-estate-
 
 ## Versions
 
-- `year=<YYYY>/real_estate_transfers.parquet` holds the rows whose `recording_date` falls in that year. Rows without a `recording_date` are in `year=__HIVE_DEFAULT_PARTITION__/`.
+- `year=<YYYY>/real_estate_transfers.parquet` holds the rows whose `recording_date` falls in that year. Rows without a `recording_date`, or with one more than a month ahead, are in `year=__HIVE_DEFAULT_PARTITION__/`.
 - The refresh extracts a year again only when it changed. The outgoing file of that year stays at `versions/<YYYY>/<version>.parquet` and never changes. `collection.json` lists every year and every version with its dates and checksum.
 - The vector tiles show the newest year only.
 

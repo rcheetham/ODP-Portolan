@@ -948,7 +948,7 @@
     {
       "name": "year",
       "type": "int32",
-      "description": "Year of `investigationcompleted`. Null for rows without one."
+      "description": "Year of `investigationcompleted`. Null for rows without one, or with one more than a month ahead."
     }
   ],
   "partition:glob": "s3://opendataphilly/odp-portolan/land_use_zoning/li_case_investigations/year=*/li_case_investigations.parquet",

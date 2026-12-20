@@ -79,6 +79,12 @@ Portolan formats spec:
   `deletions.txt` in the staged folder. `tools/upload_data.py` deletes the
   current file only after it finds the archive in the bucket.
 
+A row dated more than a month ahead (`FUTURE_DAYS` in `tools/arcgis.py`)
+goes to the no-date year file, with its date unchanged. A typo such as a
+debt dated 2029 then makes no year file of its own. The probe and the
+extract compare with the same cutoff date. When the cutoff passes the row's
+date, the row moves to its year file at the next refresh.
+
 A source often holds a few rows dated years before its real start, such as
 one case investigation in 1933. `early_through` in the entry keeps them in
 one file. The probe folds every year up to `early_through` into that year, and

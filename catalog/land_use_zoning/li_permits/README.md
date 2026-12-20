@@ -6,7 +6,7 @@ Source: [L&I Building and Zoning Permits](https://opendataphilly.org/datasets/li
 
 ## Versions
 
-- `year=<YYYY>/li_permits.parquet` holds the rows whose `permitissuedate` falls in that year. Rows without a `permitissuedate` are in `year=__HIVE_DEFAULT_PARTITION__/`.
+- `year=<YYYY>/li_permits.parquet` holds the rows whose `permitissuedate` falls in that year. Rows without a `permitissuedate`, or with one more than a month ahead, are in `year=__HIVE_DEFAULT_PARTITION__/`.
 - The refresh extracts a year again only when it changed. The outgoing file of that year stays at `versions/<YYYY>/<version>.parquet` and never changes. `collection.json` lists every year and every version with its dates and checksum.
 - The vector tiles show the newest year only.
 

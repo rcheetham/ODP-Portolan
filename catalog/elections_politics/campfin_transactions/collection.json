@@ -585,7 +585,7 @@
     {
       "name": "year",
       "type": "int32",
-      "description": "Year of `transaction_date`. Null for rows without one."
+      "description": "Year of `transaction_date`. Null for rows without one, or with one more than a month ahead."
     }
   ],
   "partition:glob": "s3://opendataphilly/odp-portolan/elections_politics/campfin_transactions/year=*/campfin_transactions.parquet",

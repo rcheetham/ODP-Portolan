@@ -6,7 +6,7 @@ Source: [311 Service and Information Requests](https://opendataphilly.org/datase
 
 ## Versions
 
-- `year=<YYYY>/service_requests_311.parquet` holds the rows whose `requested_datetime` falls in that year. Rows without a `requested_datetime` are in `year=__HIVE_DEFAULT_PARTITION__/`.
+- `year=<YYYY>/service_requests_311.parquet` holds the rows whose `requested_datetime` falls in that year. Rows without a `requested_datetime`, or with one more than a month ahead, are in `year=__HIVE_DEFAULT_PARTITION__/`.
 - The refresh extracts a year again only when it changed. The outgoing file of that year stays at `versions/<YYYY>/<version>.parquet` and never changes. `collection.json` lists every year and every version with its dates and checksum.
 - The vector tiles show the newest year only.
 

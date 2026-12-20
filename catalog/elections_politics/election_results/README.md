@@ -6,7 +6,7 @@ Source: [Election Results](https://opendataphilly.org/datasets/election-results/
 
 ## Versions
 
-- `year=<YYYY>/election_results.parquet` holds the rows whose `election_date` falls in that year. Rows without a `election_date` are in `year=__HIVE_DEFAULT_PARTITION__/`.
+- `year=<YYYY>/election_results.parquet` holds the rows whose `election_date` falls in that year. Rows without a `election_date`, or with one more than a month ahead, are in `year=__HIVE_DEFAULT_PARTITION__/`.
 - The refresh extracts a year again only when it changed. The outgoing file of that year stays at `versions/<YYYY>/<version>.parquet` and never changes. `collection.json` lists every year and every version with its dates and checksum.
 
 `collection.json` lists the columns in `table:columns`. [AGENTS.md](AGENTS.md) describes them and gives queries.

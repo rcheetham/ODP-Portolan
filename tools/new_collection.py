@@ -162,7 +162,7 @@ def collection(s: dict, topic_title: str, default_org: str) -> dict:
                                f"Read every year at once with the glob `{glob}`.")
         doc.update({"partition:scheme": "hive", "partition:strategy": "temporal",
                     "partition:keys": [{"name": "year", "type": "int32",
-                                        "description": f"Year of `{s['date_col']}`. Null for rows without one."}],
+                                        "description": f"Year of `{s['date_col']}`. Null for rows without one, or with one more than a month ahead."}],
                     "partition:glob": glob, "storage:schemes": SCHEMES})
     if s["kind"] == "layer":
         pm = f"{BASE}/{folder}/{cid}.pmtiles"
@@ -184,7 +184,8 @@ def versions_md(s: dict) -> str:
                 "- Each earlier version stays at `versions/<version>.parquet` and never changes. "
                 "`collection.json` lists every version with its dates and checksum.")
     return (f"- `year=<YYYY>/{s['id']}.parquet` holds the rows whose `{s['date_col']}` falls in that year. "
-            f"Rows without a `{s['date_col']}` are in `year=__HIVE_DEFAULT_PARTITION__/`.\n"
+            f"Rows without a `{s['date_col']}`, or with one "
+            f"more than a month ahead, are in `year=__HIVE_DEFAULT_PARTITION__/`.\n"
             "- The refresh extracts a year again only when it changed. The outgoing file of that year stays at "
             "`versions/<YYYY>/<version>.parquet` and never changes. `collection.json` lists every year "
             "and every version with its dates and checksum."
@@ -311,8 +312,9 @@ GROUP BY year ORDER BY year;
 ```
 
 `year` comes from the directory name, not from a column in the file. A filter
-on `year` reads only the files of that year. Rows without a `{s['date_col']}`
-have a null `year`.
+on `year` reads only the files of that year. Rows without a `{s['date_col']}`,
+or with one more than a month ahead, have a null `year`. The date in the row stays as
+the source gives it.
 {crs}
 ## Versions
 

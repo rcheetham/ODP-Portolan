@@ -34,8 +34,9 @@ GROUP BY year ORDER BY year;
 ```
 
 `year` comes from the directory name, not from a column in the file. A filter
-on `year` reads only the files of that year. Rows without a `date_added`
-have a null `year`.
+on `year` reads only the files of that year. Rows without a `date_added`,
+or with one more than a month ahead, have a null `year`. The date in the row stays as
+the source gives it.
 
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.

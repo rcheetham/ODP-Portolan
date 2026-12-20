@@ -6,7 +6,7 @@ Source: [Crime Incidents](https://opendataphilly.org/datasets/crime-incidents/) 
 
 ## Versions
 
-- `year=<YYYY>/crime_incidents.parquet` holds the rows whose `dispatch_date_time` falls in that year. Rows without a `dispatch_date_time` are in `year=__HIVE_DEFAULT_PARTITION__/`.
+- `year=<YYYY>/crime_incidents.parquet` holds the rows whose `dispatch_date_time` falls in that year. Rows without a `dispatch_date_time`, or with one more than a month ahead, are in `year=__HIVE_DEFAULT_PARTITION__/`.
 - The refresh extracts a year again only when it changed. The outgoing file of that year stays at `versions/<YYYY>/<version>.parquet` and never changes. `collection.json` lists every year and every version with its dates and checksum.
 - The vector tiles show the newest year only.
 

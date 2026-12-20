@@ -1033,7 +1033,7 @@
     {
       "name": "year",
       "type": "int32",
-      "description": "Year of `dispatch_date_time`. Null for rows without one."
+      "description": "Year of `dispatch_date_time`. Null for rows without one, or with one more than a month ahead."
     }
   ],
   "partition:glob": "s3://opendataphilly/odp-portolan/public_safety/crime_incidents/year=*/crime_incidents.parquet",
