@@ -298,12 +298,6 @@
     },
     {
       "rel": "child",
-      "href": "./pa_community_mental_health_centers/collection.json",
-      "type": "application/json",
-      "title": "PA Community Mental Health Centers"
-    },
-    {
-      "rel": "child",
       "href": "./pa_drug_alcohol_treatment/collection.json",
       "type": "application/json",
       "title": "PA Drug Alcohol Treatment Facilities"

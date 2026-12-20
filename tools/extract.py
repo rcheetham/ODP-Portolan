@@ -277,6 +277,12 @@ def download_file(url: str, workdir: Path) -> Path:
         shutil.copyfileobj(response, f)
     raw = workdir / "raw.parquet"
     run([tool("gpio"), "convert", "geoparquet", str(src), str(raw), "--skip-hilbert", "--force-2d"])
+    # PASDA serves some files in Web Mercator, named in the GeoJSON "crs" member.
+    crs = next(iter(json.loads(pq.read_schema(raw).metadata[b"geo"])["columns"].values())).get("crs")
+    if crs and (crs.get("id") or {}).get("code") not in (4326, "CRS84"):
+        projected = workdir / "projected.parquet"
+        run([tool("gpio"), "convert", "reproject", str(raw), str(projected), "-d", "EPSG:4326"])
+        raw = projected
     # GDAL names the geometry geom and adds a row number, OGC_FID. The other
     # sources write geometry and no row number.
     table = pq.read_table(raw)

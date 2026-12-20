@@ -386,7 +386,6 @@ below are tables with no geometry and no PMTiles.
 | `pa_residual_waste_operations` | `environment/pa_residual_waste_operations` | Point | Where are the permitted residual waste facilities in Pennsylvania? |
 | `pa_ambulatory_surgical_centers` | `health_human_services/pa_ambulatory_surgical_centers` | Point | Where are the licensed ambulatory surgical centers? |
 | `pa_birth_centers` | `health_human_services/pa_birth_centers` | Point | Where are the licensed birth centers? |
-| `pa_community_mental_health_centers` | `health_human_services/pa_community_mental_health_centers` | Point | Where are the community mental health centers in the state list? |
 | `pa_drug_alcohol_treatment` | `health_human_services/pa_drug_alcohol_treatment` | Point | Where are the licensed drug and alcohol treatment facilities? |
 | `pa_home_health_agencies` | `health_human_services/pa_home_health_agencies` | Point | Where are the licensed home health agencies? |
 | `pa_hospices` | `health_human_services/pa_hospices` | Point | Where are the licensed hospices? |

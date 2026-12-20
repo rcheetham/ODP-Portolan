@@ -1631,7 +1631,13 @@
       "min_days": 7,
       "source": "file",
       "url": "https://www.pasda.psu.edu/json/DOH_Ambulatory_Surgery_Centers202509.geojson",
-      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/DOH_Ambulatory_Surgery_Centers\\d{4}_?\\d\\d\\.geojson"
+      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/DOH_Ambulatory_Surgery_Centers\\d{4}_?\\d\\d\\.geojson",
+      "envelope": [
+        -80.6,
+        39.6,
+        -74.6,
+        42.4
+      ]
     },
     "pa_birth_centers": {
       "kind": "layer",
@@ -1640,16 +1646,13 @@
       "min_days": 7,
       "source": "file",
       "url": "https://www.pasda.psu.edu/json/DOH_BirthCenters202609.geojson",
-      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/DOH_BirthCenters\\d{4}_?\\d\\d\\.geojson"
-    },
-    "pa_community_mental_health_centers": {
-      "kind": "layer",
-      "update_frequency": "not stated",
-      "frequency_source": "https://opendataphilly.org/datasets/pa-doh-community-mental-health-facilities/",
-      "min_days": 7,
-      "source": "file",
-      "url": "https://www.pasda.psu.edu/json/DOH_CommunityMentalHealthCenters202509.geojson",
-      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/DOH_CommunityMentalHealthCenters\\d{4}_?\\d\\d\\.geojson"
+      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/DOH_BirthCenters\\d{4}_?\\d\\d\\.geojson",
+      "envelope": [
+        -80.6,
+        39.6,
+        -74.6,
+        42.4
+      ]
     },
     "pa_congressional_districts": {
       "kind": "layer",
@@ -1658,7 +1661,13 @@
       "min_days": 7,
       "source": "file",
       "url": "https://www.pasda.psu.edu/json/PaCongressional2026_10.geojson",
-      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/PaCongressional\\d{4}_?\\d\\d\\.geojson"
+      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/PaCongressional\\d{4}_?\\d\\d\\.geojson",
+      "envelope": [
+        -80.6,
+        39.6,
+        -74.6,
+        42.4
+      ]
     },
     "pa_drug_alcohol_treatment": {
       "kind": "layer",
@@ -1667,7 +1676,13 @@
       "min_days": 7,
       "source": "file",
       "url": "https://www.pasda.psu.edu/json/DOH_DrugAlcoholTreatmentFacilities202512.geojson",
-      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/DOH_DrugAlcoholTreatmentFacilities\\d{4}_?\\d\\d\\.geojson"
+      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/DOH_DrugAlcoholTreatmentFacilities\\d{4}_?\\d\\d\\.geojson",
+      "envelope": [
+        -80.6,
+        39.6,
+        -74.6,
+        42.4
+      ]
     },
     "pa_home_health_agencies": {
       "kind": "layer",
@@ -1676,7 +1691,13 @@
       "min_days": 7,
       "source": "file",
       "url": "https://www.pasda.psu.edu/json/DOH_HomeHealthAgencies202512.geojson",
-      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/DOH_HomeHealthAgencies\\d{4}_?\\d\\d\\.geojson"
+      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/DOH_HomeHealthAgencies\\d{4}_?\\d\\d\\.geojson",
+      "envelope": [
+        -80.6,
+        39.6,
+        -74.6,
+        42.4
+      ]
     },
     "pa_hospices": {
       "kind": "layer",
@@ -1685,7 +1706,13 @@
       "min_days": 7,
       "source": "file",
       "url": "https://www.pasda.psu.edu/json/DOH_Hospices202609.geojson",
-      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/DOH_Hospices\\d{4}_?\\d\\d\\.geojson"
+      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/DOH_Hospices\\d{4}_?\\d\\d\\.geojson",
+      "envelope": [
+        -80.6,
+        39.6,
+        -74.6,
+        42.4
+      ]
     },
     "pa_hospitals": {
       "kind": "layer",
@@ -1694,7 +1721,13 @@
       "min_days": 7,
       "source": "file",
       "url": "https://www.pasda.psu.edu/json/DOH_Hospitals202511.geojson",
-      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/DOH_Hospitals\\d{4}_?\\d\\d\\.geojson"
+      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/DOH_Hospitals\\d{4}_?\\d\\d\\.geojson",
+      "envelope": [
+        -80.6,
+        39.6,
+        -74.6,
+        42.4
+      ]
     },
     "pa_house_districts": {
       "kind": "layer",
@@ -1703,7 +1736,13 @@
       "min_days": 7,
       "source": "file",
       "url": "https://www.pasda.psu.edu/json/PaHouse2026_10.geojson",
-      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/PaHouse\\d{4}_?\\d\\d\\.geojson"
+      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/PaHouse\\d{4}_?\\d\\d\\.geojson",
+      "envelope": [
+        -80.6,
+        39.6,
+        -74.6,
+        42.4
+      ]
     },
     "pa_intermediate_care_facilities": {
       "kind": "layer",
@@ -1712,7 +1751,13 @@
       "min_days": 7,
       "source": "file",
       "url": "https://www.pasda.psu.edu/json/DOH_IntermediateCareFacilities202609.geojson",
-      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/DOH_IntermediateCareFacilities\\d{4}_?\\d\\d\\.geojson"
+      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/DOH_IntermediateCareFacilities\\d{4}_?\\d\\d\\.geojson",
+      "envelope": [
+        -80.6,
+        39.6,
+        -74.6,
+        42.4
+      ]
     },
     "pa_medical_marijuana_dispensaries": {
       "kind": "layer",
@@ -1721,7 +1766,13 @@
       "min_days": 7,
       "source": "file",
       "url": "https://www.pasda.psu.edu/json/DOH_MedicalMarijuanaDispensaries202501.geojson",
-      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/DOH_MedicalMarijuanaDispensaries\\d{4}_?\\d\\d\\.geojson"
+      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/DOH_MedicalMarijuanaDispensaries\\d{4}_?\\d\\d\\.geojson",
+      "envelope": [
+        -80.6,
+        39.6,
+        -74.6,
+        42.4
+      ]
     },
     "pa_municipal_waste_operations": {
       "kind": "layer",
@@ -1730,7 +1781,13 @@
       "min_days": 7,
       "source": "file",
       "url": "https://www.pasda.psu.edu/json/MunicipalWasteOperations2026_10.geojson",
-      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/MunicipalWasteOperations\\d{4}_?\\d\\d\\.geojson"
+      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/MunicipalWasteOperations\\d{4}_?\\d\\d\\.geojson",
+      "envelope": [
+        -80.6,
+        39.6,
+        -74.6,
+        42.4
+      ]
     },
     "pa_municipalities": {
       "kind": "layer",
@@ -1739,7 +1796,13 @@
       "min_days": 7,
       "source": "file",
       "url": "https://www.pasda.psu.edu/json/PaMunicipalities2026_10.geojson",
-      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/PaMunicipalities\\d{4}_?\\d\\d\\.geojson"
+      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/PaMunicipalities\\d{4}_?\\d\\d\\.geojson",
+      "envelope": [
+        -80.6,
+        39.6,
+        -74.6,
+        42.4
+      ]
     },
     "pa_nursing_homes": {
       "kind": "layer",
@@ -1748,7 +1811,13 @@
       "min_days": 7,
       "source": "file",
       "url": "https://www.pasda.psu.edu/json/DOH_NursingHome202609.geojson",
-      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/DOH_NursingHome\\d{4}_?\\d\\d\\.geojson"
+      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/DOH_NursingHome\\d{4}_?\\d\\d\\.geojson",
+      "envelope": [
+        -80.6,
+        39.6,
+        -74.6,
+        42.4
+      ]
     },
     "pa_physical_speech_therapy": {
       "kind": "layer",
@@ -1757,7 +1826,13 @@
       "min_days": 7,
       "source": "file",
       "url": "https://www.pasda.psu.edu/json/DOH_PhysicalSpeechTherapyFacilities202512.geojson",
-      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/DOH_PhysicalSpeechTherapyFacilities\\d{4}_?\\d\\d\\.geojson"
+      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/DOH_PhysicalSpeechTherapyFacilities\\d{4}_?\\d\\d\\.geojson",
+      "envelope": [
+        -80.6,
+        39.6,
+        -74.6,
+        42.4
+      ]
     },
     "pa_psychiatric_residential_treatment": {
       "kind": "layer",
@@ -1766,7 +1841,13 @@
       "min_days": 7,
       "source": "file",
       "url": "https://www.pasda.psu.edu/json/DOH_PsychiatricResidentialTreatFacilities202512.geojson",
-      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/DOH_PsychiatricResidentialTreatFacilities\\d{4}_?\\d\\d\\.geojson"
+      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/DOH_PsychiatricResidentialTreatFacilities\\d{4}_?\\d\\d\\.geojson",
+      "envelope": [
+        -80.6,
+        39.6,
+        -74.6,
+        42.4
+      ]
     },
     "pa_residual_waste_operations": {
       "kind": "layer",
@@ -1775,7 +1856,13 @@
       "min_days": 7,
       "source": "file",
       "url": "https://www.pasda.psu.edu/json/ResidualWasteOperations2026_10.geojson",
-      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/ResidualWasteOperations\\d{4}_?\\d\\d\\.geojson"
+      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/ResidualWasteOperations\\d{4}_?\\d\\d\\.geojson",
+      "envelope": [
+        -80.6,
+        39.6,
+        -74.6,
+        42.4
+      ]
     },
     "pa_senate_districts": {
       "kind": "layer",
@@ -1784,7 +1871,13 @@
       "min_days": 7,
       "source": "file",
       "url": "https://www.pasda.psu.edu/json/PaSenatorial2026_10.geojson",
-      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/PaSenatorial\\d{4}_?\\d\\d\\.geojson"
+      "jkan_match": "https://www\\.pasda\\.psu\\.edu/json/PaSenatorial\\d{4}_?\\d\\d\\.geojson",
+      "envelope": [
+        -80.6,
+        39.6,
+        -74.6,
+        42.4
+      ]
     },
     "pac_complaints_2009_2012": {
       "service": "PAC_Complaints_2009_2012",

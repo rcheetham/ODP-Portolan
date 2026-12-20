@@ -48,7 +48,6 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [PPR Playstreets Locations (street segments)](ppr_playstreets_centerline/README.md) | `ppr_playstreets_centerline` | [AGENTS.md](ppr_playstreets_centerline/AGENTS.md) |
 | [PA Ambulatory Surgical Centers](pa_ambulatory_surgical_centers/README.md) | `pa_ambulatory_surgical_centers` | [AGENTS.md](pa_ambulatory_surgical_centers/AGENTS.md) |
 | [PA Birth Centers](pa_birth_centers/README.md) | `pa_birth_centers` | [AGENTS.md](pa_birth_centers/AGENTS.md) |
-| [PA Community Mental Health Centers](pa_community_mental_health_centers/README.md) | `pa_community_mental_health_centers` | [AGENTS.md](pa_community_mental_health_centers/AGENTS.md) |
 | [PA Drug Alcohol Treatment Facilities](pa_drug_alcohol_treatment/README.md) | `pa_drug_alcohol_treatment` | [AGENTS.md](pa_drug_alcohol_treatment/AGENTS.md) |
 | [PA Home Health Agencies](pa_home_health_agencies/README.md) | `pa_home_health_agencies` | [AGENTS.md](pa_home_health_agencies/AGENTS.md) |
 | [PA Hospices](pa_hospices/README.md) | `pa_hospices` | [AGENTS.md](pa_hospices/AGENTS.md) |
