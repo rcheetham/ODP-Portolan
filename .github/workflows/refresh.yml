@@ -244,9 +244,16 @@ jobs:
         run: |
           rsync -a --checksum refreshed/catalog/ catalog/
           if [ -d refreshed/state ]; then rsync -a --checksum refreshed/state/ state/; fi
+          # The coverage page follows the catalog. A failure here must not
+          # hold back the metadata commit.
+          # Ubuntu's system Python refuses a plain pip install (PEP 668).
+          { python3 -c "import yaml" 2>/dev/null \
+              || python3 -m pip install --quiet --break-system-packages pyyaml; } \
+            && python3 tools/coverage.py \
+            || echo "::warning::coverage.md not regenerated"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add catalog state
+          git add catalog state docs/coverage.md
           git diff --cached --quiet && { echo "nothing to commit"; exit 0; }
           git commit -m "Refresh catalog versions" \
             -m "The scheduled refresh published these versions. See the workflow run for the report."

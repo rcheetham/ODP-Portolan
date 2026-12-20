@@ -18,7 +18,9 @@ A dataset in ``OVERRIDE`` takes the route given there, before any other test.
 A dataset in ``ALSO`` is listed under a second route too, but counted once.
 
 ``arcgis`` and ``carto`` collections need only a spec for
-tools/new_collection.py. ``file`` needs a new extractor.
+tools/new_collection.py. So does a ``file`` that is GeoJSON, a zipped
+shapefile, CSV or XLSX. The refresh commit job runs this script after each
+run that publishes.
 
     uv run --no-project --with pyyaml python tools/coverage.py
 """
@@ -144,7 +146,7 @@ def main() -> int:
         "| mirrored | Its page, ArcGIS service or Carto table is in `sources.json` | None |",
         "| arcgis | A resource is an ArcGIS FeatureServer or MapServer layer, or an ArcGIS Hub download of one | A spec for `new_collection.py`. A Hub item on another organisation's Hub also needs its `org_url` |",
         "| carto | A resource is a `phl.carto.com` query | A spec for `new_collection.py` |",
-        "| file | A resource is a CSV, shapefile, GeoJSON, spreadsheet or other file | A new extractor |",
+        "| file | A resource is a CSV, shapefile, GeoJSON, spreadsheet or other file | A spec with `source: file` for a GeoJSON, zipped shapefile, CSV or XLSX file. Other formats need a new extractor |",
         "| raster | A resource is imagery, a raster or a point cloud, by its format or its name | A COG or COPC pipeline |",
         "| none | Only web pages, PDFs, feeds or live APIs | Nothing to mirror |",
         "",
