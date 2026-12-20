@@ -32,7 +32,3 @@ def documents() -> list[tuple[Path, str]]:
     return [(path, FENCE.sub(lambda m: "\n" * m.group(0).count("\n"), text))
             for path, text in docs]
 
-
-def collections() -> list[dict]:
-    """Every Collection document under catalog/."""
-    return [json.loads(p.read_text()) for p in sorted(CATALOG.glob("**/collection.json"))]

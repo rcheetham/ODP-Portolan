@@ -227,7 +227,9 @@ Two gates enforce both rules on the READMEs, the AGENTS.md files, and the
 `description` of the root Catalog and of every Collection:
 
 - `tests/test_no_data_numbers.py` fails on a thousands-separated number, a
-  percentage, or any count that a `collection.json` records.
+  percentage, or a recorded count. A collection's own documents are checked
+  against that collection's counts. The catalog-wide documents are checked
+  against every count.
 - `tests/test_no_stale_dates.py` fails on an ISO date or a dated
   "extracted" claim. It also fails when the root `catalog.json` `updated`
   differs from the newest Collection `updated`.

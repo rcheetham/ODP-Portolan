@@ -10,23 +10,30 @@ and AGENTS.md, every Markdown file under catalog/, and the description of
 the root Catalog and of every Collection. It fails on:
 
 - a thousands-separated number (608,085) or a percentage (94%)
-- any row count or geometry count that a collection.json records for any
+- a row count or geometry count that a collection.json records for any
   version, with or without separators, from 100 up. This catches a count
-  copied from the data even when it is small ("195 overlays"). A number
-  inside inline code is not checked this way.
+  copied from the data even when it is small ("195 overlays").
+
+A document in a collection folder is checked against the counts of that
+collection only. A copied count comes from the collection it describes, and
+the counts of 500 other collections match ordinary numbers, such as a code
+section `9-203`, by chance. The catalog-wide documents (the repository and
+topic README.md and AGENTS.md, and catalog.json) describe many collections.
+They are checked against every count, except in inline code.
 
 It cannot recognise every count, such as "39 rows", so review those by hand.
 ALLOWED lists the few numbers that are configuration, not data.
 
 Run: python3 tests/test_no_data_numbers.py
 """
+import json
 import re
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from doc_corpus import ROOT, collections, documents  # noqa: E402
+from doc_corpus import CATALOG, ROOT, documents  # noqa: E402
 
 PATTERN = re.compile(r"(?<![\w.])\d{1,3}(?:,\d{3})+(?:\.\d+)?(?!\w)|\d+(?:\.\d+)?%")
 COUNT_KEYS = ("table:row_count", "geoparquet:feature_count",
@@ -38,16 +45,13 @@ SMALLEST = 100
 ALLOWED = {
     "200,000",  # tippecanoe's per-tile feature limit
     "150",  # li_building_footprints: the City's smallest captured footprint, in square feet
-    "100",  # the top of a percent scale ("from 0 to 100")
 }
-# Inline code holds example values and identifiers, such as `9-203(7)` or
-# `4300 Kensington Ave.`. A recorded count that only matches one of those is
-# a coincidence, so the copied-count check skips inline code.
+# In a catalog-wide document, inline code holds identifiers such as `9-203(7)`.
 INLINE_CODE = re.compile(r"`[^`\n]*`")
 
 
-def recorded_counts() -> set[int]:
-    """Every count a collection.json records, at any level, for any version."""
+def recorded_counts(doc: dict) -> set[int]:
+    """Every count one collection.json records, at any level, for any version."""
     counts: set[int] = set()
 
     def walk(node) -> None:
@@ -60,8 +64,7 @@ def recorded_counts() -> set[int]:
             for value in node:
                 walk(value)
 
-    for doc in collections():
-        walk(doc)
+    walk(doc)
     # shortcut: a count from 1900 to 2100 reads as a year ("since 2014"), so it is not
     # matched. A copied count in that range passes. Review those by hand.
     return {c for c in counts if c >= SMALLEST and not 1900 <= c <= 2100}
@@ -76,13 +79,21 @@ def count_pattern(counts: set[int]) -> re.Pattern:
 
 errors = []
 docs = documents()
-counts = recorded_counts()
-copied = count_pattern(counts) if counts else None
+own = {p.parent: recorded_counts(json.loads(p.read_text()))
+       for p in CATALOG.glob("**/collection.json")}
+everything = set().union(*own.values())
+patterns: dict = {}
 
 for path, prose in docs:
     hits = [m for m in PATTERN.finditer(prose) if m.group(0) not in ALLOWED]
+    counts = own.get(path.parent, everything)
+    key = frozenset(counts)
+    if key not in patterns:
+        patterns[key] = count_pattern(counts) if counts else None
+    copied = patterns[key]
     if copied:
-        code = [c.span() for c in INLINE_CODE.finditer(prose)]
+        # Only a catalog-wide document skips inline code.
+        code = [] if path.parent in own else [c.span() for c in INLINE_CODE.finditer(prose)]
         hits += [m for m in copied.finditer(prose) if m.group(0) not in ALLOWED
                  and not any(h.start() == m.start() for h in hits)
                  and not any(a <= m.start() < b for a, b in code)]
