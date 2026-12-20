@@ -64,7 +64,8 @@ def recorded_counts() -> set[int]:
 def count_pattern(counts: set[int]) -> re.Pattern:
     forms = sorted({f"{c:,}" for c in counts} | {str(c) for c in counts},
                    key=len, reverse=True)
-    return re.compile(r"(?<![\w.,])(?:" + "|".join(map(re.escape, forms)) + r")(?![\w,])")
+    # "100-year" names a flood return period, not a count.
+    return re.compile(r"(?<![\w.,])(?:" + "|".join(map(re.escape, forms)) + r")(?![\w,]|-year)")
 
 
 errors = []
