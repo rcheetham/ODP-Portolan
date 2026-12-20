@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Read the state of the city's ArcGIS services, and fetch the one table.
 
-Every collection mirrors layer 0 of one FeatureServer, listed in
+Every collection mirrors one layer of a FeatureServer (or a MapServer, with
+"server": "MapServer"), listed in
 ``tools/sources.json``. Two numbers decide whether a refresh is needed:
 
 - ``editingInfo.dataLastEditDate``: when the publisher last changed rows.
@@ -70,7 +71,7 @@ def layer_url(sources: dict, collection: str) -> str:
         return f"{CARTO_SQL}?q=SELECT%20*%20FROM%20{entry['table']}"
     # An entry from another publisher, such as SEPTA, names its own org_url.
     org = entry.get("org_url", sources["org_url"])
-    return f"{org}/{entry['service']}/FeatureServer/{entry.get('layer', 0)}"
+    return f"{org}/{entry['service']}/{entry.get('server', 'FeatureServer')}/{entry.get('layer', 0)}"
 
 
 def get_json(url: str, params: dict[str, str] | None = None) -> dict:

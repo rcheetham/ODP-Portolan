@@ -27,6 +27,7 @@ and ``geometry`` ("polygon", "line" or "point") for a layer. Optional keys:
 
     org_url        another ArcGIS org's REST services URL
     layer          the FeatureServer layer number, when it is not 0
+    server         "MapServer" for a layer of a MapServer, such as PASDA's. Default "FeatureServer"
     source         "carto" for a Carto table. ``service`` is then the
                    Carto table name. "file" for one GeoJSON, zipped shapefile,
                    CSV or XLSX file. ``service`` is then its URL. Default "arcgis".
@@ -132,7 +133,7 @@ def layer_url(s: dict, default_org: str) -> str:
         return f"https://phl.carto.com/api/v2/sql?q=SELECT%20*%20FROM%20{s['service']}"
     if s.get("source") == "file":
         return s["service"]
-    return f"{s.get('org_url', default_org)}/{s['service']}/FeatureServer/{s.get('layer', 0)}"
+    return f"{s.get('org_url', default_org)}/{s['service']}/{s.get('server', 'FeatureServer')}/{s.get('layer', 0)}"
 
 
 def collection(s: dict, topic_title: str, default_org: str) -> dict:
@@ -212,7 +213,7 @@ def readme(s: dict) -> str:
     origin = (f"`{s['service']}` table on the City's Carto SQL API" if s.get("source") == "carto"
               else (f"newest GeoJSON release that the OpenDataPhilly record links. The first was {s['service']}"
                     if s.get("jkan_match") else f"{file_kind(s['service'])} at {s['service']}") if s.get("source") == "file"
-              else f"{s['service']} ArcGIS {'FeatureServer' if s['kind'] == 'layer' else 'table'}")
+              else f"{s['service']} ArcGIS {s.get('server', 'FeatureServer') if s['kind'] == 'layer' else 'table'}")
     steps = (" It reprojects the geometry to longitude and latitude (CRS84), repairs invalid geometries, "
              "sorts the rows along a Hilbert curve, and builds vector tiles.") if s["kind"] == "layer" else ""
     return f"""# {s['title']}
@@ -453,7 +454,7 @@ def main() -> int:
         if s.get("source") == "file":
             entry.update(source="file", url=entry.pop("service"))
         for key in ("edit_col", "mode", "date_col", "layer", "geojson", "jkan_match",
-                    "crs", "member", "sheet", "envelope"):
+                    "crs", "member", "sheet", "envelope", "server"):
             if key in s:
                 entry[key] = s[key]
         sources["collections"][s["id"]] = entry

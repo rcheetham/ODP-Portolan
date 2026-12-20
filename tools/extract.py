@@ -83,12 +83,13 @@ def extract_layer(url: str, workdir: Path) -> Path:
     """
     import time
 
-    service = url.rsplit("/", 1)[0]
+    # A MapServer can hold several layers. --layers keeps the extract to one.
+    service, layer = url.rsplit("/", 1)
     for attempt in range(1, EXTRACT_ATTEMPTS + 1):
         out = workdir / f"extract-{attempt}"
         try:
             run([
-                tool("portolan"), "extract", "arcgis", "--auto", "--raw",
+                tool("portolan"), "extract", "arcgis", "--auto", "--raw", "--layers", layer,
                 "--output-crs", "EPSG:4326", service, str(out),
             ])
             break
