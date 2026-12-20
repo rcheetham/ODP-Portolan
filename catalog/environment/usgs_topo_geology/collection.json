@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Topographic Change in Philadelphia: Geology",
   "description": "The U.S. Geological Survey mapped how the land surface of the Frankford and Germantown 7.5-minute quadrangles changed during the last century, for the U.S. Army Corps of Engineers.\n\nSource: [Topographic Change in Philadelphia: Geology](https://opendataphilly.org/datasets/topographic-change-in-philadelphia/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2496276999,
+          40.0001193045,
+          -74.9996217578,
+          40.125136097
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-20T23:06:39Z",
+          "2026-12-20T23:06:39Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Topographic Change in Philadelphia: Geology",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T23:06:20Z",
+      "odp:source_updated": "2026-12-20T23:06:39Z",
+      "table:row_count": 78,
+      "odp:content_hash": "745730652090564730109:78",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 63277,
+      "file:checksum": "1220539ee2b0eaff63bc17abbf8b566a58e003cb5c1209a2a5007e7e14a3fafba747"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "usgs_topo_geology (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 55693,
+      "file:checksum": "122044f5c67c2571faa1ed2dd80e6109fe72dcb5c1622e9dcf0d7c6519c45794243c"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,88 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./usgs_topo_geology.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 180158,
+      "file:checksum": "12201d149167c347d1962a90a9a1a9bcca423365ea6637059440a75fd8f612b8cd4a",
+      "title": "Topographic Change in Philadelphia: Geology thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "usgs_topo_geology"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T23:06:20Z",
+  "odp:source_updated": "2026-12-20T23:06:39Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/topographic-change-in-philadelphia/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "Shape",
+      "type": "binary"
+    },
+    {
+      "name": "AREA",
+      "type": "double"
+    },
+    {
+      "name": "PERIMETER",
+      "type": "double"
+    },
+    {
+      "name": "GEOLOGY_",
+      "type": "double"
+    },
+    {
+      "name": "GEOLOGY_ID",
+      "type": "double"
+    },
+    {
+      "name": "MAP_UNIT",
+      "type": "string"
+    },
+    {
+      "name": "NAME",
+      "type": "string"
+    },
+    {
+      "name": "AGE",
+      "type": "string"
+    },
+    {
+      "name": "THICKNES",
+      "type": "string"
+    },
+    {
+      "name": "LITHOLGY",
+      "type": "string"
+    },
+    {
+      "name": "Shape_Length",
+      "type": "double"
+    },
+    {
+      "name": "Shape_Area",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 78
 }

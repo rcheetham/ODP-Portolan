@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Topographic Change in Philadelphia: Fill Areas",
   "description": "The U.S. Geological Survey mapped how the land surface of the Frankford and Germantown 7.5-minute quadrangles changed during the last century, for the U.S. Army Corps of Engineers.\n\nSource: [Topographic Change in Philadelphia: Fill Areas](https://opendataphilly.org/datasets/topographic-change-in-philadelphia/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2502107729,
+          40.0001249609,
+          -74.9997992735,
+          40.1255747762
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-20T23:06:29Z",
+          "2026-12-20T23:06:29Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Topographic Change in Philadelphia: Fill Areas",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T23:06:20Z",
+      "odp:source_updated": "2026-12-20T23:06:29Z",
+      "table:row_count": 879,
+      "odp:content_hash": "8005015221001114609620:879",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 388540,
+      "file:checksum": "12208e18f5c38304cb81ef6f02518460e5140133ddb8340b8cf7182627ec330c9a9d"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "usgs_topo_fill_areas (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 178373,
+      "file:checksum": "1220b4cba8bcde52d3671b26e23466ea902861d069ad4c169cc34093ee022447737a"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,76 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./usgs_topo_fill_areas.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 243384,
+      "file:checksum": "1220e057892f8fd75a417f58493b97d5f8c7b562279e637ec2283293cf0bac3b6e04",
+      "title": "Topographic Change in Philadelphia: Fill Areas thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "usgs_topo_fill_areas"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T23:06:20Z",
+  "odp:source_updated": "2026-12-20T23:06:29Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/topographic-change-in-philadelphia/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "Shape",
+      "type": "binary"
+    },
+    {
+      "name": "AREA",
+      "type": "double"
+    },
+    {
+      "name": "PERIMETER",
+      "type": "double"
+    },
+    {
+      "name": "FILL_",
+      "type": "double"
+    },
+    {
+      "name": "FILL_ID",
+      "type": "double"
+    },
+    {
+      "name": "GRID_CODE",
+      "type": "double"
+    },
+    {
+      "name": "MAP_UNIT",
+      "type": "string"
+    },
+    {
+      "name": "Shape_Length",
+      "type": "double"
+    },
+    {
+      "name": "Shape_Area",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 879
 }

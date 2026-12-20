@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Topographic Change in Philadelphia: Fault Lines",
   "description": "The U.S. Geological Survey mapped how the land surface of the Frankford and Germantown 7.5-minute quadrangles changed during the last century, for the U.S. Army Corps of Engineers.\n\nSource: [Topographic Change in Philadelphia: Fault Lines](https://opendataphilly.org/datasets/topographic-change-in-philadelphia/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2496274236,
+          40.0063898463,
+          -75.035624095,
+          40.1251350031
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-20T23:06:20Z",
+          "2026-12-20T23:06:20Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Topographic Change in Philadelphia: Fault Lines",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T23:06:20Z",
+      "odp:source_updated": "2026-12-20T23:06:20Z",
+      "table:row_count": 15,
+      "odp:content_hash": "134094584325950636533:15",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 7640,
+      "file:checksum": "122060cbfe1645f496780a7c061c4967d196a52598e61aa44eae0749f24ddb9c70ff"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "usgs_topo_faults (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 8542,
+      "file:checksum": "12201a55c364e7bcff7ac68df3154efaab8b944124e9feef1f8b0b6d3326c9169c26"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,76 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./usgs_topo_faults.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 154738,
+      "file:checksum": "12207e6a29fe8e18d9d518512f048e10929cbe5d0eecb263dde2512b9079c2b378ac",
+      "title": "Topographic Change in Philadelphia: Fault Lines thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "usgs_topo_faults"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T23:06:20Z",
+  "odp:source_updated": "2026-12-20T23:06:20Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/topographic-change-in-philadelphia/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "Shape",
+      "type": "binary"
+    },
+    {
+      "name": "FNODE_",
+      "type": "double"
+    },
+    {
+      "name": "TNODE_",
+      "type": "double"
+    },
+    {
+      "name": "LPOLY_",
+      "type": "double"
+    },
+    {
+      "name": "RPOLY_",
+      "type": "double"
+    },
+    {
+      "name": "LENGTH",
+      "type": "double"
+    },
+    {
+      "name": "FAULTS_",
+      "type": "double"
+    },
+    {
+      "name": "FAULTS_ID",
+      "type": "double"
+    },
+    {
+      "name": "Shape_Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 15
 }

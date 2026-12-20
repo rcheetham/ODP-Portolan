@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Bike Network Supporting Datasets: Connector Streets (2012)",
   "description": "The Streets Department combined data from several City departments as supporting data for bike network routing. The source calls it experimental and a work in progress.\n\nSource: [Bike Network Supporting Datasets: Connector Streets](https://opendataphilly.org/datasets/bike-network-supporting-datasets/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2556891389,
+          39.8750711272,
+          -74.9611762582,
+          40.1343642917
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-20T23:06:46Z",
+          "2026-12-20T23:06:46Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Bike Network Supporting Datasets: Connector Streets (2012)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T23:06:20Z",
+      "odp:source_updated": "2026-12-20T23:06:46Z",
+      "table:row_count": 4485,
+      "odp:content_hash": "41297490313193771707069:4485",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 344069,
+      "file:checksum": "12206b2e03a63ddc187fb6480c039cbd3b2113b606ddc1ee004624365c6323e97187"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "bike_connector_streets_2012 (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 1269733,
+      "file:checksum": "1220de8b889270ec7f2f9b15c3bc18972d423f6165b3b20aec54873a9c10443aca50"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,100 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./bike_connector_streets_2012.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 189446,
+      "file:checksum": "12205ed9df774b04e52683ea1717d66c8d10cdbff483f9bb9fb38b32d0284bdf6853",
+      "title": "Bike Network Supporting Datasets: Connector Streets (2012) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "bike_connector_streets_2012"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T23:06:20Z",
+  "odp:source_updated": "2026-12-20T23:06:46Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/bike-network-supporting-datasets/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "Shape",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID_1",
+      "type": "int32"
+    },
+    {
+      "name": "ST_NAME",
+      "type": "string"
+    },
+    {
+      "name": "ST_TYPE",
+      "type": "string"
+    },
+    {
+      "name": "ZIP_LEFT",
+      "type": "int32"
+    },
+    {
+      "name": "ZIP_RIGHT",
+      "type": "int32"
+    },
+    {
+      "name": "SEG_ID",
+      "type": "int32"
+    },
+    {
+      "name": "ONEWAY",
+      "type": "string"
+    },
+    {
+      "name": "CLASS",
+      "type": "int16"
+    },
+    {
+      "name": "STNAME",
+      "type": "string"
+    },
+    {
+      "name": "ExisBikFac",
+      "type": "string"
+    },
+    {
+      "name": "RecFacil",
+      "type": "string"
+    },
+    {
+      "name": "Length_Mil",
+      "type": "double"
+    },
+    {
+      "name": "Combined_S",
+      "type": "string"
+    },
+    {
+      "name": "Shape_Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 4485
 }

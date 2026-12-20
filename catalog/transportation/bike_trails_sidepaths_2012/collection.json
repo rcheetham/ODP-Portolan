@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Bike Network Supporting Datasets: Trails and Sidepaths (2012)",
   "description": "The Streets Department combined data from several City departments as supporting data for bike network routing. The source calls it experimental and a work in progress.\n\nSource: [Bike Network Supporting Datasets: Trails and Sidepaths](https://opendataphilly.org/datasets/bike-network-supporting-datasets/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2632933215,
+          39.9172340731,
+          -75.0059548237,
+          40.0897321427
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-20T23:07:10Z",
+          "2026-12-20T23:07:10Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Bike Network Supporting Datasets: Trails and Sidepaths (2012)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T23:06:20Z",
+      "odp:source_updated": "2026-12-20T23:07:10Z",
+      "table:row_count": 309,
+      "odp:content_hash": "2773437843537900800441:309",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 91700,
+      "file:checksum": "1220dbae8ed3d83baf01137d535cc6ac368ec7293aacdd650ddd5cfef35c56145b8a"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "bike_trails_sidepaths_2012 (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 143062,
+      "file:checksum": "12200cf0b267c48e3a1128aa6fced23d1f396eb901a55d75fd8334d33ee186377913"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,72 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./bike_trails_sidepaths_2012.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 182205,
+      "file:checksum": "1220e88e9f21067e62bf7b7684dce1729063ba730e880b47b3c1abc35c9c97def21d",
+      "title": "Bike Network Supporting Datasets: Trails and Sidepaths (2012) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "bike_trails_sidepaths_2012"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T23:06:20Z",
+  "odp:source_updated": "2026-12-20T23:07:10Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/bike-network-supporting-datasets/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "SHAPE",
+      "type": "binary"
+    },
+    {
+      "name": "MATERIAL",
+      "type": "string"
+    },
+    {
+      "name": "WIDTH",
+      "type": "int32"
+    },
+    {
+      "name": "TRL_LENGTH",
+      "type": "double"
+    },
+    {
+      "name": "NAME",
+      "type": "string"
+    },
+    {
+      "name": "PARK_NAME",
+      "type": "string"
+    },
+    {
+      "name": "SHAPE_LENG",
+      "type": "double"
+    },
+    {
+      "name": "SHAPE_Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 309
 }

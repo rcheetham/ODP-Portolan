@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Bike Network Supporting Datasets: Bike Network (2012)",
   "description": "The Streets Department combined data from several City departments as supporting data for bike network routing. The source calls it experimental and a work in progress.\n\nSource: [Bike Network Supporting Datasets: Bike Network](https://opendataphilly.org/datasets/bike-network-supporting-datasets/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2692722132,
+          39.8765087946,
+          -74.9657249272,
+          40.1220525638
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-20T23:06:55Z",
+          "2026-12-20T23:06:55Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Bike Network Supporting Datasets: Bike Network (2012)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T23:06:20Z",
+      "odp:source_updated": "2026-12-20T23:06:55Z",
+      "table:row_count": 3719,
+      "odp:content_hash": "34103166739538320434946:3719",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 235877,
+      "file:checksum": "1220ac45a0089faa05bff4649ea7c0157124fea9434db528c4f5258e257fce5dbeac"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "bike_network_2012 (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 652923,
+      "file:checksum": "1220a34fa37a0f4f2bb4129687487e82ca7d853188a7964e946e03d8cf9be10c8d94"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,72 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./bike_network_2012.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 167575,
+      "file:checksum": "122051a8e51cda6282e52877518417953b473a10b92aaa8200c6fa357cfbc542b858",
+      "title": "Bike Network Supporting Datasets: Bike Network (2012) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "bike_network_2012"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T23:06:20Z",
+  "odp:source_updated": "2026-12-20T23:06:55Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/bike-network-supporting-datasets/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "SHAPE",
+      "type": "binary"
+    },
+    {
+      "name": "SEG_ID",
+      "type": "double"
+    },
+    {
+      "name": "STREETNAME",
+      "type": "string"
+    },
+    {
+      "name": "ST_CODE",
+      "type": "double"
+    },
+    {
+      "name": "ONEWAY",
+      "type": "string"
+    },
+    {
+      "name": "CLASS",
+      "type": "int32"
+    },
+    {
+      "name": "TYPE",
+      "type": "string"
+    },
+    {
+      "name": "SHAPE_Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 3719
 }

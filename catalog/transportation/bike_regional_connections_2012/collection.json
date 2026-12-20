@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Bike Network Supporting Datasets: Regional Connections (2012)",
   "description": "The Streets Department combined data from several City departments as supporting data for bike network routing. The source calls it experimental and a work in progress.\n\nSource: [Bike Network Supporting Datasets: Regional Connections](https://opendataphilly.org/datasets/bike-network-supporting-datasets/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.440395414,
+          39.8720256397,
+          -74.7840216941,
+          40.2159821488
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-20T23:07:03Z",
+          "2026-12-20T23:07:03Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Bike Network Supporting Datasets: Regional Connections (2012)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T23:06:20Z",
+      "odp:source_updated": "2026-12-20T23:07:03Z",
+      "table:row_count": 6,
+      "odp:content_hash": "59019142787383311335:6",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 17898,
+      "file:checksum": "1220696f889dcba898591529b89544e26359873dd360f6b8a91c02340bce7d0c915d"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "bike_regional_connections_2012 (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 15849,
+      "file:checksum": "1220da2c6d188a5a7a08c893784b3e3d2563e033302748c9f9cd1f35a2a9b487909e"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,72 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./bike_regional_connections_2012.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 211074,
+      "file:checksum": "1220d00916bcbb99d192d0ac062014156e39b6c72c2adaa99568dcd8822ae628e0ef",
+      "title": "Bike Network Supporting Datasets: Regional Connections (2012) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "bike_regional_connections_2012"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T23:06:20Z",
+  "odp:source_updated": "2026-12-20T23:07:03Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/bike-network-supporting-datasets/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "Shape",
+      "type": "binary"
+    },
+    {
+      "name": "Id",
+      "type": "int32"
+    },
+    {
+      "name": "MUNI",
+      "type": "string"
+    },
+    {
+      "name": "TYPE",
+      "type": "string"
+    },
+    {
+      "name": "NAME",
+      "type": "string"
+    },
+    {
+      "name": "STATUS",
+      "type": "string"
+    },
+    {
+      "name": "CONTACT",
+      "type": "string"
+    },
+    {
+      "name": "Shape_Length",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 6
 }
