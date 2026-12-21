@@ -494,11 +494,6 @@ below are tables with no geometry and no PMTiles.
 | `pa_traffic_counts` | `transportation/pa_traffic_counts` | Line | How much traffic does a state road carry? |
 | `pa_tip_lines` | `transportation/pa_tip_lines` | Line | Which road projects are planned along a corridor? |
 | `pa_tip_points` | `transportation/pa_tip_points` | Point | Which transportation projects are planned at a location? |
-| `fema_flood_hazard_zones_philadelphia` | `environment/fema_flood_hazard_zones_philadelphia` | Polygon | Which flood hazard zone covers a place in Philadelphia County? |
-| `fema_flood_hazard_zones_bucks` | `environment/fema_flood_hazard_zones_bucks` | Polygon | Which flood hazard zone covers a place in Bucks County? |
-| `fema_flood_hazard_zones_chester` | `environment/fema_flood_hazard_zones_chester` | Polygon | Which flood hazard zone covers a place in Chester County? |
-| `fema_flood_hazard_zones_delaware` | `environment/fema_flood_hazard_zones_delaware` | Polygon | Which flood hazard zone covers a place in Delaware County? |
-| `fema_flood_hazard_zones_montgomery` | `environment/fema_flood_hazard_zones_montgomery` | Polygon | Which flood hazard zone covers a place in Montgomery County? |
 
 A collection's files sit under its path: `<path>/<collection>.parquet`.
 
