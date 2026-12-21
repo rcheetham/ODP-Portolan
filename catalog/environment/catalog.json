@@ -721,6 +721,36 @@
       "href": "./riparian_buffer_assessment_2012/collection.json",
       "type": "application/json",
       "title": "Riparian Forest Buffer Assessment (2012)"
+    },
+    {
+      "rel": "child",
+      "href": "./fema_flood_hazard_zones_philadelphia/collection.json",
+      "type": "application/json",
+      "title": "Flood Hazard Zone Layer (Philadelphia County)"
+    },
+    {
+      "rel": "child",
+      "href": "./fema_flood_hazard_zones_bucks/collection.json",
+      "type": "application/json",
+      "title": "Flood Hazard Zone Layer (Bucks County)"
+    },
+    {
+      "rel": "child",
+      "href": "./fema_flood_hazard_zones_chester/collection.json",
+      "type": "application/json",
+      "title": "Flood Hazard Zone Layer (Chester County)"
+    },
+    {
+      "rel": "child",
+      "href": "./fema_flood_hazard_zones_delaware/collection.json",
+      "type": "application/json",
+      "title": "Flood Hazard Zone Layer (Delaware County)"
+    },
+    {
+      "rel": "child",
+      "href": "./fema_flood_hazard_zones_montgomery/collection.json",
+      "type": "application/json",
+      "title": "Flood Hazard Zone Layer (Montgomery County)"
     }
   ],
   "updated": "2026-12-21T03:28:56Z"

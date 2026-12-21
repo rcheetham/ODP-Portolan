@@ -1136,6 +1136,51 @@
       "frequency_source": "https://opendataphilly.org/datasets/fema-flood-plain/",
       "min_days": 7
     },
+    "fema_flood_hazard_zones_bucks": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/fema-flood-hazard-zone-layer/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://www.pasda.psu.edu/download/fema/FEMA_NFHL_42017C_Bucks_20230701.zip",
+      "member": "S_FLD_HAZ_AR.shp"
+    },
+    "fema_flood_hazard_zones_chester": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/fema-flood-hazard-zone-layer/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://www.pasda.psu.edu/download/fema/FEMA_NFHL_42029C_Chester_20240128.zip",
+      "member": "S_FLD_HAZ_AR.shp"
+    },
+    "fema_flood_hazard_zones_delaware": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/fema-flood-hazard-zone-layer/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://www.pasda.psu.edu/download/fema/FEMA_NFHL_42045C_Delaware_20230930.zip",
+      "member": "S_FLD_HAZ_AR.shp"
+    },
+    "fema_flood_hazard_zones_montgomery": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/fema-flood-hazard-zone-layer/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://www.pasda.psu.edu/download/fema/FEMA_NFHL_42091C_Montgomery_20231015.zip",
+      "member": "S_FLD_HAZ_AR.shp"
+    },
+    "fema_flood_hazard_zones_philadelphia": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/fema-flood-hazard-zone-layer/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://www.pasda.psu.edu/download/fema/FEMA_NFHL_420757_Philadelphia_20230930.zip",
+      "member": "S_FLD_HAZ_AR.shp"
+    },
     "fema_floodplain_2023": {
       "service": "fema_floodplain_2023",
       "kind": "layer",

@@ -119,5 +119,10 @@ Historic streams and the street tree inventory. The datasets are listed under [E
 | [PA Tornadoes, 1950-2004](pa_tornadoes_1950_2004/README.md) | `pa_tornadoes_1950_2004` | [AGENTS.md](pa_tornadoes_1950_2004/AGENTS.md) |
 | [Riparian Forest Buffers, SE Pennsylvania (2000)](riparian_buffers_se_pa_2000/README.md) | `riparian_buffers_se_pa_2000` | [AGENTS.md](riparian_buffers_se_pa_2000/AGENTS.md) |
 | [Riparian Forest Buffer Assessment (2012)](riparian_buffer_assessment_2012/README.md) | `riparian_buffer_assessment_2012` | [AGENTS.md](riparian_buffer_assessment_2012/AGENTS.md) |
+| [Flood Hazard Zone Layer (Philadelphia County)](fema_flood_hazard_zones_philadelphia/README.md) | `fema_flood_hazard_zones_philadelphia` | [AGENTS.md](fema_flood_hazard_zones_philadelphia/AGENTS.md) |
+| [Flood Hazard Zone Layer (Bucks County)](fema_flood_hazard_zones_bucks/README.md) | `fema_flood_hazard_zones_bucks` | [AGENTS.md](fema_flood_hazard_zones_bucks/AGENTS.md) |
+| [Flood Hazard Zone Layer (Chester County)](fema_flood_hazard_zones_chester/README.md) | `fema_flood_hazard_zones_chester` | [AGENTS.md](fema_flood_hazard_zones_chester/AGENTS.md) |
+| [Flood Hazard Zone Layer (Delaware County)](fema_flood_hazard_zones_delaware/README.md) | `fema_flood_hazard_zones_delaware` | [AGENTS.md](fema_flood_hazard_zones_delaware/AGENTS.md) |
+| [Flood Hazard Zone Layer (Montgomery County)](fema_flood_hazard_zones_montgomery/README.md) | `fema_flood_hazard_zones_montgomery` | [AGENTS.md](fema_flood_hazard_zones_montgomery/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.
