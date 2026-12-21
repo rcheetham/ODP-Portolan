@@ -45,6 +45,7 @@ SMALLEST = 100
 ALLOWED = {
     "200,000",  # tippecanoe's per-tile feature limit
     "150",  # li_building_footprints: the City's smallest captured footprint, in square feet
+    "360",  # "Philly Stat 360", a dashboard name, not a count
 }
 # In a catalog-wide document, inline code holds identifiers such as `9-203(7)`.
 INLINE_CODE = re.compile(r"`[^`\n]*`")
