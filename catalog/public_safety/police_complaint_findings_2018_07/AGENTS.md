@@ -18,6 +18,36 @@ SELECT * FROM read_parquet(
 
 This is a table without geometry.
 
+## Schema & field notes
+
+A copy of the police complaint data the City published in July 2018, kept by the Philly Declaration project. It holds complaints the City no longer publishes. Each `cap_number` is one complaint. Each row is one allegation against one officer. Every `cap_number` joins to `police_complaints_2018_07`.
+
+- `cap_number` — such as `14-0258`, `17-0401` or `13-0107`.
+- `po_initials` — such as `UNK`, `JM` or `JS`.
+- `po_race` — such as `White`, `Black` or `Latino`. `White` is most rows.
+- `po_sex` — one of `Male`, `Female` or `UNK`. `Male` is most rows.
+- `allegations_investigated` — such as `Departmental Violation`, `Lack of Service` or `Physical Abuse`.
+- `investigative_findings` — one of `Other than Sustained Finding`, `Sustained Finding` or `Pending`. `Other than Sustained Finding` is most rows.
+- `disciplinary_findings` — such as `Not Applicable`, `Training/Counseling` or `Pending`. `Not Applicable` is most rows.
+
+## Data quality & usage notes
+
+The table has no geometry.
+
+## Example queries
+
+Rows per `po_race`:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT "po_race", count(*) AS n
+FROM read_parquet(getvariable('base') || '/public_safety/police_complaint_findings_2018_07/police_complaint_findings_2018_07.parquet')
+GROUP BY 1 ORDER BY 2 DESC;
+```
+
 ## Versions
 
 `police_complaint_findings_2018_07.parquet` is always the current extract. Each earlier extract stays at

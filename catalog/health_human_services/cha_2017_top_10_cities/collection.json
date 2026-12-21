@@ -92,6 +92,12 @@
       "href": "https://opendataphilly.org/datasets/community-health-assessment-philadelphia-department-of-public-health/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/56142af5210dfc8711e84a7f/representationdetails/5660bd9e9b2e590e639007fe/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -129,11 +135,13 @@
   "table:columns": [
     {
       "name": "Category",
-      "type": "string"
+      "type": "string",
+      "description": "Includes the following categories: Summary Health Measures, Tobacco and Alcohol, Obesity, Cardiovascular Disease and Diabetes, HIV, Teen Sexual Health, Maternal and Infant Health, Child Health, Access to Care, Cancer Screening and Prevention, Environmental Health, Violence, Mental Health and Substance Abuse, Built Environment, Social Determinants of Health"
     },
     {
       "name": "Indicator",
-      "type": "string"
+      "type": "string",
+      "description": "Health indicator to which all fields refer."
     },
     {
       "name": "subTitle",
@@ -141,27 +149,33 @@
     },
     {
       "name": "dataType",
-      "type": "string"
+      "type": "string",
+      "description": "Data type - percentage, count, or rate."
     },
     {
       "name": "dataSource",
-      "type": "string"
+      "type": "string",
+      "description": "Indicates the primary data source."
     },
     {
       "name": "dataSourceYear",
-      "type": "string"
+      "type": "string",
+      "description": "Indicates the year(s) associated with the data source listed in the \"dataSource\" field."
     },
     {
       "name": "dataSource2",
-      "type": "string"
+      "type": "string",
+      "description": "Indicates the secondary data source."
     },
     {
       "name": "dataSourceYear2",
-      "type": "int64"
+      "type": "int64",
+      "description": "Indicates the year(s) associated with the data source listed in the \"dataSource2\" field."
     },
     {
       "name": "description",
-      "type": "string"
+      "type": "string",
+      "description": "Indicator description/definition."
     },
     {
       "name": "chartComment",
@@ -169,15 +183,18 @@
     },
     {
       "name": "Note",
-      "type": "string"
+      "type": "string",
+      "description": "Additional information about the indicator and/or source information."
     },
     {
       "name": "Philadelphia",
-      "type": "double"
+      "type": "double",
+      "description": "Estimate of people impacted by a given health indicator according to national sources. Local data are used when national sources are not available."
     },
     {
       "name": "New York City",
-      "type": "double"
+      "type": "double",
+      "description": "Estimate of people impacted by a given health indicator for New York City."
     },
     {
       "name": "NYC-Bronx",
@@ -221,11 +238,13 @@
     },
     {
       "name": "Nationwide",
-      "type": "double"
+      "type": "double",
+      "description": "Estimate of people impacted by a given health indicator nationwide."
     },
     {
       "name": "CityOrCounty",
-      "type": "string"
+      "type": "string",
+      "description": "Indicates whether the indicator is compared across either cities or counties."
     }
   ],
   "table:row_count": 39

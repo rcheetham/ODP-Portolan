@@ -92,6 +92,12 @@
       "href": "https://opendataphilly.org/datasets/community-health-assessment-philadelphia-department-of-public-health/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/56142af5210dfc8711e84a7f/representationdetails/5660bd40a7bb97a32902a16c/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -129,11 +135,13 @@
   "table:columns": [
     {
       "name": "Category",
-      "type": "string"
+      "type": "string",
+      "description": "Includes the following categories: Summary Health Measures, Tobacco and Alcohol, Obesity, Cardiovascular Disease and Diabetes, HIV, Teen Sexual Health, Maternal and Infant Health, Child Health, Access to Care, Cancer Screening and Prevention, Environmental Health, Violence, Mental Health and Substance Abuse, Built Environment, Social Determinants of Health"
     },
     {
       "name": "Indicator",
-      "type": "string"
+      "type": "string",
+      "description": "Health indicator to which all fields refer."
     },
     {
       "name": "subTitle",
@@ -141,19 +149,23 @@
     },
     {
       "name": "dataType",
-      "type": "string"
+      "type": "string",
+      "description": "Data type - percentage, count, or rate."
     },
     {
       "name": "dataSource",
-      "type": "string"
+      "type": "string",
+      "description": "Indicates the primary data source."
     },
     {
       "name": "dataSourceYear",
-      "type": "string"
+      "type": "string",
+      "description": "Indicates the year(s) associated with the data source listed in the \"dataSource\" field."
     },
     {
       "name": "description",
-      "type": "string"
+      "type": "string",
+      "description": "Indicator description/definition."
     },
     {
       "name": "chartComment",
@@ -161,75 +173,93 @@
     },
     {
       "name": "Note",
-      "type": "string"
+      "type": "string",
+      "description": "Additional information about the indicator and/or source information."
     },
     {
       "name": "2000",
-      "type": "double"
+      "type": "double",
+      "description": "Shows the estimate of the population that experience an associated indicator in FY2000."
     },
     {
       "name": "2001",
-      "type": "double"
+      "type": "double",
+      "description": "Shows the estimate of the population that experience an associated indicator in FY2001."
     },
     {
       "name": "2002",
-      "type": "double"
+      "type": "double",
+      "description": "Shows the estimate of the population that experience an associated indicator in FY2002."
     },
     {
       "name": "2003",
-      "type": "double"
+      "type": "double",
+      "description": "Shows the estimate of the population that experience an associated indicator in FY2003."
     },
     {
       "name": "2004",
-      "type": "double"
+      "type": "double",
+      "description": "Shows the estimate of the population that experience an associated indicator in FY2004."
     },
     {
       "name": "2005",
-      "type": "double"
+      "type": "double",
+      "description": "Shows the estimate of the population that experience an associated indicator in FY2005."
     },
     {
       "name": "2006",
-      "type": "double"
+      "type": "double",
+      "description": "Shows the estimate of the population that experience an associated indicator in FY2006."
     },
     {
       "name": "2007",
-      "type": "double"
+      "type": "double",
+      "description": "Shows the estimate of the population that experience an associated indicator in FY2007."
     },
     {
       "name": "2008",
-      "type": "double"
+      "type": "double",
+      "description": "Shows the estimate of the population that experience an associated indicator in FY2008."
     },
     {
       "name": "2009",
-      "type": "double"
+      "type": "double",
+      "description": "Shows the estimate of the population that experience an associated indicator in FY2009."
     },
     {
       "name": "2010",
-      "type": "double"
+      "type": "double",
+      "description": "Shows the estimate of the population that experience an associated indicator in FY2010."
     },
     {
       "name": "2011",
-      "type": "double"
+      "type": "double",
+      "description": "Shows the estimate of the population that experience an associated indicator in FY2011."
     },
     {
       "name": "2012",
-      "type": "double"
+      "type": "double",
+      "description": "Shows the estimate of the population that experience an associated indicator in FY2012."
     },
     {
       "name": "2013",
-      "type": "double"
+      "type": "double",
+      "description": "Shows the estimate of the population that experience an associated indicator in FY2013."
     },
     {
       "name": "2014",
-      "type": "double"
+      "type": "double",
+      "description": "Shows the estimate of the population that experience an associated indicator in FY2014."
     },
     {
       "name": "2015",
-      "type": "double"
+      "type": "double",
+      "description": "Shows the estimate of the population that experienced an associated indicator in FY2015."
     },
     {
       "name": "2016",
-      "type": "double"
+      "type": "double",
+      "description": "Shows the estimate of the population that experienced an associated indicator in FY2016."
     }
   ],
   "table:row_count": 81

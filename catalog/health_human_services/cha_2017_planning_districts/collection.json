@@ -92,6 +92,12 @@
       "href": "https://opendataphilly.org/datasets/community-health-assessment-philadelphia-department-of-public-health/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/56142af5210dfc8711e84a7f/representationdetails/5660bccb2eeb1f054e32d0fa/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -129,11 +135,13 @@
   "table:columns": [
     {
       "name": "Category",
-      "type": "string"
+      "type": "string",
+      "description": "Includes the following categories: Social Determinants, Tobacco and Alcohol, Obesity, Cardiovascular Disease, HIV, Teen Reproductive Health, Maternal and Infant Health, Child Health, Access to Care, Cancer Screening & Prevention, Environmental Health, Violence and Mental Health, Built Environment"
     },
     {
       "name": "Indicator",
-      "type": "string"
+      "type": "string",
+      "description": "Health indicator to which all fields refer."
     },
     {
       "name": "subTitle",
@@ -141,19 +149,23 @@
     },
     {
       "name": "dataType",
-      "type": "string"
+      "type": "string",
+      "description": "Data type - percentage, count, or rate."
     },
     {
       "name": "dataSource",
-      "type": "string"
+      "type": "string",
+      "description": "Indicates the primary data source."
     },
     {
       "name": "dataSourceYear",
-      "type": "string"
+      "type": "string",
+      "description": "Indicates the year(s) associated with the data source listed in the \"dataSource\" field."
     },
     {
       "name": "description",
-      "type": "string"
+      "type": "string",
+      "description": "Indicator description/definition."
     },
     {
       "name": "chartComment",
@@ -161,55 +173,68 @@
     },
     {
       "name": "Note",
-      "type": "string"
+      "type": "string",
+      "description": "Additional information about the indicator and/or source information."
     },
     {
       "name": "Central",
-      "type": "double"
+      "type": "double",
+      "description": "Estimate of individuals affected by the associated health indicator in the Central Planning District."
     },
     {
       "name": "Central Northeast",
-      "type": "double"
+      "type": "double",
+      "description": "Estimate of individuals affected by the associated health indicator in the Central Northeast Planning District."
     },
     {
       "name": "Lower Far Northeast",
-      "type": "double"
+      "type": "double",
+      "description": "Estimate of individuals affected by the associated health indicator in the Lower Far Northeast Planning District."
     },
     {
       "name": "Lower North",
-      "type": "double"
+      "type": "double",
+      "description": "Estimate of individuals affected by the associated health indicator in the Lower North Planning District."
     },
     {
       "name": "Lower Northeast",
-      "type": "double"
+      "type": "double",
+      "description": "Estimate of individuals affected by the associated health indicator in the Lower Northeast Planning District."
     },
     {
       "name": "Lower Northwest",
-      "type": "double"
+      "type": "double",
+      "description": "Estimate of individuals affected by the associated health indicator in the Lower Northwest Planning District."
     },
     {
       "name": "Lower South",
-      "type": "double"
+      "type": "double",
+      "description": "Estimate of individuals affected by the associated health indicator in the Lower South Planning District."
     },
     {
       "name": "Lower Southwest",
-      "type": "double"
+      "type": "double",
+      "description": "Estimate of individuals affected by the associated health indicator in the Lower Southwest Planning District."
     },
     {
       "name": "North",
-      "type": "double"
+      "type": "double",
+      "description": "Estimate of individuals affected by the associated health indicator in the North Planning District."
     },
     {
       "name": "North Delaware",
-      "type": "double"
+      "type": "double",
+      "description": "Estimate of individuals affected by the associated health indicator in the North Delaware Planning District."
     },
     {
       "name": "River Wards",
-      "type": "string"
+      "type": "string",
+      "description": "Estimate of individuals affected by the associated health indicator in the River Wards Planning District."
     },
     {
       "name": "South",
-      "type": "double"
+      "type": "double",
+      "description": "Estimate of individuals affected by the associated health indicator in the South Planning District."
     },
     {
       "name": "University-Southwest",
@@ -217,23 +242,28 @@
     },
     {
       "name": "Upper Far Northeast",
-      "type": "string"
+      "type": "string",
+      "description": "Estimate of individuals affected by the associated health indicator in the Upper Far Northeast Planning District."
     },
     {
       "name": "Upper North",
-      "type": "double"
+      "type": "double",
+      "description": "Estimate of individuals affected by the associated health indicator in the Upper North Planning District."
     },
     {
       "name": "Upper Northwest",
-      "type": "double"
+      "type": "double",
+      "description": "Estimate of individuals affected by the associated health indicator in the Upper Northwest Planning District."
     },
     {
       "name": "West",
-      "type": "double"
+      "type": "double",
+      "description": "Estimate of individuals affected by the associated health indicator in the West Planning District."
     },
     {
       "name": "West Park",
-      "type": "double"
+      "type": "double",
+      "description": "Estimate of individuals affected by the associated health indicator in the West Park Planning District."
     }
   ],
   "table:row_count": 56

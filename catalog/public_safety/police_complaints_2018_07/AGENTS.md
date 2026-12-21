@@ -18,6 +18,34 @@ SELECT * FROM read_parquet(
 
 This is a table without geometry.
 
+## Schema & field notes
+
+A copy of the police complaint data the City published in July 2018, kept by the Philly Declaration project. It holds complaints the City no longer publishes. Each `cap_number` is one complaint. Each row is one complaint.
+
+- `cap_number` — unique on every row, such as `13-0001`.
+- `date_received` — from 2013 to 2018.
+- `dist_occurrence` — such as `15`, `19` or `25`.
+- `general_cap_classification` — such as `DEPARTMENTAL VIOLATIONS`, `LACK OF SERVICE` or `PHYSICAL ABUSE`.
+- `summary` — 
+
+## Data quality & usage notes
+
+The table has no geometry.
+
+## Example queries
+
+Rows per `general_cap_classification`:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT "general_cap_classification", count(*) AS n
+FROM read_parquet(getvariable('base') || '/public_safety/police_complaints_2018_07/police_complaints_2018_07.parquet')
+GROUP BY 1 ORDER BY 2 DESC;
+```
+
 ## Versions
 
 `police_complaints_2018_07.parquet` is always the current extract. Each earlier extract stays at
