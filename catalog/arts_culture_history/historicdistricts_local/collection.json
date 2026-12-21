@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Philadelphia Registered Historic Districts",
   "description": "Historic districts listed on the Philadelphia Register. Data was updated by the Philadelphia City Planning Commission in August 2017.\n\nSource: [Philadelphia Registered Historic Districts](https://opendataphilly.org/datasets/philadelphia-registered-historic-districts/) on OpenDataPhilly.",
@@ -38,18 +39,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.258084,
+          39.898363,
+          -75.020388,
+          40.090362
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T03:11:37Z",
+          "2026-12-21T03:11:37Z"
         ]
       ]
     }
@@ -112,7 +113,17 @@
       "title": "Philadelphia Registered Historic Districts",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T03:11:31Z",
+      "odp:source_updated": "2026-12-21T03:11:37Z",
+      "table:row_count": 17,
+      "odp:content_hash": "126368764867233901468:17",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 105670,
+      "file:checksum": "12207e2f1a9d20408718a0cf9a838a5bb7f9a5549d0f27eaebc319a5455d9af520c6"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -129,7 +140,9 @@
       "title": "historicdistricts_local (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 106142,
+      "file:checksum": "122017a45b88b91e701a83cb80509fc99c084c9967b9674dc7e54170a2ccccf6bf87"
     },
     "documentation": {
       "href": "./README.md",
@@ -137,10 +150,60 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./historicdistricts_local.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 191325,
+      "file:checksum": "12205c6d82637b9ac5a0c6490eb3db38d1ea22b2375c612ff037a29cdd095b81dea6",
+      "title": "Philadelphia Registered Historic Districts thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "historicdistricts_local"
-  ]
+  ],
+  "version": "2026-12-21",
+  "updated": "2026-12-21T03:11:31Z",
+  "odp:source_updated": "2026-12-21T03:11:37Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/philadelphia-registered-historic-districts/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "objectid",
+      "type": "int32"
+    },
+    {
+      "name": "name",
+      "type": "string"
+    },
+    {
+      "name": "designated",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "shape_leng",
+      "type": "double"
+    },
+    {
+      "name": "designated1",
+      "type": "string"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 17
 }

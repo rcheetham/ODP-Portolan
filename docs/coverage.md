@@ -25,18 +25,18 @@ own route. A dataset is counted under its first category.
 | Arts / Culture / History | 19 | 6 | 0 | 0 | 0 | 0 | 13 |
 | Boundaries | 36 | 23 | 12 | 0 | 0 | 0 | 1 |
 | Budget / Finance | 13 | 10 | 0 | 0 | 3 | 0 | 0 |
-| Economy | 58 | 49 | 1 | 3 | 3 | 0 | 2 |
-| Education | 24 | 4 | 0 | 2 | 15 | 0 | 3 |
+| Economy | 58 | 49 | 2 | 3 | 2 | 0 | 2 |
+| Education | 24 | 4 | 1 | 2 | 14 | 0 | 3 |
 | Elections / Politics | 16 | 9 | 0 | 1 | 3 | 0 | 3 |
-| Environment | 79 | 53 | 1 | 6 | 9 | 5 | 5 |
+| Environment | 79 | 53 | 7 | 6 | 3 | 5 | 5 |
 | Food | 3 | 2 | 0 | 0 | 0 | 0 | 1 |
-| Health / Human Services | 55 | 48 | 0 | 2 | 1 | 0 | 4 |
+| Health / Human Services | 54 | 48 | 0 | 2 | 0 | 0 | 4 |
 | Parks / Recreation | 13 | 9 | 2 | 0 | 0 | 1 | 1 |
 | Planning / Zoning | 35 | 30 | 3 | 1 | 0 | 0 | 1 |
 | Public Safety | 45 | 24 | 13 | 2 | 1 | 0 | 5 |
 | Real Estate / Land Records | 13 | 5 | 1 | 1 | 0 | 0 | 6 |
-| Transportation | 61 | 22 | 2 | 4 | 19 | 0 | 14 |
-| **All** | **470** | **294** | **35** | **22** | **54** | **6** | **59** |
+| Transportation | 61 | 22 | 11 | 4 | 10 | 0 | 14 |
+| **All** | **469** | **294** | **52** | **22** | **36** | **6** | **59** |
 
 ## Route: arcgis
 
@@ -54,8 +54,16 @@ own route. A dataset is counted under its first category.
 | Boundaries | [Chester County State Senate Districts](https://opendataphilly.org/datasets/chester-cty-state-senate-districts/) | Chester County GIS | Hub item 27effbf3c74846d1a10caf19ef086b8b_0 | 2026-12-17 |
 | Boundaries | [Chester County US Congressional Districts](https://opendataphilly.org/datasets/chester-cty-us-congressional-districts/) | Chester County GIS | Hub item 385e151292ce4821b65bd16e55063ccc_0 | 2026-12-17 |
 | Boundaries | [Chester County Zip Codes](https://opendataphilly.org/datasets/chester-cty-zipcodes/) | Chester County GIS | Hub item 98861f4883634b28a2dbe95e41f6deaf_0 | 2026-12-17 |
+| Economy | [Enterprise Zones](https://opendataphilly.org/datasets/enterprise-zones/) | City of Philadelphia | CityPhilly | 2026-12-20 |
 | Economy | [Health of the City, Philadelphia Department of Public Health](https://opendataphilly.org/datasets/health-of-the-city/) | City of Philadelphia | health_of_the_city | 2026-12-13 |
+| Education | [PA School Districts](https://opendataphilly.org/datasets/pa-dot-school-districts/) | PA Department of Transportation | PennDOT | 2026-12-20 |
 | Environment | [Chester County FEMA 100 Year Flood Zones](https://opendataphilly.org/datasets/chester-cty-fema-100-year-flood-zones/) | Chester County GIS | Hub item 053eb2545cff4487b515602cb6b289cf_0 | 2026-12-17 |
+| Environment | [Flood Hazard Zone Layer](https://opendataphilly.org/datasets/fema-flood-hazard-zone-layer/) | Federal Insurance and Mitigation Administration (FEMA) | FEMA_NationalFloodHazardLayer_PA | 2026-12-20 |
+| Environment | [Impervious Surfaces](https://opendataphilly.org/datasets/impervious-surfaces/) | City of Philadelphia | CityPhilly | 2026-12-20 |
+| Environment | [PA Drain Pipes](https://opendataphilly.org/datasets/pa-dot-drain-pipes/) | PA Department of Transportation | PennDOT | 2026-12-20 |
+| Environment | [PA Soil Survey](https://opendataphilly.org/datasets/pa-nrcs-soil-survey/) | Natural Resources Conservation Service | Soils_PA | 2026-12-20 |
+| Environment | [PA Tornadoes, 1950-2004](https://opendataphilly.org/datasets/pa-noaa-tornadoes-1950-2004/) | Storm Prediction Center | NationalWeatherService | 2026-12-20 |
+| Environment | [Riparian Buffers](https://opendataphilly.org/datasets/riparian-buffers/) | Heritage Conservancy | HeritageConservancy | 2026-12-20 |
 | Parks / Recreation | [Chester County Existing Surfaced Trails](https://opendataphilly.org/datasets/chester-cty-existing-surfaced-trails/) | Chester County GIS | Hub item 50a68bfab71c4ac08eafca413816a802_0 | 2026-12-17 |
 | Parks / Recreation | [Chester County Municipal Recreation](https://opendataphilly.org/datasets/chester-cty-municipal-recreation/) | Chester County GIS | Hub item 60e0672bfaa34ab599cbff96bd85ffcb_0 | 2026-12-17 |
 | Planning / Zoning | [2010 Urbanized Areas Around Chester County PA](https://opendataphilly.org/datasets/chester-cty-2010urbanizedareasaroundchestercountypa/) | Chester County GIS | Hub item 0e728b7df59c40d9a8160ee8cb9cbd1c_0 | 2026-12-17 |
@@ -77,6 +85,15 @@ own route. A dataset is counted under its first category.
 | Real Estate / Land Records | [Chester County Parcel Frontage Dimensions](https://opendataphilly.org/datasets/chester-cty-parcelfrontagedimensions/) | Chester County GIS | Hub item 00e4a029de36401187e4fc860c1a8414_0 | 2026-12-17 |
 | Transportation | [Chester County Bridges](https://opendataphilly.org/datasets/chester-cty-bridges/) | Chester County GIS | Hub item c5ad0440c4a2404fab64c8a44abecef2_0 | 2026-12-17 |
 | Transportation | [Chester County Railroad Lines](https://opendataphilly.org/datasets/chester-cty-railroad-lines/) | Chester County GIS | Hub item d43c3672eef54e0fa6fbc388ebb2a6ed_0 | 2026-12-17 |
+| Transportation | [PA At-Grade Intersections](https://opendataphilly.org/datasets/pa-dot-at-grade-intersections/) | PA Department of Transportation | PennDOT | 2026-12-20 |
+| Transportation | [PA Bridges](https://opendataphilly.org/datasets/pa-dot-bridges/) | PA Department of Transportation | PennDOT | 2026-12-20 |
+| Transportation | [PA Interstate Mile Markers](https://opendataphilly.org/datasets/pa-dot-interstate-mile-markers/) | PA Department of Transportation | PennDOT | 2026-12-20 |
+| Transportation | [PA Local Roads](https://opendataphilly.org/datasets/pa-dot-local-roads/) | PA Department of Transportation | PennDOT | 2026-12-20 |
+| Transportation | [PA Rail Lines](https://opendataphilly.org/datasets/pa-dot-rail-lines/) | PA Department of Transportation | PennDOT | 2026-12-20 |
+| Transportation | [PA Railroad Crossings](https://opendataphilly.org/datasets/pa-dot-railroad-crossings/) | PA Department of Transportation | PennDOT | 2026-12-20 |
+| Transportation | [PA State Roads](https://opendataphilly.org/datasets/pa-dot-state-roads/) | PA Department of Transportation | PennDOT | 2026-12-20 |
+| Transportation | [PA Traffic Counts](https://opendataphilly.org/datasets/pa-dot-traffic-counts/) | PA Department of Transportation | PennDOT | 2026-12-20 |
+| Transportation | [PA Transportation Improvement Projects](https://opendataphilly.org/datasets/pa-dot-transportation-improvement-projects/) | PA Department of Transportation | PennDOT | 2026-12-20 |
 
 ## Route: carto
 
@@ -113,46 +130,28 @@ own route. A dataset is counted under its first category.
 | Budget / Finance | [Philadelphia Budget Data](https://opendataphilly.org/datasets/acouch-philadelphia-budget-data/) | Volunteer | CSV | 2026-12-17 |
 | Budget / Finance | [Professional Services Contracts](https://opendataphilly.org/datasets/professional-services-contracts/) | City of Philadelphia | CSV | 2026-12-17 |
 | Economy | [COVID Cumulative Historical Snapshots](https://opendataphilly.org/datasets/covid-cumulative-historical-snapshots/) | Ambient Point | CSV | 2026-12-15 |
-| Economy | [Enterprise Zones](https://opendataphilly.org/datasets/enterprise-zones/) | City of Philadelphia | CSV, SHP | 2026-12-17 |
 | Economy | [OpenStreetMap Business Lists](https://opendataphilly.org/datasets/osm-business-lists/) | Get A List Of | CSV, GEOJSON, XLSX | 2026-12-06 |
-| Education | [PA School Districts](https://opendataphilly.org/datasets/pa-dot-school-districts/) | PA Department of Transportation | GEOJSON, SHP | 2026-12-15 |
-| Education | [Philly School Experience Survey (PSES)](https://opendataphilly.org/datasets/sdp-philly-school-experience-survey/) | School District of Philadelphia | ZIP | 2026-12-13 |
-| Education | [Public School Catchment Areas](https://opendataphilly.org/datasets/sdp-school-catchment-areas/) | School District of Philadelphia | SHP | 2026-12-13 |
-| Education | [School Catchment Retention Information](https://opendataphilly.org/datasets/sdp-school-catchment-retention/) | School District of Philadelphia | CSV | 2026-12-17 |
-| Education | [School District Employees](https://opendataphilly.org/datasets/sdp-district-employees/) | School District of Philadelphia | CSV, ZIP | 2026-12-13 |
-| Education | [School District Finances](https://opendataphilly.org/datasets/sdp-district-finances/) | School District of Philadelphia | CSV, ZIP | 2026-12-13 |
-| Education | [School District Pre-School Information](https://opendataphilly.org/datasets/sdp-pre-school-information/) | School District of Philadelphia | CSV, XLSX, ZIP | 2026-05-03 |
-| Education | [School District PSSA & Keystone Performance](https://opendataphilly.org/datasets/sdp-pssa-keystone-performance/) | School District of Philadelphia | ZIP | 2026-05-03 |
-| Education | [School District School Lists](https://opendataphilly.org/datasets/sdp-school-lists/) | School District of Philadelphia | CSV, XLSX | 2026-12-13 |
-| Education | [School District School Progress Report Data](https://opendataphilly.org/datasets/sdp-school-progress-report-data/) | School District of Philadelphia | CSV, XLSX, ZIP | 2026-12-17 |
-| Education | [School Enrollment and Demographics](https://opendataphilly.org/datasets/sdp-school-enrollment-and-demographics/) | School District of Philadelphia | CSV, XLSX, ZIP | 2026-12-17 |
-| Education | [School Meals and Nutrition](https://opendataphilly.org/datasets/sdp-school-meals-and-nutrition/) | School District of Philadelphia | XLSX | 2026-05-03 |
-| Education | [School Performance](https://opendataphilly.org/datasets/sdp-school-performance/) | School District of Philadelphia | CSV, XLSX, ZIP | 2026-12-18 |
-| Education | [School Selection Information](https://opendataphilly.org/datasets/sdp-school-selection-information/) | School District of Philadelphia | CSV | 2026-12-17 |
-| Education | [Youth Risk Behavior Survey (YRBS)](https://opendataphilly.org/datasets/sdp-youth-risk-behavior-survey/) | School District of Philadelphia | XLSX | 2026-05-03 |
+| Education | [Philly School Experience Survey (PSES)](https://opendataphilly.org/datasets/sdp-philly-school-experience-survey/) | School District of Philadelphia | ZIP | 2026-12-20 |
+| Education | [Public School Catchment Areas](https://opendataphilly.org/datasets/sdp-school-catchment-areas/) | School District of Philadelphia | SHP | 2026-12-20 |
+| Education | [School Catchment Retention Information](https://opendataphilly.org/datasets/sdp-school-catchment-retention/) | School District of Philadelphia | CSV | 2026-12-20 |
+| Education | [School District Employees](https://opendataphilly.org/datasets/sdp-district-employees/) | School District of Philadelphia | CSV, ZIP | 2026-12-20 |
+| Education | [School District Finances](https://opendataphilly.org/datasets/sdp-district-finances/) | School District of Philadelphia | CSV, ZIP | 2026-12-20 |
+| Education | [School District Pre-School Information](https://opendataphilly.org/datasets/sdp-pre-school-information/) | School District of Philadelphia | CSV, XLSX, ZIP | 2026-12-20 |
+| Education | [School District PSSA & Keystone Performance](https://opendataphilly.org/datasets/sdp-pssa-keystone-performance/) | School District of Philadelphia | ZIP | 2026-12-20 |
+| Education | [School District School Lists](https://opendataphilly.org/datasets/sdp-school-lists/) | School District of Philadelphia | CSV, XLSX | 2026-12-20 |
+| Education | [School District School Progress Report Data](https://opendataphilly.org/datasets/sdp-school-progress-report-data/) | School District of Philadelphia | CSV, XLSX, ZIP | 2026-12-20 |
+| Education | [School Enrollment and Demographics](https://opendataphilly.org/datasets/sdp-school-enrollment-and-demographics/) | School District of Philadelphia | CSV, XLSX, ZIP | 2026-12-20 |
+| Education | [School Meals and Nutrition](https://opendataphilly.org/datasets/sdp-school-meals-and-nutrition/) | School District of Philadelphia | XLSX | 2026-12-20 |
+| Education | [School Performance](https://opendataphilly.org/datasets/sdp-school-performance/) | School District of Philadelphia | CSV, XLSX, ZIP | 2026-12-20 |
+| Education | [School Selection Information](https://opendataphilly.org/datasets/sdp-school-selection-information/) | School District of Philadelphia | CSV | 2026-12-20 |
+| Education | [Youth Risk Behavior Survey (YRBS)](https://opendataphilly.org/datasets/sdp-youth-risk-behavior-survey/) | School District of Philadelphia | XLSX | 2026-12-20 |
 | Elections / Politics | [Civus: Philadelphia Public Record](https://opendataphilly.org/datasets/civus-philadelphia-public-record/) | Civus | JSON | 2026-12-16 |
-| Elections / Politics | [Historic Political Wards & Divisions](https://opendataphilly.org/datasets/historic-political-wards-divisions/) | OpenDataPhilly | SHP | 2026-12-13 |
+| Elections / Politics | [Historic Political Wards & Divisions](https://opendataphilly.org/datasets/historic-political-wards-divisions/) | OpenDataPhilly | SHP | 2026-12-20 |
 | Elections / Politics | [Philadelphia Code and Home Rule Charter](https://opendataphilly.org/datasets/philadelphia-code-and-home-rule-charter/) | City of Philadelphia | TXT | 2026-12-13 |
 | Environment | [Digital Elevation Model (DEM)](https://opendataphilly.org/datasets/digital-elevation-model-dem/) | City of Philadelphia | GDB | 2026-12-17 |
-| Environment | [Flood Hazard Zone Layer](https://opendataphilly.org/datasets/fema-flood-hazard-zone-layer/) | Federal Insurance and Mitigation Administration (FEMA) | SHP | 2026-12-12 |
-| Environment | [Impervious Surfaces](https://opendataphilly.org/datasets/impervious-surfaces/) | City of Philadelphia | SHP | 2026-12-13 |
 | Environment | [LiDAR-LAS data](https://opendataphilly.org/datasets/lidar-las-data/) | City of Philadelphia | GDB | 2026-12-17 |
-| Environment | [PA Drain Pipes](https://opendataphilly.org/datasets/pa-dot-drain-pipes/) | PA Department of Transportation | GEOJSON, SHP | 2026-12-15 |
-| Environment | [PA Soil Survey](https://opendataphilly.org/datasets/pa-nrcs-soil-survey/) | Natural Resources Conservation Service | GEOJSON, SHP | 2026-12-13 |
-| Environment | [PA Tornadoes, 1950-2004](https://opendataphilly.org/datasets/pa-noaa-tornadoes-1950-2004/) | Storm Prediction Center | CSV, SHP | 2026-12-15 |
-| Environment | [Riparian Buffers](https://opendataphilly.org/datasets/riparian-buffers/) | Heritage Conservancy | CSV, SHP | 2026-12-15 |
 | Environment | [Topographic Contours](https://opendataphilly.org/datasets/topographic-contours/) | City of Philadelphia | SHP | 2026-12-17 |
-| Health / Human Services | [PA Community Mental Health Centers](https://opendataphilly.org/datasets/pa-doh-community-mental-health-facilities/) | PA Department of Health | CSV, GEOJSON, SHP | 2026-12-15 |
 | Public Safety | [2020 Census to Police District Crosswalk](https://opendataphilly.org/datasets/2020-census-police-district-crosswalk/) | Villanova University | CSV | 2026-12-12 |
-| Transportation | [PA At-Grade Intersections](https://opendataphilly.org/datasets/pa-dot-at-grade-intersections/) | PA Department of Transportation | GEOJSON, SHP | 2026-12-15 |
-| Transportation | [PA Bridges](https://opendataphilly.org/datasets/pa-dot-bridges/) | PA Department of Transportation | GEOJSON, SHP | 2026-12-15 |
-| Transportation | [PA Interstate Mile Markers](https://opendataphilly.org/datasets/pa-dot-interstate-mile-markers/) | PA Department of Transportation | GEOJSON, SHP | 2026-12-15 |
-| Transportation | [PA Local Roads](https://opendataphilly.org/datasets/pa-dot-local-roads/) | PA Department of Transportation | GEOJSON, SHP | 2026-12-15 |
-| Transportation | [PA Rail Lines](https://opendataphilly.org/datasets/pa-dot-rail-lines/) | PA Department of Transportation | GEOJSON, SHP | 2026-12-15 |
-| Transportation | [PA Railroad Crossings](https://opendataphilly.org/datasets/pa-dot-railroad-crossings/) | PA Department of Transportation | GEOJSON, SHP | 2026-12-15 |
-| Transportation | [PA State Roads](https://opendataphilly.org/datasets/pa-dot-state-roads/) | PA Department of Transportation | GEOJSON, SHP | 2026-12-15 |
-| Transportation | [PA Traffic Counts](https://opendataphilly.org/datasets/pa-dot-traffic-counts/) | PA Department of Transportation | GEOJSON, SHP | 2026-12-15 |
-| Transportation | [PA Transportation Improvement Projects](https://opendataphilly.org/datasets/pa-dot-transportation-improvement-projects/) | PA Department of Transportation | GEOJSON, SHP | 2026-12-15 |
 | Transportation | [PATCO GTFS](https://opendataphilly.org/datasets/patco-gtfs/) | Port Authority Transit Corporation (PATCO) | GTFS | 2026-12-12 |
 | Transportation | [Philadelphia Crash Points](https://opendataphilly.org/datasets/philadelphia-crash-points/) | Azavea | CSV, GEOJSON | 2026-12-17 |
 | Transportation | [SEPTA Alerts](https://opendataphilly.org/datasets/septa-alerts/) | SEPTA | JSON | 2026-12-13 |
@@ -198,7 +197,7 @@ own route. A dataset is counted under its first category.
 | Economy | [Philadelphia Business Dashboard](https://opendataphilly.org/datasets/philadelphia-business-dashboard/) | Pew Philadelphia Research and Policy Initiative | HTML, PDF | 2026-12-13 |
 | Education | [Free Library of Philadelphia RSS Feeds](https://opendataphilly.org/datasets/free-library-of-philadelphia-rss-feeds/) | Free Library of Philadelphia | RSS | 2026-12-13 |
 | Education | [GreatSchools (Phila. only)](https://opendataphilly.org/datasets/greatschools-phila-only/) | GreatSchools.org | API, HTML | 2026-12-13 |
-| Education | [School District School Finder](https://opendataphilly.org/datasets/sdp-school-finder/) | School District of Philadelphia | HTML | 2026-05-03 |
+| Education | [School District School Finder](https://opendataphilly.org/datasets/sdp-school-finder/) | School District of Philadelphia | HTML | 2026-12-20 |
 | Elections / Politics | [Candidates for Elected Office](https://opendataphilly.org/datasets/candidates-for-elected-office/) | City of Philadelphia | HTML | 2026-12-13 |
 | Elections / Politics | [Elected Committee People](https://opendataphilly.org/datasets/elected-committee-people/) | City of Philadelphia | HTML | 2026-12-13 |
 | Elections / Politics | [Philadelphia Lobbying Information System (App)](https://opendataphilly.org/datasets/philadelphia-lobbying-information-system-app/) | City of Philadelphia | HTML | 2026-12-13 |

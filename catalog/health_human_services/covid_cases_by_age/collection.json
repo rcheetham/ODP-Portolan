@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "COVID Tests and Cases (by Age)",
   "description": "Deidentified, aggregate counts of COVID tests by date, ZIP code and outcome, and of cases by race, age or sex, from the Department of Public Health. The datasets are a snapshot in time from 2020 to December 2024, and categories with fewer than 6 counts are suppressed. This collection mirrors the `covid_cases_by_age` table of the dataset.\n\nSource: [COVID Tests and Cases](https://opendataphilly.org/datasets/covid-tests-and-cases/) on OpenDataPhilly.",
@@ -45,8 +46,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T03:12:17Z",
+          "2026-12-21T03:12:17Z"
         ]
       ]
     }
@@ -101,7 +102,17 @@
       "title": "COVID Tests and Cases (by Age)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T03:11:31Z",
+      "odp:source_updated": "2026-12-21T03:12:17Z",
+      "table:row_count": 5,
+      "odp:content_hash": "50927825706076760672:5",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 1760,
+      "file:checksum": "1220913f905c9866711a883c3113a4498f62a7a0294ac94138676e0f694f92efb548"
     },
     "documentation": {
       "href": "./README.md",
@@ -110,5 +121,33 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-21",
+  "updated": "2026-12-21T03:11:31Z",
+  "odp:source_updated": "2026-12-21T03:12:17Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/covid-tests-and-cases/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "age",
+      "type": "string"
+    },
+    {
+      "name": "count",
+      "type": "int32"
+    },
+    {
+      "name": "etl_timestamp",
+      "type": "timestamp[us, tz=Etc/UTC]"
+    },
+    {
+      "name": "objectid",
+      "type": "int32"
+    }
+  ],
+  "table:row_count": 5
 }

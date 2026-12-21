@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Civil Service Positions Details (Pay Ranges)",
   "description": "These datasets show job classification and pay ranges details about Civil Service positions approved by the Civil Service commission and Administrative board. This collection mirrors the `hr_pay_range` table of the dataset.\n\nSource: [Civil Service Positions Details](https://opendataphilly.org/datasets/civil-service-positions-details/) on OpenDataPhilly.",
@@ -45,8 +46,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T03:12:08Z",
+          "2026-12-21T03:12:08Z"
         ]
       ]
     }
@@ -101,7 +102,17 @@
       "title": "Civil Service Positions Details (Pay Ranges)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T03:11:31Z",
+      "odp:source_updated": "2026-12-21T03:12:08Z",
+      "table:row_count": 242,
+      "odp:content_hash": "2268852721879705709584:242",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 11949,
+      "file:checksum": "1220e587182b1a198ee8111fa1b48577d23bc2efb93b56da8f228a729cbc8fb1469b"
     },
     "documentation": {
       "href": "./README.md",
@@ -110,5 +121,73 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-21",
+  "updated": "2026-12-21T03:11:31Z",
+  "odp:source_updated": "2026-12-21T03:12:08Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/civil-service-positions-details/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "pay_range",
+      "type": "string"
+    },
+    {
+      "name": "step_1",
+      "type": "double"
+    },
+    {
+      "name": "step_2",
+      "type": "double"
+    },
+    {
+      "name": "step_3",
+      "type": "double"
+    },
+    {
+      "name": "step_4",
+      "type": "double"
+    },
+    {
+      "name": "step_5",
+      "type": "int32"
+    },
+    {
+      "name": "step_6",
+      "type": "int32"
+    },
+    {
+      "name": "step_7",
+      "type": "int32"
+    },
+    {
+      "name": "step_8",
+      "type": "int32"
+    },
+    {
+      "name": "hourly_rate",
+      "type": "double"
+    },
+    {
+      "name": "start_date",
+      "type": "timestamp[us, tz=Etc/UTC]"
+    },
+    {
+      "name": "family",
+      "type": "int32"
+    },
+    {
+      "name": "step_count",
+      "type": "int32"
+    },
+    {
+      "name": "objectid",
+      "type": "int32"
+    }
+  ],
+  "table:row_count": 242
 }

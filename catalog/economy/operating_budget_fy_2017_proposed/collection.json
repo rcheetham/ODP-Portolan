@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "City Operating Budget (FY2017 Proposed)",
   "description": "Proposed, adopted, and estimated operating budgets for City of Philadelphia government. The City's Fiscal Year begins July 1st and ends June 30th. This collection mirrors the `operating_budget_fy_2017_proposed` table of the dataset.\n\nSource: [City Operating Budget](https://opendataphilly.org/datasets/city-operating-budget/) on OpenDataPhilly.",
@@ -44,8 +45,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T03:11:57Z",
+          "2026-12-21T03:11:57Z"
         ]
       ]
     }
@@ -100,7 +101,17 @@
       "title": "City Operating Budget (FY2017 Proposed)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T03:11:31Z",
+      "odp:source_updated": "2026-12-21T03:11:57Z",
+      "table:row_count": 360,
+      "odp:content_hash": "3313439943878879393756:360",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 6821,
+      "file:checksum": "12204fd132b59360d458080aa12e4b6c8e223bc1ca3b0ffb942b5427fe51dc44bce9"
     },
     "documentation": {
       "href": "./README.md",
@@ -109,5 +120,41 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-21",
+  "updated": "2026-12-21T03:11:31Z",
+  "odp:source_updated": "2026-12-21T03:11:57Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/city-operating-budget/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "fiscal_year",
+      "type": "int32"
+    },
+    {
+      "name": "fund",
+      "type": "string"
+    },
+    {
+      "name": "department",
+      "type": "string"
+    },
+    {
+      "name": "class_id",
+      "type": "int32"
+    },
+    {
+      "name": "class",
+      "type": "string"
+    },
+    {
+      "name": "total",
+      "type": "int32"
+    }
+  ],
+  "table:row_count": 360
 }

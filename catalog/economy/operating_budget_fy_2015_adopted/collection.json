@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "City Operating Budget (FY2015 Adopted)",
   "description": "Proposed, adopted, and estimated operating budgets for City of Philadelphia government. The City's Fiscal Year begins July 1st and ends June 30th. This collection mirrors the `operating_budget_fy_2015_adopted` table of the dataset.\n\nSource: [City Operating Budget](https://opendataphilly.org/datasets/city-operating-budget/) on OpenDataPhilly.",
@@ -44,8 +45,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T03:11:48Z",
+          "2026-12-21T03:11:48Z"
         ]
       ]
     }
@@ -100,7 +101,17 @@
       "title": "City Operating Budget (FY2015 Adopted)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T03:11:31Z",
+      "odp:source_updated": "2026-12-21T03:11:48Z",
+      "table:row_count": 1996,
+      "odp:content_hash": "18454149388843581964830:1996",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 24227,
+      "file:checksum": "1220df877f203b4a12da25bd556cc6c2e1e43769b6d0c438b1fed68207afc8888478"
     },
     "documentation": {
       "href": "./README.md",
@@ -109,5 +120,49 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-21",
+  "updated": "2026-12-21T03:11:31Z",
+  "odp:source_updated": "2026-12-21T03:11:48Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/city-operating-budget/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "minor_class_id",
+      "type": "int32"
+    },
+    {
+      "name": "class_id",
+      "type": "int32"
+    },
+    {
+      "name": "fiscal_year",
+      "type": "int32"
+    },
+    {
+      "name": "total",
+      "type": "int32"
+    },
+    {
+      "name": "minor_class",
+      "type": "string"
+    },
+    {
+      "name": "class",
+      "type": "string"
+    },
+    {
+      "name": "department",
+      "type": "string"
+    },
+    {
+      "name": "fund",
+      "type": "string"
+    }
+  ],
+  "table:row_count": 1996
 }

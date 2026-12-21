@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "COVID-19 Vaccinations (Totals)",
   "description": "COVID datasets are now a snapshot in time from 2020 - December 2024. Shows distribution counts of first and second dose, as well as total dose information for all vaccinations performed by the health department. This collection mirrors the `covid_vaccine_totals` table of the dataset.\n\nSource: [COVID-19 Vaccinations](https://opendataphilly.org/datasets/covid-19-vaccinations/) on OpenDataPhilly.",
@@ -45,8 +46,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T03:12:30Z",
+          "2026-12-21T03:12:30Z"
         ]
       ]
     }
@@ -101,7 +102,17 @@
       "title": "COVID-19 Vaccinations (Totals)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T03:11:31Z",
+      "odp:source_updated": "2026-12-21T03:12:30Z",
+      "table:row_count": 1,
+      "odp:content_hash": "17920830224240836198:1",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 1771,
+      "file:checksum": "12206b8e89996813a70a349534c660ba162aff864a2bf67aea308c074ea972fac52c"
     },
     "documentation": {
       "href": "./README.md",
@@ -110,5 +121,33 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-21",
+  "updated": "2026-12-21T03:11:31Z",
+  "odp:source_updated": "2026-12-21T03:12:30Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/covid-19-vaccinations/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "partially_vaccinated",
+      "type": "int32"
+    },
+    {
+      "name": "fully_vaccinated",
+      "type": "int32"
+    },
+    {
+      "name": "boosted",
+      "type": "int32"
+    },
+    {
+      "name": "etl_timestamp",
+      "type": "timestamp[us, tz=Etc/UTC]"
+    }
+  ],
+  "table:row_count": 1
 }

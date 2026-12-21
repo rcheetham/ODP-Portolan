@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "COVID-19 Vaccinations (by Race)",
   "description": "COVID datasets are now a snapshot in time from 2020 - December 2024. Shows distribution counts of first and second dose, as well as total dose information for all vaccinations performed by the health department. This collection mirrors the `covid_vaccines_by_race` table of the dataset.\n\nSource: [COVID-19 Vaccinations](https://opendataphilly.org/datasets/covid-19-vaccinations/) on OpenDataPhilly.",
@@ -45,8 +46,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T03:12:38Z",
+          "2026-12-21T03:12:38Z"
         ]
       ]
     }
@@ -101,7 +102,17 @@
       "title": "COVID-19 Vaccinations (by Race)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T03:11:31Z",
+      "odp:source_updated": "2026-12-21T03:12:38Z",
+      "table:row_count": 6,
+      "odp:content_hash": "50645340372469009757:6",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 2217,
+      "file:checksum": "1220227c96ae891f7f8c6990433cdcdaaf4c2357a2745b52e2ba18d587defa571bfd"
     },
     "documentation": {
       "href": "./README.md",
@@ -110,5 +121,37 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-21",
+  "updated": "2026-12-21T03:11:31Z",
+  "odp:source_updated": "2026-12-21T03:12:38Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/covid-19-vaccinations/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "racial_identity",
+      "type": "string"
+    },
+    {
+      "name": "partially_vaccinated",
+      "type": "int32"
+    },
+    {
+      "name": "fully_vaccinated",
+      "type": "int32"
+    },
+    {
+      "name": "boosted",
+      "type": "int32"
+    },
+    {
+      "name": "etl_timestamp",
+      "type": "timestamp[us, tz=Etc/UTC]"
+    }
+  ],
+  "table:row_count": 6
 }

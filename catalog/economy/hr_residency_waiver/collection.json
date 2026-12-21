@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Residency Waivers",
   "description": "The table below shows which job positions have received a waiver from the following residency requirements. To get a job with the City, you must fulfill certain residency requirements: -Exempt positions: You must move to Philadelphia within six months after your appointment date.\n\nSource: [Residency Waivers](https://opendataphilly.org/datasets/residency-waivers/) on OpenDataPhilly.",
@@ -45,8 +46,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T03:12:14Z",
+          "2026-12-21T03:12:14Z"
         ]
       ]
     }
@@ -101,7 +102,17 @@
       "title": "Residency Waivers",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T03:11:31Z",
+      "odp:source_updated": "2026-12-21T03:12:14Z",
+      "table:row_count": 148,
+      "odp:content_hash": "1515764086771201519002:148",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 8689,
+      "file:checksum": "122008ef0479c0b4a902b89c34efec8b36b1de400df8184e663a1ad70e02b6ffff51"
     },
     "documentation": {
       "href": "./README.md",
@@ -110,5 +121,49 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-21",
+  "updated": "2026-12-21T03:11:31Z",
+  "odp:source_updated": "2026-12-21T03:12:14Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/residency-waivers/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "title",
+      "type": "string"
+    },
+    {
+      "name": "class_code",
+      "type": "string"
+    },
+    {
+      "name": "date_app",
+      "type": "timestamp[us, tz=Etc/UTC]"
+    },
+    {
+      "name": "terms",
+      "type": "string"
+    },
+    {
+      "name": "waiver_number",
+      "type": "int32"
+    },
+    {
+      "name": "date_app_new_date",
+      "type": "timestamp[us, tz=Etc/UTC]"
+    },
+    {
+      "name": "specialty",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int32"
+    }
+  ],
+  "table:row_count": 148
 }

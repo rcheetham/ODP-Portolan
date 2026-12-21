@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Philadelphia Registered Historic Properties",
   "description": "Historic sites listed on the Philadelphia Register of Historic Places. Data was updated by the Philadelphia City Planning Commission in July 2017.\n\nSource: [Philadelphia Registered Historic Properties](https://opendataphilly.org/datasets/philadelphia-registered-historic-properties/) on OpenDataPhilly.",
@@ -38,18 +39,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.25813,
+          39.871722,
+          -74.969334,
+          40.126032
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T03:11:40Z",
+          "2026-12-21T03:11:40Z"
         ]
       ]
     }
@@ -112,7 +113,17 @@
       "title": "Philadelphia Registered Historic Properties",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T03:11:31Z",
+      "odp:source_updated": "2026-12-21T03:11:40Z",
+      "table:row_count": 23375,
+      "odp:content_hash": "215949213801344916798962:23375",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 1056920,
+      "file:checksum": "12202e49209ddabf4c7afdbd960754e8b1c05b24db98a26f144b6dee6882a8b78826"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -129,7 +140,9 @@
       "title": "historic_sites_philreg (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 2221066,
+      "file:checksum": "1220d3d8e7a40aa5ac39d029d93a68be4d9ad7d2829387277eaa07be5641bf455fbe"
     },
     "documentation": {
       "href": "./README.md",
@@ -137,10 +150,68 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./historic_sites_philreg.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 269098,
+      "file:checksum": "12208d29ea1d37806f4a0c4735c00daf51ea11f1901706ebd0464c22f0a10b393f17",
+      "title": "Philadelphia Registered Historic Properties thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "historic_sites_philreg"
-  ]
+  ],
+  "version": "2026-12-21",
+  "updated": "2026-12-21T03:11:31Z",
+  "odp:source_updated": "2026-12-21T03:11:40Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/philadelphia-registered-historic-properties/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "objectid",
+      "type": "int32"
+    },
+    {
+      "name": "loc",
+      "type": "string"
+    },
+    {
+      "name": "district",
+      "type": "string"
+    },
+    {
+      "name": "idesigdate1",
+      "type": "string"
+    },
+    {
+      "name": "idesigdate2",
+      "type": "string"
+    },
+    {
+      "name": "ddesigdate",
+      "type": "string"
+    },
+    {
+      "name": "intdesigdate",
+      "type": "string"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 23375
 }

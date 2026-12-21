@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "COVID Tests and Cases (by Race)",
   "description": "Deidentified, aggregate counts of COVID tests by date, ZIP code and outcome, and of cases by race, age or sex, from the Department of Public Health. The datasets are a snapshot in time from 2020 to December 2024, and categories with fewer than 6 counts are suppressed. This collection mirrors the `covid_cases_by_race` table of the dataset.\n\nSource: [COVID Tests and Cases](https://opendataphilly.org/datasets/covid-tests-and-cases/) on OpenDataPhilly.",
@@ -45,8 +46,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T03:12:24Z",
+          "2026-12-21T03:12:24Z"
         ]
       ]
     }
@@ -101,7 +102,17 @@
       "title": "COVID Tests and Cases (by Race)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T03:11:31Z",
+      "odp:source_updated": "2026-12-21T03:12:24Z",
+      "table:row_count": 11,
+      "odp:content_hash": "118953154658987935024:11",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 1973,
+      "file:checksum": "122006bdfe11d9c74ca89731e7ba7b23053ab7e896adb5fc5557b1b5296bb66f96da"
     },
     "documentation": {
       "href": "./README.md",
@@ -110,5 +121,33 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-21",
+  "updated": "2026-12-21T03:11:31Z",
+  "odp:source_updated": "2026-12-21T03:12:24Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/covid-tests-and-cases/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "racial_identity",
+      "type": "string"
+    },
+    {
+      "name": "count",
+      "type": "int32"
+    },
+    {
+      "name": "etl_timestamp",
+      "type": "timestamp[us, tz=Etc/UTC]"
+    },
+    {
+      "name": "objectid",
+      "type": "int32"
+    }
+  ],
+  "table:row_count": 11
 }

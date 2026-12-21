@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Philadelphia Beverage Tax Registered Distributors and Dealers",
   "description": "Businesses that registered as sweetened beverage distributors or dealers that file and pay the tax. It shows only those who consented to share their information publicly. The source says the data stopped receiving updates.\n\nSource: [Philadelphia Beverage Tax Registered Distributors and Dealers](https://opendataphilly.org/datasets/philadelphia-beverage-tax-registered-distributors-and-dealers/) on OpenDataPhilly.",
@@ -47,8 +48,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T03:12:12Z",
+          "2026-12-21T03:12:12Z"
         ]
       ]
     }
@@ -103,7 +104,17 @@
       "title": "Philadelphia Beverage Tax Registered Distributors and Dealers",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T03:11:31Z",
+      "odp:source_updated": "2026-12-21T03:12:12Z",
+      "table:row_count": 922,
+      "odp:content_hash": "8477360589147057511821:922",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 31910,
+      "file:checksum": "1220e4ee004ecdde3debae2a8e11039589c918d8ba30762a60a759c2a8222cd9b7f7"
     },
     "documentation": {
       "href": "./README.md",
@@ -112,5 +123,53 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-21",
+  "updated": "2026-12-21T03:11:31Z",
+  "odp:source_updated": "2026-12-21T03:12:12Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/philadelphia-beverage-tax-registered-distributors-and-dealers/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "registration_type",
+      "type": "string"
+    },
+    {
+      "name": "doing_business_as_name",
+      "type": "string"
+    },
+    {
+      "name": "street_address",
+      "type": "string"
+    },
+    {
+      "name": "city",
+      "type": "string"
+    },
+    {
+      "name": "state",
+      "type": "string"
+    },
+    {
+      "name": "zip_code",
+      "type": "string"
+    },
+    {
+      "name": "phone_number",
+      "type": "string"
+    },
+    {
+      "name": "phone_extension",
+      "type": "string"
+    },
+    {
+      "name": "website",
+      "type": "string"
+    }
+  ],
+  "table:row_count": 922
 }

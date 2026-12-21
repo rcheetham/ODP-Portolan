@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Civil Service Positions Details (Job Classes)",
   "description": "These datasets show job classification and pay ranges details about Civil Service positions approved by the Civil Service commission and Administrative board. This collection mirrors the `hr_job_class` table of the dataset.\n\nSource: [Civil Service Positions Details](https://opendataphilly.org/datasets/civil-service-positions-details/) on OpenDataPhilly.",
@@ -45,8 +46,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T03:12:06Z",
+          "2026-12-21T03:12:06Z"
         ]
       ]
     }
@@ -101,7 +102,17 @@
       "title": "Civil Service Positions Details (Job Classes)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T03:11:31Z",
+      "odp:source_updated": "2026-12-21T03:12:06Z",
+      "table:row_count": 1000,
+      "odp:content_hash": "9227501866892297357314:1000",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 31834,
+      "file:checksum": "122070cee902b2b00b20ce87a6d970a257ae3859d0204008227f15f979db4764f969"
     },
     "documentation": {
       "href": "./README.md",
@@ -110,5 +121,61 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-21",
+  "updated": "2026-12-21T03:11:31Z",
+  "odp:source_updated": "2026-12-21T03:12:06Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/civil-service-positions-details/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "job_class_code",
+      "type": "string"
+    },
+    {
+      "name": "job_class_title",
+      "type": "string"
+    },
+    {
+      "name": "pay_range",
+      "type": "string"
+    },
+    {
+      "name": "job_class_salary_min",
+      "type": "double"
+    },
+    {
+      "name": "job_class_salary_max",
+      "type": "double"
+    },
+    {
+      "name": "union_code",
+      "type": "string"
+    },
+    {
+      "name": "flsa_code",
+      "type": "string"
+    },
+    {
+      "name": "effective_date",
+      "type": "timestamp[us, tz=Etc/UTC]"
+    },
+    {
+      "name": "family",
+      "type": "int32"
+    },
+    {
+      "name": "minimum_level_of_education",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int32"
+    }
+  ],
+  "table:row_count": 1000
 }

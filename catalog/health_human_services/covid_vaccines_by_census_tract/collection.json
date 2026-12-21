@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "COVID-19 Vaccinations (by Census Tract)",
   "description": "COVID datasets are now a snapshot in time from 2020 - December 2024. Shows distribution counts of first and second dose, as well as total dose information for all vaccinations performed by the health department. This collection mirrors the `covid_vaccines_by_census_tract` table of the dataset.\n\nSource: [COVID-19 Vaccinations](https://opendataphilly.org/datasets/covid-19-vaccinations/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.280305,
+          39.867464,
+          -74.955747,
+          40.137927
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T03:12:35Z",
+          "2026-12-21T03:12:35Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "COVID-19 Vaccinations (by Census Tract)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T03:11:31Z",
+      "odp:source_updated": "2026-12-21T03:12:35Z",
+      "table:row_count": 384,
+      "odp:content_hash": "3794997455807943658450:384",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 263792,
+      "file:checksum": "1220b4dd09a10446d65680da215bc99e1f40d14c1cc86996eb3c32d21817685049d2"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "covid_vaccines_by_census_tract (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 177822,
+      "file:checksum": "12209bcef6dfa468536ddf28c0d1a024ade3a99d1c97f2edd7dd2b7420282afca284"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,56 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./covid_vaccines_by_census_tract.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 250310,
+      "file:checksum": "122086b2abd1ef3ae2676d25af9ab30022931f70b7ccb96c8a24167ec1801dc1198a",
+      "title": "COVID-19 Vaccinations (by Census Tract) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "covid_vaccines_by_census_tract"
-  ]
+  ],
+  "version": "2026-12-21",
+  "updated": "2026-12-21T03:11:31Z",
+  "odp:source_updated": "2026-12-21T03:12:35Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/covid-19-vaccinations/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "objectid",
+      "type": "int32"
+    },
+    {
+      "name": "census_tract_geoid",
+      "type": "string"
+    },
+    {
+      "name": "dose1_percent_range",
+      "type": "string"
+    },
+    {
+      "name": "etl_timestamp",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 384
 }

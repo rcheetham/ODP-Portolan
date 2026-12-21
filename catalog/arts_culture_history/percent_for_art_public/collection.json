@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Percent for Art Locations",
   "description": "Locations and basic information on public art that is part of the Percent for Art program. Updated as needed.\n\nSource: [Percent for Art Locations](https://opendataphilly.org/datasets/percent-for-art-locations/) on OpenDataPhilly.",
@@ -38,18 +39,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.258831,
+          39.876396,
+          -75.099085,
+          40.088242
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T03:11:31Z",
+          "2026-12-21T03:11:31Z"
         ]
       ]
     }
@@ -112,7 +113,17 @@
       "title": "Percent for Art Locations",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T03:11:31Z",
+      "odp:source_updated": "2026-12-21T03:11:31Z",
+      "table:row_count": 239,
+      "odp:content_hash": "2279438080881019833753:239",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 86002,
+      "file:checksum": "122099ecfb567bb30c77c4e50e2237080cb291c52eb2f56f984bc5619a8d11566004"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -129,7 +140,9 @@
       "title": "percent_for_art_public (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 316198,
+      "file:checksum": "1220c77514f8e057506e1d5ecdb2964e02c1bb0cd8192b2f24b4c7160ac4d23bba52"
     },
     "documentation": {
       "href": "./README.md",
@@ -137,10 +150,92 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./percent_for_art_public.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 199975,
+      "file:checksum": "1220840c6b17f01d747919aa6fbdf35cfcb21d5fd4456ead34e88dea3a9dc2096488",
+      "title": "Percent for Art Locations thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "percent_for_art_public"
-  ]
+  ],
+  "version": "2026-12-21",
+  "updated": "2026-12-21T03:11:31Z",
+  "odp:source_updated": "2026-12-21T03:11:31Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/percent-for-art-locations/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "objectid",
+      "type": "int32"
+    },
+    {
+      "name": "p4a_id",
+      "type": "int32"
+    },
+    {
+      "name": "image",
+      "type": "string"
+    },
+    {
+      "name": "status",
+      "type": "string"
+    },
+    {
+      "name": "artist",
+      "type": "string"
+    },
+    {
+      "name": "title",
+      "type": "string"
+    },
+    {
+      "name": "date_",
+      "type": "string"
+    },
+    {
+      "name": "location_name",
+      "type": "string"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "location_note",
+      "type": "string"
+    },
+    {
+      "name": "medium",
+      "type": "string"
+    },
+    {
+      "name": "neighborhood",
+      "type": "string"
+    },
+    {
+      "name": "google_streetview_link",
+      "type": "string"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 239
 }
