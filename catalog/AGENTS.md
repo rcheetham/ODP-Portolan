@@ -454,6 +454,31 @@ below are tables with no geometry and no PMTiles.
 | `covid_vaccines_by_age` | `health_human_services/covid_vaccines_by_age` | None | How were COVID vaccinations spread across age groups? |
 | `covid_vaccines_by_census_tract` | `health_human_services/covid_vaccines_by_census_tract` | Polygon | How many people in each census tract received a COVID vaccine? |
 | `covid_vaccines_by_race` | `health_human_services/covid_vaccines_by_race` | None | How were COVID vaccinations spread across race and ethnicity? |
+| `covid_vaccines_by_sex` | `health_human_services/covid_vaccines_by_sex` | None | How were COVID vaccinations spread by sex? |
+| `covid_vaccines_by_zip` | `health_human_services/covid_vaccines_by_zip` | None | How many people in each ZIP code received a COVID vaccine? |
+| `eop_avi_nonpubworks_pubprop_streets_water` | `economy/eop_avi_nonpubworks_pubprop_streets_water` | None | What participation goals did aviation, public property, streets and water contracts set? |
+| `eop_ohcd_pidc` | `economy/eop_ohcd_pidc` | None | What participation goals did OHCD and PIDC projects set? |
+| `eop_private_np` | `economy/eop_private_np` | None | What participation goals did private and nonprofit projects set? |
+| `oeo_registry` | `economy/oeo_registry` | None | Which businesses are certified minority, women or disabled owned? |
+| `child_blood_lead_levels_by_ct` | `health_human_services/child_blood_lead_levels_by_ct` | Polygon | How many children in each census tract had elevated blood lead? |
+| `child_blood_lead_levels_by_zip` | `health_human_services/child_blood_lead_levels_by_zip` | Polygon | How many children in each ZIP code had elevated blood lead? |
+| `esl_class_locations` | `health_human_services/esl_class_locations` | Point | Where can adults take English as a Second Language classes? |
+| `election_worker_general` | `elections_politics/election_worker_general` | None | Who worked at the polls on Election Day? |
+| `neighborhood_energy_centers` | `environment/neighborhood_energy_centers` | Point | Where are the Neighborhood Energy Centers? |
+| `ppr_adult_exercise_equipment` | `environment/ppr_adult_exercise_equipment` | Point | Where is adult exercise equipment in City parks? |
+| `pwd_customer_service_calls` | `environment/pwd_customer_service_calls` | None | Why do customers call the Water Department? |
+| `recyclebank_participation` | `environment/recyclebank_participation` | Point | How much did households take part in RecycleBank? |
+| `recycling_and_donations` | `environment/recycling_and_donations` | Point | Where can people recycle or donate items? |
+| `retrofitted_homes` | `environment/retrofitted_homes` | None | How many homes were retrofitted for energy savings? |
+| `pdp_state_releases` | `health_human_services/pdp_state_releases` | None | How many people were released to Philadelphia from state prison and jail? |
+| `ppr_tennis_courts` | `environment/ppr_tennis_courts` | Point | Where are the City's public tennis courts? |
+| `parking_meter_and_kiosk_inventory` | `transportation/parking_meter_and_kiosk_inventory` | None | Where were parking meters and kiosks in 2015? |
+| `red_light_camera_locations` | `public_safety/red_light_camera_locations` | None | Where are the red light cameras? |
+| `streetcenterline_hin` | `transportation/streetcenterline_hin` | Line | Which streets were on the 2017 Vision Zero High Injury Network? |
+| `exterior_violation_cleanups` | `property/exterior_violation_cleanups` | Point | Where did the City clean up exterior violations? |
+| `valet_parking_locations` | `transportation/valet_parking_locations` | None | Where were valet parking locations? |
+| `fatal_crashes` | `transportation/fatal_crashes` | Point | Where and when did fatal crashes happen? |
+| `residential_parking_permit_blocks` | `transportation/residential_parking_permit_blocks` | Point | Which blocks are in residential permit parking districts? |
 
 A collection's files sit under its path: `<path>/<collection>.parquet`.
 

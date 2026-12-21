@@ -109,3 +109,10 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [Topographic Change in Philadelphia: Fill Areas](usgs_topo_fill_areas/README.md) | `usgs_topo_fill_areas` | [AGENTS.md](usgs_topo_fill_areas/AGENTS.md) |
 | [Topographic Change in Philadelphia: Geology](usgs_topo_geology/README.md) | `usgs_topo_geology` | [AGENTS.md](usgs_topo_geology/AGENTS.md) |
 | [Pennypack Park Trail Map](pennypack_park_trails/README.md) | `pennypack_park_trails` | [AGENTS.md](pennypack_park_trails/AGENTS.md) |
+| [Neighborhood Energy Centers](neighborhood_energy_centers/README.md) | `neighborhood_energy_centers` | [AGENTS.md](neighborhood_energy_centers/AGENTS.md) |
+| [PPR Adult Exercise Equipment](ppr_adult_exercise_equipment/README.md) | `ppr_adult_exercise_equipment` | [AGENTS.md](ppr_adult_exercise_equipment/AGENTS.md) |
+| [PWD Customer Service Calls](pwd_customer_service_calls/README.md) | `pwd_customer_service_calls` | [AGENTS.md](pwd_customer_service_calls/AGENTS.md) |
+| [RecycleBank Participation](recyclebank_participation/README.md) | `recyclebank_participation` | [AGENTS.md](recyclebank_participation/AGENTS.md) |
+| [Recycling and Donations Resources](recycling_and_donations/README.md) | `recycling_and_donations` | [AGENTS.md](recycling_and_donations/AGENTS.md) |
+| [Retrofitted Homes](retrofitted_homes/README.md) | `retrofitted_homes` | [AGENTS.md](retrofitted_homes/AGENTS.md) |
+| [PPR Tennis Courts](ppr_tennis_courts/README.md) | `ppr_tennis_courts` | [AGENTS.md](ppr_tennis_courts/AGENTS.md) |

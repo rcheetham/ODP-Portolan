@@ -661,6 +661,48 @@
       "href": "./pennypack_park_trails/collection.json",
       "type": "application/json",
       "title": "Pennypack Park Trail Map"
+    },
+    {
+      "rel": "child",
+      "href": "./neighborhood_energy_centers/collection.json",
+      "type": "application/json",
+      "title": "Neighborhood Energy Centers"
+    },
+    {
+      "rel": "child",
+      "href": "./ppr_adult_exercise_equipment/collection.json",
+      "type": "application/json",
+      "title": "PPR Adult Exercise Equipment"
+    },
+    {
+      "rel": "child",
+      "href": "./pwd_customer_service_calls/collection.json",
+      "type": "application/json",
+      "title": "PWD Customer Service Calls"
+    },
+    {
+      "rel": "child",
+      "href": "./recyclebank_participation/collection.json",
+      "type": "application/json",
+      "title": "RecycleBank Participation"
+    },
+    {
+      "rel": "child",
+      "href": "./recycling_and_donations/collection.json",
+      "type": "application/json",
+      "title": "Recycling and Donations Resources"
+    },
+    {
+      "rel": "child",
+      "href": "./retrofitted_homes/collection.json",
+      "type": "application/json",
+      "title": "Retrofitted Homes"
+    },
+    {
+      "rel": "child",
+      "href": "./ppr_tennis_courts/collection.json",
+      "type": "application/json",
+      "title": "PPR Tennis Courts"
     }
   ],
   "updated": "2026-12-20T23:58:05Z"

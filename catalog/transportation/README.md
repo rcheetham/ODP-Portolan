@@ -57,5 +57,10 @@ Street centerlines, the bike network, and SEPTA routes, stations, stops and ride
 | [Bike Network Supporting Datasets: Bike Network (2012)](bike_network_2012/README.md) | `bike_network_2012` | [AGENTS.md](bike_network_2012/AGENTS.md) |
 | [Bike Network Supporting Datasets: Regional Connections (2012)](bike_regional_connections_2012/README.md) | `bike_regional_connections_2012` | [AGENTS.md](bike_regional_connections_2012/AGENTS.md) |
 | [Bike Network Supporting Datasets: Trails and Sidepaths (2012)](bike_trails_sidepaths_2012/README.md) | `bike_trails_sidepaths_2012` | [AGENTS.md](bike_trails_sidepaths_2012/AGENTS.md) |
+| [2015 Parking Meter & Kiosk Inventory](parking_meter_and_kiosk_inventory/README.md) | `parking_meter_and_kiosk_inventory` | [AGENTS.md](parking_meter_and_kiosk_inventory/AGENTS.md) |
+| [Street Centerlines for Vision Zero High Injury Network 2017](streetcenterline_hin/README.md) | `streetcenterline_hin` | [AGENTS.md](streetcenterline_hin/AGENTS.md) |
+| [ARCHIVED: Valet Parking Locations](valet_parking_locations/README.md) | `valet_parking_locations` | [AGENTS.md](valet_parking_locations/AGENTS.md) |
+| [Fatal Crashes](fatal_crashes/README.md) | `fatal_crashes` | [AGENTS.md](fatal_crashes/AGENTS.md) |
+| [Residential Parking Permit Blocks](residential_parking_permit_blocks/README.md) | `residential_parking_permit_blocks` | [AGENTS.md](residential_parking_permit_blocks/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

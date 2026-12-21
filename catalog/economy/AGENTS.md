@@ -52,3 +52,7 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [Civil Service Positions Details (Pay Ranges)](hr_pay_range/README.md) | `hr_pay_range` | [AGENTS.md](hr_pay_range/AGENTS.md) |
 | [Philadelphia Beverage Tax Registered Distributors and Dealers](beverage_tax_registration_data/README.md) | `beverage_tax_registration_data` | [AGENTS.md](beverage_tax_registration_data/AGENTS.md) |
 | [Residency Waivers](hr_residency_waiver/README.md) | `hr_residency_waiver` | [AGENTS.md](hr_residency_waiver/AGENTS.md) |
+| [Economic Opportunity Plans (Aviation, Public Property, Streets and Water)](eop_avi_nonpubworks_pubprop_streets_water/README.md) | `eop_avi_nonpubworks_pubprop_streets_water` | [AGENTS.md](eop_avi_nonpubworks_pubprop_streets_water/AGENTS.md) |
+| [Economic Opportunity Plans (OHCD and PIDC)](eop_ohcd_pidc/README.md) | `eop_ohcd_pidc` | [AGENTS.md](eop_ohcd_pidc/AGENTS.md) |
+| [Economic Opportunity Plans (Private and Nonprofit)](eop_private_np/README.md) | `eop_private_np` | [AGENTS.md](eop_private_np/AGENTS.md) |
+| [OEO Registry of Certified Minority/Women/Disable Owned Business Enterprises](oeo_registry/README.md) | `oeo_registry` | [AGENTS.md](oeo_registry/AGENTS.md) |

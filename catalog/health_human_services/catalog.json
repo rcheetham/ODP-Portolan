@@ -439,6 +439,42 @@
       "href": "./covid_vaccines_by_race/collection.json",
       "type": "application/json",
       "title": "COVID-19 Vaccinations (by Race)"
+    },
+    {
+      "rel": "child",
+      "href": "./covid_vaccines_by_sex/collection.json",
+      "type": "application/json",
+      "title": "COVID-19 Vaccinations (by Sex)"
+    },
+    {
+      "rel": "child",
+      "href": "./covid_vaccines_by_zip/collection.json",
+      "type": "application/json",
+      "title": "COVID-19 Vaccinations (by ZIP Code)"
+    },
+    {
+      "rel": "child",
+      "href": "./child_blood_lead_levels_by_ct/collection.json",
+      "type": "application/json",
+      "title": "Philadelphia Child Blood Lead Levels (by Census Tract)"
+    },
+    {
+      "rel": "child",
+      "href": "./child_blood_lead_levels_by_zip/collection.json",
+      "type": "application/json",
+      "title": "Philadelphia Child Blood Lead Levels (by ZIP Code)"
+    },
+    {
+      "rel": "child",
+      "href": "./esl_class_locations/collection.json",
+      "type": "application/json",
+      "title": "Philadelphia ESL (English as a Second Language) Class Locations"
+    },
+    {
+      "rel": "child",
+      "href": "./pdp_state_releases/collection.json",
+      "type": "application/json",
+      "title": "People Released to Philadelphia from Prison & Jail"
     }
   ],
   "updated": "2026-12-21T03:11:31Z"

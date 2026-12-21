@@ -31,5 +31,6 @@ Parcel boundaries, building footprints, the city's vacancy indicators for land a
 | [Philadelphia Land Bank Projects](land_bank_projects/README.md) | `land_bank_projects` | [AGENTS.md](land_bank_projects/AGENTS.md) |
 | [Philadelphia Land Bank Properties](land_bank_properties/README.md) | `land_bank_properties` | [AGENTS.md](land_bank_properties/AGENTS.md) |
 | [Homes Saved](homes_saved/README.md) | `homes_saved` | [AGENTS.md](homes_saved/AGENTS.md) |
+| [Exterior Violation Cleanups](exterior_violation_cleanups/README.md) | `exterior_violation_cleanups` | [AGENTS.md](exterior_violation_cleanups/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

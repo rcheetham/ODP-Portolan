@@ -25,18 +25,18 @@ own route. A dataset is counted under its first category.
 | Arts / Culture / History | 19 | 6 | 0 | 0 | 0 | 0 | 13 |
 | Boundaries | 36 | 23 | 12 | 0 | 0 | 0 | 1 |
 | Budget / Finance | 13 | 10 | 0 | 0 | 3 | 0 | 0 |
-| Economy | 58 | 49 | 2 | 3 | 2 | 0 | 2 |
-| Education | 24 | 4 | 1 | 2 | 14 | 0 | 3 |
-| Elections / Politics | 16 | 9 | 0 | 1 | 3 | 0 | 3 |
-| Environment | 79 | 53 | 7 | 6 | 3 | 5 | 5 |
+| Economy | 58 | 51 | 2 | 1 | 2 | 0 | 2 |
+| Education | 24 | 6 | 1 | 0 | 14 | 0 | 3 |
+| Elections / Politics | 16 | 10 | 0 | 0 | 3 | 0 | 3 |
+| Environment | 79 | 59 | 7 | 0 | 3 | 5 | 5 |
 | Food | 3 | 2 | 0 | 0 | 0 | 0 | 1 |
-| Health / Human Services | 54 | 48 | 0 | 2 | 0 | 0 | 4 |
+| Health / Human Services | 54 | 50 | 0 | 0 | 0 | 0 | 4 |
 | Parks / Recreation | 13 | 9 | 2 | 0 | 0 | 1 | 1 |
-| Planning / Zoning | 35 | 30 | 3 | 1 | 0 | 0 | 1 |
-| Public Safety | 45 | 24 | 13 | 2 | 1 | 0 | 5 |
-| Real Estate / Land Records | 13 | 5 | 1 | 1 | 0 | 0 | 6 |
-| Transportation | 61 | 22 | 11 | 4 | 10 | 0 | 14 |
-| **All** | **469** | **294** | **52** | **22** | **36** | **6** | **59** |
+| Planning / Zoning | 35 | 31 | 3 | 0 | 0 | 0 | 1 |
+| Public Safety | 45 | 26 | 13 | 0 | 1 | 0 | 5 |
+| Real Estate / Land Records | 13 | 6 | 1 | 0 | 0 | 0 | 6 |
+| Transportation | 61 | 25 | 11 | 1 | 10 | 0 | 14 |
+| **All** | **469** | **314** | **52** | **2** | **36** | **6** | **59** |
 
 ## Route: arcgis
 
@@ -100,27 +100,7 @@ own route. A dataset is counted under its first category.
 | Category | Dataset | Publisher | Source | Record updated |
 |---|---|---|---|---|
 | Economy | [Business Technical Support Resources](https://opendataphilly.org/datasets/business-technical-support-resources/) | City of Philadelphia | business_technical_support | 2026-12-13 |
-| Economy | [Economic Opportunity Plans](https://opendataphilly.org/datasets/economic-opportunity-plans/) | City of Philadelphia | eop_avi_nonpubworks_pubprop_streets_water, eop_ohcd_pidc, eop_private_np | 2026-12-13 |
-| Economy | [OEO Registry of Certified Minority/Women/Disable Owned Business Enterprises](https://opendataphilly.org/datasets/oeo-registry-of-certified-minoritywomendisable-owned-business-enterprises/) | City of Philadelphia | oeo_registry | 2026-12-13 |
-| Education | [Philadelphia Child Blood Lead Levels](https://opendataphilly.org/datasets/philadelphia-child-blood-lead-levels/) | City of Philadelphia | child_blood_lead_levels_by_ct, child_blood_lead_levels_by_zip | 2026-12-17 |
-| Education | [Philadelphia ESL (English as a Second Language) Class Locations](https://opendataphilly.org/datasets/philadelphia-esl-english-as-a-second-language-class-locations/) | City of Philadelphia | esl_class_locations | 2026-12-13 |
-| Elections / Politics | [Election Board Who Worked on Election Day](https://opendataphilly.org/datasets/election-board-who-worked-on-election-day/) | City of Philadelphia | election_worker_general | 2026-12-13 |
-| Environment | [Neighborhood Energy Centers](https://opendataphilly.org/datasets/neighborhood-energy-centers/) | City of Philadelphia | neighborhood_energy_centers | 2026-12-13 |
-| Environment | [PPR Adult Exercise Equipment](https://opendataphilly.org/datasets/ppr-adult-exercise-equipment/) | City of Philadelphia | ppr_adult_exercise_equipment | 2026-12-13 |
-| Environment | [PWD Customer Service Calls](https://opendataphilly.org/datasets/pwd-customer-service-calls/) | City of Philadelphia | pwd_customer_service_calls | 2026-12-13 |
-| Environment | [RecycleBank Participation](https://opendataphilly.org/datasets/recyclebank-participation/) | City of Philadelphia | recyclebank_participation | 2026-12-13 |
-| Environment | [Recycling and Donations Resources](https://opendataphilly.org/datasets/recycling-donations-resources/) | City of Philadelphia | recycling_and_donations | 2026-12-13 |
-| Environment | [Retrofitted Homes](https://opendataphilly.org/datasets/retrofitted-homes/) | City of Philadelphia | retrofitted_homes | 2026-12-13 |
-| Health / Human Services | [People Released to Philadelphia from Prison & Jail](https://opendataphilly.org/datasets/people-released-to-philadelphia-from-prison-jail/) | City of Philadelphia | pdp_state_releases | 2026-12-13 |
-| Health / Human Services | [PPR Tennis Courts](https://opendataphilly.org/datasets/ppr-tennis-courts/) | City of Philadelphia | ppr_tennis_courts | 2026-12-13 |
-| Planning / Zoning | [2015 Parking Meter & Kiosk Inventory](https://opendataphilly.org/datasets/parking-meter-kiosk-inventory/) | City of Philadelphia | parking_meter_and_kiosk_inventory | 2026-12-13 |
-| Public Safety | [Red Light Cameras](https://opendataphilly.org/datasets/red-light-cameras/) | City of Philadelphia | red_light_camera_locations | 2026-12-13 |
-| Public Safety | [Street Centerlines for Vision Zero High Injury Network 2017](https://opendataphilly.org/datasets/street-centerlines-for-vision-zero-high-injury-network-2017/) | City of Philadelphia | streetcenterline_hin | 2026-12-13 |
-| Real Estate / Land Records | [Exterior Violation Cleanups](https://opendataphilly.org/datasets/exterior-violation-cleanups/) | City of Philadelphia | exterior_violation_cleanups | 2026-12-13 |
-| Transportation | [ARCHIVED: Valet Parking Locations](https://opendataphilly.org/datasets/archived-valet-parking-locations/) | City of Philadelphia | valet_parking_locations | 2026-12-13 |
-| Transportation | [Fatal Crashes](https://opendataphilly.org/datasets/fatal-crashes/) | City of Philadelphia | fatal_crashes | 2026-12-13 |
 | Transportation | [Parking Violations](https://opendataphilly.org/datasets/parking-violations/) | City of Philadelphia | parking_violations | 2026-12-17 |
-| Transportation | [Residential Parking Permit Blocks](https://opendataphilly.org/datasets/residential-parking-permit-blocks/) | City of Philadelphia | residential_parking_permit_blocks | 2026-12-13 |
 
 ## Route: file
 

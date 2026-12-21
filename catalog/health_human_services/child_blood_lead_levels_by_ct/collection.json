@@ -1,0 +1,145 @@
+{
+  "type": "Collection",
+  "id": "child_blood_lead_levels_by_ct",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "Philadelphia Child Blood Lead Levels (by Census Tract)",
+  "description": "This dataset includes the number of newly identified (incident) children with blood lead levels (BLL) ≥5 µg/dL, the number of children screened, and the percent of children screened with BLLs ≥5 µg/dL. The ZIP code data is for 2015 and the census tract data is for 2013-2015. This collection mirrors the `child_blood_lead_levels_by_ct` table of the dataset.\n\nSource: [Philadelphia Child Blood Lead Levels](https://opendataphilly.org/datasets/philadelphia-child-blood-lead-levels/) on OpenDataPhilly.",
+  "keywords": [
+    "Education",
+    "Health / Human Services",
+    "Public Safety"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Health and Human Services"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://phl.carto.com/api/v2/sql?q=SELECT%20*%20FROM%20child_blood_lead_levels_by_ct",
+      "type": "text/html",
+      "title": "Source Carto table: child_blood_lead_levels_by_ct"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/philadelphia-child-blood-lead-levels/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/health_human_services/child_blood_lead_levels_by_ct/child_blood_lead_levels_by_ct.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "child_blood_lead_levels_by_ct"
+      ]
+    }
+  ],
+  "assets": {
+    "child_blood_lead_levels_by_ct": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/health_human_services/child_blood_lead_levels_by_ct/child_blood_lead_levels_by_ct.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Philadelphia Child Blood Lead Levels (by Census Tract)",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "child_blood_lead_levels_by_ct-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/health_human_services/child_blood_lead_levels_by_ct/child_blood_lead_levels_by_ct.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "child_blood_lead_levels_by_ct (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "child_blood_lead_levels_by_ct"
+  ]
+}

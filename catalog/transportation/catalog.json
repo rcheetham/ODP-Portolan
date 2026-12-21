@@ -349,6 +349,36 @@
       "href": "./bike_trails_sidepaths_2012/collection.json",
       "type": "application/json",
       "title": "Bike Network Supporting Datasets: Trails and Sidepaths (2012)"
+    },
+    {
+      "rel": "child",
+      "href": "./parking_meter_and_kiosk_inventory/collection.json",
+      "type": "application/json",
+      "title": "2015 Parking Meter & Kiosk Inventory"
+    },
+    {
+      "rel": "child",
+      "href": "./streetcenterline_hin/collection.json",
+      "type": "application/json",
+      "title": "Street Centerlines for Vision Zero High Injury Network 2017"
+    },
+    {
+      "rel": "child",
+      "href": "./valet_parking_locations/collection.json",
+      "type": "application/json",
+      "title": "ARCHIVED: Valet Parking Locations"
+    },
+    {
+      "rel": "child",
+      "href": "./fatal_crashes/collection.json",
+      "type": "application/json",
+      "title": "Fatal Crashes"
+    },
+    {
+      "rel": "child",
+      "href": "./residential_parking_permit_blocks/collection.json",
+      "type": "application/json",
+      "title": "Residential Parking Permit Blocks"
     }
   ],
   "updated": "2026-12-20T23:06:20Z"

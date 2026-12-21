@@ -40,3 +40,4 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [Philadelphia Police Complaint Archive: Complaints (July 2018)](police_complaints_2018_07/README.md) | `police_complaints_2018_07` | [AGENTS.md](police_complaints_2018_07/AGENTS.md) |
 | [Philadelphia Police Complaint Archive: Findings (July 2018)](police_complaint_findings_2018_07/README.md) | `police_complaint_findings_2018_07` | [AGENTS.md](police_complaint_findings_2018_07/AGENTS.md) |
 | [Philadelphia Police Complaint Archive: Complainants (July 2018)](police_complaint_complainants_2018_07/README.md) | `police_complaint_complainants_2018_07` | [AGENTS.md](police_complaint_complainants_2018_07/AGENTS.md) |
+| [Red Light Cameras](red_light_camera_locations/README.md) | `red_light_camera_locations` | [AGENTS.md](red_light_camera_locations/AGENTS.md) |

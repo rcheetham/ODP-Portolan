@@ -133,6 +133,12 @@
       "href": "./bullet_voting_2015_republican/collection.json",
       "type": "application/json",
       "title": "Bullet Voting 2015: Republican Primary"
+    },
+    {
+      "rel": "child",
+      "href": "./election_worker_general/collection.json",
+      "type": "application/json",
+      "title": "Election Board Who Worked on Election Day"
     }
   ],
   "updated": "2026-12-20T23:58:05Z"

@@ -247,6 +247,12 @@
       "href": "./police_complaint_complainants_2018_07/collection.json",
       "type": "application/json",
       "title": "Philadelphia Police Complaint Archive: Complainants (July 2018)"
+    },
+    {
+      "rel": "child",
+      "href": "./red_light_camera_locations/collection.json",
+      "type": "application/json",
+      "title": "Red Light Cameras"
     }
   ],
   "updated": "2026-12-20T23:58:05Z"

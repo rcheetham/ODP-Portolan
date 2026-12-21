@@ -72,3 +72,9 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [COVID-19 Vaccinations (by Age)](covid_vaccines_by_age/README.md) | `covid_vaccines_by_age` | [AGENTS.md](covid_vaccines_by_age/AGENTS.md) |
 | [COVID-19 Vaccinations (by Census Tract)](covid_vaccines_by_census_tract/README.md) | `covid_vaccines_by_census_tract` | [AGENTS.md](covid_vaccines_by_census_tract/AGENTS.md) |
 | [COVID-19 Vaccinations (by Race)](covid_vaccines_by_race/README.md) | `covid_vaccines_by_race` | [AGENTS.md](covid_vaccines_by_race/AGENTS.md) |
+| [COVID-19 Vaccinations (by Sex)](covid_vaccines_by_sex/README.md) | `covid_vaccines_by_sex` | [AGENTS.md](covid_vaccines_by_sex/AGENTS.md) |
+| [COVID-19 Vaccinations (by ZIP Code)](covid_vaccines_by_zip/README.md) | `covid_vaccines_by_zip` | [AGENTS.md](covid_vaccines_by_zip/AGENTS.md) |
+| [Philadelphia Child Blood Lead Levels (by Census Tract)](child_blood_lead_levels_by_ct/README.md) | `child_blood_lead_levels_by_ct` | [AGENTS.md](child_blood_lead_levels_by_ct/AGENTS.md) |
+| [Philadelphia Child Blood Lead Levels (by ZIP Code)](child_blood_lead_levels_by_zip/README.md) | `child_blood_lead_levels_by_zip` | [AGENTS.md](child_blood_lead_levels_by_zip/AGENTS.md) |
+| [Philadelphia ESL (English as a Second Language) Class Locations](esl_class_locations/README.md) | `esl_class_locations` | [AGENTS.md](esl_class_locations/AGENTS.md) |
+| [People Released to Philadelphia from Prison & Jail](pdp_state_releases/README.md) | `pdp_state_releases` | [AGENTS.md](pdp_state_releases/AGENTS.md) |

@@ -1,0 +1,145 @@
+{
+  "type": "Collection",
+  "id": "ppr_adult_exercise_equipment",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "PPR Adult Exercise Equipment",
+  "description": "Displays the locations of adult exercise equipment located within or are maintained by Philadelphia Parks and Recreation (PPR).\n\nSource: [PPR Adult Exercise Equipment](https://opendataphilly.org/datasets/ppr-adult-exercise-equipment/) on OpenDataPhilly.",
+  "keywords": [
+    "Environment",
+    "Health / Human Services",
+    "Parks / Recreation"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Environment"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://phl.carto.com/api/v2/sql?q=SELECT%20*%20FROM%20ppr_adult_exercise_equipment",
+      "type": "text/html",
+      "title": "Source Carto table: ppr_adult_exercise_equipment"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/ppr-adult-exercise-equipment/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/ppr_adult_exercise_equipment/ppr_adult_exercise_equipment.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "ppr_adult_exercise_equipment"
+      ]
+    }
+  ],
+  "assets": {
+    "ppr_adult_exercise_equipment": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/ppr_adult_exercise_equipment/ppr_adult_exercise_equipment.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "PPR Adult Exercise Equipment",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "ppr_adult_exercise_equipment-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/ppr_adult_exercise_equipment/ppr_adult_exercise_equipment.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "ppr_adult_exercise_equipment (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "ppr_adult_exercise_equipment"
+  ]
+}

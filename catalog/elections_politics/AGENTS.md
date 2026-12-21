@@ -21,3 +21,4 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [PA State Senate Districts](pa_senate_districts/README.md) | `pa_senate_districts` | [AGENTS.md](pa_senate_districts/AGENTS.md) |
 | [Bullet Voting 2015: Democratic Primary](bullet_voting_2015_democratic/README.md) | `bullet_voting_2015_democratic` | [AGENTS.md](bullet_voting_2015_democratic/AGENTS.md) |
 | [Bullet Voting 2015: Republican Primary](bullet_voting_2015_republican/README.md) | `bullet_voting_2015_republican` | [AGENTS.md](bullet_voting_2015_republican/AGENTS.md) |
+| [Election Board Who Worked on Election Day](election_worker_general/README.md) | `election_worker_general` | [AGENTS.md](election_worker_general/AGENTS.md) |
