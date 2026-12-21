@@ -1,0 +1,143 @@
+{
+  "type": "Collection",
+  "id": "pa_at_grade_intersections",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "PA At-Grade Intersections",
+  "description": "Locations of Pennsylvania At-Grade Intersections as maintained by the PA Dept of Transportation.\n\nSource: [PA At-Grade Intersections](https://opendataphilly.org/datasets/pa-dot-at-grade-intersections/) on OpenDataPhilly.",
+  "keywords": [
+    "Transportation"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "Pennsylvania Department of Transportation",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.penndot.pa.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Transportation"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=PA_AtGradeIntersections2026_10.xml",
+      "title": "PASDA metadata, use constraints"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://mapservices.pasda.psu.edu/server/rest/services/pasda/PennDOT/MapServer/23",
+      "type": "text/html",
+      "title": "Source ArcGIS layer: PennDOT"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/pa-dot-at-grade-intersections/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/pa_at_grade_intersections/pa_at_grade_intersections.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "pa_at_grade_intersections"
+      ]
+    }
+  ],
+  "assets": {
+    "pa_at_grade_intersections": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/pa_at_grade_intersections/pa_at_grade_intersections.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "PA At-Grade Intersections",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "pa_at_grade_intersections-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/pa_at_grade_intersections/pa_at_grade_intersections.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "pa_at_grade_intersections (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "pa_at_grade_intersections"
+  ]
+}

@@ -379,6 +379,66 @@
       "href": "./residential_parking_permit_blocks/collection.json",
       "type": "application/json",
       "title": "Residential Parking Permit Blocks"
+    },
+    {
+      "rel": "child",
+      "href": "./pa_at_grade_intersections/collection.json",
+      "type": "application/json",
+      "title": "PA At-Grade Intersections"
+    },
+    {
+      "rel": "child",
+      "href": "./pa_bridges/collection.json",
+      "type": "application/json",
+      "title": "PA Bridges"
+    },
+    {
+      "rel": "child",
+      "href": "./pa_interstate_mile_markers/collection.json",
+      "type": "application/json",
+      "title": "PA Interstate Mile Markers"
+    },
+    {
+      "rel": "child",
+      "href": "./pa_rail_lines/collection.json",
+      "type": "application/json",
+      "title": "PA Rail Lines"
+    },
+    {
+      "rel": "child",
+      "href": "./pa_railroad_crossings/collection.json",
+      "type": "application/json",
+      "title": "PA Railroad Crossings"
+    },
+    {
+      "rel": "child",
+      "href": "./pa_state_roads/collection.json",
+      "type": "application/json",
+      "title": "PA State Roads"
+    },
+    {
+      "rel": "child",
+      "href": "./pa_state_roads_administrative/collection.json",
+      "type": "application/json",
+      "title": "PA State Roads (Administrative)"
+    },
+    {
+      "rel": "child",
+      "href": "./pa_traffic_counts/collection.json",
+      "type": "application/json",
+      "title": "PA Traffic Counts"
+    },
+    {
+      "rel": "child",
+      "href": "./pa_tip_lines/collection.json",
+      "type": "application/json",
+      "title": "PA Transportation Improvement Projects (Lines)"
+    },
+    {
+      "rel": "child",
+      "href": "./pa_tip_points/collection.json",
+      "type": "application/json",
+      "title": "PA Transportation Improvement Projects (Points)"
     }
   ],
   "updated": "2026-12-21T03:28:56Z"

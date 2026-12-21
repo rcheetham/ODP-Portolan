@@ -1,0 +1,144 @@
+{
+  "type": "Collection",
+  "id": "pa_tornadoes_1950_2004",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "PA Tornadoes, 1950-2004",
+  "description": "Data includes location touchdown points and corresponding dates of Tornadoes in Pennsylvania from 1950 to 2004, according to the National Weather Service's Storm Prediction Center (SPC). Data originates from the Severe Thunderstorm Database and the National Oceanic and Atmosphere Administration Storm Data publication.\n\nSource: [PA Tornadoes, 1950-2004](https://opendataphilly.org/datasets/pa-noaa-tornadoes-1950-2004/) on OpenDataPhilly.",
+  "keywords": [
+    "Environment",
+    "Public Safety"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "NOAA Storm Prediction Center",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.spc.noaa.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Environment"
+    },
+    {
+      "rel": "license",
+      "href": "https://opendataphilly.org/datasets/pa-noaa-tornadoes-1950-2004/",
+      "title": "No license stated. Listed on OpenDataPhilly"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://mapservices.pasda.psu.edu/server/rest/services/pasda/NationalWeatherService/MapServer/2",
+      "type": "text/html",
+      "title": "Source ArcGIS layer: NationalWeatherService"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/pa-noaa-tornadoes-1950-2004/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/pa_tornadoes_1950_2004/pa_tornadoes_1950_2004.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "pa_tornadoes_1950_2004"
+      ]
+    }
+  ],
+  "assets": {
+    "pa_tornadoes_1950_2004": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/pa_tornadoes_1950_2004/pa_tornadoes_1950_2004.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "PA Tornadoes, 1950-2004",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "pa_tornadoes_1950_2004-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/pa_tornadoes_1950_2004/pa_tornadoes_1950_2004.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "pa_tornadoes_1950_2004 (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "pa_tornadoes_1950_2004"
+  ]
+}

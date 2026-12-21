@@ -1,0 +1,24 @@
+{
+  "version": 8,
+  "name": "Simple Style",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../riparian_buffers_se_pa_2000.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 14
+    }
+  },
+  "layers": [
+    {
+      "id": "riparian_buffers_se_pa_2000-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "riparian_buffers_se_pa_2000",
+      "paint": {
+        "line-color": "#e45756",
+        "line-width": 1.5
+      }
+    }
+  ]
+}

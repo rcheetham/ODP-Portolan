@@ -62,5 +62,15 @@ Street centerlines, the bike network, and SEPTA routes, stations, stops and ride
 | [ARCHIVED: Valet Parking Locations](valet_parking_locations/README.md) | `valet_parking_locations` | [AGENTS.md](valet_parking_locations/AGENTS.md) |
 | [Fatal Crashes](fatal_crashes/README.md) | `fatal_crashes` | [AGENTS.md](fatal_crashes/AGENTS.md) |
 | [Residential Parking Permit Blocks](residential_parking_permit_blocks/README.md) | `residential_parking_permit_blocks` | [AGENTS.md](residential_parking_permit_blocks/AGENTS.md) |
+| [PA At-Grade Intersections](pa_at_grade_intersections/README.md) | `pa_at_grade_intersections` | [AGENTS.md](pa_at_grade_intersections/AGENTS.md) |
+| [PA Bridges](pa_bridges/README.md) | `pa_bridges` | [AGENTS.md](pa_bridges/AGENTS.md) |
+| [PA Interstate Mile Markers](pa_interstate_mile_markers/README.md) | `pa_interstate_mile_markers` | [AGENTS.md](pa_interstate_mile_markers/AGENTS.md) |
+| [PA Rail Lines](pa_rail_lines/README.md) | `pa_rail_lines` | [AGENTS.md](pa_rail_lines/AGENTS.md) |
+| [PA Railroad Crossings](pa_railroad_crossings/README.md) | `pa_railroad_crossings` | [AGENTS.md](pa_railroad_crossings/AGENTS.md) |
+| [PA State Roads](pa_state_roads/README.md) | `pa_state_roads` | [AGENTS.md](pa_state_roads/AGENTS.md) |
+| [PA State Roads (Administrative)](pa_state_roads_administrative/README.md) | `pa_state_roads_administrative` | [AGENTS.md](pa_state_roads_administrative/AGENTS.md) |
+| [PA Traffic Counts](pa_traffic_counts/README.md) | `pa_traffic_counts` | [AGENTS.md](pa_traffic_counts/AGENTS.md) |
+| [PA Transportation Improvement Projects (Lines)](pa_tip_lines/README.md) | `pa_tip_lines` | [AGENTS.md](pa_tip_lines/AGENTS.md) |
+| [PA Transportation Improvement Projects (Points)](pa_tip_points/README.md) | `pa_tip_points` | [AGENTS.md](pa_tip_points/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

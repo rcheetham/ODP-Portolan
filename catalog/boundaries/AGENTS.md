@@ -46,3 +46,4 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [Parks & Recreation Districts (2011)](ppr_districts_2011/README.md) | `ppr_districts_2011` | [AGENTS.md](ppr_districts_2011/AGENTS.md) |
 | [PA Municipality Boundaries](pa_municipalities/README.md) | `pa_municipalities` | [AGENTS.md](pa_municipalities/AGENTS.md) |
 | [Philadelphia Neighborhoods](philadelphia_neighborhoods/README.md) | `philadelphia_neighborhoods` | [AGENTS.md](philadelphia_neighborhoods/AGENTS.md) |
+| [PA School Districts](pa_school_districts/README.md) | `pa_school_districts` | [AGENTS.md](pa_school_districts/AGENTS.md) |

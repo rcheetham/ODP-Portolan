@@ -1033,6 +1033,16 @@
       "frequency_source": "https://opendataphilly.org/datasets/large-building-energy-benchmarking-data/",
       "min_days": 7
     },
+    "enterprise_zones_2012": {
+      "service": "CityPhilly",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/enterprise-zones/",
+      "min_days": 7,
+      "org_url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda",
+      "layer": 7,
+      "server": "MapServer"
+    },
     "eop_avi_nonpubworks_pubprop_streets_water": {
       "kind": "table",
       "update_frequency": "not stated",
@@ -1125,6 +1135,16 @@
       "update_frequency": "as released by fema",
       "frequency_source": "https://opendataphilly.org/datasets/fema-flood-plain/",
       "min_days": 7
+    },
+    "fema_flood_hazard_zones_pa": {
+      "service": "FEMA_NationalFloodHazardLayer_PA",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/fema-flood-hazard-zone-layer/",
+      "min_days": 7,
+      "org_url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda",
+      "layer": 0,
+      "server": "MapServer"
     },
     "fema_floodplain_2023": {
       "service": "fema_floodplain_2023",
@@ -2125,6 +2145,16 @@
         42.4
       ]
     },
+    "pa_at_grade_intersections": {
+      "service": "PennDOT",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pa-dot-at-grade-intersections/",
+      "min_days": 7,
+      "org_url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda",
+      "layer": 23,
+      "server": "MapServer"
+    },
     "pa_birth_centers": {
       "kind": "layer",
       "update_frequency": "not stated",
@@ -2139,6 +2169,16 @@
         -74.6,
         42.4
       ]
+    },
+    "pa_bridges": {
+      "service": "PennDOT",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pa-dot-bridges/",
+      "min_days": 7,
+      "org_url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda",
+      "layer": 21,
+      "server": "MapServer"
     },
     "pa_congressional_districts": {
       "kind": "layer",
@@ -2245,6 +2285,16 @@
         42.4
       ]
     },
+    "pa_interstate_mile_markers": {
+      "service": "PennDOT",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pa-dot-interstate-mile-markers/",
+      "min_days": 7,
+      "org_url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda",
+      "layer": 0,
+      "server": "MapServer"
+    },
     "pa_medical_marijuana_dispensaries": {
       "kind": "layer",
       "update_frequency": "not stated",
@@ -2335,6 +2385,26 @@
         42.4
       ]
     },
+    "pa_rail_lines": {
+      "service": "PennDOT",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pa-dot-rail-lines/",
+      "min_days": 7,
+      "org_url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda",
+      "layer": 22,
+      "server": "MapServer"
+    },
+    "pa_railroad_crossings": {
+      "service": "PennDOT",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pa-dot-railroad-crossings/",
+      "min_days": 7,
+      "org_url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda",
+      "layer": 25,
+      "server": "MapServer"
+    },
     "pa_residual_waste_operations": {
       "kind": "layer",
       "update_frequency": "not stated",
@@ -2350,6 +2420,16 @@
         42.4
       ]
     },
+    "pa_school_districts": {
+      "service": "PennDOT",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pa-dot-school-districts/",
+      "min_days": 7,
+      "org_url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda",
+      "layer": 11,
+      "server": "MapServer"
+    },
     "pa_senate_districts": {
       "kind": "layer",
       "update_frequency": "not stated",
@@ -2364,6 +2444,66 @@
         -74.6,
         42.4
       ]
+    },
+    "pa_state_roads": {
+      "service": "PennDOT",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pa-dot-state-roads/",
+      "min_days": 7,
+      "org_url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda",
+      "layer": 4,
+      "server": "MapServer"
+    },
+    "pa_state_roads_administrative": {
+      "service": "PennDOT",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pa-dot-state-roads/",
+      "min_days": 7,
+      "org_url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda",
+      "layer": 2,
+      "server": "MapServer"
+    },
+    "pa_tip_lines": {
+      "service": "PennDOT",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pa-dot-transportation-improvement-projects/",
+      "min_days": 7,
+      "org_url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda",
+      "layer": 26,
+      "server": "MapServer"
+    },
+    "pa_tip_points": {
+      "service": "PennDOT",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pa-dot-transportation-improvement-projects/",
+      "min_days": 7,
+      "org_url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda",
+      "layer": 27,
+      "server": "MapServer"
+    },
+    "pa_tornadoes_1950_2004": {
+      "service": "NationalWeatherService",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pa-noaa-tornadoes-1950-2004/",
+      "min_days": 7,
+      "org_url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda",
+      "layer": 2,
+      "server": "MapServer"
+    },
+    "pa_traffic_counts": {
+      "service": "PennDOT",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pa-dot-traffic-counts/",
+      "min_days": 7,
+      "org_url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda",
+      "layer": 5,
+      "server": "MapServer"
     },
     "pac_complaints_2009_2012": {
       "service": "PAC_Complaints_2009_2012",
@@ -3084,6 +3224,26 @@
       "source": "carto",
       "table": "retrofitted_homes",
       "geojson": true
+    },
+    "riparian_buffer_assessment_2012": {
+      "service": "HeritageConservancy",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/riparian-buffers/",
+      "min_days": 7,
+      "org_url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda",
+      "layer": 2,
+      "server": "MapServer"
+    },
+    "riparian_buffers_se_pa_2000": {
+      "service": "HeritageConservancy",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/riparian-buffers/",
+      "min_days": 7,
+      "org_url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda",
+      "layer": 0,
+      "server": "MapServer"
     },
     "ryan_white_hiv_treatment_centers": {
       "service": "RW_HIV_Treatment_Centers",

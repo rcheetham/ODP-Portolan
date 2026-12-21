@@ -1,0 +1,143 @@
+{
+  "type": "Collection",
+  "id": "riparian_buffers_se_pa_2000",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "Riparian Forest Buffers, SE Pennsylvania (2000)",
+  "description": "Areas of stream bank sections (including main stem, tributaries and small head water streams) lacking a riparian buffer, or vegetated strip that protects from the impact of adjacent land uses.\n\nSource: [Riparian Forest Buffers, SE Pennsylvania](https://opendataphilly.org/datasets/riparian-buffers/) on OpenDataPhilly.",
+  "keywords": [
+    "Environment"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "Heritage Conservancy",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://heritageconservancy.org/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Environment"
+    },
+    {
+      "rel": "license",
+      "href": "https://opendataphilly.org/datasets/riparian-buffers/",
+      "title": "No license stated. Listed on OpenDataPhilly"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://mapservices.pasda.psu.edu/server/rest/services/pasda/HeritageConservancy/MapServer/0",
+      "type": "text/html",
+      "title": "Source ArcGIS layer: HeritageConservancy"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/riparian-buffers/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/riparian_buffers_se_pa_2000/riparian_buffers_se_pa_2000.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "riparian_buffers_se_pa_2000"
+      ]
+    }
+  ],
+  "assets": {
+    "riparian_buffers_se_pa_2000": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/riparian_buffers_se_pa_2000/riparian_buffers_se_pa_2000.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Riparian Forest Buffers, SE Pennsylvania (2000)",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "riparian_buffers_se_pa_2000-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/riparian_buffers_se_pa_2000/riparian_buffers_se_pa_2000.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "riparian_buffers_se_pa_2000 (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "riparian_buffers_se_pa_2000"
+  ]
+}

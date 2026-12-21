@@ -479,6 +479,22 @@ below are tables with no geometry and no PMTiles.
 | `valet_parking_locations` | `transportation/valet_parking_locations` | None | Where were valet parking locations? |
 | `fatal_crashes` | `transportation/fatal_crashes` | Point | Where and when did fatal crashes happen? |
 | `residential_parking_permit_blocks` | `transportation/residential_parking_permit_blocks` | Point | Which blocks are in residential permit parking districts? |
+| `enterprise_zones_2012` | `economy/enterprise_zones_2012` | Polygon | Where were the City's enterprise zones? |
+| `pa_school_districts` | `boundaries/pa_school_districts` | Polygon | Which Pennsylvania school district is a place in? |
+| `fema_flood_hazard_zones_pa` | `environment/fema_flood_hazard_zones_pa` | Polygon | Which flood hazard zone is a place in? |
+| `pa_tornadoes_1950_2004` | `environment/pa_tornadoes_1950_2004` | Point | Where did tornadoes touch down in Pennsylvania? |
+| `riparian_buffers_se_pa_2000` | `environment/riparian_buffers_se_pa_2000` | Line | Which stream banks in southeastern Pennsylvania lacked a forest buffer in 2000? |
+| `riparian_buffer_assessment_2012` | `environment/riparian_buffer_assessment_2012` | Line | Which stream banks in Philadelphia, Bucks and Montgomery lacked a forest buffer in 2012? |
+| `pa_at_grade_intersections` | `transportation/pa_at_grade_intersections` | Point | Where are the at-grade intersections on Pennsylvania roads? |
+| `pa_bridges` | `transportation/pa_bridges` | Point | Where are Pennsylvania's bridges, and what condition are they in? |
+| `pa_interstate_mile_markers` | `transportation/pa_interstate_mile_markers` | Point | Where are the mile markers on Pennsylvania interstates? |
+| `pa_rail_lines` | `transportation/pa_rail_lines` | Line | Where are Pennsylvania's rail lines? |
+| `pa_railroad_crossings` | `transportation/pa_railroad_crossings` | Point | Where do roads cross rail lines in Pennsylvania? |
+| `pa_state_roads` | `transportation/pa_state_roads` | Line | Which roads does the state own and maintain? |
+| `pa_state_roads_administrative` | `transportation/pa_state_roads_administrative` | Line | How are state roads split into administrative segments? |
+| `pa_traffic_counts` | `transportation/pa_traffic_counts` | Line | How much traffic does a state road carry? |
+| `pa_tip_lines` | `transportation/pa_tip_lines` | Line | Which road projects are planned along a corridor? |
+| `pa_tip_points` | `transportation/pa_tip_points` | Point | Which transportation projects are planned at a location? |
 
 A collection's files sit under its path: `<path>/<collection>.parquet`.
 

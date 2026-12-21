@@ -25,18 +25,18 @@ own route. A dataset is counted under its first category.
 | Arts / Culture / History | 19 | 6 | 0 | 0 | 0 | 0 | 13 |
 | Boundaries | 36 | 23 | 12 | 0 | 0 | 0 | 1 |
 | Budget / Finance | 13 | 10 | 0 | 0 | 3 | 0 | 0 |
-| Economy | 58 | 51 | 2 | 1 | 2 | 0 | 2 |
-| Education | 24 | 6 | 1 | 0 | 14 | 0 | 3 |
+| Economy | 58 | 52 | 1 | 1 | 2 | 0 | 2 |
+| Education | 24 | 7 | 0 | 0 | 14 | 0 | 3 |
 | Elections / Politics | 16 | 10 | 0 | 0 | 3 | 0 | 3 |
-| Environment | 79 | 59 | 7 | 0 | 3 | 5 | 5 |
+| Environment | 79 | 64 | 2 | 0 | 3 | 5 | 5 |
 | Food | 3 | 2 | 0 | 0 | 0 | 0 | 1 |
 | Health / Human Services | 54 | 50 | 0 | 0 | 0 | 0 | 4 |
 | Parks / Recreation | 13 | 9 | 2 | 0 | 0 | 1 | 1 |
 | Planning / Zoning | 35 | 31 | 3 | 0 | 0 | 0 | 1 |
 | Public Safety | 45 | 26 | 13 | 0 | 1 | 0 | 5 |
 | Real Estate / Land Records | 13 | 6 | 1 | 0 | 0 | 0 | 6 |
-| Transportation | 61 | 25 | 11 | 1 | 10 | 0 | 14 |
-| **All** | **469** | **314** | **52** | **2** | **36** | **6** | **59** |
+| Transportation | 61 | 34 | 2 | 1 | 10 | 0 | 14 |
+| **All** | **469** | **330** | **36** | **2** | **36** | **6** | **59** |
 
 ## Route: arcgis
 
@@ -54,16 +54,9 @@ own route. A dataset is counted under its first category.
 | Boundaries | [Chester County State Senate Districts](https://opendataphilly.org/datasets/chester-cty-state-senate-districts/) | Chester County GIS | Hub item 27effbf3c74846d1a10caf19ef086b8b_0 | 2026-12-17 |
 | Boundaries | [Chester County US Congressional Districts](https://opendataphilly.org/datasets/chester-cty-us-congressional-districts/) | Chester County GIS | Hub item 385e151292ce4821b65bd16e55063ccc_0 | 2026-12-17 |
 | Boundaries | [Chester County Zip Codes](https://opendataphilly.org/datasets/chester-cty-zipcodes/) | Chester County GIS | Hub item 98861f4883634b28a2dbe95e41f6deaf_0 | 2026-12-17 |
-| Economy | [Enterprise Zones](https://opendataphilly.org/datasets/enterprise-zones/) | City of Philadelphia | CityPhilly | 2026-12-20 |
 | Economy | [Health of the City, Philadelphia Department of Public Health](https://opendataphilly.org/datasets/health-of-the-city/) | City of Philadelphia | health_of_the_city | 2026-12-13 |
-| Education | [PA School Districts](https://opendataphilly.org/datasets/pa-dot-school-districts/) | PA Department of Transportation | PennDOT | 2026-12-20 |
 | Environment | [Chester County FEMA 100 Year Flood Zones](https://opendataphilly.org/datasets/chester-cty-fema-100-year-flood-zones/) | Chester County GIS | Hub item 053eb2545cff4487b515602cb6b289cf_0 | 2026-12-17 |
-| Environment | [Flood Hazard Zone Layer](https://opendataphilly.org/datasets/fema-flood-hazard-zone-layer/) | Federal Insurance and Mitigation Administration (FEMA) | FEMA_NationalFloodHazardLayer_PA | 2026-12-20 |
-| Environment | [Impervious Surfaces](https://opendataphilly.org/datasets/impervious-surfaces/) | City of Philadelphia | CityPhilly | 2026-12-20 |
-| Environment | [PA Drain Pipes](https://opendataphilly.org/datasets/pa-dot-drain-pipes/) | PA Department of Transportation | PennDOT | 2026-12-20 |
 | Environment | [PA Soil Survey](https://opendataphilly.org/datasets/pa-nrcs-soil-survey/) | Natural Resources Conservation Service | Soils_PA | 2026-12-20 |
-| Environment | [PA Tornadoes, 1950-2004](https://opendataphilly.org/datasets/pa-noaa-tornadoes-1950-2004/) | Storm Prediction Center | NationalWeatherService | 2026-12-20 |
-| Environment | [Riparian Buffers](https://opendataphilly.org/datasets/riparian-buffers/) | Heritage Conservancy | HeritageConservancy | 2026-12-20 |
 | Parks / Recreation | [Chester County Existing Surfaced Trails](https://opendataphilly.org/datasets/chester-cty-existing-surfaced-trails/) | Chester County GIS | Hub item 50a68bfab71c4ac08eafca413816a802_0 | 2026-12-17 |
 | Parks / Recreation | [Chester County Municipal Recreation](https://opendataphilly.org/datasets/chester-cty-municipal-recreation/) | Chester County GIS | Hub item 60e0672bfaa34ab599cbff96bd85ffcb_0 | 2026-12-17 |
 | Planning / Zoning | [2010 Urbanized Areas Around Chester County PA](https://opendataphilly.org/datasets/chester-cty-2010urbanizedareasaroundchestercountypa/) | Chester County GIS | Hub item 0e728b7df59c40d9a8160ee8cb9cbd1c_0 | 2026-12-17 |
@@ -85,15 +78,6 @@ own route. A dataset is counted under its first category.
 | Real Estate / Land Records | [Chester County Parcel Frontage Dimensions](https://opendataphilly.org/datasets/chester-cty-parcelfrontagedimensions/) | Chester County GIS | Hub item 00e4a029de36401187e4fc860c1a8414_0 | 2026-12-17 |
 | Transportation | [Chester County Bridges](https://opendataphilly.org/datasets/chester-cty-bridges/) | Chester County GIS | Hub item c5ad0440c4a2404fab64c8a44abecef2_0 | 2026-12-17 |
 | Transportation | [Chester County Railroad Lines](https://opendataphilly.org/datasets/chester-cty-railroad-lines/) | Chester County GIS | Hub item d43c3672eef54e0fa6fbc388ebb2a6ed_0 | 2026-12-17 |
-| Transportation | [PA At-Grade Intersections](https://opendataphilly.org/datasets/pa-dot-at-grade-intersections/) | PA Department of Transportation | PennDOT | 2026-12-20 |
-| Transportation | [PA Bridges](https://opendataphilly.org/datasets/pa-dot-bridges/) | PA Department of Transportation | PennDOT | 2026-12-20 |
-| Transportation | [PA Interstate Mile Markers](https://opendataphilly.org/datasets/pa-dot-interstate-mile-markers/) | PA Department of Transportation | PennDOT | 2026-12-20 |
-| Transportation | [PA Local Roads](https://opendataphilly.org/datasets/pa-dot-local-roads/) | PA Department of Transportation | PennDOT | 2026-12-20 |
-| Transportation | [PA Rail Lines](https://opendataphilly.org/datasets/pa-dot-rail-lines/) | PA Department of Transportation | PennDOT | 2026-12-20 |
-| Transportation | [PA Railroad Crossings](https://opendataphilly.org/datasets/pa-dot-railroad-crossings/) | PA Department of Transportation | PennDOT | 2026-12-20 |
-| Transportation | [PA State Roads](https://opendataphilly.org/datasets/pa-dot-state-roads/) | PA Department of Transportation | PennDOT | 2026-12-20 |
-| Transportation | [PA Traffic Counts](https://opendataphilly.org/datasets/pa-dot-traffic-counts/) | PA Department of Transportation | PennDOT | 2026-12-20 |
-| Transportation | [PA Transportation Improvement Projects](https://opendataphilly.org/datasets/pa-dot-transportation-improvement-projects/) | PA Department of Transportation | PennDOT | 2026-12-20 |
 
 ## Route: carto
 

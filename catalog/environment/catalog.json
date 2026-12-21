@@ -703,6 +703,30 @@
       "href": "./ppr_tennis_courts/collection.json",
       "type": "application/json",
       "title": "PPR Tennis Courts"
+    },
+    {
+      "rel": "child",
+      "href": "./fema_flood_hazard_zones_pa/collection.json",
+      "type": "application/json",
+      "title": "Flood Hazard Zone Layer (Pennsylvania)"
+    },
+    {
+      "rel": "child",
+      "href": "./pa_tornadoes_1950_2004/collection.json",
+      "type": "application/json",
+      "title": "PA Tornadoes, 1950-2004"
+    },
+    {
+      "rel": "child",
+      "href": "./riparian_buffers_se_pa_2000/collection.json",
+      "type": "application/json",
+      "title": "Riparian Forest Buffers, SE Pennsylvania (2000)"
+    },
+    {
+      "rel": "child",
+      "href": "./riparian_buffer_assessment_2012/collection.json",
+      "type": "application/json",
+      "title": "Riparian Forest Buffer Assessment (2012)"
     }
   ],
   "updated": "2026-12-21T03:28:56Z"

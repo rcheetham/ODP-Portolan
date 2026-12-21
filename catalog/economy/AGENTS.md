@@ -56,3 +56,4 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [Economic Opportunity Plans (OHCD and PIDC)](eop_ohcd_pidc/README.md) | `eop_ohcd_pidc` | [AGENTS.md](eop_ohcd_pidc/AGENTS.md) |
 | [Economic Opportunity Plans (Private and Nonprofit)](eop_private_np/README.md) | `eop_private_np` | [AGENTS.md](eop_private_np/AGENTS.md) |
 | [OEO Registry of Certified Minority/Women/Disable Owned Business Enterprises](oeo_registry/README.md) | `oeo_registry` | [AGENTS.md](oeo_registry/AGENTS.md) |
+| [Philadelphia Enterprise Zones](enterprise_zones_2012/README.md) | `enterprise_zones_2012` | [AGENTS.md](enterprise_zones_2012/AGENTS.md) |

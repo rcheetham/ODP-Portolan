@@ -46,5 +46,6 @@ Political, administrative and census boundaries: city limits, council districts 
 | [Parks & Recreation Districts (2011)](ppr_districts_2011/README.md) | `ppr_districts_2011` | [AGENTS.md](ppr_districts_2011/AGENTS.md) |
 | [PA Municipality Boundaries](pa_municipalities/README.md) | `pa_municipalities` | [AGENTS.md](pa_municipalities/AGENTS.md) |
 | [Philadelphia Neighborhoods](philadelphia_neighborhoods/README.md) | `philadelphia_neighborhoods` | [AGENTS.md](philadelphia_neighborhoods/AGENTS.md) |
+| [PA School Districts](pa_school_districts/README.md) | `pa_school_districts` | [AGENTS.md](pa_school_districts/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

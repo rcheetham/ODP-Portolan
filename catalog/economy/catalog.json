@@ -343,6 +343,12 @@
       "href": "./oeo_registry/collection.json",
       "type": "application/json",
       "title": "OEO Registry of Certified Minority/Women/Disable Owned Business Enterprises"
+    },
+    {
+      "rel": "child",
+      "href": "./enterprise_zones_2012/collection.json",
+      "type": "application/json",
+      "title": "Philadelphia Enterprise Zones"
     }
   ],
   "updated": "2026-12-21T03:28:56Z"

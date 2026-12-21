@@ -116,3 +116,7 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [Recycling and Donations Resources](recycling_and_donations/README.md) | `recycling_and_donations` | [AGENTS.md](recycling_and_donations/AGENTS.md) |
 | [Retrofitted Homes](retrofitted_homes/README.md) | `retrofitted_homes` | [AGENTS.md](retrofitted_homes/AGENTS.md) |
 | [PPR Tennis Courts](ppr_tennis_courts/README.md) | `ppr_tennis_courts` | [AGENTS.md](ppr_tennis_courts/AGENTS.md) |
+| [Flood Hazard Zone Layer (Pennsylvania)](fema_flood_hazard_zones_pa/README.md) | `fema_flood_hazard_zones_pa` | [AGENTS.md](fema_flood_hazard_zones_pa/AGENTS.md) |
+| [PA Tornadoes, 1950-2004](pa_tornadoes_1950_2004/README.md) | `pa_tornadoes_1950_2004` | [AGENTS.md](pa_tornadoes_1950_2004/AGENTS.md) |
+| [Riparian Forest Buffers, SE Pennsylvania (2000)](riparian_buffers_se_pa_2000/README.md) | `riparian_buffers_se_pa_2000` | [AGENTS.md](riparian_buffers_se_pa_2000/AGENTS.md) |
+| [Riparian Forest Buffer Assessment (2012)](riparian_buffer_assessment_2012/README.md) | `riparian_buffer_assessment_2012` | [AGENTS.md](riparian_buffer_assessment_2012/AGENTS.md) |

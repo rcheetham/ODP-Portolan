@@ -283,6 +283,12 @@
       "href": "./philadelphia_neighborhoods/collection.json",
       "type": "application/json",
       "title": "Philadelphia Neighborhoods"
+    },
+    {
+      "rel": "child",
+      "href": "./pa_school_districts/collection.json",
+      "type": "application/json",
+      "title": "PA School Districts"
     }
   ],
   "updated": "2026-12-20T23:58:05Z"
