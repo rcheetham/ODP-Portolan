@@ -428,6 +428,32 @@ below are tables with no geometry and no PMTiles.
 | `police_complaints_2018_07` | `public_safety/police_complaints_2018_07` | None | Which complaints against police did the City publish in July 2018? |
 | `police_complaint_findings_2018_07` | `public_safety/police_complaint_findings_2018_07` | None | What findings and discipline followed each complaint in the July 2018 data? |
 | `police_complaint_complainants_2018_07` | `public_safety/police_complaint_complainants_2018_07` | None | Who filed the complaints in the July 2018 data? |
+| `percent_for_art_public` | `arts_culture_history/percent_for_art_public` | Polygon | Where are the Percent for Art works? |
+| `historicdistricts_local` | `arts_culture_history/historicdistricts_local` | Polygon | Which local historic district is a place in? |
+| `historic_sites_philreg` | `arts_culture_history/historic_sites_philreg` | Polygon | Is a property on the Philadelphia Register of Historic Places? |
+| `operating_budget_fy_2015_adopted` | `economy/operating_budget_fy_2015_adopted` | None | How was the FY2015 adopted budget spread across departments? |
+| `operating_budget_fy_2015_current_estimate` | `economy/operating_budget_fy_2015_current_estimate` | None | What was the current estimate of FY2015 spending by department? |
+| `operating_budget_fy_2016_adopted` | `economy/operating_budget_fy_2016_adopted` | None | How was the FY2016 adopted budget spread across departments? |
+| `operating_budget_fy_2016_proposed` | `economy/operating_budget_fy_2016_proposed` | None | What did the FY2016 proposed budget give each department? |
+| `operating_budget_fy_2017_proposed` | `economy/operating_budget_fy_2017_proposed` | None | What did the FY2017 proposed budget give each department? |
+| `operating_budget_fy_2018_proposed` | `economy/operating_budget_fy_2018_proposed` | None | What did the FY2018 proposed budget give each department? |
+| `operating_budget_fy_2019_proposed` | `economy/operating_budget_fy_2019_proposed` | None | What did the FY2019 proposed budget give each department? |
+| `registered_local_businesses` | `economy/registered_local_businesses` | None | Which businesses are registered with the City as local businesses? |
+| `hr_job_class` | `economy/hr_job_class` | None | What civil service job classes does the City have? |
+| `hr_pay_range` | `economy/hr_pay_range` | None | What is the pay range of a civil service pay grade? |
+| `homes_saved` | `property/homes_saved` | None | How many homes did the foreclosure prevention program save? |
+| `beverage_tax_registration_data` | `economy/beverage_tax_registration_data` | None | Which distributors and dealers are registered for the beverage tax? |
+| `hr_residency_waiver` | `economy/hr_residency_waiver` | None | Which City positions received a residency waiver? |
+| `covid_cases_by_age` | `health_human_services/covid_cases_by_age` | None | How were COVID cases spread across age groups? |
+| `covid_cases_by_date` | `health_human_services/covid_cases_by_date` | None | How many COVID tests and cases were there each day? |
+| `covid_cases_by_outcome` | `health_human_services/covid_cases_by_outcome` | None | How many COVID cases led to hospitalization or death? |
+| `covid_cases_by_race` | `health_human_services/covid_cases_by_race` | None | How were COVID cases spread across race and ethnicity? |
+| `covid_cases_by_sex` | `health_human_services/covid_cases_by_sex` | None | How were COVID cases spread by sex? |
+| `covid_cases_by_zip` | `health_human_services/covid_cases_by_zip` | None | How many COVID cases did each ZIP code have? |
+| `covid_vaccine_totals` | `health_human_services/covid_vaccine_totals` | None | How many people received a COVID vaccine? |
+| `covid_vaccines_by_age` | `health_human_services/covid_vaccines_by_age` | None | How were COVID vaccinations spread across age groups? |
+| `covid_vaccines_by_census_tract` | `health_human_services/covid_vaccines_by_census_tract` | Polygon | How many people in each census tract received a COVID vaccine? |
+| `covid_vaccines_by_race` | `health_human_services/covid_vaccines_by_race` | None | How were COVID vaccinations spread across race and ethnicity? |
 
 A collection's files sit under its path: `<path>/<collection>.parquet`.
 

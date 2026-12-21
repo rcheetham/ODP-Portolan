@@ -1,0 +1,113 @@
+{
+  "type": "Collection",
+  "id": "operating_budget_fy_2017_proposed",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "title": "City Operating Budget (FY2017 Proposed)",
+  "description": "Proposed, adopted, and estimated operating budgets for City of Philadelphia government. The City's Fiscal Year begins July 1st and ends June 30th. This collection mirrors the `operating_budget_fy_2017_proposed` table of the dataset.\n\nSource: [City Operating Budget](https://opendataphilly.org/datasets/city-operating-budget/) on OpenDataPhilly.",
+  "keywords": [
+    "Budget / Finance"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Economy"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://phl.carto.com/api/v2/sql?q=SELECT%20*%20FROM%20operating_budget_fy_2017_proposed",
+      "type": "text/html",
+      "title": "Source Carto table: operating_budget_fy_2017_proposed"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/city-operating-budget/",
+      "type": "text/html",
+      "title": "Original source"
+    }
+  ],
+  "assets": {
+    "operating_budget_fy_2017_proposed": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/operating_budget_fy_2017_proposed/operating_budget_fy_2017_proposed.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "City Operating Budget (FY2017 Proposed)",
+      "roles": [
+        "data"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  }
+}

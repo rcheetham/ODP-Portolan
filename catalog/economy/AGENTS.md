@@ -40,3 +40,15 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [Commerce Safety and Emergency Grants by Hex Bin](hex_commerce_safety_grants/README.md) | `hex_commerce_safety_grants` | [AGENTS.md](hex_commerce_safety_grants/AGENTS.md) |
 | [Licenses and Inspections Commercial Activity Licenses](li_com_act_licenses/README.md) | `li_com_act_licenses` | [AGENTS.md](li_com_act_licenses/AGENTS.md) |
 | [City Employee Earnings](city_employee_earnings/README.md) | `city_employee_earnings` | [AGENTS.md](city_employee_earnings/AGENTS.md) |
+| [City Operating Budget (FY2015 Adopted)](operating_budget_fy_2015_adopted/README.md) | `operating_budget_fy_2015_adopted` | [AGENTS.md](operating_budget_fy_2015_adopted/AGENTS.md) |
+| [City Operating Budget (FY2015 Current Estimate)](operating_budget_fy_2015_current_estimate/README.md) | `operating_budget_fy_2015_current_estimate` | [AGENTS.md](operating_budget_fy_2015_current_estimate/AGENTS.md) |
+| [City Operating Budget (FY2016 Adopted)](operating_budget_fy_2016_adopted/README.md) | `operating_budget_fy_2016_adopted` | [AGENTS.md](operating_budget_fy_2016_adopted/AGENTS.md) |
+| [City Operating Budget (FY2016 Proposed)](operating_budget_fy_2016_proposed/README.md) | `operating_budget_fy_2016_proposed` | [AGENTS.md](operating_budget_fy_2016_proposed/AGENTS.md) |
+| [City Operating Budget (FY2017 Proposed)](operating_budget_fy_2017_proposed/README.md) | `operating_budget_fy_2017_proposed` | [AGENTS.md](operating_budget_fy_2017_proposed/AGENTS.md) |
+| [City Operating Budget (FY2018 Proposed)](operating_budget_fy_2018_proposed/README.md) | `operating_budget_fy_2018_proposed` | [AGENTS.md](operating_budget_fy_2018_proposed/AGENTS.md) |
+| [City Operating Budget (FY2019 Proposed)](operating_budget_fy_2019_proposed/README.md) | `operating_budget_fy_2019_proposed` | [AGENTS.md](operating_budget_fy_2019_proposed/AGENTS.md) |
+| [City-Registered Local Businesses](registered_local_businesses/README.md) | `registered_local_businesses` | [AGENTS.md](registered_local_businesses/AGENTS.md) |
+| [Civil Service Positions Details (Job Classes)](hr_job_class/README.md) | `hr_job_class` | [AGENTS.md](hr_job_class/AGENTS.md) |
+| [Civil Service Positions Details (Pay Ranges)](hr_pay_range/README.md) | `hr_pay_range` | [AGENTS.md](hr_pay_range/AGENTS.md) |
+| [Philadelphia Beverage Tax Registered Distributors and Dealers](beverage_tax_registration_data/README.md) | `beverage_tax_registration_data` | [AGENTS.md](beverage_tax_registration_data/AGENTS.md) |
+| [Residency Waivers](hr_residency_waiver/README.md) | `hr_residency_waiver` | [AGENTS.md](hr_residency_waiver/AGENTS.md) |

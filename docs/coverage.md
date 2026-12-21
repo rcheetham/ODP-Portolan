@@ -22,10 +22,10 @@ own route. A dataset is counted under its first category.
 
 | Category | Datasets | mirrored | arcgis | carto | file | raster | none |
 |---|---|---|---|---|---|---|---|
-| Arts / Culture / History | 19 | 3 | 0 | 3 | 0 | 0 | 13 |
+| Arts / Culture / History | 19 | 6 | 0 | 0 | 0 | 0 | 13 |
 | Boundaries | 36 | 23 | 12 | 0 | 0 | 0 | 1 |
-| Budget / Finance | 13 | 4 | 0 | 6 | 3 | 0 | 0 |
-| Economy | 58 | 47 | 1 | 5 | 3 | 0 | 2 |
+| Budget / Finance | 13 | 10 | 0 | 0 | 3 | 0 | 0 |
+| Economy | 58 | 49 | 1 | 3 | 3 | 0 | 2 |
 | Education | 24 | 4 | 0 | 2 | 15 | 0 | 3 |
 | Elections / Politics | 16 | 9 | 0 | 1 | 3 | 0 | 3 |
 | Environment | 79 | 53 | 1 | 6 | 9 | 5 | 5 |
@@ -36,7 +36,7 @@ own route. A dataset is counted under its first category.
 | Public Safety | 45 | 24 | 13 | 2 | 1 | 0 | 5 |
 | Real Estate / Land Records | 13 | 5 | 1 | 1 | 0 | 0 | 6 |
 | Transportation | 61 | 22 | 2 | 4 | 19 | 0 | 14 |
-| **All** | **470** | **283** | **35** | **33** | **54** | **6** | **59** |
+| **All** | **470** | **294** | **35** | **22** | **54** | **6** | **59** |
 
 ## Route: arcgis
 
@@ -82,18 +82,7 @@ own route. A dataset is counted under its first category.
 
 | Category | Dataset | Publisher | Source | Record updated |
 |---|---|---|---|---|
-| Arts / Culture / History | [Percent for Art Locations](https://opendataphilly.org/datasets/percent-for-art-locations/) | City of Philadelphia | percent_for_art_public | 2026-12-13 |
-| Arts / Culture / History | [Philadelphia Registered Historic Districts](https://opendataphilly.org/datasets/philadelphia-registered-historic-districts/) | City of Philadelphia | historicdistricts_local | 2026-12-15 |
-| Arts / Culture / History | [Philadelphia Registered Historic Properties](https://opendataphilly.org/datasets/philadelphia-registered-historic-properties/) | City of Philadelphia | historic_sites_philreg | 2026-12-15 |
-| Budget / Finance | [City Operating Budget](https://opendataphilly.org/datasets/city-operating-budget/) | City of Philadelphia | operating_budget_fy_2015_adopted, operating_budget_fy_2015_current_estimate, operating_budget_fy_2016_adopted, operating_budget_fy_2016_proposed, operating_budget_fy_2017_proposed, operating_budget_fy_2018_proposed, operating_budget_fy_2019_proposed | 2026-12-17 |
-| Budget / Finance | [City-Registered Local Businesses](https://opendataphilly.org/datasets/city-registered-local-businesses/) | City of Philadelphia | registered_local_businesses | 2026-12-17 |
-| Budget / Finance | [Civil Service Positions Details](https://opendataphilly.org/datasets/civil-service-positions-details/) | City of Philadelphia | hr_job_class, hr_pay_range | 2026-12-13 |
-| Budget / Finance | [Homes Saved](https://opendataphilly.org/datasets/homes-saved/) | City of Philadelphia | homes_saved | 2026-12-13 |
-| Budget / Finance | [Philadelphia Beverage Tax Registered Distributors and Dealers](https://opendataphilly.org/datasets/philadelphia-beverage-tax-registered-distributors-and-dealers/) | City of Philadelphia | beverage_tax_registration_data | 2026-12-15 |
-| Budget / Finance | [Residency Waivers](https://opendataphilly.org/datasets/residency-waivers/) | City of Philadelphia | hr_residency_waiver | 2026-12-13 |
 | Economy | [Business Technical Support Resources](https://opendataphilly.org/datasets/business-technical-support-resources/) | City of Philadelphia | business_technical_support | 2026-12-13 |
-| Economy | [COVID Tests and Cases](https://opendataphilly.org/datasets/covid-tests-and-cases/) | City of Philadelphia | covid_cases_by_age, covid_cases_by_date, covid_cases_by_outcome, covid_cases_by_race, covid_cases_by_sex, covid_cases_by_zip | 2026-12-13 |
-| Economy | [COVID-19 Vaccinations](https://opendataphilly.org/datasets/covid-19-vaccinations/) | City of Philadelphia | covid_vaccine_totals, covid_vaccines_by_age, covid_vaccines_by_census_tract, covid_vaccines_by_date, covid_vaccines_by_race, covid_vaccines_by_sex, covid_vaccines_by_zip, covid_vaccines_by_zip_date | 2026-12-13 |
 | Economy | [Economic Opportunity Plans](https://opendataphilly.org/datasets/economic-opportunity-plans/) | City of Philadelphia | eop_avi_nonpubworks_pubprop_streets_water, eop_ohcd_pidc, eop_private_np | 2026-12-13 |
 | Economy | [OEO Registry of Certified Minority/Women/Disable Owned Business Enterprises](https://opendataphilly.org/datasets/oeo-registry-of-certified-minoritywomendisable-owned-business-enterprises/) | City of Philadelphia | oeo_registry | 2026-12-13 |
 | Education | [Philadelphia Child Blood Lead Levels](https://opendataphilly.org/datasets/philadelphia-child-blood-lead-levels/) | City of Philadelphia | child_blood_lead_levels_by_ct, child_blood_lead_levels_by_zip | 2026-12-17 |

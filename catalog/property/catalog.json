@@ -187,6 +187,12 @@
       "href": "./land_bank_properties/collection.json",
       "type": "application/json",
       "title": "Philadelphia Land Bank Properties"
+    },
+    {
+      "rel": "child",
+      "href": "./homes_saved/collection.json",
+      "type": "application/json",
+      "title": "Homes Saved"
     }
   ],
   "updated": "2026-12-20T23:58:05Z"

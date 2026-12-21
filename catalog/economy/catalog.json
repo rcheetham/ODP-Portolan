@@ -247,6 +247,78 @@
       "href": "./city_employee_earnings/collection.json",
       "type": "application/json",
       "title": "City Employee Earnings"
+    },
+    {
+      "rel": "child",
+      "href": "./operating_budget_fy_2015_adopted/collection.json",
+      "type": "application/json",
+      "title": "City Operating Budget (FY2015 Adopted)"
+    },
+    {
+      "rel": "child",
+      "href": "./operating_budget_fy_2015_current_estimate/collection.json",
+      "type": "application/json",
+      "title": "City Operating Budget (FY2015 Current Estimate)"
+    },
+    {
+      "rel": "child",
+      "href": "./operating_budget_fy_2016_adopted/collection.json",
+      "type": "application/json",
+      "title": "City Operating Budget (FY2016 Adopted)"
+    },
+    {
+      "rel": "child",
+      "href": "./operating_budget_fy_2016_proposed/collection.json",
+      "type": "application/json",
+      "title": "City Operating Budget (FY2016 Proposed)"
+    },
+    {
+      "rel": "child",
+      "href": "./operating_budget_fy_2017_proposed/collection.json",
+      "type": "application/json",
+      "title": "City Operating Budget (FY2017 Proposed)"
+    },
+    {
+      "rel": "child",
+      "href": "./operating_budget_fy_2018_proposed/collection.json",
+      "type": "application/json",
+      "title": "City Operating Budget (FY2018 Proposed)"
+    },
+    {
+      "rel": "child",
+      "href": "./operating_budget_fy_2019_proposed/collection.json",
+      "type": "application/json",
+      "title": "City Operating Budget (FY2019 Proposed)"
+    },
+    {
+      "rel": "child",
+      "href": "./registered_local_businesses/collection.json",
+      "type": "application/json",
+      "title": "City-Registered Local Businesses"
+    },
+    {
+      "rel": "child",
+      "href": "./hr_job_class/collection.json",
+      "type": "application/json",
+      "title": "Civil Service Positions Details (Job Classes)"
+    },
+    {
+      "rel": "child",
+      "href": "./hr_pay_range/collection.json",
+      "type": "application/json",
+      "title": "Civil Service Positions Details (Pay Ranges)"
+    },
+    {
+      "rel": "child",
+      "href": "./beverage_tax_registration_data/collection.json",
+      "type": "application/json",
+      "title": "Philadelphia Beverage Tax Registered Distributors and Dealers"
+    },
+    {
+      "rel": "child",
+      "href": "./hr_residency_waiver/collection.json",
+      "type": "application/json",
+      "title": "Residency Waivers"
     }
   ],
   "updated": "2026-12-19T17:48:28Z"

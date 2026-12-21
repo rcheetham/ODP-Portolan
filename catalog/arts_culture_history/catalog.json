@@ -73,6 +73,24 @@
       "href": "./monument_lab_2015/collection.json",
       "type": "application/json",
       "title": "Speculative Monuments for Philadelphia: 2015 Discovery Phase"
+    },
+    {
+      "rel": "child",
+      "href": "./percent_for_art_public/collection.json",
+      "type": "application/json",
+      "title": "Percent for Art Locations"
+    },
+    {
+      "rel": "child",
+      "href": "./historicdistricts_local/collection.json",
+      "type": "application/json",
+      "title": "Philadelphia Registered Historic Districts"
+    },
+    {
+      "rel": "child",
+      "href": "./historic_sites_philreg/collection.json",
+      "type": "application/json",
+      "title": "Philadelphia Registered Historic Properties"
     }
   ],
   "updated": "2026-12-20T23:58:05Z"

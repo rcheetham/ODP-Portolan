@@ -149,6 +149,15 @@
       "frequency_source": "https://opendataphilly.org/datasets/arterial-streets/",
       "min_days": 7
     },
+    "beverage_tax_registration_data": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/philadelphia-beverage-tax-registered-distributors-and-dealers/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "beverage_tax_registration_data",
+      "geojson": true
+    },
     "big_belly_baskets": {
       "service": "WasteBaskets_Big_Belly",
       "kind": "layer",
@@ -632,6 +641,60 @@
       "frequency_source": "https://opendataphilly.org/datasets/covid-19-test-sites/",
       "min_days": 7
     },
+    "covid_cases_by_age": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/covid-tests-and-cases/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "covid_cases_by_age",
+      "geojson": true
+    },
+    "covid_cases_by_date": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/covid-tests-and-cases/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "covid_cases_by_date",
+      "geojson": true
+    },
+    "covid_cases_by_outcome": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/covid-tests-and-cases/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "covid_cases_by_outcome",
+      "geojson": true
+    },
+    "covid_cases_by_race": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/covid-tests-and-cases/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "covid_cases_by_race",
+      "geojson": true
+    },
+    "covid_cases_by_sex": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/covid-tests-and-cases/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "covid_cases_by_sex",
+      "geojson": true
+    },
+    "covid_cases_by_zip": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/covid-tests-and-cases/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "covid_cases_by_zip",
+      "geojson": true
+    },
     "covid_deaths_by_week": {
       "service": "covid_deaths_by_week",
       "kind": "table",
@@ -645,6 +708,41 @@
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/covid-hospitalizations/",
       "min_days": 7
+    },
+    "covid_vaccine_totals": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/covid-19-vaccinations/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "covid_vaccine_totals",
+      "geojson": true
+    },
+    "covid_vaccines_by_age": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/covid-19-vaccinations/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "covid_vaccines_by_age",
+      "geojson": true
+    },
+    "covid_vaccines_by_census_tract": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/covid-19-vaccinations/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "covid_vaccines_by_census_tract"
+    },
+    "covid_vaccines_by_race": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/covid-19-vaccinations/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "covid_vaccines_by_race",
+      "geojson": true
     },
     "crashes_2016_2020": {
       "service": "COLLISION_CRASH_2016_2020",
@@ -1143,6 +1241,14 @@
         "extent": true
       }
     },
+    "historic_sites_philreg": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/philadelphia-registered-historic-properties/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "historic_sites_philreg"
+    },
     "historic_streams_arc": {
       "service": "HistoricStreams_Arc",
       "kind": "layer",
@@ -1204,12 +1310,29 @@
       "source": "file",
       "url": "https://raw.githubusercontent.com/opendataphilly/odp-data-storage/master/philadelphia-zoning/zoning-overlay-philadelphia-2012-08.zip"
     },
+    "historicdistricts_local": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/philadelphia-registered-historic-districts/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "historicdistricts_local"
+    },
     "hiv_testing_sites": {
       "service": "HIV_TESTING_SITES",
       "kind": "layer",
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/hiv-testing-sites/",
       "min_days": 7
+    },
+    "homes_saved": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/homes-saved/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "homes_saved",
+      "geojson": true
     },
     "hospitals": {
       "service": "Hospitals",
@@ -1231,6 +1354,33 @@
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/housing-counseling-agencies/",
       "min_days": 7
+    },
+    "hr_job_class": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/civil-service-positions-details/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "hr_job_class",
+      "geojson": true
+    },
+    "hr_pay_range": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/civil-service-positions-details/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "hr_pay_range",
+      "geojson": true
+    },
+    "hr_residency_waiver": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/residency-waivers/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "hr_residency_waiver",
+      "geojson": true
     },
     "hydrographic_features_arc": {
       "service": "Hydrographic_Features_Arc",
@@ -1765,6 +1915,69 @@
       "source": "carto",
       "table": "opa_properties_public"
     },
+    "operating_budget_fy_2015_adopted": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/city-operating-budget/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "operating_budget_fy_2015_adopted",
+      "geojson": true
+    },
+    "operating_budget_fy_2015_current_estimate": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/city-operating-budget/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "operating_budget_fy_2015_current_estimate",
+      "geojson": true
+    },
+    "operating_budget_fy_2016_adopted": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/city-operating-budget/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "operating_budget_fy_2016_adopted",
+      "geojson": true
+    },
+    "operating_budget_fy_2016_proposed": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/city-operating-budget/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "operating_budget_fy_2016_proposed",
+      "geojson": true
+    },
+    "operating_budget_fy_2017_proposed": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/city-operating-budget/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "operating_budget_fy_2017_proposed",
+      "geojson": true
+    },
+    "operating_budget_fy_2018_proposed": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/city-operating-budget/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "operating_budget_fy_2018_proposed",
+      "geojson": true
+    },
+    "operating_budget_fy_2019_proposed": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/city-operating-budget/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "operating_budget_fy_2019_proposed",
+      "geojson": true
+    },
     "ops_grant_awards": {
       "service": "ops_all_grant_awards_data",
       "kind": "layer",
@@ -2083,6 +2296,14 @@
       "min_days": 7,
       "source": "file",
       "url": "https://raw.githubusercontent.com/opendataphilly/odp-data-storage/master/pennypack-trails/pennypack-trails.geojson"
+    },
+    "percent_for_art_public": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/percent-for-art-locations/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "percent_for_art_public"
     },
     "philadelphia_neighborhoods": {
       "kind": "layer",
@@ -2650,6 +2871,15 @@
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/registered-community-gardens/",
       "min_days": 7
+    },
+    "registered_local_businesses": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/city-registered-local-businesses/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "registered_local_businesses",
+      "geojson": true
     },
     "residential_parking_permits_by_district": {
       "kind": "table",

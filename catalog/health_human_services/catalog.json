@@ -379,6 +379,66 @@
       "href": "./community_services/collection.json",
       "type": "application/json",
       "title": "Community Services"
+    },
+    {
+      "rel": "child",
+      "href": "./covid_cases_by_age/collection.json",
+      "type": "application/json",
+      "title": "COVID Tests and Cases (by Age)"
+    },
+    {
+      "rel": "child",
+      "href": "./covid_cases_by_date/collection.json",
+      "type": "application/json",
+      "title": "COVID Tests and Cases (by Date)"
+    },
+    {
+      "rel": "child",
+      "href": "./covid_cases_by_outcome/collection.json",
+      "type": "application/json",
+      "title": "COVID Tests and Cases (by Outcome)"
+    },
+    {
+      "rel": "child",
+      "href": "./covid_cases_by_race/collection.json",
+      "type": "application/json",
+      "title": "COVID Tests and Cases (by Race)"
+    },
+    {
+      "rel": "child",
+      "href": "./covid_cases_by_sex/collection.json",
+      "type": "application/json",
+      "title": "COVID Tests and Cases (by Sex)"
+    },
+    {
+      "rel": "child",
+      "href": "./covid_cases_by_zip/collection.json",
+      "type": "application/json",
+      "title": "COVID Tests and Cases (by ZIP Code)"
+    },
+    {
+      "rel": "child",
+      "href": "./covid_vaccine_totals/collection.json",
+      "type": "application/json",
+      "title": "COVID-19 Vaccinations (Totals)"
+    },
+    {
+      "rel": "child",
+      "href": "./covid_vaccines_by_age/collection.json",
+      "type": "application/json",
+      "title": "COVID-19 Vaccinations (by Age)"
+    },
+    {
+      "rel": "child",
+      "href": "./covid_vaccines_by_census_tract/collection.json",
+      "type": "application/json",
+      "title": "COVID-19 Vaccinations (by Census Tract)"
+    },
+    {
+      "rel": "child",
+      "href": "./covid_vaccines_by_race/collection.json",
+      "type": "application/json",
+      "title": "COVID-19 Vaccinations (by Race)"
     }
   ],
   "updated": "2026-12-20T23:58:05Z"

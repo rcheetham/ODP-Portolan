@@ -62,3 +62,13 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [Community Health Assessment 2017: Citywide Over Time](cha_2017_citywide_over_time/README.md) | `cha_2017_citywide_over_time` | [AGENTS.md](cha_2017_citywide_over_time/AGENTS.md) |
 | [Community Health Assessment 2017: Ten Largest US Cities](cha_2017_top_10_cities/README.md) | `cha_2017_top_10_cities` | [AGENTS.md](cha_2017_top_10_cities/AGENTS.md) |
 | [Community Services](community_services/README.md) | `community_services` | [AGENTS.md](community_services/AGENTS.md) |
+| [COVID Tests and Cases (by Age)](covid_cases_by_age/README.md) | `covid_cases_by_age` | [AGENTS.md](covid_cases_by_age/AGENTS.md) |
+| [COVID Tests and Cases (by Date)](covid_cases_by_date/README.md) | `covid_cases_by_date` | [AGENTS.md](covid_cases_by_date/AGENTS.md) |
+| [COVID Tests and Cases (by Outcome)](covid_cases_by_outcome/README.md) | `covid_cases_by_outcome` | [AGENTS.md](covid_cases_by_outcome/AGENTS.md) |
+| [COVID Tests and Cases (by Race)](covid_cases_by_race/README.md) | `covid_cases_by_race` | [AGENTS.md](covid_cases_by_race/AGENTS.md) |
+| [COVID Tests and Cases (by Sex)](covid_cases_by_sex/README.md) | `covid_cases_by_sex` | [AGENTS.md](covid_cases_by_sex/AGENTS.md) |
+| [COVID Tests and Cases (by ZIP Code)](covid_cases_by_zip/README.md) | `covid_cases_by_zip` | [AGENTS.md](covid_cases_by_zip/AGENTS.md) |
+| [COVID-19 Vaccinations (Totals)](covid_vaccine_totals/README.md) | `covid_vaccine_totals` | [AGENTS.md](covid_vaccine_totals/AGENTS.md) |
+| [COVID-19 Vaccinations (by Age)](covid_vaccines_by_age/README.md) | `covid_vaccines_by_age` | [AGENTS.md](covid_vaccines_by_age/AGENTS.md) |
+| [COVID-19 Vaccinations (by Census Tract)](covid_vaccines_by_census_tract/README.md) | `covid_vaccines_by_census_tract` | [AGENTS.md](covid_vaccines_by_census_tract/AGENTS.md) |
+| [COVID-19 Vaccinations (by Race)](covid_vaccines_by_race/README.md) | `covid_vaccines_by_race` | [AGENTS.md](covid_vaccines_by_race/AGENTS.md) |

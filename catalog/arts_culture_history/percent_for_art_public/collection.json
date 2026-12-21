@@ -1,0 +1,146 @@
+{
+  "type": "Collection",
+  "id": "percent_for_art_public",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "Percent for Art Locations",
+  "description": "Locations and basic information on public art that is part of the Percent for Art program. Updated as needed.\n\nSource: [Percent for Art Locations](https://opendataphilly.org/datasets/percent-for-art-locations/) on OpenDataPhilly.",
+  "keywords": [
+    "Arts / Culture / History",
+    "Economy",
+    "Health / Human Services",
+    "Planning / Zoning"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Arts, Culture and History"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://phl.carto.com/api/v2/sql?q=SELECT%20*%20FROM%20percent_for_art_public",
+      "type": "text/html",
+      "title": "Source Carto table: percent_for_art_public"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/percent-for-art-locations/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/percent_for_art_public/percent_for_art_public.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "percent_for_art_public"
+      ]
+    }
+  ],
+  "assets": {
+    "percent_for_art_public": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/percent_for_art_public/percent_for_art_public.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Percent for Art Locations",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "percent_for_art_public-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/percent_for_art_public/percent_for_art_public.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "percent_for_art_public (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "percent_for_art_public"
+  ]
+}
