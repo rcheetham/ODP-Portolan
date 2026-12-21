@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Fatal Crashes",
   "description": "This data set shows all fatal crashes and their investigative outcomes from PPD's Accident Investigation Unit (AID) from 1/1/19 to the present. The whole dataset gets refreshed nightly.\n\nSource: [Fatal Crashes](https://opendataphilly.org/datasets/fatal-crashes/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -80.502372,
+          39.884438,
+          -74.961302,
+          42.224336
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T03:30:39Z",
+          "2026-12-21T03:30:39Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Fatal Crashes",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T03:28:56Z",
+      "odp:source_updated": "2026-12-21T03:30:39Z",
+      "table:row_count": 968,
+      "odp:content_hash": "9124145089671169310525:968",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 4,
+      "odp:emptied_geometries": 0,
+      "file:size": 147851,
+      "file:checksum": "1220868413774a533bae46ea1908d7a14879a3b1a118934b3fe84fc1a16ee3f76391"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "fatal_crashes (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 1293210,
+      "file:checksum": "1220cc0b54961f86eee4921f20f11b44b2646cf8c8563900ebe8305891d55d5df4f6"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,120 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./fatal_crashes.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 60658,
+      "file:checksum": "12206f1296432aa7a915be364a282f3c299c9af8f5830cee766c36258082c4a285a3",
+      "title": "Fatal Crashes thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "fatal_crashes"
-  ]
+  ],
+  "version": "2026-12-21",
+  "updated": "2026-12-21T03:28:56Z",
+  "odp:source_updated": "2026-12-21T03:30:39Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/fatal-crashes/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "year",
+      "type": "string"
+    },
+    {
+      "name": "district",
+      "type": "string"
+    },
+    {
+      "name": "dc_number",
+      "type": "string"
+    },
+    {
+      "name": "date_",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "primary_st",
+      "type": "string"
+    },
+    {
+      "name": "secondary_",
+      "type": "string"
+    },
+    {
+      "name": "age",
+      "type": "int32"
+    },
+    {
+      "name": "sex",
+      "type": "string"
+    },
+    {
+      "name": "crash_type",
+      "type": "string"
+    },
+    {
+      "name": "hit_____ru",
+      "type": "string"
+    },
+    {
+      "name": "veh1",
+      "type": "string"
+    },
+    {
+      "name": "veh2",
+      "type": "string"
+    },
+    {
+      "name": "arrest_yes",
+      "type": "string"
+    },
+    {
+      "name": "investigat",
+      "type": "string"
+    },
+    {
+      "name": "dc_key",
+      "type": "string"
+    },
+    {
+      "name": "point_x",
+      "type": "double"
+    },
+    {
+      "name": "point_y",
+      "type": "double"
+    },
+    {
+      "name": "time_of_day__24hrs_",
+      "type": "string"
+    },
+    {
+      "name": "gdb_geomattr_data",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int32"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 968
 }

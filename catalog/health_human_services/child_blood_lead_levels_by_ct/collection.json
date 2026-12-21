@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Philadelphia Child Blood Lead Levels (by Census Tract)",
   "description": "This dataset includes the number of newly identified (incident) children with blood lead levels (BLL) ≥5 µg/dL, the number of children screened, and the percent of children screened with BLLs ≥5 µg/dL. The ZIP code data is for 2015 and the census tract data is for 2013-2015. This collection mirrors the `child_blood_lead_levels_by_ct` table of the dataset.\n\nSource: [Philadelphia Child Blood Lead Levels](https://opendataphilly.org/datasets/philadelphia-child-blood-lead-levels/) on OpenDataPhilly.",
@@ -37,18 +38,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.280307,
+          39.867472,
+          -74.955749,
+          40.137935
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T03:29:17Z",
+          "2026-12-21T03:29:17Z"
         ]
       ]
     }
@@ -111,7 +112,17 @@
       "title": "Philadelphia Child Blood Lead Levels (by Census Tract)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T03:28:56Z",
+      "odp:source_updated": "2026-12-21T03:29:17Z",
+      "table:row_count": 380,
+      "odp:content_hash": "3369697318577613872527:380",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 260927,
+      "file:checksum": "122016d0889ef9413ad0b59ba3644694babc88c5a680142f50d0796be5ec267589ce"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -128,7 +139,9 @@
       "title": "child_blood_lead_levels_by_ct (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 176546,
+      "file:checksum": "12203a5ce1c77054619fa86d31bcd1e36d05c6308f854ca015ec09e8495f0a15c8ef"
     },
     "documentation": {
       "href": "./README.md",
@@ -136,10 +149,60 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./child_blood_lead_levels_by_ct.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 250505,
+      "file:checksum": "1220dfbd31ab335b0ae2482c33f59c20cf30523a5b496e9292c0a59923338c7ddfdf",
+      "title": "Philadelphia Child Blood Lead Levels (by Census Tract) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "child_blood_lead_levels_by_ct"
-  ]
+  ],
+  "version": "2026-12-21",
+  "updated": "2026-12-21T03:28:56Z",
+  "odp:source_updated": "2026-12-21T03:29:17Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/philadelphia-child-blood-lead-levels/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "census_tract",
+      "type": "string"
+    },
+    {
+      "name": "data_redacted",
+      "type": "bool"
+    },
+    {
+      "name": "num_bll_5plus",
+      "type": "int32"
+    },
+    {
+      "name": "num_screen",
+      "type": "int32"
+    },
+    {
+      "name": "perc_5plus",
+      "type": "double"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 380
 }

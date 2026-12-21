@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PPR Tennis Courts",
   "description": "Displays the locations of tennis courts located within properties maintained by Philadelphia Parks and Recreation (PPR).\n\nSource: [PPR Tennis Courts](https://opendataphilly.org/datasets/ppr-tennis-courts/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.260595,
+          39.898368,
+          -74.969564,
+          40.122442
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T03:30:09Z",
+          "2026-12-21T03:30:09Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "PPR Tennis Courts",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T03:28:56Z",
+      "odp:source_updated": "2026-12-21T03:30:09Z",
+      "table:row_count": 225,
+      "odp:content_hash": "2023479521339582755601:225",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 14329,
+      "file:checksum": "1220ddb2e60905d11b3d06e4da246ab5f9876618b8d3afa52b8d48ed8d5be130874e"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "ppr_tennis_courts (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 63199,
+      "file:checksum": "1220a15b91d83cb56c213d76f34e03206d84660f4dfe213f462b02f3e03184f9b86a"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,64 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./ppr_tennis_courts.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 202856,
+      "file:checksum": "1220551f0f205e1c3dce4ed7376f3424d1505df98f989ccf9b5ab40cac7a8b83fd35",
+      "title": "PPR Tennis Courts thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "ppr_tennis_courts"
-  ]
+  ],
+  "version": "2026-12-21",
+  "updated": "2026-12-21T03:28:56Z",
+  "odp:source_updated": "2026-12-21T03:30:09Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/ppr-tennis-courts/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "park_name",
+      "type": "string"
+    },
+    {
+      "name": "court_number",
+      "type": "int32"
+    },
+    {
+      "name": "comments",
+      "type": "string"
+    },
+    {
+      "name": "data_source",
+      "type": "string"
+    },
+    {
+      "name": "gdb_geomattr_data",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int32"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 225
 }

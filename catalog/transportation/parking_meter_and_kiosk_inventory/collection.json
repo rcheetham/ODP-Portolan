@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "2015 Parking Meter & Kiosk Inventory",
   "description": "Raw data dump from the PPA including meter/kiosk manufacturer and model, as well as status.\n\nSource: [2015 Parking Meter & Kiosk Inventory](https://opendataphilly.org/datasets/parking-meter-kiosk-inventory/) on OpenDataPhilly.",
@@ -44,8 +45,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T03:30:13Z",
+          "2026-12-21T03:30:13Z"
         ]
       ]
     }
@@ -100,7 +101,17 @@
       "title": "2015 Parking Meter & Kiosk Inventory",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T03:28:56Z",
+      "odp:source_updated": "2026-12-21T03:30:13Z",
+      "table:row_count": 21273,
+      "odp:content_hash": "197286644836261867893979:21273",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 198956,
+      "file:checksum": "1220d9c332530b1a74aba5eb8a7aa63d7477e7734cdd2b530a337fe29744c515ef16"
     },
     "documentation": {
       "href": "./README.md",
@@ -109,5 +120,89 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-21",
+  "updated": "2026-12-21T03:28:56Z",
+  "odp:source_updated": "2026-12-21T03:30:13Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/parking-meter-kiosk-inventory/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "meter_number",
+      "type": "string"
+    },
+    {
+      "name": "block_limits",
+      "type": "string"
+    },
+    {
+      "name": "street",
+      "type": "string"
+    },
+    {
+      "name": "side",
+      "type": "string"
+    },
+    {
+      "name": "district",
+      "type": "string"
+    },
+    {
+      "name": "manufacturer",
+      "type": "string"
+    },
+    {
+      "name": "model",
+      "type": "string"
+    },
+    {
+      "name": "rate",
+      "type": "string"
+    },
+    {
+      "name": "from_day",
+      "type": "string"
+    },
+    {
+      "name": "to_day",
+      "type": "string"
+    },
+    {
+      "name": "from_time",
+      "type": "string"
+    },
+    {
+      "name": "to_time",
+      "type": "string"
+    },
+    {
+      "name": "limit_hr",
+      "type": "int32"
+    },
+    {
+      "name": "limit_min",
+      "type": "int32"
+    },
+    {
+      "name": "timer",
+      "type": "string"
+    },
+    {
+      "name": "status",
+      "type": "string"
+    },
+    {
+      "name": "installed",
+      "type": "string"
+    },
+    {
+      "name": "maintenance_route",
+      "type": "string"
+    }
+  ],
+  "table:row_count": 21273
 }

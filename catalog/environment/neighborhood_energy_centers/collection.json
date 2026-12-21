@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Neighborhood Energy Centers",
   "description": "DHCD supports the Energy Coordinating Agency’s (ECA) Neighborhood Energy Centers, through which residents can complete applications to seek bill payment assistance, learn how to conserve water, gas and electricity, and obtain energy counseling.\n\nSource: [Neighborhood Energy Centers](https://opendataphilly.org/datasets/neighborhood-energy-centers/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.240314,
+          39.923258,
+          -75.081144,
+          40.064945
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T03:29:36Z",
+          "2026-12-21T03:29:36Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Neighborhood Energy Centers",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T03:28:56Z",
+      "odp:source_updated": "2026-12-21T03:29:36Z",
+      "table:row_count": 16,
+      "odp:content_hash": "141977489463693447402:16",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 3563,
+      "file:checksum": "1220c5365e7cfa9355a3967c25339ade41d01d30b190dbec6d6c02770f002eee0816"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "neighborhood_energy_centers (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 8107,
+      "file:checksum": "122090fa226afe2f55ccffb0871ab3557e44ada9bb4aa2eac01395df2921ad36d32c"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,60 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./neighborhood_energy_centers.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 174350,
+      "file:checksum": "12203cdf909316154cbc8edb428f073c6e40113d0ea37c8f52faab2d6787a9b481f1",
+      "title": "Neighborhood Energy Centers thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "neighborhood_energy_centers"
-  ]
+  ],
+  "version": "2026-12-21",
+  "updated": "2026-12-21T03:28:56Z",
+  "odp:source_updated": "2026-12-21T03:29:36Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/neighborhood-energy-centers/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "organization",
+      "type": "string"
+    },
+    {
+      "name": "street_address",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int32"
+    },
+    {
+      "name": "zip_code",
+      "type": "int32"
+    },
+    {
+      "name": "phone_number",
+      "type": "string"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 16
 }

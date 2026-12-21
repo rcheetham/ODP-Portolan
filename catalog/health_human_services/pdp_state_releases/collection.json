@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "People Released to Philadelphia from Prison & Jail",
   "description": "This dataset includes people released to Philadelphia from the Philadelphia Department of Prisons (PDP) and the Pennsylvania Department of Correction (PA DOC). Releases from Federal (BOP) incarceration are not included.\n\nSource: [People Released to Philadelphia from Prison & Jail](https://opendataphilly.org/datasets/people-released-to-philadelphia-from-prison-jail/) on OpenDataPhilly.",
@@ -45,8 +46,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T03:30:05Z",
+          "2026-12-21T03:30:05Z"
         ]
       ]
     }
@@ -101,7 +102,17 @@
       "title": "People Released to Philadelphia from Prison & Jail",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T03:28:56Z",
+      "odp:source_updated": "2026-12-21T03:30:05Z",
+      "table:row_count": 24089,
+      "odp:content_hash": "222817561036779197845546:24089",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 189751,
+      "file:checksum": "1220de28fce3ff1fcfd50e85c7d39f2dbff7559aec3039e637a9e443d146c36655e9"
     },
     "documentation": {
       "href": "./README.md",
@@ -110,5 +121,41 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-21",
+  "updated": "2026-12-21T03:28:56Z",
+  "odp:source_updated": "2026-12-21T03:30:05Z",
+  "odp:update_frequency": "annually",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/people-released-to-philadelphia-from-prison-jail/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "custody_agency",
+      "type": "string"
+    },
+    {
+      "name": "date_of_release",
+      "type": "timestamp[us, tz=Etc/UTC]"
+    },
+    {
+      "name": "sex",
+      "type": "string"
+    },
+    {
+      "name": "age",
+      "type": "int32"
+    },
+    {
+      "name": "race_ethnicity",
+      "type": "string"
+    },
+    {
+      "name": "zip",
+      "type": "int32"
+    }
+  ],
+  "table:row_count": 24089
 }

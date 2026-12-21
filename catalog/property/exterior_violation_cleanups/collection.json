@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Exterior Violation Cleanups",
   "description": "Dates and locations of when lots were cleaned (removing weeds, debris, etc.) through the City of Philadelphia's Community Life Improvement Program.\n\nSource: [Exterior Violation Cleanups](https://opendataphilly.org/datasets/exterior-violation-cleanups/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.248494,
+          39.922836,
+          -74.964949,
+          40.13206
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T03:30:30Z",
+          "2026-12-21T03:30:30Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Exterior Violation Cleanups",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T03:28:56Z",
+      "odp:source_updated": "2026-12-21T03:30:30Z",
+      "table:row_count": 3156,
+      "odp:content_hash": "29095969877522268459986:3156",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 322235,
+      "file:checksum": "122091462de38ccdfb95920125cb88b7896c383f1ed73a7fba0339d1798334218912"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "exterior_violation_cleanups (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 3138279,
+      "file:checksum": "1220b7f3d35121687c6277c74444bdc6328aebda18d721ba2a1c1aedf0d0b44b9587"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,72 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./exterior_violation_cleanups.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 147246,
+      "file:checksum": "12201b2464c9ce5a7eff554f3efe442f01d60cff90d4fb23db0b32f5d7ee300a4060",
+      "title": "Exterior Violation Cleanups thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "exterior_violation_cleanups"
-  ]
+  ],
+  "version": "2026-12-21",
+  "updated": "2026-12-21T03:28:56Z",
+  "odp:source_updated": "2026-12-21T03:30:30Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/exterior-violation-cleanups/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "id",
+      "type": "int32"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "zip",
+      "type": "int32"
+    },
+    {
+      "name": "inspection",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "abatement",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "descriptio",
+      "type": "string"
+    },
+    {
+      "name": "lat",
+      "type": "double"
+    },
+    {
+      "name": "lng",
+      "type": "double"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 3156
 }

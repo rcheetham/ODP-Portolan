@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Retrofitted Homes",
   "description": "Homes retrofitted under a City program. The OpenDataPhilly record gives no other description.\n\nSource: [Retrofitted Homes](https://opendataphilly.org/datasets/retrofitted-homes/) on OpenDataPhilly.",
@@ -44,8 +45,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T03:30:02Z",
+          "2026-12-21T03:30:02Z"
         ]
       ]
     }
@@ -100,7 +101,17 @@
       "title": "Retrofitted Homes",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T03:28:56Z",
+      "odp:source_updated": "2026-12-21T03:30:02Z",
+      "table:row_count": 6,
+      "odp:content_hash": "67242563595707987741:6",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 1142,
+      "file:checksum": "122024416cfd586212920ec3139f7b36841cccc7f2ee917a6641f8f54f63fa28d724"
     },
     "documentation": {
       "href": "./README.md",
@@ -109,5 +120,25 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-21",
+  "updated": "2026-12-21T03:28:56Z",
+  "odp:source_updated": "2026-12-21T03:30:02Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/retrofitted-homes/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "retrofitted_homes",
+      "type": "int32"
+    },
+    {
+      "name": "year",
+      "type": "int32"
+    }
+  ],
+  "table:row_count": 6
 }

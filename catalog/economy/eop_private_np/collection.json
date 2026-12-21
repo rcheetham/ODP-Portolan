@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Economic Opportunity Plans (Private and Nonprofit)",
   "description": "Economic Opportunity Plans (EOP) of City contracts and projects. The OpenDataPhilly record gives no other description. This collection mirrors the `eop_private_np` table of the dataset.\n\nSource: [Economic Opportunity Plans](https://opendataphilly.org/datasets/economic-opportunity-plans/) on OpenDataPhilly.",
@@ -44,8 +45,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T03:29:11Z",
+          "2026-12-21T03:29:11Z"
         ]
       ]
     }
@@ -100,7 +101,17 @@
       "title": "Economic Opportunity Plans (Private and Nonprofit)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T03:28:56Z",
+      "odp:source_updated": "2026-12-21T03:29:11Z",
+      "table:row_count": 110,
+      "odp:content_hash": "1017507568770356856786:110",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 10167,
+      "file:checksum": "12202f9419b303d9da84d97b8add8afda83a2b772b1e7b07bbba84c01bbc005164fa"
     },
     "documentation": {
       "href": "./README.md",
@@ -109,5 +120,77 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-21",
+  "updated": "2026-12-21T03:28:56Z",
+  "odp:source_updated": "2026-12-21T03:29:11Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/economic-opportunity-plans/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "project_name",
+      "type": "string"
+    },
+    {
+      "name": "budget",
+      "type": "double"
+    },
+    {
+      "name": "eop_status",
+      "type": "string"
+    },
+    {
+      "name": "project_owner",
+      "type": "string"
+    },
+    {
+      "name": "prime",
+      "type": "string"
+    },
+    {
+      "name": "eop_date",
+      "type": "string"
+    },
+    {
+      "name": "goal_mbe_low",
+      "type": "double"
+    },
+    {
+      "name": "goal_mbe_high",
+      "type": "double"
+    },
+    {
+      "name": "goal_wbe_low",
+      "type": "string"
+    },
+    {
+      "name": "goal_wbe_high",
+      "type": "string"
+    },
+    {
+      "name": "goal_m_wbe",
+      "type": "string"
+    },
+    {
+      "name": "actual_mbe",
+      "type": "string"
+    },
+    {
+      "name": "actual_wbe",
+      "type": "string"
+    },
+    {
+      "name": "actual_m_wbe",
+      "type": "string"
+    },
+    {
+      "name": "update_date",
+      "type": "string"
+    }
+  ],
+  "table:row_count": 110
 }

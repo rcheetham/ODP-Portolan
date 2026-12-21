@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Philadelphia ESL (English as a Second Language) Class Locations",
   "description": "Location of English as a Second Language (ESL) classes in Philadelphia. To find the best site to visit for ESL classes, or to enroll in training for volunteers to become an ESL tutor, please contact the Office of Adult Education at 215-686-5250.\n\nSource: [Philadelphia ESL](https://opendataphilly.org/datasets/philadelphia-esl-english-as-a-second-language-class-locations/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.245614,
+          39.923217,
+          -75.011542,
+          40.092212
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T03:29:28Z",
+          "2026-12-21T03:29:28Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Philadelphia ESL (English as a Second Language) Class Locations",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T03:28:56Z",
+      "odp:source_updated": "2026-12-21T03:29:28Z",
+      "table:row_count": 30,
+      "odp:content_hash": "280086196484632919899:30",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 6675,
+      "file:checksum": "1220739bba609b421ea80ccd07c2a4ac9ab3f1f5285426155140fd11407dc37bc44a"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "esl_class_locations (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 28938,
+      "file:checksum": "122018c6b059ad310a482bfec5b37aeefa604ae64670fd0fbb0dccda9160824124ec"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,80 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./esl_class_locations.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 174186,
+      "file:checksum": "1220018b53e383d987fffe1b294b05a071d92bb7dda460e44c37f63f5f7b22fb24df",
+      "title": "Philadelphia ESL (English as a Second Language) Class Locations thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "esl_class_locations"
-  ]
+  ],
+  "version": "2026-12-21",
+  "updated": "2026-12-21T03:28:56Z",
+  "odp:source_updated": "2026-12-21T03:29:28Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/philadelphia-esl-english-as-a-second-language-class-locations/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "provider",
+      "type": "string"
+    },
+    {
+      "name": "address_1",
+      "type": "string"
+    },
+    {
+      "name": "address_2",
+      "type": "string"
+    },
+    {
+      "name": "city",
+      "type": "string"
+    },
+    {
+      "name": "state",
+      "type": "string"
+    },
+    {
+      "name": "zip_code",
+      "type": "int32"
+    },
+    {
+      "name": "lat",
+      "type": "double"
+    },
+    {
+      "name": "lon",
+      "type": "double"
+    },
+    {
+      "name": "partner_status",
+      "type": "string"
+    },
+    {
+      "name": "website",
+      "type": "string"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 30
 }

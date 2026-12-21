@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PWD Customer Service Calls",
   "description": "Every call received by the Customer Information Unit for issues like open hydrants, cave ins, and more. Calls are categorized as to the type of issue at hand.\n\nSource: [PWD Customer Service Calls](https://opendataphilly.org/datasets/pwd-customer-service-calls/) on OpenDataPhilly.",
@@ -44,8 +45,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T03:29:45Z",
+          "2026-12-21T03:29:45Z"
         ]
       ]
     }
@@ -100,7 +101,17 @@
       "title": "PWD Customer Service Calls",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T03:28:56Z",
+      "odp:source_updated": "2026-12-21T03:29:45Z",
+      "table:row_count": 1088,
+      "odp:content_hash": "10038524320678386536113:1088",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 8253,
+      "file:checksum": "12200a682e72de34f0bcf0a078def51d88505daeba12075b119f3e033eac65c7b09a"
     },
     "documentation": {
       "href": "./README.md",
@@ -109,5 +120,33 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-21",
+  "updated": "2026-12-21T03:28:56Z",
+  "odp:source_updated": "2026-12-21T03:29:45Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pwd-customer-service-calls/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "year",
+      "type": "int32"
+    },
+    {
+      "name": "month",
+      "type": "int32"
+    },
+    {
+      "name": "call_count",
+      "type": "int32"
+    },
+    {
+      "name": "disposition",
+      "type": "string"
+    }
+  ],
+  "table:row_count": 1088
 }

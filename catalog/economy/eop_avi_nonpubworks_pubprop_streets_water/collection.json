@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Economic Opportunity Plans (Aviation, Public Property, Streets and Water)",
   "description": "Economic Opportunity Plans (EOP) of City contracts and projects. The OpenDataPhilly record gives no other description. This collection mirrors the `eop_avi_nonpubworks_pubprop_streets_water` table of the dataset.\n\nSource: [Economic Opportunity Plans](https://opendataphilly.org/datasets/economic-opportunity-plans/) on OpenDataPhilly.",
@@ -44,8 +45,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T03:29:05Z",
+          "2026-12-21T03:29:05Z"
         ]
       ]
     }
@@ -100,7 +101,17 @@
       "title": "Economic Opportunity Plans (Aviation, Public Property, Streets and Water)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T03:28:56Z",
+      "odp:source_updated": "2026-12-21T03:29:05Z",
+      "table:row_count": 471,
+      "odp:content_hash": "4446176986288926203673:471",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 21641,
+      "file:checksum": "1220a893557b7f6c9ed9483778da2042eef5b5df2c0667f3a55502e4d6132eb02f02"
     },
     "documentation": {
       "href": "./README.md",
@@ -109,5 +120,81 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-21",
+  "updated": "2026-12-21T03:28:56Z",
+  "odp:source_updated": "2026-12-21T03:29:05Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/economic-opportunity-plans/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "type",
+      "type": "string"
+    },
+    {
+      "name": "bid_no",
+      "type": "string"
+    },
+    {
+      "name": "eop_fiscal_year",
+      "type": "string"
+    },
+    {
+      "name": "status",
+      "type": "string"
+    },
+    {
+      "name": "prime",
+      "type": "string"
+    },
+    {
+      "name": "contract_value_millions",
+      "type": "double"
+    },
+    {
+      "name": "paid_to_date_millions",
+      "type": "double"
+    },
+    {
+      "name": "committed_to_mbe_millions",
+      "type": "double"
+    },
+    {
+      "name": "committed_to_wbe_millions",
+      "type": "double"
+    },
+    {
+      "name": "committed_to_m_wbe_millions",
+      "type": "double"
+    },
+    {
+      "name": "paid_to_mbe_millions",
+      "type": "double"
+    },
+    {
+      "name": "paid_to_mbe",
+      "type": "string"
+    },
+    {
+      "name": "paid_to_wbe_millions",
+      "type": "double"
+    },
+    {
+      "name": "paid_to_wbe",
+      "type": "string"
+    },
+    {
+      "name": "paid_to_m_wbe_millions",
+      "type": "double"
+    },
+    {
+      "name": "update_date",
+      "type": "string"
+    }
+  ],
+  "table:row_count": 471
 }

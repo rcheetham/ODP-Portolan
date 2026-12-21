@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "RecycleBank Participation",
   "description": "Please note that the RecyleBank Program no longer exists, therefore this dataset has been archived, and will not be updated, but remains for historical analysis purposes. Dataset shows the count of residents participating in the RecycleBank program by street segment in 2015.\n\nSource: [RecycleBank Participation](https://opendataphilly.org/datasets/recyclebank-participation/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.273631,
+          39.88941,
+          -74.960881,
+          40.137004
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T03:29:48Z",
+          "2026-12-21T03:29:48Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "RecycleBank Participation",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T03:28:56Z",
+      "odp:source_updated": "2026-12-21T03:29:48Z",
+      "table:row_count": 20549,
+      "odp:content_hash": "189313581522556962570147:20549",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 1489824,
+      "file:checksum": "122011f4cb43d1ca64b1ac555190c9dc733b10e9c83ee20db71cb18648055960d562"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "recyclebank_participation (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 11368692,
+      "file:checksum": "1220d49b3f2a8a638941566b21eb628f1cb36700c1f79dd0be409d136225613185c3"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,68 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./recyclebank_participation.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 230276,
+      "file:checksum": "12204e617069ce08ac22c5278aca27d7496484594c0fe49439f92b963e129476a8d6",
+      "title": "RecycleBank Participation thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "recyclebank_participation"
-  ]
+  ],
+  "version": "2026-12-21",
+  "updated": "2026-12-21T03:28:56Z",
+  "odp:source_updated": "2026-12-21T03:29:48Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/recyclebank-participation/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "l_hundred",
+      "type": "int32"
+    },
+    {
+      "name": "stname",
+      "type": "string"
+    },
+    {
+      "name": "seg_id",
+      "type": "int32"
+    },
+    {
+      "name": "custcount",
+      "type": "int32"
+    },
+    {
+      "name": "lat",
+      "type": "double"
+    },
+    {
+      "name": "lon",
+      "type": "double"
+    },
+    {
+      "name": "location",
+      "type": "string"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 20549
 }

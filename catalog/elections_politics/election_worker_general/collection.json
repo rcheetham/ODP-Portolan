@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Election Board Who Worked on Election Day",
   "description": "This data reflects which Election Board Officials worked on Election Day and received payment for their services.\n\nSource: [Election Board Who Worked on Election Day](https://opendataphilly.org/datasets/election-board-who-worked-on-election-day/) on OpenDataPhilly.",
@@ -44,8 +45,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T03:29:32Z",
+          "2026-12-21T03:29:32Z"
         ]
       ]
     }
@@ -100,7 +101,17 @@
       "title": "Election Board Who Worked on Election Day",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T03:28:56Z",
+      "odp:source_updated": "2026-12-21T03:29:32Z",
+      "table:row_count": 9269,
+      "odp:content_hash": "85590906228176113615390:9269",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 116446,
+      "file:checksum": "122010a0b7b6c8cf17ae463b87b58afe99bea34cc722db40ca80714937e7228bba41"
     },
     "documentation": {
       "href": "./README.md",
@@ -109,5 +120,49 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-21",
+  "updated": "2026-12-21T03:28:56Z",
+  "odp:source_updated": "2026-12-21T03:29:32Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/election-board-who-worked-on-election-day/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "title_code",
+      "type": "string"
+    },
+    {
+      "name": "group_code",
+      "type": "string"
+    },
+    {
+      "name": "ward",
+      "type": "string"
+    },
+    {
+      "name": "division",
+      "type": "string"
+    },
+    {
+      "name": "last_name",
+      "type": "string"
+    },
+    {
+      "name": "first_name",
+      "type": "string"
+    },
+    {
+      "name": "middle_initial",
+      "type": "string"
+    },
+    {
+      "name": "net_pay_amt",
+      "type": "int32"
+    }
+  ],
+  "table:row_count": 9269
 }

@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PPR Adult Exercise Equipment",
   "description": "Displays the locations of adult exercise equipment located within or are maintained by Philadelphia Parks and Recreation (PPR).\n\nSource: [PPR Adult Exercise Equipment](https://opendataphilly.org/datasets/ppr-adult-exercise-equipment/) on OpenDataPhilly.",
@@ -37,18 +38,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.260769,
+          39.913864,
+          -75.044064,
+          40.057844
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T03:29:40Z",
+          "2026-12-21T03:29:40Z"
         ]
       ]
     }
@@ -111,7 +112,17 @@
       "title": "PPR Adult Exercise Equipment",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T03:28:56Z",
+      "odp:source_updated": "2026-12-21T03:29:40Z",
+      "table:row_count": 41,
+      "odp:content_hash": "386397252178903839750:41",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 5167,
+      "file:checksum": "122025556d57150f477042778e4b1e8b2442e8f265066884d0c832a683611c14515e"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -128,7 +139,9 @@
       "title": "ppr_adult_exercise_equipment (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 13535,
+      "file:checksum": "12204a49aeeab7a3e76ac7b1d65fb6f4e955629f98bdab66378a7e7074f5d5111f3e"
     },
     "documentation": {
       "href": "./README.md",
@@ -136,10 +149,64 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./ppr_adult_exercise_equipment.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 179588,
+      "file:checksum": "122084c3a3adef5753ca493ce04ecf2fce6503a2146aed2dbbf8db53ac4f30f5e215",
+      "title": "PPR Adult Exercise Equipment thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "ppr_adult_exercise_equipment"
-  ]
+  ],
+  "version": "2026-12-21",
+  "updated": "2026-12-21T03:28:56Z",
+  "odp:source_updated": "2026-12-21T03:29:40Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/ppr-adult-exercise-equipment/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "park_name",
+      "type": "string"
+    },
+    {
+      "name": "date_installed",
+      "type": "timestamp[us, tz=UTC]"
+    },
+    {
+      "name": "comments",
+      "type": "string"
+    },
+    {
+      "name": "data_source",
+      "type": "string"
+    },
+    {
+      "name": "gdb_geomattr_data",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int32"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 41
 }

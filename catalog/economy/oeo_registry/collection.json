@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "OEO Registry of Certified Minority/Women/Disable Owned Business Enterprises",
   "description": "A database of all Minority/Women/Disable Owned (MWD) owned businesses that are registered with the City of Philadelphia's Office of Economic Opportunity (OEO).\n\nSource: [OEO Registry of Certified Minority/Women/Disable Owned Business Enterprises](https://opendataphilly.org/datasets/oeo-registry-of-certified-minoritywomendisable-owned-business-enterprises/) on OpenDataPhilly.",
@@ -44,8 +45,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T03:29:14Z",
+          "2026-12-21T03:29:14Z"
         ]
       ]
     }
@@ -100,7 +101,17 @@
       "title": "OEO Registry of Certified Minority/Women/Disable Owned Business Enterprises",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T03:28:56Z",
+      "odp:source_updated": "2026-12-21T03:29:14Z",
+      "table:row_count": 2635,
+      "odp:content_hash": "24008939817590030264274:2635",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 354817,
+      "file:checksum": "1220921c9eca08830a2bbf284f1b3c872a6e74549fd202a4ce84b30f5cd4f524de11"
     },
     "documentation": {
       "href": "./README.md",
@@ -109,5 +120,93 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-21",
+  "updated": "2026-12-21T03:28:56Z",
+  "odp:source_updated": "2026-12-21T03:29:14Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/oeo-registry-of-certified-minoritywomendisable-owned-business-enterprises/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "company_name",
+      "type": "string"
+    },
+    {
+      "name": "dba_name",
+      "type": "string"
+    },
+    {
+      "name": "owner_first",
+      "type": "string"
+    },
+    {
+      "name": "owner_last",
+      "type": "string"
+    },
+    {
+      "name": "physical_address",
+      "type": "string"
+    },
+    {
+      "name": "physical_address_city",
+      "type": "string"
+    },
+    {
+      "name": "physical_address_state",
+      "type": "string"
+    },
+    {
+      "name": "physical_address_zip",
+      "type": "int32"
+    },
+    {
+      "name": "mailing_address",
+      "type": "string"
+    },
+    {
+      "name": "mailing_address_city",
+      "type": "string"
+    },
+    {
+      "name": "mailing_address_state",
+      "type": "string"
+    },
+    {
+      "name": "mailing_address_zip",
+      "type": "int32"
+    },
+    {
+      "name": "phone",
+      "type": "string"
+    },
+    {
+      "name": "fax",
+      "type": "string"
+    },
+    {
+      "name": "email",
+      "type": "string"
+    },
+    {
+      "name": "agency",
+      "type": "string"
+    },
+    {
+      "name": "certification_type",
+      "type": "string"
+    },
+    {
+      "name": "capability",
+      "type": "string"
+    },
+    {
+      "name": "date_added",
+      "type": "string"
+    }
+  ],
+  "table:row_count": 2635
 }

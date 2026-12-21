@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Residential Parking Permit Blocks",
   "description": "Blocks in the Philadelphia Parking Authority's residential permit parking districts. The OpenDataPhilly record gives no other description.\n\nSource: [Residential Parking Permit Blocks](https://opendataphilly.org/datasets/residential-parking-permit-blocks/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.263404,
+          39.889907,
+          -75.070901,
+          40.085594
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T03:30:45Z",
+          "2026-12-21T03:30:45Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Residential Parking Permit Blocks",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T03:28:56Z",
+      "odp:source_updated": "2026-12-21T03:30:45Z",
+      "table:row_count": 1342,
+      "odp:content_hash": "12265746218277185926248:1342",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 33546,
+      "file:checksum": "1220bc7dec6979da71a8209b48f654791f84fa444256b098b23684c74ee27cbc5060"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "residential_parking_permit_blocks (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 355367,
+      "file:checksum": "12207eda1557009d7bf587dcc18dae98458a877ee4f84498c34ba855ecab84615923"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,72 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./residential_parking_permit_blocks.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 122691,
+      "file:checksum": "1220bfb8e06915bcf90c6e175b08847dea063b9d349c7fdced382331a5d7ead6c640",
+      "title": "Residential Parking Permit Blocks thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "residential_parking_permit_blocks"
-  ]
+  ],
+  "version": "2026-12-21",
+  "updated": "2026-12-21T03:28:56Z",
+  "odp:source_updated": "2026-12-21T03:30:45Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/residential-parking-permit-blocks/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "street",
+      "type": "string"
+    },
+    {
+      "name": "city",
+      "type": "string"
+    },
+    {
+      "name": "state",
+      "type": "string"
+    },
+    {
+      "name": "latitude",
+      "type": "double"
+    },
+    {
+      "name": "longitude",
+      "type": "double"
+    },
+    {
+      "name": "district_number",
+      "type": "int32"
+    },
+    {
+      "name": "block",
+      "type": "string"
+    },
+    {
+      "name": "side",
+      "type": "string"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 1342
 }

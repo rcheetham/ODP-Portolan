@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Recycling and Donations Resources",
   "description": "A dataset of the places to donate or recycle items in Philadelphia.\n\nSource: [Recycling and Donations Resources](https://opendataphilly.org/datasets/recycling-donations-resources/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.245032,
+          39.880601,
+          -74.958288,
+          40.121673
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T03:29:57Z",
+          "2026-12-21T03:29:57Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Recycling and Donations Resources",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T03:28:56Z",
+      "odp:source_updated": "2026-12-21T03:29:57Z",
+      "table:row_count": 169,
+      "odp:content_hash": "1545344212194492241696:169",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 40,
+      "odp:emptied_geometries": 0,
+      "file:size": 26452,
+      "file:checksum": "122050a26a8ab497db14c983ee16bcdd861952f676a1fc4e092b41e6f3439abffffc"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "recycling_and_donations (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 142987,
+      "file:checksum": "1220651da704606b2d8fa8d360e2074299fe0273e0c110f82717a3f399ee2f5c1374"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,76 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./recycling_and_donations.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 211210,
+      "file:checksum": "1220ebe75976c045daf46de3cd671a0fe7a9fc8e93fa72a238321152012d3a6bc028",
+      "title": "Recycling and Donations Resources thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "recycling_and_donations"
-  ]
+  ],
+  "version": "2026-12-21",
+  "updated": "2026-12-21T03:28:56Z",
+  "odp:source_updated": "2026-12-21T03:29:57Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/recycling-donations-resources/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "organization_name",
+      "type": "string"
+    },
+    {
+      "name": "street_address",
+      "type": "string"
+    },
+    {
+      "name": "phone_number",
+      "type": "string"
+    },
+    {
+      "name": "website",
+      "type": "string"
+    },
+    {
+      "name": "hide_on_finder",
+      "type": "string"
+    },
+    {
+      "name": "services_offered",
+      "type": "list<element: string>"
+    },
+    {
+      "name": "tags",
+      "type": "list<element: string>"
+    },
+    {
+      "name": "lat",
+      "type": "double"
+    },
+    {
+      "name": "lon",
+      "type": "double"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 169
 }

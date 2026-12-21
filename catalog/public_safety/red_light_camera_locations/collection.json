@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Red Light Cameras",
   "description": "Locations of red light cameras maintained by the Philadelphia Parking Authority.\n\nSource: [Red Light Cameras](https://opendataphilly.org/datasets/red-light-cameras/) on OpenDataPhilly.",
@@ -45,8 +46,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T03:30:17Z",
+          "2026-12-21T03:30:17Z"
         ]
       ]
     }
@@ -101,7 +102,17 @@
       "title": "Red Light Cameras",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T03:28:56Z",
+      "odp:source_updated": "2026-12-21T03:30:17Z",
+      "table:row_count": 108,
+      "odp:content_hash": "1004323005342673388071:108",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 5029,
+      "file:checksum": "1220b741a3cc1639bf4091a5a4cc636f2101917da6b40619a3e08984e2604c0f7454"
     },
     "documentation": {
       "href": "./README.md",
@@ -110,5 +121,45 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-21",
+  "updated": "2026-12-21T03:28:56Z",
+  "odp:source_updated": "2026-12-21T03:30:17Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/red-light-cameras/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "site_id",
+      "type": "string"
+    },
+    {
+      "name": "intersection",
+      "type": "string"
+    },
+    {
+      "name": "site_location",
+      "type": "string"
+    },
+    {
+      "name": "warnings",
+      "type": "string"
+    },
+    {
+      "name": "citations",
+      "type": "string"
+    },
+    {
+      "name": "number_of_approaches",
+      "type": "int32"
+    },
+    {
+      "name": "sensor_type",
+      "type": "string"
+    }
+  ],
+  "table:row_count": 108
 }
