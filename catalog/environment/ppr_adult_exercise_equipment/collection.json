@@ -103,6 +103,12 @@
       "pmtiles:layers": [
         "ppr_adult_exercise_equipment"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5ce2e5bf7be0b90007a9fd88/representationdetails/5ce2e5c07be0b90007a9fda0/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -177,19 +183,23 @@
     },
     {
       "name": "park_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of the Park that the equipment is located within."
     },
     {
       "name": "date_installed",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "Date the equipment was installed."
     },
     {
       "name": "comments",
-      "type": "string"
+      "type": "string",
+      "description": "Any additional information about the adult exercise equipment."
     },
     {
       "name": "data_source",
-      "type": "string"
+      "type": "string",
+      "description": "Source of the information related to the adult exercise equipment."
     },
     {
       "name": "gdb_geomattr_data",

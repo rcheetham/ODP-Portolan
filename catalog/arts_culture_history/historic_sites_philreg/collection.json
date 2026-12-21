@@ -104,6 +104,12 @@
       "pmtiles:layers": [
         "historic_sites_philreg"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/56ccbb09aee332736b6edc20/representationdetails/56ccbb0aaee332736b6edc22/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -182,27 +188,33 @@
     },
     {
       "name": "loc",
-      "type": "string"
+      "type": "string",
+      "description": "Address of the historic site"
     },
     {
       "name": "district",
-      "type": "string"
+      "type": "string",
+      "description": "District"
     },
     {
       "name": "idesigdate1",
-      "type": "string"
+      "type": "string",
+      "description": "Individual designation date"
     },
     {
       "name": "idesigdate2",
-      "type": "string"
+      "type": "string",
+      "description": "Individual designation date"
     },
     {
       "name": "ddesigdate",
-      "type": "string"
+      "type": "string",
+      "description": "District designation date"
     },
     {
       "name": "intdesigdate",
-      "type": "string"
+      "type": "string",
+      "description": "Interior designation date"
     },
     {
       "name": "geometry",

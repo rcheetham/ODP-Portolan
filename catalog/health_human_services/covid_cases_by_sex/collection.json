@@ -93,6 +93,12 @@
       "href": "https://opendataphilly.org/datasets/covid-tests-and-cases/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5ea725f6890f920015c17af8/representationdetails/5ea73b819b544f0016339e8b/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -134,7 +140,8 @@
     },
     {
       "name": "sex",
-      "type": "string"
+      "type": "string",
+      "description": "Male / Female and Unknown"
     },
     {
       "name": "count",
@@ -142,7 +149,8 @@
     },
     {
       "name": "etl_timestamp",
-      "type": "timestamp[us, tz=Etc/UTC]"
+      "type": "timestamp[us, tz=Etc/UTC]",
+      "description": "Date and time when file was last updated from source. Please note that this is in UTC (coordinated universal time), indicated by the Z at the end of each value. UTC time is 4 (in Spring/Summer) to 5 hours later depending on daylight savings."
     },
     {
       "name": "objectid",

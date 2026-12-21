@@ -104,6 +104,12 @@
       "pmtiles:layers": [
         "percent_for_art_public"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5ee1478f01459a00156f153f/representationdetails/5ee147f501459a00156f201f/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -182,23 +188,28 @@
     },
     {
       "name": "p4a_id",
-      "type": "int32"
+      "type": "int32",
+      "description": "The unique ID field for joining the layer with its database."
     },
     {
       "name": "image",
-      "type": "string"
+      "type": "string",
+      "description": "URL of an image of the artwork (if an image is on file)."
     },
     {
       "name": "status",
-      "type": "string"
+      "type": "string",
+      "description": "The status of the art. Active, Removed, Relocation, etc."
     },
     {
       "name": "artist",
-      "type": "string"
+      "type": "string",
+      "description": "Artist who created the art."
     },
     {
       "name": "title",
-      "type": "string"
+      "type": "string",
+      "description": "Title of the art."
     },
     {
       "name": "date_",
@@ -206,27 +217,33 @@
     },
     {
       "name": "location_name",
-      "type": "string"
+      "type": "string",
+      "description": "The name of the building or site where the art is located, if applicable."
     },
     {
       "name": "address",
-      "type": "string"
+      "type": "string",
+      "description": "Address of the art, or nearest address to the art, if it does not have an exact address."
     },
     {
       "name": "location_note",
-      "type": "string"
+      "type": "string",
+      "description": "A description of the art location that is more detailed than a simple address, if applicable."
     },
     {
       "name": "medium",
-      "type": "string"
+      "type": "string",
+      "description": "Art medium."
     },
     {
       "name": "neighborhood",
-      "type": "string"
+      "type": "string",
+      "description": "General neighborhood where the art is located."
     },
     {
       "name": "google_streetview_link",
-      "type": "string"
+      "type": "string",
+      "description": "Link to a street view of the art's location."
     },
     {
       "name": "geometry",

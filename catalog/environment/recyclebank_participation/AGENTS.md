@@ -20,6 +20,39 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+Each row is one street block with RecycleBank customers. `custcount` is the number of customers. `seg_id` is the Street Centerline segment id. The source says the program no longer exists.
+
+The City's definition of each column is its `description` in `table:columns` in `collection.json`, from the [City metadata catalog](https://metadata.phila.gov/).
+
+- `l_hundred` — from `0` to `37200`.
+- `stname` — such as `FRANKFORD AVE`, `JACKSON ST` or `GERMANTOWN AVE`.
+- `seg_id` — unique on every row, such as `100009`.
+- `custcount` — from `1` to `42`.
+- `lat` — from `39.8894` to `40.137`.
+- `lon` — from `-75.2736` to `-74.9609`.
+- `location` — unique on every row, such as `(39.88941034103582, -75.1757942243036)`.
+- `cartodb_id` — row ids from the source. They are not stable across versions.
+
+## Data quality & usage notes
+
+The geometry is point.
+
+## Example queries
+
+The features in a box of about one kilometre around City Hall:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT count(*) AS n
+FROM read_parquet(getvariable('base') || '/environment/recyclebank_participation/recyclebank_participation.parquet')
+WHERE ST_Intersects(geometry, ST_MakeEnvelope(-75.1695, 39.9481, -75.1577, 39.9571));
+```
+
 ## Versions
 
 `recyclebank_participation.parquet` is always the current extract. Each earlier extract stays at

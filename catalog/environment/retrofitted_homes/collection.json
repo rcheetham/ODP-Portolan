@@ -92,6 +92,12 @@
       "href": "https://opendataphilly.org/datasets/retrofitted-homes/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/55f6dd9fb22cc14e01e7ec68/representationdetails/55f8574226c3115b5533017c/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -137,7 +143,8 @@
     },
     {
       "name": "year",
-      "type": "int32"
+      "type": "int32",
+      "description": "Calendar year"
     }
   ],
   "table:row_count": 6

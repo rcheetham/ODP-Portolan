@@ -18,6 +18,23 @@ SELECT * FROM read_parquet(
 
 This is a table without geometry.
 
+## Schema & field notes
+
+Each row counts the properties that the Residential Mortgage Foreclosure Prevention Program saved in one census tract. `census_tract` is the tract number, not a GEOID.
+
+- `census_tract` — from `0` to `982`. Null on some rows.
+- `number_of_properties` — from `1` to `317`.
+- `date_added` — in 2016 on every row.
+- `cartodb_id` — row ids from the source. They are not stable across versions.
+
+## Data quality & usage notes
+
+The table has no geometry.
+
+`census_tract` is `0` on some rows. Treat it as unknown.
+
+## Example queries
+
 ## Versions
 
 `homes_saved.parquet` is always the current extract. Each earlier extract stays at

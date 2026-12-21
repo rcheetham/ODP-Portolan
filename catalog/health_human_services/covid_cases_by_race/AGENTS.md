@@ -18,6 +18,35 @@ SELECT * FROM read_parquet(
 
 This is a table without geometry.
 
+## Schema & field notes
+
+The Department of Public Health stopped updating the COVID tables in December 2024, so this table is a snapshot. `etl_timestamp` is the time of the last load. Categories with fewer than 6 counts are suppressed. Each row counts the cases for one racial identity.
+
+The City's definition of each column is its `description` in `table:columns` in `collection.json`, from the [City metadata catalog](https://metadata.phila.gov/).
+
+- `racial_identity` — unique on every row, such as `African American`. Null on some rows.
+- `count` — unique on every row, such as `10`.
+- `etl_timestamp` — one value on every row.
+- `cartodb_id`, `objectid` — row ids from the source. They are not stable across versions.
+
+## Data quality & usage notes
+
+The table has no geometry.
+
+## Example queries
+
+Rows per `racial_identity`:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT "racial_identity", count(*) AS n
+FROM read_parquet(getvariable('base') || '/health_human_services/covid_cases_by_race/covid_cases_by_race.parquet')
+GROUP BY 1 ORDER BY 2 DESC;
+```
+
 ## Versions
 
 `covid_cases_by_race.parquet` is always the current extract. Each earlier extract stays at

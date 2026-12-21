@@ -93,6 +93,12 @@
       "href": "https://opendataphilly.org/datasets/covid-19-vaccinations/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/601abeb9f910a2001ce794e2/representationdetails/620e6bfdcfada4001e5cce43/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

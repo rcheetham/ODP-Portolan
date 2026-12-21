@@ -18,6 +18,22 @@ SELECT * FROM read_parquet(
 
 This is a table without geometry.
 
+## Schema & field notes
+
+Each row counts the homes retrofitted in one year.
+
+The City's definition of each column is its `description` in `table:columns` in `collection.json`, from the [City metadata catalog](https://metadata.phila.gov/).
+
+- `retrofitted_homes` — unique on every row, such as `550`.
+- `year` — unique on every row, such as `2009`.
+- `cartodb_id` — row ids from the source. They are not stable across versions.
+
+## Data quality & usage notes
+
+The table has no geometry.
+
+## Example queries
+
 ## Versions
 
 `retrofitted_homes.parquet` is always the current extract. Each earlier extract stays at

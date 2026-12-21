@@ -104,6 +104,12 @@
       "pmtiles:layers": [
         "historicdistricts_local"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5953c707a00b875468083217/representationdetails/5953c70ba00b87546808321c/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -182,11 +188,13 @@
     },
     {
       "name": "name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of local historic district"
     },
     {
       "name": "designated",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "Date the district was designated"
     },
     {
       "name": "shape_leng",

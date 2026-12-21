@@ -93,6 +93,12 @@
       "href": "https://opendataphilly.org/datasets/people-released-to-philadelphia-from-prison-jail/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5aa2d3a0fa1ccb42fc2b00df/representationdetails/5aa2d3a1fa1ccb42fc2b00e3/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -134,27 +140,33 @@
     },
     {
       "name": "custody_agency",
-      "type": "string"
+      "type": "string",
+      "description": "Philadelphia county jail or state prison."
     },
     {
       "name": "date_of_release",
-      "type": "timestamp[us, tz=Etc/UTC]"
+      "type": "timestamp[us, tz=Etc/UTC]",
+      "description": "Date of release."
     },
     {
       "name": "sex",
-      "type": "string"
+      "type": "string",
+      "description": "Sex of the individual released."
     },
     {
       "name": "age",
-      "type": "int32"
+      "type": "int32",
+      "description": "Age of the individual released."
     },
     {
       "name": "race_ethnicity",
-      "type": "string"
+      "type": "string",
+      "description": "Race/ethnicity of the individual released."
     },
     {
       "name": "zip",
-      "type": "int32"
+      "type": "int32",
+      "description": "Zip code of self-reported address."
     }
   ],
   "table:row_count": 24089

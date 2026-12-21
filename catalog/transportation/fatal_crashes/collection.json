@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "fatal_crashes"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5d89169eb5d0de0010bf1ed1/representationdetails/5d89169fb5d0de0010bf1ed5/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -176,19 +182,23 @@
     },
     {
       "name": "year",
-      "type": "string"
+      "type": "string",
+      "description": "Year the crash occurred"
     },
     {
       "name": "district",
-      "type": "string"
+      "type": "string",
+      "description": "District where the crash occurred"
     },
     {
       "name": "dc_number",
-      "type": "string"
+      "type": "string",
+      "description": "6 character unique district control #"
     },
     {
       "name": "date_",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "The date that the crash occurred"
     },
     {
       "name": "primary_st",
@@ -200,15 +210,18 @@
     },
     {
       "name": "age",
-      "type": "int32"
+      "type": "int32",
+      "description": "The age of the person involved in the crash"
     },
     {
       "name": "sex",
-      "type": "string"
+      "type": "string",
+      "description": "The gender of the person involved in the crash"
     },
     {
       "name": "crash_type",
-      "type": "string"
+      "type": "string",
+      "description": "The full text narrative of the crash details"
     },
     {
       "name": "hit_____ru",

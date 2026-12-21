@@ -92,6 +92,12 @@
       "href": "https://opendataphilly.org/datasets/archived-valet-parking-locations/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/556dfd72b80630b12e5de299/representationdetails/556dfdec20caede21d23f995/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -141,11 +147,13 @@
     },
     {
       "name": "facility",
-      "type": "string"
+      "type": "string",
+      "description": "Name of business on permit"
     },
     {
       "name": "location",
-      "type": "string"
+      "type": "string",
+      "description": "Location of facility"
     },
     {
       "name": "hours_of_operation",
@@ -153,7 +161,8 @@
     },
     {
       "name": "spaces",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of on-street parking spaces facility is permitted to occupy for valet parking"
     }
   ],
   "table:row_count": 62

@@ -92,6 +92,12 @@
       "href": "https://opendataphilly.org/datasets/parking-meter-kiosk-inventory/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543865d20583086178c4edb/representationdetails/55c3c71bea8fa7742f7dd107/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -141,27 +147,33 @@
     },
     {
       "name": "street",
-      "type": "string"
+      "type": "string",
+      "description": "Street name of meter location"
     },
     {
       "name": "side",
-      "type": "string"
+      "type": "string",
+      "description": "Cardinal direction of side of street where meter is located"
     },
     {
       "name": "district",
-      "type": "string"
+      "type": "string",
+      "description": "Parking enforcement district"
     },
     {
       "name": "manufacturer",
-      "type": "string"
+      "type": "string",
+      "description": "Name of company"
     },
     {
       "name": "model",
-      "type": "string"
+      "type": "string",
+      "description": "Distinguishing Meters from Kiosks: manufacturer / model for kiosks - Parkeon Strata, and Metric Aura."
     },
     {
       "name": "rate",
-      "type": "string"
+      "type": "string",
+      "description": "Payment required, generally per hour, for period of enforcement by meter location"
     },
     {
       "name": "from_day",
@@ -189,11 +201,13 @@
     },
     {
       "name": "timer",
-      "type": "string"
+      "type": "string",
+      "description": "Hours per day metered parking is enforced"
     },
     {
       "name": "status",
-      "type": "string"
+      "type": "string",
+      "description": "I (In service) or B ,N, R, X"
     },
     {
       "name": "installed",

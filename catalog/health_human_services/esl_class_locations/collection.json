@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "esl_class_locations"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/59303111dad141495c52d9db/representationdetails/59303112dad141495c52d9df/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -179,7 +185,8 @@
     },
     {
       "name": "address_1",
-      "type": "string"
+      "type": "string",
+      "description": "The street address for where the provider is located."
     },
     {
       "name": "address_2",
@@ -187,15 +194,18 @@
     },
     {
       "name": "city",
-      "type": "string"
+      "type": "string",
+      "description": "The city in which the provider is located."
     },
     {
       "name": "state",
-      "type": "string"
+      "type": "string",
+      "description": "The state in which the provider is located."
     },
     {
       "name": "zip_code",
-      "type": "int32"
+      "type": "int32",
+      "description": "The zip code of the ESL service location."
     },
     {
       "name": "lat",
@@ -211,7 +221,8 @@
     },
     {
       "name": "website",
-      "type": "string"
+      "type": "string",
+      "description": "Website of the location that provides an ESL service."
     },
     {
       "name": "geometry",

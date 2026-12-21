@@ -18,6 +18,22 @@ SELECT * FROM read_parquet(
 
 This is a table without geometry.
 
+## Schema & field notes
+
+The Department of Public Health stopped updating the COVID tables in December 2024, so this table is a snapshot. `etl_timestamp` is the time of the last load. The table has one row: the citywide counts of people partly vaccinated, fully vaccinated and boosted.
+
+The City's definition of each column is its `description` in `table:columns` in `collection.json`, from the [City metadata catalog](https://metadata.phila.gov/).
+
+- `partially_vaccinated`, `fully_vaccinated`, `boosted` — the citywide counts, on the one row.
+- `etl_timestamp` — the time of the last load.
+- `cartodb_id` — row ids from the source. They are not stable across versions.
+
+## Data quality & usage notes
+
+The table has no geometry.
+
+## Example queries
+
 ## Versions
 
 `covid_vaccine_totals.parquet` is always the current extract. Each earlier extract stays at

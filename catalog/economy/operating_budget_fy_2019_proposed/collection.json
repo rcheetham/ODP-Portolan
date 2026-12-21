@@ -92,6 +92,12 @@
       "href": "https://opendataphilly.org/datasets/city-operating-budget/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543864f20583086178c4ea4/representationdetails/55438a939b989a05172d0d1f/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -137,11 +143,13 @@
     },
     {
       "name": "fund",
-      "type": "string"
+      "type": "string",
+      "description": "An independent fiscal and accounting entity with a self-balancing set of accounts recording cash and/or other resources, together with all related liabilities, obligations, reserves and equities."
     },
     {
       "name": "department",
-      "type": "string"
+      "type": "string",
+      "description": "A division within city government responsible for carrying on specific activities or attaining certain objectives"
     },
     {
       "name": "class_id",
@@ -149,11 +157,13 @@
     },
     {
       "name": "class",
-      "type": "string"
+      "type": "string",
+      "description": "Expense category determined by the manner in which the monies are used."
     },
     {
       "name": "total",
-      "type": "int32"
+      "type": "int32",
+      "description": "Sum of each unique budget item by Fund, Department, and Class."
     }
   ],
   "table:row_count": 357

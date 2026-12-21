@@ -18,6 +18,23 @@ SELECT * FROM read_parquet(
 
 This is a table without geometry.
 
+## Schema & field notes
+
+The Department of Public Health stopped updating the COVID tables in December 2024, so this table is a snapshot. `etl_timestamp` is the time of the last load. Each row counts the vaccinated people in one ZIP code.
+
+- `zip_code` — unique on every row, such as `19102`.
+- `partially_vaccinated` — unique on every row, such as `10`.
+- `fully_vaccinated` — unique on every row, such as `30`.
+- `boosted` — unique on every row, such as `9`.
+- `etl_timestamp` — one value on every row.
+- `cartodb_id` — row ids from the source. They are not stable across versions.
+
+## Data quality & usage notes
+
+The table has no geometry.
+
+## Example queries
+
 ## Versions
 
 `covid_vaccines_by_zip.parquet` is always the current extract. Each earlier extract stays at

@@ -18,6 +18,39 @@ SELECT * FROM read_parquet(
 
 This is a table without geometry.
 
+## Schema & field notes
+
+Each row is one job class that received a waiver of the City's residency requirement. `terms` says how long the waiver lasts.
+
+The City's definition of each column is its `description` in `table:columns` in `collection.json`, from the [City metadata catalog](https://metadata.phila.gov/).
+
+- `title` — such as `Real Property Evaluator 1` or `Administrative Technical Trainee`.
+- `class_code` — such as `2D16`, `1E03` or `1E70`.
+- `date_app` — from 1956 to 2025.
+- `terms` — such as `1 year`, `probationary period & 6 months` or `indefinite`. `1 year` is most rows.
+- `waiver_number` — from `12` to `2401`.
+- `date_app_new_date` — from 1956 to 2025.
+- `specialty` — such as `~`, `Bilingual` or `~Bilingual ~General`. Null on most rows.
+- `cartodb_id`, `objectid` — row ids from the source. They are not stable across versions.
+
+## Data quality & usage notes
+
+The table has no geometry.
+
+## Example queries
+
+Rows per `terms`:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT "terms", count(*) AS n
+FROM read_parquet(getvariable('base') || '/economy/hr_residency_waiver/hr_residency_waiver.parquet')
+GROUP BY 1 ORDER BY 2 DESC;
+```
+
 ## Versions
 
 `hr_residency_waiver.parquet` is always the current extract. Each earlier extract stays at

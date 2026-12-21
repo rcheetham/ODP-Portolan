@@ -18,6 +18,22 @@ SELECT * FROM read_parquet(
 
 This is a table without geometry.
 
+## Schema & field notes
+
+Each row counts the calls of one type that the Water Department's Customer Information Unit received in one month.
+
+- `year` — one of `2015` or `2014`. `2015` is most rows.
+- `month` — such as `7`, `8` or `9`.
+- `call_count` — from `0` to `12509`.
+- `disposition` — such as `ABATEMENT`, `AMR` or `Agency Receivables`.
+- `cartodb_id` — row ids from the source. They are not stable across versions.
+
+## Data quality & usage notes
+
+The table has no geometry.
+
+## Example queries
+
 ## Versions
 
 `pwd_customer_service_calls.parquet` is always the current extract. Each earlier extract stays at

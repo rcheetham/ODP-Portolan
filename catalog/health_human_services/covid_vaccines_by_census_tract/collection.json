@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "covid_vaccines_by_census_tract"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/601abeb9f910a2001ce794e2/representationdetails/60b93022a59bf60021d2a63a/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -180,15 +186,18 @@
     },
     {
       "name": "census_tract_geoid",
-      "type": "string"
+      "type": "string",
+      "description": "Census Tract"
     },
     {
       "name": "dose1_percent_range",
-      "type": "string"
+      "type": "string",
+      "description": "Percentage range of census tract estimated population who have received at least 1 dose of Pfizer, Moderna, or Johnson & Johnson vaccine."
     },
     {
       "name": "etl_timestamp",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "Date updated"
     },
     {
       "name": "geometry",

@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "neighborhood_energy_centers"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5cdace7d97ffd6000baedab5/representationdetails/5cdace7f97ffd6000baedab9/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -176,11 +182,13 @@
     },
     {
       "name": "organization",
-      "type": "string"
+      "type": "string",
+      "description": "The organizational name that operates the energy center."
     },
     {
       "name": "street_address",
-      "type": "string"
+      "type": "string",
+      "description": "The street address of the energy center."
     },
     {
       "name": "objectid",
@@ -188,11 +196,13 @@
     },
     {
       "name": "zip_code",
-      "type": "int32"
+      "type": "int32",
+      "description": "The zip code of the energy center."
     },
     {
       "name": "phone_number",
-      "type": "string"
+      "type": "string",
+      "description": "The phone number of the energy center."
     },
     {
       "name": "geometry",

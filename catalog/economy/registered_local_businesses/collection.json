@@ -93,6 +93,12 @@
       "href": "https://opendataphilly.org/datasets/city-registered-local-businesses/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/609bdbbeb73ca4001bcbf275/representationdetails/609bdbbfb73ca4001bcbf279/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -134,39 +140,48 @@
     },
     {
       "name": "business_name",
-      "type": "string"
+      "type": "string",
+      "description": "The name of the business."
     },
     {
       "name": "business_address",
-      "type": "string"
+      "type": "string",
+      "description": "The address of the business."
     },
     {
       "name": "city",
-      "type": "string"
+      "type": "string",
+      "description": "The city the business is located in."
     },
     {
       "name": "state",
-      "type": "string"
+      "type": "string",
+      "description": "The state the business is located in."
     },
     {
       "name": "zip_code",
-      "type": "string"
+      "type": "string",
+      "description": "The ZIP code the business is located in."
     },
     {
       "name": "business_contact",
-      "type": "string"
+      "type": "string",
+      "description": "The name of the point of contact for the business."
     },
     {
       "name": "email",
-      "type": "string"
+      "type": "string",
+      "description": "The email for the point of contact for the business."
     },
     {
       "name": "website",
-      "type": "string"
+      "type": "string",
+      "description": "If available, the website url for the business."
     },
     {
       "name": "approval_date",
-      "type": "timestamp[us, tz=Etc/UTC]"
+      "type": "timestamp[us, tz=Etc/UTC]",
+      "description": "The date that Procurement last certified the business as an approved local business."
     },
     {
       "name": "objectid",

@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "recycling_and_donations"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/66d89fdafc703302ea7104ec/representationdetails/66d89fdafc703302ea710517/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -176,39 +182,48 @@
     },
     {
       "name": "organization_name",
-      "type": "string"
+      "type": "string",
+      "description": "The name of the organization."
     },
     {
       "name": "street_address",
-      "type": "string"
+      "type": "string",
+      "description": "The address of the organization."
     },
     {
       "name": "phone_number",
-      "type": "string"
+      "type": "string",
+      "description": "The phone number for the organization."
     },
     {
       "name": "website",
-      "type": "string"
+      "type": "string",
+      "description": "The website for the organization."
     },
     {
       "name": "hide_on_finder",
-      "type": "string"
+      "type": "string",
+      "description": "A field to filter out sites from showing on the recycling and donation finder app."
     },
     {
       "name": "services_offered",
-      "type": "list<element: string>"
+      "type": "list<element: string>",
+      "description": "The types of services the organization offers. The possible values include: -All other donations -Construction and demolition debris -Electronic/universal waste -Food donations -Hazardous waste -Organic waste -Single-stream recycling -Source-separated recycling -Textile donation or recycling -Used motor oil -Yard waste"
     },
     {
       "name": "tags",
-      "type": "list<element: string>"
+      "type": "list<element: string>",
+      "description": "More specific tags of the type of materials that can be recycled at the associated organization or other key words. Includes tags like 'glass,' 'paper,' 'textile,' and more."
     },
     {
       "name": "lat",
-      "type": "double"
+      "type": "double",
+      "description": "The latitude of the organization."
     },
     {
       "name": "lon",
-      "type": "double"
+      "type": "double",
+      "description": "The longitude of the organization."
     },
     {
       "name": "geometry",

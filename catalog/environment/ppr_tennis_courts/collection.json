@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "ppr_tennis_courts"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5ce2faa71f71bc045f20aac7/representationdetails/5ce2faa91f71bc045f20aade/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -176,19 +182,23 @@
     },
     {
       "name": "park_name",
-      "type": "string"
+      "type": "string",
+      "description": "Name of the largest PPR asset location that is associated with the tennis court. Largest recognized location."
     },
     {
       "name": "court_number",
-      "type": "int32"
+      "type": "int32",
+      "description": "The designated tennis court number."
     },
     {
       "name": "comments",
-      "type": "string"
+      "type": "string",
+      "description": "Any additional information about the tennis court."
     },
     {
       "name": "data_source",
-      "type": "string"
+      "type": "string",
+      "description": "Source of the information related to the tennis court."
     },
     {
       "name": "gdb_geomattr_data",

@@ -20,6 +20,37 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+Each row counts the children screened for lead and the children with a blood lead level of 5 µg/dL or more. Each row is one census tract. Every `census_tract` joins to `GEOID10` in `census_tracts_2010`. `data_redacted` is `True` where the counts are suppressed.
+
+The City's definition of each column is its `description` in `table:columns` in `collection.json`, from the [City metadata catalog](https://metadata.phila.gov/).
+
+- `census_tract` — unique on every row, such as `42101000100`.
+- `data_redacted` — one of `False` or `True`. `False` is most rows.
+- `num_bll_5plus` — from `0` to `81`. Null on some rows.
+- `num_screen` — from `6` to `846`. Null on some rows.
+- `perc_5plus` — from `0` to `17.6`. Null on some rows.
+- `cartodb_id` — row ids from the source. They are not stable across versions.
+
+## Data quality & usage notes
+
+The geometry is polygon or multipolygon.
+
+## Example queries
+
+The features that cover City Hall:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT "census_tract", "data_redacted", "num_bll_5plus", "num_screen"
+FROM read_parquet(getvariable('base') || '/health_human_services/child_blood_lead_levels_by_ct/child_blood_lead_levels_by_ct.parquet')
+WHERE ST_Contains(geometry, ST_Point(-75.1636, 39.9526));
+```
+
 ## Versions
 
 `child_blood_lead_levels_by_ct.parquet` is always the current extract. Each earlier extract stays at

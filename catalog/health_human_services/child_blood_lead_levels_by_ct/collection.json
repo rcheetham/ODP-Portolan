@@ -103,6 +103,12 @@
       "pmtiles:layers": [
         "child_blood_lead_levels_by_ct"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/594d26988d68a4593a61bcf0/representationdetails/594d27129fb662583093adac/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -177,23 +183,28 @@
     },
     {
       "name": "census_tract",
-      "type": "string"
+      "type": "string",
+      "description": "Census tract of child's address."
     },
     {
       "name": "data_redacted",
-      "type": "bool"
+      "type": "bool",
+      "description": "If the number of children with blood lead levels in a geographic area is between 1-5, this data was redacted from the dataset for privacy concerns, and appears as 'null' in the dataset. True = it was redacted. False = data was not redacted."
     },
     {
       "name": "num_bll_5plus",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of children under the age of 6 with newly identified blood lead levels greater than or equal to 5 micrograms per deciliter."
     },
     {
       "name": "num_screen",
-      "type": "int32"
+      "type": "int32",
+      "description": "Number of children under the age of 6 screened for lead poisoning."
     },
     {
       "name": "perc_5plus",
-      "type": "double"
+      "type": "double",
+      "description": "Percent of children under the age of 6 screened with newly identified blood lead levels greater than or equal to 5 micrograms per deciliter."
     },
     {
       "name": "geometry",

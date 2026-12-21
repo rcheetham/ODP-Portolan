@@ -20,6 +20,37 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+Each row counts the children screened for lead and the children with a blood lead level of 5 µg/dL or more. Each row is one ZIP code. `data_redacted` is `True` where the counts are suppressed.
+
+The City's definition of each column is its `description` in `table:columns` in `collection.json`, from the [City metadata catalog](https://metadata.phila.gov/).
+
+- `zip_code` — unique on every row, such as `19102`.
+- `data_redacted` — one of `False` or `True`. `False` is most rows.
+- `num_bll_5plus` — from `0` to `173`. Null on some rows.
+- `num_screen` — unique on every row, such as `51`.
+- `perc_5plus` — from `0` to `9.2`. Null on some rows.
+- `cartodb_id` — row ids from the source. They are not stable across versions.
+
+## Data quality & usage notes
+
+The geometry is polygon.
+
+## Example queries
+
+The features that cover City Hall:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT "zip_code", "data_redacted", "num_bll_5plus", "num_screen"
+FROM read_parquet(getvariable('base') || '/health_human_services/child_blood_lead_levels_by_zip/child_blood_lead_levels_by_zip.parquet')
+WHERE ST_Contains(geometry, ST_Point(-75.1636, 39.9526));
+```
+
 ## Versions
 
 `child_blood_lead_levels_by_zip.parquet` is always the current extract. Each earlier extract stays at

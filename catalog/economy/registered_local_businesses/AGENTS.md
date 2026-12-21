@@ -18,6 +18,41 @@ SELECT * FROM read_parquet(
 
 This is a table without geometry.
 
+## Schema & field notes
+
+Each row is one business certified as a Local Business Entity by the City. `approval_date` is the date of certification.
+
+The City's definition of each column is its `description` in `table:columns` in `collection.json`, from the [City metadata catalog](https://metadata.phila.gov/).
+
+- `business_name` — unique on every row, such as `12th Street Cantina Inc`.
+- `business_address` — such as `1119 PINE STREET SUITE 101`, `1918 PEMBERTON STREET` or `2400 GERMANTOWN AVE`.
+- `city` — such as `PHILADELPHIA`, `Philadelphia` or `BENSALEM`. `PHILADELPHIA` is most rows.
+- `state` — such as `PA`, `Pa` or `NJ`. `PA` is most rows.
+- `zip_code` — such as `19103`, `19106` or `19102`.
+- `business_contact` — such as `Jerry Dowling`, `ANTONIO CERQUEIRA` or `BRITAINY STEPHENS`.
+- `email` — such as `GDOWLING@CHAPMANAUTOGROUP.COM`, `JCIERVO@CRESCENTIRON.COM` or `RAYBYRAY@AOL.COM`.
+- `website` — unique on every row, such as `OLIVIERIANDASSOC.COM`. Null on most rows.
+- `approval_date` — from 2024 to 2026.
+- `cartodb_id`, `objectid` — row ids from the source. They are not stable across versions.
+
+## Data quality & usage notes
+
+The table has no geometry.
+
+## Example queries
+
+Rows per `state`:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT "state", count(*) AS n
+FROM read_parquet(getvariable('base') || '/economy/registered_local_businesses/registered_local_businesses.parquet')
+GROUP BY 1 ORDER BY 2 DESC;
+```
+
 ## Versions
 
 `registered_local_businesses.parquet` is always the current extract. Each earlier extract stays at

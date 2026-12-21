@@ -95,6 +95,12 @@
       "href": "https://opendataphilly.org/datasets/philadelphia-beverage-tax-registered-distributors-and-dealers/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5d1bb61aa234db0010b16483/representationdetails/5d1bb61ba234db0010b16487/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -136,39 +142,48 @@
     },
     {
       "name": "registration_type",
-      "type": "string"
+      "type": "string",
+      "description": "This shows whether the business registered as a distributor or a dealer of sweetened beverages. A distributor is any person who sells sweetened beverages to a dealer. A dealer is any person who sells sweetened beverages at retail. Examples of dealers are delis, restaurants and grocery stores, as well as hospitals, schools, nonprofit groups, and others."
     },
     {
       "name": "doing_business_as_name",
-      "type": "string"
+      "type": "string",
+      "description": "This is the name the business operates under."
     },
     {
       "name": "street_address",
-      "type": "string"
+      "type": "string",
+      "description": "The mailing street address of the business. This may differ from the physical location of the business."
     },
     {
       "name": "city",
-      "type": "string"
+      "type": "string",
+      "description": "The mailing city of the business. This may differ from the physical location of the business."
     },
     {
       "name": "state",
-      "type": "string"
+      "type": "string",
+      "description": "The mailing state of the business. This may differ from the physical location of the business."
     },
     {
       "name": "zip_code",
-      "type": "string"
+      "type": "string",
+      "description": "The mailing zip code of the business. This may differ from the physical location of the business."
     },
     {
       "name": "phone_number",
-      "type": "string"
+      "type": "string",
+      "description": "The phone number of the business."
     },
     {
       "name": "phone_extension",
-      "type": "string"
+      "type": "string",
+      "description": "The phone extension, if applicable."
     },
     {
       "name": "website",
-      "type": "string"
+      "type": "string",
+      "description": "The website of the business."
     }
   ],
   "table:row_count": 922

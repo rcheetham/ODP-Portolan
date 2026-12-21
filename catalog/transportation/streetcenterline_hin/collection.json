@@ -102,6 +102,12 @@
       "pmtiles:layers": [
         "streetcenterline_hin"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/59d24da9379d9e2cdb6fc34e/representationdetails/59d24daa379d9e2cdb6fc355/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -180,7 +186,8 @@
     },
     {
       "name": "stname",
-      "type": "string"
+      "type": "string",
+      "description": "Street Name"
     },
     {
       "name": "geometry",

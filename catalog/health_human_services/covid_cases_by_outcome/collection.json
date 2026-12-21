@@ -93,6 +93,12 @@
       "href": "https://opendataphilly.org/datasets/covid-tests-and-cases/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5ea725f6890f920015c17af8/representationdetails/5eda5c1bfcec2f0015af6656/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -134,19 +140,23 @@
     },
     {
       "name": "test_result",
-      "type": "string"
+      "type": "string",
+      "description": "Result of test stratified by outcome"
     },
     {
       "name": "covid_outcome",
-      "type": "string"
+      "type": "string",
+      "description": "Outcome of COVID illness (negative, positive, or died)."
     },
     {
       "name": "count",
-      "type": "int32"
+      "type": "int32",
+      "description": "Count of Covid Cases by outcome. Please note that this dataset shows the total number of people by race that have tested positive for COVID. The number that have tested negative by race is not reported often enough on negative tests to include in this dataset."
     },
     {
       "name": "etl_timestamp",
-      "type": "timestamp[us, tz=Etc/UTC]"
+      "type": "timestamp[us, tz=Etc/UTC]",
+      "description": "Date and time when file was last updated from source. Please note that this is in UTC (coordinated universal time), indicated by the Z at the end of each value. UTC time is 4 (in Spring/Summer) to 5 hours later depending on daylight savings."
     },
     {
       "name": "objectid",

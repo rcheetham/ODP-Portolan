@@ -20,6 +20,49 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+Each row is one block face in a residential permit parking district. `district_number` is the permit district. `latitude` and `longitude` repeat the point.
+
+- `street` — such as `PINE ST`, `S 13TH ST` or `LOMBARD ST`.
+- `latitude` — from `39.8899` to `40.0856`.
+- `longitude` — from `-75.2634` to `-75.0709`.
+- `district_number` — from `1` to `34`.
+- `block` — such as `300`, `400` or `700`.
+- `side` — such as `B/S`, `S/S` or `W/S`.
+- `city`, `state` — each holds one value on every row, so they carry no information.
+- `cartodb_id` — row ids from the source. They are not stable across versions.
+
+## Data quality & usage notes
+
+The geometry is point.
+
+## Example queries
+
+Rows per `side`:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT "side", count(*) AS n
+FROM read_parquet(getvariable('base') || '/transportation/residential_parking_permit_blocks/residential_parking_permit_blocks.parquet')
+GROUP BY 1 ORDER BY 2 DESC;
+```
+
+The features in a box of about one kilometre around City Hall:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT count(*) AS n
+FROM read_parquet(getvariable('base') || '/transportation/residential_parking_permit_blocks/residential_parking_permit_blocks.parquet')
+WHERE ST_Intersects(geometry, ST_MakeEnvelope(-75.1695, 39.9481, -75.1577, 39.9571));
+```
+
 ## Versions
 
 `residential_parking_permit_blocks.parquet` is always the current extract. Each earlier extract stays at

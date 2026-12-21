@@ -18,6 +18,38 @@ SELECT * FROM read_parquet(
 
 This is a table without geometry.
 
+## Schema & field notes
+
+Each row is one budget line: an amount for one department, fund and class of spending. `total` is in dollars. The City's fiscal year runs from July 1 to June 30.
+
+The City's definition of each column is its `description` in `table:columns` in `collection.json`, from the [City metadata catalog](https://metadata.phila.gov/).
+
+- `class_id` — such as `100`, `200` or `300`.
+- `total` — from `100` to `1172182395`.
+- `class` — such as `Personal Services`, `Purchase of Services` or `Materials and Supplies`.
+- `department` — such as `Streets`, `Public Health` or `Fire`.
+- `fund` — such as `General Fund`, `Grants Revenue Fund` or `Aviation Fund`.
+- `fiscal_year` — `2016` on every row.
+- `cartodb_id` — row ids from the source. They are not stable across versions.
+
+## Data quality & usage notes
+
+The table has no geometry.
+
+## Example queries
+
+Rows per `class`:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT "class", count(*) AS n
+FROM read_parquet(getvariable('base') || '/economy/operating_budget_fy_2016_proposed/operating_budget_fy_2016_proposed.parquet')
+GROUP BY 1 ORDER BY 2 DESC;
+```
+
 ## Versions
 
 `operating_budget_fy_2016_proposed.parquet` is always the current extract. Each earlier extract stays at

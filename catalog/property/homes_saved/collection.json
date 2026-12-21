@@ -95,6 +95,12 @@
       "href": "https://opendataphilly.org/datasets/homes-saved/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543868720583086178c4f86/representationdetails/55438ad89b989a05172d0d8f/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {

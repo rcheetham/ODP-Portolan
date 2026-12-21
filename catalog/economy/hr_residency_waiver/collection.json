@@ -93,6 +93,12 @@
       "href": "https://opendataphilly.org/datasets/residency-waivers/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/63065d27c87ca20022c50942/representationdetails/63065d27c87ca20022c50951/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -146,7 +152,8 @@
     },
     {
       "name": "terms",
-      "type": "string"
+      "type": "string",
+      "description": "The amount of time each Class code has to become a resident of the city of Philadelphia"
     },
     {
       "name": "waiver_number",

@@ -18,6 +18,36 @@ SELECT * FROM read_parquet(
 
 This is a table without geometry.
 
+## Schema & field notes
+
+The Department of Public Health stopped updating the COVID tables in December 2024, so this table is a snapshot. `etl_timestamp` is the time of the last load. Categories with fewer than 6 counts are suppressed. Each row counts the people with one test result and one outcome.
+
+The City's definition of each column is its `description` in `table:columns` in `collection.json`, from the [City metadata catalog](https://metadata.phila.gov/).
+
+- `test_result` — one of `positive` or `negative`. `positive` is most rows.
+- `covid_outcome` — unique on every row, such as `died`.
+- `count` — unique on every row, such as `5516`.
+- `etl_timestamp` — one value on every row.
+- `cartodb_id`, `objectid` — row ids from the source. They are not stable across versions.
+
+## Data quality & usage notes
+
+The table has no geometry.
+
+## Example queries
+
+Rows per `covid_outcome`:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT "covid_outcome", count(*) AS n
+FROM read_parquet(getvariable('base') || '/health_human_services/covid_cases_by_outcome/covid_cases_by_outcome.parquet')
+GROUP BY 1 ORDER BY 2 DESC;
+```
+
 ## Versions
 
 `covid_cases_by_outcome.parquet` is always the current extract. Each earlier extract stays at

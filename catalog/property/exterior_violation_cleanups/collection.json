@@ -101,6 +101,12 @@
       "pmtiles:layers": [
         "exterior_violation_cleanups"
       ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5543866b20583086178c4f12/representationdetails/55438aae9b989a05172d0d49/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
     }
   ],
   "assets": {
@@ -175,23 +181,28 @@
     },
     {
       "name": "id",
-      "type": "int32"
+      "type": "int32",
+      "description": "Unique row id"
     },
     {
       "name": "address",
-      "type": "string"
+      "type": "string",
+      "description": "Address of the lot that was cleaned"
     },
     {
       "name": "zip",
-      "type": "int32"
+      "type": "int32",
+      "description": "The last two digits of the Zip code for the address cleaned. These two digits would follow '191' as in '19124'"
     },
     {
       "name": "inspection",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "Date and time the property was inspected"
     },
     {
       "name": "abatement",
-      "type": "timestamp[us, tz=UTC]"
+      "type": "timestamp[us, tz=UTC]",
+      "description": "Date and time the property was abated"
     },
     {
       "name": "descriptio",
@@ -199,11 +210,13 @@
     },
     {
       "name": "lat",
-      "type": "double"
+      "type": "double",
+      "description": "The Latitude coordinate of the address"
     },
     {
       "name": "lng",
-      "type": "double"
+      "type": "double",
+      "description": "The Longitude coordinate of the address"
     },
     {
       "name": "geometry",
