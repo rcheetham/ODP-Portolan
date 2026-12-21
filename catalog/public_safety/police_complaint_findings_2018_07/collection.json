@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Philadelphia Police Complaint Archive: Findings (July 2018)",
   "description": "Late last year, the City of Philadelphia began posting online certain data about civilian complaints against the Philadelphia Police Department. The City will only make these data available on a five-year rolling basis, however.\n\nSource: [Philadelphia Police Complaint Archive: Findings](https://opendataphilly.org/datasets/philadelphia-police-complaint-archive/) on OpenDataPhilly.",
@@ -44,8 +45,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-20T23:59:45Z",
+          "2026-12-20T23:59:45Z"
         ]
       ]
     }
@@ -100,7 +101,17 @@
       "title": "Philadelphia Police Complaint Archive: Findings (July 2018)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T23:58:05Z",
+      "odp:source_updated": "2026-12-20T23:59:45Z",
+      "table:row_count": 8978,
+      "odp:content_hash": "82818158780416608265569:8978",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 31261,
+      "file:checksum": "1220eabca12ccf2d5a691d85515455fa53483d9d0e2ffb9a2591180d6a4d58bc27a5"
     },
     "documentation": {
       "href": "./README.md",
@@ -109,5 +120,41 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-20",
+  "updated": "2026-12-20T23:58:05Z",
+  "odp:source_updated": "2026-12-20T23:59:45Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/philadelphia-police-complaint-archive/",
+  "table:columns": [
+    {
+      "name": "cap_number",
+      "type": "string"
+    },
+    {
+      "name": "po_initials",
+      "type": "string"
+    },
+    {
+      "name": "po_race",
+      "type": "string"
+    },
+    {
+      "name": "po_sex",
+      "type": "string"
+    },
+    {
+      "name": "allegations_investigated",
+      "type": "string"
+    },
+    {
+      "name": "investigative_findings",
+      "type": "string"
+    },
+    {
+      "name": "disciplinary_findings",
+      "type": "string"
+    }
+  ],
+  "table:row_count": 8978
 }

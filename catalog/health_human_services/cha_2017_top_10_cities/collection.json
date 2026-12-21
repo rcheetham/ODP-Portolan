@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Community Health Assessment 2017: Ten Largest US Cities",
   "description": "The 2017 Community Health Assessment datasets are a snapshot in time and have since been restructured and released as the Health of the City Report. For current data, please use the The Health of the City data.\n\nSource: [Community Health Assessment 2017: Ten Largest US Cities](https://opendataphilly.org/datasets/community-health-assessment-philadelphia-department-of-public-health/) on OpenDataPhilly.",
@@ -44,8 +45,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-20T23:59:42Z",
+          "2026-12-20T23:59:42Z"
         ]
       ]
     }
@@ -100,7 +101,17 @@
       "title": "Community Health Assessment 2017: Ten Largest US Cities",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T23:58:05Z",
+      "odp:source_updated": "2026-12-20T23:59:42Z",
+      "table:row_count": 39,
+      "odp:content_hash": "379844797288954494826:39",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 13669,
+      "file:checksum": "1220c6abe8c37c7434dbca1f522dd36afd06b28dcb821bf91bff17f9237f0f66a797"
     },
     "documentation": {
       "href": "./README.md",
@@ -109,5 +120,113 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-20",
+  "updated": "2026-12-20T23:58:05Z",
+  "odp:source_updated": "2026-12-20T23:59:42Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/community-health-assessment-philadelphia-department-of-public-health/",
+  "table:columns": [
+    {
+      "name": "Category",
+      "type": "string"
+    },
+    {
+      "name": "Indicator",
+      "type": "string"
+    },
+    {
+      "name": "subTitle",
+      "type": "string"
+    },
+    {
+      "name": "dataType",
+      "type": "string"
+    },
+    {
+      "name": "dataSource",
+      "type": "string"
+    },
+    {
+      "name": "dataSourceYear",
+      "type": "string"
+    },
+    {
+      "name": "dataSource2",
+      "type": "string"
+    },
+    {
+      "name": "dataSourceYear2",
+      "type": "int64"
+    },
+    {
+      "name": "description",
+      "type": "string"
+    },
+    {
+      "name": "chartComment",
+      "type": "string"
+    },
+    {
+      "name": "Note",
+      "type": "string"
+    },
+    {
+      "name": "Philadelphia",
+      "type": "double"
+    },
+    {
+      "name": "New York City",
+      "type": "double"
+    },
+    {
+      "name": "NYC-Bronx",
+      "type": "double"
+    },
+    {
+      "name": "NYC-Kings",
+      "type": "double"
+    },
+    {
+      "name": "Los Angeles-Los Angeles",
+      "type": "double"
+    },
+    {
+      "name": "Chicago-Cook",
+      "type": "double"
+    },
+    {
+      "name": "Houston-Harris",
+      "type": "double"
+    },
+    {
+      "name": "Phoenix-Maricopa",
+      "type": "double"
+    },
+    {
+      "name": "San Antonio-Bexar",
+      "type": "double"
+    },
+    {
+      "name": "San Diego-San Diego",
+      "type": "double"
+    },
+    {
+      "name": "Dallas-Dallas",
+      "type": "double"
+    },
+    {
+      "name": "San Jose-Santa Clara",
+      "type": "double"
+    },
+    {
+      "name": "Nationwide",
+      "type": "double"
+    },
+    {
+      "name": "CityOrCounty",
+      "type": "string"
+    }
+  ],
+  "table:row_count": 39
 }

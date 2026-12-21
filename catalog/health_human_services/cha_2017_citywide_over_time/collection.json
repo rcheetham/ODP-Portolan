@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Community Health Assessment 2017: Citywide Over Time",
   "description": "The 2017 Community Health Assessment datasets are a snapshot in time and have since been restructured and released as the Health of the City Report. For current data, please use the The Health of the City data.\n\nSource: [Community Health Assessment 2017: Citywide Over Time](https://opendataphilly.org/datasets/community-health-assessment-philadelphia-department-of-public-health/) on OpenDataPhilly.",
@@ -44,8 +45,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-20T23:59:41Z",
+          "2026-12-20T23:59:41Z"
         ]
       ]
     }
@@ -100,7 +101,17 @@
       "title": "Community Health Assessment 2017: Citywide Over Time",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T23:58:05Z",
+      "odp:source_updated": "2026-12-20T23:59:41Z",
+      "table:row_count": 81,
+      "odp:content_hash": "740818975666290761798:81",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 19364,
+      "file:checksum": "12207ff6b828942a7ec182d6b444d176f8b603630417a961c48891943b5df886018d"
     },
     "documentation": {
       "href": "./README.md",
@@ -109,5 +120,117 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-20",
+  "updated": "2026-12-20T23:58:05Z",
+  "odp:source_updated": "2026-12-20T23:59:41Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/community-health-assessment-philadelphia-department-of-public-health/",
+  "table:columns": [
+    {
+      "name": "Category",
+      "type": "string"
+    },
+    {
+      "name": "Indicator",
+      "type": "string"
+    },
+    {
+      "name": "subTitle",
+      "type": "string"
+    },
+    {
+      "name": "dataType",
+      "type": "string"
+    },
+    {
+      "name": "dataSource",
+      "type": "string"
+    },
+    {
+      "name": "dataSourceYear",
+      "type": "string"
+    },
+    {
+      "name": "description",
+      "type": "string"
+    },
+    {
+      "name": "chartComment",
+      "type": "string"
+    },
+    {
+      "name": "Note",
+      "type": "string"
+    },
+    {
+      "name": "2000",
+      "type": "double"
+    },
+    {
+      "name": "2001",
+      "type": "double"
+    },
+    {
+      "name": "2002",
+      "type": "double"
+    },
+    {
+      "name": "2003",
+      "type": "double"
+    },
+    {
+      "name": "2004",
+      "type": "double"
+    },
+    {
+      "name": "2005",
+      "type": "double"
+    },
+    {
+      "name": "2006",
+      "type": "double"
+    },
+    {
+      "name": "2007",
+      "type": "double"
+    },
+    {
+      "name": "2008",
+      "type": "double"
+    },
+    {
+      "name": "2009",
+      "type": "double"
+    },
+    {
+      "name": "2010",
+      "type": "double"
+    },
+    {
+      "name": "2011",
+      "type": "double"
+    },
+    {
+      "name": "2012",
+      "type": "double"
+    },
+    {
+      "name": "2013",
+      "type": "double"
+    },
+    {
+      "name": "2014",
+      "type": "double"
+    },
+    {
+      "name": "2015",
+      "type": "double"
+    },
+    {
+      "name": "2016",
+      "type": "double"
+    }
+  ],
+  "table:row_count": 81
 }

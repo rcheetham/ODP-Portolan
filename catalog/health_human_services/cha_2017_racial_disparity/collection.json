@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Community Health Assessment 2017: Citywide Disparity",
   "description": "The 2017 Community Health Assessment datasets are a snapshot in time and have since been restructured and released as the Health of the City Report. For current data, please use the The Health of the City data.\n\nSource: [Community Health Assessment 2017: Citywide Disparity](https://opendataphilly.org/datasets/community-health-assessment-philadelphia-department-of-public-health/) on OpenDataPhilly.",
@@ -44,8 +45,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-20T23:59:40Z",
+          "2026-12-20T23:59:40Z"
         ]
       ]
     }
@@ -100,7 +101,17 @@
       "title": "Community Health Assessment 2017: Citywide Disparity",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T23:58:05Z",
+      "odp:source_updated": "2026-12-20T23:59:40Z",
+      "table:row_count": 59,
+      "odp:content_hash": "556973533297616933940:59",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 11137,
+      "file:checksum": "122090c4c8c4fa9e681063735cd973bc3ceeba385e50e919e28ecfff4aed023c8af5"
     },
     "documentation": {
       "href": "./README.md",
@@ -109,5 +120,69 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-20",
+  "updated": "2026-12-20T23:58:05Z",
+  "odp:source_updated": "2026-12-20T23:59:40Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/community-health-assessment-philadelphia-department-of-public-health/",
+  "table:columns": [
+    {
+      "name": "Category",
+      "type": "string"
+    },
+    {
+      "name": "Indicator",
+      "type": "string"
+    },
+    {
+      "name": "subTitle",
+      "type": "string"
+    },
+    {
+      "name": "dataType",
+      "type": "string"
+    },
+    {
+      "name": "dataSource",
+      "type": "string"
+    },
+    {
+      "name": "dataSourceYear",
+      "type": "string"
+    },
+    {
+      "name": "description",
+      "type": "string"
+    },
+    {
+      "name": "chartComment",
+      "type": "string"
+    },
+    {
+      "name": "Note",
+      "type": "string"
+    },
+    {
+      "name": "Total population",
+      "type": "double"
+    },
+    {
+      "name": "Black, non-Hispanic",
+      "type": "double"
+    },
+    {
+      "name": "White, non-Hispanic",
+      "type": "double"
+    },
+    {
+      "name": "Hispanic",
+      "type": "double"
+    },
+    {
+      "name": "Asian, non-Hispanic",
+      "type": "double"
+    }
+  ],
+  "table:row_count": 59
 }

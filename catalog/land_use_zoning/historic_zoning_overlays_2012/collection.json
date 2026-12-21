@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Historic Zoning Overlay Districts (2012)",
   "description": "The City of Philadelphia made a major revision of the zoning code and base maps in 2012. These shapefiles provide a few historic versions of zoning data up to the time of the zoning code change.\n\nSource: [Historic Zoning Overlay Districts](https://opendataphilly.org/datasets/historic-philadelphia-zoning/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2806865157,
+          39.8941554662,
+          -74.9557407146,
+          40.1379267336
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-20T23:59:27Z",
+          "2026-12-20T23:59:27Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Historic Zoning Overlay Districts (2012)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T23:58:05Z",
+      "odp:source_updated": "2026-12-20T23:59:27Z",
+      "table:row_count": 76,
+      "odp:content_hash": "792923446436513320469:76",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 815194,
+      "file:checksum": "1220ba2b9eac7bbdfb39224f97a87810bde6f9b20c854d86fbc71d31a989e11ca701"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "historic_zoning_overlays_2012 (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 331953,
+      "file:checksum": "1220d15960931b78f089f28ef98ac38e8a1f0d8ede604b83b6f92f9a998951292d65"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,72 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./historic_zoning_overlays_2012.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 232094,
+      "file:checksum": "12207df2b7f89195c167987486415931076e1de72942356658ed84871a51cbc99531",
+      "title": "Historic Zoning Overlay Districts (2012) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "historic_zoning_overlays_2012"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T23:58:05Z",
+  "odp:source_updated": "2026-12-20T23:59:27Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/historic-philadelphia-zoning/",
+  "table:columns": [
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "OVERLAY_NA",
+      "type": "string"
+    },
+    {
+      "name": "OVERLAY_SY",
+      "type": "string"
+    },
+    {
+      "name": "REGULATION",
+      "type": "string"
+    },
+    {
+      "name": "CODE_SECTI",
+      "type": "string"
+    },
+    {
+      "name": "CODE_SEC_1",
+      "type": "string"
+    },
+    {
+      "name": "SUNSET_DAT",
+      "type": "date32[day]"
+    },
+    {
+      "name": "SHAPE_AREA",
+      "type": "double"
+    },
+    {
+      "name": "SHAPE_LEN",
+      "type": "double"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 76
 }

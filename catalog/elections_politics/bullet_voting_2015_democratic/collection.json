@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Bullet Voting 2015: Democratic Primary",
   "description": "Each voter is allowed to select up to five candidates for City Council At-Large. When a voter chooses only one candidate, it is known as 'bullet voting'.\n\nSource: [Bullet Voting 2015: Democratic Primary](https://opendataphilly.org/datasets/bullet-voting-2015/) on OpenDataPhilly.",
@@ -44,8 +45,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-20T23:59:36Z",
+          "2026-12-20T23:59:36Z"
         ]
       ]
     }
@@ -100,7 +101,17 @@
       "title": "Bullet Voting 2015: Democratic Primary",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T23:58:05Z",
+      "odp:source_updated": "2026-12-20T23:59:36Z",
+      "table:row_count": 2018,
+      "odp:content_hash": "19986775674752153435533:2018",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 86406,
+      "file:checksum": "1220184310b0a718ea9e1f03e95ffdb20ce674689052638784bc4796d34df50c19c0"
     },
     "documentation": {
       "href": "./README.md",
@@ -109,5 +120,613 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-20",
+  "updated": "2026-12-20T23:58:05Z",
+  "odp:source_updated": "2026-12-20T23:59:36Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/bullet-voting-2015/",
+  "table:columns": [
+    {
+      "name": "column000",
+      "type": "string"
+    },
+    {
+      "name": "# of Votes per Voter",
+      "type": "int64"
+    },
+    {
+      "name": "column002",
+      "type": "int64"
+    },
+    {
+      "name": "column003",
+      "type": "int64"
+    },
+    {
+      "name": "column004",
+      "type": "int64"
+    },
+    {
+      "name": "column005",
+      "type": "int64"
+    },
+    {
+      "name": "column006",
+      "type": "int64"
+    },
+    {
+      "name": "Bullet Votes Per Candidate",
+      "type": "string"
+    },
+    {
+      "name": "column008",
+      "type": "string"
+    },
+    {
+      "name": "column009",
+      "type": "string"
+    },
+    {
+      "name": "column010",
+      "type": "string"
+    },
+    {
+      "name": "column011",
+      "type": "string"
+    },
+    {
+      "name": "column012",
+      "type": "string"
+    },
+    {
+      "name": "column013",
+      "type": "string"
+    },
+    {
+      "name": "column014",
+      "type": "string"
+    },
+    {
+      "name": "column015",
+      "type": "string"
+    },
+    {
+      "name": "column016",
+      "type": "string"
+    },
+    {
+      "name": "column017",
+      "type": "string"
+    },
+    {
+      "name": "column018",
+      "type": "string"
+    },
+    {
+      "name": "column019",
+      "type": "string"
+    },
+    {
+      "name": "column020",
+      "type": "string"
+    },
+    {
+      "name": "column021",
+      "type": "string"
+    },
+    {
+      "name": "column022",
+      "type": "string"
+    },
+    {
+      "name": "column023",
+      "type": "string"
+    },
+    {
+      "name": "Double Bullet Pairs",
+      "type": "string"
+    },
+    {
+      "name": "column025",
+      "type": "string"
+    },
+    {
+      "name": "column026",
+      "type": "string"
+    },
+    {
+      "name": "column027",
+      "type": "string"
+    },
+    {
+      "name": "column028",
+      "type": "string"
+    },
+    {
+      "name": "column029",
+      "type": "string"
+    },
+    {
+      "name": "column030",
+      "type": "string"
+    },
+    {
+      "name": "column031",
+      "type": "string"
+    },
+    {
+      "name": "column032",
+      "type": "string"
+    },
+    {
+      "name": "column033",
+      "type": "string"
+    },
+    {
+      "name": "column034",
+      "type": "string"
+    },
+    {
+      "name": "column035",
+      "type": "string"
+    },
+    {
+      "name": "column036",
+      "type": "string"
+    },
+    {
+      "name": "column037",
+      "type": "string"
+    },
+    {
+      "name": "column038",
+      "type": "string"
+    },
+    {
+      "name": "column039",
+      "type": "string"
+    },
+    {
+      "name": "column040",
+      "type": "string"
+    },
+    {
+      "name": "column041",
+      "type": "string"
+    },
+    {
+      "name": "column042",
+      "type": "string"
+    },
+    {
+      "name": "column043",
+      "type": "string"
+    },
+    {
+      "name": "column044",
+      "type": "string"
+    },
+    {
+      "name": "column045",
+      "type": "string"
+    },
+    {
+      "name": "column046",
+      "type": "string"
+    },
+    {
+      "name": "column047",
+      "type": "string"
+    },
+    {
+      "name": "column048",
+      "type": "string"
+    },
+    {
+      "name": "column049",
+      "type": "string"
+    },
+    {
+      "name": "column050",
+      "type": "string"
+    },
+    {
+      "name": "column051",
+      "type": "string"
+    },
+    {
+      "name": "column052",
+      "type": "string"
+    },
+    {
+      "name": "column053",
+      "type": "string"
+    },
+    {
+      "name": "column054",
+      "type": "string"
+    },
+    {
+      "name": "column055",
+      "type": "string"
+    },
+    {
+      "name": "column056",
+      "type": "string"
+    },
+    {
+      "name": "column057",
+      "type": "string"
+    },
+    {
+      "name": "column058",
+      "type": "string"
+    },
+    {
+      "name": "column059",
+      "type": "string"
+    },
+    {
+      "name": "column060",
+      "type": "string"
+    },
+    {
+      "name": "column061",
+      "type": "string"
+    },
+    {
+      "name": "column062",
+      "type": "string"
+    },
+    {
+      "name": "column063",
+      "type": "string"
+    },
+    {
+      "name": "column064",
+      "type": "string"
+    },
+    {
+      "name": "column065",
+      "type": "string"
+    },
+    {
+      "name": "column066",
+      "type": "string"
+    },
+    {
+      "name": "column067",
+      "type": "string"
+    },
+    {
+      "name": "column068",
+      "type": "string"
+    },
+    {
+      "name": "column069",
+      "type": "string"
+    },
+    {
+      "name": "column070",
+      "type": "string"
+    },
+    {
+      "name": "column071",
+      "type": "string"
+    },
+    {
+      "name": "column072",
+      "type": "string"
+    },
+    {
+      "name": "column073",
+      "type": "string"
+    },
+    {
+      "name": "column074",
+      "type": "string"
+    },
+    {
+      "name": "column075",
+      "type": "string"
+    },
+    {
+      "name": "column076",
+      "type": "string"
+    },
+    {
+      "name": "column077",
+      "type": "string"
+    },
+    {
+      "name": "column078",
+      "type": "string"
+    },
+    {
+      "name": "column079",
+      "type": "string"
+    },
+    {
+      "name": "column080",
+      "type": "string"
+    },
+    {
+      "name": "column081",
+      "type": "string"
+    },
+    {
+      "name": "column082",
+      "type": "string"
+    },
+    {
+      "name": "column083",
+      "type": "string"
+    },
+    {
+      "name": "column084",
+      "type": "string"
+    },
+    {
+      "name": "column085",
+      "type": "string"
+    },
+    {
+      "name": "column086",
+      "type": "string"
+    },
+    {
+      "name": "column087",
+      "type": "string"
+    },
+    {
+      "name": "column088",
+      "type": "string"
+    },
+    {
+      "name": "column089",
+      "type": "string"
+    },
+    {
+      "name": "column090",
+      "type": "string"
+    },
+    {
+      "name": "column091",
+      "type": "string"
+    },
+    {
+      "name": "column092",
+      "type": "string"
+    },
+    {
+      "name": "column093",
+      "type": "string"
+    },
+    {
+      "name": "column094",
+      "type": "string"
+    },
+    {
+      "name": "column095",
+      "type": "string"
+    },
+    {
+      "name": "column096",
+      "type": "string"
+    },
+    {
+      "name": "column097",
+      "type": "string"
+    },
+    {
+      "name": "column098",
+      "type": "string"
+    },
+    {
+      "name": "column099",
+      "type": "string"
+    },
+    {
+      "name": "column100",
+      "type": "string"
+    },
+    {
+      "name": "column101",
+      "type": "string"
+    },
+    {
+      "name": "column102",
+      "type": "string"
+    },
+    {
+      "name": "column103",
+      "type": "string"
+    },
+    {
+      "name": "column104",
+      "type": "string"
+    },
+    {
+      "name": "column105",
+      "type": "string"
+    },
+    {
+      "name": "column106",
+      "type": "string"
+    },
+    {
+      "name": "column107",
+      "type": "string"
+    },
+    {
+      "name": "column108",
+      "type": "string"
+    },
+    {
+      "name": "column109",
+      "type": "string"
+    },
+    {
+      "name": "column110",
+      "type": "string"
+    },
+    {
+      "name": "column111",
+      "type": "string"
+    },
+    {
+      "name": "column112",
+      "type": "string"
+    },
+    {
+      "name": "column113",
+      "type": "string"
+    },
+    {
+      "name": "column114",
+      "type": "string"
+    },
+    {
+      "name": "column115",
+      "type": "string"
+    },
+    {
+      "name": "column116",
+      "type": "string"
+    },
+    {
+      "name": "column117",
+      "type": "string"
+    },
+    {
+      "name": "column118",
+      "type": "string"
+    },
+    {
+      "name": "column119",
+      "type": "string"
+    },
+    {
+      "name": "column120",
+      "type": "string"
+    },
+    {
+      "name": "column121",
+      "type": "string"
+    },
+    {
+      "name": "column122",
+      "type": "string"
+    },
+    {
+      "name": "column123",
+      "type": "string"
+    },
+    {
+      "name": "column124",
+      "type": "string"
+    },
+    {
+      "name": "column125",
+      "type": "string"
+    },
+    {
+      "name": "column126",
+      "type": "string"
+    },
+    {
+      "name": "column127",
+      "type": "string"
+    },
+    {
+      "name": "column128",
+      "type": "string"
+    },
+    {
+      "name": "column129",
+      "type": "string"
+    },
+    {
+      "name": "column130",
+      "type": "string"
+    },
+    {
+      "name": "column131",
+      "type": "string"
+    },
+    {
+      "name": "column132",
+      "type": "string"
+    },
+    {
+      "name": "column133",
+      "type": "string"
+    },
+    {
+      "name": "column134",
+      "type": "string"
+    },
+    {
+      "name": "column135",
+      "type": "string"
+    },
+    {
+      "name": "column136",
+      "type": "string"
+    },
+    {
+      "name": "column137",
+      "type": "string"
+    },
+    {
+      "name": "column138",
+      "type": "string"
+    },
+    {
+      "name": "column139",
+      "type": "string"
+    },
+    {
+      "name": "column140",
+      "type": "string"
+    },
+    {
+      "name": "column141",
+      "type": "string"
+    },
+    {
+      "name": "column142",
+      "type": "string"
+    },
+    {
+      "name": "column143",
+      "type": "string"
+    },
+    {
+      "name": "column144",
+      "type": "string"
+    },
+    {
+      "name": "column145",
+      "type": "string"
+    },
+    {
+      "name": "column146",
+      "type": "string"
+    },
+    {
+      "name": "column147",
+      "type": "string"
+    },
+    {
+      "name": "column148",
+      "type": "string"
+    },
+    {
+      "name": "column149",
+      "type": "string"
+    }
+  ],
+  "table:row_count": 2018
 }

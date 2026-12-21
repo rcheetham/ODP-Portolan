@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Philadelphia Police Complaint Archive: Complainants (July 2018)",
   "description": "Late last year, the City of Philadelphia began posting online certain data about civilian complaints against the Philadelphia Police Department. The City will only make these data available on a five-year rolling basis, however.\n\nSource: [Philadelphia Police Complaint Archive: Complainants](https://opendataphilly.org/datasets/philadelphia-police-complaint-archive/) on OpenDataPhilly.",
@@ -44,8 +45,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-20T23:59:46Z",
+          "2026-12-20T23:59:46Z"
         ]
       ]
     }
@@ -100,7 +101,17 @@
       "title": "Philadelphia Police Complaint Archive: Complainants (July 2018)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T23:58:05Z",
+      "odp:source_updated": "2026-12-20T23:59:46Z",
+      "table:row_count": 4065,
+      "odp:content_hash": "37472348230784285025818:4065",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 17543,
+      "file:checksum": "1220b254169fd8dcc8f8e80bc64bddaa17ba65807a3869ad52b22137583bd19bacbc"
     },
     "documentation": {
       "href": "./README.md",
@@ -109,5 +120,33 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-20",
+  "updated": "2026-12-20T23:58:05Z",
+  "odp:source_updated": "2026-12-20T23:59:46Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/philadelphia-police-complaint-archive/",
+  "table:columns": [
+    {
+      "name": "cap_number",
+      "type": "string"
+    },
+    {
+      "name": "complainant_sex",
+      "type": "string"
+    },
+    {
+      "name": "complainant_race",
+      "type": "string"
+    },
+    {
+      "name": "complainant_age",
+      "type": "string"
+    },
+    {
+      "name": "complainant_initials",
+      "type": "string"
+    }
+  ],
+  "table:row_count": 4065
 }

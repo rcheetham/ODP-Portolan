@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Pennypack Park Trail Map",
   "description": "This is a map of trails in Pennypack Park, Lorimer Park and Pennypack Trust located in Northeast Philadelphia and Montgomery County, PA. Trails were identified and collected using common GPS watches (Garmin, Polar, etc) GPX data and verifying trails visually using high res aerial imagery to accurately adjust to trails.\n\nSource: [Pennypack Park Trail Map](https://opendataphilly.org/datasets/pennypack-park-trail-map/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.0835224329,
+          40.0254834347,
+          -75.0059548234,
+          40.1517356011
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-20T23:58:11Z",
+          "2026-12-20T23:58:11Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Pennypack Park Trail Map",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T23:58:05Z",
+      "odp:source_updated": "2026-12-20T23:58:11Z",
+      "table:row_count": 358,
+      "odp:content_hash": "3419478877189994968256:358",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 144497,
+      "file:checksum": "12209be25e00b9a827e6348428e386fbe47162cf999dabd4f0d3011edfe61bd717e7"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "pennypack_park_trails (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 298612,
+      "file:checksum": "1220b1550d2d6244af405c7bc356e3e29dada2771893d28fa8795c1c79fcf13b16cc"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,92 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pennypack_park_trails.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 172885,
+      "file:checksum": "1220d8b772be1935056c4f45c9637f9e2a65a48c461baa629d7618a60ef560ce1a5f",
+      "title": "Pennypack Park Trail Map thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pennypack_park_trails"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T23:58:05Z",
+  "odp:source_updated": "2026-12-20T23:58:11Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pennypack-park-trail-map/",
+  "table:columns": [
+    {
+      "name": "OBJECTID",
+      "type": "int32"
+    },
+    {
+      "name": "MATERIAL",
+      "type": "string"
+    },
+    {
+      "name": "WIDTH",
+      "type": "int32"
+    },
+    {
+      "name": "TRL_LENGTH",
+      "type": "double"
+    },
+    {
+      "name": "NAME",
+      "type": "string"
+    },
+    {
+      "name": "PARK_NAME",
+      "type": "string"
+    },
+    {
+      "name": "SHAPE_LENG",
+      "type": "double"
+    },
+    {
+      "name": "RuleID",
+      "type": "int32"
+    },
+    {
+      "name": "GlobalID",
+      "type": "string"
+    },
+    {
+      "name": "CreationDate",
+      "type": "int64"
+    },
+    {
+      "name": "Creator",
+      "type": "string"
+    },
+    {
+      "name": "EditDate",
+      "type": "int64"
+    },
+    {
+      "name": "Editor",
+      "type": "string"
+    },
+    {
+      "name": "Shape_Length",
+      "type": "double"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 358
 }

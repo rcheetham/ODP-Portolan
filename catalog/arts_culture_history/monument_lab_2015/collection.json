@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Speculative Monuments for Philadelphia: 2015 Discovery Phase",
   "description": "This data describes proposals for future monuments collected from Philadelphia residents and visitors to during Monument Lab events in May 2015 and Autumn 2017. Each proposal was transcribed and analyzed by the Monument Lab team, and is identified with the location of the proposed monument.\n\nSource: [Speculative Monuments for Philadelphia: 2015 Discovery Phase](https://opendataphilly.org/datasets/speculative-monuments-for-philadelphia/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.257105,
+          39.868115,
+          -74.961509,
+          40.093163
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-20T23:58:22Z",
+          "2026-12-20T23:58:22Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Speculative Monuments for Philadelphia: 2015 Discovery Phase",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T23:58:05Z",
+      "odp:source_updated": "2026-12-20T23:58:22Z",
+      "table:row_count": 462,
+      "odp:content_hash": "4181155024124853143782:462",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 25,
+      "odp:emptied_geometries": 0,
+      "file:size": 101209,
+      "file:checksum": "12203c688ef0b700e952580f2d8bbe77bfe510e9f7d473aaa73fea9dd87a00c95a65"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "monument_lab_2015 (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 803806,
+      "file:checksum": "12204f498a9d264f81f656b93858c63a6986053b4fa4130c8b1dd07bbd756406bdae"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,468 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./monument_lab_2015.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 210518,
+      "file:checksum": "1220bcd05e0004d5cc835183f764e0a00faf15a95375585b5af1a36b13ed8f599c6a",
+      "title": "Speculative Monuments for Philadelphia: 2015 Discovery Phase thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "monument_lab_2015"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T23:58:05Z",
+  "odp:source_updated": "2026-12-20T23:58:22Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/speculative-monuments-for-philadelphia/",
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "type_walkway",
+      "type": "int32"
+    },
+    {
+      "name": "type_vacant_lot",
+      "type": "int32"
+    },
+    {
+      "name": "type_tree",
+      "type": "int32"
+    },
+    {
+      "name": "type_tag_graffiti",
+      "type": "int32"
+    },
+    {
+      "name": "type_stumble_stone",
+      "type": "int32"
+    },
+    {
+      "name": "type_speech",
+      "type": "int32"
+    },
+    {
+      "name": "type_song_sound",
+      "type": "int32"
+    },
+    {
+      "name": "type_shrine",
+      "type": "int32"
+    },
+    {
+      "name": "type_sculpture_statue",
+      "type": "int32"
+    },
+    {
+      "name": "type_scholarship",
+      "type": "int32"
+    },
+    {
+      "name": "type_protest",
+      "type": "int32"
+    },
+    {
+      "name": "type_poem",
+      "type": "int32"
+    },
+    {
+      "name": "type_plaque",
+      "type": "int32"
+    },
+    {
+      "name": "type_performance",
+      "type": "int32"
+    },
+    {
+      "name": "type_park",
+      "type": "int32"
+    },
+    {
+      "name": "type_parade",
+      "type": "int32"
+    },
+    {
+      "name": "type_obelisk",
+      "type": "int32"
+    },
+    {
+      "name": "type_museum",
+      "type": "int32"
+    },
+    {
+      "name": "type_mural",
+      "type": "int32"
+    },
+    {
+      "name": "type_mosaic",
+      "type": "int32"
+    },
+    {
+      "name": "type_meal",
+      "type": "int32"
+    },
+    {
+      "name": "type_interactive",
+      "type": "int32"
+    },
+    {
+      "name": "type_historical_marker",
+      "type": "int32"
+    },
+    {
+      "name": "type_gateway",
+      "type": "int32"
+    },
+    {
+      "name": "type_garden",
+      "type": "int32"
+    },
+    {
+      "name": "type_digital_project",
+      "type": "int32"
+    },
+    {
+      "name": "type_community_resource_center",
+      "type": "int32"
+    },
+    {
+      "name": "type_closed_school",
+      "type": "int32"
+    },
+    {
+      "name": "type_closed_factory",
+      "type": "int32"
+    },
+    {
+      "name": "type_celebration",
+      "type": "int32"
+    },
+    {
+      "name": "type_bridge",
+      "type": "int32"
+    },
+    {
+      "name": "type_book",
+      "type": "int32"
+    },
+    {
+      "name": "type_billboard",
+      "type": "int32"
+    },
+    {
+      "name": "type_bench",
+      "type": "int32"
+    },
+    {
+      "name": "type_archeological_site",
+      "type": "int32"
+    },
+    {
+      "name": "type_arch",
+      "type": "int32"
+    },
+    {
+      "name": "topic_youth",
+      "type": "int32"
+    },
+    {
+      "name": "topic_women",
+      "type": "int32"
+    },
+    {
+      "name": "topic_william_penn",
+      "type": "int32"
+    },
+    {
+      "name": "topic_water",
+      "type": "int32"
+    },
+    {
+      "name": "topic_war",
+      "type": "int32"
+    },
+    {
+      "name": "topic_violence",
+      "type": "int32"
+    },
+    {
+      "name": "topic_unity",
+      "type": "int32"
+    },
+    {
+      "name": "topic_technology",
+      "type": "int32"
+    },
+    {
+      "name": "topic_sustainability",
+      "type": "int32"
+    },
+    {
+      "name": "topic_street_art",
+      "type": "int32"
+    },
+    {
+      "name": "topic_sports",
+      "type": "int32"
+    },
+    {
+      "name": "topic_social_justice",
+      "type": "int32"
+    },
+    {
+      "name": "topic_slavery",
+      "type": "int32"
+    },
+    {
+      "name": "topic_sexuality",
+      "type": "int32"
+    },
+    {
+      "name": "topic_seniors",
+      "type": "int32"
+    },
+    {
+      "name": "topic_rocky",
+      "type": "int32"
+    },
+    {
+      "name": "topic_religion",
+      "type": "int32"
+    },
+    {
+      "name": "topic_public_safety",
+      "type": "int32"
+    },
+    {
+      "name": "topic_public_health",
+      "type": "int32"
+    },
+    {
+      "name": "topic_pretzel",
+      "type": "int32"
+    },
+    {
+      "name": "topic_peace",
+      "type": "int32"
+    },
+    {
+      "name": "topic_outer_space",
+      "type": "int32"
+    },
+    {
+      "name": "topic_neighborhoods",
+      "type": "int32"
+    },
+    {
+      "name": "topic_music",
+      "type": "int32"
+    },
+    {
+      "name": "topic_move",
+      "type": "int32"
+    },
+    {
+      "name": "topic_monument_lab",
+      "type": "int32"
+    },
+    {
+      "name": "topic_mass_incarceration",
+      "type": "int32"
+    },
+    {
+      "name": "topic_love",
+      "type": "int32"
+    },
+    {
+      "name": "topic_liberty_bell",
+      "type": "int32"
+    },
+    {
+      "name": "topic_justice",
+      "type": "int32"
+    },
+    {
+      "name": "topic_indigenous_peoples",
+      "type": "int32"
+    },
+    {
+      "name": "topic_immigration",
+      "type": "int32"
+    },
+    {
+      "name": "topic_hunger",
+      "type": "int32"
+    },
+    {
+      "name": "topic_homelessness",
+      "type": "int32"
+    },
+    {
+      "name": "topic_green_space_or_nature",
+      "type": "int32"
+    },
+    {
+      "name": "topic_gentrification",
+      "type": "int32"
+    },
+    {
+      "name": "topic_gender",
+      "type": "int32"
+    },
+    {
+      "name": "topic_freedom",
+      "type": "int32"
+    },
+    {
+      "name": "topic_food",
+      "type": "int32"
+    },
+    {
+      "name": "topic_education",
+      "type": "int32"
+    },
+    {
+      "name": "topic_division",
+      "type": "int32"
+    },
+    {
+      "name": "topic_diversity",
+      "type": "int32"
+    },
+    {
+      "name": "topic_dialogue",
+      "type": "int32"
+    },
+    {
+      "name": "topic_community",
+      "type": "int32"
+    },
+    {
+      "name": "topic_class_economic_inequality",
+      "type": "int32"
+    },
+    {
+      "name": "topic_civic_engagement",
+      "type": "int32"
+    },
+    {
+      "name": "topic_city_infrastructure_transportation",
+      "type": "int32"
+    },
+    {
+      "name": "topic_cheese_steak",
+      "type": "int32"
+    },
+    {
+      "name": "topic_celebration",
+      "type": "int32"
+    },
+    {
+      "name": "topic_ben_franklin",
+      "type": "int32"
+    },
+    {
+      "name": "topic_art_and_culture",
+      "type": "int32"
+    },
+    {
+      "name": "topic_addiction",
+      "type": "int32"
+    },
+    {
+      "name": "zip",
+      "type": "string"
+    },
+    {
+      "name": "type_vista",
+      "type": "string"
+    },
+    {
+      "name": "type_street",
+      "type": "string"
+    },
+    {
+      "name": "type_projection",
+      "type": "string"
+    },
+    {
+      "name": "type_playground",
+      "type": "string"
+    },
+    {
+      "name": "type_other_no_form",
+      "type": "string"
+    },
+    {
+      "name": "type_memorial",
+      "type": "string"
+    },
+    {
+      "name": "type_image",
+      "type": "string"
+    },
+    {
+      "name": "type_film",
+      "type": "string"
+    },
+    {
+      "name": "type_bikepath",
+      "type": "string"
+    },
+    {
+      "name": "transcript",
+      "type": "string"
+    },
+    {
+      "name": "topic_wawa",
+      "type": "string"
+    },
+    {
+      "name": "topic_race_ethnicity",
+      "type": "string"
+    },
+    {
+      "name": "topic_post_industrial",
+      "type": "string"
+    },
+    {
+      "name": "name",
+      "type": "string"
+    },
+    {
+      "name": "age",
+      "type": "string"
+    },
+    {
+      "name": "address",
+      "type": "string"
+    },
+    {
+      "name": "mlab_id",
+      "type": "string"
+    },
+    {
+      "name": "form_image_b",
+      "type": "string"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 462
 }

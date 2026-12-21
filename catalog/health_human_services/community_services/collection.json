@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Community Services",
   "description": "A list of humanitarian resources within Philadelphia. Includes homeless shelters, health clinics, food pantries, soup kitchens, women and children shelters, etc.\n\nSource: [Community Services](https://opendataphilly.org/datasets/community-services/) on OpenDataPhilly.",
@@ -45,8 +46,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-20T23:59:42Z",
+          "2026-12-20T23:59:42Z"
         ]
       ]
     }
@@ -101,7 +102,17 @@
       "title": "Community Services",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T23:58:05Z",
+      "odp:source_updated": "2026-12-20T23:59:42Z",
+      "table:row_count": 101,
+      "odp:content_hash": "886767387975596449844:101",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 14947,
+      "file:checksum": "1220f62e5a76cd6cd367cec648cbb8ad092f584c26396d8cb01f238bab42e9a0916b"
     },
     "documentation": {
       "href": "./README.md",
@@ -110,5 +121,61 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-20",
+  "updated": "2026-12-20T23:58:05Z",
+  "odp:source_updated": "2026-12-20T23:59:42Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/community-services/",
+  "table:columns": [
+    {
+      "name": "Id",
+      "type": "int64"
+    },
+    {
+      "name": "Category",
+      "type": "string"
+    },
+    {
+      "name": "Organization Name",
+      "type": "string"
+    },
+    {
+      "name": "Address",
+      "type": "string"
+    },
+    {
+      "name": "Zip Code",
+      "type": "int64"
+    },
+    {
+      "name": "Days",
+      "type": "string"
+    },
+    {
+      "name": "Time: Open",
+      "type": "string"
+    },
+    {
+      "name": "Time: Close",
+      "type": "string"
+    },
+    {
+      "name": "People Served",
+      "type": "string"
+    },
+    {
+      "name": "Description",
+      "type": "string"
+    },
+    {
+      "name": "Phone Number",
+      "type": "string"
+    },
+    {
+      "name": "LatLon",
+      "type": "string"
+    }
+  ],
+  "table:row_count": 101
 }

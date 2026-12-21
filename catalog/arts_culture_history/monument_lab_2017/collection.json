@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Speculative Monuments for Philadelphia: 2017 Citywide Exhibition",
   "description": "This data describes proposals for future monuments collected from Philadelphia residents and visitors to during Monument Lab events in May 2015 and Autumn 2017. Each proposal was transcribed and analyzed by the Monument Lab team, and is identified with the location of the proposed monument.\n\nSource: [Speculative Monuments for Philadelphia: 2017 Citywide Exhibition](https://opendataphilly.org/datasets/speculative-monuments-for-philadelphia/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -118.3440742618,
+          0.0023294,
+          114.1702651873,
+          48.8579604787
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-20T23:58:16Z",
+          "2026-12-20T23:58:16Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Speculative Monuments for Philadelphia: 2017 Citywide Exhibition",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T23:58:05Z",
+      "odp:source_updated": "2026-12-20T23:58:16Z",
+      "table:row_count": 4366,
+      "odp:content_hash": "40191656109837676397557:4366",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 533688,
+      "file:checksum": "12200a0325bc8c620229db577efdbd02cf1694ffea2a0afbe80670ad417812337d2f"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "monument_lab_2017 (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 8059524,
+      "file:checksum": "12201b0acc4d8907f623cee4aa097f7dbde6717322c9c4aac62db2471dfbe668b60f"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,96 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./monument_lab_2017.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 180466,
+      "file:checksum": "1220e2e154b18590bb21ddd65cd4c6e505d01f31c1ef44568186f59d9c39606b1894",
+      "title": "Speculative Monuments for Philadelphia: 2017 Citywide Exhibition thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "monument_lab_2017"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T23:58:05Z",
+  "odp:source_updated": "2026-12-20T23:58:16Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/speculative-monuments-for-philadelphia/",
+  "table:columns": [
+    {
+      "name": "pid",
+      "type": "string"
+    },
+    {
+      "name": "title",
+      "type": "string"
+    },
+    {
+      "name": "location_transcription",
+      "type": "string"
+    },
+    {
+      "name": "coordinates",
+      "type": "string"
+    },
+    {
+      "name": "zipcode",
+      "type": "string"
+    },
+    {
+      "name": "gen_neighborhood",
+      "type": "string"
+    },
+    {
+      "name": "age",
+      "type": "string"
+    },
+    {
+      "name": "age_range",
+      "type": "string"
+    },
+    {
+      "name": "image_file_name",
+      "type": "string"
+    },
+    {
+      "name": "proposal_transcription",
+      "type": "string"
+    },
+    {
+      "name": "topic",
+      "type": "string"
+    },
+    {
+      "name": "type",
+      "type": "string"
+    },
+    {
+      "name": "credit",
+      "type": "string"
+    },
+    {
+      "name": "twitter",
+      "type": "string"
+    },
+    {
+      "name": "facebook",
+      "type": "string"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 4366
 }

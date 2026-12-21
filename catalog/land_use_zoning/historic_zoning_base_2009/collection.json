@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Historic Zoning Base Map (2009)",
   "description": "The City of Philadelphia made a major revision of the zoning code and base maps in 2012. These shapefiles provide a few historic versions of zoning data up to the time of the zoning code change.\n\nSource: [Historic Zoning Base Map](https://opendataphilly.org/datasets/historic-philadelphia-zoning/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2802308598,
+          39.8708142058,
+          -74.9558046398,
+          40.1378510167
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-20T23:58:43Z",
+          "2026-12-20T23:58:43Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Historic Zoning Base Map (2009)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T23:58:05Z",
+      "odp:source_updated": "2026-12-20T23:58:43Z",
+      "table:row_count": 29322,
+      "odp:content_hash": "269631298873766854978266:29322",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 16984963,
+      "file:checksum": "1220c4df28160ae8c2477c0b59017bebea8874d87e7a3d0061b8298b26505fe374f1"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "historic_zoning_base_2009 (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 7762020,
+      "file:checksum": "1220a400ac0a96f21da2e03f7418a2febfd4bbf87473c92f35c3f3d6727ba6a91edf"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,52 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./historic_zoning_base_2009.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 329776,
+      "file:checksum": "122032c0c3ba6e66ed9324d4075a9960bc389f4fd6c00e8626fc6a435e41733d3c0c",
+      "title": "Historic Zoning Base Map (2009) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "historic_zoning_base_2009"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T23:58:05Z",
+  "odp:source_updated": "2026-12-20T23:58:43Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/historic-philadelphia-zoning/",
+  "table:columns": [
+    {
+      "name": "CODE",
+      "type": "string"
+    },
+    {
+      "name": "CATEGORY",
+      "type": "string"
+    },
+    {
+      "name": "SHAPE_AREA",
+      "type": "double"
+    },
+    {
+      "name": "SHAPE_LEN",
+      "type": "double"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 29322
 }

@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Community Health Assessment 2017: Planning Districts",
   "description": "The 2017 Community Health Assessment datasets are a snapshot in time and have since been restructured and released as the Health of the City Report. For current data, please use the The Health of the City data.\n\nSource: [Community Health Assessment 2017: Planning Districts](https://opendataphilly.org/datasets/community-health-assessment-philadelphia-department-of-public-health/) on OpenDataPhilly.",
@@ -44,8 +45,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-20T23:59:39Z",
+          "2026-12-20T23:59:39Z"
         ]
       ]
     }
@@ -100,7 +101,17 @@
       "title": "Community Health Assessment 2017: Planning Districts",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T23:58:05Z",
+      "odp:source_updated": "2026-12-20T23:59:39Z",
+      "table:row_count": 56,
+      "odp:content_hash": "602209973047454040192:56",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 17932,
+      "file:checksum": "1220ea8dff9b3d2ec6d4a272072748437d9dfe9a57127a79931adb8548892088eafc"
     },
     "documentation": {
       "href": "./README.md",
@@ -109,5 +120,121 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-20",
+  "updated": "2026-12-20T23:58:05Z",
+  "odp:source_updated": "2026-12-20T23:59:39Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/community-health-assessment-philadelphia-department-of-public-health/",
+  "table:columns": [
+    {
+      "name": "Category",
+      "type": "string"
+    },
+    {
+      "name": "Indicator",
+      "type": "string"
+    },
+    {
+      "name": "subTitle",
+      "type": "string"
+    },
+    {
+      "name": "dataType",
+      "type": "string"
+    },
+    {
+      "name": "dataSource",
+      "type": "string"
+    },
+    {
+      "name": "dataSourceYear",
+      "type": "string"
+    },
+    {
+      "name": "description",
+      "type": "string"
+    },
+    {
+      "name": "chartComment",
+      "type": "string"
+    },
+    {
+      "name": "Note",
+      "type": "string"
+    },
+    {
+      "name": "Central",
+      "type": "double"
+    },
+    {
+      "name": "Central Northeast",
+      "type": "double"
+    },
+    {
+      "name": "Lower Far Northeast",
+      "type": "double"
+    },
+    {
+      "name": "Lower North",
+      "type": "double"
+    },
+    {
+      "name": "Lower Northeast",
+      "type": "double"
+    },
+    {
+      "name": "Lower Northwest",
+      "type": "double"
+    },
+    {
+      "name": "Lower South",
+      "type": "double"
+    },
+    {
+      "name": "Lower Southwest",
+      "type": "double"
+    },
+    {
+      "name": "North",
+      "type": "double"
+    },
+    {
+      "name": "North Delaware",
+      "type": "double"
+    },
+    {
+      "name": "River Wards",
+      "type": "string"
+    },
+    {
+      "name": "South",
+      "type": "double"
+    },
+    {
+      "name": "University-Southwest",
+      "type": "double"
+    },
+    {
+      "name": "Upper Far Northeast",
+      "type": "string"
+    },
+    {
+      "name": "Upper North",
+      "type": "double"
+    },
+    {
+      "name": "Upper Northwest",
+      "type": "double"
+    },
+    {
+      "name": "West",
+      "type": "double"
+    },
+    {
+      "name": "West Park",
+      "type": "double"
+    }
+  ],
+  "table:row_count": 56
 }

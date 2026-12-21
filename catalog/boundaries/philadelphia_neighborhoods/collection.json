@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Philadelphia Neighborhoods",
   "description": "This dataset includes neighborhood boundaries for 150+ neighborhoods in Philadelphia. The data was gathered from a mix of publicly available maps, including from the City of Philadelphia, the City Archives, the Philadelphia Inquirer, and user feedback.\n\nSource: [Philadelphia Neighborhoods](https://opendataphilly.org/datasets/philadelphia-neighborhoods/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2802641851,
+          39.8670057575,
+          -74.9557618842,
+          40.1379927944
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-20T23:58:05Z",
+          "2026-12-20T23:58:05Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Philadelphia Neighborhoods",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T23:58:05Z",
+      "odp:source_updated": "2026-12-20T23:58:05Z",
+      "table:row_count": 159,
+      "odp:content_hash": "1456439806313986732390:159",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 150718,
+      "file:checksum": "1220546b454ac87ecb694e8411085aaac2f94c5f26bd4f9c7f356b067ba8cfc18b4c"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "philadelphia_neighborhoods (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 139424,
+      "file:checksum": "12204bd9fbbf14031888a0fc15f5b250ea1868dbdccd004dfeb07b04ad928039b5c3"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,56 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./philadelphia_neighborhoods.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 236261,
+      "file:checksum": "1220fd3b8c38e2aa38850c22ad65c7eec6d671b12261709d5f76a32c7437761e4de0",
+      "title": "Philadelphia Neighborhoods thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "philadelphia_neighborhoods"
-  ]
+  ],
+  "version": "2026-12-20",
+  "updated": "2026-12-20T23:58:05Z",
+  "odp:source_updated": "2026-12-20T23:58:05Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/philadelphia-neighborhoods/",
+  "table:columns": [
+    {
+      "name": "NAME",
+      "type": "string"
+    },
+    {
+      "name": "LISTNAME",
+      "type": "string"
+    },
+    {
+      "name": "MAPNAME",
+      "type": "string"
+    },
+    {
+      "name": "Shape_Leng",
+      "type": "double"
+    },
+    {
+      "name": "Shape_Area",
+      "type": "double"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 159
 }
