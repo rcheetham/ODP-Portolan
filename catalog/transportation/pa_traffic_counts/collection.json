@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PA Traffic Counts",
   "description": "Traffic volumes; measured and calculated amounts of vehicle traffic that travel the sections of road.\n\nSource: [PA Traffic Counts](https://opendataphilly.org/datasets/pa-dot-traffic-counts/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -80.5193850783,
+          39.7198192956,
+          -74.6931651712,
+          42.2675578534
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T22:01:19Z",
+          "2026-12-21T22:01:19Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "PA Traffic Counts",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T21:43:18Z",
+      "odp:source_updated": "2026-12-21T22:01:19Z",
+      "table:row_count": 230716,
+      "odp:content_hash": "2130562882084206526820086:230716",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 97335303,
+      "file:checksum": "12202e659b6ae5c43497dd8f5ea5a28a1ee3728d0ff941c4360909170a6eaae0797e"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "pa_traffic_counts (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 247970669,
+      "file:checksum": "12200408c5cb6be45fdff0563ba13e3e9b7d6b0fba60220696f4747217e82db559ba"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,256 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pa_traffic_counts.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 187398,
+      "file:checksum": "122084e5dea8d7cd3836c42ca677c2a2835fc821f22385bbd38f265e5ff1e9388fd6",
+      "title": "PA Traffic Counts thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pa_traffic_counts"
-  ]
+  ],
+  "version": "2026-12-21",
+  "updated": "2026-12-21T21:43:18Z",
+  "odp:source_updated": "2026-12-21T22:01:19Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pa-dot-traffic-counts/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "Shape",
+      "type": "binary"
+    },
+    {
+      "name": "ST_RT_NO",
+      "type": "string"
+    },
+    {
+      "name": "CTY_CODE",
+      "type": "string"
+    },
+    {
+      "name": "DISTRICT_N",
+      "type": "string"
+    },
+    {
+      "name": "JURIS",
+      "type": "string"
+    },
+    {
+      "name": "SEG_BGN",
+      "type": "string"
+    },
+    {
+      "name": "OFFSET_BGN",
+      "type": "int32"
+    },
+    {
+      "name": "SEG_END",
+      "type": "string"
+    },
+    {
+      "name": "OFFSET_END",
+      "type": "int32"
+    },
+    {
+      "name": "SEG_PT_BGN",
+      "type": "string"
+    },
+    {
+      "name": "SEG_PT_END",
+      "type": "string"
+    },
+    {
+      "name": "SEG_LNGTH_",
+      "type": "double"
+    },
+    {
+      "name": "SEQ_NO",
+      "type": "int32"
+    },
+    {
+      "name": "CUR_AADT",
+      "type": "int32"
+    },
+    {
+      "name": "ADTT_CUR",
+      "type": "int32"
+    },
+    {
+      "name": "TRK_PCT",
+      "type": "int32"
+    },
+    {
+      "name": "WKDY_TRK_C",
+      "type": "int32"
+    },
+    {
+      "name": "ADLR_TRK_C",
+      "type": "int32"
+    },
+    {
+      "name": "ADLF_TRK_C",
+      "type": "int32"
+    },
+    {
+      "name": "BASE_YR_CL",
+      "type": "int32"
+    },
+    {
+      "name": "BASE_ADT",
+      "type": "int32"
+    },
+    {
+      "name": "ADTT_BASE",
+      "type": "int32"
+    },
+    {
+      "name": "WKDY_TRK_B",
+      "type": "int32"
+    },
+    {
+      "name": "ADLR_TRK_B",
+      "type": "int32"
+    },
+    {
+      "name": "ADLF_TRK_B",
+      "type": "int32"
+    },
+    {
+      "name": "BASE_ADT_Y",
+      "type": "int32"
+    },
+    {
+      "name": "DLY_VMT",
+      "type": "int32"
+    },
+    {
+      "name": "DLY_TRK_VM",
+      "type": "int32"
+    },
+    {
+      "name": "K_FACTOR",
+      "type": "int32"
+    },
+    {
+      "name": "D_FACTOR",
+      "type": "int32"
+    },
+    {
+      "name": "T_FACTOR",
+      "type": "int32"
+    },
+    {
+      "name": "VOL_CNT_KE",
+      "type": "string"
+    },
+    {
+      "name": "VOL_CNT_DA",
+      "type": "string"
+    },
+    {
+      "name": "RAW_CNT_HI",
+      "type": "string"
+    },
+    {
+      "name": "TRAFF_PATT",
+      "type": "string"
+    },
+    {
+      "name": "DUR_CLS_CN",
+      "type": "int32"
+    },
+    {
+      "name": "TYPE_OF_CN",
+      "type": "string"
+    },
+    {
+      "name": "DIR_IND",
+      "type": "string"
+    },
+    {
+      "name": "MAPID",
+      "type": "int32"
+    },
+    {
+      "name": "NLF_ID",
+      "type": "int32"
+    },
+    {
+      "name": "SIDE_IND",
+      "type": "string"
+    },
+    {
+      "name": "NLF_CNTL_B",
+      "type": "double"
+    },
+    {
+      "name": "NLF_CNTL_E",
+      "type": "double"
+    },
+    {
+      "name": "CUM_OFFSET",
+      "type": "double"
+    },
+    {
+      "name": "CUM_OFFS_1",
+      "type": "double"
+    },
+    {
+      "name": "RECORD_UPD",
+      "type": "string"
+    },
+    {
+      "name": "Shape_Length",
+      "type": "double"
+    },
+    {
+      "name": "MSLINK",
+      "type": "int32"
+    },
+    {
+      "name": "GIS_UPDATE",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "GIS_GEOMET",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "GPID",
+      "type": "int32"
+    },
+    {
+      "name": "Shape_Leng",
+      "type": "double"
+    },
+    {
+      "name": "LEN",
+      "type": "double"
+    },
+    {
+      "name": "RMSTRAFFIC",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 230716
 }

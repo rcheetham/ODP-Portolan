@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PA Rail Lines",
   "description": "Rails Lines within Pennsylvania.\n\nSource: [PA Rail Lines](https://opendataphilly.org/datasets/pa-dot-rail-lines/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -80.5193598158,
+          39.7198830689,
+          -74.733338023,
+          42.2415334914
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T21:48:32Z",
+          "2026-12-21T21:48:32Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "PA Rail Lines",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T21:43:18Z",
+      "odp:source_updated": "2026-12-21T21:48:32Z",
+      "table:row_count": 9007,
+      "odp:content_hash": "82753561206534767852220:9007",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 4425866,
+      "file:checksum": "12206bb3b7907a6442c5aa4669a2ad8598048475a39e81d38aadcba41dc536ab251f"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "pa_rail_lines (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 4406981,
+      "file:checksum": "122013f4e9f9e3a077c461dc290f1230dd611733da848213ae803de7594fcddb2471"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,132 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pa_rail_lines.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 158341,
+      "file:checksum": "12206e493438543425b4f487bcc653212f5b5ffab962750f539ac28470d550f1c640",
+      "title": "PA Rail Lines thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pa_rail_lines"
-  ]
+  ],
+  "version": "2026-12-21",
+  "updated": "2026-12-21T21:43:18Z",
+  "odp:source_updated": "2026-12-21T21:48:32Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pa-dot-rail-lines/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "Shape",
+      "type": "binary"
+    },
+    {
+      "name": "RR_CLASS",
+      "type": "string"
+    },
+    {
+      "name": "Shape_Length",
+      "type": "double"
+    },
+    {
+      "name": "Shape_Leng",
+      "type": "double"
+    },
+    {
+      "name": "COUNTY_NUM",
+      "type": "string"
+    },
+    {
+      "name": "RR_OPERRR",
+      "type": "string"
+    },
+    {
+      "name": "RR_DIVISIO",
+      "type": "string"
+    },
+    {
+      "name": "RR_LINENAM",
+      "type": "string"
+    },
+    {
+      "name": "RR_TRACKS_",
+      "type": "double"
+    },
+    {
+      "name": "TRACK_TYPE",
+      "type": "string"
+    },
+    {
+      "name": "TRACK_USE",
+      "type": "string"
+    },
+    {
+      "name": "NON_OPER_O",
+      "type": "string"
+    },
+    {
+      "name": "TRACK_RIGH",
+      "type": "string"
+    },
+    {
+      "name": "TRACK_RI_1",
+      "type": "string"
+    },
+    {
+      "name": "TRACK_RI_2",
+      "type": "string"
+    },
+    {
+      "name": "LEASE_OPER",
+      "type": "string"
+    },
+    {
+      "name": "PARENT_ORG",
+      "type": "string"
+    },
+    {
+      "name": "REF_TRACK_",
+      "type": "string"
+    },
+    {
+      "name": "GIS_UPDATE",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "GIS_GEOMET",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "GPID",
+      "type": "int32"
+    },
+    {
+      "name": "LEN",
+      "type": "double"
+    },
+    {
+      "name": "COUNTY_NAM",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 9007
 }

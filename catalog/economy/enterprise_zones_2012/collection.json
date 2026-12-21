@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Philadelphia Enterprise Zones",
   "description": "Please note that the enterprise zones expired in the early 2000s, therefore this dataset has been archived, and will not be updated, but remains for historical analysis purposes. Data includes commercial and industrial zones, i.e.\n\nSource: [Philadelphia Enterprise Zones](https://opendataphilly.org/datasets/enterprise-zones/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2390454054,
+          39.877697914,
+          -75.0123107852,
+          40.0442950857
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T21:43:18Z",
+          "2026-12-21T21:43:18Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Philadelphia Enterprise Zones",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T21:43:18Z",
+      "odp:source_updated": "2026-12-21T21:43:18Z",
+      "table:row_count": 3,
+      "odp:content_hash": "12475798619245495670:3",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 22901,
+      "file:checksum": "1220aa1fc91b859c9bbddf5a1f15130bcda42e3f263b4d97cebf603e71b580055e5e"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "enterprise_zones_2012 (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 8384,
+      "file:checksum": "1220c7e01b96d175f156383334d61721194d924d1fc388479ce668608606c4ddc0d2"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,72 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./enterprise_zones_2012.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 184147,
+      "file:checksum": "12203e933b3d49f19739ba0e0e1902862fb68176a7f87e74295e41cdad5654092d3c",
+      "title": "Philadelphia Enterprise Zones thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "enterprise_zones_2012"
-  ]
+  ],
+  "version": "2026-12-21",
+  "updated": "2026-12-21T21:43:18Z",
+  "odp:source_updated": "2026-12-21T21:43:18Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/enterprise-zones/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID_1",
+      "type": "int64"
+    },
+    {
+      "name": "Shape",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "double"
+    },
+    {
+      "name": "AREA",
+      "type": "double"
+    },
+    {
+      "name": "PERIMETER",
+      "type": "double"
+    },
+    {
+      "name": "ENTZN_",
+      "type": "int32"
+    },
+    {
+      "name": "ENTZN_ID",
+      "type": "int32"
+    },
+    {
+      "name": "Shape_Length",
+      "type": "double"
+    },
+    {
+      "name": "Shape_Area",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 3
 }

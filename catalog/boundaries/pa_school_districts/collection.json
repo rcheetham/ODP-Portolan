@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PA School Districts",
   "description": "School districts as defined by Pennsylvania Department of Transportation, Bureau of Planning and Research, Cartographic Information Division.\n\nSource: [PA School Districts](https://opendataphilly.org/datasets/pa-dot-school-districts/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -80.5193850783,
+          39.7198192956,
+          -74.6895606794,
+          42.2693497828
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T21:43:26Z",
+          "2026-12-21T21:43:26Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "PA School Districts",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T21:43:18Z",
+      "odp:source_updated": "2026-12-21T21:43:26Z",
+      "table:row_count": 500,
+      "odp:content_hash": "4545734302297877692754:500",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 6202165,
+      "file:checksum": "1220b4a3c5088e2cda0699c50098bbc10ecbd81d16183dc86b0556d2c36949e3760d"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "pa_school_districts (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 2541347,
+      "file:checksum": "122089d0c536c983d4d0548e97d468a02665ae37cef357d7be127d811f6e91f8e174"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,124 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pa_school_districts.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 192777,
+      "file:checksum": "122098cc2ae14452c40041fa7f92fc26215fcd5f6cb85c4f1a104bd5b32b1520798a",
+      "title": "PA School Districts thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pa_school_districts"
-  ]
+  ],
+  "version": "2026-12-21",
+  "updated": "2026-12-21T21:43:18Z",
+  "odp:source_updated": "2026-12-21T21:43:26Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pa-dot-school-districts/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "Shape",
+      "type": "binary"
+    },
+    {
+      "name": "ID",
+      "type": "int32"
+    },
+    {
+      "name": "MSLINK",
+      "type": "int32"
+    },
+    {
+      "name": "SCHOOL_DIS",
+      "type": "string"
+    },
+    {
+      "name": "IU_NUM",
+      "type": "string"
+    },
+    {
+      "name": "IU_NAME",
+      "type": "string"
+    },
+    {
+      "name": "PA_CTY_COD",
+      "type": "string"
+    },
+    {
+      "name": "CTY_NAME",
+      "type": "string"
+    },
+    {
+      "name": "AUN_NUM",
+      "type": "string"
+    },
+    {
+      "name": "AVTS",
+      "type": "string"
+    },
+    {
+      "name": "AVTS_SENDI",
+      "type": "string"
+    },
+    {
+      "name": "AUN_SCHDIS",
+      "type": "string"
+    },
+    {
+      "name": "SCHOOL_NAM",
+      "type": "string"
+    },
+    {
+      "name": "GIS_UPDATE",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "GIS_GEOMET",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "GPID",
+      "type": "int32"
+    },
+    {
+      "name": "AREA",
+      "type": "double"
+    },
+    {
+      "name": "LEN",
+      "type": "double"
+    },
+    {
+      "name": "Shape_Leng",
+      "type": "double"
+    },
+    {
+      "name": "Shape_Length",
+      "type": "double"
+    },
+    {
+      "name": "Shape_Area",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 500
 }

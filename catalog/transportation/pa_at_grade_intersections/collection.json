@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PA At-Grade Intersections",
   "description": "Locations of Pennsylvania At-Grade Intersections as maintained by the PA Dept of Transportation.\n\nSource: [PA At-Grade Intersections](https://opendataphilly.org/datasets/pa-dot-at-grade-intersections/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -80.5193825028,
+          39.7198192956,
+          -74.6931651712,
+          42.2675578534
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T21:44:16Z",
+          "2026-12-21T21:44:16Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "PA At-Grade Intersections",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T21:43:18Z",
+      "odp:source_updated": "2026-12-21T21:44:16Z",
+      "table:row_count": 228007,
+      "odp:content_hash": "2099590762112654427705026:228007",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 259,
+      "odp:emptied_geometries": 0,
+      "file:size": 14502101,
+      "file:checksum": "1220cef4c29d3d6abfc5bdfa6ed9940f124fd9cedee7c85326ae3f412641665eac42"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "pa_at_grade_intersections (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 5217100,
+      "file:checksum": "1220709a82e36677e031f133d4c11cc07bfc2a8e3e83c020be905fce94aa0b65af1d"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,152 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pa_at_grade_intersections.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 137461,
+      "file:checksum": "1220e805374968c59fa52b81fd2253194940fb24f69dc2b4cfe0fdb78187cf86dfd8",
+      "title": "PA At-Grade Intersections thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pa_at_grade_intersections"
-  ]
+  ],
+  "version": "2026-12-21",
+  "updated": "2026-12-21T21:43:18Z",
+  "odp:source_updated": "2026-12-21T21:44:16Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pa-dot-at-grade-intersections/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "Shape",
+      "type": "binary"
+    },
+    {
+      "name": "CTY_CODE",
+      "type": "string"
+    },
+    {
+      "name": "DISTRICT_N",
+      "type": "string"
+    },
+    {
+      "name": "JURIS",
+      "type": "string"
+    },
+    {
+      "name": "SEG_NO",
+      "type": "string"
+    },
+    {
+      "name": "SEG_OFFSET",
+      "type": "double"
+    },
+    {
+      "name": "SEG_PT",
+      "type": "string"
+    },
+    {
+      "name": "CTY_IXN",
+      "type": "string"
+    },
+    {
+      "name": "ST_RT_IXN",
+      "type": "string"
+    },
+    {
+      "name": "SEG_IXN",
+      "type": "string"
+    },
+    {
+      "name": "OFFSET_IXN",
+      "type": "double"
+    },
+    {
+      "name": "STREET_NAM",
+      "type": "string"
+    },
+    {
+      "name": "SEQ_NO",
+      "type": "double"
+    },
+    {
+      "name": "INTERSECT_",
+      "type": "string"
+    },
+    {
+      "name": "MAPID",
+      "type": "int32"
+    },
+    {
+      "name": "NLF_ID",
+      "type": "int32"
+    },
+    {
+      "name": "SIDE_IND",
+      "type": "string"
+    },
+    {
+      "name": "NLF_CNTL",
+      "type": "double"
+    },
+    {
+      "name": "CUM_OFFSET",
+      "type": "double"
+    },
+    {
+      "name": "RECORD_UPD",
+      "type": "string"
+    },
+    {
+      "name": "STREET_N_1",
+      "type": "string"
+    },
+    {
+      "name": "MUNICIPAL_",
+      "type": "double"
+    },
+    {
+      "name": "MSLINK",
+      "type": "int32"
+    },
+    {
+      "name": "GIS_UPDATE",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "GIS_GEOMET",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "GPID",
+      "type": "int32"
+    },
+    {
+      "name": "NODE_ID",
+      "type": "string"
+    },
+    {
+      "name": "ST_RT_NO",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 228007
 }

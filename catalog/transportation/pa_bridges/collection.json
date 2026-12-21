@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PA Bridges",
   "description": "Bridge locations within Pennsylvania.\n\nSource: [PA Bridges](https://opendataphilly.org/datasets/pa-dot-bridges/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -80.519350998,
+          39.7205939085,
+          -74.6952625048,
+          42.2666911712
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T21:47:38Z",
+          "2026-12-21T21:47:38Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "PA Bridges",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T21:43:18Z",
+      "odp:source_updated": "2026-12-21T21:47:38Z",
+      "table:row_count": 56112,
+      "odp:content_hash": "519365069957427600152782:56112",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 6466346,
+      "file:checksum": "1220ea800a5e389f8804bb357933ef15bdba7d49997b4410091199d0a7ba5518264d"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "pa_bridges (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 508252,
+      "file:checksum": "1220daf62935c1e43ce21c4b77e5f97dfb4e828b0bf4209d1593bd7a6ae56a5d9855"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,364 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pa_bridges.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 148092,
+      "file:checksum": "12203ec489f18ea9815eb3c0980c7da669169cd9445170eadc4af89a2ef2080d60dc",
+      "title": "PA Bridges thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pa_bridges"
-  ]
+  ],
+  "version": "2026-12-21",
+  "updated": "2026-12-21T21:43:18Z",
+  "odp:source_updated": "2026-12-21T21:47:38Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pa-dot-bridges/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "Shape",
+      "type": "binary"
+    },
+    {
+      "name": "CTY_CODE",
+      "type": "string"
+    },
+    {
+      "name": "ST_RT_NO",
+      "type": "string"
+    },
+    {
+      "name": "SEG_NO",
+      "type": "string"
+    },
+    {
+      "name": "OFFSET",
+      "type": "int32"
+    },
+    {
+      "name": "DEC_LAT",
+      "type": "double"
+    },
+    {
+      "name": "DEC_LONG",
+      "type": "double"
+    },
+    {
+      "name": "BRIDGE_ID",
+      "type": "string"
+    },
+    {
+      "name": "DISTRICT",
+      "type": "string"
+    },
+    {
+      "name": "LOCATION",
+      "type": "string"
+    },
+    {
+      "name": "OWNER",
+      "type": "string"
+    },
+    {
+      "name": "YEARBUILT",
+      "type": "int32"
+    },
+    {
+      "name": "SERVTYPON",
+      "type": "string"
+    },
+    {
+      "name": "SERVTYPUND",
+      "type": "string"
+    },
+    {
+      "name": "MAINSPANS",
+      "type": "int32"
+    },
+    {
+      "name": "APPSPANS",
+      "type": "int32"
+    },
+    {
+      "name": "SUB_AGENCY",
+      "type": "string"
+    },
+    {
+      "name": "COVERED_BR",
+      "type": "string"
+    },
+    {
+      "name": "ROADWIDTH",
+      "type": "double"
+    },
+    {
+      "name": "MIN_OVER_V",
+      "type": "double"
+    },
+    {
+      "name": "MIN_OVER_1",
+      "type": "double"
+    },
+    {
+      "name": "JURIS",
+      "type": "string"
+    },
+    {
+      "name": "SEG_END",
+      "type": "string"
+    },
+    {
+      "name": "OFFSET_END",
+      "type": "int32"
+    },
+    {
+      "name": "SEG_PT_BGN",
+      "type": "string"
+    },
+    {
+      "name": "SEG_PT_END",
+      "type": "string"
+    },
+    {
+      "name": "SIDE_IND",
+      "type": "string"
+    },
+    {
+      "name": "NLF_ID",
+      "type": "int32"
+    },
+    {
+      "name": "NLF_CNTL_B",
+      "type": "double"
+    },
+    {
+      "name": "NLF_CNTL_E",
+      "type": "double"
+    },
+    {
+      "name": "CUM_OFFSET",
+      "type": "double"
+    },
+    {
+      "name": "CUM_OFFS_1",
+      "type": "double"
+    },
+    {
+      "name": "STATE_LOCA",
+      "type": "string"
+    },
+    {
+      "name": "BB_BRDGEID",
+      "type": "string"
+    },
+    {
+      "name": "BRIDGEMED",
+      "type": "string"
+    },
+    {
+      "name": "FIPS_STATE",
+      "type": "string"
+    },
+    {
+      "name": "HCLRULT",
+      "type": "double"
+    },
+    {
+      "name": "HCLRURT",
+      "type": "double"
+    },
+    {
+      "name": "HISTSIGN",
+      "type": "string"
+    },
+    {
+      "name": "LFTBRNAVCL",
+      "type": "double"
+    },
+    {
+      "name": "LFTCURBSW",
+      "type": "double"
+    },
+    {
+      "name": "MAXSPAN",
+      "type": "double"
+    },
+    {
+      "name": "NAVCNTROL",
+      "type": "string"
+    },
+    {
+      "name": "NSTATECODE",
+      "type": "string"
+    },
+    {
+      "name": "STRUCT_NUM",
+      "type": "string"
+    },
+    {
+      "name": "SUMLANES",
+      "type": "int32"
+    },
+    {
+      "name": "DIRSUFFIX",
+      "type": "string"
+    },
+    {
+      "name": "FUNCCLASS",
+      "type": "string"
+    },
+    {
+      "name": "KIND_HWY",
+      "type": "string"
+    },
+    {
+      "name": "KMPOST",
+      "type": "double"
+    },
+    {
+      "name": "LANES",
+      "type": "int32"
+    },
+    {
+      "name": "LEVL_SRVC",
+      "type": "string"
+    },
+    {
+      "name": "NHS_IND",
+      "type": "string"
+    },
+    {
+      "name": "TOLLFAC",
+      "type": "string"
+    },
+    {
+      "name": "TRAFFICDIR",
+      "type": "string"
+    },
+    {
+      "name": "BUS_PLAN_N",
+      "type": "string"
+    },
+    {
+      "name": "P3_INDICAT",
+      "type": "string"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "LENGTH",
+      "type": "double"
+    },
+    {
+      "name": "CRGIS_SHPO",
+      "type": "string"
+    },
+    {
+      "name": "SCOUR_CRIT",
+      "type": "string"
+    },
+    {
+      "name": "BRIDGE_LEN",
+      "type": "int32"
+    },
+    {
+      "name": "ROW_MODIFI",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "INSPKEY",
+      "type": "string"
+    },
+    {
+      "name": "MAT_STORE_",
+      "type": "string"
+    },
+    {
+      "name": "BRIDGE_CAT",
+      "type": "string"
+    },
+    {
+      "name": "SPEC_RESTR",
+      "type": "string"
+    },
+    {
+      "name": "CONDITION",
+      "type": "string"
+    },
+    {
+      "name": "CRGIS_URL",
+      "type": "string"
+    },
+    {
+      "name": "CONGRESS_D",
+      "type": "string"
+    },
+    {
+      "name": "COUNTY_MUN",
+      "type": "string"
+    },
+    {
+      "name": "HOUSE_DIST",
+      "type": "string"
+    },
+    {
+      "name": "SENATE_DIS",
+      "type": "string"
+    },
+    {
+      "name": "PLANNING_P",
+      "type": "string"
+    },
+    {
+      "name": "IS_STRUCTU",
+      "type": "string"
+    },
+    {
+      "name": "GEOM_LENGT",
+      "type": "int32"
+    },
+    {
+      "name": "GIS_UPDATE",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "GIS_GEOMET",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "GPID",
+      "type": "int32"
+    },
+    {
+      "name": "REPORTGROU",
+      "type": "string"
+    },
+    {
+      "name": "BRKEY",
+      "type": "double"
+    },
+    {
+      "name": "OWNER_DESC",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 56112
 }

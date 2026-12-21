@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PA Transportation Improvement Projects (Lines)",
   "description": "PennDOT Transportation Improvement Projects as derived from the Multi-Modal Project Management System (MPMS).\n\nSource: [PA Transportation Improvement Projects](https://opendataphilly.org/datasets/pa-dot-transportation-improvement-projects/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -80.5194000002,
+          39.7198192956,
+          -74.6931651712,
+          42.2675578534
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T22:08:41Z",
+          "2026-12-21T22:08:41Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "PA Transportation Improvement Projects (Lines)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T21:43:18Z",
+      "odp:source_updated": "2026-12-21T22:08:41Z",
+      "table:row_count": 195233,
+      "odp:content_hash": "1799647721467984099538938:195233",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 53504169,
+      "file:checksum": "1220453044c777de26f621d2dbbf54dc555c11d51cc0d4eac70a2cba2ac818921d1f"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "pa_tip_lines (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 245940433,
+      "file:checksum": "12207f168f73e285f0f79da49a686f970554261c798dc4e6ec09500191b4d4702acf"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,552 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pa_tip_lines.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 92207,
+      "file:checksum": "122006be9533a165ac7a86f705e4a04d00ac8a65fa0273fb2c7d0b6f9349c593b11a",
+      "title": "PA Transportation Improvement Projects (Lines) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pa_tip_lines"
-  ]
+  ],
+  "version": "2026-12-21",
+  "updated": "2026-12-21T21:43:18Z",
+  "odp:source_updated": "2026-12-21T22:08:41Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pa-dot-transportation-improvement-projects/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "Shape",
+      "type": "binary"
+    },
+    {
+      "name": "IMPROVEMEN",
+      "type": "string"
+    },
+    {
+      "name": "PROJECT_CL",
+      "type": "string"
+    },
+    {
+      "name": "DISTRICT_N",
+      "type": "string"
+    },
+    {
+      "name": "LET_DATE",
+      "type": "string"
+    },
+    {
+      "name": "LET_DATE_D",
+      "type": "string"
+    },
+    {
+      "name": "NTP_DATE",
+      "type": "string"
+    },
+    {
+      "name": "COMPLETION",
+      "type": "string"
+    },
+    {
+      "name": "COMPLETI_1",
+      "type": "string"
+    },
+    {
+      "name": "OPEN_DATE",
+      "type": "string"
+    },
+    {
+      "name": "COMPLETED",
+      "type": "string"
+    },
+    {
+      "name": "UNDER_CONS",
+      "type": "string"
+    },
+    {
+      "name": "FUTURE_DEV",
+      "type": "string"
+    },
+    {
+      "name": "IN_DEVELOP",
+      "type": "string"
+    },
+    {
+      "name": "CTY_CODE",
+      "type": "string"
+    },
+    {
+      "name": "COUNTY_NAM",
+      "type": "string"
+    },
+    {
+      "name": "ST_RT_NO",
+      "type": "string"
+    },
+    {
+      "name": "JURIS",
+      "type": "string"
+    },
+    {
+      "name": "SEG_BGN",
+      "type": "string"
+    },
+    {
+      "name": "OFFSET_BGN",
+      "type": "int32"
+    },
+    {
+      "name": "SEG_END",
+      "type": "string"
+    },
+    {
+      "name": "OFFSET_END",
+      "type": "int32"
+    },
+    {
+      "name": "SEG_PT_BGN",
+      "type": "string"
+    },
+    {
+      "name": "SEG_PT_END",
+      "type": "string"
+    },
+    {
+      "name": "SEG_LNGTH_",
+      "type": "int32"
+    },
+    {
+      "name": "NLF_ID",
+      "type": "int32"
+    },
+    {
+      "name": "SIDE_IND",
+      "type": "string"
+    },
+    {
+      "name": "NLF_CNTL_B",
+      "type": "double"
+    },
+    {
+      "name": "NLF_CNTL_E",
+      "type": "double"
+    },
+    {
+      "name": "CUM_OFFSET",
+      "type": "double"
+    },
+    {
+      "name": "CUM_OFFS_1",
+      "type": "double"
+    },
+    {
+      "name": "CODE_ID",
+      "type": "int32"
+    },
+    {
+      "name": "CONGRESS_L",
+      "type": "string"
+    },
+    {
+      "name": "HOUSE_LEGI",
+      "type": "string"
+    },
+    {
+      "name": "SENATE_LEG",
+      "type": "string"
+    },
+    {
+      "name": "MUNICIPALI",
+      "type": "string"
+    },
+    {
+      "name": "CREATED_DA",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "LAST_EDITE",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "Shape_Length",
+      "type": "double"
+    },
+    {
+      "name": "PROJECT_ID",
+      "type": "int32"
+    },
+    {
+      "name": "PROJECT_TI",
+      "type": "string"
+    },
+    {
+      "name": "PROJECT_ST",
+      "type": "string"
+    },
+    {
+      "name": "PROJECT__1",
+      "type": "string"
+    },
+    {
+      "name": "PROJECT_IM",
+      "type": "string"
+    },
+    {
+      "name": "PROJECT_SH",
+      "type": "string"
+    },
+    {
+      "name": "IMPROVEM_1",
+      "type": "string"
+    },
+    {
+      "name": "IMPROVEM_2",
+      "type": "string"
+    },
+    {
+      "name": "TYP_FRST_A",
+      "type": "string"
+    },
+    {
+      "name": "MAJOR_PROJ",
+      "type": "string"
+    },
+    {
+      "name": "TRANSPORT_",
+      "type": "string"
+    },
+    {
+      "name": "PLANNING_P",
+      "type": "string"
+    },
+    {
+      "name": "RESPONSIBL",
+      "type": "string"
+    },
+    {
+      "name": "PRIMARY_ST",
+      "type": "string"
+    },
+    {
+      "name": "DISTRICT_S",
+      "type": "string"
+    },
+    {
+      "name": "PRIMARY_LO",
+      "type": "int32"
+    },
+    {
+      "name": "PROJECT_TO",
+      "type": "float"
+    },
+    {
+      "name": "LOCAL_PROJ",
+      "type": "string"
+    },
+    {
+      "name": "LET_RESPON",
+      "type": "string"
+    },
+    {
+      "name": "GEOGRAPHIC",
+      "type": "string"
+    },
+    {
+      "name": "PROJECT__2",
+      "type": "string"
+    },
+    {
+      "name": "PROJECT__3",
+      "type": "string"
+    },
+    {
+      "name": "POTENTIAL_",
+      "type": "string"
+    },
+    {
+      "name": "POTENTIAL1",
+      "type": "string"
+    },
+    {
+      "name": "POTENTIA_1",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "EST_CONSTR",
+      "type": "double"
+    },
+    {
+      "name": "TYP_FLAG",
+      "type": "string"
+    },
+    {
+      "name": "TIP_FLAG",
+      "type": "string"
+    },
+    {
+      "name": "STIP_FLAG",
+      "type": "string"
+    },
+    {
+      "name": "DECADE_OF_",
+      "type": "string"
+    },
+    {
+      "name": "TIP_PROPOS",
+      "type": "string"
+    },
+    {
+      "name": "TYP_PROPOS",
+      "type": "string"
+    },
+    {
+      "name": "OBLIGATION",
+      "type": "string"
+    },
+    {
+      "name": "LET_FLAG",
+      "type": "string"
+    },
+    {
+      "name": "OPEN_FLAG",
+      "type": "string"
+    },
+    {
+      "name": "NTP_FLAG",
+      "type": "string"
+    },
+    {
+      "name": "FISCALLY_R",
+      "type": "string"
+    },
+    {
+      "name": "FISCAL_DAT",
+      "type": "string"
+    },
+    {
+      "name": "PHYSICALLY",
+      "type": "string"
+    },
+    {
+      "name": "PHYSICAL_D",
+      "type": "string"
+    },
+    {
+      "name": "PROJECT_MA",
+      "type": "string"
+    },
+    {
+      "name": "PROJECT__4",
+      "type": "string"
+    },
+    {
+      "name": "PROJECT__5",
+      "type": "string"
+    },
+    {
+      "name": "PROJECT__6",
+      "type": "string"
+    },
+    {
+      "name": "PROJECT_CR",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "CAPITAL_BU",
+      "type": "int32"
+    },
+    {
+      "name": "CAPTIAL_BU",
+      "type": "string"
+    },
+    {
+      "name": "CAPITAL__1",
+      "type": "string"
+    },
+    {
+      "name": "PLANNING_1",
+      "type": "string"
+    },
+    {
+      "name": "RESPONSI_1",
+      "type": "string"
+    },
+    {
+      "name": "RESPONSI_2",
+      "type": "string"
+    },
+    {
+      "name": "RESPONSI_3",
+      "type": "string"
+    },
+    {
+      "name": "PROJECT_SP",
+      "type": "string"
+    },
+    {
+      "name": "SD_BRIDGE_",
+      "type": "string"
+    },
+    {
+      "name": "OPEN_TO_TR",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "ORIGINAL_C",
+      "type": "double"
+    },
+    {
+      "name": "CURRENT_CO",
+      "type": "double"
+    },
+    {
+      "name": "ESTIMATED_",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "DOI_DATE",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "DOI_ID",
+      "type": "int32"
+    },
+    {
+      "name": "PRIMARY_PR",
+      "type": "int32"
+    },
+    {
+      "name": "PRIMARY_CO",
+      "type": "double"
+    },
+    {
+      "name": "PRIMARY__1",
+      "type": "string"
+    },
+    {
+      "name": "HAS_CONSTR",
+      "type": "string"
+    },
+    {
+      "name": "HAS_FINAL_",
+      "type": "string"
+    },
+    {
+      "name": "HAS_PRELIM",
+      "type": "string"
+    },
+    {
+      "name": "HAS_PLAN_R",
+      "type": "string"
+    },
+    {
+      "name": "HAS_RIGHT_",
+      "type": "string"
+    },
+    {
+      "name": "HAS_STUDY_",
+      "type": "string"
+    },
+    {
+      "name": "HAS_UTILIT",
+      "type": "string"
+    },
+    {
+      "name": "COUNTY_MUN",
+      "type": "string"
+    },
+    {
+      "name": "MUNICIPA_1",
+      "type": "string"
+    },
+    {
+      "name": "HOUSE_DIST",
+      "type": "string"
+    },
+    {
+      "name": "SENATE_DIS",
+      "type": "string"
+    },
+    {
+      "name": "CONGRESS_D",
+      "type": "string"
+    },
+    {
+      "name": "STREET_NAM",
+      "type": "string"
+    },
+    {
+      "name": "BRIDGE_WOR",
+      "type": "string"
+    },
+    {
+      "name": "BRIDGE_W_1",
+      "type": "string"
+    },
+    {
+      "name": "RECORD_UPD",
+      "type": "string"
+    },
+    {
+      "name": "GEOM_LENGT",
+      "type": "int32"
+    },
+    {
+      "name": "GEOMETRY_T",
+      "type": "string"
+    },
+    {
+      "name": "GIS_UPDATE",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "GIS_GEOMET",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "GPID",
+      "type": "int32"
+    },
+    {
+      "name": "PUBLIC_NAR",
+      "type": "string"
+    },
+    {
+      "name": "Shape_Leng",
+      "type": "double"
+    },
+    {
+      "name": "LEN",
+      "type": "double"
+    },
+    {
+      "name": "FID_",
+      "type": "int32"
+    },
+    {
+      "name": "BRKEYS",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 195233
 }

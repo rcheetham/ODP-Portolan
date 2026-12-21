@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PA Interstate Mile Markers",
   "description": "Point locations of Pennsylvania Interstate mile markers.\n\nSource: [PA Interstate Mile Markers](https://opendataphilly.org/datasets/pa-dot-interstate-mile-markers/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -80.519364417,
+          39.721093041,
+          -74.6985441089,
+          42.2485223657
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T21:48:26Z",
+          "2026-12-21T21:48:26Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "PA Interstate Mile Markers",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T21:43:18Z",
+      "odp:source_updated": "2026-12-21T21:48:26Z",
+      "table:row_count": 1432,
+      "odp:content_hash": "12951002245080737567958:1432",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 79577,
+      "file:checksum": "122087f823afc7c81c13f4df70646d4717163128d61406ca8d0b76a3e02aa20e1b92"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "pa_interstate_mile_markers (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 224977,
+      "file:checksum": "122088a9956b1f5873589205a0913136c70b84be5b375c3a1bc71a5dd8c7a3308f25"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,80 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pa_interstate_mile_markers.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 177970,
+      "file:checksum": "1220fafec0943e48bcb3ceb70717ab3ee6fcc52aad9ad24aff1b75d4f49d39b482a7",
+      "title": "PA Interstate Mile Markers thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pa_interstate_mile_markers"
-  ]
+  ],
+  "version": "2026-12-21",
+  "updated": "2026-12-21T21:43:18Z",
+  "odp:source_updated": "2026-12-21T21:48:26Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pa-dot-interstate-mile-markers/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "Shape",
+      "type": "binary"
+    },
+    {
+      "name": "ST_RT_NO",
+      "type": "string"
+    },
+    {
+      "name": "JURIS",
+      "type": "string"
+    },
+    {
+      "name": "GIS_UPDATE",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "GIS_GEOMET",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "GPID",
+      "type": "int32"
+    },
+    {
+      "name": "SEG_NO",
+      "type": "string"
+    },
+    {
+      "name": "MILE_MARKE",
+      "type": "double"
+    },
+    {
+      "name": "MSLINK",
+      "type": "int32"
+    },
+    {
+      "name": "CTY_CODE",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 1432
 }

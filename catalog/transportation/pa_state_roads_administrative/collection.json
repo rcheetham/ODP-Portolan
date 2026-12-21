@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PA State Roads (Administrative)",
   "description": "State-owned and maintained public roads within Pennsylvania as extracted from the PENNDOT Roadway Management System (RMS). Includes fields describing pavement type, traffic volumes and other information.\n\nSource: [PA State Roads](https://opendataphilly.org/datasets/pa-dot-state-roads/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -80.5193850783,
+          39.7198192956,
+          -74.6931651712,
+          42.2675578534
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T21:52:19Z",
+          "2026-12-21T21:52:19Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "PA State Roads (Administrative)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T21:43:18Z",
+      "odp:source_updated": "2026-12-21T21:52:19Z",
+      "table:row_count": 234955,
+      "odp:content_hash": "2161497358026023779499029:234955",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 93445604,
+      "file:checksum": "12209ac7b079d7a1aabb80c42031f7872496e3d8ece975a974fa1c8c547cad0f2d2c"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "pa_state_roads_administrative (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 188171625,
+      "file:checksum": "1220bb7a0b53992d8251d8b062cce6480b49d729d2ef538f7dccb6445797aa8be57d"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,192 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pa_state_roads_administrative.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 200671,
+      "file:checksum": "12200d34866d533abdc4014deffc3188310b73c26750303bbe128226a4f75ad7030f",
+      "title": "PA State Roads (Administrative) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pa_state_roads_administrative"
-  ]
+  ],
+  "version": "2026-12-21",
+  "updated": "2026-12-21T21:43:18Z",
+  "odp:source_updated": "2026-12-21T21:52:19Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pa-dot-state-roads/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "Shape",
+      "type": "binary"
+    },
+    {
+      "name": "CTY_CODE",
+      "type": "string"
+    },
+    {
+      "name": "DISTRICT_N",
+      "type": "string"
+    },
+    {
+      "name": "JURIS",
+      "type": "string"
+    },
+    {
+      "name": "SEG_BGN",
+      "type": "string"
+    },
+    {
+      "name": "OFFSET_BGN",
+      "type": "double"
+    },
+    {
+      "name": "SEG_END",
+      "type": "string"
+    },
+    {
+      "name": "OFFSET_END",
+      "type": "double"
+    },
+    {
+      "name": "SEG_LNGTH_",
+      "type": "double"
+    },
+    {
+      "name": "SEG_PT_BGN",
+      "type": "string"
+    },
+    {
+      "name": "SEG_PT_END",
+      "type": "string"
+    },
+    {
+      "name": "SEQ_NO",
+      "type": "int32"
+    },
+    {
+      "name": "MAINT_FUNC",
+      "type": "string"
+    },
+    {
+      "name": "POST_BOND_",
+      "type": "string"
+    },
+    {
+      "name": "FED_AID_SY",
+      "type": "string"
+    },
+    {
+      "name": "FED_AID_UR",
+      "type": "string"
+    },
+    {
+      "name": "FUNC_CLS",
+      "type": "string"
+    },
+    {
+      "name": "FED_ID",
+      "type": "string"
+    },
+    {
+      "name": "FED_AID__1",
+      "type": "string"
+    },
+    {
+      "name": "MAPID",
+      "type": "int32"
+    },
+    {
+      "name": "NLF_ID",
+      "type": "int32"
+    },
+    {
+      "name": "SIDE_IND",
+      "type": "string"
+    },
+    {
+      "name": "NLF_CNTL_B",
+      "type": "double"
+    },
+    {
+      "name": "NLF_CNTL_E",
+      "type": "double"
+    },
+    {
+      "name": "CUM_OFFSET",
+      "type": "double"
+    },
+    {
+      "name": "CUM_OFFS_1",
+      "type": "double"
+    },
+    {
+      "name": "RECORD_UPD",
+      "type": "string"
+    },
+    {
+      "name": "FIPS_AREA_",
+      "type": "string"
+    },
+    {
+      "name": "FHWA_FUNC_",
+      "type": "string"
+    },
+    {
+      "name": "Shape_Length",
+      "type": "double"
+    },
+    {
+      "name": "MSLINK",
+      "type": "int32"
+    },
+    {
+      "name": "GIS_UPDATE",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "GIS_GEOMET",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "GPID",
+      "type": "int32"
+    },
+    {
+      "name": "Shape_Leng",
+      "type": "double"
+    },
+    {
+      "name": "LEN",
+      "type": "double"
+    },
+    {
+      "name": "ST_RT_NO",
+      "type": "string"
+    },
+    {
+      "name": "STAA",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 234955
 }

@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PA Tornadoes, 1950-2004",
   "description": "Data includes location touchdown points and corresponding dates of Tornadoes in Pennsylvania from 1950 to 2004, according to the National Weather Service's Storm Prediction Center (SPC). Data originates from the Severe Thunderstorm Database and the National Oceanic and Atmosphere Administration Storm Data publication.\n\nSource: [PA Tornadoes, 1950-2004](https://opendataphilly.org/datasets/pa-noaa-tornadoes-1950-2004/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -80.5200077962,
+          39.7300074178,
+          -74.7800004416,
+          42.1200072135
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T21:43:41Z",
+          "2026-12-21T21:43:41Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "PA Tornadoes, 1950-2004",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T21:43:18Z",
+      "odp:source_updated": "2026-12-21T21:43:41Z",
+      "table:row_count": 628,
+      "odp:content_hash": "5677113393078039088039:628",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 43155,
+      "file:checksum": "12206ab54bc8337a1303313221dd2c0e0137842c689f7eaa01c912c50021f5126f29"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "pa_tornadoes_1950_2004 (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 122384,
+      "file:checksum": "1220421b14ec222c76301fba97a78c210db8ff50cf535b54bd3c366c3315f5f32dd1"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,128 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pa_tornadoes_1950_2004.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 131370,
+      "file:checksum": "12206df38a09a2574708157dd985e93a89ea534b12068952614101231eaf12d96f61",
+      "title": "PA Tornadoes, 1950-2004 thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pa_tornadoes_1950_2004"
-  ]
+  ],
+  "version": "2026-12-21",
+  "updated": "2026-12-21T21:43:18Z",
+  "odp:source_updated": "2026-12-21T21:43:41Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pa-noaa-tornadoes-1950-2004/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "SHAPE",
+      "type": "binary"
+    },
+    {
+      "name": "TORNADX020",
+      "type": "double"
+    },
+    {
+      "name": "YEAR_",
+      "type": "string"
+    },
+    {
+      "name": "NUM",
+      "type": "double"
+    },
+    {
+      "name": "STATE",
+      "type": "string"
+    },
+    {
+      "name": "MONTH_",
+      "type": "double"
+    },
+    {
+      "name": "DAY_",
+      "type": "double"
+    },
+    {
+      "name": "DATE_",
+      "type": "string"
+    },
+    {
+      "name": "TOR_NO",
+      "type": "double"
+    },
+    {
+      "name": "NO_STS",
+      "type": "double"
+    },
+    {
+      "name": "STATE_TOR",
+      "type": "double"
+    },
+    {
+      "name": "SEGNO",
+      "type": "double"
+    },
+    {
+      "name": "STLAT",
+      "type": "double"
+    },
+    {
+      "name": "STLON",
+      "type": "double"
+    },
+    {
+      "name": "SPLAT",
+      "type": "double"
+    },
+    {
+      "name": "SPLON",
+      "type": "double"
+    },
+    {
+      "name": "LGTH",
+      "type": "double"
+    },
+    {
+      "name": "WIDTH",
+      "type": "double"
+    },
+    {
+      "name": "FATAL",
+      "type": "double"
+    },
+    {
+      "name": "INJ",
+      "type": "double"
+    },
+    {
+      "name": "DAMAGE",
+      "type": "double"
+    },
+    {
+      "name": "F_SCALE",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 628
 }

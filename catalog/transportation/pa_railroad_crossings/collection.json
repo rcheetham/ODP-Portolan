@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PA Railroad Crossings",
   "description": "Pennsylvania Railroad Crossing Points of Intersection.\n\nSource: [PA Railroad Crossings](https://opendataphilly.org/datasets/pa-dot-railroad-crossings/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -80.5123593616,
+          39.7206921694,
+          -74.7439493354,
+          42.2302152143
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-21T21:48:46Z",
+          "2026-12-21T21:48:46Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "PA Railroad Crossings",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-21",
+      "created": "2026-12-21T21:43:18Z",
+      "odp:source_updated": "2026-12-21T21:48:46Z",
+      "table:row_count": 1290,
+      "odp:content_hash": "11951228094251015416231:1290",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 4,
+      "odp:emptied_geometries": 0,
+      "file:size": 111168,
+      "file:checksum": "122080b47ed4370b9828e8c7d406375f013abf6452b3bac8c209938d9072908f56b8"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "pa_railroad_crossings (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 823403,
+      "file:checksum": "1220e1b87ca7c43bb5da76bca3ed99f367ef5f320b421a63876b7d88a9ea84003868"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,156 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pa_railroad_crossings.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 99748,
+      "file:checksum": "12202b8fbf5abd472322b4b30594170abd642322be39a07868e122d797d748cd6c83",
+      "title": "PA Railroad Crossings thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pa_railroad_crossings"
-  ]
+  ],
+  "version": "2026-12-21",
+  "updated": "2026-12-21T21:43:18Z",
+  "odp:source_updated": "2026-12-21T21:48:46Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pa-dot-railroad-crossings/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "Shape",
+      "type": "binary"
+    },
+    {
+      "name": "CTY_CODE",
+      "type": "string"
+    },
+    {
+      "name": "DISTRICT_N",
+      "type": "string"
+    },
+    {
+      "name": "JURIS",
+      "type": "string"
+    },
+    {
+      "name": "SEG_NO",
+      "type": "string"
+    },
+    {
+      "name": "SEG_OFFSET",
+      "type": "double"
+    },
+    {
+      "name": "SEG_PT",
+      "type": "string"
+    },
+    {
+      "name": "AAR_NO",
+      "type": "string"
+    },
+    {
+      "name": "AAR_MI_POI",
+      "type": "double"
+    },
+    {
+      "name": "RR_NAME_KE",
+      "type": "string"
+    },
+    {
+      "name": "TRACK_COUN",
+      "type": "int32"
+    },
+    {
+      "name": "PROTECTION",
+      "type": "string"
+    },
+    {
+      "name": "RRX_WARNIN",
+      "type": "string"
+    },
+    {
+      "name": "SIGHT_DIST",
+      "type": "string"
+    },
+    {
+      "name": "AAR_DEVELO",
+      "type": "string"
+    },
+    {
+      "name": "AAR_SKEW",
+      "type": "int32"
+    },
+    {
+      "name": "TRACK_STAT",
+      "type": "string"
+    },
+    {
+      "name": "RRX_CONDIT",
+      "type": "string"
+    },
+    {
+      "name": "MSLINK",
+      "type": "int32"
+    },
+    {
+      "name": "MAPID",
+      "type": "int32"
+    },
+    {
+      "name": "NLF_ID",
+      "type": "int32"
+    },
+    {
+      "name": "SIDE_IND",
+      "type": "string"
+    },
+    {
+      "name": "NLF_CNTL",
+      "type": "double"
+    },
+    {
+      "name": "CUM_OFFSET",
+      "type": "double"
+    },
+    {
+      "name": "RECORD_UPD",
+      "type": "string"
+    },
+    {
+      "name": "GIS_UPDATE",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "GIS_GEOMET",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "GPID",
+      "type": "int32"
+    },
+    {
+      "name": "ST_RT_NO",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 1290
 }
