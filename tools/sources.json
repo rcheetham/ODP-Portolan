@@ -1136,16 +1136,6 @@
       "frequency_source": "https://opendataphilly.org/datasets/fema-flood-plain/",
       "min_days": 7
     },
-    "fema_flood_hazard_zones_pa": {
-      "service": "FEMA_NationalFloodHazardLayer_PA",
-      "kind": "layer",
-      "update_frequency": "not stated",
-      "frequency_source": "https://opendataphilly.org/datasets/fema-flood-hazard-zone-layer/",
-      "min_days": 7,
-      "org_url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda",
-      "layer": 0,
-      "server": "MapServer"
-    },
     "fema_floodplain_2023": {
       "service": "fema_floodplain_2023",
       "kind": "layer",

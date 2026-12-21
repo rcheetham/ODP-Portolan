@@ -706,12 +706,6 @@
     },
     {
       "rel": "child",
-      "href": "./fema_flood_hazard_zones_pa/collection.json",
-      "type": "application/json",
-      "title": "Flood Hazard Zone Layer (Pennsylvania)"
-    },
-    {
-      "rel": "child",
       "href": "./pa_tornadoes_1950_2004/collection.json",
       "type": "application/json",
       "title": "PA Tornadoes, 1950-2004"

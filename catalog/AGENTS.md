@@ -481,7 +481,6 @@ below are tables with no geometry and no PMTiles.
 | `residential_parking_permit_blocks` | `transportation/residential_parking_permit_blocks` | Point | Which blocks are in residential permit parking districts? |
 | `enterprise_zones_2012` | `economy/enterprise_zones_2012` | Polygon | Where were the City's enterprise zones? |
 | `pa_school_districts` | `boundaries/pa_school_districts` | Polygon | Which Pennsylvania school district is a place in? |
-| `fema_flood_hazard_zones_pa` | `environment/fema_flood_hazard_zones_pa` | Polygon | Which flood hazard zone is a place in? |
 | `pa_tornadoes_1950_2004` | `environment/pa_tornadoes_1950_2004` | Point | Where did tornadoes touch down in Pennsylvania? |
 | `riparian_buffers_se_pa_2000` | `environment/riparian_buffers_se_pa_2000` | Line | Which stream banks in southeastern Pennsylvania lacked a forest buffer in 2000? |
 | `riparian_buffer_assessment_2012` | `environment/riparian_buffer_assessment_2012` | Line | Which stream banks in Philadelphia, Bucks and Montgomery lacked a forest buffer in 2012? |
