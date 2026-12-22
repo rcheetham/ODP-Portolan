@@ -721,6 +721,24 @@
       "href": "./riparian_buffer_assessment_2012/collection.json",
       "type": "application/json",
       "title": "Riparian Forest Buffer Assessment (2012)"
+    },
+    {
+      "rel": "child",
+      "href": "./impervious_surfaces_2015/collection.json",
+      "type": "application/json",
+      "title": "Impervious Surfaces (2015)"
+    },
+    {
+      "rel": "child",
+      "href": "./pa_drain_pipes/collection.json",
+      "type": "application/json",
+      "title": "PA Drain Pipes"
+    },
+    {
+      "rel": "child",
+      "href": "./pa_soils/collection.json",
+      "type": "application/json",
+      "title": "PA Soil Survey (Statewide)"
     }
   ],
   "updated": "2026-12-22T14:51:12Z"

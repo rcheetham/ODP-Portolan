@@ -72,3 +72,4 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [PA Traffic Counts](pa_traffic_counts/README.md) | `pa_traffic_counts` | [AGENTS.md](pa_traffic_counts/AGENTS.md) |
 | [PA Transportation Improvement Projects (Lines)](pa_tip_lines/README.md) | `pa_tip_lines` | [AGENTS.md](pa_tip_lines/AGENTS.md) |
 | [PA Transportation Improvement Projects (Points)](pa_tip_points/README.md) | `pa_tip_points` | [AGENTS.md](pa_tip_points/AGENTS.md) |
+| [PA Local Roads](pa_local_roads/README.md) | `pa_local_roads` | [AGENTS.md](pa_local_roads/AGENTS.md) |
