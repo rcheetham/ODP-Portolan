@@ -494,6 +494,7 @@ below are tables with no geometry and no PMTiles.
 | `pa_traffic_counts` | `transportation/pa_traffic_counts` | Line | How much traffic does a state road carry? |
 | `pa_tip_lines` | `transportation/pa_tip_lines` | Line | Which road projects are planned along a corridor? |
 | `pa_tip_points` | `transportation/pa_tip_points` | Point | Which transportation projects are planned at a location? |
+| `pa_drain_pipes` | `environment/pa_drain_pipes` | Point | Where are PennDOT's drain pipes? |
 
 A collection's files sit under its path: `<path>/<collection>.parquet`.
 
