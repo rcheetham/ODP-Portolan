@@ -2461,6 +2461,15 @@
         42.4
       ]
     },
+    "pa_soils": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pa-nrcs-soil-survey/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://www.pasda.psu.edu/download/soils/Soils_PA_2026.zip",
+      "member": "MUPOLYGON"
+    },
     "pa_state_roads": {
       "service": "PennDOT",
       "kind": "layer",

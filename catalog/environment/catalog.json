@@ -733,6 +733,12 @@
       "href": "./impervious_surfaces_2015/collection.json",
       "type": "application/json",
       "title": "Impervious Surfaces (2015)"
+    },
+    {
+      "rel": "child",
+      "href": "./pa_soils/collection.json",
+      "type": "application/json",
+      "title": "PA Soil Survey (Statewide)"
     }
   ],
   "updated": "2026-12-23T17:07:02Z"

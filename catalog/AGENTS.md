@@ -497,6 +497,7 @@ below are tables with no geometry and no PMTiles.
 | `pa_drain_pipes` | `environment/pa_drain_pipes` | Point | Where are PennDOT's drain pipes? |
 | `impervious_surfaces_2015` | `environment/impervious_surfaces_2015` | Polygon | Where are the impervious surfaces in Philadelphia? |
 | `pa_local_roads` | `transportation/pa_local_roads` | Line | Which local roads does a municipality own? |
+| `pa_soils` | `environment/pa_soils` | Polygon | Which soil map unit is a place in? |
 
 A collection's files sit under its path: `<path>/<collection>.parquet`.
 

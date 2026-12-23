@@ -28,7 +28,7 @@ own route. A dataset is counted under its first category.
 | Economy | 58 | 52 | 1 | 1 | 2 | 0 | 2 |
 | Education | 24 | 7 | 0 | 0 | 14 | 0 | 3 |
 | Elections / Politics | 17 | 10 | 0 | 0 | 4 | 0 | 3 |
-| Environment | 79 | 63 | 3 | 0 | 3 | 5 | 5 |
+| Environment | 79 | 64 | 2 | 0 | 3 | 5 | 5 |
 | Food | 3 | 2 | 0 | 0 | 0 | 0 | 1 |
 | Health / Human Services | 54 | 50 | 0 | 0 | 0 | 0 | 4 |
 | Parks / Recreation | 13 | 9 | 2 | 0 | 0 | 1 | 1 |
@@ -36,7 +36,7 @@ own route. A dataset is counted under its first category.
 | Public Safety | 45 | 28 | 11 | 0 | 1 | 0 | 5 |
 | Real Estate / Land Records | 13 | 6 | 1 | 0 | 0 | 0 | 6 |
 | Transportation | 62 | 34 | 2 | 1 | 11 | 0 | 14 |
-| **All** | **473** | **331** | **37** | **2** | **38** | **6** | **59** |
+| **All** | **473** | **332** | **36** | **2** | **38** | **6** | **59** |
 
 ## Route: arcgis
 
@@ -57,7 +57,6 @@ own route. A dataset is counted under its first category.
 | Economy | [Health of the City, Philadelphia Department of Public Health](https://opendataphilly.org/datasets/health-of-the-city/) | City of Philadelphia | health_of_the_city | 2026-12-13 |
 | Environment | [Chester County FEMA 100 Year Flood Zones](https://opendataphilly.org/datasets/chester-cty-fema-100-year-flood-zones/) | Chester County GIS | FEMA_100_Year_Flood_Zones | 2026-12-22 |
 | Environment | [Flood Hazard Zone Layer](https://opendataphilly.org/datasets/fema-flood-hazard-zone-layer/) | Federal Insurance and Mitigation Administration (FEMA) | FEMA_NationalFloodHazardLayer_PA | 2026-12-21 |
-| Environment | [PA Soil Survey](https://opendataphilly.org/datasets/pa-nrcs-soil-survey/) | Natural Resources Conservation Service | Soils_PA | 2026-12-20 |
 | Parks / Recreation | [Chester County Existing Surfaced Trails](https://opendataphilly.org/datasets/chester-cty-existing-surfaced-trails/) | Chester County GIS | Existing_Surfaced_Trails | 2026-12-22 |
 | Parks / Recreation | [Chester County Municipal Recreation](https://opendataphilly.org/datasets/chester-cty-municipal-recreation/) | Chester County GIS | Municipal_Recreation | 2026-12-22 |
 | Planning / Zoning | [2010 Urbanized Areas Around Chester County PA](https://opendataphilly.org/datasets/chester-cty-2010urbanizedareasaroundchestercountypa/) | Chester County GIS | 2010UrbanizedAreasAroundChesterCountyPA | 2026-12-22 |
