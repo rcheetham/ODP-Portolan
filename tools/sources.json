@@ -1507,6 +1507,14 @@
         "extent": true
       }
     },
+    "impervious_surfaces_2015": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/impervious-surfaces/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://www.pasda.psu.edu/download/philacity/data/PhiladelphiaImperviousSurfaces2015.zip"
+    },
     "instore_program": {
       "service": "instore_program",
       "kind": "layer",

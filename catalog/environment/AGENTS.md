@@ -120,3 +120,4 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [Riparian Forest Buffers, SE Pennsylvania (2000)](riparian_buffers_se_pa_2000/README.md) | `riparian_buffers_se_pa_2000` | [AGENTS.md](riparian_buffers_se_pa_2000/AGENTS.md) |
 | [Riparian Forest Buffer Assessment (2012)](riparian_buffer_assessment_2012/README.md) | `riparian_buffer_assessment_2012` | [AGENTS.md](riparian_buffer_assessment_2012/AGENTS.md) |
 | [PA Drain Pipes](pa_drain_pipes/README.md) | `pa_drain_pipes` | [AGENTS.md](pa_drain_pipes/AGENTS.md) |
+| [Impervious Surfaces (2015)](impervious_surfaces_2015/README.md) | `impervious_surfaces_2015` | [AGENTS.md](impervious_surfaces_2015/AGENTS.md) |
