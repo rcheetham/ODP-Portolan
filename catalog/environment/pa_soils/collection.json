@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PA Soil Survey (Statewide)",
   "description": "A digital soil survey, the most detailed level of soil geographic data developed by the National Cooperative Soil Survey. PASDA publishes this layer for all of Pennsylvania.\n\nSource: [PA Soil Survey](https://opendataphilly.org/datasets/pa-nrcs-soil-survey/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -80.519351148,
+          39.7198633339,
+          -74.6894297375,
+          42.2693811423
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-10-13T04:11:11Z",
+          "2026-10-13T04:11:11Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "PA Soil Survey (Statewide)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-23",
+      "created": "2026-12-23T18:38:29Z",
+      "odp:source_updated": "2026-10-13T04:11:11Z",
+      "table:row_count": 1328630,
+      "odp:content_hash": "12248906636544954474166870:1328630",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 687329045,
+      "file:checksum": "12205ad72e3d64a3ee7995464546248d53e4fdc5840a20fba1ee013f7d032ae137bd"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "pa_soils (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 517286807,
+      "file:checksum": "12206d4f981b8e08e366bc18015d90303bebba94b625d3f0459ba6f7a4e61528b0c3"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,64 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pa_soils.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 172547,
+      "file:checksum": "1220a47265a1e050b6917d4d7c26687c27b525b508fad49b92e1032f8cb11381aa9f",
+      "title": "PA Soil Survey (Statewide) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pa_soils"
-  ]
+  ],
+  "version": "2026-12-23",
+  "updated": "2026-12-23T18:38:29Z",
+  "odp:source_updated": "2026-10-13T04:11:11Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pa-nrcs-soil-survey/",
+  "table:columns": [
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "AREASYMBOL",
+      "type": "string"
+    },
+    {
+      "name": "SPATIALVER",
+      "type": "double"
+    },
+    {
+      "name": "MUSYM",
+      "type": "string"
+    },
+    {
+      "name": "MUKEY",
+      "type": "string"
+    },
+    {
+      "name": "Shape_Length",
+      "type": "double"
+    },
+    {
+      "name": "Shape_Area",
+      "type": "double"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 1328630
 }
