@@ -629,12 +629,15 @@ with tempfile.TemporaryDirectory() as tmp:
         raise AssertionError("a shapefile without .prj and without crs must fail")
     except RuntimeError as e:
         assert "set crs" in str(e), e
-    try:
-        import pyproj  # noqa: F401  (the refresh installs it with gpio. CI does not.)
-    except ImportError:
-        pass
-    else:
+    import importlib.util
+    if importlib.util.find_spec("pyproj"):  # the refresh installs it with gpio. CI does not.
         shp = extractor.unzip_shapefile(archive, tmp / "w2", None, "EPSG:2272")
         assert "Pennsylvania_South" in shp.with_suffix(".prj").read_text()
+    # A ZIP that holds one file geodatabase and no shapefile returns the .gdb folder.
+    gdb_zip = tmp / "soils.zip"
+    with zipfile.ZipFile(gdb_zip, "w") as z:
+        z.writestr("g/soils.gdb/a00000001.gdbtable", b"")
+    gdb = extractor.unzip_shapefile(gdb_zip, tmp / "w3", "MUPOLYGON", None)
+    assert gdb.name == "soils.gdb" and gdb.is_dir(), gdb
 
 print("OK: refresh contract holds")
