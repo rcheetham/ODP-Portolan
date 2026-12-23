@@ -1507,16 +1507,6 @@
         "extent": true
       }
     },
-    "impervious_surfaces_2015": {
-      "service": "CityPhilly",
-      "kind": "layer",
-      "update_frequency": "not stated",
-      "frequency_source": "https://opendataphilly.org/datasets/impervious-surfaces/",
-      "min_days": 7,
-      "org_url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda",
-      "layer": 11,
-      "server": "MapServer"
-    },
     "instore_program": {
       "service": "instore_program",
       "kind": "layer",
@@ -2195,16 +2185,6 @@
         42.4
       ]
     },
-    "pa_drain_pipes": {
-      "service": "PennDOT",
-      "kind": "layer",
-      "update_frequency": "not stated",
-      "frequency_source": "https://opendataphilly.org/datasets/pa-dot-drain-pipes/",
-      "min_days": 7,
-      "org_url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda",
-      "layer": 24,
-      "server": "MapServer"
-    },
     "pa_drug_alcohol_treatment": {
       "kind": "layer",
       "update_frequency": "not stated",
@@ -2303,16 +2283,6 @@
       "min_days": 7,
       "org_url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda",
       "layer": 0,
-      "server": "MapServer"
-    },
-    "pa_local_roads": {
-      "service": "PennDOT",
-      "kind": "layer",
-      "update_frequency": "not stated",
-      "frequency_source": "https://opendataphilly.org/datasets/pa-dot-local-roads/",
-      "min_days": 7,
-      "org_url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda",
-      "layer": 3,
       "server": "MapServer"
     },
     "pa_medical_marijuana_dispensaries": {
@@ -2464,16 +2434,6 @@
         -74.6,
         42.4
       ]
-    },
-    "pa_soils": {
-      "service": "Soils_PA",
-      "kind": "layer",
-      "update_frequency": "not stated",
-      "frequency_source": "https://opendataphilly.org/datasets/pa-nrcs-soil-survey/",
-      "min_days": 7,
-      "org_url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda",
-      "layer": 0,
-      "server": "MapServer"
     },
     "pa_state_roads": {
       "service": "PennDOT",
