@@ -2303,6 +2303,14 @@
       "layer": 0,
       "server": "MapServer"
     },
+    "pa_local_roads": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pa-dot-local-roads/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://www.pasda.psu.edu/download/padot/local/PaLocalRoads2026_10.zip"
+    },
     "pa_medical_marijuana_dispensaries": {
       "kind": "layer",
       "update_frequency": "not stated",

@@ -439,6 +439,12 @@
       "href": "./pa_tip_points/collection.json",
       "type": "application/json",
       "title": "PA Transportation Improvement Projects (Points)"
+    },
+    {
+      "rel": "child",
+      "href": "./pa_local_roads/collection.json",
+      "type": "application/json",
+      "title": "PA Local Roads"
     }
   ],
   "updated": "2026-12-21T21:43:18Z"
