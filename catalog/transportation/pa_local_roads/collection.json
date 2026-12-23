@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PA Local Roads",
   "description": "Public roads, including those not maintained by the PA Dept. of Transportation.\n\nSource: [PA Local Roads](https://opendataphilly.org/datasets/pa-dot-local-roads/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -80.5193850783,
+          39.7198812296,
+          -74.6939217207,
+          42.2643034957
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-15T12:52:48Z",
+          "2026-12-15T12:52:48Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "PA Local Roads",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-23",
+      "created": "2026-12-23T18:04:50Z",
+      "odp:source_updated": "2026-12-15T12:52:48Z",
+      "table:row_count": 590804,
+      "odp:content_hash": "5457544877523730269270070:590804",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 1115,
+      "odp:emptied_geometries": 0,
+      "file:size": 115733883,
+      "file:checksum": "122070aebb02da839dc5352968a83779190b0ed8ef70ae290906ee872ac606f7476c"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "pa_local_roads (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 387194926,
+      "file:checksum": "1220ccfd8360b0ad14fdddde3d4e3b290517649ae518364b8bf76cf29c1f9a6c9b7b"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,404 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pa_local_roads.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 231134,
+      "file:checksum": "12209a52545235b2a541000860c121bfdb9ae89fc82f5378a5b64592e667987fefaa",
+      "title": "PA Local Roads thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pa_local_roads"
-  ]
+  ],
+  "version": "2026-12-23",
+  "updated": "2026-12-23T18:04:50Z",
+  "odp:source_updated": "2026-12-15T12:52:48Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pa-dot-local-roads/",
+  "table:columns": [
+    {
+      "name": "LRS_ID",
+      "type": "int64"
+    },
+    {
+      "name": "CTY_CODE",
+      "type": "string"
+    },
+    {
+      "name": "DISTRICT_N",
+      "type": "string"
+    },
+    {
+      "name": "MUN_ID",
+      "type": "int64"
+    },
+    {
+      "name": "MUNICIPAL_",
+      "type": "string"
+    },
+    {
+      "name": "MUNICIPAL1",
+      "type": "string"
+    },
+    {
+      "name": "LR_NAME",
+      "type": "string"
+    },
+    {
+      "name": "LR_TYPE",
+      "type": "string"
+    },
+    {
+      "name": "LR_ID",
+      "type": "int64"
+    },
+    {
+      "name": "SEGMENT_NU",
+      "type": "double"
+    },
+    {
+      "name": "OFFSET_BGN",
+      "type": "int64"
+    },
+    {
+      "name": "OFFSET_END",
+      "type": "int64"
+    },
+    {
+      "name": "SEG_LNGTH_",
+      "type": "int64"
+    },
+    {
+      "name": "CUM_OFFSET",
+      "type": "int64"
+    },
+    {
+      "name": "CUM_OFFS_1",
+      "type": "int64"
+    },
+    {
+      "name": "CUM_SEG_LN",
+      "type": "int64"
+    },
+    {
+      "name": "BEG_INT_TE",
+      "type": "string"
+    },
+    {
+      "name": "BEG_INT__1",
+      "type": "string"
+    },
+    {
+      "name": "BEGIN_ROUT",
+      "type": "string"
+    },
+    {
+      "name": "BEGIN_LATI",
+      "type": "string"
+    },
+    {
+      "name": "BEGIN_LONG",
+      "type": "string"
+    },
+    {
+      "name": "BEGIN_SEGM",
+      "type": "string"
+    },
+    {
+      "name": "BEGIN_STAT",
+      "type": "double"
+    },
+    {
+      "name": "BEGIN_OFFS",
+      "type": "double"
+    },
+    {
+      "name": "END_TERMIN",
+      "type": "string"
+    },
+    {
+      "name": "END_TERM_T",
+      "type": "string"
+    },
+    {
+      "name": "END_ROUTE_",
+      "type": "string"
+    },
+    {
+      "name": "END_LATITU",
+      "type": "string"
+    },
+    {
+      "name": "END_LONGIT",
+      "type": "string"
+    },
+    {
+      "name": "END_SEGMEN",
+      "type": "double"
+    },
+    {
+      "name": "END_STATE_",
+      "type": "string"
+    },
+    {
+      "name": "END_OFFSET",
+      "type": "double"
+    },
+    {
+      "name": "SEGMENT_LE",
+      "type": "double"
+    },
+    {
+      "name": "UNIMPROVED",
+      "type": "double"
+    },
+    {
+      "name": "GRAVEL_MIL",
+      "type": "double"
+    },
+    {
+      "name": "SEAL_COATE",
+      "type": "double"
+    },
+    {
+      "name": "BITUMINOUS",
+      "type": "double"
+    },
+    {
+      "name": "BRICK_MILE",
+      "type": "double"
+    },
+    {
+      "name": "CONCRETE_M",
+      "type": "double"
+    },
+    {
+      "name": "EST_AVERAG",
+      "type": "double"
+    },
+    {
+      "name": "RIGHT_OF_W",
+      "type": "double"
+    },
+    {
+      "name": "CART_WAY_W",
+      "type": "double"
+    },
+    {
+      "name": "FEDERAL_AI",
+      "type": "string"
+    },
+    {
+      "name": "DIRECTION_",
+      "type": "string"
+    },
+    {
+      "name": "FEDERAL__1",
+      "type": "string"
+    },
+    {
+      "name": "BRIDGE_COU",
+      "type": "double"
+    },
+    {
+      "name": "RAIL_ROAD_",
+      "type": "double"
+    },
+    {
+      "name": "TRAFFIC_CO",
+      "type": "string"
+    },
+    {
+      "name": "TRAFFIC__1",
+      "type": "double"
+    },
+    {
+      "name": "FUNCTIONAL",
+      "type": "double"
+    },
+    {
+      "name": "FEDERAL__2",
+      "type": "string"
+    },
+    {
+      "name": "TRUCK_DAIL",
+      "type": "double"
+    },
+    {
+      "name": "TURNBACK_I",
+      "type": "string"
+    },
+    {
+      "name": "FIPS_AREA_",
+      "type": "string"
+    },
+    {
+      "name": "ROAD_OWNER",
+      "type": "string"
+    },
+    {
+      "name": "TYPE_OF_AR",
+      "type": "int32"
+    },
+    {
+      "name": "TRAFFIC_PA",
+      "type": "int32"
+    },
+    {
+      "name": "STRUCTURAL",
+      "type": "string"
+    },
+    {
+      "name": "LIQUID_FUE",
+      "type": "string"
+    },
+    {
+      "name": "POSTED_BON",
+      "type": "string"
+    },
+    {
+      "name": "NO_OF_LANE",
+      "type": "int32"
+    },
+    {
+      "name": "SHOULDER_T",
+      "type": "string"
+    },
+    {
+      "name": "SHOULDER_W",
+      "type": "int32"
+    },
+    {
+      "name": "SPEED_LIMI",
+      "type": "int32"
+    },
+    {
+      "name": "PARKING_LA",
+      "type": "int32"
+    },
+    {
+      "name": "BIFURCATED",
+      "type": "string"
+    },
+    {
+      "name": "MEDIAN_TYP",
+      "type": "string"
+    },
+    {
+      "name": "CURBS",
+      "type": "string"
+    },
+    {
+      "name": "SIDEWALKS",
+      "type": "string"
+    },
+    {
+      "name": "GEOMEDIA_S",
+      "type": "string"
+    },
+    {
+      "name": "RTE_TNUM",
+      "type": "string"
+    },
+    {
+      "name": "ID",
+      "type": "int64"
+    },
+    {
+      "name": "LIQUID_F_1",
+      "type": "string"
+    },
+    {
+      "name": "NSFA_IND",
+      "type": "string"
+    },
+    {
+      "name": "FLAG",
+      "type": "string"
+    },
+    {
+      "name": "DG_CREATE_",
+      "type": "date32[day]"
+    },
+    {
+      "name": "DG_CREATE1",
+      "type": "string"
+    },
+    {
+      "name": "DG_UPDATE_",
+      "type": "date32[day]"
+    },
+    {
+      "name": "DG_UPDATE1",
+      "type": "string"
+    },
+    {
+      "name": "SURFACE_TY",
+      "type": "string"
+    },
+    {
+      "name": "ROAD_TYPE",
+      "type": "string"
+    },
+    {
+      "name": "NOTE",
+      "type": "string"
+    },
+    {
+      "name": "ELEMENTLEV",
+      "type": "double"
+    },
+    {
+      "name": "ELEMENTSTY",
+      "type": "double"
+    },
+    {
+      "name": "SHAPE_LENG",
+      "type": "double"
+    },
+    {
+      "name": "GIS_UPDATE",
+      "type": "date32[day]"
+    },
+    {
+      "name": "LR_RT_NO",
+      "type": "string"
+    },
+    {
+      "name": "GIS_UPDA_1",
+      "type": "date32[day]"
+    },
+    {
+      "name": "GIS_GEOMET",
+      "type": "date32[day]"
+    },
+    {
+      "name": "GPID",
+      "type": "int64"
+    },
+    {
+      "name": "LEN",
+      "type": "double"
+    },
+    {
+      "name": "Shape_Le_1",
+      "type": "double"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 590804
 }
