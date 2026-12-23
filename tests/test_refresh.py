@@ -640,4 +640,37 @@ with tempfile.TemporaryDirectory() as tmp:
     gdb = extractor.unzip_shapefile(gdb_zip, tmp / "w3", "MUPOLYGON", None)
     assert gdb.name == "soils.gdb" and gdb.is_dir(), gdb
 
+if find_spec("rasterio"):  # the refresh installs it. CI does not.
+    import numpy as np
+    import rasterio
+    from rasterio.transform import from_origin
+
+    # A classified raster becomes a COG with a color table, and add_version records a .tif.
+    with tempfile.TemporaryDirectory() as d:
+        tmp = Path(d)
+        src = tmp / "src.tif"
+        with rasterio.open(src, "w", driver="GTiff", width=600, height=600, count=1, dtype="uint8",
+                           crs="EPSG:2272", transform=from_origin(2690000, 240000, 10, 10), nodata=255) as w:
+            w.write(np.tile(np.arange(1, 4, dtype="uint8"), (600, 200)), 1)
+        extractor.fetch = lambda url, wd: src
+        cog = tmp / "lc.tif"
+        extractor.make_cog("x", tmp, cog, {"classes": [{"value": 1, "color_hint": "2E7D32"}]})
+        with rasterio.open(cog) as r:
+            assert r.colormap(1)[1][:3] == (46, 125, 50) and r.overviews(1), r.profile
+            assert "STATISTICS_MEAN" in r.tags(1), r.tags(1)
+        cat = tmp / "catalog" / "environment" / "lc"
+        cat.mkdir(parents=True)
+        (cat / "collection.json").write_text(json.dumps({
+            "id": "lc", "title": "LC", "stac_extensions": [], "links": [],
+            "extent": {"spatial": {"bbox": [[0, 0, 1, 1]]}, "temporal": {"interval": [[None, None]]}},
+            "assets": {"lc": {"href": "x", "type": stac.COG, "roles": ["data"]}}}))
+        stac.add_version(catalog=tmp / "catalog", collection="lc", version="2026-01-01", parquet=cog,
+                         pmtiles=None, public_base="https://b", source_updated=None,
+                         created="2026-01-01T00:00:00Z", extra={}, update_frequency="x", frequency_source="x")
+        doc = json.loads((cat / "collection.json").read_text())
+        a = doc["assets"]["lc"]
+        assert a["href"] == "https://b/environment/lc/lc.tif" and a["proj:code"] == "EPSG:2272", a
+        assert "table:row_count" not in a and "table:columns" not in doc, doc
+        assert -76 < doc["extent"]["spatial"]["bbox"][0][0] < -74, doc["extent"]
+
 print("OK: refresh contract holds")

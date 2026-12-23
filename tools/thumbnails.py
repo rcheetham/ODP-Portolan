@@ -268,11 +268,52 @@ def render(collection: str, entry: dict, staged: Path | None, server: str,
     return how
 
 
+def render_raster(collection: str, staged: Path | None) -> str:
+    """Draw a COG's color table on white, over a 3:2 frame around the full raster."""
+    import numpy as np
+    import rasterio
+    from rasterio.enums import Resampling
+    from rasterio.windows import Window
+
+    folder = rel(CATALOG, collection)
+    coll_dir = CATALOG / folder
+    doc = json.loads((coll_dir / "collection.json").read_text(encoding="utf-8"))
+    local = staged / folder / f"{collection}.tif" if staged else None
+    src = str(local) if local and local.exists() else "/vsicurl/" + doc["assets"][collection]["href"]
+    height = round(SIZE / TARGET_ASPECT)
+    with rasterio.open(src) as r:
+        w = max(r.width, round(r.height * TARGET_ASPECT))
+        h = round(w / TARGET_ASPECT)
+        fill = r.nodata if r.nodata is not None else 0
+        band = r.read(1, window=Window((r.width - w) // 2, (r.height - h) // 2, w, h),
+                      out_shape=(height, SIZE), boundless=True, fill_value=fill,
+                      resampling=Resampling.nearest)
+        table = r.colormap(1)
+    rgb = np.full((3, height, SIZE), 255, dtype=np.uint8)
+    for value, color in table.items():
+        if value != fill:
+            rgb[:, band == value] = np.array(color[:3], dtype=np.uint8)[:, None]
+    if (rgb == 255).all():
+        raise RuntimeError(f"{collection}: the frame holds no classified pixels")
+    out = coll_dir / f"{collection}.thumb.png"
+    with rasterio.open(out, "w", driver="PNG", width=SIZE, height=height, count=3, dtype="uint8") as d:
+        d.write(rgb)
+    out.with_suffix(".png.aux.xml").unlink(missing_ok=True)
+    doc["assets"]["thumbnail"] = {
+        **doc["assets"].get("thumbnail", {}),
+        "href": f"./{out.name}", "type": "image/png", "roles": ["thumbnail"],
+        **file_fields(out),
+    }
+    doc["assets"]["thumbnail"].setdefault("title", f"{doc.get('title', collection)} thumbnail")
+    write_json(coll_dir / "collection.json", doc)
+    return "A, full raster, color table"
+
+
 def needs_thumbnail(collection: str) -> bool:
     coll_dir = CATALOG / rel(CATALOG, collection)
     doc = json.loads((coll_dir / "collection.json").read_text(encoding="utf-8"))
     asset = doc["assets"].get("thumbnail")
-    has_tiles = any(l["rel"] == "pmtiles" for l in doc["links"])
+    has_tiles = any(l["rel"] == "pmtiles" for l in doc["links"]) or doc["assets"].get(collection, {}).get("type", "").startswith("image/tiff")
     has_data = "version" in newest_data(doc, collection)
     return has_tiles and has_data and (asset is None or not (coll_dir / asset["href"]).exists())
 
@@ -288,7 +329,7 @@ def main() -> int:
 
     sources = json.loads(SOURCES.read_text())["collections"]
     names = [n.strip() for n in args.only.split(",")] if args.only else sorted(sources)
-    todo = [n for n in names if sources[n]["kind"] == "layer"
+    todo = [n for n in names if sources[n]["kind"] in ("layer", "raster")
             and (args.force or needs_thumbnail(n))]
     if args.list:
         print("\n".join(todo))
@@ -304,8 +345,9 @@ def main() -> int:
     with tempfile.TemporaryDirectory() as tmp:
         for name in todo:
             try:
-                print(f"{name:28} {render(name, sources[name], args.staged, server, basemap, Path(tmp))}",
-                      flush=True)
+                how = (render_raster(name, args.staged) if sources[name]["kind"] == "raster"
+                       else render(name, sources[name], args.staged, server, basemap, Path(tmp)))
+                print(f"{name:28} {how}", flush=True)
             except Exception as exc:  # noqa: BLE001 - report every collection
                 failed.append(name)
                 print(f"{name:28} FAILED: {exc}", flush=True)

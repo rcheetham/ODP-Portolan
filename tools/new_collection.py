@@ -120,11 +120,16 @@ def style(s: dict) -> dict:
 
 
 FILE_KINDS = {".zip": "zipped shapefile", ".csv": "CSV file", ".xlsx": "Excel workbook"}
+COG = "image/tiff; application=geotiff; profile=cloud-optimized"
+RASTER_EXT = ["https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+              "https://stac-extensions.github.io/classification/v2.0.0/schema.json"]
 
 
-def file_kind(url: str) -> str:
+def file_kind(url: str, kind: str = "") -> str:
     """What a file URL serves, from the extension of its path."""
     from urllib.parse import urlparse
+    if kind == "raster":
+        return "zipped raster" if url.lower().endswith(".zip") else "raster file"
     return FILE_KINDS.get(Path(urlparse(url).path).suffix.lower(), "GeoJSON file")
 
 
@@ -148,7 +153,7 @@ def collection(s: dict, topic_title: str, default_org: str) -> dict:
         {"rel": "describedby", "href": "./README.md", "type": "text/markdown", "title": "Human-readable documentation"},
         {"rel": "via", "href": layer_url(s, default_org), "type": "text/html",
          "title": (f"Source Carto table: {s['service']}" if s.get("source") == "carto"
-                   else f"Source {file_kind(s['service'])}" if s.get("source") == "file"
+                   else f"Source {file_kind(s['service'], s['kind'])}" if s.get("source") == "file"
                    else f"Source ArcGIS {s['kind']}: {s['service']}")},
         {"rel": "via", "href": s["source_page"], "type": "text/html", "title": "Original source"},
     ]
@@ -187,11 +192,20 @@ def collection(s: dict, topic_title: str, default_org: str) -> dict:
                                            "title": "Simple Style", "roles": ["style", "default"]}
         doc["assets"][f"{cid}-tiles"] = {"href": pm, "type": "application/vnd.pmtiles",
                                          "title": f"{cid} (vector tiles)", "roles": ["visual"]}
+    if s["kind"] == "raster":
+        doc["stac_extensions"] = [e for e in doc["stac_extensions"] if "/table/" not in e] + RASTER_EXT
+        doc["assets"][cid] = {"href": f"{BASE}/{folder}/{cid}.tif", "type": COG, "title": s["title"],
+                              "roles": ["data"], **({"nodata": s["nodata"]} if "nodata" in s else {}),
+                              **({"classification:classes": s["classes"]} if s.get("classes") else {})}
     doc["assets"]["documentation"] = {"href": "./README.md", "type": "text/markdown", "roles": ["documentation"]}
     return doc
 
 
 def versions_md(s: dict) -> str:
+    if s["kind"] == "raster":
+        return (f"- `{s['id']}.tif` is the current Cloud Optimized GeoTIFF. `collection.json` names its version in `version`.\n"
+                "- Each earlier version stays at `versions/<version>.tif` and never changes. "
+                "`collection.json` lists every version with its dates and checksum.")
     if s.get("mode") != "yearly":
         return (f"- `{s['id']}.parquet` is the current extract. `collection.json` names its version in `version`.\n"
                 "- Each earlier version stays at `versions/<version>.parquet` and never changes. "
@@ -214,7 +228,10 @@ def readme(s: dict) -> str:
               else (f"newest GeoJSON release that the OpenDataPhilly record links. The first was {s['service']}"
                     if s.get("jkan_match") else f"{file_kind(s['service'])} at {s['service']}") if s.get("source") == "file"
               else f"{s['service']} ArcGIS {s.get('server', 'FeatureServer') if s['kind'] == 'layer' else 'table'}")
-    steps = (" It reprojects the geometry to longitude and latitude (CRS84), repairs invalid geometries, "
+    if s["kind"] == "raster":
+        origin = f"{file_kind(s['service'], 'raster')} at {s['service']}"
+    steps = (" It writes a Cloud Optimized GeoTIFF with 512-pixel tiles, nearest-neighbour overviews, "
+             "embedded statistics and a color table, in the source's own projection.") if s["kind"] == "raster" else (" It reprojects the geometry to longitude and latitude (CRS84), repairs invalid geometries, "
              "sorts the rows along a Hilbert curve, and builds vector tiles.") if s["kind"] == "layer" else ""
     return f"""# {s['title']}
 
@@ -226,7 +243,7 @@ Source: [{name}]({s['source_page']}) on OpenDataPhilly. OpenDataPhilly lists it 
 
 {versions_md(s)}
 
-`collection.json` lists the columns in `table:columns`. [AGENTS.md](AGENTS.md) describes them and gives queries.
+{"`collection.json` lists the classes in `classification:classes`." if s["kind"] == "raster" else "`collection.json` lists the columns in `table:columns`."} [AGENTS.md](AGENTS.md) describes them and gives queries.
 
 ## Processing Notes
 
@@ -245,6 +262,8 @@ The scheduled refresh extracts each version from the {origin}.{steps}
 def agents(s: dict) -> str:
     if s.get("mode") == "yearly":
         return agents_yearly(s)
+    if s["kind"] == "raster":
+        return agents_raster(s)
     url = f"{BASE}/{s['topic']}/{s['id']}/{s['id']}.parquet"
     if s["kind"] == "layer":
         load = "INSTALL spatial; LOAD spatial;\n"
@@ -280,6 +299,48 @@ version, with its checksum and the date the publisher last edited the rows.
 The update frequency is {s['update_frequency']} ([source]({s['source_page']})). The catalog
 checks the source daily and records a new version at most every {s['min_days']} days,
 and only when the rows changed. See "Versions" in the [catalog guide](../../AGENTS.md).
+"""
+
+
+def agents_raster(s: dict) -> str:
+    url = f"{BASE}/{s['topic']}/{s['id']}/{s['id']}.tif"
+    classes = "\n".join(f"| `{c['value']}` | {c['title']} |" for c in s.get("classes", []))
+    return f"""# AGENTS.md — {s['title']}
+
+Guidance for AI agents and LLMs working with this collection.
+
+## Overview
+
+{s['description']}
+
+## Accessing the data
+
+The data is one Cloud Optimized GeoTIFF. GDAL, rasterio and QGIS read it over
+HTTPS with range requests, so a reader fetches only the tiles it needs:
+
+```python
+import rasterio
+
+with rasterio.open("{url}") as r:
+    print(r.crs, r.res, r.nodata)
+    overview = r.read(1, out_shape=(r.height // 64, r.width // 64))
+```
+
+The raster stays in the source's projection. `collection.json` names it in
+`proj:code`.
+
+## Classes
+
+| Value | Class |
+|---|---|
+{classes}
+
+## Versions
+
+`{s['id']}.tif` is always the current file. Each earlier file stays at
+`versions/<version>.tif` and never changes. `collection.json` lists every
+version with its checksum. The catalog checks the source daily and records a
+new version only when the file changed. See "Versions" in the [catalog guide](../../AGENTS.md).
 """
 
 
@@ -393,7 +454,7 @@ def guide_row(s: dict) -> None:
     lines = path.read_text(encoding="utf-8").split("\n")
     start = lines.index("## Collections")
     last = max(i for i, line in enumerate(lines) if i > start and line.startswith("| `"))
-    geom = {"polygon": "Polygon", "line": "Line", "point": "Point"}.get(s.get("geometry"), "None")
+    geom = {"polygon": "Polygon", "line": "Line", "point": "Point"}.get(s.get("geometry"), "Raster" if s["kind"] == "raster" else "None")
     lines.insert(last + 1, f"| `{s['id']}` | `{s['topic']}/{s['id']}` | {geom} | {s['question']} |")
     write(path, "\n".join(lines))
 
@@ -454,7 +515,7 @@ def main() -> int:
         if s.get("source") == "file":
             entry.update(source="file", url=entry.pop("service"))
         for key in ("edit_col", "mode", "date_col", "layer", "geojson", "jkan_match",
-                    "crs", "member", "sheet", "envelope", "server"):
+                    "crs", "member", "sheet", "envelope", "server", "classes"):
             if key in s:
                 entry[key] = s[key]
         sources["collections"][s["id"]] = entry

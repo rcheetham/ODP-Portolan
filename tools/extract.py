@@ -39,7 +39,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from arcgis import CARTO_SQL, fetch_table, future_cutoff, get_json, layer_url, load_sources, nonempty, probe  # noqa: E402
-from stac_versions import NULL_YEAR  # noqa: E402
+from stac_versions import NULL_YEAR, multihash  # noqa: E402
 
 
 EXTRACT_ATTEMPTS = 3
@@ -360,6 +360,49 @@ def download_file(url: str, workdir: Path, entry: dict | None = None) -> Path:
     return raw
 
 
+def make_cog(url: str, workdir: Path, out: Path, entry: dict) -> None:
+    """Download one raster, or a ZIP that holds one, and write it as a COG.
+
+    The COG has 512-pixel tiles, nearest-neighbour overviews and statistics
+    in its header, as Portolan requires. A classified raster gets a color
+    table from the ``classes`` of its sources.json entry.
+    """
+    import zipfile
+
+    import rasterio
+    from rasterio.shutil import copy as rio_copy
+
+    src = fetch(url, workdir)
+    if src.suffix == ".zip":
+        folder = workdir / "unzipped"
+        with zipfile.ZipFile(src) as archive:
+            archive.extractall(folder)
+        # An ArcInfo grid is a folder that holds hdr.adf. A GeoTIFF is one file.
+        found = [p.parent for p in folder.rglob("hdr.adf")] + sorted(folder.rglob("*.tif"))
+        if entry.get("member"):
+            found = [p for p in found if p.name == entry["member"]]
+        if len(found) != 1:
+            raise RuntimeError(f"{src.name}: expected one raster, found {[p.name for p in found]}; "
+                               "set member in sources.json")
+        src = found[0]
+    colors = {c["value"]: c["color_hint"] for c in entry.get("classes", []) if c.get("color_hint")}
+    with rasterio.open(src) as raster:
+        if raster.count != 1 and colors:
+            raise RuntimeError(f"{src.name}: classes need a single-band raster")
+        if colors:
+            # A color table needs a writable GTiff, so stage one first.
+            staged = workdir / "staged.tif"
+            rio_copy(raster, staged, driver="GTiff", TILED="YES", COMPRESS="DEFLATE",
+                     BIGTIFF="IF_SAFER", NUM_THREADS="ALL_CPUS")
+            with rasterio.open(staged, "r+") as w:
+                w.write_colormap(1, {v: tuple(int(h[i:i + 2], 16) for i in (0, 2, 4)) + (255,)
+                                     for v, h in colors.items()})
+            src = staged
+    rio_copy(src, out, driver="COG", BLOCKSIZE=512, COMPRESS="DEFLATE", PREDICTOR=2,
+             OVERVIEW_RESAMPLING="NEAREST" if colors else "AVERAGE",
+             STATISTICS="YES", BIGTIFF="IF_SAFER", NUM_THREADS="ALL_CPUS")
+
+
 def drop_columns(path: Path, names: list[str]) -> None:
     """Rewrite the file without the named columns, as plain Parquet."""
     import pyarrow.parquet as pq
@@ -396,7 +439,10 @@ def extract(collection: str, out: Path, sources: dict | None = None,
 
     with tempfile.TemporaryDirectory(prefix=f"extract-{collection}-") as tmp:
         workdir = Path(tmp)
-        if entry.get("source") == "file" and entry["kind"] == "table":
+        if entry["kind"] == "raster":
+            make_cog(url, workdir, out, entry)
+            repaired = nulls = emptied = 0
+        elif entry.get("source") == "file" and entry["kind"] == "table":
             download_table(url, workdir, out, entry.get("sheet"))
             repaired = nulls = emptied = 0
         elif entry.get("source") == "file":
@@ -432,6 +478,8 @@ def extract(collection: str, out: Path, sources: dict | None = None,
             repaired, nulls, emptied = repair_geometries(raw, entry.get("envelope"))
             hilbert_sort(raw, out)
 
+    if entry["kind"] == "raster":  # no rows to count. The checksum stands for the content.
+        return ExtractResult(0, 0, 0, multihash(out))
     after = count()
     rows = row_count(out)
     # A file reports no row count before the download, so there is nothing to compare.

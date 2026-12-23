@@ -45,9 +45,10 @@ from pathlib import Path
 
 VERSION_EXT = "https://stac-extensions.github.io/version/v1.2.0/schema.json"
 PARQUET = "application/vnd.apache.parquet"
+COG = "image/tiff; application=geotiff; profile=cloud-optimized"
 ARCHIVE_PREFIX = "version-"
 NULL_YEAR = "__HIVE_DEFAULT_PARTITION__"  # the Hive directory name for a null year
-VERSION_FIELDS = ("version", "created", "odp:source_updated", "table:row_count",
+VERSION_FIELDS = ("version", "created", "odp:source_updated", "table:row_count", "proj:code", "proj:shape",
                   "odp:content_hash", "odp:repaired_geometries",
                   "odp:null_geometries", "odp:emptied_geometries", "odp:bbox", "file:size", "file:checksum")
 
@@ -63,6 +64,17 @@ def multihash(path: Path) -> str:
 
 def file_fields(path: Path) -> dict:
     return {"file:size": path.stat().st_size, "file:checksum": multihash(path)}
+
+
+def raster_facts(path: Path) -> dict:
+    """The bbox in WGS84 and the projection of a COG. A raster has no rows or columns."""
+    import rasterio
+    from rasterio.warp import transform_bounds
+
+    with rasterio.open(path) as r:
+        bbox = [round(v, 10) for v in transform_bounds(r.crs, "EPSG:4326", *r.bounds)]
+        return {"bbox": bbox, "proj:code": f"EPSG:{r.crs.to_epsg()}" if r.crs.to_epsg() else None,
+                "proj:shape": [r.height, r.width]}
 
 
 def parquet_facts(path: Path) -> dict:
@@ -96,8 +108,8 @@ def rel(catalog: Path, collection: str) -> str:
     return found[0].parent.relative_to(catalog).as_posix()
 
 
-def current_href(public_base: str, folder: str) -> str:
-    return f"{public_base}/{folder}/{folder.rsplit('/', 1)[-1]}.parquet"
+def current_href(public_base: str, folder: str, ext: str = ".parquet") -> str:
+    return f"{public_base}/{folder}/{folder.rsplit('/', 1)[-1]}{ext}"
 
 
 def year_href(public_base: str, folder: str, year: str) -> str:
@@ -108,14 +120,16 @@ def year_path(data_dir: Path, folder: str, year: str) -> Path:
     return data_dir / folder / f"year={year}" / f"{folder.rsplit('/', 1)[-1]}.parquet"
 
 
-def archive_href(public_base: str, folder: str, version: str, year: str | None = None) -> str:
+def archive_href(public_base: str, folder: str, version: str, year: str | None = None,
+                 ext: str = ".parquet") -> str:
     sub = f"{year}/" if year else ""
-    return f"{public_base}/{folder}/versions/{sub}{version}.parquet"
+    return f"{public_base}/{folder}/versions/{sub}{version}{ext}"
 
 
-def archive_path(data_dir: Path, folder: str, version: str, year: str | None = None) -> Path:
+def archive_path(data_dir: Path, folder: str, version: str, year: str | None = None,
+                 ext: str = ".parquet") -> Path:
     """Where the staging directory holds an archived version for upload."""
-    return data_dir / folder / "versions" / (year or "") / f"{version}.parquet"
+    return data_dir / folder / "versions" / (year or "") / f"{version}{ext}"
 
 
 def load(catalog: Path, collection: str) -> dict:
@@ -190,27 +204,29 @@ def add_version(
     path = catalog / folder / "collection.json"
     doc = json.loads(path.read_text())
     assets = doc["assets"]
-    facts = parquet_facts(parquet)
+    raster = parquet.suffix == ".tif"
+    facts = raster_facts(parquet) if raster else parquet_facts(parquet)
 
     key = f"{collection}-{year}" if year else collection
     if key not in assets:
-        assets[key] = {"type": PARQUET, "roles": ["data"]}
+        assets[key] = {"type": COG if raster else PARQUET, "roles": ["data"]}
     old = assets[key]
     if year and (span or year == NULL_YEAR or "title" not in old):
         span = span or ("rows with no date or a date more than a month ahead"
                         if year == NULL_YEAR else year)
         old["title"] = f"{doc['title']}, {span}"
     if "version" in old:
-        archive_asset(assets, key, public_base, folder, year)
+        archive_asset(assets, key, public_base, folder, year, parquet.suffix)
 
     for key in VERSION_FIELDS:
         old.pop(key, None)
     old.update({
-        "href": year_href(public_base, folder, year) if year else current_href(public_base, folder),
+        "href": year_href(public_base, folder, year) if year else current_href(public_base, folder, parquet.suffix),
         "version": version,
         "created": created,
         "odp:source_updated": source_updated,
-        "table:row_count": facts["rows"],
+        **({k: facts[k] for k in ("proj:code", "proj:shape") if facts.get(k)} if raster
+           else {"table:row_count": facts["rows"]}),
         **({"odp:bbox": facts["bbox"]} if year and facts["bbox"] else {}),
         **extra,
         **file_fields(parquet),
@@ -225,6 +241,11 @@ def add_version(
     doc["odp:source_updated"] = source_updated
     doc["odp:update_frequency"] = update_frequency
     doc["odp:update_frequency_source"] = frequency_source
+    if raster:
+        doc["extent"]["spatial"]["bbox"] = [facts["bbox"]]
+        finish(doc)
+        write_json(path, doc)
+        return
     # Keep the column descriptions that tools/city_metadata.py wrote.
     described = {c["name"]: c["description"] for c in doc.get("table:columns", [])
                  if c.get("description")}
@@ -243,13 +264,13 @@ def add_version(
 
 
 def archive_asset(assets: dict, key: str, public_base: str, folder: str,
-                  year: str | None) -> None:
+                  year: str | None, ext: str = ".parquet") -> None:
     """Record the current asset ``key`` as an archive asset under versions/."""
     old = assets[key]
     archive = f"{year}-{old['version']}" if year else old["version"]
     assets[f"{ARCHIVE_PREFIX}{archive}"] = {
-        "href": archive_href(public_base, folder, old["version"], year),
-        "type": PARQUET,
+        "href": archive_href(public_base, folder, old["version"], year, ext),
+        "type": old.get("type", PARQUET),
         "title": f"{key} as extracted on {old['version']}",
         "roles": ["archive"],
         **{k: old[k] for k in VERSION_FIELDS if k in old},

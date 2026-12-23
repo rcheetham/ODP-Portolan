@@ -267,7 +267,8 @@ def archive_current(ctx: Context, collection: str, asset: dict,
     Collection records, so the archive is exactly what readers had.
     """
     label = asset["version"]
-    out = stac.archive_path(ctx.data, stac.rel(ctx.catalog, collection), label, year)
+    ext = Path(asset["href"]).suffix
+    out = stac.archive_path(ctx.data, stac.rel(ctx.catalog, collection), label, year, ext)
     if not out.exists():
         download(asset["href"], out)
     if stac.multihash(out) != asset["file:checksum"]:
@@ -285,24 +286,26 @@ def refresh_one(ctx: Context, collection: str, probe: arcgis.SourceState,
     assert_in_sync(ctx, collection)
     now = stac.current(ctx.catalog, collection)
     folder = stac.rel(ctx.catalog, collection)
-    previous = stac.current_href(ctx.public_base, folder) if now else None
+    ext = ".tif" if entry["kind"] == "raster" else ".parquet"
+    previous = stac.current_href(ctx.public_base, folder, ext) if now else None
 
     with tempfile.TemporaryDirectory(prefix=f"refresh-{collection}-") as tmp:
-        new = Path(tmp) / f"{collection}.parquet"
+        new = Path(tmp) / f"{collection}{ext}"
         result = extractor.extract(collection, new, ctx.sources)
         if now and result.content_hash == now.get("odp:content_hash"):
             state[collection] = {"source_updated": probe.data_last_edit,
                                  "checked": ctx.stamp}
             return f"rows unchanged since version {now['version']}"
 
-        problems = check_styles.check(collection, str(new), previous, ctx.catalog)
-        if problems:
-            raise StyleError(problems)
+        if ext == ".parquet":  # a raster's legend comes from its class list, not a style
+            problems = check_styles.check(collection, str(new), previous, ctx.catalog)
+            if problems:
+                raise StyleError(problems)
 
         if now:
             archive_current(ctx, collection, now)
         label = stac.next_version(ctx.catalog, collection, ctx.stamp[:10])
-        current = ctx.data / folder / f"{collection}.parquet"
+        current = ctx.data / folder / f"{collection}{ext}"
         current.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(new, current)
 
@@ -323,7 +326,7 @@ def refresh_one(ctx: Context, collection: str, probe: arcgis.SourceState,
         frequency_source=entry["frequency_source"],
     )
     state.pop(collection, None)
-    return f"version {label}: {result.rows} rows"
+    return f"version {label}: " + ("COG" if ext == ".tif" else f"{result.rows} rows")
 
 
 def refresh_years(ctx: Context, collection: str, probe: arcgis.SourceState,

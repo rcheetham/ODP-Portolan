@@ -13,8 +13,12 @@
 #   tippecanoe on PATH, which this file cannot install. On Ubuntu:
 #   sudo apt-get install -y tippecanoe
 #
+# - rasterio writes the raster COGs. Its wheel carries GDAL 3.12, whose COG
+#   driver writes the statistics Portolan requires.
+#
 # duckdb and pyarrow come in through portolan-cli, which bounds duckdb.
 portolan-cli==0.10.0
 geoparquet-io==1.7.0
 shapely==2.1.2
 boto3>=1.34
+rasterio==1.5.2
