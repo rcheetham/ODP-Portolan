@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PA Drain Pipes",
   "description": "Locations and attributes of drainage pipe structures that intersect with a state route.\n\nSource: [PA Drain Pipes](https://opendataphilly.org/datasets/pa-dot-drain-pipes/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -80.5191851869,
+          39.7198721157,
+          -74.6985361211,
+          42.2654720749
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-23T17:14:09Z",
+          "2026-12-23T17:14:09Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "PA Drain Pipes",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-23",
+      "created": "2026-12-23T17:07:02Z",
+      "odp:source_updated": "2026-12-23T17:14:09Z",
+      "table:row_count": 540156,
+      "odp:content_hash": "4981794225864833972417819:540156",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 120,
+      "odp:emptied_geometries": 0,
+      "file:size": 36132146,
+      "file:checksum": "122024be52c54b1933ad6ede0bd7c1d5d767ef2ee60d81d25a2b37d0350913f9d831"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "pa_drain_pipes (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 23327626,
+      "file:checksum": "122024b57d4ebd7b379975001f7886ff260af737775682829b5566934bc16a3adfa9"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,156 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pa_drain_pipes.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 82848,
+      "file:checksum": "122058e9b68008c676e7aad16b2d1a8ae6352553410fa712c5590932d3ef1efd8688",
+      "title": "PA Drain Pipes thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pa_drain_pipes"
-  ]
+  ],
+  "version": "2026-12-23",
+  "updated": "2026-12-23T17:07:02Z",
+  "odp:source_updated": "2026-12-23T17:14:09Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pa-dot-drain-pipes/",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "Shape",
+      "type": "binary"
+    },
+    {
+      "name": "CTY_CODE",
+      "type": "string"
+    },
+    {
+      "name": "DISTRICT_N",
+      "type": "string"
+    },
+    {
+      "name": "JURIS",
+      "type": "string"
+    },
+    {
+      "name": "SEG_NO",
+      "type": "string"
+    },
+    {
+      "name": "OFFSET_BGN",
+      "type": "int32"
+    },
+    {
+      "name": "OFFSET_END",
+      "type": "int32"
+    },
+    {
+      "name": "SEG_PT_BGN",
+      "type": "string"
+    },
+    {
+      "name": "SEG_PT_END",
+      "type": "string"
+    },
+    {
+      "name": "SEQ_NO",
+      "type": "int32"
+    },
+    {
+      "name": "MAPID",
+      "type": "int32"
+    },
+    {
+      "name": "NLF_ID",
+      "type": "int32"
+    },
+    {
+      "name": "SIDE_IND",
+      "type": "string"
+    },
+    {
+      "name": "NLF_CNTL",
+      "type": "double"
+    },
+    {
+      "name": "CUM_OFFSET",
+      "type": "double"
+    },
+    {
+      "name": "RECORD_UPD",
+      "type": "string"
+    },
+    {
+      "name": "REPAIR_IND",
+      "type": "string"
+    },
+    {
+      "name": "REPLACE_IN",
+      "type": "string"
+    },
+    {
+      "name": "FLUSH_IND",
+      "type": "string"
+    },
+    {
+      "name": "RELINE_IND",
+      "type": "string"
+    },
+    {
+      "name": "DRAN_SWTH_",
+      "type": "string"
+    },
+    {
+      "name": "OWNER",
+      "type": "string"
+    },
+    {
+      "name": "MSLINK",
+      "type": "int32"
+    },
+    {
+      "name": "GIS_UPDATE",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "GIS_GEOMET",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "GPID",
+      "type": "int32"
+    },
+    {
+      "name": "PIPE_ID",
+      "type": "int32"
+    },
+    {
+      "name": "ST_RT_NO",
+      "type": "string"
+    },
+    {
+      "name": "DRAIN_SIDE",
+      "type": "string"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 540156
 }

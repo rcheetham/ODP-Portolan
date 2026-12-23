@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Impervious Surfaces (2015)",
   "description": "Impervious surfaces of Philadelphia, one of the City's planimetric layers drawn from aerial photography. This layer is the 2015 edition.\n\nSource: [Impervious Surfaces](https://opendataphilly.org/datasets/impervious-surfaces/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2803049447,
+          39.8670053968,
+          -74.9557468487,
+          40.1379267328
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2021-09-24T16:24:24Z",
+          "2021-09-24T16:24:24Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Impervious Surfaces (2015)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-23",
+      "created": "2026-12-23T17:07:02Z",
+      "odp:source_updated": "2021-09-24T16:24:24Z",
+      "table:row_count": 1111561,
+      "odp:content_hash": "10254587760966859690337374:1111561",
+      "odp:repaired_geometries": 1,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 253271732,
+      "file:checksum": "12209cbe532161b57769921b87870e02ba5776f02242eb4316c83c4389740d272984"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "impervious_surfaces_2015 (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 296417145,
+      "file:checksum": "122095bd400a43cc06e537066d004a49cd4b7a899fd8105ebfbceac7a93f6faeeebc"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,52 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./impervious_surfaces_2015.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 459964,
+      "file:checksum": "1220f0b1181b2692e8848c7bdd8a40f8cdc079ea6373c9e817d9eabfba40cda5d4b5",
+      "title": "Impervious Surfaces (2015) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "impervious_surfaces_2015"
-  ]
+  ],
+  "version": "2026-12-23",
+  "updated": "2026-12-23T17:07:02Z",
+  "odp:source_updated": "2021-09-24T16:24:24Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/impervious-surfaces/",
+  "table:columns": [
+    {
+      "name": "OBJECTID",
+      "type": "int64"
+    },
+    {
+      "name": "FCODE",
+      "type": "int32"
+    },
+    {
+      "name": "SHAPE_AREA",
+      "type": "double"
+    },
+    {
+      "name": "SHAPE_LEN",
+      "type": "double"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 1111561
 }
