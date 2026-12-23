@@ -281,13 +281,16 @@ def fetch(url: str, workdir: Path) -> Path:
 
 
 def unzip_shapefile(src: Path, workdir: Path, member: str | None, crs: str | None) -> Path:
-    """The shapefile in a ZIP. Write its .prj from ``crs`` when the ZIP has none."""
+    """The shapefile or file geodatabase in a ZIP. Write a .prj from ``crs`` when the ZIP has none."""
     import zipfile
 
     folder = workdir / "unzipped"
     with zipfile.ZipFile(src) as archive:
         archive.extractall(folder)
     shapes = sorted(folder.rglob("*.shp"))
+    gdbs = sorted(folder.rglob("*.gdb"))
+    if not shapes and len(gdbs) == 1:
+        return gdbs[0]  # a file geodatabase; member names its layer
     if member:
         shapes = [s for s in shapes if s.name == member]
     if len(shapes) != 1:
@@ -334,7 +337,8 @@ def download_file(url: str, workdir: Path, entry: dict | None = None) -> Path:
     if src.suffix == ".zip":
         src = unzip_shapefile(src, workdir, entry.get("member"), entry.get("crs"))
     raw = workdir / "raw.parquet"
-    run([tool("gpio"), "convert", "geoparquet", str(src), str(raw), "--skip-hilbert", "--force-2d"])
+    layer = ["--layer", entry["member"]] if src.suffix == ".gdb" and entry.get("member") else []
+    run([tool("gpio"), "convert", "geoparquet", str(src), str(raw), "--skip-hilbert", "--force-2d", *layer])
     # PASDA serves some files in Web Mercator, named in the GeoJSON "crs" member.
     crs = next(iter(json.loads(pq.read_schema(raw).metadata[b"geo"])["columns"].values())).get("crs")
     if crs and (crs.get("id") or {}).get("code") not in (4326, "CRS84"):
