@@ -20,6 +20,34 @@ SELECT * FROM read_parquet(
 Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 `geometry` natively, so do not wrap it in `ST_GeomFromWKB`.
 
+## Schema & field notes
+
+- `Stream_Typ` — such as `2`, `1` or `0`.
+- `Miles` — from `4.75125e-05` to `2.35348`.
+- `Feet` — from `0.250866` to `12426.4`.
+- `Shape` — null on every row.
+- `Shape_Length` — computed by the source in its own coordinate system. The units are not stated. Measure the geometry instead.
+- `OBJECTID` — row ids from the source. They are not stable across versions.
+
+## Data quality & usage notes
+
+PASDA defines `Stream_Typ` as "Stream Classification", `Feet` as "Length of Segment (feet)", and `Miles` as "Length of Segment (Miles)". It does not define the `Stream_Typ` codes.
+The geometry is linestring or multilinestring.
+
+## Example queries
+
+The features in a box of about one kilometre around City Hall:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT count(*) AS n
+FROM read_parquet(getvariable('base') || '/environment/riparian_buffer_assessment_2012/riparian_buffer_assessment_2012.parquet')
+WHERE ST_Intersects(geometry, ST_MakeEnvelope(-75.1695, 39.9481, -75.1577, 39.9571));
+```
+
 ## Versions
 
 `riparian_buffer_assessment_2012.parquet` is always the current extract. Each earlier extract stays at
