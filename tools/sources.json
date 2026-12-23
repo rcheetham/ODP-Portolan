@@ -1507,6 +1507,16 @@
         "extent": true
       }
     },
+    "impervious_surfaces_2015": {
+      "service": "CityPhilly",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/impervious-surfaces/",
+      "min_days": 7,
+      "org_url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda",
+      "layer": 11,
+      "server": "MapServer"
+    },
     "instore_program": {
       "service": "instore_program",
       "kind": "layer",

@@ -27,58 +27,58 @@ own route. A dataset is counted under its first category.
 | Budget / Finance | 13 | 10 | 0 | 0 | 3 | 0 | 0 |
 | Economy | 58 | 52 | 1 | 1 | 2 | 0 | 2 |
 | Education | 24 | 7 | 0 | 0 | 14 | 0 | 3 |
-| Elections / Politics | 16 | 10 | 0 | 0 | 3 | 0 | 3 |
+| Elections / Politics | 17 | 10 | 0 | 0 | 4 | 0 | 3 |
 | Environment | 79 | 63 | 3 | 0 | 3 | 5 | 5 |
 | Food | 3 | 2 | 0 | 0 | 0 | 0 | 1 |
 | Health / Human Services | 54 | 50 | 0 | 0 | 0 | 0 | 4 |
 | Parks / Recreation | 13 | 9 | 2 | 0 | 0 | 1 | 1 |
-| Planning / Zoning | 35 | 31 | 3 | 0 | 0 | 0 | 1 |
-| Public Safety | 45 | 26 | 13 | 0 | 1 | 0 | 5 |
+| Planning / Zoning | 37 | 31 | 5 | 0 | 0 | 0 | 1 |
+| Public Safety | 45 | 28 | 11 | 0 | 1 | 0 | 5 |
 | Real Estate / Land Records | 13 | 6 | 1 | 0 | 0 | 0 | 6 |
-| Transportation | 61 | 34 | 2 | 1 | 10 | 0 | 14 |
-| **All** | **469** | **329** | **37** | **2** | **36** | **6** | **59** |
+| Transportation | 62 | 34 | 2 | 1 | 11 | 0 | 14 |
+| **All** | **473** | **331** | **37** | **2** | **38** | **6** | **59** |
 
 ## Route: arcgis
 
 | Category | Dataset | Publisher | Source | Record updated |
 |---|---|---|---|---|
-| Boundaries | [Chester County Building Footprints 2015](https://opendataphilly.org/datasets/chester-cty-buildingfootprints2015/) | Chester County GIS | Hub item feddb705ee2b4a848ad76a2ae8ab7a81_0 | 2026-12-17 |
-| Boundaries | [Chester County County Boundary](https://opendataphilly.org/datasets/chester-cty-county-boundary/) | Chester County GIS | Hub item ffb0339350ad4a19a10d7e8b6efd5c68_0 | 2026-12-17 |
-| Boundaries | [Chester County District Court Locations](https://opendataphilly.org/datasets/chester-cty-district-court-locations/) | Chester County GIS | Hub item 632b39f3682f471ba864e6f6a382c2d0_0 | 2026-12-17 |
-| Boundaries | [Chester County Magisterial Districts as of Dec. 1, 2022](https://opendataphilly.org/datasets/chester-cty-magisterial-districts-as-of-dec-1-2022/) | Chester County GIS | Hub item 632b39f3682f471ba864e6f6a382c2d0_2 | 2026-12-17 |
-| Boundaries | [Chester County Municipal Boundary](https://opendataphilly.org/datasets/chester-cty-municipal-boundary/) | Chester County GIS | Hub item 47617fcb74a14a6c8844a920fe81491c_0 | 2026-12-17 |
-| Boundaries | [Chester County Municipalities](https://opendataphilly.org/datasets/chester-cty-chester-county-municipalities/) | Chester County GIS | Hub item be0c841def474edc8b0ed4a1a688ad4f_0 | 2026-12-17 |
-| Boundaries | [Chester County Parcels](https://opendataphilly.org/datasets/chester-cty-parcels/) | Chester County GIS | Hub item 743f6f125f1e41589c0c9841d65a0ade_0 | 2026-12-17 |
-| Boundaries | [Chester County Site Address Points](https://opendataphilly.org/datasets/chester-cty-site-address-points/) | Chester County GIS | Hub item 37aa8563d1fb415db286f06198b0140d_0 | 2026-12-17 |
-| Boundaries | [Chester County State House Districts](https://opendataphilly.org/datasets/chester-cty-state-house-districts/) | Chester County GIS | Hub item 27e6abbc8e7d4c249da815c477393e39_0 | 2026-12-17 |
-| Boundaries | [Chester County State Senate Districts](https://opendataphilly.org/datasets/chester-cty-state-senate-districts/) | Chester County GIS | Hub item 27effbf3c74846d1a10caf19ef086b8b_0 | 2026-12-17 |
-| Boundaries | [Chester County US Congressional Districts](https://opendataphilly.org/datasets/chester-cty-us-congressional-districts/) | Chester County GIS | Hub item 385e151292ce4821b65bd16e55063ccc_0 | 2026-12-17 |
-| Boundaries | [Chester County Zip Codes](https://opendataphilly.org/datasets/chester-cty-zipcodes/) | Chester County GIS | Hub item 98861f4883634b28a2dbe95e41f6deaf_0 | 2026-12-17 |
+| Boundaries | [Chester County Building Footprints 2015](https://opendataphilly.org/datasets/chester-cty-buildingfootprints2015/) | Chester County GIS | BuildingFootprints2015 | 2026-12-22 |
+| Boundaries | [Chester County County Boundary](https://opendataphilly.org/datasets/chester-cty-county-boundary/) | Chester County GIS | CountyBoundary | 2026-12-22 |
+| Boundaries | [Chester County District Court Locations](https://opendataphilly.org/datasets/chester-cty-district-court-locations/) | Chester County GIS | MagesterialDistrictsAndCourts | 2026-12-22 |
+| Boundaries | [Chester County Magisterial Districts as of Dec. 1, 2022](https://opendataphilly.org/datasets/chester-cty-magisterial-districts-as-of-dec-1-2022/) | Chester County GIS | MagesterialDistrictsAndCourts | 2026-12-22 |
+| Boundaries | [Chester County Municipal Boundary](https://opendataphilly.org/datasets/chester-cty-municipal-boundary/) | Chester County GIS | Municipal_Boundary | 2026-12-22 |
+| Boundaries | [Chester County Municipalities](https://opendataphilly.org/datasets/chester-cty-chester-county-municipalities/) | Chester County GIS | Chester_County_Municipalities | 2026-12-22 |
+| Boundaries | [Chester County Parcels](https://opendataphilly.org/datasets/chester-cty-parcels/) | Chester County GIS | Parcels_owners | 2026-12-22 |
+| Boundaries | [Chester County Site Address Points](https://opendataphilly.org/datasets/chester-cty-site-address-points/) | Chester County GIS | Site_Address_Points | 2026-12-22 |
+| Boundaries | [Chester County State House Districts](https://opendataphilly.org/datasets/chester-cty-state-house-districts/) | Chester County GIS | State_House_Districts | 2026-12-22 |
+| Boundaries | [Chester County State Senate Districts](https://opendataphilly.org/datasets/chester-cty-state-senate-districts/) | Chester County GIS | State_Senate_Districts | 2026-12-22 |
+| Boundaries | [Chester County US Congressional Districts](https://opendataphilly.org/datasets/chester-cty-us-congressional-districts/) | Chester County GIS | US_Congressional_Districts | 2026-12-22 |
+| Boundaries | [Chester County Zip Codes](https://opendataphilly.org/datasets/chester-cty-zipcodes/) | Chester County GIS | ZipCodes | 2026-12-22 |
 | Economy | [Health of the City, Philadelphia Department of Public Health](https://opendataphilly.org/datasets/health-of-the-city/) | City of Philadelphia | health_of_the_city | 2026-12-13 |
-| Environment | [Chester County FEMA 100 Year Flood Zones](https://opendataphilly.org/datasets/chester-cty-fema-100-year-flood-zones/) | Chester County GIS | Hub item 053eb2545cff4487b515602cb6b289cf_0 | 2026-12-17 |
-| Environment | [Flood Hazard Zone Layer](https://opendataphilly.org/datasets/fema-flood-hazard-zone-layer/) | Federal Insurance and Mitigation Administration (FEMA) | FEMA_NationalFloodHazardLayer_PA | 2026-12-20 |
+| Environment | [Chester County FEMA 100 Year Flood Zones](https://opendataphilly.org/datasets/chester-cty-fema-100-year-flood-zones/) | Chester County GIS | FEMA_100_Year_Flood_Zones | 2026-12-22 |
+| Environment | [Flood Hazard Zone Layer](https://opendataphilly.org/datasets/fema-flood-hazard-zone-layer/) | Federal Insurance and Mitigation Administration (FEMA) | FEMA_NationalFloodHazardLayer_PA | 2026-12-21 |
 | Environment | [PA Soil Survey](https://opendataphilly.org/datasets/pa-nrcs-soil-survey/) | Natural Resources Conservation Service | Soils_PA | 2026-12-20 |
-| Parks / Recreation | [Chester County Existing Surfaced Trails](https://opendataphilly.org/datasets/chester-cty-existing-surfaced-trails/) | Chester County GIS | Hub item 50a68bfab71c4ac08eafca413816a802_0 | 2026-12-17 |
-| Parks / Recreation | [Chester County Municipal Recreation](https://opendataphilly.org/datasets/chester-cty-municipal-recreation/) | Chester County GIS | Hub item 60e0672bfaa34ab599cbff96bd85ffcb_0 | 2026-12-17 |
-| Planning / Zoning | [2010 Urbanized Areas Around Chester County PA](https://opendataphilly.org/datasets/chester-cty-2010urbanizedareasaroundchestercountypa/) | Chester County GIS | Hub item 0e728b7df59c40d9a8160ee8cb9cbd1c_0 | 2026-12-17 |
-| Planning / Zoning | [Chester County Impervious Surface 2015](https://opendataphilly.org/datasets/chester-cty-impervious-surface-2015/) | Chester County GIS | Hub item b7b360cdf009481880cdd6b23705fb5e_0 | 2026-12-17 |
-| Planning / Zoning | [Chester County Proposed Land Development Plans](https://opendataphilly.org/datasets/chester-cty-proposed-land-development-plans/) | Chester County GIS | Hub item 935df7a97656451aadf235a2b62c8d12_2 | 2026-12-17 |
-| Public Safety | [Chester County ALS Response Territory](https://opendataphilly.org/datasets/chester-cty-als-response-territory/) | Chester County GIS | Hub item eaa53e43cd0544d19442d57a3762b272_1 | 2026-12-17 |
-| Public Safety | [Chester County Ambulance Stations](https://opendataphilly.org/datasets/chester-cty-ambulance-stations/) | Chester County GIS | Hub item b3a0ba255a7f4fce883621583eca4cdb_1 | 2026-12-17 |
-| Public Safety | [Chester County BLS Response Territory](https://opendataphilly.org/datasets/chester-cty-bls-response-territory/) | Chester County GIS | Hub item eaa53e43cd0544d19442d57a3762b272_0 | 2026-12-17 |
-| Public Safety | [Chester County EMS Response Territory Combined](https://opendataphilly.org/datasets/chester-cty-ems-response-territory-combined/) | Chester County GIS | Hub item eaa53e43cd0544d19442d57a3762b272_2 | 2026-12-17 |
-| Public Safety | [Chester County Fire ESZ](https://opendataphilly.org/datasets/chester-cty-fire-esz/) | Chester County GIS | Hub item f8cbf11f4dde4c87bc96173596550caa_1 | 2026-12-17 |
-| Public Safety | [Chester County Fire Hydrants](https://opendataphilly.org/datasets/chester-cty-fire-hydrants/) | Chester County GIS | Hub item c4844c06f3fb4d5eac75be26a7603780_0 | 2026-12-17 |
-| Public Safety | [Chester County Fire Response Territory](https://opendataphilly.org/datasets/chester-cty-fire-response-territory/) | Chester County GIS | Hub item f8cbf11f4dde4c87bc96173596550caa_4 | 2026-12-17 |
-| Public Safety | [Chester County Fire Stations](https://opendataphilly.org/datasets/chester-cty-fire-stations/) | Chester County GIS | Hub item 5c88d023f9af465e96be8ef2b3486ddd_1 | 2026-12-17 |
-| Public Safety | [Chester County Hospitals](https://opendataphilly.org/datasets/chester-cty-hospitals/) | Chester County GIS | Hub item beb86449cb744a72a4985cb9fe85ceed_0 | 2026-12-17 |
-| Public Safety | [Chester County Police Emergency Service Zones](https://opendataphilly.org/datasets/chester-cty-police-emergency-service-zones/) | Chester County GIS | Hub item 10e708d60e8a445da87b83b866cde15a_1 | 2026-12-17 |
-| Public Safety | [Chester County Police Response Territory](https://opendataphilly.org/datasets/chester-cty-police-response-territory/) | Chester County GIS | Hub item 10e708d60e8a445da87b83b866cde15a_0 | 2026-12-17 |
-| Public Safety | [Chester County Police Stations](https://opendataphilly.org/datasets/chester-cty-police-stations/) | Chester County GIS | Hub item b8c621b0d8b645a7be41695188d826d6_0 | 2026-12-17 |
-| Public Safety | [Chester County PSAP Boundary](https://opendataphilly.org/datasets/chester-cty-psap-boundary/) | Chester County GIS | Hub item f6c2dd7c667e43388def5df805574abf_2 | 2026-12-17 |
-| Real Estate / Land Records | [Chester County Parcel Frontage Dimensions](https://opendataphilly.org/datasets/chester-cty-parcelfrontagedimensions/) | Chester County GIS | Hub item 00e4a029de36401187e4fc860c1a8414_0 | 2026-12-17 |
-| Transportation | [Chester County Bridges](https://opendataphilly.org/datasets/chester-cty-bridges/) | Chester County GIS | Hub item c5ad0440c4a2404fab64c8a44abecef2_0 | 2026-12-17 |
-| Transportation | [Chester County Railroad Lines](https://opendataphilly.org/datasets/chester-cty-railroad-lines/) | Chester County GIS | Hub item d43c3672eef54e0fa6fbc388ebb2a6ed_0 | 2026-12-17 |
+| Parks / Recreation | [Chester County Existing Surfaced Trails](https://opendataphilly.org/datasets/chester-cty-existing-surfaced-trails/) | Chester County GIS | Existing_Surfaced_Trails | 2026-12-22 |
+| Parks / Recreation | [Chester County Municipal Recreation](https://opendataphilly.org/datasets/chester-cty-municipal-recreation/) | Chester County GIS | Municipal_Recreation | 2026-12-22 |
+| Planning / Zoning | [2010 Urbanized Areas Around Chester County PA](https://opendataphilly.org/datasets/chester-cty-2010urbanizedareasaroundchestercountypa/) | Chester County GIS | 2010UrbanizedAreasAroundChesterCountyPA | 2026-12-22 |
+| Planning / Zoning | [Chester County Impervious Surface 2015](https://opendataphilly.org/datasets/chester-cty-impervious-surface-2015/) | Chester County GIS | Impervious_Surface_2015 | 2026-12-22 |
+| Planning / Zoning | [Chester County Proposed Conditional Use Plans](https://opendataphilly.org/datasets/chester-cty-proposed-conditional-use-plans/) | Chester County GIS | Plan_Act247_AGOL_D | 2026-12-22 |
+| Planning / Zoning | [Chester County Proposed Land Development Plans](https://opendataphilly.org/datasets/chester-cty-proposed-land-development-plans/) | Chester County GIS | Plan_Act247_AGOL_D | 2026-12-22 |
+| Planning / Zoning | [Chester County Proposed Subdivision Plans](https://opendataphilly.org/datasets/chester-cty-proposed-subdivision-plans/) | Chester County GIS | Plan_Act247_AGOL_D | 2026-12-22 |
+| Public Safety | [Chester County ALS Response Territory](https://opendataphilly.org/datasets/chester-cty-als-response-territory/) | Chester County GIS | EMS_Response_Territories | 2026-12-22 |
+| Public Safety | [Chester County Ambulance Stations](https://opendataphilly.org/datasets/chester-cty-ambulance-stations/) | Chester County GIS | Ambulance_Stations | 2026-12-22 |
+| Public Safety | [Chester County BLS Response Territory](https://opendataphilly.org/datasets/chester-cty-bls-response-territory/) | Chester County GIS | EMS_Response_Territories | 2026-12-22 |
+| Public Safety | [Chester County EMS Response Territory Combined](https://opendataphilly.org/datasets/chester-cty-ems-response-territory-combined/) | Chester County GIS | EMS_Response_Territories | 2026-12-22 |
+| Public Safety | [Chester County Fire ESZ](https://opendataphilly.org/datasets/chester-cty-fire-esz/) | Chester County GIS | Fire_Emergency_Service_Zones | 2026-12-22 |
+| Public Safety | [Chester County Fire Hydrants](https://opendataphilly.org/datasets/chester-cty-fire-hydrants/) | Chester County GIS | Fire_Hydrants | 2026-12-22 |
+| Public Safety | [Chester County Fire Response Territory](https://opendataphilly.org/datasets/chester-cty-fire-response-territory/) | Chester County GIS | Fire_Emergency_Service_Zones | 2026-12-22 |
+| Public Safety | [Chester County Fire Stations](https://opendataphilly.org/datasets/chester-cty-fire-stations/) | Chester County GIS | Fire_Stations | 2026-12-22 |
+| Public Safety | [Chester County Police Emergency Service Zones](https://opendataphilly.org/datasets/chester-cty-police-emergency-service-zones/) | Chester County GIS | Police_Emergency_Service_Zones | 2026-12-22 |
+| Public Safety | [Chester County Police Response Territory](https://opendataphilly.org/datasets/chester-cty-police-response-territory/) | Chester County GIS | Police_Emergency_Service_Zones | 2026-12-22 |
+| Public Safety | [Chester County PSAP Boundary](https://opendataphilly.org/datasets/chester-cty-psap-boundary/) | Chester County GIS | PSAP_Boundary | 2026-12-22 |
+| Real Estate / Land Records | [Chester County Parcel Frontage Dimensions](https://opendataphilly.org/datasets/chester-cty-parcelfrontagedimensions/) | Chester County GIS | ParcelFrontageDimensions | 2026-12-22 |
+| Transportation | [Chester County Bridges](https://opendataphilly.org/datasets/chester-cty-bridges/) | Chester County GIS | Bridges | 2026-12-22 |
+| Transportation | [Chester County Railroad Lines](https://opendataphilly.org/datasets/chester-cty-railroad-lines/) | Chester County GIS | Railroad_Lines | 2026-12-22 |
 
 ## Route: carto
 
@@ -112,6 +112,7 @@ own route. A dataset is counted under its first category.
 | Education | [Youth Risk Behavior Survey (YRBS)](https://opendataphilly.org/datasets/sdp-youth-risk-behavior-survey/) | School District of Philadelphia | XLSX | 2026-12-20 |
 | Elections / Politics | [Civus: Philadelphia Public Record](https://opendataphilly.org/datasets/civus-philadelphia-public-record/) | Civus | JSON | 2026-12-16 |
 | Elections / Politics | [Historic Political Wards & Divisions](https://opendataphilly.org/datasets/historic-political-wards-divisions/) | OpenDataPhilly | SHP | 2026-12-20 |
+| Elections / Politics | [Open Door Index](https://opendataphilly.org/datasets/open-door-index/) | Philly Civic Data Commons | CSV | 2026-12-22 |
 | Elections / Politics | [Philadelphia Code and Home Rule Charter](https://opendataphilly.org/datasets/philadelphia-code-and-home-rule-charter/) | City of Philadelphia | TXT | 2026-12-13 |
 | Environment | [Digital Elevation Model (DEM)](https://opendataphilly.org/datasets/digital-elevation-model-dem/) | City of Philadelphia | GDB | 2026-12-17 |
 | Environment | [LiDAR-LAS data](https://opendataphilly.org/datasets/lidar-las-data/) | City of Philadelphia | GDB | 2026-12-17 |
@@ -121,6 +122,7 @@ own route. A dataset is counted under its first category.
 | Transportation | [Philadelphia Crash Points](https://opendataphilly.org/datasets/philadelphia-crash-points/) | Azavea | CSV, GEOJSON | 2026-12-17 |
 | Transportation | [SEPTA Alerts](https://opendataphilly.org/datasets/septa-alerts/) | SEPTA | JSON | 2026-12-13 |
 | Transportation | [SEPTA Bus Detours](https://opendataphilly.org/datasets/septa-bus-detours/) | SEPTA | JSON | 2026-12-13 |
+| Transportation | [SEPTA Elevator Outage History](https://opendataphilly.org/datasets/septa-elevator-outage-history/) | Philly Civic Data Commons | CSV | 2026-12-22 |
 | Transportation | [SEPTA Elevator Outages](https://opendataphilly.org/datasets/septa-elevator-outages/) | SEPTA | JSON | 2026-12-13 |
 | Transportation | [SEPTA Finances](https://opendataphilly.org/datasets/septa-finances/) | SEPTA | CSV | 2026-12-13 |
 | Transportation | [SEPTA GTFS](https://opendataphilly.org/datasets/septa-gtfs/) | SEPTA | GTFS | 2026-12-13 |
@@ -177,7 +179,7 @@ own route. A dataset is counted under its first category.
 | Health / Human Services | [Childcare Map](https://opendataphilly.org/datasets/reinvestment-fund-childcare-map/) | Reinvestment Fund | HTML | 2026-12-13 |
 | Health / Human Services | [PHA Housing Sites](https://opendataphilly.org/datasets/pha-housing-sites/) | Philadelphia Housing Authority | HTML | 2026-12-13 |
 | Parks / Recreation | [DVRPC's Equity Through Access Map Toolkit](https://opendataphilly.org/datasets/dvrpc-equity-through-access-map-toolkit/) | Delaware Valley Regional Planning Commission (DVRPC) | HTML | 2026-12-13 |
-| Planning / Zoning | [Build Philly Now](https://opendataphilly.org/datasets/build-philly-now/) | Build Philly Now | HTML | 2026-12-16 |
+| Planning / Zoning | [Build Philly Now](https://opendataphilly.org/datasets/build-philly-now/) | Build Philly Now | HTML | 2026-12-21 |
 | Public Safety | [District Attorney Data Dashboard](https://opendataphilly.org/datasets/district-attorney-dashboard/) | City of Philadelphia | HTML | 2026-12-13 |
 | Public Safety | [District Attorney Data Download](https://opendataphilly.org/datasets/district-attorney/) | City of Philadelphia | HTML | 2026-12-17 |
 | Public Safety | [Parking Jawn](https://opendataphilly.org/datasets/nhand-parking-jawn/) | Volunteer | HTML | 2026-08-07 |

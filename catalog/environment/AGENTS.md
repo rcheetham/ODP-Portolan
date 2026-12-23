@@ -119,3 +119,4 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [PA Tornadoes, 1950-2004](pa_tornadoes_1950_2004/README.md) | `pa_tornadoes_1950_2004` | [AGENTS.md](pa_tornadoes_1950_2004/AGENTS.md) |
 | [Riparian Forest Buffers, SE Pennsylvania (2000)](riparian_buffers_se_pa_2000/README.md) | `riparian_buffers_se_pa_2000` | [AGENTS.md](riparian_buffers_se_pa_2000/AGENTS.md) |
 | [Riparian Forest Buffer Assessment (2012)](riparian_buffer_assessment_2012/README.md) | `riparian_buffer_assessment_2012` | [AGENTS.md](riparian_buffer_assessment_2012/AGENTS.md) |
+| [Impervious Surfaces (2015)](impervious_surfaces_2015/README.md) | `impervious_surfaces_2015` | [AGENTS.md](impervious_surfaces_2015/AGENTS.md) |
