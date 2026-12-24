@@ -498,6 +498,34 @@ below are tables with no geometry and no PMTiles.
 | `impervious_surfaces_2015` | `environment/impervious_surfaces_2015` | Polygon | Where are the impervious surfaces in Philadelphia? |
 | `pa_local_roads` | `transportation/pa_local_roads` | Line | Which local roads does a municipality own? |
 | `pa_soils` | `environment/pa_soils` | Polygon | Which soil map unit is a place in? |
+| `septa_expenses_by_company` | `transportation/septa_expenses_by_company` | None | How much does each SEPTA company spend by category? |
+| `septa_financial_projections` | `transportation/septa_financial_projections` | None | What revenue, expense and subsidy does SEPTA project? |
+| `septa_expenses` | `transportation/septa_expenses` | None | How much does each SEPTA department spend? |
+| `osm_businesses_no_website` | `economy/osm_businesses_no_website` | Point | Which Philadelphia businesses have no website listed? |
+| `osm_restaurants` | `economy/osm_restaurants` | Point | Where are the restaurants in Philadelphia? |
+| `historic_ward_divisions_2019_09` | `boundaries/historic_ward_divisions_2019_09` | Polygon | Which ward division was a place in, in September 2019? |
+| `historic_wards_2019_09` | `boundaries/historic_wards_2019_09` | Polygon | Which ward was a place in, in September 2019? |
+| `historic_ward_divisions_2018_08` | `boundaries/historic_ward_divisions_2018_08` | Polygon | Which ward division was a place in, in August 2018? |
+| `historic_wards_2018_08` | `boundaries/historic_wards_2018_08` | Polygon | Which ward was a place in, in August 2018? |
+| `historic_ward_divisions_2018_01` | `boundaries/historic_ward_divisions_2018_01` | Polygon | Which ward division was a place in, in January 2018? |
+| `historic_wards_2018_01` | `boundaries/historic_wards_2018_01` | Polygon | Which ward was a place in, in January 2018? |
+| `historic_ward_divisions_2016` | `boundaries/historic_ward_divisions_2016` | Polygon | Which ward division was a place in, in 2016? |
+| `historic_wards_2016` | `boundaries/historic_wards_2016` | Polygon | Which ward was a place in, in 2016? |
+| `historic_ward_divisions_2013_02` | `boundaries/historic_ward_divisions_2013_02` | Polygon | Which ward division was a place in, in February 2013? |
+| `historic_wards_2013_02` | `boundaries/historic_wards_2013_02` | Polygon | Which ward was a place in, in February 2013? |
+| `historic_ward_divisions_2012_09` | `boundaries/historic_ward_divisions_2012_09` | Polygon | Which ward division was a place in, in September 2012? |
+| `historic_wards_2012_09` | `boundaries/historic_wards_2012_09` | Polygon | Which ward was a place in, in September 2012? |
+| `historic_ward_divisions_2011` | `boundaries/historic_ward_divisions_2011` | Polygon | Which ward division was a place in, in 2011? |
+| `historic_wards_2011` | `boundaries/historic_wards_2011` | Polygon | Which ward was a place in, in 2011? |
+| `historic_ward_divisions_2010` | `boundaries/historic_ward_divisions_2010` | Polygon | Which ward division was a place in, in 2010? |
+| `historic_wards_2010` | `boundaries/historic_wards_2010` | Polygon | Which ward was a place in, in 2010? |
+| `historic_ward_divisions_2009` | `boundaries/historic_ward_divisions_2009` | Polygon | Which ward division was a place in, in 2009? |
+| `historic_wards_2009` | `boundaries/historic_wards_2009` | Polygon | Which ward was a place in, in 2009? |
+| `historic_ward_divisions_2008_12` | `boundaries/historic_ward_divisions_2008_12` | Polygon | Which ward division was a place in, in December 2008? |
+| `historic_wards_2008_12` | `boundaries/historic_wards_2008_12` | Polygon | Which ward was a place in, in December 2008? |
+| `historic_ward_divisions_2005` | `boundaries/historic_ward_divisions_2005` | Polygon | Which ward division was a place in, in 2005? |
+| `historic_wards_2005` | `boundaries/historic_wards_2005` | Polygon | Which ward was a place in, in 2005? |
+| `historic_wards_2003` | `boundaries/historic_wards_2003` | Polygon | Which ward was a place in, in 2003? |
 
 A collection's files sit under its path: `<path>/<collection>.parquet`.
 

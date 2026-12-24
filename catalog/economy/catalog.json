@@ -349,6 +349,18 @@
       "href": "./enterprise_zones_2012/collection.json",
       "type": "application/json",
       "title": "Philadelphia Enterprise Zones"
+    },
+    {
+      "rel": "child",
+      "href": "./osm_businesses_no_website/collection.json",
+      "type": "application/json",
+      "title": "OpenStreetMap Businesses with No Website"
+    },
+    {
+      "rel": "child",
+      "href": "./osm_restaurants/collection.json",
+      "type": "application/json",
+      "title": "OpenStreetMap Restaurants"
     }
   ],
   "updated": "2026-12-21T21:43:18Z"

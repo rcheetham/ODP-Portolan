@@ -25,9 +25,9 @@ own route. A dataset is counted under its first category.
 | Arts / Culture / History | 19 | 6 | 0 | 0 | 0 | 0 | 13 |
 | Boundaries | 36 | 23 | 12 | 0 | 0 | 0 | 1 |
 | Budget / Finance | 13 | 10 | 0 | 0 | 3 | 0 | 0 |
-| Economy | 58 | 52 | 1 | 1 | 2 | 0 | 2 |
+| Economy | 58 | 53 | 1 | 1 | 1 | 0 | 2 |
 | Education | 24 | 7 | 0 | 0 | 14 | 0 | 3 |
-| Elections / Politics | 17 | 10 | 0 | 0 | 4 | 0 | 3 |
+| Elections / Politics | 17 | 11 | 0 | 0 | 3 | 0 | 3 |
 | Environment | 79 | 64 | 2 | 0 | 3 | 5 | 5 |
 | Food | 3 | 2 | 0 | 0 | 0 | 0 | 1 |
 | Health / Human Services | 54 | 50 | 0 | 0 | 0 | 0 | 4 |
@@ -35,8 +35,8 @@ own route. A dataset is counted under its first category.
 | Planning / Zoning | 37 | 31 | 5 | 0 | 0 | 0 | 1 |
 | Public Safety | 45 | 28 | 11 | 0 | 1 | 0 | 5 |
 | Real Estate / Land Records | 13 | 6 | 1 | 0 | 0 | 0 | 6 |
-| Transportation | 62 | 34 | 2 | 1 | 11 | 0 | 14 |
-| **All** | **473** | **332** | **36** | **2** | **38** | **6** | **59** |
+| Transportation | 62 | 35 | 2 | 1 | 10 | 0 | 14 |
+| **All** | **473** | **335** | **36** | **2** | **35** | **6** | **59** |
 
 ## Route: arcgis
 
@@ -94,7 +94,6 @@ own route. A dataset is counted under its first category.
 | Budget / Finance | [Philadelphia Budget Data](https://opendataphilly.org/datasets/acouch-philadelphia-budget-data/) | Volunteer | CSV | 2026-12-17 |
 | Budget / Finance | [Professional Services Contracts](https://opendataphilly.org/datasets/professional-services-contracts/) | City of Philadelphia | CSV | 2026-12-17 |
 | Economy | [COVID Cumulative Historical Snapshots](https://opendataphilly.org/datasets/covid-cumulative-historical-snapshots/) | Ambient Point | CSV | 2026-12-15 |
-| Economy | [OpenStreetMap Business Lists](https://opendataphilly.org/datasets/osm-business-lists/) | Get A List Of | CSV, GEOJSON, XLSX | 2026-12-06 |
 | Education | [Philly School Experience Survey (PSES)](https://opendataphilly.org/datasets/sdp-philly-school-experience-survey/) | School District of Philadelphia | ZIP | 2026-12-20 |
 | Education | [Public School Catchment Areas](https://opendataphilly.org/datasets/sdp-school-catchment-areas/) | School District of Philadelphia | SHP | 2026-12-20 |
 | Education | [School Catchment Retention Information](https://opendataphilly.org/datasets/sdp-school-catchment-retention/) | School District of Philadelphia | CSV | 2026-12-20 |
@@ -110,7 +109,6 @@ own route. A dataset is counted under its first category.
 | Education | [School Selection Information](https://opendataphilly.org/datasets/sdp-school-selection-information/) | School District of Philadelphia | CSV | 2026-12-20 |
 | Education | [Youth Risk Behavior Survey (YRBS)](https://opendataphilly.org/datasets/sdp-youth-risk-behavior-survey/) | School District of Philadelphia | XLSX | 2026-12-20 |
 | Elections / Politics | [Civus: Philadelphia Public Record](https://opendataphilly.org/datasets/civus-philadelphia-public-record/) | Civus | JSON | 2026-12-16 |
-| Elections / Politics | [Historic Political Wards & Divisions](https://opendataphilly.org/datasets/historic-political-wards-divisions/) | OpenDataPhilly | SHP | 2026-12-20 |
 | Elections / Politics | [Open Door Index](https://opendataphilly.org/datasets/open-door-index/) | Philly Civic Data Commons | CSV | 2026-12-22 |
 | Elections / Politics | [Philadelphia Code and Home Rule Charter](https://opendataphilly.org/datasets/philadelphia-code-and-home-rule-charter/) | City of Philadelphia | TXT | 2026-12-13 |
 | Environment | [Digital Elevation Model (DEM)](https://opendataphilly.org/datasets/digital-elevation-model-dem/) | City of Philadelphia | GDB | 2026-12-17 |
@@ -123,7 +121,6 @@ own route. A dataset is counted under its first category.
 | Transportation | [SEPTA Bus Detours](https://opendataphilly.org/datasets/septa-bus-detours/) | SEPTA | JSON | 2026-12-13 |
 | Transportation | [SEPTA Elevator Outage History](https://opendataphilly.org/datasets/septa-elevator-outage-history/) | Philly Civic Data Commons | CSV | 2026-12-22 |
 | Transportation | [SEPTA Elevator Outages](https://opendataphilly.org/datasets/septa-elevator-outages/) | SEPTA | JSON | 2026-12-13 |
-| Transportation | [SEPTA Finances](https://opendataphilly.org/datasets/septa-finances/) | SEPTA | CSV | 2026-12-13 |
 | Transportation | [SEPTA GTFS](https://opendataphilly.org/datasets/septa-gtfs/) | SEPTA | GTFS | 2026-12-13 |
 | Transportation | [SEPTA Metro APIs](https://opendataphilly.org/datasets/septa-metro-apis/) | SEPTA | JSON, KML | 2026-12-15 |
 | Transportation | [SEPTA Regional Rail APIs](https://opendataphilly.org/datasets/septa-regional-rail-trainview/) | SEPTA | JSON | 2026-12-13 |

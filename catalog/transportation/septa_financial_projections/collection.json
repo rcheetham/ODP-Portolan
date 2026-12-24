@@ -1,0 +1,113 @@
+{
+  "type": "Collection",
+  "id": "septa_financial_projections",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "title": "SEPTA Financial Projections (FY24 to FY29)",
+  "description": "High-level revenue, expense, and subsidy budgets and projections for SEPTA, fiscal year 2024 through fiscal year 2029. Amounts are in thousands of dollars.\n\nSource: [SEPTA Financial Projections](https://opendataphilly.org/datasets/septa-finances/) on OpenDataPhilly.",
+  "keywords": [
+    "Transportation"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "SEPTA",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.septa.org/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Transportation"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.septa.org/license-agreement/",
+      "title": "SEPTA license agreement"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendata.arcgis.com/api/v3/datasets/e4e076a358dd4b03a240dafa8d9ccfa5_0/downloads/data?format=csv&spatialRefId=4326",
+      "type": "text/html",
+      "title": "Source GeoJSON file"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/septa-finances/",
+      "type": "text/html",
+      "title": "Original source"
+    }
+  ],
+  "assets": {
+    "septa_financial_projections": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_financial_projections/septa_financial_projections.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "SEPTA Financial Projections (FY24 to FY29)",
+      "roles": [
+        "data"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  }
+}

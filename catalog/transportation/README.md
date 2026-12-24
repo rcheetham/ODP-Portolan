@@ -73,5 +73,8 @@ Street centerlines, the bike network, and SEPTA routes, stations, stops and ride
 | [PA Transportation Improvement Projects (Lines)](pa_tip_lines/README.md) | `pa_tip_lines` | [AGENTS.md](pa_tip_lines/AGENTS.md) |
 | [PA Transportation Improvement Projects (Points)](pa_tip_points/README.md) | `pa_tip_points` | [AGENTS.md](pa_tip_points/AGENTS.md) |
 | [PA Local Roads](pa_local_roads/README.md) | `pa_local_roads` | [AGENTS.md](pa_local_roads/AGENTS.md) |
+| [SEPTA Detail of Expenses by Company](septa_expenses_by_company/README.md) | `septa_expenses_by_company` | [AGENTS.md](septa_expenses_by_company/AGENTS.md) |
+| [SEPTA Financial Projections (FY24 to FY29)](septa_financial_projections/README.md) | `septa_financial_projections` | [AGENTS.md](septa_financial_projections/AGENTS.md) |
+| [SEPTA Detail of Expenses](septa_expenses/README.md) | `septa_expenses` | [AGENTS.md](septa_expenses/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

@@ -445,6 +445,24 @@
       "href": "./pa_local_roads/collection.json",
       "type": "application/json",
       "title": "PA Local Roads"
+    },
+    {
+      "rel": "child",
+      "href": "./septa_expenses_by_company/collection.json",
+      "type": "application/json",
+      "title": "SEPTA Detail of Expenses by Company"
+    },
+    {
+      "rel": "child",
+      "href": "./septa_financial_projections/collection.json",
+      "type": "application/json",
+      "title": "SEPTA Financial Projections (FY24 to FY29)"
+    },
+    {
+      "rel": "child",
+      "href": "./septa_expenses/collection.json",
+      "type": "application/json",
+      "title": "SEPTA Detail of Expenses"
     }
   ],
   "updated": "2026-12-23T18:04:50Z"

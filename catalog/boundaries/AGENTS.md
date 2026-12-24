@@ -47,3 +47,26 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [PA Municipality Boundaries](pa_municipalities/README.md) | `pa_municipalities` | [AGENTS.md](pa_municipalities/AGENTS.md) |
 | [Philadelphia Neighborhoods](philadelphia_neighborhoods/README.md) | `philadelphia_neighborhoods` | [AGENTS.md](philadelphia_neighborhoods/AGENTS.md) |
 | [PA School Districts](pa_school_districts/README.md) | `pa_school_districts` | [AGENTS.md](pa_school_districts/AGENTS.md) |
+| [Historic Political Ward Divisions (September 2019)](historic_ward_divisions_2019_09/README.md) | `historic_ward_divisions_2019_09` | [AGENTS.md](historic_ward_divisions_2019_09/AGENTS.md) |
+| [Historic Political Wards (September 2019)](historic_wards_2019_09/README.md) | `historic_wards_2019_09` | [AGENTS.md](historic_wards_2019_09/AGENTS.md) |
+| [Historic Political Ward Divisions (August 2018)](historic_ward_divisions_2018_08/README.md) | `historic_ward_divisions_2018_08` | [AGENTS.md](historic_ward_divisions_2018_08/AGENTS.md) |
+| [Historic Political Wards (August 2018)](historic_wards_2018_08/README.md) | `historic_wards_2018_08` | [AGENTS.md](historic_wards_2018_08/AGENTS.md) |
+| [Historic Political Ward Divisions (January 2018)](historic_ward_divisions_2018_01/README.md) | `historic_ward_divisions_2018_01` | [AGENTS.md](historic_ward_divisions_2018_01/AGENTS.md) |
+| [Historic Political Wards (January 2018)](historic_wards_2018_01/README.md) | `historic_wards_2018_01` | [AGENTS.md](historic_wards_2018_01/AGENTS.md) |
+| [Historic Political Ward Divisions (2016)](historic_ward_divisions_2016/README.md) | `historic_ward_divisions_2016` | [AGENTS.md](historic_ward_divisions_2016/AGENTS.md) |
+| [Historic Political Wards (2016)](historic_wards_2016/README.md) | `historic_wards_2016` | [AGENTS.md](historic_wards_2016/AGENTS.md) |
+| [Historic Political Ward Divisions (February 2013)](historic_ward_divisions_2013_02/README.md) | `historic_ward_divisions_2013_02` | [AGENTS.md](historic_ward_divisions_2013_02/AGENTS.md) |
+| [Historic Political Wards (February 2013)](historic_wards_2013_02/README.md) | `historic_wards_2013_02` | [AGENTS.md](historic_wards_2013_02/AGENTS.md) |
+| [Historic Political Ward Divisions (September 2012)](historic_ward_divisions_2012_09/README.md) | `historic_ward_divisions_2012_09` | [AGENTS.md](historic_ward_divisions_2012_09/AGENTS.md) |
+| [Historic Political Wards (September 2012)](historic_wards_2012_09/README.md) | `historic_wards_2012_09` | [AGENTS.md](historic_wards_2012_09/AGENTS.md) |
+| [Historic Political Ward Divisions (2011)](historic_ward_divisions_2011/README.md) | `historic_ward_divisions_2011` | [AGENTS.md](historic_ward_divisions_2011/AGENTS.md) |
+| [Historic Political Wards (2011)](historic_wards_2011/README.md) | `historic_wards_2011` | [AGENTS.md](historic_wards_2011/AGENTS.md) |
+| [Historic Political Ward Divisions (2010)](historic_ward_divisions_2010/README.md) | `historic_ward_divisions_2010` | [AGENTS.md](historic_ward_divisions_2010/AGENTS.md) |
+| [Historic Political Wards (2010)](historic_wards_2010/README.md) | `historic_wards_2010` | [AGENTS.md](historic_wards_2010/AGENTS.md) |
+| [Historic Political Ward Divisions (2009)](historic_ward_divisions_2009/README.md) | `historic_ward_divisions_2009` | [AGENTS.md](historic_ward_divisions_2009/AGENTS.md) |
+| [Historic Political Wards (2009)](historic_wards_2009/README.md) | `historic_wards_2009` | [AGENTS.md](historic_wards_2009/AGENTS.md) |
+| [Historic Political Ward Divisions (December 2008)](historic_ward_divisions_2008_12/README.md) | `historic_ward_divisions_2008_12` | [AGENTS.md](historic_ward_divisions_2008_12/AGENTS.md) |
+| [Historic Political Wards (December 2008)](historic_wards_2008_12/README.md) | `historic_wards_2008_12` | [AGENTS.md](historic_wards_2008_12/AGENTS.md) |
+| [Historic Political Ward Divisions (2005)](historic_ward_divisions_2005/README.md) | `historic_ward_divisions_2005` | [AGENTS.md](historic_ward_divisions_2005/AGENTS.md) |
+| [Historic Political Wards (2005)](historic_wards_2005/README.md) | `historic_wards_2005` | [AGENTS.md](historic_wards_2005/AGENTS.md) |
+| [Historic Political Wards (2003)](historic_wards_2003/README.md) | `historic_wards_2003` | [AGENTS.md](historic_wards_2003/AGENTS.md) |

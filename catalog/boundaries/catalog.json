@@ -289,6 +289,144 @@
       "href": "./pa_school_districts/collection.json",
       "type": "application/json",
       "title": "PA School Districts"
+    },
+    {
+      "rel": "child",
+      "href": "./historic_ward_divisions_2019_09/collection.json",
+      "type": "application/json",
+      "title": "Historic Political Ward Divisions (September 2019)"
+    },
+    {
+      "rel": "child",
+      "href": "./historic_wards_2019_09/collection.json",
+      "type": "application/json",
+      "title": "Historic Political Wards (September 2019)"
+    },
+    {
+      "rel": "child",
+      "href": "./historic_ward_divisions_2018_08/collection.json",
+      "type": "application/json",
+      "title": "Historic Political Ward Divisions (August 2018)"
+    },
+    {
+      "rel": "child",
+      "href": "./historic_wards_2018_08/collection.json",
+      "type": "application/json",
+      "title": "Historic Political Wards (August 2018)"
+    },
+    {
+      "rel": "child",
+      "href": "./historic_ward_divisions_2018_01/collection.json",
+      "type": "application/json",
+      "title": "Historic Political Ward Divisions (January 2018)"
+    },
+    {
+      "rel": "child",
+      "href": "./historic_wards_2018_01/collection.json",
+      "type": "application/json",
+      "title": "Historic Political Wards (January 2018)"
+    },
+    {
+      "rel": "child",
+      "href": "./historic_ward_divisions_2016/collection.json",
+      "type": "application/json",
+      "title": "Historic Political Ward Divisions (2016)"
+    },
+    {
+      "rel": "child",
+      "href": "./historic_wards_2016/collection.json",
+      "type": "application/json",
+      "title": "Historic Political Wards (2016)"
+    },
+    {
+      "rel": "child",
+      "href": "./historic_ward_divisions_2013_02/collection.json",
+      "type": "application/json",
+      "title": "Historic Political Ward Divisions (February 2013)"
+    },
+    {
+      "rel": "child",
+      "href": "./historic_wards_2013_02/collection.json",
+      "type": "application/json",
+      "title": "Historic Political Wards (February 2013)"
+    },
+    {
+      "rel": "child",
+      "href": "./historic_ward_divisions_2012_09/collection.json",
+      "type": "application/json",
+      "title": "Historic Political Ward Divisions (September 2012)"
+    },
+    {
+      "rel": "child",
+      "href": "./historic_wards_2012_09/collection.json",
+      "type": "application/json",
+      "title": "Historic Political Wards (September 2012)"
+    },
+    {
+      "rel": "child",
+      "href": "./historic_ward_divisions_2011/collection.json",
+      "type": "application/json",
+      "title": "Historic Political Ward Divisions (2011)"
+    },
+    {
+      "rel": "child",
+      "href": "./historic_wards_2011/collection.json",
+      "type": "application/json",
+      "title": "Historic Political Wards (2011)"
+    },
+    {
+      "rel": "child",
+      "href": "./historic_ward_divisions_2010/collection.json",
+      "type": "application/json",
+      "title": "Historic Political Ward Divisions (2010)"
+    },
+    {
+      "rel": "child",
+      "href": "./historic_wards_2010/collection.json",
+      "type": "application/json",
+      "title": "Historic Political Wards (2010)"
+    },
+    {
+      "rel": "child",
+      "href": "./historic_ward_divisions_2009/collection.json",
+      "type": "application/json",
+      "title": "Historic Political Ward Divisions (2009)"
+    },
+    {
+      "rel": "child",
+      "href": "./historic_wards_2009/collection.json",
+      "type": "application/json",
+      "title": "Historic Political Wards (2009)"
+    },
+    {
+      "rel": "child",
+      "href": "./historic_ward_divisions_2008_12/collection.json",
+      "type": "application/json",
+      "title": "Historic Political Ward Divisions (December 2008)"
+    },
+    {
+      "rel": "child",
+      "href": "./historic_wards_2008_12/collection.json",
+      "type": "application/json",
+      "title": "Historic Political Wards (December 2008)"
+    },
+    {
+      "rel": "child",
+      "href": "./historic_ward_divisions_2005/collection.json",
+      "type": "application/json",
+      "title": "Historic Political Ward Divisions (2005)"
+    },
+    {
+      "rel": "child",
+      "href": "./historic_wards_2005/collection.json",
+      "type": "application/json",
+      "title": "Historic Political Wards (2005)"
+    },
+    {
+      "rel": "child",
+      "href": "./historic_wards_2003/collection.json",
+      "type": "application/json",
+      "title": "Historic Political Wards (2003)"
     }
   ],
   "updated": "2026-12-21T21:43:18Z"
