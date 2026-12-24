@@ -526,6 +526,7 @@ below are tables with no geometry and no PMTiles.
 | `historic_ward_divisions_2005` | `boundaries/historic_ward_divisions_2005` | Polygon | Which ward division was a place in, in 2005? |
 | `historic_wards_2005` | `boundaries/historic_wards_2005` | Polygon | Which ward was a place in, in 2005? |
 | `historic_wards_2003` | `boundaries/historic_wards_2003` | Polygon | Which ward was a place in, in 2003? |
+| `land_cover_2008` | `environment/land_cover_2008` | Raster | What covers the ground at a place: trees, grass, buildings or pavement? |
 
 A collection's files sit under its path: `<path>/<collection>.parquet`.
 

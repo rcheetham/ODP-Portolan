@@ -1,0 +1,160 @@
+{
+  "type": "Collection",
+  "id": "land_cover_2008",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/classification/v2.0.0/schema.json"
+  ],
+  "title": "Land Cover Raster (2008)",
+  "description": "The Philadelphia Land Cover Raster provides data on the types of surfaces in Philadelphia in 2008. Seven land cover classes were mapped: (1) tree canopy, (2) grass/shrub, (3) bare earth, (4) water, (5) buildings, (6) roads, and (7) other paved surfaces. Each pixel is one foot square.\n\nSource: [Land Cover Raster](https://opendataphilly.org/datasets/philadelphia-land-cover-raster/) on OpenDataPhilly.",
+  "keywords": [
+    "Parks / Recreation",
+    "Planning / Zoning"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "Philadelphia Parks and Recreation",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/departments/philadelphia-parks-recreation/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Environment"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.pasda.psu.edu/download/philacity/data/PhiladelphiaLandCoverRaster2008.zip",
+      "type": "text/html",
+      "title": "Source zipped raster"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/philadelphia-land-cover-raster/",
+      "type": "text/html",
+      "title": "Original source"
+    }
+  ],
+  "assets": {
+    "land_cover_2008": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/land_cover_2008/land_cover_2008.tif",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "title": "Land Cover Raster (2008)",
+      "roles": [
+        "data"
+      ],
+      "nodata": 255,
+      "classification:classes": [
+        {
+          "value": 1,
+          "name": "tree_canopy",
+          "title": "Tree canopy",
+          "color_hint": "2E7D32"
+        },
+        {
+          "value": 2,
+          "name": "grass_shrub",
+          "title": "Grass/shrub",
+          "color_hint": "9CCC65"
+        },
+        {
+          "value": 3,
+          "name": "bare_earth",
+          "title": "Bare earth",
+          "color_hint": "C8A97E"
+        },
+        {
+          "value": 4,
+          "name": "water",
+          "title": "Water",
+          "color_hint": "4FA3D9"
+        },
+        {
+          "value": 5,
+          "name": "buildings",
+          "title": "Buildings",
+          "color_hint": "D84315"
+        },
+        {
+          "value": 6,
+          "name": "roads",
+          "title": "Roads",
+          "color_hint": "424242"
+        },
+        {
+          "value": 7,
+          "name": "other_paved",
+          "title": "Other paved surfaces",
+          "color_hint": "A0A0A0"
+        }
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  }
+}

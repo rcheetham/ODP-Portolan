@@ -31,12 +31,12 @@ own route. A dataset is counted under its first category.
 | Environment | 79 | 64 | 2 | 0 | 3 | 5 | 5 |
 | Food | 3 | 2 | 0 | 0 | 0 | 0 | 1 |
 | Health / Human Services | 54 | 50 | 0 | 0 | 0 | 0 | 4 |
-| Parks / Recreation | 13 | 9 | 2 | 0 | 0 | 1 | 1 |
+| Parks / Recreation | 13 | 10 | 2 | 0 | 0 | 0 | 1 |
 | Planning / Zoning | 37 | 31 | 5 | 0 | 0 | 0 | 1 |
 | Public Safety | 45 | 28 | 11 | 0 | 1 | 0 | 5 |
 | Real Estate / Land Records | 13 | 6 | 1 | 0 | 0 | 0 | 6 |
 | Transportation | 62 | 35 | 2 | 1 | 10 | 0 | 14 |
-| **All** | **473** | **335** | **36** | **2** | **35** | **6** | **59** |
+| **All** | **473** | **336** | **36** | **2** | **35** | **5** | **59** |
 
 ## Route: arcgis
 
@@ -136,7 +136,6 @@ own route. A dataset is counted under its first category.
 | Environment | [Pennsylvania Statewide High-Resolution Land Cover 2013](https://opendataphilly.org/datasets/pa-high-resolution-land-cover-2013/) | University of Vermont Spatial Analysis Lab | IMG | 2026-12-15 |
 | Environment | [Pennsylvania Statewide High-Resolution Tree Canopy](https://opendataphilly.org/datasets/pa-high-resolution-tree-canopy/) | University of Vermont Spatial Analysis Lab | IMG | 2026-12-17 |
 | Environment | [Philadelphia Historic Maps](https://opendataphilly.org/datasets/historic-maps/) | City of Philadelphia | ArcGIS imagery service, HTML, JPEG | 2026-12-17 |
-| Parks / Recreation | [Philadelphia Land Cover Raster](https://opendataphilly.org/datasets/philadelphia-land-cover-raster/) | City of Philadelphia | GDB, HTML, ZIP | 2026-12-13 |
 
 ## Route: none
 

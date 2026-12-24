@@ -739,6 +739,12 @@
       "href": "./pa_soils/collection.json",
       "type": "application/json",
       "title": "PA Soil Survey (Statewide)"
+    },
+    {
+      "rel": "child",
+      "href": "./land_cover_2008/collection.json",
+      "type": "application/json",
+      "title": "Land Cover Raster (2008)"
     }
   ],
   "updated": "2026-12-23T18:38:29Z"

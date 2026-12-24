@@ -122,5 +122,6 @@ Historic streams and the street tree inventory. The datasets are listed under [E
 | [PA Drain Pipes](pa_drain_pipes/README.md) | `pa_drain_pipes` | [AGENTS.md](pa_drain_pipes/AGENTS.md) |
 | [Impervious Surfaces (2015)](impervious_surfaces_2015/README.md) | `impervious_surfaces_2015` | [AGENTS.md](impervious_surfaces_2015/AGENTS.md) |
 | [PA Soil Survey (Statewide)](pa_soils/README.md) | `pa_soils` | [AGENTS.md](pa_soils/AGENTS.md) |
+| [Land Cover Raster (2008)](land_cover_2008/README.md) | `land_cover_2008` | [AGENTS.md](land_cover_2008/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

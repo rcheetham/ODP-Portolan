@@ -1737,6 +1737,58 @@
       "source": "file",
       "url": "https://map.buildphillynow.org/landbankwatch/properties.csv"
     },
+    "land_cover_2008": {
+      "kind": "raster",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/philadelphia-land-cover-raster/",
+      "min_days": 30,
+      "source": "file",
+      "url": "https://www.pasda.psu.edu/download/philacity/data/PhiladelphiaLandCoverRaster2008.zip",
+      "classes": [
+        {
+          "value": 1,
+          "name": "tree_canopy",
+          "title": "Tree canopy",
+          "color_hint": "2E7D32"
+        },
+        {
+          "value": 2,
+          "name": "grass_shrub",
+          "title": "Grass/shrub",
+          "color_hint": "9CCC65"
+        },
+        {
+          "value": 3,
+          "name": "bare_earth",
+          "title": "Bare earth",
+          "color_hint": "C8A97E"
+        },
+        {
+          "value": 4,
+          "name": "water",
+          "title": "Water",
+          "color_hint": "4FA3D9"
+        },
+        {
+          "value": 5,
+          "name": "buildings",
+          "title": "Buildings",
+          "color_hint": "D84315"
+        },
+        {
+          "value": 6,
+          "name": "roads",
+          "title": "Roads",
+          "color_hint": "424242"
+        },
+        {
+          "value": 7,
+          "name": "other_paved",
+          "title": "Other paved surfaces",
+          "color_hint": "A0A0A0"
+        }
+      ]
+    },
     "land_use": {
       "service": "Land_Use",
       "kind": "layer",
