@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
-    "https://stac-extensions.github.io/classification/v2.0.0/schema.json"
+    "https://stac-extensions.github.io/classification/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Land Cover Raster (2008)",
   "description": "The Philadelphia Land Cover Raster provides data on the types of surfaces in Philadelphia in 2008. Seven land cover classes were mapped: (1) tree canopy, (2) grass/shrub, (3) bare earth, (4) water, (5) buildings, (6) roads, and (7) other paved surfaces. Each pixel is one foot square.\n\nSource: [Land Cover Raster](https://opendataphilly.org/datasets/philadelphia-land-cover-raster/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2841693295,
+          39.8612851065,
+          -74.954036116,
+          40.1437991888
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2023-02-14T12:33:34Z",
+          "2023-02-14T12:33:34Z"
         ]
       ]
     }
@@ -147,7 +148,21 @@
           "title": "Other paved surfaces",
           "color_hint": "A0A0A0"
         }
-      ]
+      ],
+      "version": "2026-12-24",
+      "created": "2026-12-24T02:52:41Z",
+      "odp:source_updated": "2023-02-14T12:33:34Z",
+      "proj:code": "EPSG:2272",
+      "proj:shape": [
+        100303,
+        89548
+      ],
+      "odp:content_hash": "122057db08989f1f0c38c66e65319e015856b980e7feb6de4cf2d4e9428837b81caf",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 261585773,
+      "file:checksum": "122057db08989f1f0c38c66e65319e015856b980e7feb6de4cf2d4e9428837b81caf"
     },
     "documentation": {
       "href": "./README.md",
@@ -155,6 +170,21 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./land_cover_2008.thumb.png",
+      "type": "image/png",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 178673,
+      "file:checksum": "12203b320aa8363cba5bcd5955905dbb2d8c9f365ddbf2ef55c74394bb01dc918fde",
+      "title": "Land Cover Raster (2008) thumbnail"
     }
-  }
+  },
+  "version": "2026-12-24",
+  "updated": "2026-12-24T02:52:41Z",
+  "odp:source_updated": "2023-02-14T12:33:34Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/philadelphia-land-cover-raster/"
 }
