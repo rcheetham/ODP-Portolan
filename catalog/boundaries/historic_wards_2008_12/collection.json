@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Historic Political Wards (December 2008)",
   "description": "Philadelphia political wards as drawn in December 2008. Wards and ward divisions change over time. Map an election with the boundaries in effect on its date. OpenDataPhilly collected these editions from PASDA, Azavea, Robert Cheetham's archives, and open records requests to the City, and made their attribute tables match across years.\n\nSource: [Historic Political Wards](https://opendataphilly.org/datasets/historic-political-wards-divisions/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2803049448,
+          39.8670053972,
+          -74.9557468487,
+          40.137926733
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-24T02:19:18Z",
+          "2026-12-24T02:19:18Z"
         ]
       ]
     }
@@ -110,7 +111,17 @@
       "title": "Historic Political Wards (December 2008)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-24",
+      "created": "2026-12-24T02:17:22Z",
+      "odp:source_updated": "2026-12-24T02:19:18Z",
+      "table:row_count": 66,
+      "odp:content_hash": "608905076458433720682:66",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 113503,
+      "file:checksum": "1220a728d4ea769d120f38ec0aba7c7e41bfdfd67c47315cea73edd373b4805721fb"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -127,7 +138,9 @@
       "title": "historic_wards_2008_12 (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 39022,
+      "file:checksum": "1220135217a547e8b7491fa32ab29e78e581263fd3407e42fa9fcb9db25c9b7de238"
     },
     "documentation": {
       "href": "./README.md",
@@ -135,10 +148,48 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./historic_wards_2008_12.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 226179,
+      "file:checksum": "1220513a4f1869424d5cfeb42ec37c6d2c544e95d5fe8129943d7aa61929efd225fd",
+      "title": "Historic Political Wards (December 2008) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "historic_wards_2008_12"
-  ]
+  ],
+  "version": "2026-12-24",
+  "updated": "2026-12-24T02:17:22Z",
+  "odp:source_updated": "2026-12-24T02:19:18Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/historic-political-wards-divisions/",
+  "table:columns": [
+    {
+      "name": "YEAR",
+      "type": "string"
+    },
+    {
+      "name": "WARD",
+      "type": "int32"
+    },
+    {
+      "name": "AREA_SFT",
+      "type": "double"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 66
 }

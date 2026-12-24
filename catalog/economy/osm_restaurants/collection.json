@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "OpenStreetMap Restaurants",
   "description": "Restaurants mapped by OpenStreetMap volunteers inside the Philadelphia city boundary. Get A List Of builds the list from OpenStreetMap.\n\nSource: [OpenStreetMap Restaurants](https://opendataphilly.org/datasets/osm-business-lists/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.27268,
+          39.87495,
+          -74.961,
+          40.13321
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-24T00:53:15Z",
+          "2026-12-24T00:53:15Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "OpenStreetMap Restaurants",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-24",
+      "created": "2026-12-24T02:17:22Z",
+      "odp:source_updated": "2026-12-24T00:53:15Z",
+      "table:row_count": 964,
+      "odp:content_hash": "8970533773183507890214:964",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 77461,
+      "file:checksum": "12206426a82a7ce86382de6531cf6964cb9f2342571b9e93275ec1f5fa37ead5787a"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "osm_restaurants (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 565807,
+      "file:checksum": "1220070ded3ea705c6f9531d919e1eb215edc90dcf70799539b504d6a225f6c80ff5"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,112 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./osm_restaurants.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 226758,
+      "file:checksum": "1220fae8a5effbea5929726e44a33e56776f5f5d20deae04bdd6143118a359c595a3",
+      "title": "OpenStreetMap Restaurants thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "osm_restaurants"
-  ]
+  ],
+  "version": "2026-12-24",
+  "updated": "2026-12-24T02:17:22Z",
+  "odp:source_updated": "2026-12-24T00:53:15Z",
+  "odp:update_frequency": "every four weeks",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/osm-business-lists/",
+  "table:columns": [
+    {
+      "name": "name",
+      "type": "string"
+    },
+    {
+      "name": "brand",
+      "type": "string"
+    },
+    {
+      "name": "street_address",
+      "type": "string"
+    },
+    {
+      "name": "postcode",
+      "type": "string"
+    },
+    {
+      "name": "nearest_area",
+      "type": "string"
+    },
+    {
+      "name": "website",
+      "type": "string"
+    },
+    {
+      "name": "website_listed",
+      "type": "string"
+    },
+    {
+      "name": "website_is_social_page",
+      "type": "string"
+    },
+    {
+      "name": "phone",
+      "type": "string"
+    },
+    {
+      "name": "phone_listed",
+      "type": "string"
+    },
+    {
+      "name": "email_listed",
+      "type": "string"
+    },
+    {
+      "name": "opening_hours_listed",
+      "type": "string"
+    },
+    {
+      "name": "social_listed",
+      "type": "string"
+    },
+    {
+      "name": "chain",
+      "type": "string"
+    },
+    {
+      "name": "detail",
+      "type": "string"
+    },
+    {
+      "name": "record_last_edited",
+      "type": "string"
+    },
+    {
+      "name": "not_edited_in_4_years",
+      "type": "string"
+    },
+    {
+      "name": "known_venue",
+      "type": "string"
+    },
+    {
+      "name": "osm_url",
+      "type": "string"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 964
 }

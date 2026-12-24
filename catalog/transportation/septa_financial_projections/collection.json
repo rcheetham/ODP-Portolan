@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "SEPTA Financial Projections (FY24 to FY29)",
   "description": "High-level revenue, expense, and subsidy budgets and projections for SEPTA, fiscal year 2024 through fiscal year 2029. Amounts are in thousands of dollars.\n\nSource: [SEPTA Financial Projections](https://opendataphilly.org/datasets/septa-finances/) on OpenDataPhilly.",
@@ -44,8 +45,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-06-24T18:00:11Z",
+          "2025-06-24T18:00:11Z"
         ]
       ]
     }
@@ -100,7 +101,17 @@
       "title": "SEPTA Financial Projections (FY24 to FY29)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-24",
+      "created": "2026-12-24T02:17:22Z",
+      "odp:source_updated": "2025-06-24T18:00:11Z",
+      "table:row_count": 91,
+      "odp:content_hash": "894947570255874172788:91",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 2551,
+      "file:checksum": "12204ca491903260b877e39981767b0326898801a14923ba0c599558087be40031ec"
     },
     "documentation": {
       "href": "./README.md",
@@ -109,5 +120,41 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-24",
+  "updated": "2026-12-24T02:17:22Z",
+  "odp:source_updated": "2025-06-24T18:00:11Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/septa-finances/",
+  "table:columns": [
+    {
+      "name": "Type",
+      "type": "string"
+    },
+    {
+      "name": "Fiscal_Year",
+      "type": "int64"
+    },
+    {
+      "name": "Category",
+      "type": "string"
+    },
+    {
+      "name": "Item",
+      "type": "string"
+    },
+    {
+      "name": "Amount__in__000s_",
+      "type": "int64"
+    },
+    {
+      "name": "Notes",
+      "type": "string"
+    },
+    {
+      "name": "ObjectId",
+      "type": "int64"
+    }
+  ],
+  "table:row_count": 91
 }

@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "SEPTA Detail of Expenses by Company",
   "description": "SEPTA expenses by major category for each operating company, used to observe major trends. Amounts are in thousands of dollars.\n\nSource: [SEPTA Detail of Expenses by Company](https://opendataphilly.org/datasets/septa-finances/) on OpenDataPhilly.",
@@ -44,8 +45,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2025-06-24T17:46:10Z",
+          "2025-06-24T17:46:10Z"
         ]
       ]
     }
@@ -100,7 +101,17 @@
       "title": "SEPTA Detail of Expenses by Company",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-24",
+      "created": "2026-12-24T02:17:22Z",
+      "odp:source_updated": "2025-06-24T17:46:10Z",
+      "table:row_count": 66,
+      "odp:content_hash": "682118032636704506722:66",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 3986,
+      "file:checksum": "122008ac0b916713d16a9a650f3b4ca2fd4997a611c68d1f5da5ec2a034654134ba3"
     },
     "documentation": {
       "href": "./README.md",
@@ -109,5 +120,57 @@
         "documentation"
       ]
     }
-  }
+  },
+  "version": "2026-12-24",
+  "updated": "2026-12-24T02:17:22Z",
+  "odp:source_updated": "2025-06-24T17:46:10Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/septa-finances/",
+  "table:columns": [
+    {
+      "name": "Type",
+      "type": "string"
+    },
+    {
+      "name": "Fiscal_Year",
+      "type": "int64"
+    },
+    {
+      "name": "Allocation_Method",
+      "type": "string"
+    },
+    {
+      "name": "Division",
+      "type": "string"
+    },
+    {
+      "name": "Department",
+      "type": "string"
+    },
+    {
+      "name": "Headquarters__in__000s_",
+      "type": "int64"
+    },
+    {
+      "name": "City_Transit__in__000s_",
+      "type": "int64"
+    },
+    {
+      "name": "Victory__in__000s_",
+      "type": "int64"
+    },
+    {
+      "name": "Frontier__in__000s_",
+      "type": "int64"
+    },
+    {
+      "name": "Regional_Rail__in__000s_",
+      "type": "int64"
+    },
+    {
+      "name": "ObjectId",
+      "type": "int64"
+    }
+  ],
+  "table:row_count": 66
 }

@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "OpenStreetMap Businesses with No Website",
   "description": "Named businesses mapped by OpenStreetMap volunteers inside the Philadelphia city boundary that have no website in OpenStreetMap. Get A List Of builds the list from OpenStreetMap.\n\nSource: [OpenStreetMap Businesses with No Website](https://opendataphilly.org/datasets/osm-business-lists/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.27228,
+          39.87402,
+          -74.96473,
+          40.13403
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-24T00:55:22Z",
+          "2026-12-24T00:55:22Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "OpenStreetMap Businesses with No Website",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-24",
+      "created": "2026-12-24T02:17:22Z",
+      "odp:source_updated": "2026-12-24T00:55:22Z",
+      "table:row_count": 1045,
+      "odp:content_hash": "9474953130934404302464:1045",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 70379,
+      "file:checksum": "122013edc95dcc6b1b4347ea061ffca9b8761194cbe41a3550b95a2399d73c2aeb87"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "osm_businesses_no_website (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 510764,
+      "file:checksum": "12200729114eec0cfbde775362858a91d8f4de170cb2ae6716e8d1a7f294b300a471"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,88 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./osm_businesses_no_website.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 171408,
+      "file:checksum": "1220bd5d890ff436f2f1276c5276b5496e259d5a219c76003352a44c59805ad21753",
+      "title": "OpenStreetMap Businesses with No Website thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "osm_businesses_no_website"
-  ]
+  ],
+  "version": "2026-12-24",
+  "updated": "2026-12-24T02:17:22Z",
+  "odp:source_updated": "2026-12-24T00:55:22Z",
+  "odp:update_frequency": "every four weeks",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/osm-business-lists/",
+  "table:columns": [
+    {
+      "name": "category",
+      "type": "string"
+    },
+    {
+      "name": "name",
+      "type": "string"
+    },
+    {
+      "name": "street_address",
+      "type": "string"
+    },
+    {
+      "name": "postcode",
+      "type": "string"
+    },
+    {
+      "name": "nearest_area",
+      "type": "string"
+    },
+    {
+      "name": "website_listed",
+      "type": "string"
+    },
+    {
+      "name": "website_is_social_page",
+      "type": "string"
+    },
+    {
+      "name": "social_page",
+      "type": "string"
+    },
+    {
+      "name": "phone",
+      "type": "string"
+    },
+    {
+      "name": "phone_listed",
+      "type": "string"
+    },
+    {
+      "name": "opening_hours_listed",
+      "type": "string"
+    },
+    {
+      "name": "record_last_edited",
+      "type": "string"
+    },
+    {
+      "name": "osm_url",
+      "type": "string"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 1045
 }
