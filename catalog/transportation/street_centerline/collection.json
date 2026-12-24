@@ -49,7 +49,7 @@
       "interval": [
         [
           "2026-09-21T13:55:01Z",
-          "2026-09-21T13:55:01Z"
+          "2026-12-23T20:50:23Z"
         ]
       ]
     }
@@ -119,15 +119,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-10",
-      "created": "2026-12-10T18:51:51Z",
-      "odp:source_updated": "2026-09-21T13:55:01Z",
+      "version": "2026-12-24",
+      "created": "2026-12-24T14:42:23Z",
+      "odp:source_updated": "2026-12-23T20:50:23Z",
       "table:row_count": 41252,
-      "odp:content_hash": "381732220663648902297006:41252",
+      "odp:content_hash": "381686867319240212473556:41252",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 0,
-      "file:size": 3619590,
-      "file:checksum": "1220258bdf84255a7dd53643075e8694a00cad64c5f87ab09ca6c443469b842586e7"
+      "odp:emptied_geometries": 0,
+      "file:size": 3619588,
+      "file:checksum": "12202f8d99a64374c5a26d77385206e8420574b1b9cf0a37831f8b00b6d8e19752bb"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -145,8 +146,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 15556305,
-      "file:checksum": "1220ab5e0b8fa0d3a673bc3510c5accdceb8b2c414207bcd66aa2ae920689d70f5d8"
+      "file:size": 15556409,
+      "file:checksum": "1220bf7a00d26d24483283b9c1bd5e2d65bad5a3e2759322bb1642a7b3385654508d"
     },
     "documentation": {
       "href": "./README.md",
@@ -164,15 +165,32 @@
       ],
       "file:size": 273281,
       "file:checksum": "122007c8f329a80461e9b0b08022913cd11daf7163d0a9598ff4383456c808e4f68d"
+    },
+    "version-2026-12-10": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/street_centerline/versions/2026-12-10.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "street_centerline as extracted on 2026-12-10",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-10",
+      "created": "2026-12-10T18:51:51Z",
+      "odp:source_updated": "2026-09-21T13:55:01Z",
+      "table:row_count": 41252,
+      "odp:content_hash": "381732220663648902297006:41252",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 3619590,
+      "file:checksum": "1220258bdf84255a7dd53643075e8694a00cad64c5f87ab09ca6c443469b842586e7"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "street_centerline"
   ],
-  "version": "2026-12-10",
-  "updated": "2026-12-10T18:51:51Z",
-  "odp:source_updated": "2026-09-21T13:55:01Z",
+  "version": "2026-12-24",
+  "updated": "2026-12-24T14:42:23Z",
+  "odp:source_updated": "2026-12-23T20:50:23Z",
   "odp:update_frequency": "unstated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/street-centerlines/",
   "table:row_count": 41252,

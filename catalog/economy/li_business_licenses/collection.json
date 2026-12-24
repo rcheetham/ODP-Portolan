@@ -49,7 +49,7 @@
       "interval": [
         [
           "2026-12-16T04:14:50Z",
-          "2026-12-16T04:14:50Z"
+          "2026-12-24T14:59:59Z"
         ]
       ]
     }
@@ -119,15 +119,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-16",
-      "created": "2026-12-16T04:14:50Z",
-      "odp:source_updated": "2026-12-16T04:14:50Z",
-      "table:row_count": 438859,
-      "odp:content_hash": "4047003928718671221438228:438859",
+      "version": "2026-12-24",
+      "created": "2026-12-24T14:42:23Z",
+      "odp:source_updated": "2026-12-24T14:59:59Z",
+      "table:row_count": 439467,
+      "odp:content_hash": "4053150602617381756447905:439467",
       "odp:repaired_geometries": 0,
-      "odp:null_geometries": 25804,
-      "file:size": 48719218,
-      "file:checksum": "12209f885be729edb1944381d0132acf63ca2fbf7ad97317377f09703e14d069c55f"
+      "odp:null_geometries": 25823,
+      "odp:emptied_geometries": 0,
+      "file:size": 48792414,
+      "file:checksum": "122046195a25abb15833741c0ae9bf0610b953fe43a12fb927ece29f32626eb7203d"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -145,8 +146,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 99659104,
-      "file:checksum": "122016feae70af527f95f91c9ee5b80b262011c9451b0e2d2a634ead6550b0902d49"
+      "file:size": 99819723,
+      "file:checksum": "122099b4d321de4fb65864fa0ab3d5f6bafa62bbbaeffaa34a2aeea149d839d1734a"
     },
     "documentation": {
       "href": "./README.md",
@@ -164,18 +165,35 @@
       "file:size": 381563,
       "file:checksum": "122065294caa162f60c8fa9a9cad7a4f8a19a7b90fe9b895ae57a64306e6c3798c07",
       "title": "L&I Business Licenses thumbnail"
+    },
+    "version-2026-12-16": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/li_business_licenses/versions/2026-12-16.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_business_licenses as extracted on 2026-12-16",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-16",
+      "created": "2026-12-16T04:14:50Z",
+      "odp:source_updated": "2026-12-16T04:14:50Z",
+      "table:row_count": 438859,
+      "odp:content_hash": "4047003928718671221438228:438859",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 25804,
+      "file:size": 48719218,
+      "file:checksum": "12209f885be729edb1944381d0132acf63ca2fbf7ad97317377f09703e14d069c55f"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "li_business_licenses"
   ],
-  "version": "2026-12-16",
-  "updated": "2026-12-17T18:43:51Z",
-  "odp:source_updated": "2026-12-16T04:14:50Z",
+  "version": "2026-12-24",
+  "updated": "2026-12-24T14:42:23Z",
+  "odp:source_updated": "2026-12-24T14:59:59Z",
   "odp:update_frequency": "daily",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-business-licenses/",
-  "table:row_count": 438859,
+  "table:row_count": 439467,
   "table:columns": [
     {
       "name": "cartodb_id",

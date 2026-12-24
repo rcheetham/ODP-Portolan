@@ -145,7 +145,7 @@
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
     }
   ],
-  "updated": "2026-12-17T14:00:59Z",
+  "updated": "2026-12-24T14:42:23Z",
   "pmtiles:min_zoom": 0,
   "pmtiles:max_zoom": 14,
   "pmtiles:tile_type": "mvt",
@@ -173,7 +173,7 @@
       "interval": [
         [
           "2026-12-09T12:23:57Z",
-          "2026-12-17T12:26:56Z"
+          "2026-12-24T11:22:30Z"
         ]
       ]
     }
@@ -203,15 +203,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-17",
-      "created": "2026-12-17T14:00:59Z",
-      "odp:source_updated": "2026-12-17T12:26:56Z",
+      "version": "2026-12-24",
+      "created": "2026-12-24T14:42:23Z",
+      "odp:source_updated": "2026-12-24T11:22:30Z",
       "table:row_count": 198,
-      "odp:content_hash": "1839826509289762790352:198",
+      "odp:content_hash": "1844785410669442478404:198",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 0,
-      "file:size": 8468779,
-      "file:checksum": "122008fd2a8815baa9e67e953cd25f03433a196f4e86a21c95ba08f82d6893ca23dd"
+      "odp:emptied_geometries": 0,
+      "file:size": 8443556,
+      "file:checksum": "1220a7cd1d01985ac34c6304eaa68164948418f02d32b3de85c6607453759bef06e7"
     },
     "zoning_overlays-tiles": {
       "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/zoning_overlays/zoning_overlays.pmtiles",
@@ -220,8 +221,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 1861436,
-      "file:checksum": "122021bc4a97739660496b9e6bd2f28d093363f902a96143ec52f938d59276e8b4a3"
+      "file:size": 1861459,
+      "file:checksum": "1220a0b62915615172102648008e5ceb1e6e09a2124daf920ca84fdb7928afeeae64"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -269,10 +270,27 @@
       "odp:null_geometries": 0,
       "file:size": 8468768,
       "file:checksum": "1220b5ee4b45f5825ea57d0e3673f30659e963165e64e5b612c4a97f65bed4caeec2"
+    },
+    "version-2026-12-17": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/zoning_overlays/versions/2026-12-17.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "zoning_overlays as extracted on 2026-12-17",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-17T12:26:56Z",
+      "table:row_count": 198,
+      "odp:content_hash": "1839826509289762790352:198",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 8468779,
+      "file:checksum": "122008fd2a8815baa9e67e953cd25f03433a196f4e86a21c95ba08f82d6893ca23dd"
     }
   },
-  "version": "2026-12-17",
-  "odp:source_updated": "2026-12-17T12:26:56Z",
+  "version": "2026-12-24",
+  "odp:source_updated": "2026-12-24T11:22:30Z",
   "odp:update_frequency": "unstated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/zoning-overlays/"
 }

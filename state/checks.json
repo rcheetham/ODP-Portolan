@@ -46,19 +46,35 @@
     "years": {}
   },
   "li_permits": {
-    "checked": "2026-12-17T14:00:59Z",
+    "checked": "2026-12-24T14:42:23Z",
     "years": {}
   },
   "li_violations": {
     "checked": "2026-12-17T14:00:59Z",
     "years": {}
   },
+  "polling_places": {
+    "checked": "2026-12-24T14:42:23Z",
+    "source_updated": "2026-12-24T15:13:57Z"
+  },
   "ppd_car_ped_stops": {
     "checked": "2026-12-19T17:48:28Z",
     "years": {}
   },
+  "ppd_complainant_demographics": {
+    "checked": "2026-12-24T14:42:23Z",
+    "source_updated": "2026-12-24T15:14:08Z"
+  },
+  "ppd_complaint_disciplines": {
+    "checked": "2026-12-24T14:42:23Z",
+    "source_updated": "2026-12-24T15:14:10Z"
+  },
+  "ppd_complaints_history": {
+    "checked": "2026-12-24T14:42:23Z",
+    "source_updated": "2026-12-24T15:14:14Z"
+  },
   "real_estate_transfers": {
-    "checked": "2026-12-17T14:00:59Z",
+    "checked": "2026-12-24T14:42:23Z",
     "years": {}
   },
   "service_requests_311": {

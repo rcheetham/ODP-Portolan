@@ -67,8 +67,8 @@
     "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "geoparquet:geometry_type": "MultiPolygon",
-  "geoparquet:feature_count": 608197,
-  "table:row_count": 608197,
+  "geoparquet:feature_count": 608222,
+  "table:row_count": 608222,
   "table:primary_geometry": "geometry",
   "table:columns": [
     {
@@ -266,7 +266,7 @@
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
     }
   ],
-  "updated": "2026-12-17T14:00:59Z",
+  "updated": "2026-12-24T14:42:23Z",
   "pmtiles:min_zoom": 0,
   "pmtiles:max_zoom": 13,
   "pmtiles:tile_type": "mvt",
@@ -294,7 +294,7 @@
       "interval": [
         [
           "2026-12-09T12:34:13Z",
-          "2026-12-17T12:30:45Z"
+          "2026-12-24T12:28:30Z"
         ]
       ]
     }
@@ -324,15 +324,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-17",
-      "created": "2026-12-17T14:00:59Z",
-      "odp:source_updated": "2026-12-17T12:30:45Z",
-      "table:row_count": 608197,
-      "odp:content_hash": "5603303711459628656111158:608197",
+      "version": "2026-12-24",
+      "created": "2026-12-24T14:42:23Z",
+      "odp:source_updated": "2026-12-24T12:28:30Z",
+      "table:row_count": 608222,
+      "odp:content_hash": "5610103184290148264864064:608222",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 37,
-      "file:size": 69336960,
-      "file:checksum": "1220ac152f71ba45d4a44b9704a2aa3386e4f34fc3f8051133bc6aa7a1899c262cea"
+      "odp:emptied_geometries": 0,
+      "file:size": 69350915,
+      "file:checksum": "12205c9ed6a6d87e561480930dab4c92642705e93030fb7dca01ef484cce017e0d65"
     },
     "dor_parcel-tiles": {
       "href": "https://data.source.coop/opendataphilly/odp-portolan/property/dor_parcel/dor_parcel.pmtiles",
@@ -341,8 +342,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 152823573,
-      "file:checksum": "1220faba1e961ee2273821a96f9327b4018c8e18e19deb535b8ce68d5fd7056acb17"
+      "file:size": 152842566,
+      "file:checksum": "1220c2c360c67d38c503889aea927e0e23b2d89a92d483ae7a33e9c15cad2a9ef10c"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -400,10 +401,27 @@
       "odp:null_geometries": 37,
       "file:size": 69341108,
       "file:checksum": "12205f9b27b8079bd3cbaebf9a8820b8711fadd029e9285b772c4334b6293d215a62"
+    },
+    "version-2026-12-17": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/property/dor_parcel/versions/2026-12-17.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "dor_parcel as extracted on 2026-12-17",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-17T12:30:45Z",
+      "table:row_count": 608197,
+      "odp:content_hash": "5603303711459628656111158:608197",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 37,
+      "file:size": 69336960,
+      "file:checksum": "1220ac152f71ba45d4a44b9704a2aa3386e4f34fc3f8051133bc6aa7a1899c262cea"
     }
   },
-  "version": "2026-12-17",
-  "odp:source_updated": "2026-12-17T12:30:45Z",
+  "version": "2026-12-24",
+  "odp:source_updated": "2026-12-24T12:28:30Z",
   "odp:update_frequency": "weekly",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/department-of-records-property-parcels/"
 }

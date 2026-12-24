@@ -47,7 +47,7 @@
       "interval": [
         [
           "2026-12-16T04:18:24Z",
-          "2026-12-16T04:18:24Z"
+          "2026-12-24T15:07:25Z"
         ]
       ]
     }
@@ -117,15 +117,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-16",
-      "created": "2026-12-16T04:14:50Z",
-      "odp:source_updated": "2026-12-16T04:18:24Z",
-      "table:row_count": 583755,
-      "odp:content_hash": "5379246772890125712651013:583755",
+      "version": "2026-12-24",
+      "created": "2026-12-24T14:42:23Z",
+      "odp:source_updated": "2026-12-24T15:07:25Z",
+      "table:row_count": 583771,
+      "odp:content_hash": "5374267098253747729753731:583771",
       "odp:repaired_geometries": 0,
-      "odp:null_geometries": 119,
-      "file:size": 61050308,
-      "file:checksum": "1220cbfade279b1fe48582e74ae87d0852510d61a091d8f305a40ee3ca1f7755ce0b"
+      "odp:null_geometries": 157,
+      "odp:emptied_geometries": 0,
+      "file:size": 61076263,
+      "file:checksum": "122034f383c50967744ce307a28e1e76e82a11f1ec0decdf7c41eadf6bfb450e2c8a"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -143,8 +144,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 199192994,
-      "file:checksum": "122033480a63420f1678c9a0925eaf4bb8cfdeff318d293882593f0def7b0427ab5e"
+      "file:size": 199169630,
+      "file:checksum": "12209aa0c23a23731ba1c02226205213a34f7ee17acc7f3a6f25d0ce9d31d5fb5646"
     },
     "documentation": {
       "href": "./README.md",
@@ -162,18 +163,35 @@
       "file:size": 448565,
       "file:checksum": "122041bf4cfa43f81493cc7ce70bd257fcd7dd72d29ea43ff2a1c19bab3f28549750",
       "title": "OPA Properties thumbnail"
+    },
+    "version-2026-12-16": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/property/opa_properties_public/versions/2026-12-16.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "opa_properties_public as extracted on 2026-12-16",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-16",
+      "created": "2026-12-16T04:14:50Z",
+      "odp:source_updated": "2026-12-16T04:18:24Z",
+      "table:row_count": 583755,
+      "odp:content_hash": "5379246772890125712651013:583755",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 119,
+      "file:size": 61050308,
+      "file:checksum": "1220cbfade279b1fe48582e74ae87d0852510d61a091d8f305a40ee3ca1f7755ce0b"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "opa_properties_public"
   ],
-  "version": "2026-12-16",
-  "updated": "2026-12-17T18:43:51Z",
-  "odp:source_updated": "2026-12-16T04:18:24Z",
+  "version": "2026-12-24",
+  "updated": "2026-12-24T14:42:23Z",
+  "odp:source_updated": "2026-12-24T15:07:25Z",
   "odp:update_frequency": "daily",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/philadelphia-properties-and-assessment-history/",
-  "table:row_count": 583755,
+  "table:row_count": 583771,
   "table:columns": [
     {
       "name": "cartodb_id",

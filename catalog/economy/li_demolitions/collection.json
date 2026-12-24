@@ -49,7 +49,7 @@
       "interval": [
         [
           "2026-12-16T04:18:04Z",
-          "2026-12-16T04:18:04Z"
+          "2026-12-24T15:03:24Z"
         ]
       ]
     }
@@ -119,15 +119,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-16",
-      "created": "2026-12-16T04:14:50Z",
-      "odp:source_updated": "2026-12-16T04:18:04Z",
-      "table:row_count": 14398,
-      "odp:content_hash": "133166130850171105115523:14398",
+      "version": "2026-12-24",
+      "created": "2026-12-24T14:42:23Z",
+      "odp:source_updated": "2026-12-24T15:03:24Z",
+      "table:row_count": 14408,
+      "odp:content_hash": "133259730014698382648638:14408",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 51,
-      "file:size": 1634877,
-      "file:checksum": "1220a24edbb77794552a01b7f591dcf30728890297dba4fb0bbe36a79c6989f76747"
+      "odp:emptied_geometries": 0,
+      "file:size": 1637505,
+      "file:checksum": "1220112f20d8e485443174493437a7952dd603b1b1fc707db472ebe235482c07e4e5"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -145,8 +146,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 18170565,
-      "file:checksum": "1220b216a30826154787784b33282c515bea0d45c032ab82099f2115fbbdde69ce25"
+      "file:size": 18187804,
+      "file:checksum": "1220f1b566fb991d7ab698a48da1d5ec0b7518ba6dccc6f9153046f625a8661db0b0"
     },
     "documentation": {
       "href": "./README.md",
@@ -164,18 +165,35 @@
       "file:size": 178854,
       "file:checksum": "1220c5178e2de6de9d274e27fb01730b68f5279b185139961a7dee1a80e632ad6d50",
       "title": "Building Demolitions thumbnail"
+    },
+    "version-2026-12-16": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/li_demolitions/versions/2026-12-16.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_demolitions as extracted on 2026-12-16",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-16",
+      "created": "2026-12-16T04:14:50Z",
+      "odp:source_updated": "2026-12-16T04:18:04Z",
+      "table:row_count": 14398,
+      "odp:content_hash": "133166130850171105115523:14398",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 51,
+      "file:size": 1634877,
+      "file:checksum": "1220a24edbb77794552a01b7f591dcf30728890297dba4fb0bbe36a79c6989f76747"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "li_demolitions"
   ],
-  "version": "2026-12-16",
-  "updated": "2026-12-17T18:43:51Z",
-  "odp:source_updated": "2026-12-16T04:18:04Z",
+  "version": "2026-12-24",
+  "updated": "2026-12-24T14:42:23Z",
+  "odp:source_updated": "2026-12-24T15:03:24Z",
   "odp:update_frequency": "daily",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/building-demolitions/",
-  "table:row_count": 14398,
+  "table:row_count": 14408,
   "table:columns": [
     {
       "name": "cartodb_id",

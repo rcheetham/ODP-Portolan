@@ -48,7 +48,7 @@
       "interval": [
         [
           "2026-12-16T04:18:14Z",
-          "2026-12-16T04:18:14Z"
+          "2026-12-24T15:03:42Z"
         ]
       ]
     }
@@ -118,15 +118,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-16",
-      "created": "2026-12-16T04:14:50Z",
-      "odp:source_updated": "2026-12-16T04:18:14Z",
-      "table:row_count": 119,
-      "odp:content_hash": "1114779949480777664166:119",
+      "version": "2026-12-24",
+      "created": "2026-12-24T14:42:23Z",
+      "odp:source_updated": "2026-12-24T15:03:42Z",
+      "table:row_count": 117,
+      "odp:content_hash": "1025681468320526489306:117",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 0,
-      "file:size": 22616,
-      "file:checksum": "122071f3af7923bceaa5cc58a08c6f0161a5db95dc57d48e857e37a2004b59f4ef99"
+      "odp:emptied_geometries": 0,
+      "file:size": 22322,
+      "file:checksum": "12208bd9446c34bd80b8e869fbd955a28bfd245f01f6b3609e5a72f276100b00fec9"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -144,8 +145,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 220250,
-      "file:checksum": "12206ad9df7380a5e3e02438b05ba41f3bfc6c4cf09e707a4a475dc160aff3cf8356"
+      "file:size": 216175,
+      "file:checksum": "1220e70c84f194cda629342b0f295bde0c5a099ff23d347f569f00d7e6a7bae05574"
     },
     "documentation": {
       "href": "./README.md",
@@ -163,18 +164,35 @@
       "file:size": 197107,
       "file:checksum": "12206670ac620a637c7788909565ea20f61496a8865c19ac5e6d6271807a499d596a",
       "title": "L&I Imminently Dangerous Buildings thumbnail"
+    },
+    "version-2026-12-16": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_imm_dang/versions/2026-12-16.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_imm_dang as extracted on 2026-12-16",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-16",
+      "created": "2026-12-16T04:14:50Z",
+      "odp:source_updated": "2026-12-16T04:18:14Z",
+      "table:row_count": 119,
+      "odp:content_hash": "1114779949480777664166:119",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 22616,
+      "file:checksum": "122071f3af7923bceaa5cc58a08c6f0161a5db95dc57d48e857e37a2004b59f4ef99"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "li_imm_dang"
   ],
-  "version": "2026-12-16",
-  "updated": "2026-12-17T18:43:51Z",
-  "odp:source_updated": "2026-12-16T04:18:14Z",
+  "version": "2026-12-24",
+  "updated": "2026-12-24T14:42:23Z",
+  "odp:source_updated": "2026-12-24T15:03:42Z",
   "odp:update_frequency": "daily",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-code-violations/",
-  "table:row_count": 119,
+  "table:row_count": 117,
   "table:columns": [
     {
       "name": "cartodb_id",

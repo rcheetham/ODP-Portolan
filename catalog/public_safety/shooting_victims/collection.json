@@ -47,7 +47,7 @@
       "interval": [
         [
           "2026-12-16T04:24:26Z",
-          "2026-12-16T04:24:26Z"
+          "2026-12-24T15:22:50Z"
         ]
       ]
     }
@@ -117,15 +117,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-16",
-      "created": "2026-12-16T04:14:50Z",
-      "odp:source_updated": "2026-12-16T04:24:26Z",
-      "table:row_count": 18124,
-      "odp:content_hash": "166039214647269848193115:18124",
+      "version": "2026-12-24",
+      "created": "2026-12-24T14:42:23Z",
+      "odp:source_updated": "2026-12-24T15:22:50Z",
+      "table:row_count": 18135,
+      "odp:content_hash": "166277714448994097162419:18135",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 30,
-      "file:size": 961565,
-      "file:checksum": "1220dbd1a4ffe5b6c4d9c3fde161ff008f04336a187e102149c22e78ee29b03193e9"
+      "odp:emptied_geometries": 0,
+      "file:size": 961442,
+      "file:checksum": "12207f770392ebf4b92e842a80803f8e6bb72174253025a60a98d704ffb711168ff8"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -143,8 +144,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 10578740,
-      "file:checksum": "12207a60888ef8390cc5a2478645e075d973a8c9df3fa90ea8791e29c1c8fdaa4444"
+      "file:size": 10577199,
+      "file:checksum": "1220bd0fa4240ca33b2df3a47054d52a2feeb03b043e241aa2464e9416cda91d1d2a"
     },
     "documentation": {
       "href": "./README.md",
@@ -162,18 +163,35 @@
       "file:size": 161191,
       "file:checksum": "1220c24a23af4f51261760851c8e7834b36a7e925ed60893375dbf314690a6caa8ec",
       "title": "Shooting Victims thumbnail"
+    },
+    "version-2026-12-16": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/shooting_victims/versions/2026-12-16.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "shooting_victims as extracted on 2026-12-16",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-16",
+      "created": "2026-12-16T04:14:50Z",
+      "odp:source_updated": "2026-12-16T04:24:26Z",
+      "table:row_count": 18124,
+      "odp:content_hash": "166039214647269848193115:18124",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 30,
+      "file:size": 961565,
+      "file:checksum": "1220dbd1a4ffe5b6c4d9c3fde161ff008f04336a187e102149c22e78ee29b03193e9"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "shooting_victims"
   ],
-  "version": "2026-12-16",
-  "updated": "2026-12-17T18:43:51Z",
-  "odp:source_updated": "2026-12-16T04:24:26Z",
+  "version": "2026-12-24",
+  "updated": "2026-12-24T14:42:23Z",
+  "odp:source_updated": "2026-12-24T15:22:50Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/shooting-victims/",
-  "table:row_count": 18124,
+  "table:row_count": 18135,
   "table:columns": [
     {
       "name": "cartodb_id",

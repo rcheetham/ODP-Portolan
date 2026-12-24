@@ -50,7 +50,7 @@
       "interval": [
         [
           "2022-05-23T13:59:26Z",
-          "2026-12-17T14:00:59Z"
+          "2026-12-24T14:42:23Z"
         ]
       ]
     }
@@ -129,8 +129,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 63152696,
-      "file:checksum": "122074a932fc3ddb5e8d76d25b1b87514ae3c77f9fa8415eff3d1b6ca42deed86fb9"
+      "file:size": 64497664,
+      "file:checksum": "122048f2caccc7c741862dc65eb7d4d742ef45929add8cdf264b3652652323cfbdcb"
     },
     "documentation": {
       "href": "./README.md",
@@ -350,15 +350,22 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/year=2019/li_permits.parquet",
-      "version": "2026-12-17",
-      "created": "2026-12-17T14:00:59Z",
-      "odp:source_updated": "2026-12-16T19:54:38Z",
+      "version": "2026-12-24",
+      "created": "2026-12-24T14:42:23Z",
+      "odp:source_updated": "2026-12-22T18:40:20Z",
       "table:row_count": 63764,
-      "odp:content_hash": "588730384166278947041474:63764",
+      "odp:bbox": [
+        -75.274212,
+        39.875128,
+        -74.959341,
+        40.135412
+      ],
+      "odp:content_hash": "585815941912635390972136:63764",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 457,
-      "file:size": 7509215,
-      "file:checksum": "12201247b2126e7fea51549e4726ca99943a15cd3072881e4b5346ac8f7552044f77"
+      "odp:emptied_geometries": 0,
+      "file:size": 7507707,
+      "file:checksum": "12208c49eefb2f285897e92483a52b4d050c3351f5bd63e383fc77e810418f774979"
     },
     "li_permits-2020": {
       "type": "application/vnd.apache.parquet",
@@ -367,15 +374,22 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/year=2020/li_permits.parquet",
-      "version": "2026-12-17",
-      "created": "2026-12-17T14:00:59Z",
-      "odp:source_updated": "2026-12-15T19:17:02Z",
+      "version": "2026-12-24",
+      "created": "2026-12-24T14:42:23Z",
+      "odp:source_updated": "2026-12-21T19:38:26Z",
       "table:row_count": 43915,
-      "odp:content_hash": "404374652388299601617975:43915",
+      "odp:bbox": [
+        -75.274212,
+        39.880338,
+        -74.96075,
+        40.135435
+      ],
+      "odp:content_hash": "407378555697866986857933:43915",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 317,
-      "file:size": 5456594,
-      "file:checksum": "122085cf2de3b966646b4f4056ac4fe531d20da1dbc9b07d3a1a462d03767918392e"
+      "odp:emptied_geometries": 0,
+      "file:size": 5455252,
+      "file:checksum": "12201246d3c9b25aecd5b60d7dc66683da7ba8d83278de45a0c2a410937163c7ef52"
     },
     "li_permits-2021": {
       "type": "application/vnd.apache.parquet",
@@ -384,15 +398,22 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/year=2021/li_permits.parquet",
-      "version": "2026-12-17",
-      "created": "2026-12-17T14:00:59Z",
-      "odp:source_updated": "2026-12-16T22:58:25Z",
+      "version": "2026-12-24",
+      "created": "2026-12-24T14:42:23Z",
+      "odp:source_updated": "2026-12-23T20:33:55Z",
       "table:row_count": 50617,
-      "odp:content_hash": "468178815756444663923588:50617",
+      "odp:bbox": [
+        -75.274313,
+        39.88057,
+        -74.959341,
+        40.135435
+      ],
+      "odp:content_hash": "467338884282902847021043:50617",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 167,
-      "file:size": 6329834,
-      "file:checksum": "1220ec9c33ec5babd0db8a699da98aae3a813a39551e16756d744b091be054f23731"
+      "odp:emptied_geometries": 0,
+      "file:size": 6330321,
+      "file:checksum": "12207f9a1393a8bc73baaa0471c38a200952cce9d8a47b748ed70a076a772076d320"
     },
     "li_permits-2022": {
       "type": "application/vnd.apache.parquet",
@@ -401,15 +422,22 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/year=2022/li_permits.parquet",
-      "version": "2026-12-17",
-      "created": "2026-12-17T14:00:59Z",
-      "odp:source_updated": "2026-12-16T20:15:06Z",
+      "version": "2026-12-24",
+      "created": "2026-12-24T14:42:23Z",
+      "odp:source_updated": "2026-12-23T17:16:16Z",
       "table:row_count": 48897,
-      "odp:content_hash": "450481258597464487234629:48897",
+      "odp:bbox": [
+        -75.274214,
+        39.88057,
+        -74.959341,
+        40.137177
+      ],
+      "odp:content_hash": "451637184710998270998679:48897",
       "odp:repaired_geometries": 0,
-      "odp:null_geometries": 173,
-      "file:size": 5860183,
-      "file:checksum": "1220615889b320294a4e9919fa7d89d859d0d1b9f05fd869636ae542ef136b784f52"
+      "odp:null_geometries": 168,
+      "odp:emptied_geometries": 0,
+      "file:size": 5858867,
+      "file:checksum": "1220d599fb1d30a63248542ad16b013bd6428d1e2114ca88f10ae30a01e81f370849"
     },
     "li_permits-2023": {
       "type": "application/vnd.apache.parquet",
@@ -418,15 +446,22 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/year=2023/li_permits.parquet",
-      "version": "2026-12-17",
-      "created": "2026-12-17T14:00:59Z",
-      "odp:source_updated": "2026-12-16T20:27:26Z",
+      "version": "2026-12-24",
+      "created": "2026-12-24T14:42:23Z",
+      "odp:source_updated": "2026-12-23T18:39:12Z",
       "table:row_count": 46274,
-      "odp:content_hash": "427828030529371267992213:46274",
+      "odp:bbox": [
+        -75.274214,
+        39.875128,
+        -74.959341,
+        40.136917
+      ],
+      "odp:content_hash": "428008036258116527424326:46274",
       "odp:repaired_geometries": 0,
-      "odp:null_geometries": 148,
-      "file:size": 5560633,
-      "file:checksum": "122087378e280b376843a895b5c4f8317ff42601faedbbacc693b12fef8a73034600"
+      "odp:null_geometries": 147,
+      "odp:emptied_geometries": 0,
+      "file:size": 5560632,
+      "file:checksum": "1220de2c035cc6fdb413b4730b8ac3952ad47fdcebdc4d460a7f1bf7da332b13f329"
     },
     "li_permits-2024": {
       "type": "application/vnd.apache.parquet",
@@ -435,15 +470,22 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/year=2024/li_permits.parquet",
-      "version": "2026-12-17",
-      "created": "2026-12-17T14:00:59Z",
-      "odp:source_updated": "2026-12-16T20:47:35Z",
+      "version": "2026-12-24",
+      "created": "2026-12-24T14:42:23Z",
+      "odp:source_updated": "2026-12-23T21:22:06Z",
       "table:row_count": 47234,
-      "odp:content_hash": "435107664750450787154974:47234",
+      "odp:bbox": [
+        -75.274214,
+        39.878888,
+        -74.958785,
+        40.135261
+      ],
+      "odp:content_hash": "433036300849028883090374:47234",
       "odp:repaired_geometries": 0,
-      "odp:null_geometries": 189,
-      "file:size": 5519753,
-      "file:checksum": "12204ef409c1c0f9cb53baac596386c7199401a3e1080171a8d80c9570a5518589ae"
+      "odp:null_geometries": 188,
+      "odp:emptied_geometries": 0,
+      "file:size": 5518755,
+      "file:checksum": "12207d49afd918ea488fa3b7bd799a51c4f7e76c95b3d5f5c2913f72c098d421f2d6"
     },
     "li_permits-2025": {
       "type": "application/vnd.apache.parquet",
@@ -452,15 +494,22 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/year=2025/li_permits.parquet",
-      "version": "2026-12-17",
-      "created": "2026-12-17T14:00:59Z",
-      "odp:source_updated": "2026-12-16T21:27:02Z",
+      "version": "2026-12-24",
+      "created": "2026-12-24T14:42:23Z",
+      "odp:source_updated": "2026-12-23T21:18:15Z",
       "table:row_count": 47558,
-      "odp:content_hash": "439086208126884052213579:47558",
+      "odp:bbox": [
+        -75.27384,
+        39.878888,
+        -74.959341,
+        40.135818
+      ],
+      "odp:content_hash": "438169504891180865812655:47558",
       "odp:repaired_geometries": 0,
-      "odp:null_geometries": 192,
-      "file:size": 5497009,
-      "file:checksum": "1220e97e8e59e62a7760d1b447f943943b43bd90bb9d0cc5c30e55c39e412c30eda4"
+      "odp:null_geometries": 191,
+      "odp:emptied_geometries": 0,
+      "file:size": 5501638,
+      "file:checksum": "1220c7c03875333bae9b4841fecb6af2c1058b03f6750c5210a01d47ee8b33e4b214"
     },
     "li_permits-2026": {
       "type": "application/vnd.apache.parquet",
@@ -469,32 +518,46 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/year=2026/li_permits.parquet",
-      "version": "2026-12-17",
-      "created": "2026-12-17T14:00:59Z",
-      "odp:source_updated": "2026-12-16T22:44:50Z",
-      "table:row_count": 44371,
-      "odp:content_hash": "408416215801423687223610:44371",
+      "version": "2026-12-24",
+      "created": "2026-12-24T14:42:23Z",
+      "odp:source_updated": "2026-12-24T00:04:24Z",
+      "table:row_count": 45219,
+      "odp:bbox": [
+        -75.272998,
+        39.878888,
+        -74.959341,
+        40.135791
+      ],
+      "odp:content_hash": "416614627005870898603348:45219",
       "odp:repaired_geometries": 0,
-      "odp:null_geometries": 200,
-      "file:size": 4939935,
-      "file:checksum": "122064b0c3c43877c8f27d9b98e5c410d73f9e1781b3644e2b6706a9dcc964700826"
+      "odp:null_geometries": 203,
+      "odp:emptied_geometries": 0,
+      "file:size": 5030152,
+      "file:checksum": "1220deea6348a7d01eb9755ce53b4f2893e59c7341d2352cd22a7ad1528c4adc8724"
     },
     "li_permits-__HIVE_DEFAULT_PARTITION__": {
       "type": "application/vnd.apache.parquet",
-      "title": "L&I Building and Zoning Permits, rows with no date",
+      "title": "L&I Building and Zoning Permits, rows with no date or a date more than a month ahead",
       "roles": [
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/year=__HIVE_DEFAULT_PARTITION__/li_permits.parquet",
-      "version": "2026-12-17",
-      "created": "2026-12-17T14:00:59Z",
+      "version": "2026-12-24",
+      "created": "2026-12-24T14:42:23Z",
       "odp:source_updated": null,
-      "table:row_count": 2564,
-      "odp:content_hash": "23825953037168943731474:2564",
+      "table:row_count": 2570,
+      "odp:bbox": [
+        -75.271683,
+        39.892387,
+        -74.969757,
+        40.131284
+      ],
+      "odp:content_hash": "23550925908916499031331:2570",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 7,
-      "file:size": 449557,
-      "file:checksum": "122085339443bc719b037958ffef4f4ce6a65f02ec73c895c146a279a8ca1b75e595"
+      "odp:emptied_geometries": 0,
+      "file:size": 450350,
+      "file:checksum": "12208dd72b2b19d85969557bbbcaeeacdf8589d61e18dc3014796c1cede2523ad67c"
     },
     "thumbnail": {
       "href": "./li_permits.thumb.jpg",
@@ -505,6 +568,159 @@
       "file:size": 240712,
       "file:checksum": "1220a400f1c03c76213d25f5885bb479d16be48bf63092c662e41dfbf9c8f0fb3063",
       "title": "L&I Building and Zoning Permits thumbnail"
+    },
+    "version-2019-2026-12-17": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/versions/2019/2026-12-17.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_permits-2019 as extracted on 2026-12-17",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-16T19:54:38Z",
+      "table:row_count": 63764,
+      "odp:content_hash": "588730384166278947041474:63764",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 457,
+      "file:size": 7509215,
+      "file:checksum": "12201247b2126e7fea51549e4726ca99943a15cd3072881e4b5346ac8f7552044f77"
+    },
+    "version-2020-2026-12-17": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/versions/2020/2026-12-17.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_permits-2020 as extracted on 2026-12-17",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-15T19:17:02Z",
+      "table:row_count": 43915,
+      "odp:content_hash": "404374652388299601617975:43915",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 317,
+      "file:size": 5456594,
+      "file:checksum": "122085cf2de3b966646b4f4056ac4fe531d20da1dbc9b07d3a1a462d03767918392e"
+    },
+    "version-2021-2026-12-17": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/versions/2021/2026-12-17.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_permits-2021 as extracted on 2026-12-17",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-16T22:58:25Z",
+      "table:row_count": 50617,
+      "odp:content_hash": "468178815756444663923588:50617",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 167,
+      "file:size": 6329834,
+      "file:checksum": "1220ec9c33ec5babd0db8a699da98aae3a813a39551e16756d744b091be054f23731"
+    },
+    "version-2022-2026-12-17": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/versions/2022/2026-12-17.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_permits-2022 as extracted on 2026-12-17",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-16T20:15:06Z",
+      "table:row_count": 48897,
+      "odp:content_hash": "450481258597464487234629:48897",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 173,
+      "file:size": 5860183,
+      "file:checksum": "1220615889b320294a4e9919fa7d89d859d0d1b9f05fd869636ae542ef136b784f52"
+    },
+    "version-2023-2026-12-17": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/versions/2023/2026-12-17.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_permits-2023 as extracted on 2026-12-17",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-16T20:27:26Z",
+      "table:row_count": 46274,
+      "odp:content_hash": "427828030529371267992213:46274",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 148,
+      "file:size": 5560633,
+      "file:checksum": "122087378e280b376843a895b5c4f8317ff42601faedbbacc693b12fef8a73034600"
+    },
+    "version-2024-2026-12-17": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/versions/2024/2026-12-17.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_permits-2024 as extracted on 2026-12-17",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-16T20:47:35Z",
+      "table:row_count": 47234,
+      "odp:content_hash": "435107664750450787154974:47234",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 189,
+      "file:size": 5519753,
+      "file:checksum": "12204ef409c1c0f9cb53baac596386c7199401a3e1080171a8d80c9570a5518589ae"
+    },
+    "version-2025-2026-12-17": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/versions/2025/2026-12-17.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_permits-2025 as extracted on 2026-12-17",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-16T21:27:02Z",
+      "table:row_count": 47558,
+      "odp:content_hash": "439086208126884052213579:47558",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 192,
+      "file:size": 5497009,
+      "file:checksum": "1220e97e8e59e62a7760d1b447f943943b43bd90bb9d0cc5c30e55c39e412c30eda4"
+    },
+    "version-2026-2026-12-17": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/versions/2026/2026-12-17.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_permits-2026 as extracted on 2026-12-17",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-16T22:44:50Z",
+      "table:row_count": 44371,
+      "odp:content_hash": "408416215801423687223610:44371",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 200,
+      "file:size": 4939935,
+      "file:checksum": "122064b0c3c43877c8f27d9b98e5c410d73f9e1781b3644e2b6706a9dcc964700826"
+    },
+    "version-__HIVE_DEFAULT_PARTITION__-2026-12-17": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/versions/__HIVE_DEFAULT_PARTITION__/2026-12-17.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_permits-__HIVE_DEFAULT_PARTITION__ as extracted on 2026-12-17",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": null,
+      "table:row_count": 2564,
+      "odp:content_hash": "23825953037168943731474:2564",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 7,
+      "file:size": 449557,
+      "file:checksum": "122085339443bc719b037958ffef4f4ce6a65f02ec73c895c146a279a8ca1b75e595"
     }
   },
   "partition:scheme": "hive",
@@ -529,13 +745,13 @@
   "pmtiles:layers": [
     "li_permits"
   ],
-  "version": "2026-12-17",
-  "updated": "2026-12-17T18:43:51Z",
+  "version": "2026-12-24",
+  "updated": "2026-12-24T14:42:23Z",
   "odp:source_updated": null,
   "odp:update_frequency": "daily",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-building-and-zoning-permits/",
   "partition:file_count": 21,
-  "table:row_count": 946385,
+  "table:row_count": 947239,
   "table:columns": [
     {
       "name": "cartodb_id",

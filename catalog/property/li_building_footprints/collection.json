@@ -67,8 +67,8 @@
     "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "geoparquet:geometry_type": "MultiPolygon",
-  "geoparquet:feature_count": 546333,
-  "table:row_count": 546333,
+  "geoparquet:feature_count": 546383,
+  "table:row_count": 546383,
   "table:primary_geometry": "geometry",
   "table:columns": [
     {
@@ -147,7 +147,7 @@
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
     }
   ],
-  "updated": "2026-12-17T14:00:59Z",
+  "updated": "2026-12-24T14:42:23Z",
   "pmtiles:min_zoom": 0,
   "pmtiles:max_zoom": 15,
   "pmtiles:tile_type": "mvt",
@@ -175,7 +175,7 @@
       "interval": [
         [
           "2026-12-10T05:28:14Z",
-          "2026-12-17T06:02:12Z"
+          "2026-12-22T22:46:58Z"
         ]
       ]
     }
@@ -205,15 +205,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-17",
-      "created": "2026-12-17T14:00:59Z",
-      "odp:source_updated": "2026-12-17T06:02:12Z",
-      "table:row_count": 546333,
-      "odp:content_hash": "5038719127264103142313111:546333",
+      "version": "2026-12-24",
+      "created": "2026-12-24T14:42:23Z",
+      "odp:source_updated": "2026-12-22T22:46:58Z",
+      "table:row_count": 546383,
+      "odp:content_hash": "5036303432904296581891518:546383",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 0,
-      "file:size": 103085898,
-      "file:checksum": "1220ff19874a0512a29b48b526f87b98a0e2043a5f757f03dc0f481a1882a5b6d088"
+      "odp:emptied_geometries": 0,
+      "file:size": 103076447,
+      "file:checksum": "1220ec72c5ea7bbcb7fd44f0b1176e6d66acf3b3bae56b0da91252fd08770e9a8044"
     },
     "li_building_footprints-tiles": {
       "href": "https://data.source.coop/opendataphilly/odp-portolan/property/li_building_footprints/li_building_footprints.pmtiles",
@@ -222,8 +223,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 218398298,
-      "file:checksum": "12209d17891e9bdc83a916f43093acd4ec207946cd805ff59e7feed0442a8b1175e7"
+      "file:size": 218423499,
+      "file:checksum": "122020aa9a87db753ae483e38bd3510e095134dcf0975266cb3021a2082d6c4ec9ed"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -281,10 +282,27 @@
       "odp:null_geometries": 0,
       "file:size": 103098112,
       "file:checksum": "12207cf56d3606f6fd7e97dbd27434423cbcfe42683d6d9c2f2791a997c77e09089c"
+    },
+    "version-2026-12-17": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/property/li_building_footprints/versions/2026-12-17.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_building_footprints as extracted on 2026-12-17",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-17T06:02:12Z",
+      "table:row_count": 546333,
+      "odp:content_hash": "5038719127264103142313111:546333",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 103085898,
+      "file:checksum": "1220ff19874a0512a29b48b526f87b98a0e2043a5f757f03dc0f481a1882a5b6d088"
     }
   },
-  "version": "2026-12-17",
-  "odp:source_updated": "2026-12-17T06:02:12Z",
+  "version": "2026-12-24",
+  "odp:source_updated": "2026-12-22T22:46:58Z",
   "odp:update_frequency": "weekly",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/building-footprints/"
 }
