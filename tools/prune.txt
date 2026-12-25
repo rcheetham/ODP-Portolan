@@ -64,3 +64,4 @@ public_safety/crime_incidents/versions/2023/2026-12-17.parquet
 public_safety/crime_incidents/versions/2024/2026-12-17.parquet
 public_safety/crime_incidents/versions/2025/2026-12-17-2.parquet
 public_safety/crime_incidents/versions/2026/2026-12-17-2.parquet
+public_safety/crime_incidents/versions/__HIVE_DEFAULT_PARTITION__/2026-12-17.parquet

@@ -652,23 +652,6 @@
       "file:checksum": "1220f258d029909c7a641e1494e7dcf78885e535580e26776d5ae5967b6fff595c79",
       "title": "Crime Incidents thumbnail"
     },
-    "version-__HIVE_DEFAULT_PARTITION__-2026-12-17": {
-      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/versions/__HIVE_DEFAULT_PARTITION__/2026-12-17.parquet",
-      "type": "application/vnd.apache.parquet",
-      "title": "crime_incidents-__HIVE_DEFAULT_PARTITION__ as extracted on 2026-12-17",
-      "roles": [
-        "archive"
-      ],
-      "version": "2026-12-17",
-      "created": "2026-12-17T14:00:59Z",
-      "odp:source_updated": null,
-      "table:row_count": 1,
-      "odp:content_hash": "15468555793575474104:1",
-      "odp:repaired_geometries": 0,
-      "odp:null_geometries": 1,
-      "file:size": 2258,
-      "file:checksum": "1220de5220795dd6a16539dc66af8ba1258f5e72ae75958ef1b7015ba96629ef9609"
-    },
     "version-2025-2026-12-17": {
       "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/versions/2025/2026-12-17.parquet",
       "type": "application/vnd.apache.parquet",
