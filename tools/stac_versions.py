@@ -263,6 +263,61 @@ def add_version(
     write_json(path, doc)
 
 
+def gtfs_assets(assets: dict, collection: str) -> dict[str, dict]:
+    """The current assets of a GTFS collection: the feed zip under its own
+    name, and each table under ``<coll>-<table>``."""
+    return {k: a for k, a in assets.items() if "version" in a and "archive" not in a.get("roles", [])
+            and (k == collection or (k.startswith(f"{collection}-") and a.get("type") == PARQUET))}
+
+
+def add_gtfs_version(*, catalog: Path, collection: str, version: str, feed: Path,
+                     tables: dict[str, Path], pmtiles: Path | None, public_base: str,
+                     source_updated: str | None, created: str, extra: dict,
+                     update_frequency: str, frequency_source: str) -> None:
+    """Make one GTFS release current, and archive the release before it whole.
+
+    The outgoing zip and tables move to ``versions/<version>/``, each with
+    its size, checksum and columns unchanged.
+    """
+    folder = rel(catalog, collection)
+    path = catalog / folder / "collection.json"
+    doc = json.loads(path.read_text())
+    assets = doc["assets"]
+    for key, old in gtfs_assets(assets, collection).items():
+        name = Path(old["href"]).name
+        assets[f"{ARCHIVE_PREFIX}{old['version']}-{Path(name).stem}"] = {
+            "href": f"{public_base}/{folder}/versions/{old['version']}/{name}",
+            "type": old["type"], "title": f"{name} of version {old['version']}", "roles": ["archive"],
+            **{k: old[k] for k in (*VERSION_FIELDS, "table:columns", "odp:feed_version") if k in old},
+        }
+        del assets[key]
+    common = {"version": version, "created": created, "odp:source_updated": source_updated}
+    assets[collection] = {
+        "href": f"{public_base}/{folder}/{collection}.zip", "type": "application/zip",
+        "title": "GTFS feed zip as published", "roles": ["source"],
+        **common, **extra, **file_fields(feed)}
+    bbox = None
+    for name, table in sorted(tables.items()):
+        facts = parquet_facts(table)
+        bbox = facts["bbox"] if name == "stops" else bbox
+        assets[f"{collection}-{name}"] = {
+            "href": f"{public_base}/{folder}/{name}.parquet", "type": PARQUET,
+            "title": f"{name}.txt", "roles": ["data"], **common,
+            "table:row_count": facts["rows"], "table:columns": facts["columns"], **file_fields(table)}
+    if pmtiles is not None and f"{collection}-tiles" in assets:
+        assets[f"{collection}-tiles"].update(file_fields(pmtiles))
+    if VERSION_EXT not in doc["stac_extensions"]:
+        doc["stac_extensions"].append(VERSION_EXT)
+    doc.pop("table:columns", None)  # each table asset carries its own
+    doc.update({"version": version, "updated": created, "odp:source_updated": source_updated,
+                "odp:update_frequency": update_frequency,
+                "odp:update_frequency_source": frequency_source})
+    if bbox:
+        doc["extent"]["spatial"]["bbox"] = [bbox]
+    finish(doc)
+    write_json(path, doc)
+
+
 def archive_asset(assets: dict, key: str, public_base: str, folder: str,
                   year: str | None, ext: str = ".parquet") -> None:
     """Record the current asset ``key`` as an archive asset under versions/."""

@@ -673,4 +673,41 @@ if find_spec("rasterio"):  # the refresh installs it. CI does not.
         assert "table:row_count" not in a and "table:columns" not in doc, doc
         assert -76 < doc["extent"]["spatial"]["bbox"][0][0] < -74, doc["extent"]
 
+# A GTFS release replaces every table at once, and the release before it is archived whole.
+with tempfile.TemporaryDirectory() as d:
+    tmp = Path(d)
+    coll = tmp / "catalog" / "transportation" / "g"
+    coll.mkdir(parents=True)
+    (coll / "collection.json").write_text(json.dumps({
+        "id": "g", "title": "G", "stac_extensions": [], "links": [],
+        "extent": {"spatial": {"bbox": [[0, 0, 1, 1]]}, "temporal": {"interval": [[None, None]]}},
+        "table:columns": [], "assets": {"g": {"href": "x", "type": "application/zip", "roles": ["source"]}}}))
+    feed = tmp / "g.zip"
+    feed.write_bytes(b"feed")
+    tables = {}
+    for name in ("stops", "routes"):
+        tables[name] = tmp / f"{name}.parquet"
+        pq.write_table(pa.table({f"{name[:-1]}_id": ["001"]}), tables[name])
+
+    def release(label):
+        stac.add_gtfs_version(catalog=tmp / "catalog", collection="g", version=label, feed=feed,
+                              tables=tables, pmtiles=None, public_base="https://b",
+                              source_updated=None, created=f"{label}T00:00:00Z",
+                              extra={"odp:feed_version": "v1"}, update_frequency="x",
+                              frequency_source="x")
+        return json.loads((coll / "collection.json").read_text())["assets"]
+
+    first = release("2026-01-01")
+    check(first["g-routes"]["href"] == "https://b/transportation/g/routes.parquet"
+          and first["g-routes"]["table:columns"][0]["name"] == "route_id", "GTFS table asset")
+    second = release("2026-02-01")
+    archived = {k: a["href"] for k, a in second.items() if "archive" in a["roles"]}
+    check(archived == {
+        "version-2026-01-01-g": "https://b/transportation/g/versions/2026-01-01/g.zip",
+        "version-2026-01-01-stops": "https://b/transportation/g/versions/2026-01-01/stops.parquet",
+        "version-2026-01-01-routes": "https://b/transportation/g/versions/2026-01-01/routes.parquet"},
+        f"GTFS archives the whole release: {archived}")
+    check(second["g"]["version"] == second["g-stops"]["version"] == "2026-02-01"
+          and second["version-2026-01-01-stops"]["table:columns"], "GTFS current and archived columns")
+
 print("OK: refresh contract holds")

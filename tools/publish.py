@@ -77,6 +77,7 @@ CONTENT_TYPES = {
     ".tif": "image/tiff; application=geotiff",
     ".tiff": "image/tiff; application=geotiff",
     ".laz": "application/vnd.laszip",
+    ".zip": "application/zip",
     ".xml": "application/xml",
     ".yaml": "application/yaml",
 }

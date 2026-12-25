@@ -80,6 +80,7 @@ PUBLISHABLE_SUFFIXES = {
     ".pmtiles",
     ".tif",
     ".tiff",
+    ".zip",  # the source feed of a GTFS collection
     ".laz",
 }
 

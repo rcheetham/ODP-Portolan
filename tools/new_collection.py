@@ -192,6 +192,12 @@ def collection(s: dict, topic_title: str, default_org: str) -> dict:
                                            "title": "Simple Style", "roles": ["style", "default"]}
         doc["assets"][f"{cid}-tiles"] = {"href": pm, "type": "application/vnd.pmtiles",
                                          "title": f"{cid} (vector tiles)", "roles": ["visual"]}
+    if s.get("mode") == "gtfs":
+        # The first refresh adds one data asset per table of the feed.
+        doc["assets"][cid] = {"href": f"{BASE}/{folder}/{cid}.zip", "type": "application/zip",
+                              "title": "GTFS feed zip as published", "roles": ["source"]}
+        doc["description"] += ("\n\nA GTFS feed. Each file of the feed is one Parquet table at "
+                               f"`{BASE}/{folder}/<table>.parquet`. A new release replaces every table at once.")
     if s["kind"] == "raster":
         doc["stac_extensions"] = [e for e in doc["stac_extensions"] if "/table/" not in e] + RASTER_EXT
         doc["assets"][cid] = {"href": f"{BASE}/{folder}/{cid}.tif", "type": COG, "title": s["title"],
@@ -202,6 +208,11 @@ def collection(s: dict, topic_title: str, default_org: str) -> dict:
 
 
 def versions_md(s: dict) -> str:
+    if s.get("mode") == "gtfs":
+        return ("- `<table>.parquet` holds each file of the current release, and `" + s["id"] + ".zip` is the feed zip as published. "
+                "`collection.json` names the release in `version`.\n"
+                "- A new release replaces every table at once. The tables and the zip of each earlier release stay "
+                "together at `versions/<version>/` and never change.")
     if s["kind"] == "raster":
         return (f"- `{s['id']}.tif` is the current Cloud Optimized GeoTIFF. `collection.json` names its version in `version`.\n"
                 "- Each earlier version stays at `versions/<version>.tif` and never changes. "
@@ -233,6 +244,13 @@ def readme(s: dict) -> str:
     steps = (" It writes a Cloud Optimized GeoTIFF with 512-pixel tiles, nearest-neighbour overviews, "
              "embedded statistics and a color table, in the source's own projection.") if s["kind"] == "raster" else (" It reprojects the geometry to longitude and latitude (CRS84), repairs invalid geometries, "
              "sorts the rows along a Hilbert curve, and builds vector tiles.") if s["kind"] == "layer" else ""
+    if s.get("mode") == "gtfs":
+        origin = f"GTFS feed at {s['service']}" + (f", inner zip `{s['member']}`" if s.get("member") else "")
+        steps = (" It writes each file of the feed to Parquet with every column and row. `stops` and `shapes` "
+                 "become GeoParquet points in longitude and latitude (CRS84), sorted along a Hilbert curve. "
+                 "Fields that the GTFS reference types as numbers become numbers when every value parses. "
+                 "Every other field stays text, so IDs keep their leading zeros. The vector tiles draw one "
+                 "line per `shape_id`.")
     return f"""# {s['title']}
 
 {s['description']}
@@ -243,7 +261,7 @@ Source: [{name}]({s['source_page']}) on OpenDataPhilly. OpenDataPhilly lists it 
 
 {versions_md(s)}
 
-{"`collection.json` lists the classes in `classification:classes`." if s["kind"] == "raster" else "`collection.json` lists the columns in `table:columns`."} [AGENTS.md](AGENTS.md) describes them and gives queries.
+{"`collection.json` lists the classes in `classification:classes`." if s["kind"] == "raster" else "`collection.json` lists the columns of each table in the `table:columns` of its asset." if s.get("mode") == "gtfs" else "`collection.json` lists the columns in `table:columns`."} [AGENTS.md](AGENTS.md) describes them and gives queries.
 
 ## Processing Notes
 
@@ -260,6 +278,8 @@ The scheduled refresh extracts each version from the {origin}.{steps}
 
 
 def agents(s: dict) -> str:
+    if s.get("mode") == "gtfs":
+        return agents_gtfs(s)
     if s.get("mode") == "yearly":
         return agents_yearly(s)
     if s["kind"] == "raster":
@@ -299,6 +319,57 @@ version, with its checksum and the date the publisher last edited the rows.
 The update frequency is {s['update_frequency']} ([source]({s['source_page']})). The catalog
 checks the source daily and records a new version at most every {s['min_days']} days,
 and only when the rows changed. See "Versions" in the [catalog guide](../../AGENTS.md).
+"""
+
+
+def agents_gtfs(s: dict) -> str:
+    base = f"{BASE}/{s['topic']}/{s['id']}"
+    return f"""# AGENTS.md — {s['title']}
+
+Guidance for AI agents and LLMs working with this collection.
+
+## Overview
+
+{s['description']}
+
+This is a [GTFS](https://gtfs.org/documentation/schedule/reference/) feed. Each file of
+the feed is one table. `collection.json` lists the tables as the assets
+`{s['id']}-<table>`, each with its row count and columns.
+
+## Accessing the data
+
+```sql
+INSTALL httpfs; LOAD httpfs;
+
+SELECT * FROM read_parquet('{base}/routes.parquet') LIMIT 5;
+```
+
+`stops` and `shapes` have a `geometry` column of points in longitude and latitude
+(CRS84). They keep their latitude and longitude columns.
+
+## Joins
+
+The [GTFS reference](https://gtfs.org/documentation/schedule/reference/) defines these keys:
+
+| From | To | Key |
+|---|---|---|
+| `routes` | `agency` | `agency_id` |
+| `trips` | `routes` | `route_id` |
+| `trips` | `calendar`, `calendar_dates` | `service_id` |
+| `trips` | `shapes` | `shape_id` |
+| `stop_times` | `trips` | `trip_id` |
+| `stop_times` | `stops` | `stop_id` |
+| `stops` | `stops` | `parent_station` to `stop_id` |
+
+A join is valid only inside one release. Do not join a current table to an
+archived one: the feed reuses and changes IDs from one release to the next.
+
+## Versions
+
+The current release is at `<table>.parquet`. Each earlier release stays, every table
+and the feed zip together, at `versions/<version>/<table>.parquet` and never changes.
+The catalog checks the feed daily and records a new version only when a file of
+the feed changed. See "Versions" in the [catalog guide](../../AGENTS.md).
 """
 
 
@@ -464,6 +535,8 @@ def check(spec: list[dict], sources: dict) -> None:
         missing = [k for k in REQUIRED if k not in s]
         if s.get("kind") == "layer" and s.get("geometry") not in COLORS:
             missing.append("geometry")
+        if s.get("mode") == "gtfs" and (s.get("kind") != "layer" or s.get("geometry") != "line"):
+            missing.append("kind layer and geometry line (a GTFS collection tiles its shapes)")
         if s.get("mode") == "yearly" and not s.get("date_col"):
             missing.append("date_col (yearly needs a date_col)")
         if s.get("mode") == "yearly" and s.get("source") != "carto" and s.get("kind") != "table":
@@ -515,7 +588,7 @@ def main() -> int:
         if s.get("source") == "file":
             entry.update(source="file", url=entry.pop("service"))
         for key in ("edit_col", "mode", "date_col", "layer", "geojson", "jkan_match",
-                    "crs", "member", "sheet", "envelope", "server", "classes"):
+                    "crs", "member", "sheet", "envelope", "server", "classes", "thumbnail"):
             if key in s:
                 entry[key] = s[key]
         sources["collections"][s["id"]] = entry

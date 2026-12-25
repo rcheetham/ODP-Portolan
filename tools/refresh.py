@@ -54,6 +54,7 @@ import arcgis  # noqa: E402
 import check_styles  # noqa: E402
 import check_sync  # noqa: E402
 import extract as extractor  # noqa: E402
+import gtfs  # noqa: E402
 import stac_versions as stac  # noqa: E402
 from publish import ROOT, load_config  # noqa: E402
 
@@ -260,7 +261,7 @@ def assert_in_sync(ctx: Context, collection: str) -> None:
 
 
 def archive_current(ctx: Context, collection: str, asset: dict,
-                    year: str | None = None) -> Path:
+                    year: str | None = None, out: Path | None = None) -> Path:
     """Stage the outgoing current file as ``versions/<version>.parquet``.
 
     The bytes come from the public URL and must match the checksum the
@@ -268,7 +269,7 @@ def archive_current(ctx: Context, collection: str, asset: dict,
     """
     label = asset["version"]
     ext = Path(asset["href"]).suffix
-    out = stac.archive_path(ctx.data, stac.rel(ctx.catalog, collection), label, year, ext)
+    out = out or stac.archive_path(ctx.data, stac.rel(ctx.catalog, collection), label, year, ext)
     if not out.exists():
         download(asset["href"], out)
     if stac.multihash(out) != asset["file:checksum"]:
@@ -327,6 +328,50 @@ def refresh_one(ctx: Context, collection: str, probe: arcgis.SourceState,
     )
     state.pop(collection, None)
     return f"version {label}: " + ("COG" if ext == ".tif" else f"{result.rows} rows")
+
+
+def refresh_gtfs(ctx: Context, collection: str, probe: arcgis.SourceState,
+                 state: dict) -> str:
+    """refresh_one for a GTFS feed: every table of a release at once."""
+    entry = ctx.sources["collections"][collection]
+    assert_in_sync(ctx, collection)
+    folder = stac.rel(ctx.catalog, collection)
+    held = stac.gtfs_assets(stac.load(ctx.catalog, collection)["assets"], collection)
+    now = held.get(collection)
+    with tempfile.TemporaryDirectory(prefix=f"refresh-{collection}-") as tmp:
+        tmp = Path(tmp)
+        feed = gtfs.feed_zip(extractor.fetch(arcgis.file_url(entry), tmp), entry.get("member"),
+                             tmp / f"{collection}.zip")
+        digest = gtfs.content_hash(feed)
+        if now and digest == now.get("odp:content_hash"):
+            state[collection] = {"source_updated": probe.data_last_edit, "checked": ctx.stamp}
+            return f"feed unchanged since version {now['version']}"
+        tables = gtfs.convert(feed, tmp / "tables")
+        gone = sorted(k[len(collection) + 1:] for k in held if k != collection
+                      and k[len(collection) + 1:] not in tables)
+        if gone:
+            raise RuntimeError(f"{collection}: the new release drops {', '.join(gone)}. "
+                               "Decide by hand how the archive handles a table that ends.")
+        for asset in held.values():
+            name = Path(asset["href"]).name
+            archive_current(ctx, collection, asset,
+                            out=ctx.data / folder / "versions" / asset["version"] / name)
+        label = stac.next_version(ctx.catalog, collection, ctx.stamp[:10])
+        staged = ctx.data / folder
+        staged.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(feed, staged / feed.name)
+        for name, table in tables.items():
+            shutil.copyfile(table, staged / table.name)
+        pmtiles = staged / f"{collection}.pmtiles"
+        make_pmtiles(gtfs.lines(tables, tmp / "lines.parquet"), pmtiles, collection)
+        stac.add_gtfs_version(
+            catalog=ctx.catalog, collection=collection, version=label, feed=staged / feed.name,
+            tables={n: staged / t.name for n, t in tables.items()}, pmtiles=pmtiles,
+            public_base=ctx.public_base, source_updated=probe.data_last_edit, created=ctx.stamp,
+            extra={"odp:content_hash": digest, "odp:feed_version": gtfs.feed_version(feed)},
+            update_frequency=entry["update_frequency"], frequency_source=entry["frequency_source"])
+    state.pop(collection, None)
+    return f"version {label}: {len(tables)} tables"
 
 
 def refresh_years(ctx: Context, collection: str, probe: arcgis.SourceState,
@@ -465,7 +510,8 @@ def guarded(ctx: Context, collection: str, probe, state: dict) -> dict:
         if staged.exists():
             shutil.copytree(staged, saved_data)
         try:
-            run = refresh_years if probe.years is not None else refresh_one
+            run = (refresh_gtfs if ctx.sources["collections"][collection].get("mode") == "gtfs"
+                   else refresh_years if probe.years is not None else refresh_one)
             return {"status": "ok", "detail": run(ctx, collection, probe, state)}
         except Exception as exc:  # noqa: BLE001 - report, roll back, go on
             shutil.rmtree(folder)
