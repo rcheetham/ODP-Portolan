@@ -48,7 +48,7 @@
       "interval": [
         [
           "2026-12-10T15:47:44Z",
-          "2026-12-17T15:47:42Z"
+          "2026-12-24T15:47:31Z"
         ]
       ]
     }
@@ -110,16 +110,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-18",
-      "created": "2026-12-18T13:42:21Z",
-      "odp:source_updated": "2026-12-17T15:47:42Z",
+      "version": "2026-12-25",
+      "created": "2026-12-25T14:35:22Z",
+      "odp:source_updated": "2026-12-24T15:47:31Z",
       "table:row_count": 403,
-      "odp:content_hash": "3606914898022016288204:403",
+      "odp:content_hash": "3758873680834380839148:403",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 0,
       "odp:emptied_geometries": 0,
-      "file:size": 22294,
-      "file:checksum": "1220187f387a0c19f3284b7eba9c8aa788cf6376a10d82bacacc79251d70cb2ae2e7"
+      "file:size": 22418,
+      "file:checksum": "12201d8a408b5086571d94b6411f5cc911f07d7421fc46c7e8bfaa1584e569852240"
     },
     "documentation": {
       "href": "./README.md",
@@ -144,11 +144,29 @@
       "odp:null_geometries": 0,
       "file:size": 22380,
       "file:checksum": "12206ea837ac0b0e678b931b40c67318f2a0759460257c9751b287ce67742f83d5d2"
+    },
+    "version-2026-12-18": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/property/real_estate_tax_balances_census_tract/versions/2026-12-18.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "real_estate_tax_balances_census_tract as extracted on 2026-12-18",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T13:42:21Z",
+      "odp:source_updated": "2026-12-17T15:47:42Z",
+      "table:row_count": 403,
+      "odp:content_hash": "3606914898022016288204:403",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 22294,
+      "file:checksum": "1220187f387a0c19f3284b7eba9c8aa788cf6376a10d82bacacc79251d70cb2ae2e7"
     }
   },
-  "version": "2026-12-18",
-  "updated": "2026-12-18T13:42:21Z",
-  "odp:source_updated": "2026-12-17T15:47:42Z",
+  "version": "2026-12-25",
+  "updated": "2026-12-25T14:35:22Z",
+  "odp:source_updated": "2026-12-24T15:47:31Z",
   "odp:update_frequency": "unstated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/real-estate-tax-balances/",
   "table:row_count": 403,

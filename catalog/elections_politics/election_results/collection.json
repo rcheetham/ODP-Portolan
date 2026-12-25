@@ -48,7 +48,7 @@
       "interval": [
         [
           "2024-12-20T16:33:07Z",
-          "2026-12-18T01:14:58Z"
+          "2026-12-23T13:32:24Z"
         ]
       ]
     }
@@ -315,6 +315,24 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/election_results/year=2024/election_results.parquet",
+      "version": "2026-12-25",
+      "created": "2026-12-25T14:35:22Z",
+      "odp:source_updated": "2026-12-23T13:32:24Z",
+      "table:row_count": 524582,
+      "odp:content_hash": "4847110708480643835081359:524582",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 2797158,
+      "file:checksum": "12206c07ecd97b7b9336da6ab4b3aab6a0a1ccb16267afdb26eb35fc15c2eb477b65"
+    },
+    "version-2024-2026-12-18": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/election_results/versions/2024/2026-12-18.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "election_results-2024 as extracted on 2026-12-18",
+      "roles": [
+        "archive"
+      ],
       "version": "2026-12-18",
       "created": "2026-12-18T01:14:58Z",
       "odp:source_updated": "2024-12-20T16:33:07Z",
@@ -325,6 +343,24 @@
       "odp:emptied_geometries": 0,
       "file:size": 2797128,
       "file:checksum": "122077807894fe1d6c1be78a6339d2dd722f363ba4e7e1850b6378e618c4f1bbd4f4"
+    },
+    "election_results-2025": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Election Results, 2025",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/election_results/year=2025/election_results.parquet",
+      "version": "2026-12-25",
+      "created": "2026-12-25T14:35:22Z",
+      "odp:source_updated": "2026-12-23T13:32:24Z",
+      "table:row_count": 131131,
+      "odp:content_hash": "1210326150960959238283545:131131",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 1094480,
+      "file:checksum": "12203d475ceb159ba07ea3c2ad7889580c9b0aeaf6676199f4f0d79ecc3d3cfd95e6"
     }
   },
   "partition:scheme": "hive",
@@ -345,9 +381,9 @@
       "region": "us-west-2"
     }
   },
-  "version": "2026-12-18",
-  "updated": "2026-12-18T01:14:58Z",
-  "odp:source_updated": "2024-12-20T16:33:07Z",
+  "version": "2026-12-25",
+  "updated": "2026-12-25T14:35:22Z",
+  "odp:source_updated": "2026-12-23T13:32:24Z",
   "odp:update_frequency": "as needed",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/election-results/",
   "table:columns": [
@@ -436,6 +472,6 @@
       "type": "int32"
     }
   ],
-  "partition:file_count": 12,
-  "table:row_count": 5508533
+  "partition:file_count": 13,
+  "table:row_count": 5639664
 }

@@ -49,7 +49,7 @@
       "interval": [
         [
           "2026-12-17T14:00:59Z",
-          "2026-12-17T21:04:28Z"
+          "2026-12-25T14:35:22Z"
         ]
       ]
     }
@@ -128,8 +128,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 13294774,
-      "file:checksum": "122082a1a61ff5073b88151730963aa5065120487f66f9a81dd2becc4364991d6012"
+      "file:size": 13453385,
+      "file:checksum": "1220cc61536db2f3ae94debf0248d27cce9ede1d402d46181ab680a0c880d8584390"
     },
     "documentation": {
       "href": "./README.md",
@@ -601,8 +601,8 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/year=2025/crime_incidents.parquet",
-      "version": "2026-12-17-2",
-      "created": "2026-12-17T19:02:02Z",
+      "version": "2026-12-25",
+      "created": "2026-12-25T14:35:22Z",
       "odp:source_updated": null,
       "table:row_count": 152555,
       "odp:bbox": [
@@ -611,12 +611,12 @@
         -74.957585,
         40.137177
       ],
-      "odp:content_hash": "1410762791847896539661771:152555",
+      "odp:content_hash": "1409266738209675493748459:152555",
       "odp:repaired_geometries": 0,
-      "odp:null_geometries": 3826,
+      "odp:null_geometries": 3718,
       "odp:emptied_geometries": 13,
-      "file:size": 6947622,
-      "file:checksum": "12204b76df976e80a3ed442c53f0ecd9d86617c865ec2dfab01db0f9cc698ffd5a45"
+      "file:size": 6957466,
+      "file:checksum": "1220bd305bb9f8b3a0af0bce88e818f12162bc8bb56ea060a351e54fb88b556cb071"
     },
     "crime_incidents-2026": {
       "type": "application/vnd.apache.parquet",
@@ -625,22 +625,22 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/year=2026/crime_incidents.parquet",
-      "version": "2026-12-17-2",
-      "created": "2026-12-17T19:02:02Z",
+      "version": "2026-12-25",
+      "created": "2026-12-25T14:35:22Z",
       "odp:source_updated": null,
-      "table:row_count": 147369,
+      "table:row_count": 150300,
       "odp:bbox": [
         -75.274312,
         39.875384,
         -74.957585,
         40.136341
       ],
-      "odp:content_hash": "1356285664996830895230173:147369",
+      "odp:content_hash": "1385180137600934153967741:150300",
       "odp:repaired_geometries": 0,
-      "odp:null_geometries": 273,
+      "odp:null_geometries": 240,
       "odp:emptied_geometries": 9,
-      "file:size": 6896036,
-      "file:checksum": "122038962df77ea7e44b2bd4dc8a85ed2ca563181d3f7247478b0bb20b2a4491e128"
+      "file:size": 7025158,
+      "file:checksum": "12201f638d3a457a96d9729e180c72ae3c70787a7aa6a5f10b628afa46a9f0d2941a"
     },
     "thumbnail": {
       "href": "./crime_incidents.thumb.jpg",
@@ -1025,6 +1025,54 @@
       "odp:null_geometries": 6744,
       "file:size": 7561466,
       "file:checksum": "1220f60288475860766d91a578aa13b98f52f68fa321fecbd88306d323733709cd89"
+    },
+    "version-2025-2026-12-17-2": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/versions/2025/2026-12-17-2.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "crime_incidents-2025 as extracted on 2026-12-17-2",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-17-2",
+      "created": "2026-12-17T19:02:02Z",
+      "odp:source_updated": null,
+      "table:row_count": 152555,
+      "odp:content_hash": "1410762791847896539661771:152555",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 3826,
+      "odp:emptied_geometries": 13,
+      "odp:bbox": [
+        -75.274212,
+        39.876875,
+        -74.957585,
+        40.137177
+      ],
+      "file:size": 6947622,
+      "file:checksum": "12204b76df976e80a3ed442c53f0ecd9d86617c865ec2dfab01db0f9cc698ffd5a45"
+    },
+    "version-2026-2026-12-17-2": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/versions/2026/2026-12-17-2.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "crime_incidents-2026 as extracted on 2026-12-17-2",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-17-2",
+      "created": "2026-12-17T19:02:02Z",
+      "odp:source_updated": null,
+      "table:row_count": 147369,
+      "odp:content_hash": "1356285664996830895230173:147369",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 273,
+      "odp:emptied_geometries": 9,
+      "odp:bbox": [
+        -75.274312,
+        39.875384,
+        -74.957585,
+        40.136341
+      ],
+      "file:size": 6896036,
+      "file:checksum": "122038962df77ea7e44b2bd4dc8a85ed2ca563181d3f7247478b0bb20b2a4491e128"
     }
   },
   "partition:scheme": "hive",
@@ -1049,13 +1097,13 @@
   "pmtiles:layers": [
     "crime_incidents"
   ],
-  "version": "2026-12-17-3",
-  "updated": "2026-12-17T21:04:28Z",
+  "version": "2026-12-25",
+  "updated": "2026-12-25T14:35:22Z",
   "odp:source_updated": null,
   "odp:update_frequency": "daily",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/crime-incidents/",
   "partition:file_count": 21,
-  "table:row_count": 3636120,
+  "table:row_count": 3639051,
   "table:columns": [
     {
       "name": "cartodb_id",

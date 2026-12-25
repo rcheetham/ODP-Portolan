@@ -47,7 +47,7 @@
       "interval": [
         [
           "2026-12-10T12:52:49Z",
-          "2026-12-18T12:53:21Z"
+          "2026-12-25T12:47:54Z"
         ]
       ]
     }
@@ -109,16 +109,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-18",
-      "created": "2026-12-18T13:42:21Z",
-      "odp:source_updated": "2026-12-18T12:53:21Z",
-      "table:row_count": 585754,
-      "odp:content_hash": "5403329421694932853133907:585754",
+      "version": "2026-12-25",
+      "created": "2026-12-25T14:35:22Z",
+      "odp:source_updated": "2026-12-25T12:47:54Z",
+      "table:row_count": 585768,
+      "odp:content_hash": "5399887434380404438749940:585768",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 0,
       "odp:emptied_geometries": 0,
-      "file:size": 15909601,
-      "file:checksum": "1220f2f24e03e54b8cb9cab79a996eaa65d00c4aa9780de310135e10e57332681635"
+      "file:size": 15913912,
+      "file:checksum": "122083f2662a6a5f27ece954819c58db758969e4761dfac0c1fc7ea88d811d20bdd9"
     },
     "documentation": {
       "href": "./README.md",
@@ -143,14 +143,32 @@
       "odp:null_geometries": 0,
       "file:size": 15888033,
       "file:checksum": "12203e1156019660bfc7ccfcf8cec321de33c5d282bcdbf3e77676e7697a951975ee"
+    },
+    "version-2026-12-18": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/health_human_services/lhhp_lead_certifications/versions/2026-12-18.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "lhhp_lead_certifications as extracted on 2026-12-18",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T13:42:21Z",
+      "odp:source_updated": "2026-12-18T12:53:21Z",
+      "table:row_count": 585754,
+      "odp:content_hash": "5403329421694932853133907:585754",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 15909601,
+      "file:checksum": "1220f2f24e03e54b8cb9cab79a996eaa65d00c4aa9780de310135e10e57332681635"
     }
   },
-  "version": "2026-12-18",
-  "updated": "2026-12-18T13:42:21Z",
-  "odp:source_updated": "2026-12-18T12:53:21Z",
+  "version": "2026-12-25",
+  "updated": "2026-12-25T14:35:22Z",
+  "odp:source_updated": "2026-12-25T12:47:54Z",
   "odp:update_frequency": "unstated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/lead-paint-certs/",
-  "table:row_count": 585754,
+  "table:row_count": 585768,
   "table:columns": [
     {
       "name": "opa_account",
