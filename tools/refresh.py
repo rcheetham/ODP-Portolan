@@ -55,6 +55,7 @@ import check_styles  # noqa: E402
 import check_sync  # noqa: E402
 import extract as extractor  # noqa: E402
 import gtfs  # noqa: E402
+import history  # noqa: E402
 import stac_versions as stac  # noqa: E402
 from publish import ROOT, load_config  # noqa: E402
 
@@ -376,6 +377,47 @@ def refresh_gtfs(ctx: Context, collection: str, probe: arcgis.SourceState,
     return f"version {label}: {len(tables)} tables"
 
 
+def refresh_history(ctx: Context, collection: str, probe, state: dict) -> str:
+    """Archive each edition in tools/history/<coll>.json that the archive lacks."""
+    import copy
+
+    assert_in_sync(ctx, collection)
+    folder = stac.rel(ctx.catalog, collection)
+    now = stac.current(ctx.catalog, collection)
+    if now is None:
+        raise RuntimeError(f"{collection}: a backfill needs a current version as its template")
+    held = set(stac.versions(ctx.catalog, collection))
+    done = []
+    with tempfile.TemporaryDirectory(prefix=f"history-{collection}-") as tmp:
+        tmp = Path(tmp)
+        template = ctx.data / folder / f"{collection}.parquet"  # staged by this run's refresh
+        if not template.exists():
+            template = archive_current(ctx, collection, now, out=tmp / "template.parquet")
+        for edition in history.editions(collection):
+            version = edition["version"]
+            if version in held:
+                continue
+            sources = copy.deepcopy(ctx.sources)
+            sources["collections"][collection].update(
+                {k: v for k, v in edition.items() if k not in ("version", "label", "rename")})
+            raw = tmp / f"{version}.raw.parquet"
+            result = extractor.extract(collection, raw, sources)
+            out = stac.archive_path(ctx.data, folder, version)
+            report = history.conform(raw, template, out, edition.get("rename", {}))
+            stac.add_archive(catalog=ctx.catalog, collection=collection, version=version,
+                             parquet=out, public_base=ctx.public_base, created=ctx.stamp,
+                             label=edition["label"],
+                             extra={"odp:content_hash": extractor.content_hash(out),
+                                    "odp:repaired_geometries": result.repaired,
+                                    "odp:null_geometries": result.null_geometries,
+                                    "odp:emptied_geometries": result.emptied_geometries})
+            print(f"     {collection:24} {version}: {result.rows} rows; empty "
+                  f"{', '.join(report['blank']) or 'none'}; dropped "
+                  f"{', '.join(report['dropped']) or 'none'}", flush=True)
+            done.append(version)
+    return f"archived {len(done)} edition(s): {', '.join(done) or 'none new'}"
+
+
 def refresh_years(ctx: Context, collection: str, probe: arcgis.SourceState,
                   state: dict) -> str:
     """refresh_one for a yearly collection: one file per changed year."""
@@ -503,7 +545,7 @@ class StyleError(Exception):
         self.problems = problems
 
 
-def guarded(ctx: Context, collection: str, probe, state: dict) -> dict:
+def guarded(ctx: Context, collection: str, probe, state: dict, run=None) -> dict:
     """refresh_one, with the collection rolled back if it raises."""
     folder = ctx.catalog / stac.rel(ctx.catalog, collection)
     staged = ctx.data / stac.rel(ctx.catalog, collection)
@@ -514,8 +556,8 @@ def guarded(ctx: Context, collection: str, probe, state: dict) -> dict:
         if staged.exists():
             shutil.copytree(staged, saved_data)
         try:
-            run = (refresh_gtfs if ctx.sources["collections"][collection].get("mode") == "gtfs"
-                   else refresh_years if probe.years is not None else refresh_one)
+            run = run or (refresh_gtfs if ctx.sources["collections"][collection].get("mode") == "gtfs"
+                          else refresh_years if probe.years is not None else refresh_one)
             return {"status": "ok", "detail": run(ctx, collection, probe, state)}
         except Exception as exc:  # noqa: BLE001 - report, roll back, go on
             shutil.rmtree(folder)
@@ -538,6 +580,9 @@ def main() -> int:
     parser.add_argument("--retile", action="store_true",
                         help="rebuild the tiles of point layers from the published data; "
                              "no probe and no extract")
+    parser.add_argument("--backfill", action="store_true",
+                        help="after the refresh, archive the editions in tools/history/ "
+                             "that each collection lacks")
     parser.add_argument("--report", type=Path,
                         help="write the outcome per collection as JSON")
     args = parser.parse_args()
@@ -589,6 +634,17 @@ def main() -> int:
         report[name] = guarded(ctx, name, probe, state)
         print(f"     {name:24} {report[name]['status']}: "
               f"{report[name]['detail'].splitlines()[0]}", flush=True)
+
+    for name in names if args.backfill and not args.dry_run else []:
+        if history.editions(name) is None or report.get(name, {}).get("status") in ("style", "error"):
+            continue
+        result = guarded(ctx, name, None, state, run=refresh_history)
+        if result["status"] != "ok" or name not in report:
+            report[name] = result
+        else:
+            report[name]["detail"] += f"; {result['detail']}"
+        print(f"     {name:24} backfill {result['status']}: "
+              f"{result['detail'].splitlines()[-1]}", flush=True)
 
     if not args.dry_run:
         save_state(state)

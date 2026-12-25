@@ -1,0 +1,54 @@
+{
+  "type": "Catalog",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+  ],
+  "id": "education",
+  "title": "Education",
+  "description": "School District of Philadelphia catchment areas and school data. Mirrored from [Education](https://opendataphilly.org/categories/education/) on OpenDataPhilly. Read the [AGENTS.md](https://data.source.coop/opendataphilly/odp-portolan/education/AGENTS.md) agent guide before you query.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Education README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Education agent guide"
+    },
+    {
+      "rel": "child",
+      "href": "./sdp_catchments_es/collection.json",
+      "type": "application/json",
+      "title": "Public School Catchment Areas, Elementary School"
+    },
+    {
+      "rel": "child",
+      "href": "./sdp_catchments_ms/collection.json",
+      "type": "application/json",
+      "title": "Public School Catchment Areas, Middle School"
+    },
+    {
+      "rel": "child",
+      "href": "./sdp_catchments_hs/collection.json",
+      "type": "application/json",
+      "title": "Public School Catchment Areas, High School"
+    }
+  ]
+}

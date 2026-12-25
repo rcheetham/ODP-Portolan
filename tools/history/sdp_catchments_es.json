@@ -1,0 +1,93 @@
+{
+ "editions": [
+  {
+   "version": "2012-07",
+   "label": "school year 2012-13",
+   "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_Catchment/SDP_Catchment_1213.zip",
+   "member": "Catchment_ES_2012.shp",
+   "rename": {
+    "ES_Gr": "ES_Grade",
+    "MS_Gr": "MS_Grade",
+    "HS_Gr": "HS_Grade"
+   }
+  },
+  {
+   "version": "2013-07",
+   "label": "school year 2013-14",
+   "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_Catchment/SDP_Catchment_1314.zip",
+   "member": "Catchment_ES_2013.shp"
+  },
+  {
+   "version": "2014-07",
+   "label": "school year 2014-15",
+   "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_Catchment/SDP_Catchment_1415.zip",
+   "member": "Catchment_ES_2014.shp"
+  },
+  {
+   "version": "2015-07",
+   "label": "school year 2015-16",
+   "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_Catchment/SDP_Catchment_1516.zip",
+   "member": "Catchment_ES_2015.shp"
+  },
+  {
+   "version": "2016-07",
+   "label": "school year 2016-17",
+   "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_Catchment/SDP_Catchment_1617.zip",
+   "member": "Catchment_ES_2016.shp"
+  },
+  {
+   "version": "2017-07",
+   "label": "school year 2017-18",
+   "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_Catchment/SDP_Catchment_1718.zip",
+   "member": "Catchment_ES_2017.shp"
+  },
+  {
+   "version": "2018-07",
+   "label": "school year 2018-19",
+   "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_Catchment/SDP_Catchment_1819.zip",
+   "member": "Catchment_ES_2018.shp"
+  },
+  {
+   "version": "2019-07",
+   "label": "school year 2019-20",
+   "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_Catchment/SDP_Catchment_1920.zip",
+   "member": "Catchment_ES_2019.shp"
+  },
+  {
+   "version": "2020-07",
+   "label": "school year 2020-21",
+   "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_Catchment/SDP_Catchment_2021.zip",
+   "member": "Catchment_ES_2020.shp"
+  },
+  {
+   "version": "2021-07",
+   "label": "school year 2021-22",
+   "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_Catchment/SDP_Catchment_2122.zip",
+   "member": "Catchment_ES_2021.shp"
+  },
+  {
+   "version": "2022-07",
+   "label": "school year 2022-23",
+   "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_Catchment/SDP_Catchment_2223.zip",
+   "member": "Catchments2022.shp"
+  },
+  {
+   "version": "2023-07",
+   "label": "school year 2023-24",
+   "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_Catchment/SDP_Catchment_2324.zip",
+   "member": "Catchments_ES_2023.shp"
+  },
+  {
+   "version": "2024-07",
+   "label": "school year 2024-25",
+   "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_Catchment/SDP_Catchment_2425.zip",
+   "member": "Catchments_ES_2024.shp"
+  },
+  {
+   "version": "2025-07",
+   "label": "school year 2025-26",
+   "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_Catchment/SDP_Catchment_2526.zip",
+   "member": "Catchments_ES_2025.shp"
+  }
+ ]
+}

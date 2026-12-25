@@ -309,6 +309,12 @@ def unzip_shapefile(src: Path, workdir: Path, member: str | None, crs: str | Non
     folder = workdir / "unzipped"
     with zipfile.ZipFile(src) as archive:
         archive.extractall(folder)
+    # Some publishers zip a zip for each layer. Open those too.
+    while inner := sorted(folder.rglob("*.zip")):
+        for z in inner:
+            with zipfile.ZipFile(z) as archive:
+                archive.extractall(z.with_suffix(""))
+            z.unlink()
     shapes = sorted(folder.rglob("*.shp"))
     gdbs = sorted(folder.rglob("*.gdb"))
     if not shapes and len(gdbs) == 1:

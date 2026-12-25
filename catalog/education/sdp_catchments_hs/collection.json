@@ -1,0 +1,143 @@
+{
+  "type": "Collection",
+  "id": "sdp_catchments_hs",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "Public School Catchment Areas, High School",
+  "description": "Catchment areas of the School District of Philadelphia's high schools for the current school year. A catchment is the area whose students the school serves by address.\n\nSource: [Public School Catchment Areas, High School](https://opendataphilly.org/datasets/sdp-school-catchment-areas/) on OpenDataPhilly.",
+  "keywords": [
+    "Education"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "School District of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.philasd.org/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Education"
+    },
+    {
+      "rel": "license",
+      "href": "https://cdn.philasd.org/offices/performance/Open_Data/School-District-Data-Sets-Terms-of-Use.pdf",
+      "title": "School District of Philadelphia Data Terms of Use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_Catchment/SDP_Catchment_2627.zip",
+      "type": "text/html",
+      "title": "Source zipped shapefile"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/sdp-school-catchment-areas/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_catchments_hs/sdp_catchments_hs.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "sdp_catchments_hs"
+      ]
+    }
+  ],
+  "assets": {
+    "sdp_catchments_hs": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_catchments_hs/sdp_catchments_hs.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Public School Catchment Areas, High School",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "sdp_catchments_hs-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_catchments_hs/sdp_catchments_hs.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "sdp_catchments_hs (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "sdp_catchments_hs"
+  ]
+}

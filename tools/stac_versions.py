@@ -263,6 +263,28 @@ def add_version(
     write_json(path, doc)
 
 
+def add_archive(*, catalog: Path, collection: str, version: str, parquet: Path,
+                public_base: str, created: str, label: str, extra: dict) -> None:
+    """Record an earlier edition as ``version-<version>``. The current version stays."""
+    folder = rel(catalog, collection)
+    path = catalog / folder / "collection.json"
+    doc = json.loads(path.read_text())
+    key = f"{ARCHIVE_PREFIX}{version}"
+    if key in doc["assets"]:
+        raise RuntimeError(f"{collection}: version {version} is already archived")
+    if version >= doc["version"]:
+        raise RuntimeError(f"{collection}: edition {version} is not older than "
+                           f"the current version {doc['version']}")
+    doc["assets"][key] = {
+        "href": archive_href(public_base, folder, version), "type": PARQUET,
+        "title": f"{doc['title']}, {label}", "roles": ["archive"],
+        "version": version, "created": created, "odp:source_updated": None,
+        "odp:edition": label, "table:row_count": parquet_facts(parquet)["rows"],
+        **extra, **file_fields(parquet)}
+    finish(doc)
+    write_json(path, doc)
+
+
 def gtfs_assets(assets: dict, collection: str) -> dict[str, dict]:
     """The current assets of a GTFS collection: the feed zip under its own
     name, and each table under ``<coll>-<table>``."""

@@ -225,6 +225,23 @@ history shows a better one.
 5. Run `python3 tools/profile.py <id>`. Write the field notes, the quirks,
    and the example queries into the new `AGENTS.md` from that output.
 
+## Earlier editions
+
+A collection can hold editions that were published before the mirror
+started, such as the catchment areas of earlier school years. List them,
+oldest first, in `tools/history/<coll>.json`. Then run the Refresh workflow
+with `only` set to the collection and `backfill` checked.
+
+- Each edition becomes the archived version `version-<version>` at
+  `versions/<version>.parquet`. The current version does not change.
+- The current file is the template. A template column that an edition
+  lacks is null. An edition column that the template lacks is dropped.
+- Keys other than `version`, `label` and `rename` replace the keys of the
+  `sources.json` entry for that edition, so an edition can come from another
+  URL, layer or route.
+- The run skips an edition that the archive holds already. A failed edition
+  rolls back the whole backfill of that collection.
+
 ## Numbers and dates in the documentation
 
 The READMEs and AGENTS.md files quote no numbers measured from the data. A

@@ -105,6 +105,12 @@
       "href": "./elections_politics/catalog.json",
       "type": "application/json",
       "title": "Elections / Politics"
+    },
+    {
+      "rel": "child",
+      "href": "./education/catalog.json",
+      "type": "application/json",
+      "title": "Education"
     }
   ],
   "updated": "2026-12-25T20:53:35Z"

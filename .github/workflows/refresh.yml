@@ -32,6 +32,10 @@ on:
         description: "Rebuild point layer tiles from the published data; no probe, no extract"
         type: boolean
         default: false
+      backfill:
+        description: "After the refresh, archive the editions in tools/history/ that a collection lacks"
+        type: boolean
+        default: false
       rethumb:
         description: "Re-render every layer thumbnail, such as after a basemap change"
         type: boolean
@@ -101,6 +105,7 @@ jobs:
           FORCE: ${{ inputs.force }}
           DRY_RUN: ${{ inputs.dry_run }}
           RETILE: ${{ inputs.retile }}
+          BACKFILL: ${{ inputs.backfill }}
         run: |
           mkdir -p "$PUBLISH_DATA_DIR"
           args=(--report refresh-report.json)
@@ -108,6 +113,7 @@ jobs:
           [ "$FORCE" = "true" ] && args+=(--force)
           [ "$DRY_RUN" = "true" ] && args+=(--dry-run)
           [ "$RETILE" = "true" ] && args+=(--retile)
+          [ "$BACKFILL" = "true" ] && args+=(--backfill)
           set +e
           python tools/refresh.py "${args[@]}"
           code=$?

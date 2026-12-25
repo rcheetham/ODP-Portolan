@@ -3593,6 +3593,33 @@
       "frequency_source": "https://opendataphilly.org/datasets/schools-parcels/",
       "min_days": 7
     },
+    "sdp_catchments_es": {
+      "kind": "layer",
+      "update_frequency": "yearly, for each school year (July to June)",
+      "frequency_source": "https://opendataphilly.org/datasets/sdp-school-catchment-areas/",
+      "min_days": 30,
+      "source": "file",
+      "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_Catchment/SDP_Catchment_2627.zip",
+      "member": "Catchments_ES_2026.shp"
+    },
+    "sdp_catchments_hs": {
+      "kind": "layer",
+      "update_frequency": "yearly, for each school year (July to June)",
+      "frequency_source": "https://opendataphilly.org/datasets/sdp-school-catchment-areas/",
+      "min_days": 30,
+      "source": "file",
+      "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_Catchment/SDP_Catchment_2627.zip",
+      "member": "Catchments_HS_2026.shp"
+    },
+    "sdp_catchments_ms": {
+      "kind": "layer",
+      "update_frequency": "yearly, for each school year (July to June)",
+      "frequency_source": "https://opendataphilly.org/datasets/sdp-school-catchment-areas/",
+      "min_days": 30,
+      "source": "file",
+      "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_Catchment/SDP_Catchment_2627.zip",
+      "member": "Catchments_MS_2026.shp"
+    },
     "septa_expenses": {
       "kind": "table",
       "update_frequency": "not stated",

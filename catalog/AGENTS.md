@@ -530,6 +530,9 @@ below are tables with no geometry and no PMTiles.
 | `septa_gtfs_bus` | `transportation/septa_gtfs_bus` | Line | Which SEPTA bus, trolley and Metro routes serve a stop, and when? |
 | `septa_gtfs_rail` | `transportation/septa_gtfs_rail` | Line | Which Regional Rail trains stop at a station, and when? |
 | `patco_gtfs` | `transportation/patco_gtfs` | Line | When does the PATCO train stop at each station? |
+| `sdp_catchments_es` | `education/sdp_catchments_es` | Polygon | Which elementary school serves an address? |
+| `sdp_catchments_ms` | `education/sdp_catchments_ms` | Polygon | Which middle school serves an address? |
+| `sdp_catchments_hs` | `education/sdp_catchments_hs` | Polygon | Which high school serves an address? |
 
 A collection's files sit under its path: `<path>/<collection>.parquet`.
 
