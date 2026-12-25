@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "PATCO GTFS",
   "description": "The General Transit Feed Specification (GTFS) feed for the PATCO train schedule.\n\nSource: [PATCO GTFS](https://opendataphilly.org/datasets/patco-gtfs/) on OpenDataPhilly.\n\nA GTFS feed. Each file of the feed is one Parquet table at `https://data.source.coop/opendataphilly/odp-portolan/transportation/patco_gtfs/<table>.parquet`. A new release replaces every table at once.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.167792,
+          39.833962,
+          -75.000664,
+          39.955298
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-17T15:41:52Z",
+          "2026-12-17T15:41:52Z"
         ]
       ]
     }
@@ -109,7 +110,14 @@
       "title": "GTFS feed zip as published",
       "roles": [
         "source"
-      ]
+      ],
+      "version": "2026-12-25",
+      "created": "2026-12-25T20:53:35Z",
+      "odp:source_updated": "2026-12-17T15:41:52Z",
+      "odp:content_hash": "1220cb65b5943ac08bc6224c2cc09aef17bff486cac05d6dc92766fa45e7a80dbae9",
+      "odp:feed_version": "24",
+      "file:size": 80268,
+      "file:checksum": "1220037aec9b30de5e900717c8c0cf61587ac9f82436c64f911dc5499de650bae0aa"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +134,9 @@
       "title": "patco_gtfs (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 2379,
+      "file:checksum": "1220738f5aa1ff4d1181009b78d2fa60a74b554495eae85597447ed3fca0077c1e26"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +144,609 @@
       "roles": [
         "documentation"
       ]
+    },
+    "patco_gtfs-agency": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/patco_gtfs/agency.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "agency.txt",
+      "roles": [
+        "data"
+      ],
+      "version": "2026-12-25",
+      "created": "2026-12-25T20:53:35Z",
+      "odp:source_updated": "2026-12-17T15:41:52Z",
+      "table:row_count": 1,
+      "table:columns": [
+        {
+          "name": "agency_id",
+          "type": "string"
+        },
+        {
+          "name": "agency_name",
+          "type": "string"
+        },
+        {
+          "name": "agency_url",
+          "type": "string"
+        },
+        {
+          "name": "agency_timezone",
+          "type": "string"
+        },
+        {
+          "name": "agency_lang",
+          "type": "string"
+        },
+        {
+          "name": "agency_phone",
+          "type": "string"
+        },
+        {
+          "name": "agency_fare_url",
+          "type": "string"
+        },
+        {
+          "name": "agency_email",
+          "type": "string"
+        }
+      ],
+      "file:size": 1730,
+      "file:checksum": "1220fe262691f53c7f84519521161b44c5dcdbcc69f4e008000ed3dbf114bc5bb84b"
+    },
+    "patco_gtfs-calendar": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/patco_gtfs/calendar.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "calendar.txt",
+      "roles": [
+        "data"
+      ],
+      "version": "2026-12-25",
+      "created": "2026-12-25T20:53:35Z",
+      "odp:source_updated": "2026-12-17T15:41:52Z",
+      "table:row_count": 7,
+      "table:columns": [
+        {
+          "name": "service_id",
+          "type": "string"
+        },
+        {
+          "name": "monday",
+          "type": "int64"
+        },
+        {
+          "name": "tuesday",
+          "type": "int64"
+        },
+        {
+          "name": "wednesday",
+          "type": "int64"
+        },
+        {
+          "name": "thursday",
+          "type": "int64"
+        },
+        {
+          "name": "friday",
+          "type": "int64"
+        },
+        {
+          "name": "saturday",
+          "type": "int64"
+        },
+        {
+          "name": "sunday",
+          "type": "int64"
+        },
+        {
+          "name": "start_date",
+          "type": "string"
+        },
+        {
+          "name": "end_date",
+          "type": "string"
+        }
+      ],
+      "file:size": 1573,
+      "file:checksum": "1220434e39adbe5dbf9ef5316c643082e322d250980dc9b6faefd93c71d161d64315"
+    },
+    "patco_gtfs-calendar_dates": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/patco_gtfs/calendar_dates.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "calendar_dates.txt",
+      "roles": [
+        "data"
+      ],
+      "version": "2026-12-25",
+      "created": "2026-12-25T20:53:35Z",
+      "odp:source_updated": "2026-12-17T15:41:52Z",
+      "table:row_count": 8,
+      "table:columns": [
+        {
+          "name": "service_id",
+          "type": "string"
+        },
+        {
+          "name": "date",
+          "type": "string"
+        },
+        {
+          "name": "exception_type",
+          "type": "int64"
+        }
+      ],
+      "file:size": 635,
+      "file:checksum": "12204caa0d9ea1fae42543a244ab06486f1fa3f7047a80569c4cd07f3e80e661af4a"
+    },
+    "patco_gtfs-fare_attributes": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/patco_gtfs/fare_attributes.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "fare_attributes.txt",
+      "roles": [
+        "data"
+      ],
+      "version": "2026-12-25",
+      "created": "2026-12-25T20:53:35Z",
+      "odp:source_updated": "2026-12-17T15:41:52Z",
+      "table:row_count": 7,
+      "table:columns": [
+        {
+          "name": "fare_id",
+          "type": "string"
+        },
+        {
+          "name": "price",
+          "type": "double"
+        },
+        {
+          "name": "currency_type",
+          "type": "string"
+        },
+        {
+          "name": "payment_method",
+          "type": "int64"
+        },
+        {
+          "name": "transfers",
+          "type": "int64"
+        },
+        {
+          "name": "agency_id",
+          "type": "string"
+        },
+        {
+          "name": "transfer_duration",
+          "type": "int64"
+        }
+      ],
+      "file:size": 1288,
+      "file:checksum": "1220ef40bf68126ddc955139185f86c90a67d0a7d565d6deff2ad1124bf50991e4ca"
+    },
+    "patco_gtfs-fare_rules": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/patco_gtfs/fare_rules.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "fare_rules.txt",
+      "roles": [
+        "data"
+      ],
+      "version": "2026-12-25",
+      "created": "2026-12-25T20:53:35Z",
+      "odp:source_updated": "2026-12-17T15:41:52Z",
+      "table:row_count": 33,
+      "table:columns": [
+        {
+          "name": "fare_id",
+          "type": "string"
+        },
+        {
+          "name": "route_id",
+          "type": "string"
+        },
+        {
+          "name": "origin_id",
+          "type": "string"
+        },
+        {
+          "name": "destination_id",
+          "type": "string"
+        },
+        {
+          "name": "contains_id",
+          "type": "string"
+        }
+      ],
+      "file:size": 970,
+      "file:checksum": "12200d5c81b2ac41126a9b96ca89433d43de1657a20d9ff60b17f01c4302936cc098"
+    },
+    "patco_gtfs-feed_info": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/patco_gtfs/feed_info.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "feed_info.txt",
+      "roles": [
+        "data"
+      ],
+      "version": "2026-12-25",
+      "created": "2026-12-25T20:53:35Z",
+      "odp:source_updated": "2026-12-17T15:41:52Z",
+      "table:row_count": 1,
+      "table:columns": [
+        {
+          "name": "feed_publisher_name",
+          "type": "string"
+        },
+        {
+          "name": "feed_publisher_url",
+          "type": "string"
+        },
+        {
+          "name": "feed_lang",
+          "type": "string"
+        },
+        {
+          "name": "feed_start_date",
+          "type": "string"
+        },
+        {
+          "name": "feed_end_date",
+          "type": "string"
+        },
+        {
+          "name": "feed_version",
+          "type": "string"
+        },
+        {
+          "name": "feed_contact_email",
+          "type": "string"
+        },
+        {
+          "name": "feed_contact_url",
+          "type": "string"
+        }
+      ],
+      "file:size": 1443,
+      "file:checksum": "12205795865056b3663f038eaad487ba2310b8c8d6121b9ecb23b8d2d935dbb49af1"
+    },
+    "patco_gtfs-routes": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/patco_gtfs/routes.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "routes.txt",
+      "roles": [
+        "data"
+      ],
+      "version": "2026-12-25",
+      "created": "2026-12-25T20:53:35Z",
+      "odp:source_updated": "2026-12-17T15:41:52Z",
+      "table:row_count": 1,
+      "table:columns": [
+        {
+          "name": "route_id",
+          "type": "string"
+        },
+        {
+          "name": "agency_id",
+          "type": "string"
+        },
+        {
+          "name": "route_short_name",
+          "type": "string"
+        },
+        {
+          "name": "route_long_name",
+          "type": "string"
+        },
+        {
+          "name": "route_desc",
+          "type": "string"
+        },
+        {
+          "name": "route_type",
+          "type": "int64"
+        },
+        {
+          "name": "route_url",
+          "type": "string"
+        },
+        {
+          "name": "route_color",
+          "type": "string"
+        },
+        {
+          "name": "route_text_color",
+          "type": "string"
+        },
+        {
+          "name": "route_sort_order",
+          "type": "int64"
+        },
+        {
+          "name": "continuous_pickup",
+          "type": "int64"
+        },
+        {
+          "name": "continuous_drop_off",
+          "type": "int64"
+        }
+      ],
+      "file:size": 1773,
+      "file:checksum": "122005c9e00d3369450a83e1329074afc9168c7c4abf1129241f591844f986d81c9f"
+    },
+    "patco_gtfs-shapes": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/patco_gtfs/shapes.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "shapes.txt",
+      "roles": [
+        "data"
+      ],
+      "version": "2026-12-25",
+      "created": "2026-12-25T20:53:35Z",
+      "odp:source_updated": "2026-12-17T15:41:52Z",
+      "table:row_count": 239,
+      "table:columns": [
+        {
+          "name": "shape_id",
+          "type": "string"
+        },
+        {
+          "name": "shape_pt_lat",
+          "type": "double"
+        },
+        {
+          "name": "shape_pt_lon",
+          "type": "double"
+        },
+        {
+          "name": "shape_pt_sequence",
+          "type": "int64"
+        },
+        {
+          "name": "shape_dist_traveled",
+          "type": "double"
+        },
+        {
+          "name": "geometry",
+          "type": "binary"
+        }
+      ],
+      "file:size": 9206,
+      "file:checksum": "122041d10f314fae7e18b45f356771330b22e98ca3b100a7b9dc93798c4907986cd0"
+    },
+    "patco_gtfs-stop_times": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/patco_gtfs/stop_times.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "stop_times.txt",
+      "roles": [
+        "data"
+      ],
+      "version": "2026-12-25",
+      "created": "2026-12-25T20:53:35Z",
+      "odp:source_updated": "2026-12-17T15:41:52Z",
+      "table:row_count": 12184,
+      "table:columns": [
+        {
+          "name": "trip_id",
+          "type": "string"
+        },
+        {
+          "name": "arrival_time",
+          "type": "string"
+        },
+        {
+          "name": "departure_time",
+          "type": "string"
+        },
+        {
+          "name": "stop_id",
+          "type": "string"
+        },
+        {
+          "name": "stop_sequence",
+          "type": "int64"
+        },
+        {
+          "name": "stop_headsign",
+          "type": "string"
+        },
+        {
+          "name": "pickup_type",
+          "type": "int64"
+        },
+        {
+          "name": "drop_off_type",
+          "type": "int64"
+        },
+        {
+          "name": "continuous_pickup",
+          "type": "int64"
+        },
+        {
+          "name": "continuous_drop_off",
+          "type": "int64"
+        },
+        {
+          "name": "shape_dist_traveled",
+          "type": "double"
+        },
+        {
+          "name": "timepoint",
+          "type": "int64"
+        }
+      ],
+      "file:size": 60072,
+      "file:checksum": "1220796c863d9ccd629c9e962ba3e8e1092fd23ed40cc91e8b9ef1433447ca3e0154"
+    },
+    "patco_gtfs-stops": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/patco_gtfs/stops.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "stops.txt",
+      "roles": [
+        "data"
+      ],
+      "version": "2026-12-25",
+      "created": "2026-12-25T20:53:35Z",
+      "odp:source_updated": "2026-12-17T15:41:52Z",
+      "table:row_count": 14,
+      "table:columns": [
+        {
+          "name": "stop_id",
+          "type": "string"
+        },
+        {
+          "name": "stop_code",
+          "type": "string"
+        },
+        {
+          "name": "stop_name",
+          "type": "string"
+        },
+        {
+          "name": "stop_desc",
+          "type": "string"
+        },
+        {
+          "name": "stop_lat",
+          "type": "double"
+        },
+        {
+          "name": "stop_lon",
+          "type": "double"
+        },
+        {
+          "name": "zone_id",
+          "type": "string"
+        },
+        {
+          "name": "stop_url",
+          "type": "string"
+        },
+        {
+          "name": "location_type",
+          "type": "int64"
+        },
+        {
+          "name": "parent_station",
+          "type": "string"
+        },
+        {
+          "name": "stop_timezone",
+          "type": "string"
+        },
+        {
+          "name": "wheelchair_boarding",
+          "type": "int64"
+        },
+        {
+          "name": "platform_code",
+          "type": "string"
+        },
+        {
+          "name": "geometry",
+          "type": "binary"
+        }
+      ],
+      "file:size": 3467,
+      "file:checksum": "1220e580105c9a5c3636dd752719464d91063f0dbf84dbce1afc4c6267d711d29317"
+    },
+    "patco_gtfs-transfers": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/patco_gtfs/transfers.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "transfers.txt",
+      "roles": [
+        "data"
+      ],
+      "version": "2026-12-25",
+      "created": "2026-12-25T20:53:35Z",
+      "odp:source_updated": "2026-12-17T15:41:52Z",
+      "table:row_count": 0,
+      "table:columns": [
+        {
+          "name": "from_stop_id",
+          "type": "string"
+        },
+        {
+          "name": "to_stop_id",
+          "type": "string"
+        },
+        {
+          "name": "transfer_type",
+          "type": "int64"
+        },
+        {
+          "name": "min_transfer_time",
+          "type": "int64"
+        }
+      ],
+      "file:size": 185,
+      "file:checksum": "1220a146f7f582576db65b3415258c976988303dce7498c7d0fa5334be0b49d3e52f"
+    },
+    "patco_gtfs-trips": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/patco_gtfs/trips.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "trips.txt",
+      "roles": [
+        "data"
+      ],
+      "version": "2026-12-25",
+      "created": "2026-12-25T20:53:35Z",
+      "odp:source_updated": "2026-12-17T15:41:52Z",
+      "table:row_count": 880,
+      "table:columns": [
+        {
+          "name": "route_id",
+          "type": "string"
+        },
+        {
+          "name": "service_id",
+          "type": "string"
+        },
+        {
+          "name": "trip_id",
+          "type": "string"
+        },
+        {
+          "name": "trip_headsign",
+          "type": "string"
+        },
+        {
+          "name": "direction_id",
+          "type": "int64"
+        },
+        {
+          "name": "block_id",
+          "type": "string"
+        },
+        {
+          "name": "shape_id",
+          "type": "string"
+        },
+        {
+          "name": "wheelchair_accessible",
+          "type": "int64"
+        },
+        {
+          "name": "bikes_allowed",
+          "type": "int64"
+        }
+      ],
+      "file:size": 6705,
+      "file:checksum": "12204689a27e2295459202be3416970a996cb12c6e5112f39b7cb337d17dc3ba9c6b"
+    },
+    "thumbnail": {
+      "href": "./patco_gtfs.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 174060,
+      "file:checksum": "1220351460bef77dd45ad824b5e5f50c45c516f1ad443331298f3659592a2fec5387",
+      "title": "PATCO GTFS thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "patco_gtfs"
-  ]
+  ],
+  "version": "2026-12-25",
+  "updated": "2026-12-25T20:53:35Z",
+  "odp:source_updated": "2026-12-17T15:41:52Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/patco-gtfs/"
 }

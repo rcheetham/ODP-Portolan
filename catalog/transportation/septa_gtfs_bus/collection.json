@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "SEPTA GTFS (bus, trolley and Metro)",
   "description": "SEPTA schedule and location information in GTFS format for bus, trolley and subway service. This is the bus feed of SEPTA's current production GTFS release.\n\nSource: [SEPTA GTFS](https://opendataphilly.org/datasets/septa-gtfs/) on OpenDataPhilly.\n\nA GTFS feed. Each file of the feed is one Parquet table at `https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_gtfs_bus/<table>.parquet`. A new release replaces every table at once.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.834693,
+          39.803811,
+          -74.754202,
+          40.334014
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-15T16:42:31Z",
+          "2026-12-15T16:42:31Z"
         ]
       ]
     }
@@ -109,7 +110,14 @@
       "title": "GTFS feed zip as published",
       "roles": [
         "source"
-      ]
+      ],
+      "version": "2026-12-25",
+      "created": "2026-12-25T20:53:35Z",
+      "odp:source_updated": "2026-12-15T16:42:31Z",
+      "odp:content_hash": "12208a0cc75760f02a24b63bb06549032914091cda9716da09c94cde1d086134af47",
+      "odp:feed_version": "v202612200",
+      "file:size": 25329633,
+      "file:checksum": "12207be326b60d7a3a3b98d918bf319cbc598798a7983e7b6ec0b51aba5500f62324"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +134,9 @@
       "title": "septa_gtfs_bus (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 643104,
+      "file:checksum": "12205cb6147d3c85a0e6800fcd8291ebf604fcfda85568c8f6199efda8845c70096c"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +144,893 @@
       "roles": [
         "documentation"
       ]
+    },
+    "septa_gtfs_bus-agency": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_gtfs_bus/agency.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "agency.txt",
+      "roles": [
+        "data"
+      ],
+      "version": "2026-12-25",
+      "created": "2026-12-25T20:53:35Z",
+      "odp:source_updated": "2026-12-15T16:42:31Z",
+      "table:row_count": 1,
+      "table:columns": [
+        {
+          "name": "agency_id",
+          "type": "string"
+        },
+        {
+          "name": "agency_name",
+          "type": "string"
+        },
+        {
+          "name": "agency_url",
+          "type": "string"
+        },
+        {
+          "name": "agency_timezone",
+          "type": "string"
+        },
+        {
+          "name": "agency_lang",
+          "type": "string"
+        },
+        {
+          "name": "agency_phone",
+          "type": "string"
+        },
+        {
+          "name": "agency_fare_url",
+          "type": "string"
+        }
+      ],
+      "file:size": 1215,
+      "file:checksum": "1220f5bb207c5cd5c51f2228abdd40641314e36e1296a0010cfbe1436de22e06bd34"
+    },
+    "septa_gtfs_bus-calendar": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_gtfs_bus/calendar.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "calendar.txt",
+      "roles": [
+        "data"
+      ],
+      "version": "2026-12-25",
+      "created": "2026-12-25T20:53:35Z",
+      "odp:source_updated": "2026-12-15T16:42:31Z",
+      "table:row_count": 28,
+      "table:columns": [
+        {
+          "name": "service_id",
+          "type": "string"
+        },
+        {
+          "name": "monday",
+          "type": "int64"
+        },
+        {
+          "name": "tuesday",
+          "type": "int64"
+        },
+        {
+          "name": "wednesday",
+          "type": "int64"
+        },
+        {
+          "name": "thursday",
+          "type": "int64"
+        },
+        {
+          "name": "friday",
+          "type": "int64"
+        },
+        {
+          "name": "saturday",
+          "type": "int64"
+        },
+        {
+          "name": "sunday",
+          "type": "int64"
+        },
+        {
+          "name": "start_date",
+          "type": "string"
+        },
+        {
+          "name": "end_date",
+          "type": "string"
+        }
+      ],
+      "file:size": 2326,
+      "file:checksum": "1220becdd54ab75953d92e3fec436c281e9fbdab6f72aa2cc1031fb0e41f57e43a33"
+    },
+    "septa_gtfs_bus-calendar_dates": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_gtfs_bus/calendar_dates.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "calendar_dates.txt",
+      "roles": [
+        "data"
+      ],
+      "version": "2026-12-25",
+      "created": "2026-12-25T20:53:35Z",
+      "odp:source_updated": "2026-12-15T16:42:31Z",
+      "table:row_count": 486,
+      "table:columns": [
+        {
+          "name": "service_id",
+          "type": "string"
+        },
+        {
+          "name": "date",
+          "type": "string"
+        },
+        {
+          "name": "exception_type",
+          "type": "int64"
+        }
+      ],
+      "file:size": 2039,
+      "file:checksum": "12207c94797c022c701cad2e9c73acca371eac2e1870e3a77c9886fec1e177416a9c"
+    },
+    "septa_gtfs_bus-directions": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_gtfs_bus/directions.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "directions.txt",
+      "roles": [
+        "data"
+      ],
+      "version": "2026-12-25",
+      "created": "2026-12-25T20:53:35Z",
+      "odp:source_updated": "2026-12-15T16:42:31Z",
+      "table:row_count": 327,
+      "table:columns": [
+        {
+          "name": "route_id",
+          "type": "string"
+        },
+        {
+          "name": "direction_id",
+          "type": "int64"
+        },
+        {
+          "name": "direction",
+          "type": "string"
+        },
+        {
+          "name": "direction_destination",
+          "type": "string"
+        }
+      ],
+      "file:size": 5036,
+      "file:checksum": "1220de95630a71be8b0323be7f1ae87b31355ab2a59f03e916d79865d287410f2727"
+    },
+    "septa_gtfs_bus-fare_leg_join_rules": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_gtfs_bus/fare_leg_join_rules.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "fare_leg_join_rules.txt",
+      "roles": [
+        "data"
+      ],
+      "version": "2026-12-25",
+      "created": "2026-12-25T20:53:35Z",
+      "odp:source_updated": "2026-12-15T16:42:31Z",
+      "table:row_count": 48,
+      "table:columns": [
+        {
+          "name": "from_network_id",
+          "type": "string"
+        },
+        {
+          "name": "to_network_id",
+          "type": "string"
+        },
+        {
+          "name": "from_stop_id",
+          "type": "string"
+        },
+        {
+          "name": "to_stop_id",
+          "type": "string"
+        }
+      ],
+      "file:size": 1079,
+      "file:checksum": "122035850fc6676f8329274557b9735ddafaa1a19297c177599b8e40700f1b6179b3"
+    },
+    "septa_gtfs_bus-fare_leg_rules": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_gtfs_bus/fare_leg_rules.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "fare_leg_rules.txt",
+      "roles": [
+        "data"
+      ],
+      "version": "2026-12-25",
+      "created": "2026-12-25T20:53:35Z",
+      "odp:source_updated": "2026-12-15T16:42:31Z",
+      "table:row_count": 2,
+      "table:columns": [
+        {
+          "name": "leg_group_id",
+          "type": "string"
+        },
+        {
+          "name": "network_id",
+          "type": "string"
+        },
+        {
+          "name": "fare_product_id",
+          "type": "string"
+        }
+      ],
+      "file:size": 712,
+      "file:checksum": "122011446f35cbb748cb9837622969396e2c14cc9644f32436ca23a6c4eb4207e64a"
+    },
+    "septa_gtfs_bus-fare_media": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_gtfs_bus/fare_media.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "fare_media.txt",
+      "roles": [
+        "data"
+      ],
+      "version": "2026-12-25",
+      "created": "2026-12-25T20:53:35Z",
+      "odp:source_updated": "2026-12-15T16:42:31Z",
+      "table:row_count": 4,
+      "table:columns": [
+        {
+          "name": "fare_media_id",
+          "type": "string"
+        },
+        {
+          "name": "fare_media_name",
+          "type": "string"
+        },
+        {
+          "name": "fare_media_type",
+          "type": "int64"
+        }
+      ],
+      "file:size": 622,
+      "file:checksum": "122066e9be1e24a21fa7f9e0eb7d5209f02816cbdc08cf8c7c3eeb01521dd07ea1b9"
+    },
+    "septa_gtfs_bus-fare_products": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_gtfs_bus/fare_products.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "fare_products.txt",
+      "roles": [
+        "data"
+      ],
+      "version": "2026-12-25",
+      "created": "2026-12-25T20:53:35Z",
+      "odp:source_updated": "2026-12-15T16:42:31Z",
+      "table:row_count": 4,
+      "table:columns": [
+        {
+          "name": "fare_product_id",
+          "type": "string"
+        },
+        {
+          "name": "fare_product_name",
+          "type": "string"
+        },
+        {
+          "name": "rider_category_id",
+          "type": "string"
+        },
+        {
+          "name": "amount",
+          "type": "double"
+        },
+        {
+          "name": "currency",
+          "type": "string"
+        },
+        {
+          "name": "fare_media_id",
+          "type": "string"
+        }
+      ],
+      "file:size": 1302,
+      "file:checksum": "1220c7b2842461b2cbec3c5223cb4240d1ddb229559fbcbdc3e2436f5e95f49e0a5f"
+    },
+    "septa_gtfs_bus-fare_transfer_rules": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_gtfs_bus/fare_transfer_rules.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "fare_transfer_rules.txt",
+      "roles": [
+        "data"
+      ],
+      "version": "2026-12-25",
+      "created": "2026-12-25T20:53:35Z",
+      "odp:source_updated": "2026-12-15T16:42:31Z",
+      "table:row_count": 2,
+      "table:columns": [
+        {
+          "name": "from_leg_group_id",
+          "type": "string"
+        },
+        {
+          "name": "to_leg_group_id",
+          "type": "string"
+        },
+        {
+          "name": "duration_limit",
+          "type": "int64"
+        },
+        {
+          "name": "duration_limit_type",
+          "type": "int64"
+        },
+        {
+          "name": "fare_transfer_type",
+          "type": "int64"
+        },
+        {
+          "name": "transfer_count",
+          "type": "int64"
+        }
+      ],
+      "file:size": 1180,
+      "file:checksum": "1220ba2444bbef8460a8f4a9fffe8435da635b822e8f13964cb51377040a3fc87445"
+    },
+    "septa_gtfs_bus-feed_info": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_gtfs_bus/feed_info.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "feed_info.txt",
+      "roles": [
+        "data"
+      ],
+      "version": "2026-12-25",
+      "created": "2026-12-25T20:53:35Z",
+      "odp:source_updated": "2026-12-15T16:42:31Z",
+      "table:row_count": 1,
+      "table:columns": [
+        {
+          "name": "feed_publisher_name",
+          "type": "string"
+        },
+        {
+          "name": "feed_publisher_url",
+          "type": "string"
+        },
+        {
+          "name": "feed_lang",
+          "type": "string"
+        },
+        {
+          "name": "feed_start_date",
+          "type": "string"
+        },
+        {
+          "name": "feed_end_date",
+          "type": "string"
+        },
+        {
+          "name": "feed_version",
+          "type": "string"
+        }
+      ],
+      "file:size": 997,
+      "file:checksum": "12205e2c4c21750d418df11beae5d8faa41cedb16b5493a88e9c64d6b15a47c24e61"
+    },
+    "septa_gtfs_bus-levels": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_gtfs_bus/levels.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "levels.txt",
+      "roles": [
+        "data"
+      ],
+      "version": "2026-12-25",
+      "created": "2026-12-25T20:53:35Z",
+      "odp:source_updated": "2026-12-15T16:42:31Z",
+      "table:row_count": 17,
+      "table:columns": [
+        {
+          "name": "level_id",
+          "type": "string"
+        },
+        {
+          "name": "level_index",
+          "type": "double"
+        },
+        {
+          "name": "level_name",
+          "type": "string"
+        }
+      ],
+      "file:size": 815,
+      "file:checksum": "1220d4f07c0cc5c298a8bf88429cd3a8a773723b1724fe4c34d85431172482cf9845"
+    },
+    "septa_gtfs_bus-lines": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_gtfs_bus/lines.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "lines.txt",
+      "roles": [
+        "data"
+      ],
+      "version": "2026-12-25",
+      "created": "2026-12-25T20:53:35Z",
+      "odp:source_updated": "2026-12-15T16:42:31Z",
+      "table:row_count": 155,
+      "table:columns": [
+        {
+          "name": "line_id",
+          "type": "string"
+        },
+        {
+          "name": "agency_id",
+          "type": "string"
+        },
+        {
+          "name": "line_short_name",
+          "type": "string"
+        },
+        {
+          "name": "line_long_name",
+          "type": "string"
+        },
+        {
+          "name": "line_type",
+          "type": "string"
+        },
+        {
+          "name": "line_url",
+          "type": "string"
+        },
+        {
+          "name": "line_color",
+          "type": "string"
+        },
+        {
+          "name": "line_text_color",
+          "type": "string"
+        },
+        {
+          "name": "line_sort_order",
+          "type": "string"
+        },
+        {
+          "name": "line_color_dark",
+          "type": "string"
+        },
+        {
+          "name": "line_text_color_dark",
+          "type": "string"
+        }
+      ],
+      "file:size": 3083,
+      "file:checksum": "1220d3a86443ca664538fcf053d2014b717abd1901629895351a47da5c018bad04b1"
+    },
+    "septa_gtfs_bus-pathways": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_gtfs_bus/pathways.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "pathways.txt",
+      "roles": [
+        "data"
+      ],
+      "version": "2026-12-25",
+      "created": "2026-12-25T20:53:35Z",
+      "odp:source_updated": "2026-12-15T16:42:31Z",
+      "table:row_count": 885,
+      "table:columns": [
+        {
+          "name": "pathway_id",
+          "type": "string"
+        },
+        {
+          "name": "from_stop_id",
+          "type": "string"
+        },
+        {
+          "name": "to_stop_id",
+          "type": "string"
+        },
+        {
+          "name": "pathway_mode",
+          "type": "int64"
+        },
+        {
+          "name": "is_bidirectional",
+          "type": "int64"
+        },
+        {
+          "name": "length",
+          "type": "double"
+        },
+        {
+          "name": "traversal_time",
+          "type": "int64"
+        },
+        {
+          "name": "stair_count",
+          "type": "int64"
+        },
+        {
+          "name": "max_slope",
+          "type": "string"
+        },
+        {
+          "name": "min_width",
+          "type": "double"
+        },
+        {
+          "name": "signposted_as",
+          "type": "string"
+        },
+        {
+          "name": "reversed_signposted_as",
+          "type": "string"
+        }
+      ],
+      "file:size": 46886,
+      "file:checksum": "1220e0e30e9077c8fdfa0d568fba100c424495c421b323f786578442c8820c90ca2d"
+    },
+    "septa_gtfs_bus-rider_categories": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_gtfs_bus/rider_categories.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "rider_categories.txt",
+      "roles": [
+        "data"
+      ],
+      "version": "2026-12-25",
+      "created": "2026-12-25T20:53:35Z",
+      "odp:source_updated": "2026-12-15T16:42:31Z",
+      "table:row_count": 1,
+      "table:columns": [
+        {
+          "name": "rider_category_id",
+          "type": "string"
+        },
+        {
+          "name": "rider_category_name",
+          "type": "string"
+        },
+        {
+          "name": "is_default_fare_category",
+          "type": "string"
+        }
+      ],
+      "file:size": 608,
+      "file:checksum": "1220ad40bd5e10041bb089b26c4930b20eb6dec0229b5a305b06b51c0549a182f8f9"
+    },
+    "septa_gtfs_bus-route_stops": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_gtfs_bus/route_stops.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "route_stops.txt",
+      "roles": [
+        "data"
+      ],
+      "version": "2026-12-25",
+      "created": "2026-12-25T20:53:35Z",
+      "odp:source_updated": "2026-12-15T16:42:31Z",
+      "table:row_count": 21015,
+      "table:columns": [
+        {
+          "name": "route_id",
+          "type": "string"
+        },
+        {
+          "name": "direction_id",
+          "type": "int64"
+        },
+        {
+          "name": "stop_id",
+          "type": "string"
+        },
+        {
+          "name": "route_stop_sort_order",
+          "type": "string"
+        }
+      ],
+      "file:size": 86461,
+      "file:checksum": "1220c32351ca503d17136b8220ba8946ca0f12ab539f7e093bfb8d8cb4e389d5fa53"
+    },
+    "septa_gtfs_bus-routes": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_gtfs_bus/routes.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "routes.txt",
+      "roles": [
+        "data"
+      ],
+      "version": "2026-12-25",
+      "created": "2026-12-25T20:53:35Z",
+      "odp:source_updated": "2026-12-15T16:42:31Z",
+      "table:row_count": 168,
+      "table:columns": [
+        {
+          "name": "route_id",
+          "type": "string"
+        },
+        {
+          "name": "agency_id",
+          "type": "string"
+        },
+        {
+          "name": "route_short_name",
+          "type": "string"
+        },
+        {
+          "name": "route_long_name",
+          "type": "string"
+        },
+        {
+          "name": "route_desc",
+          "type": "string"
+        },
+        {
+          "name": "route_type",
+          "type": "int64"
+        },
+        {
+          "name": "route_url",
+          "type": "string"
+        },
+        {
+          "name": "route_color",
+          "type": "string"
+        },
+        {
+          "name": "route_text_color",
+          "type": "string"
+        },
+        {
+          "name": "route_sort_order",
+          "type": "int64"
+        },
+        {
+          "name": "network_id",
+          "type": "string"
+        },
+        {
+          "name": "route_color_dark",
+          "type": "string"
+        },
+        {
+          "name": "route_text_color_dark",
+          "type": "string"
+        }
+      ],
+      "file:size": 10062,
+      "file:checksum": "122034072390a388897ad0fc1327accb073c3ce81b7bf1fffe81855b414bee62fb14"
+    },
+    "septa_gtfs_bus-shapes": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_gtfs_bus/shapes.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "shapes.txt",
+      "roles": [
+        "data"
+      ],
+      "version": "2026-12-25",
+      "created": "2026-12-25T20:53:35Z",
+      "odp:source_updated": "2026-12-15T16:42:31Z",
+      "table:row_count": 477267,
+      "table:columns": [
+        {
+          "name": "shape_id",
+          "type": "string"
+        },
+        {
+          "name": "shape_pt_lat",
+          "type": "double"
+        },
+        {
+          "name": "shape_pt_lon",
+          "type": "double"
+        },
+        {
+          "name": "shape_pt_sequence",
+          "type": "int64"
+        },
+        {
+          "name": "shape_dist_traveled",
+          "type": "double"
+        },
+        {
+          "name": "geometry",
+          "type": "binary"
+        }
+      ],
+      "file:size": 5815134,
+      "file:checksum": "12201bb6daf789129a900cfdf24d8d129a869bd758041f0379ff57f1a410c1a08e0a"
+    },
+    "septa_gtfs_bus-stop_times": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_gtfs_bus/stop_times.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "stop_times.txt",
+      "roles": [
+        "data"
+      ],
+      "version": "2026-12-25",
+      "created": "2026-12-25T20:53:35Z",
+      "odp:source_updated": "2026-12-15T16:42:31Z",
+      "table:row_count": 2687905,
+      "table:columns": [
+        {
+          "name": "trip_id",
+          "type": "string"
+        },
+        {
+          "name": "arrival_time",
+          "type": "string"
+        },
+        {
+          "name": "departure_time",
+          "type": "string"
+        },
+        {
+          "name": "stop_id",
+          "type": "string"
+        },
+        {
+          "name": "stop_sequence",
+          "type": "int64"
+        },
+        {
+          "name": "stop_headsign",
+          "type": "string"
+        },
+        {
+          "name": "pickup_type",
+          "type": "int64"
+        },
+        {
+          "name": "drop_off_type",
+          "type": "int64"
+        },
+        {
+          "name": "shape_dist_traveled",
+          "type": "double"
+        },
+        {
+          "name": "timepoint",
+          "type": "int64"
+        }
+      ],
+      "file:size": 28072507,
+      "file:checksum": "122054ab55f85e0e7441b9533041680fcd301082a19e3300a3ce0c0ddc1a9d9affa0"
+    },
+    "septa_gtfs_bus-stops": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_gtfs_bus/stops.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "stops.txt",
+      "roles": [
+        "data"
+      ],
+      "version": "2026-12-25",
+      "created": "2026-12-25T20:53:35Z",
+      "odp:source_updated": "2026-12-15T16:42:31Z",
+      "table:row_count": 14074,
+      "table:columns": [
+        {
+          "name": "stop_id",
+          "type": "string"
+        },
+        {
+          "name": "stop_code",
+          "type": "string"
+        },
+        {
+          "name": "stop_name",
+          "type": "string"
+        },
+        {
+          "name": "stop_lat",
+          "type": "double"
+        },
+        {
+          "name": "stop_lon",
+          "type": "double"
+        },
+        {
+          "name": "zone_id",
+          "type": "string"
+        },
+        {
+          "name": "stop_url",
+          "type": "string"
+        },
+        {
+          "name": "location_type",
+          "type": "int64"
+        },
+        {
+          "name": "parent_station",
+          "type": "string"
+        },
+        {
+          "name": "wheelchair_boarding",
+          "type": "int64"
+        },
+        {
+          "name": "level_id",
+          "type": "string"
+        },
+        {
+          "name": "platform_code",
+          "type": "string"
+        },
+        {
+          "name": "geometry",
+          "type": "binary"
+        }
+      ],
+      "file:size": 509618,
+      "file:checksum": "1220a81bf51818c5d698be03e227389f0bf9f81784231e47b142fbd4116cd65b33a8"
+    },
+    "septa_gtfs_bus-trips": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_gtfs_bus/trips.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "trips.txt",
+      "roles": [
+        "data"
+      ],
+      "version": "2026-12-25",
+      "created": "2026-12-25T20:53:35Z",
+      "odp:source_updated": "2026-12-15T16:42:31Z",
+      "table:row_count": 43445,
+      "table:columns": [
+        {
+          "name": "route_id",
+          "type": "string"
+        },
+        {
+          "name": "service_id",
+          "type": "string"
+        },
+        {
+          "name": "trip_id",
+          "type": "string"
+        },
+        {
+          "name": "trip_headsign",
+          "type": "string"
+        },
+        {
+          "name": "trip_short_name",
+          "type": "string"
+        },
+        {
+          "name": "direction_id",
+          "type": "int64"
+        },
+        {
+          "name": "block_id",
+          "type": "string"
+        },
+        {
+          "name": "shape_id",
+          "type": "string"
+        },
+        {
+          "name": "wheelchair_accessible",
+          "type": "int64"
+        },
+        {
+          "name": "bikes_allowed",
+          "type": "int64"
+        }
+      ],
+      "file:size": 274126,
+      "file:checksum": "1220bd5a3e8c04ea90451d213def3b7b388dd9f10b0aa3a5e435bf6115498e8ed9c9"
+    },
+    "thumbnail": {
+      "href": "./septa_gtfs_bus.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 255146,
+      "file:checksum": "12203b46f569e9a4c69c568627d85d6eccaf1625ec2c3631c68cd9217088f6c7835a",
+      "title": "SEPTA GTFS (bus, trolley and Metro) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "septa_gtfs_bus"
-  ]
+  ],
+  "version": "2026-12-25",
+  "updated": "2026-12-25T20:53:35Z",
+  "odp:source_updated": "2026-12-15T16:42:31Z",
+  "odp:update_frequency": "every 3 months (R/P3M)",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/septa-gtfs/"
 }
