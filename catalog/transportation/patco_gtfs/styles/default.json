@@ -1,0 +1,24 @@
+{
+  "version": 8,
+  "name": "Simple Style",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../patco_gtfs.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 14
+    }
+  },
+  "layers": [
+    {
+      "id": "patco_gtfs-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "patco_gtfs",
+      "paint": {
+        "line-color": "#c8102e",
+        "line-width": 1.5
+      }
+    }
+  ]
+}

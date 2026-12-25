@@ -1,0 +1,143 @@
+{
+  "type": "Collection",
+  "id": "septa_gtfs_rail",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "SEPTA GTFS (Regional Rail)",
+  "description": "SEPTA schedule and location information in GTFS format for Regional Rail. This is the rail feed of SEPTA's current production GTFS release.\n\nSource: [SEPTA GTFS](https://opendataphilly.org/datasets/septa-gtfs/) on OpenDataPhilly.\n\nA GTFS feed. Each file of the feed is one Parquet table at `https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_gtfs_rail/<table>.parquet`. A new release replaces every table at once.",
+  "keywords": [
+    "Transportation"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "SEPTA",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.septa.org/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Transportation"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.septa.org/license-agreement/",
+      "title": "SEPTA license agreement"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://www3.septa.org/developer/gtfs_public.zip",
+      "type": "text/html",
+      "title": "Source zipped shapefile"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/septa-gtfs/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_gtfs_rail/septa_gtfs_rail.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "septa_gtfs_rail"
+      ]
+    }
+  ],
+  "assets": {
+    "septa_gtfs_rail": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_gtfs_rail/septa_gtfs_rail.zip",
+      "type": "application/zip",
+      "title": "GTFS feed zip as published",
+      "roles": [
+        "source"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "septa_gtfs_rail-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_gtfs_rail/septa_gtfs_rail.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "septa_gtfs_rail (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "septa_gtfs_rail"
+  ]
+}

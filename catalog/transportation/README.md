@@ -76,5 +76,8 @@ Street centerlines, the bike network, and SEPTA routes, stations, stops and ride
 | [SEPTA Detail of Expenses by Company](septa_expenses_by_company/README.md) | `septa_expenses_by_company` | [AGENTS.md](septa_expenses_by_company/AGENTS.md) |
 | [SEPTA Financial Projections (FY24 to FY29)](septa_financial_projections/README.md) | `septa_financial_projections` | [AGENTS.md](septa_financial_projections/AGENTS.md) |
 | [SEPTA Detail of Expenses](septa_expenses/README.md) | `septa_expenses` | [AGENTS.md](septa_expenses/AGENTS.md) |
+| [SEPTA GTFS (bus, trolley and Metro)](septa_gtfs_bus/README.md) | `septa_gtfs_bus` | [AGENTS.md](septa_gtfs_bus/AGENTS.md) |
+| [SEPTA GTFS (Regional Rail)](septa_gtfs_rail/README.md) | `septa_gtfs_rail` | [AGENTS.md](septa_gtfs_rail/AGENTS.md) |
+| [PATCO GTFS](patco_gtfs/README.md) | `patco_gtfs` | [AGENTS.md](patco_gtfs/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

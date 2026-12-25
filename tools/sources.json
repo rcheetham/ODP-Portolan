@@ -2812,6 +2812,18 @@
       "table": "parking_meter_and_kiosk_inventory",
       "geojson": true
     },
+    "patco_gtfs": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/patco-gtfs/",
+      "min_days": 1,
+      "source": "file",
+      "url": "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/13562/PATCO_GTFS.zip",
+      "mode": "gtfs",
+      "thumbnail": {
+        "extent": true
+      }
+    },
     "paving_plan_2015": {
       "service": "PavingPlan2015",
       "kind": "layer",
@@ -3604,6 +3616,32 @@
       "min_days": 7,
       "source": "file",
       "url": "https://opendata.arcgis.com/api/v3/datasets/e4e076a358dd4b03a240dafa8d9ccfa5_0/downloads/data?format=csv&spatialRefId=4326"
+    },
+    "septa_gtfs_bus": {
+      "kind": "layer",
+      "update_frequency": "every 3 months (R/P3M)",
+      "frequency_source": "https://opendataphilly.org/datasets/septa-gtfs/",
+      "min_days": 1,
+      "source": "file",
+      "url": "https://www3.septa.org/developer/gtfs_public.zip",
+      "mode": "gtfs",
+      "member": "google_bus.zip",
+      "thumbnail": {
+        "extent": true
+      }
+    },
+    "septa_gtfs_rail": {
+      "kind": "layer",
+      "update_frequency": "every 3 months (R/P3M)",
+      "frequency_source": "https://opendataphilly.org/datasets/septa-gtfs/",
+      "min_days": 1,
+      "source": "file",
+      "url": "https://www3.septa.org/developer/gtfs_public.zip",
+      "mode": "gtfs",
+      "member": "google_rail.zip",
+      "thumbnail": {
+        "extent": true
+      }
     },
     "septa_highspeed_lines": {
       "service": "SEPTA_-_Highspeed_Lines",

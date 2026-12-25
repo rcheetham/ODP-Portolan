@@ -1,0 +1,143 @@
+{
+  "type": "Collection",
+  "id": "patco_gtfs",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "PATCO GTFS",
+  "description": "The General Transit Feed Specification (GTFS) feed for the PATCO train schedule.\n\nSource: [PATCO GTFS](https://opendataphilly.org/datasets/patco-gtfs/) on OpenDataPhilly.\n\nA GTFS feed. Each file of the feed is one Parquet table at `https://data.source.coop/opendataphilly/odp-portolan/transportation/patco_gtfs/<table>.parquet`. A new release replaces every table at once.",
+  "keywords": [
+    "Transportation"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "Port Authority Transit Corporation (PATCO)",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.ridepatco.org/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Transportation"
+    },
+    {
+      "rel": "license",
+      "href": "https://opendataphilly.org/datasets/patco-gtfs/",
+      "title": "No license stated. Listed on OpenDataPhilly"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/13562/PATCO_GTFS.zip",
+      "type": "text/html",
+      "title": "Source zipped shapefile"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/patco-gtfs/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/patco_gtfs/patco_gtfs.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "patco_gtfs"
+      ]
+    }
+  ],
+  "assets": {
+    "patco_gtfs": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/patco_gtfs/patco_gtfs.zip",
+      "type": "application/zip",
+      "title": "GTFS feed zip as published",
+      "roles": [
+        "source"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "patco_gtfs-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/patco_gtfs/patco_gtfs.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "patco_gtfs (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "patco_gtfs"
+  ]
+}

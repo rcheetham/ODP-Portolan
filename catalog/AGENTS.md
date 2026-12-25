@@ -527,6 +527,9 @@ below are tables with no geometry and no PMTiles.
 | `historic_wards_2005` | `boundaries/historic_wards_2005` | Polygon | Which ward was a place in, in 2005? |
 | `historic_wards_2003` | `boundaries/historic_wards_2003` | Polygon | Which ward was a place in, in 2003? |
 | `land_cover_2008` | `environment/land_cover_2008` | Raster | What covers the ground at a place: trees, grass, buildings or pavement? |
+| `septa_gtfs_bus` | `transportation/septa_gtfs_bus` | Line | Which SEPTA bus, trolley and Metro routes serve a stop, and when? |
+| `septa_gtfs_rail` | `transportation/septa_gtfs_rail` | Line | Which Regional Rail trains stop at a station, and when? |
+| `patco_gtfs` | `transportation/patco_gtfs` | Line | When does the PATCO train stop at each station? |
 
 A collection's files sit under its path: `<path>/<collection>.parquet`.
 

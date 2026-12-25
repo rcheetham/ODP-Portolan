@@ -35,8 +35,8 @@ own route. A dataset is counted under its first category.
 | Planning / Zoning | 37 | 31 | 5 | 0 | 0 | 0 | 1 |
 | Public Safety | 45 | 28 | 11 | 0 | 1 | 0 | 5 |
 | Real Estate / Land Records | 13 | 6 | 1 | 0 | 0 | 0 | 6 |
-| Transportation | 62 | 35 | 2 | 1 | 10 | 0 | 14 |
-| **All** | **473** | **336** | **36** | **2** | **35** | **5** | **59** |
+| Transportation | 62 | 37 | 2 | 1 | 8 | 0 | 14 |
+| **All** | **473** | **338** | **36** | **2** | **33** | **5** | **59** |
 
 ## Route: arcgis
 
@@ -115,13 +115,11 @@ own route. A dataset is counted under its first category.
 | Environment | [LiDAR-LAS data](https://opendataphilly.org/datasets/lidar-las-data/) | City of Philadelphia | GDB | 2026-12-17 |
 | Environment | [Topographic Contours](https://opendataphilly.org/datasets/topographic-contours/) | City of Philadelphia | SHP | 2026-12-17 |
 | Public Safety | [2020 Census to Police District Crosswalk](https://opendataphilly.org/datasets/2020-census-police-district-crosswalk/) | Villanova University | CSV | 2026-12-12 |
-| Transportation | [PATCO GTFS](https://opendataphilly.org/datasets/patco-gtfs/) | Port Authority Transit Corporation (PATCO) | GTFS | 2026-12-12 |
 | Transportation | [Philadelphia Crash Points](https://opendataphilly.org/datasets/philadelphia-crash-points/) | Azavea | CSV, GEOJSON | 2026-12-17 |
 | Transportation | [SEPTA Alerts](https://opendataphilly.org/datasets/septa-alerts/) | SEPTA | JSON | 2026-12-13 |
 | Transportation | [SEPTA Bus Detours](https://opendataphilly.org/datasets/septa-bus-detours/) | SEPTA | JSON | 2026-12-13 |
 | Transportation | [SEPTA Elevator Outage History](https://opendataphilly.org/datasets/septa-elevator-outage-history/) | Philly Civic Data Commons | CSV | 2026-12-22 |
 | Transportation | [SEPTA Elevator Outages](https://opendataphilly.org/datasets/septa-elevator-outages/) | SEPTA | JSON | 2026-12-13 |
-| Transportation | [SEPTA GTFS](https://opendataphilly.org/datasets/septa-gtfs/) | SEPTA | GTFS | 2026-12-13 |
 | Transportation | [SEPTA Metro APIs](https://opendataphilly.org/datasets/septa-metro-apis/) | SEPTA | JSON, KML | 2026-12-15 |
 | Transportation | [SEPTA Regional Rail APIs](https://opendataphilly.org/datasets/septa-regional-rail-trainview/) | SEPTA | JSON | 2026-12-13 |
 | Transportation | [SEPTA TransitView](https://opendataphilly.org/datasets/septa-transitview/) | SEPTA | JSON | 2026-12-13 |

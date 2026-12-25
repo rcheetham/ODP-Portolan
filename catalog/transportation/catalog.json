@@ -463,6 +463,24 @@
       "href": "./septa_expenses/collection.json",
       "type": "application/json",
       "title": "SEPTA Detail of Expenses"
+    },
+    {
+      "rel": "child",
+      "href": "./septa_gtfs_bus/collection.json",
+      "type": "application/json",
+      "title": "SEPTA GTFS (bus, trolley and Metro)"
+    },
+    {
+      "rel": "child",
+      "href": "./septa_gtfs_rail/collection.json",
+      "type": "application/json",
+      "title": "SEPTA GTFS (Regional Rail)"
+    },
+    {
+      "rel": "child",
+      "href": "./patco_gtfs/collection.json",
+      "type": "application/json",
+      "title": "PATCO GTFS"
     }
   ],
   "updated": "2026-12-24T14:42:23Z"
