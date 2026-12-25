@@ -30,7 +30,7 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60  # the gates and the query check take about 26 minutes
     environment: source-coop
     permissions:
       contents: read
