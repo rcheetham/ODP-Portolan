@@ -175,8 +175,17 @@ def hilbert_sort(src: Path, dst: Path) -> None:
     run([tool("gpio"), "sort", "hilbert", str(src), str(dst)])
 
 
-def content_hash(path: Path) -> str:
+# Row ids that the publisher renumbers when it reloads a table. They stay in
+# the file but do not count as a change: a reload alone is not a new version.
+VOLATILE = {"cartodb_id", "objectid"}
+HASH_FORMAT = "v2:"  # a hash without this prefix still covers the VOLATILE columns
+
+
+def content_hash(path: Path, legacy: bool = False) -> str:
     """An order-independent hash of every row, as a decimal string.
+
+    The VOLATILE id columns are left out. ``legacy`` gives the hash of
+    every column, which versions recorded before ``HASH_FORMAT`` carry.
 
     The sum of per-row hashes ignores order and, unlike XOR, does not cancel
     a duplicated row.
@@ -191,8 +200,12 @@ def content_hash(path: Path) -> str:
     import pyarrow.parquet as pq
 
     con = duckdb.connect()
+    names = pq.ParquetFile(path).schema_arrow.names
+    drop = [] if legacy else [n for n in names if n.lower() in VOLATILE]
     source = "read_parquet(?)"
-    if "geometry" in pq.ParquetFile(path).schema_arrow.names:
+    if drop:
+        source = f"(SELECT * EXCLUDE ({', '.join(chr(34) + n + chr(34) for n in drop)}) FROM {source})"
+    if "geometry" in names:
         con.execute("INSTALL spatial; LOAD spatial;")
         source = (f"(SELECT * REPLACE (ST_AsWKB(ST_Normalize(geometry)) "
                   f"AS geometry) FROM {source})")
@@ -201,7 +214,16 @@ def content_hash(path: Path) -> str:
         f"FROM {source} t",
         [str(path)],
     ).fetchone()[0]
-    return value
+    return value if legacy else HASH_FORMAT + value
+
+
+def same_rows(path: Path, new_hash: str, stored: str | None) -> bool:
+    """Whether the rows at ``path`` match a recorded version's hash."""
+    if not stored:
+        return False
+    if stored.startswith(HASH_FORMAT):
+        return new_hash == stored
+    return content_hash(path, legacy=True) == stored
 
 
 def row_count(path: Path) -> int:

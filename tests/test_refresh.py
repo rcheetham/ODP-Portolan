@@ -710,4 +710,25 @@ with tempfile.TemporaryDirectory() as d:
     check(second["g"]["version"] == second["g-stops"]["version"] == "2026-02-01"
           and second["version-2026-01-01-stops"]["table:columns"], "GTFS current and archived columns")
 
+if find_spec("duckdb"):
+    # A reload that renumbers cartodb_id and objectid is not a change. An edit is.
+    with tempfile.TemporaryDirectory() as d:
+        tmp = Path(d)
+        def table(name, ids, block):
+            path = tmp / f"{name}.parquet"
+            pq.write_table(pa.table({"cartodb_id": ids, "OBJECTID": ids,
+                                     "dc_key": ["k1", "k2"], "block": block}), path)
+            return path
+        first = table("a", [1, 2], ["x", "y"])
+        reload = table("b", [7, 9], ["x", "y"])
+        edited = table("c", [7, 9], ["x", "z"])
+        h = extractor.content_hash
+        check(h(first) == h(reload) and h(first).startswith(extractor.HASH_FORMAT),
+              "renumbered ids hash the same")
+        check(h(first) != h(edited), "an edited row changes the hash")
+        legacy = h(first, legacy=True)
+        check(extractor.same_rows(first, h(first), legacy)
+              and not extractor.same_rows(reload, h(reload), legacy),
+              "a pre-v2 hash compares with every column")
+
 print("OK: refresh contract holds")

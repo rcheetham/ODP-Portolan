@@ -293,9 +293,11 @@ def refresh_one(ctx: Context, collection: str, probe: arcgis.SourceState,
     with tempfile.TemporaryDirectory(prefix=f"refresh-{collection}-") as tmp:
         new = Path(tmp) / f"{collection}{ext}"
         result = extractor.extract(collection, new, ctx.sources)
-        if now and result.content_hash == now.get("odp:content_hash"):
+        if now and extractor.same_rows(new, result.content_hash, now.get("odp:content_hash")):
             state[collection] = {"source_updated": probe.data_last_edit,
                                  "checked": ctx.stamp}
+            stac.note_hash(catalog=ctx.catalog, collection=collection, key=collection,
+                           digest=result.content_hash)
             return f"rows unchanged since version {now['version']}"
 
         if ext == ".parquet":  # a raster's legend comes from its class list, not a style
@@ -415,8 +417,10 @@ def refresh_years(ctx: Context, collection: str, probe: arcgis.SourceState,
         with tempfile.TemporaryDirectory(prefix=f"refresh-{collection}-{year}-") as tmp:
             new = Path(tmp) / f"{collection}.parquet"
             result = extractor.extract(collection, new, ctx.sources, year=year)
-            if old and result.content_hash == old.get("odp:content_hash"):
+            if old and extractor.same_rows(new, result.content_hash, old.get("odp:content_hash")):
                 known[year] = probe.years[year]["edited"] or ctx.stamp
+                stac.note_hash(catalog=ctx.catalog, collection=collection,
+                               key=f"{collection}-{year}", digest=result.content_hash)
                 if old.get("odp:bbox") != stac.parquet_facts(new)["bbox"]:
                     # Same rows, so no new version. The bbox can still differ:
                     # a year recorded before odp:bbox, or before the geo bbox was fixed.

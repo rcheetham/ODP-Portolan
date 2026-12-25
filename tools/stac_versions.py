@@ -369,6 +369,15 @@ def note_bbox(*, catalog: Path, collection: str, year: str, parquet: Path) -> No
     write_json(path, doc)
 
 
+def note_hash(*, catalog: Path, collection: str, key: str, digest: str) -> None:
+    """Record the current hash form on an unchanged version, with no new version."""
+    path = catalog / rel(catalog, collection) / "collection.json"
+    doc = json.loads(path.read_text())
+    if doc["assets"][key].get("odp:content_hash") != digest:
+        doc["assets"][key]["odp:content_hash"] = digest
+        write_json(path, doc)
+
+
 def year_totals(doc: dict, collection: str) -> None:
     """Row count, file count and bbox of a yearly collection, from its years."""
     held = years_of(doc["assets"], collection)
