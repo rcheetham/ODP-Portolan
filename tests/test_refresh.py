@@ -448,6 +448,15 @@ check(got == {"2019": {"count": 5, "edited": None},
 
 import extract as extractor  # noqa: E402
 
+# A source that adds a column re-extracts every year. One that changes a type stops.
+old_cols = [{"name": "a", "type": "string"}, {"name": "b", "type": "int64"}]
+check(refresh.only_added(old_cols, [old_cols[0], {"name": "n", "type": "string"}, old_cols[1]]),
+      "an added column is accepted")
+check(not refresh.only_added(old_cols, [old_cols[0], {"name": "b", "type": "string"}]),
+      "a changed type is not an added column")
+check(not refresh.only_added(old_cols, old_cols[:1] + [{"name": "n", "type": "int64"}]),
+      "a dropped column is not an added column")
+
 if extractor.year_filter("d", "2025") != "d >= '2025-01-01' AND d < '2026-01-01'" or \
         extractor.year_filter("d", stac.NULL_YEAR) != f"(d IS NULL OR d >= '{arcgis.future_cutoff()}')":
     errors.append("year_filter")

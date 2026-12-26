@@ -38,6 +38,7 @@ Nothing here uploads. The workflow runs the gates, then ``upload_data.py``
 from __future__ import annotations
 
 import argparse
+import functools
 import json
 import shutil
 import sys
@@ -418,9 +419,27 @@ def refresh_history(ctx: Context, collection: str, probe, state: dict) -> str:
     return f"archived {len(done)} edition(s): {', '.join(done) or 'none new'}"
 
 
+class ColumnsAdded(RuntimeError):
+    """A year has every recorded column and new ones. guarded() redoes every year."""
+
+    def __init__(self, collection: str, year: str, columns: list[dict]):
+        super().__init__(f"{collection}: {year} has new columns")
+        self.columns = columns
+
+
+def only_added(old: list[dict], new: list[dict]) -> bool:
+    """True when ``new`` keeps every column of ``old``, with its type, and adds some."""
+    types = {c["name"]: c["type"] for c in new}
+    return len(new) > len(old) and all(types.get(c["name"]) == c["type"] for c in old)
+
+
 def refresh_years(ctx: Context, collection: str, probe: arcgis.SourceState,
-                  state: dict) -> str:
-    """refresh_one for a yearly collection: one file per changed year."""
+                  state: dict, accept: list[dict] | None = None) -> str:
+    """refresh_one for a yearly collection: one file per changed year.
+
+    ``accept`` is a new column list. Every year is extracted again, and each
+    must have exactly those columns.
+    """
     entry = ctx.sources["collections"][collection]
     assert_in_sync(ctx, collection)
     folder = stac.rel(ctx.catalog, collection)
@@ -429,8 +448,8 @@ def refresh_years(ctx: Context, collection: str, probe: arcgis.SourceState,
     known = mine.setdefault("years", {})
     newest = max(y for y in probe.years if y != stac.NULL_YEAR)
     due = due_years(probe, years, known) if years else dict.fromkeys(probe.years, "new year")
-    if ctx.force or not due:  # a forced run checks every year
-        due = {**dict.fromkeys(probe.years, "forced"), **due}
+    if ctx.force or not due or accept:  # a forced run checks every year
+        due = {**dict.fromkeys(probe.years, "columns added" if accept else "forced"), **due}
     gone = sorted(y for y, r in due.items() if r == GONE)
     unlisted = [y for y in gone if y not in entry.get("retire_years", [])]
     if unlisted:
@@ -453,6 +472,7 @@ def refresh_years(ctx: Context, collection: str, probe: arcgis.SourceState,
     columns = stac.load(ctx.catalog, collection).get("table:columns") if years else None
     # Compare names and types only. A description is metadata, not schema.
     columns = [{"name": c["name"], "type": c["type"]} for c in columns] if columns else None
+    columns = accept or columns
     changed = []
     for year in sorted(due):
         old = years.get(year)
@@ -469,7 +489,10 @@ def refresh_years(ctx: Context, collection: str, probe: arcgis.SourceState,
                     stac.note_bbox(catalog=ctx.catalog, collection=collection, year=year,
                                    parquet=new)
                 continue
-            if columns and stac.parquet_facts(new)["columns"] != columns:
+            have = stac.parquet_facts(new)["columns"]
+            if columns and have != columns and not accept and only_added(columns, have):
+                raise ColumnsAdded(collection, year, have)  # the source added a field
+            if columns and have != columns:
                 raise RuntimeError(f"{collection}: the columns of {year} differ from the "
                                    "other years; every partition needs one schema")
             if year == newest:
@@ -565,6 +588,10 @@ def guarded(ctx: Context, collection: str, probe, state: dict, run=None) -> dict
             shutil.rmtree(staged, ignore_errors=True)
             if saved_data.exists():
                 shutil.copytree(saved_data, staged)
+            if isinstance(exc, ColumnsAdded):
+                print(f"     {collection:24} {exc}; extracting every year again", flush=True)
+                return guarded(ctx, collection, probe, state,
+                               run=functools.partial(refresh_years, accept=exc.columns))
             kind = "style" if isinstance(exc, StyleError) else "error"
             detail = str(exc) if kind == "style" else traceback.format_exc()
             return {"status": kind, "detail": detail}
