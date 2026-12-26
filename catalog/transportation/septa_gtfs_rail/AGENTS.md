@@ -38,6 +38,83 @@ The [GTFS reference](https://gtfs.org/documentation/schedule/reference/) defines
 A join is valid only inside one release. Do not join a current table to an
 archived one: the feed reuses and changes IDs from one release to the next.
 
+## Schema & field notes
+
+The [GTFS reference](https://gtfs.org/documentation/schedule/reference/) defines
+every standard table and column. `table:columns` on each asset in
+`collection.json` lists the columns of that table. The notes below are
+measured from the current release.
+
+- Each file of the feed is one table, at `<table>.parquet`. The conversion keeps
+  every column as text unless every value of the column parses as a number.
+  So the IDs stay text.
+- Dates, such as `start_date` in `calendar` and `feed_end_date` in `feed_info`,
+  are `YYYYMMDD` text. Times in `stop_times` are `HH:MM:SS` text.
+- Times after midnight continue past `24:00:00`, such as `27:40:00`, as the
+  GTFS reference allows. Do not cast them to a time type.
+- `routes.route_type` holds `2` on every route. The GTFS reference gives the codes:
+  `0` tram or light rail, `1` subway or metro, `2` rail, `3` bus, and `11`
+  trolleybus.
+- `stops` and `shapes` also have a `geometry` column of points.
+- `directions`, `lines` and `route_stops` are not tables of the GTFS reference.
+  Their columns, measured:
+  - `directions` — `route_id`, `direction_id`, a `direction` name such as
+    `Eastbound`, and a `direction_destination`.
+  - `route_stops` — the stops of each `route_id` and `direction_id` in order,
+    with `route_stop_sort_order` as text.
+- `areas` and `stop_areas` group the stations of each line for the fare
+  tables, such as `area_AIR` for the Airport Line.
+
+## Data quality & usage notes
+
+- In the current release, every `trips.route_id` is in `routes`, every
+  `trips.service_id` is in `calendar` or `calendar_dates`, and every
+  `trips.shape_id` is in `shapes`. Every `stop_times.trip_id` and
+  `stop_times.stop_id` is in `trips` and `stops`.
+- `feed_info` gives the dates the release covers, in `feed_start_date` and
+  `feed_end_date`.
+- The PMTiles draw one line for each `shape_id`.
+
+## Example queries
+
+The dates this release covers:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan/transportation';
+
+SELECT feed_version, feed_start_date, feed_end_date
+FROM read_parquet(getvariable('base') || '/septa_gtfs_rail/feed_info.parquet');
+```
+
+Trips per route:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan/transportation';
+
+SELECT r.route_short_name, r.route_long_name, count(*) AS trips
+FROM read_parquet(getvariable('base') || '/septa_gtfs_rail/trips.parquet') t
+JOIN read_parquet(getvariable('base') || '/septa_gtfs_rail/routes.parquet') r USING (route_id)
+GROUP BY 1, 2 ORDER BY 3 DESC;
+```
+
+The stations of the Airport Line inbound, in order:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan/transportation';
+
+SELECT rs.route_stop_sort_order::INTEGER AS n, s.stop_name
+FROM read_parquet(getvariable('base') || '/septa_gtfs_rail/route_stops.parquet') rs
+JOIN read_parquet(getvariable('base') || '/septa_gtfs_rail/stops.parquet') s USING (stop_id)
+WHERE rs.route_id = 'AIR' AND rs.direction_id = 0
+ORDER BY 1;
+```
+
 ## Versions
 
 The current release is at `<table>.parquet`. Each earlier release stays, every table
