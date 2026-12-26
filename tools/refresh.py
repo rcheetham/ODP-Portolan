@@ -400,11 +400,12 @@ def refresh_history(ctx: Context, collection: str, probe, state: dict) -> str:
                 continue
             sources = copy.deepcopy(ctx.sources)
             sources["collections"][collection].update(
-                {k: v for k, v in edition.items() if k not in ("version", "label", "rename")})
+                {k: v for k, v in edition.items() if k not in ("version", "label", "rename", "compute")})
             raw = tmp / f"{version}.raw.parquet"
             result = extractor.extract(collection, raw, sources)
             out = stac.archive_path(ctx.data, folder, version)
-            report = history.conform(raw, template, out, edition.get("rename", {}))
+            report = history.conform(raw, template, out, edition.get("rename", {}),
+                                     edition.get("compute"))
             stac.add_archive(catalog=ctx.catalog, collection=collection, version=version,
                              parquet=out, public_base=ctx.public_base, created=ctx.stamp,
                              label=edition["label"],

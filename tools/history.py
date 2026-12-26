@@ -7,7 +7,9 @@
                    "url": "...", "member": "Catchment_ES_2012.shp",
                    "rename": {"ES_Gr": "ES_Grade"}}, ...]}
 
-Every key except ``version``, ``label`` and ``rename`` replaces that key of
+``compute`` gives a SQL expression over the edition's columns for a template
+column, such as ``lpad(CAST(DIVSN AS VARCHAR), 2, '0')``. Every key except
+``version``, ``label``, ``rename`` and ``compute`` replaces that key of
 the collection's ``sources.json`` entry for the extract, so an edition can
 come from another file, service or route. ``refresh.py --backfill`` extracts
 each edition the archive does not hold yet, gives it the columns of the
@@ -35,17 +37,20 @@ def editions(collection: str) -> list[dict] | None:
     return json.loads(path.read_text(encoding="utf-8"))["editions"] if path.exists() else None
 
 
-def conform(src: Path, template: Path, out: Path, rename: dict[str, str]) -> dict[str, list[str]]:
+def conform(src: Path, template: Path, out: Path, rename: dict[str, str],
+            compute: dict[str, str] | None = None) -> dict[str, list[str]]:
     """Write ``src`` with the columns and types of ``template`` to ``out``."""
     con = duckdb.connect()
     con.execute("INSTALL spatial; LOAD spatial;")
     want = con.execute(f"DESCRIBE SELECT * FROM '{template.as_posix()}'").fetchall()
     have = [r[0] for r in con.execute(f"DESCRIBE SELECT * FROM '{src.as_posix()}'").fetchall()]
     by_name = {rename.get(h, h).lower(): h for h in have}
-    select, blank = [], []
+    select, blank, compute = [], [], compute or {}
     for name, kind, *_ in want:
         source = by_name.get(name.lower())
-        if source is None:
+        if name in compute:
+            select.append(f'CAST({compute[name]} AS {kind}) AS "{name}"')
+        elif source is None:
             select.append(f'NULL::{kind} AS "{name}"')
             blank.append(name)
         elif kind.startswith("GEOMETRY"):
@@ -53,7 +58,8 @@ def conform(src: Path, template: Path, out: Path, rename: dict[str, str]) -> dic
         else:
             # CAST, not TRY_CAST: a value that does not fit stops the edition.
             select.append(f'CAST("{source}" AS {kind}) AS "{name}"')
-    used = {by_name[n.lower()] for n, *_ in want if n.lower() in by_name}
+    used = {by_name[n.lower()] for n, *_ in want if n.lower() in by_name and n not in compute}
+    used |= {h for h in have if any(h in e for e in compute.values())}
     staged = out.with_suffix(".unsorted.parquet")
     out.parent.mkdir(parents=True, exist_ok=True)
     con.execute(f"COPY (SELECT {', '.join(select)} FROM '{src.as_posix()}') "
@@ -77,4 +83,8 @@ if __name__ == "__main__":  # a self-check of the column mapping
         got = con.execute(f"SELECT * FROM '{tmp}/o.parquet'").fetchall()
         assert got == [(7, "b", None)], got
         assert report == {"blank": ["new_only"], "dropped": ["ES_Short"]}, report
+        conform(tmp / "s.parquet", tmp / "t.parquet", tmp / "c.parquet", {},
+                {"ES_Grade": "lpad(ID, 2, '0')"})
+        got = con.execute(f"SELECT ES_Grade FROM '{tmp}/c.parquet'").fetchall()
+        assert got == [("07",)], got
         print("OK: history mapping holds")
