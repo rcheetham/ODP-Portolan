@@ -66,8 +66,8 @@ table under "Classes", quoted from the OpenDataPhilly description.
 
 ## Example queries
 
-The area of each class in a window, at full resolution. The window here is
-about 2,000 feet square around City Hall:
+The area of each class in a small window around City Hall, at full
+resolution:
 
 ```python
 import numpy as np
