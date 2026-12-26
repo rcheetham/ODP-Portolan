@@ -50,7 +50,7 @@
       "interval": [
         [
           "2020-03-04T14:24:00Z",
-          "2026-12-17T00:31:08Z"
+          "2026-12-24T21:14:20Z"
         ]
       ]
     }
@@ -129,8 +129,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 10894025,
-      "file:checksum": "1220fda94d33841e347280194bd57ee9a3f1ea8fb1c20d6c5721542bf69d50ccc0e8"
+      "file:size": 11154781,
+      "file:checksum": "12201e2551dc3f2f4464d490b69f473d16d5799089a79f29fdb9c0c8442d66463e53"
     },
     "documentation": {
       "href": "./README.md",
@@ -146,15 +146,22 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2007/li_violations.parquet",
-      "version": "2026-12-17",
-      "created": "2026-12-17T14:00:59Z",
+      "version": "2026-12-26",
+      "created": "2026-12-26T04:52:49Z",
       "odp:source_updated": "2020-03-04T14:24:00Z",
       "table:row_count": 111714,
-      "odp:content_hash": "1028248460096787990464554:111714",
+      "odp:bbox": [
+        -75.273511,
+        39.880338,
+        -74.959958,
+        40.135231
+      ],
+      "odp:content_hash": "v2:1028593045544989247772503:111714",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 64,
-      "file:size": 5000146,
-      "file:checksum": "1220035243350357af5accdeb51bb5734c60f0ca592894bf3cda412bd37f882ff896"
+      "odp:emptied_geometries": 0,
+      "file:size": 5003476,
+      "file:checksum": "122003ccdbc4a129f2f423a65f7061d13eac39b0c5e9b1bdbc1fc803c7da5486762d"
     },
     "li_violations-2008": {
       "type": "application/vnd.apache.parquet",
@@ -163,15 +170,22 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2008/li_violations.parquet",
-      "version": "2026-12-17",
-      "created": "2026-12-17T14:00:59Z",
+      "version": "2026-12-26",
+      "created": "2026-12-26T04:52:49Z",
       "odp:source_updated": "2020-03-11T17:32:00Z",
       "table:row_count": 127022,
-      "odp:content_hash": "1171232220278346417049358:127022",
+      "odp:bbox": [
+        -75.274212,
+        39.875131,
+        -74.959341,
+        40.134256
+      ],
+      "odp:content_hash": "v2:1171417678849663428135811:127022",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 90,
-      "file:size": 5761369,
-      "file:checksum": "12203b3b0ad82b67bb00c6f1c0d7ea86281f96c72866a4922fb5dc38a2f5d388dd85"
+      "odp:emptied_geometries": 0,
+      "file:size": 5757221,
+      "file:checksum": "1220ac3be40ba439521f72ed107f68b808c4c403ea31fced07d08fce94b36d0c52fe"
     },
     "li_violations-2009": {
       "type": "application/vnd.apache.parquet",
@@ -180,15 +194,22 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2009/li_violations.parquet",
-      "version": "2026-12-17",
-      "created": "2026-12-17T14:00:59Z",
+      "version": "2026-12-26",
+      "created": "2026-12-26T04:52:49Z",
       "odp:source_updated": "2020-03-04T19:46:00Z",
       "table:row_count": 94297,
-      "odp:content_hash": "867946367329906186080499:94297",
+      "odp:bbox": [
+        -75.271718,
+        39.880338,
+        -74.961283,
+        40.137298
+      ],
+      "odp:content_hash": "v2:869401606591340768959904:94297",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 33,
-      "file:size": 4417031,
-      "file:checksum": "1220375ac59e4ee5071a9735bdc6b98688cc39cd79f23d1a77dddadd9862308c0a9f"
+      "odp:emptied_geometries": 0,
+      "file:size": 4418254,
+      "file:checksum": "122087d2ceec6fdeae13a22f38517b383e1710b1b18279b9884785a8699d57d7f7ff"
     },
     "li_violations-2010": {
       "type": "application/vnd.apache.parquet",
@@ -197,15 +218,22 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2010/li_violations.parquet",
-      "version": "2026-12-17",
-      "created": "2026-12-17T14:00:59Z",
+      "version": "2026-12-26",
+      "created": "2026-12-26T04:52:49Z",
       "odp:source_updated": "2020-03-04T16:13:00Z",
       "table:row_count": 95723,
-      "odp:content_hash": "881676535914832598584612:95723",
+      "odp:bbox": [
+        -75.274212,
+        39.880338,
+        -74.959341,
+        40.135818
+      ],
+      "odp:content_hash": "v2:881090394730795971419722:95723",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 40,
-      "file:size": 4775608,
-      "file:checksum": "1220eda1593440d62372ec22eca9830504740a6803938894c96082c5e177c10bafa2"
+      "odp:emptied_geometries": 0,
+      "file:size": 4778391,
+      "file:checksum": "1220642a74d8fe4b5e38dc98c647d8041a12eca81eb6cc5750eb4c695b1df2dd7019"
     },
     "li_violations-2011": {
       "type": "application/vnd.apache.parquet",
@@ -214,15 +242,22 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2011/li_violations.parquet",
-      "version": "2026-12-17",
-      "created": "2026-12-17T14:00:59Z",
+      "version": "2026-12-26",
+      "created": "2026-12-26T04:52:49Z",
       "odp:source_updated": "2020-03-12T15:13:00Z",
       "table:row_count": 104183,
-      "odp:content_hash": "959575084458714194432284:104183",
+      "odp:bbox": [
+        -75.273781,
+        39.883744,
+        -74.959341,
+        40.137026
+      ],
+      "odp:content_hash": "v2:963875310880474171628750:104183",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 17,
-      "file:size": 5539642,
-      "file:checksum": "122049ff18c2033b05672bd4e013a0c6527f890c2e1c5c13e7879f360526d6756590"
+      "odp:emptied_geometries": 0,
+      "file:size": 5540834,
+      "file:checksum": "1220260c1eb76a0361ecdd3423b88f1c8f87e694f4375829e264f3cfa9883d879987"
     },
     "li_violations-2012": {
       "type": "application/vnd.apache.parquet",
@@ -231,15 +266,22 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2012/li_violations.parquet",
-      "version": "2026-12-17",
-      "created": "2026-12-17T14:00:59Z",
+      "version": "2026-12-26",
+      "created": "2026-12-26T04:52:49Z",
       "odp:source_updated": "2022-03-05T20:13:55Z",
       "table:row_count": 106080,
-      "odp:content_hash": "978733033449409119429947:106080",
+      "odp:bbox": [
+        -75.273647,
+        39.880338,
+        -74.959341,
+        40.137402
+      ],
+      "odp:content_hash": "v2:976661703728416011392713:106080",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 65,
-      "file:size": 5623987,
-      "file:checksum": "1220791ecec1f327da1c62ad141992f893fae9a0b4f8882a3df7e7b88d3773e3e6f8"
+      "odp:emptied_geometries": 0,
+      "file:size": 5626626,
+      "file:checksum": "122048ff76992c4997e6b0909a4b4f46336b384fc467046d658d5c9386b4c924107f"
     },
     "li_violations-2013": {
       "type": "application/vnd.apache.parquet",
@@ -248,15 +290,22 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2013/li_violations.parquet",
-      "version": "2026-12-17",
-      "created": "2026-12-17T14:00:59Z",
+      "version": "2026-12-26",
+      "created": "2026-12-26T04:52:49Z",
       "odp:source_updated": "2020-03-12T18:13:00Z",
       "table:row_count": 106712,
-      "odp:content_hash": "981962920023929424527424:106712",
+      "odp:bbox": [
+        -75.274212,
+        39.875131,
+        -74.961283,
+        40.134185
+      ],
+      "odp:content_hash": "v2:981150677414870746800895:106712",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 23,
-      "file:size": 5566359,
-      "file:checksum": "1220d0a660d109ed130a3684deb3332bb9b4e6dcbfaf34e253b14797b9bd25079dfb"
+      "odp:emptied_geometries": 0,
+      "file:size": 5569461,
+      "file:checksum": "12205b4e67446e079ef863a0aaeb0d9094efda8e44e7a88b35600053cf388511b1e9"
     },
     "li_violations-2014": {
       "type": "application/vnd.apache.parquet",
@@ -265,15 +314,22 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2014/li_violations.parquet",
-      "version": "2026-12-17",
-      "created": "2026-12-17T14:00:59Z",
+      "version": "2026-12-26",
+      "created": "2026-12-26T04:52:49Z",
       "odp:source_updated": "2020-06-06T00:18:01Z",
       "table:row_count": 109433,
-      "odp:content_hash": "1010716401781320105156302:109433",
+      "odp:bbox": [
+        -75.274275,
+        39.880338,
+        -74.959958,
+        40.137402
+      ],
+      "odp:content_hash": "v2:1009485854373333748184278:109433",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 22,
-      "file:size": 5561180,
-      "file:checksum": "1220083e7a3ceb803de85ba570299ee47fbf71d88ca03b9a38433832b3ee6c01dbc4"
+      "odp:emptied_geometries": 0,
+      "file:size": 5568507,
+      "file:checksum": "1220cffac17fb56e06c44a06e4cca9ccaf6b490962a765e9ecb980ed318bceabdf36"
     },
     "li_violations-2015": {
       "type": "application/vnd.apache.parquet",
@@ -282,15 +338,22 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2015/li_violations.parquet",
-      "version": "2026-12-17",
-      "created": "2026-12-17T14:00:59Z",
+      "version": "2026-12-26",
+      "created": "2026-12-26T04:52:49Z",
       "odp:source_updated": "2025-01-11T15:06:58Z",
       "table:row_count": 107400,
-      "odp:content_hash": "993260225159883521191273:107400",
+      "odp:bbox": [
+        -75.273624,
+        39.885109,
+        -74.961283,
+        40.135162
+      ],
+      "odp:content_hash": "v2:988952727303224803058447:107400",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 35,
-      "file:size": 5545021,
-      "file:checksum": "1220c83a25d1cbec2c72d03ea3608e3e9204cf689719ac6f5dccfd9121417f305454"
+      "odp:emptied_geometries": 0,
+      "file:size": 5547097,
+      "file:checksum": "1220dfc818ca5742c166a88fbb2904115206ae034e9313e1f79f8507cfe87e64da7b"
     },
     "li_violations-2016": {
       "type": "application/vnd.apache.parquet",
@@ -299,15 +362,22 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2016/li_violations.parquet",
-      "version": "2026-12-17",
-      "created": "2026-12-17T14:00:59Z",
+      "version": "2026-12-26",
+      "created": "2026-12-26T04:52:49Z",
       "odp:source_updated": "2025-08-05T15:38:19Z",
       "table:row_count": 111557,
-      "odp:content_hash": "1025675104140724618678043:111557",
+      "odp:bbox": [
+        -75.27416,
+        39.880338,
+        -74.961283,
+        40.135412
+      ],
+      "odp:content_hash": "v2:1028998348170028173293613:111557",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 17,
-      "file:size": 5649454,
-      "file:checksum": "122015a579cfec37686ac76d34ce06a182a9082f4de03b496ea80ec20a31285fba8d"
+      "odp:emptied_geometries": 0,
+      "file:size": 5651224,
+      "file:checksum": "12204eeeb40131300e6ce4316f7718faaa44809fcc7c38b04e0b584cbe0cc839eff0"
     },
     "li_violations-2017": {
       "type": "application/vnd.apache.parquet",
@@ -316,15 +386,22 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2017/li_violations.parquet",
-      "version": "2026-12-17",
-      "created": "2026-12-17T14:00:59Z",
-      "odp:source_updated": "2026-12-11T18:13:42Z",
+      "version": "2026-12-26",
+      "created": "2026-12-26T04:52:49Z",
+      "odp:source_updated": "2026-12-22T21:49:27Z",
       "table:row_count": 106648,
-      "odp:content_hash": "981044898304198862503701:106648",
+      "odp:bbox": [
+        -75.27416,
+        39.880338,
+        -74.960328,
+        40.135281
+      ],
+      "odp:content_hash": "v2:988889800576840932454928:106648",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 62,
-      "file:size": 5680169,
-      "file:checksum": "12204d686ea53dc480192bd82bad127798b0a965897ad2916436f084640169462836"
+      "odp:emptied_geometries": 0,
+      "file:size": 5681777,
+      "file:checksum": "12209aa3d182cf29d3f9734598dba8df63eade4d0a6e8f60659f971f97d453541ee1"
     },
     "li_violations-2018": {
       "type": "application/vnd.apache.parquet",
@@ -333,15 +410,22 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2018/li_violations.parquet",
-      "version": "2026-12-17",
-      "created": "2026-12-17T14:00:59Z",
-      "odp:source_updated": "2026-12-14T17:22:36Z",
+      "version": "2026-12-26",
+      "created": "2026-12-26T04:52:49Z",
+      "odp:source_updated": "2026-12-21T05:59:27Z",
       "table:row_count": 115579,
-      "odp:content_hash": "1063373018805917805198690:115579",
+      "odp:bbox": [
+        -75.272434,
+        39.880338,
+        -74.96274,
+        40.137402
+      ],
+      "odp:content_hash": "v2:1065605587438924659660107:115579",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 67,
-      "file:size": 6035329,
-      "file:checksum": "12207099914aee75fd9eb236967a7682a0c93e55c0eaf5516680fc31b496344379c9"
+      "odp:emptied_geometries": 0,
+      "file:size": 6033586,
+      "file:checksum": "12204e4c4871198c4a8e95f688aeae2128a0ad5c23373c22c30a1891da11a122a0ed"
     },
     "li_violations-2019": {
       "type": "application/vnd.apache.parquet",
@@ -350,15 +434,22 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2019/li_violations.parquet",
-      "version": "2026-12-17",
-      "created": "2026-12-17T14:00:59Z",
-      "odp:source_updated": "2026-12-16T16:56:52Z",
+      "version": "2026-12-26",
+      "created": "2026-12-26T04:52:49Z",
+      "odp:source_updated": "2026-12-23T13:19:19Z",
       "table:row_count": 120631,
-      "odp:content_hash": "1116883119681859008854095:120631",
+      "odp:bbox": [
+        -75.273598,
+        39.880338,
+        -74.960328,
+        40.135566
+      ],
+      "odp:content_hash": "v2:1111915149728067336069579:120631",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 255,
-      "file:size": 6351796,
-      "file:checksum": "1220dc06f0e413117f7e67329e6699aa2dc6d0640795171d6aeaeb11a69341507835"
+      "odp:emptied_geometries": 0,
+      "file:size": 6353372,
+      "file:checksum": "12205703fc2ab7b5f743fc088cf5451d14ab3428c5c1c23d23b51a9a50699e52cc1d"
     },
     "li_violations-2020": {
       "type": "application/vnd.apache.parquet",
@@ -367,15 +458,22 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2020/li_violations.parquet",
-      "version": "2026-12-17",
-      "created": "2026-12-17T14:00:59Z",
-      "odp:source_updated": "2026-12-16T15:42:42Z",
+      "version": "2026-12-26",
+      "created": "2026-12-26T04:52:49Z",
+      "odp:source_updated": "2026-12-23T18:18:25Z",
       "table:row_count": 66005,
-      "odp:content_hash": "609782114982625263917059:66005",
+      "odp:bbox": [
+        -75.273647,
+        39.889107,
+        -74.962554,
+        40.135435
+      ],
+      "odp:content_hash": "v2:608857166513486576852697:66005",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 1243,
-      "file:size": 4136757,
-      "file:checksum": "1220b5afe0e511653edff937b33fcafc55f3e6baa6971a1e3df3e2db59b4d301093f"
+      "odp:emptied_geometries": 0,
+      "file:size": 4139069,
+      "file:checksum": "12207e0cb529197a56629165cff1a8d22d6cafe1bf66aff2d16b803a45fedbb4079b"
     },
     "li_violations-2021": {
       "type": "application/vnd.apache.parquet",
@@ -384,15 +482,22 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2021/li_violations.parquet",
-      "version": "2026-12-17",
-      "created": "2026-12-17T14:00:59Z",
-      "odp:source_updated": "2026-12-16T18:44:38Z",
+      "version": "2026-12-26",
+      "created": "2026-12-26T04:52:49Z",
+      "odp:source_updated": "2026-12-24T16:41:34Z",
       "table:row_count": 83365,
-      "odp:content_hash": "769573934843204790657467:83365",
+      "odp:bbox": [
+        -75.274214,
+        39.883871,
+        -74.963207,
+        40.135236
+      ],
+      "odp:content_hash": "v2:768309315576572925157500:83365",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 1201,
-      "file:size": 5269686,
-      "file:checksum": "122094394a5c15f55a3370f0e04fc37763a3f50a788f6919193bcef52b0534d99129"
+      "odp:emptied_geometries": 0,
+      "file:size": 5273443,
+      "file:checksum": "12201d8763a3f53a03581dc1fd5c467dd2c13d532bed40e17aa4a7599666c2bd6f6a"
     },
     "li_violations-2022": {
       "type": "application/vnd.apache.parquet",
@@ -401,15 +506,22 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2022/li_violations.parquet",
-      "version": "2026-12-17",
-      "created": "2026-12-17T14:00:59Z",
-      "odp:source_updated": "2026-12-16T19:26:15Z",
+      "version": "2026-12-26",
+      "created": "2026-12-26T04:52:49Z",
+      "odp:source_updated": "2026-12-23T19:39:35Z",
       "table:row_count": 92329,
-      "odp:content_hash": "852991705286975826865984:92329",
+      "odp:bbox": [
+        -75.274214,
+        39.884087,
+        -74.960227,
+        40.136463
+      ],
+      "odp:content_hash": "v2:855582942141224647512364:92329",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 1594,
-      "file:size": 5898936,
-      "file:checksum": "12204fb62da1c034bce7d91dcabf28ddc097febbf239d24fc00d7728f94435342193"
+      "odp:emptied_geometries": 0,
+      "file:size": 5906009,
+      "file:checksum": "1220314f0ec82fdb55c7b57e2c9470f41f3646ea1e810a66a214d9176e14c934b456"
     },
     "li_violations-2023": {
       "type": "application/vnd.apache.parquet",
@@ -418,15 +530,22 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2023/li_violations.parquet",
-      "version": "2026-12-17",
-      "created": "2026-12-17T14:00:59Z",
-      "odp:source_updated": "2026-12-16T21:12:30Z",
+      "version": "2026-12-26",
+      "created": "2026-12-26T04:52:49Z",
+      "odp:source_updated": "2026-12-24T15:53:46Z",
       "table:row_count": 95874,
-      "odp:content_hash": "886595048261990447666390:95874",
+      "odp:bbox": [
+        -75.273598,
+        39.88057,
+        -74.959341,
+        40.134562
+      ],
+      "odp:content_hash": "v2:887072377043400700780018:95874",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 2076,
-      "file:size": 6382278,
-      "file:checksum": "12209fc382d322f6ff95ee77191844f48a3b7cb2b779801f1dbc07ff822516d21d82"
+      "odp:emptied_geometries": 0,
+      "file:size": 6390852,
+      "file:checksum": "12206e28512fcf82af4c5511e3cfb364205a66f35f984f773e4cae8febfb6c31130a"
     },
     "li_violations-2024": {
       "type": "application/vnd.apache.parquet",
@@ -435,15 +554,22 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2024/li_violations.parquet",
-      "version": "2026-12-17",
-      "created": "2026-12-17T14:00:59Z",
-      "odp:source_updated": "2026-12-16T22:50:48Z",
+      "version": "2026-12-26",
+      "created": "2026-12-26T04:52:49Z",
+      "odp:source_updated": "2026-12-24T16:52:02Z",
       "table:row_count": 97935,
-      "odp:content_hash": "901767816406485472622430:97935",
+      "odp:bbox": [
+        -75.274214,
+        39.883871,
+        -74.958965,
+        40.134185
+      ],
+      "odp:content_hash": "v2:900124296619191203181524:97935",
       "odp:repaired_geometries": 0,
-      "odp:null_geometries": 1798,
-      "file:size": 7578158,
-      "file:checksum": "1220034e95687c7b816a992b72c7973738fb8290c1066cdaa8172f3784539e1c3d62"
+      "odp:null_geometries": 1793,
+      "odp:emptied_geometries": 0,
+      "file:size": 7586227,
+      "file:checksum": "1220b60781d305f22f6913ecab893ab39c6c1258e9efb3733bd57f484b7423b291a2"
     },
     "li_violations-2025": {
       "type": "application/vnd.apache.parquet",
@@ -452,15 +578,22 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2025/li_violations.parquet",
-      "version": "2026-12-17",
-      "created": "2026-12-17T14:00:59Z",
-      "odp:source_updated": "2026-12-16T22:42:20Z",
+      "version": "2026-12-26",
+      "created": "2026-12-26T04:52:49Z",
+      "odp:source_updated": "2026-12-24T16:31:32Z",
       "table:row_count": 96586,
-      "odp:content_hash": "892268647029779879614165:96586",
+      "odp:bbox": [
+        -75.273861,
+        39.878888,
+        -74.958785,
+        40.135281
+      ],
+      "odp:content_hash": "v2:889406086857936467468794:96586",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 1818,
-      "file:size": 7989263,
-      "file:checksum": "122042b9079604cdd8cddab521b11a15202e6034d7fc7c0c5406b3da83425ff38dd8"
+      "odp:emptied_geometries": 0,
+      "file:size": 7999126,
+      "file:checksum": "1220d5d5228f500ff1f6d52c88f6b41a7d747b9e1a2f0537f0b0b4d43f5cde0ecb47"
     },
     "li_violations-2026": {
       "type": "application/vnd.apache.parquet",
@@ -469,32 +602,46 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2026/li_violations.parquet",
-      "version": "2026-12-17",
-      "created": "2026-12-17T14:00:59Z",
-      "odp:source_updated": "2026-12-17T00:31:08Z",
-      "table:row_count": 100159,
-      "odp:content_hash": "926674092353703829683500:100159",
+      "version": "2026-12-26",
+      "created": "2026-12-26T04:52:49Z",
+      "odp:source_updated": "2026-12-24T21:14:20Z",
+      "table:row_count": 101827,
+      "odp:bbox": [
+        -75.274214,
+        39.88057,
+        -74.959341,
+        40.136592
+      ],
+      "odp:content_hash": "v2:939680911075458093277033:101827",
       "odp:repaired_geometries": 0,
-      "odp:null_geometries": 1622,
-      "file:size": 8645928,
-      "file:checksum": "1220a67509d5c96b2e32b3bf0333676e5136d6f8e08aa22872a23eb68eb501dd2116"
+      "odp:null_geometries": 1651,
+      "odp:emptied_geometries": 0,
+      "file:size": 8790692,
+      "file:checksum": "1220f4ef65f41952f0fb94af003525da0cd0c92f9d23f82caf327ea327020fa4c939"
     },
     "li_violations-__HIVE_DEFAULT_PARTITION__": {
       "type": "application/vnd.apache.parquet",
-      "title": "L&I Code Violations, rows with no date",
+      "title": "L&I Code Violations, rows with no date or a date more than a month ahead",
       "roles": [
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=__HIVE_DEFAULT_PARTITION__/li_violations.parquet",
-      "version": "2026-12-17",
-      "created": "2026-12-17T14:00:59Z",
+      "version": "2026-12-26",
+      "created": "2026-12-26T04:52:49Z",
       "odp:source_updated": "2026-02-21T16:27:48Z",
       "table:row_count": 1,
-      "odp:content_hash": "3448044964652459783:1",
+      "odp:bbox": [
+        -75.009611,
+        40.067284,
+        -75.009611,
+        40.067284
+      ],
+      "odp:content_hash": "v2:4185362317215385912:1",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 0,
-      "file:size": 7162,
-      "file:checksum": "12204562f3459e8549611998a9be89ec054ae9b6c456340ee813e51a2ed358abd988"
+      "odp:emptied_geometries": 0,
+      "file:size": 7328,
+      "file:checksum": "12203fd9ce13c31c47df313ae9da79d36c9d1e2b841629b18ed848e095263f3b3482"
     },
     "thumbnail": {
       "href": "./li_violations.thumb.jpg",
@@ -505,6 +652,363 @@
       "file:size": 190827,
       "file:checksum": "1220a94065c2e90ea98b4a0116031c6a4ff846d90126e331591d989ecb89d34647c2",
       "title": "L&I Code Violations thumbnail"
+    },
+    "version-2007-2026-12-17": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/versions/2007/2026-12-17.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_violations-2007 as extracted on 2026-12-17",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2020-03-04T14:24:00Z",
+      "table:row_count": 111714,
+      "odp:content_hash": "1028248460096787990464554:111714",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 64,
+      "file:size": 5000146,
+      "file:checksum": "1220035243350357af5accdeb51bb5734c60f0ca592894bf3cda412bd37f882ff896"
+    },
+    "version-2008-2026-12-17": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/versions/2008/2026-12-17.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_violations-2008 as extracted on 2026-12-17",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2020-03-11T17:32:00Z",
+      "table:row_count": 127022,
+      "odp:content_hash": "1171232220278346417049358:127022",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 90,
+      "file:size": 5761369,
+      "file:checksum": "12203b3b0ad82b67bb00c6f1c0d7ea86281f96c72866a4922fb5dc38a2f5d388dd85"
+    },
+    "version-2009-2026-12-17": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/versions/2009/2026-12-17.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_violations-2009 as extracted on 2026-12-17",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2020-03-04T19:46:00Z",
+      "table:row_count": 94297,
+      "odp:content_hash": "867946367329906186080499:94297",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 33,
+      "file:size": 4417031,
+      "file:checksum": "1220375ac59e4ee5071a9735bdc6b98688cc39cd79f23d1a77dddadd9862308c0a9f"
+    },
+    "version-2010-2026-12-17": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/versions/2010/2026-12-17.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_violations-2010 as extracted on 2026-12-17",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2020-03-04T16:13:00Z",
+      "table:row_count": 95723,
+      "odp:content_hash": "881676535914832598584612:95723",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 40,
+      "file:size": 4775608,
+      "file:checksum": "1220eda1593440d62372ec22eca9830504740a6803938894c96082c5e177c10bafa2"
+    },
+    "version-2011-2026-12-17": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/versions/2011/2026-12-17.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_violations-2011 as extracted on 2026-12-17",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2020-03-12T15:13:00Z",
+      "table:row_count": 104183,
+      "odp:content_hash": "959575084458714194432284:104183",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 17,
+      "file:size": 5539642,
+      "file:checksum": "122049ff18c2033b05672bd4e013a0c6527f890c2e1c5c13e7879f360526d6756590"
+    },
+    "version-2012-2026-12-17": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/versions/2012/2026-12-17.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_violations-2012 as extracted on 2026-12-17",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2022-03-05T20:13:55Z",
+      "table:row_count": 106080,
+      "odp:content_hash": "978733033449409119429947:106080",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 65,
+      "file:size": 5623987,
+      "file:checksum": "1220791ecec1f327da1c62ad141992f893fae9a0b4f8882a3df7e7b88d3773e3e6f8"
+    },
+    "version-2013-2026-12-17": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/versions/2013/2026-12-17.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_violations-2013 as extracted on 2026-12-17",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2020-03-12T18:13:00Z",
+      "table:row_count": 106712,
+      "odp:content_hash": "981962920023929424527424:106712",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 23,
+      "file:size": 5566359,
+      "file:checksum": "1220d0a660d109ed130a3684deb3332bb9b4e6dcbfaf34e253b14797b9bd25079dfb"
+    },
+    "version-2014-2026-12-17": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/versions/2014/2026-12-17.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_violations-2014 as extracted on 2026-12-17",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2020-06-06T00:18:01Z",
+      "table:row_count": 109433,
+      "odp:content_hash": "1010716401781320105156302:109433",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 22,
+      "file:size": 5561180,
+      "file:checksum": "1220083e7a3ceb803de85ba570299ee47fbf71d88ca03b9a38433832b3ee6c01dbc4"
+    },
+    "version-2015-2026-12-17": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/versions/2015/2026-12-17.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_violations-2015 as extracted on 2026-12-17",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2025-01-11T15:06:58Z",
+      "table:row_count": 107400,
+      "odp:content_hash": "993260225159883521191273:107400",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 35,
+      "file:size": 5545021,
+      "file:checksum": "1220c83a25d1cbec2c72d03ea3608e3e9204cf689719ac6f5dccfd9121417f305454"
+    },
+    "version-2016-2026-12-17": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/versions/2016/2026-12-17.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_violations-2016 as extracted on 2026-12-17",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2025-08-05T15:38:19Z",
+      "table:row_count": 111557,
+      "odp:content_hash": "1025675104140724618678043:111557",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 17,
+      "file:size": 5649454,
+      "file:checksum": "122015a579cfec37686ac76d34ce06a182a9082f4de03b496ea80ec20a31285fba8d"
+    },
+    "version-2017-2026-12-17": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/versions/2017/2026-12-17.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_violations-2017 as extracted on 2026-12-17",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-11T18:13:42Z",
+      "table:row_count": 106648,
+      "odp:content_hash": "981044898304198862503701:106648",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 62,
+      "file:size": 5680169,
+      "file:checksum": "12204d686ea53dc480192bd82bad127798b0a965897ad2916436f084640169462836"
+    },
+    "version-2018-2026-12-17": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/versions/2018/2026-12-17.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_violations-2018 as extracted on 2026-12-17",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-14T17:22:36Z",
+      "table:row_count": 115579,
+      "odp:content_hash": "1063373018805917805198690:115579",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 67,
+      "file:size": 6035329,
+      "file:checksum": "12207099914aee75fd9eb236967a7682a0c93e55c0eaf5516680fc31b496344379c9"
+    },
+    "version-2019-2026-12-17": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/versions/2019/2026-12-17.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_violations-2019 as extracted on 2026-12-17",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-16T16:56:52Z",
+      "table:row_count": 120631,
+      "odp:content_hash": "1116883119681859008854095:120631",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 255,
+      "file:size": 6351796,
+      "file:checksum": "1220dc06f0e413117f7e67329e6699aa2dc6d0640795171d6aeaeb11a69341507835"
+    },
+    "version-2020-2026-12-17": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/versions/2020/2026-12-17.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_violations-2020 as extracted on 2026-12-17",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-16T15:42:42Z",
+      "table:row_count": 66005,
+      "odp:content_hash": "609782114982625263917059:66005",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 1243,
+      "file:size": 4136757,
+      "file:checksum": "1220b5afe0e511653edff937b33fcafc55f3e6baa6971a1e3df3e2db59b4d301093f"
+    },
+    "version-2021-2026-12-17": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/versions/2021/2026-12-17.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_violations-2021 as extracted on 2026-12-17",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-16T18:44:38Z",
+      "table:row_count": 83365,
+      "odp:content_hash": "769573934843204790657467:83365",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 1201,
+      "file:size": 5269686,
+      "file:checksum": "122094394a5c15f55a3370f0e04fc37763a3f50a788f6919193bcef52b0534d99129"
+    },
+    "version-2022-2026-12-17": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/versions/2022/2026-12-17.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_violations-2022 as extracted on 2026-12-17",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-16T19:26:15Z",
+      "table:row_count": 92329,
+      "odp:content_hash": "852991705286975826865984:92329",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 1594,
+      "file:size": 5898936,
+      "file:checksum": "12204fb62da1c034bce7d91dcabf28ddc097febbf239d24fc00d7728f94435342193"
+    },
+    "version-2023-2026-12-17": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/versions/2023/2026-12-17.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_violations-2023 as extracted on 2026-12-17",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-16T21:12:30Z",
+      "table:row_count": 95874,
+      "odp:content_hash": "886595048261990447666390:95874",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 2076,
+      "file:size": 6382278,
+      "file:checksum": "12209fc382d322f6ff95ee77191844f48a3b7cb2b779801f1dbc07ff822516d21d82"
+    },
+    "version-2024-2026-12-17": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/versions/2024/2026-12-17.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_violations-2024 as extracted on 2026-12-17",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-16T22:50:48Z",
+      "table:row_count": 97935,
+      "odp:content_hash": "901767816406485472622430:97935",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 1798,
+      "file:size": 7578158,
+      "file:checksum": "1220034e95687c7b816a992b72c7973738fb8290c1066cdaa8172f3784539e1c3d62"
+    },
+    "version-2025-2026-12-17": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/versions/2025/2026-12-17.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_violations-2025 as extracted on 2026-12-17",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-16T22:42:20Z",
+      "table:row_count": 96586,
+      "odp:content_hash": "892268647029779879614165:96586",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 1818,
+      "file:size": 7989263,
+      "file:checksum": "122042b9079604cdd8cddab521b11a15202e6034d7fc7c0c5406b3da83425ff38dd8"
+    },
+    "version-2026-2026-12-17": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/versions/2026/2026-12-17.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_violations-2026 as extracted on 2026-12-17",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-12-17T00:31:08Z",
+      "table:row_count": 100159,
+      "odp:content_hash": "926674092353703829683500:100159",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 1622,
+      "file:size": 8645928,
+      "file:checksum": "1220a67509d5c96b2e32b3bf0333676e5136d6f8e08aa22872a23eb68eb501dd2116"
+    },
+    "version-__HIVE_DEFAULT_PARTITION__-2026-12-17": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/versions/__HIVE_DEFAULT_PARTITION__/2026-12-17.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_violations-__HIVE_DEFAULT_PARTITION__ as extracted on 2026-12-17",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-17",
+      "created": "2026-12-17T14:00:59Z",
+      "odp:source_updated": "2026-02-21T16:27:48Z",
+      "table:row_count": 1,
+      "odp:content_hash": "3448044964652459783:1",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "file:size": 7162,
+      "file:checksum": "12204562f3459e8549611998a9be89ec054ae9b6c456340ee813e51a2ed358abd988"
     }
   },
   "partition:scheme": "hive",
@@ -529,13 +1033,13 @@
   "pmtiles:layers": [
     "li_violations"
   ],
-  "version": "2026-12-17",
-  "updated": "2026-12-17T18:43:51Z",
+  "version": "2026-12-26",
+  "updated": "2026-12-26T04:52:49Z",
   "odp:source_updated": "2026-02-21T16:27:48Z",
   "odp:update_frequency": "daily",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-code-violations/",
   "partition:file_count": 21,
-  "table:row_count": 2049233,
+  "table:row_count": 2050901,
   "table:columns": [
     {
       "name": "cartodb_id",
@@ -701,6 +1205,10 @@
       "name": "underappeal",
       "type": "string",
       "description": "Indicates whether a case is under appeal."
+    },
+    {
+      "name": "simplifiedviolationstatus",
+      "type": "string"
     },
     {
       "name": "geometry",
