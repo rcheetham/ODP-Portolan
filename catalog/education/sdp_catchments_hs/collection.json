@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Public School Catchment Areas, High School",
   "description": "Catchment areas of the School District of Philadelphia's high schools for the current school year. A catchment is the area whose students the school serves by address.\n\nSource: [Public School Catchment Areas, High School](https://opendataphilly.org/datasets/sdp-school-catchment-areas/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2803049435,
+          39.8674728448,
+          -74.9557583653,
+          40.1379267346
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-11-06T14:15:16Z",
+          "2026-12-25T23:39:26Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Public School Catchment Areas, High School",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-25",
+      "created": "2026-12-25T23:39:26Z",
+      "odp:source_updated": "2026-11-06T14:15:16Z",
+      "table:row_count": 22,
+      "odp:content_hash": "v2:244597990254725717357:22",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 88704,
+      "file:checksum": "1220d82d9723c95e240db1fc4d41fc8160c6ee8dc5e643ce5de127bb78f3ec18fbeb"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "sdp_catchments_hs (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 28376,
+      "file:checksum": "1220305c02fb09247ae926eb5a0a884ca3099731e287551d5e6bb116c2560e6012a5"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,322 @@
       "roles": [
         "documentation"
       ]
+    },
+    "version-2012-07": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_catchments_hs/versions/2012-07.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Public School Catchment Areas, High School, school year 2012-13",
+      "roles": [
+        "archive"
+      ],
+      "version": "2012-07",
+      "created": "2026-12-25T23:39:26Z",
+      "odp:source_updated": null,
+      "odp:edition": "school year 2012-13",
+      "table:row_count": 24,
+      "odp:content_hash": "v2:184636656713340075431:24",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 94797,
+      "file:checksum": "1220d5b4afcf500695d571298d526b17c4fb0eb9e96563b07f11d9b535952a2b91bb"
+    },
+    "version-2013-07": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_catchments_hs/versions/2013-07.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Public School Catchment Areas, High School, school year 2013-14",
+      "roles": [
+        "archive"
+      ],
+      "version": "2013-07",
+      "created": "2026-12-25T23:39:26Z",
+      "odp:source_updated": null,
+      "odp:edition": "school year 2013-14",
+      "table:row_count": 21,
+      "odp:content_hash": "v2:234629008946134132439:21",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 89019,
+      "file:checksum": "122017548d1b105dedc4ed61d65a4157bfaa87d79336761ea3d71e9703b278a0f70f"
+    },
+    "version-2014-07": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_catchments_hs/versions/2014-07.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Public School Catchment Areas, High School, school year 2014-15",
+      "roles": [
+        "archive"
+      ],
+      "version": "2014-07",
+      "created": "2026-12-25T23:39:26Z",
+      "odp:source_updated": null,
+      "odp:edition": "school year 2014-15",
+      "table:row_count": 21,
+      "odp:content_hash": "v2:183552262685472306093:21",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 88764,
+      "file:checksum": "1220b4a2d9f80e415859feac67e9dfbbafcda7441c08a31318994217e75ec0d95c5b"
+    },
+    "version-2015-07": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_catchments_hs/versions/2015-07.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Public School Catchment Areas, High School, school year 2015-16",
+      "roles": [
+        "archive"
+      ],
+      "version": "2015-07",
+      "created": "2026-12-25T23:39:26Z",
+      "odp:source_updated": null,
+      "odp:edition": "school year 2015-16",
+      "table:row_count": 21,
+      "odp:content_hash": "v2:226783125888757081103:21",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 89088,
+      "file:checksum": "12207506f96c6962b449dd6e46360f3d2ed4d0c3382af13fcbdf7654ccebdfa408a0"
+    },
+    "version-2016-07": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_catchments_hs/versions/2016-07.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Public School Catchment Areas, High School, school year 2016-17",
+      "roles": [
+        "archive"
+      ],
+      "version": "2016-07",
+      "created": "2026-12-25T23:39:26Z",
+      "odp:source_updated": null,
+      "odp:edition": "school year 2016-17",
+      "table:row_count": 21,
+      "odp:content_hash": "v2:220439518626687945210:21",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 89057,
+      "file:checksum": "1220b40d7ba05b9a8381e956b089c6ef85bc53e67c26620fdf1669448dd96599a935"
+    },
+    "version-2017-07": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_catchments_hs/versions/2017-07.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Public School Catchment Areas, High School, school year 2017-18",
+      "roles": [
+        "archive"
+      ],
+      "version": "2017-07",
+      "created": "2026-12-25T23:39:26Z",
+      "odp:source_updated": null,
+      "odp:edition": "school year 2017-18",
+      "table:row_count": 22,
+      "odp:content_hash": "v2:231292740723036224591:22",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 89872,
+      "file:checksum": "12203f7e19004675de2c3904b9a75e2539dc8e5cf4c65ebca61c991e497fd418af44"
+    },
+    "version-2018-07": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_catchments_hs/versions/2018-07.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Public School Catchment Areas, High School, school year 2018-19",
+      "roles": [
+        "archive"
+      ],
+      "version": "2018-07",
+      "created": "2026-12-25T23:39:26Z",
+      "odp:source_updated": null,
+      "odp:edition": "school year 2018-19",
+      "table:row_count": 21,
+      "odp:content_hash": "v2:211649677392673783308:21",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 89273,
+      "file:checksum": "1220153e46926d150718c81b6b8a311fcaa665655abfd3f80f8cd30a8cb0f4de2472"
+    },
+    "version-2019-07": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_catchments_hs/versions/2019-07.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Public School Catchment Areas, High School, school year 2019-20",
+      "roles": [
+        "archive"
+      ],
+      "version": "2019-07",
+      "created": "2026-12-25T23:39:26Z",
+      "odp:source_updated": null,
+      "odp:edition": "school year 2019-20",
+      "table:row_count": 22,
+      "odp:content_hash": "v2:235929380099132593535:22",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 89882,
+      "file:checksum": "12200f4f8205e328fc290a98cb022296b0a481f36bc42226de60e1ce29a2912afc6c"
+    },
+    "version-2020-07": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_catchments_hs/versions/2020-07.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Public School Catchment Areas, High School, school year 2020-21",
+      "roles": [
+        "archive"
+      ],
+      "version": "2020-07",
+      "created": "2026-12-25T23:39:26Z",
+      "odp:source_updated": null,
+      "odp:edition": "school year 2020-21",
+      "table:row_count": 22,
+      "odp:content_hash": "v2:222815798288958812581:22",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 89795,
+      "file:checksum": "1220187ae235dff0aa7d9d4f9c17b7d4e34898f2c1ee4e9860e0d3a46409a673db70"
+    },
+    "version-2021-07": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_catchments_hs/versions/2021-07.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Public School Catchment Areas, High School, school year 2021-22",
+      "roles": [
+        "archive"
+      ],
+      "version": "2021-07",
+      "created": "2026-12-25T23:39:26Z",
+      "odp:source_updated": null,
+      "odp:edition": "school year 2021-22",
+      "table:row_count": 22,
+      "odp:content_hash": "v2:210796527386035906800:22",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 90419,
+      "file:checksum": "122047b3dab2e4afccd94548b23d618f2ab8b821e1213f6f9986ae7408fa55b6568f"
+    },
+    "version-2022-07": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_catchments_hs/versions/2022-07.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Public School Catchment Areas, High School, school year 2022-23",
+      "roles": [
+        "archive"
+      ],
+      "version": "2022-07",
+      "created": "2026-12-25T23:39:26Z",
+      "odp:source_updated": null,
+      "odp:edition": "school year 2022-23",
+      "table:row_count": 22,
+      "odp:content_hash": "v2:229106736642042194241:22",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 90369,
+      "file:checksum": "122024d9e4dba358313fc3df8eebc42b50817e2d26fa051a1b0accdd18c2039c243e"
+    },
+    "version-2023-07": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_catchments_hs/versions/2023-07.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Public School Catchment Areas, High School, school year 2023-24",
+      "roles": [
+        "archive"
+      ],
+      "version": "2023-07",
+      "created": "2026-12-25T23:39:26Z",
+      "odp:source_updated": null,
+      "odp:edition": "school year 2023-24",
+      "table:row_count": 22,
+      "odp:content_hash": "v2:183032154254731021419:22",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 90393,
+      "file:checksum": "12208f1af9205a554c1093317e19a32ba3950859aed9b927f48e2544db56ffac80a0"
+    },
+    "version-2024-07": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_catchments_hs/versions/2024-07.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Public School Catchment Areas, High School, school year 2024-25",
+      "roles": [
+        "archive"
+      ],
+      "version": "2024-07",
+      "created": "2026-12-25T23:39:26Z",
+      "odp:source_updated": null,
+      "odp:edition": "school year 2024-25",
+      "table:row_count": 22,
+      "odp:content_hash": "v2:183032154254731021419:22",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 90393,
+      "file:checksum": "12208f1af9205a554c1093317e19a32ba3950859aed9b927f48e2544db56ffac80a0"
+    },
+    "version-2025-07": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_catchments_hs/versions/2025-07.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Public School Catchment Areas, High School, school year 2025-26",
+      "roles": [
+        "archive"
+      ],
+      "version": "2025-07",
+      "created": "2026-12-25T23:39:26Z",
+      "odp:source_updated": null,
+      "odp:edition": "school year 2025-26",
+      "table:row_count": 22,
+      "odp:content_hash": "v2:183032154254731021419:22",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 90393,
+      "file:checksum": "12208f1af9205a554c1093317e19a32ba3950859aed9b927f48e2544db56ffac80a0"
+    },
+    "thumbnail": {
+      "href": "./sdp_catchments_hs.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 218622,
+      "file:checksum": "1220e1216f5bc4b32235c066387021c1b473632fa9cfb94f0ea462471a1409bfda54",
+      "title": "Public School Catchment Areas, High School thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "sdp_catchments_hs"
-  ]
+  ],
+  "version": "2026-12-25",
+  "updated": "2026-12-25T23:39:26Z",
+  "odp:source_updated": "2026-11-06T14:15:16Z",
+  "odp:update_frequency": "yearly, for each school year (July to June)",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/sdp-school-catchment-areas/",
+  "table:columns": [
+    {
+      "name": "id",
+      "type": "double"
+    },
+    {
+      "name": "fid",
+      "type": "double"
+    },
+    {
+      "name": "HS_ID",
+      "type": "string"
+    },
+    {
+      "name": "HS_Name",
+      "type": "string"
+    },
+    {
+      "name": "HS_Grade",
+      "type": "string"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 22
 }

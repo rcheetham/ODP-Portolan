@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Public School Catchment Areas, Middle School",
   "description": "Catchment areas of the School District of Philadelphia's middle schools for the current school year. A catchment is the area whose students the school serves by address.\n\nSource: [Public School Catchment Areas, Middle School](https://opendataphilly.org/datasets/sdp-school-catchment-areas/) on OpenDataPhilly.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2803049435,
+          39.8674728448,
+          -74.9557583653,
+          40.1379267346
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-11-06T14:15:16Z",
+          "2026-12-25T23:39:26Z"
         ]
       ]
     }
@@ -109,7 +110,17 @@
       "title": "Public School Catchment Areas, Middle School",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-25",
+      "created": "2026-12-25T23:39:26Z",
+      "odp:source_updated": "2026-11-06T14:15:16Z",
+      "table:row_count": 125,
+      "odp:content_hash": "v2:1170095146606526027946:125",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 161376,
+      "file:checksum": "1220417ac62126a7f7eac481903768d59515943a2b4fdb97ab005f813d788105a1cf"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -126,7 +137,9 @@
       "title": "sdp_catchments_ms (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 77194,
+      "file:checksum": "12200a60282a88660fa214880e785e842eaf1b5431b8aa34ba3360688c720b20330f"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,10 +147,322 @@
       "roles": [
         "documentation"
       ]
+    },
+    "version-2012-07": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_catchments_ms/versions/2012-07.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Public School Catchment Areas, Middle School, school year 2012-13",
+      "roles": [
+        "archive"
+      ],
+      "version": "2012-07",
+      "created": "2026-12-25T23:39:26Z",
+      "odp:source_updated": null,
+      "odp:edition": "school year 2012-13",
+      "table:row_count": 126,
+      "odp:content_hash": "v2:1053565170137996075119:126",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 147906,
+      "file:checksum": "1220bab014d1791aaf831e9aa4619bcd2d9f765a58f009a96096276517a66c679ea2"
+    },
+    "version-2013-07": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_catchments_ms/versions/2013-07.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Public School Catchment Areas, Middle School, school year 2013-14",
+      "roles": [
+        "archive"
+      ],
+      "version": "2013-07",
+      "created": "2026-12-25T23:39:26Z",
+      "odp:source_updated": null,
+      "odp:edition": "school year 2013-14",
+      "table:row_count": 116,
+      "odp:content_hash": "v2:1094001434481880535080:116",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 143033,
+      "file:checksum": "122072a0bca2c4e96e5ba3f4e602319bb6d0acba95f64dbf030a763bdda2ce8550ac"
+    },
+    "version-2014-07": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_catchments_ms/versions/2014-07.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Public School Catchment Areas, Middle School, school year 2014-15",
+      "roles": [
+        "archive"
+      ],
+      "version": "2014-07",
+      "created": "2026-12-25T23:39:26Z",
+      "odp:source_updated": null,
+      "odp:edition": "school year 2014-15",
+      "table:row_count": 118,
+      "odp:content_hash": "v2:1067001450302804899490:118",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 144204,
+      "file:checksum": "1220664c854bd57e2334654005070b1cf5760a6e9bca987d65c07118bdfe816cc7aa"
+    },
+    "version-2015-07": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_catchments_ms/versions/2015-07.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Public School Catchment Areas, Middle School, school year 2015-16",
+      "roles": [
+        "archive"
+      ],
+      "version": "2015-07",
+      "created": "2026-12-25T23:39:26Z",
+      "odp:source_updated": null,
+      "odp:edition": "school year 2015-16",
+      "table:row_count": 120,
+      "odp:content_hash": "v2:1075986762121760284601:120",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 145352,
+      "file:checksum": "1220f775ee525cf8074c11202d034fb93acdca4ec035f58350466a869bef232a753b"
+    },
+    "version-2016-07": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_catchments_ms/versions/2016-07.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Public School Catchment Areas, Middle School, school year 2016-17",
+      "roles": [
+        "archive"
+      ],
+      "version": "2016-07",
+      "created": "2026-12-25T23:39:26Z",
+      "odp:source_updated": null,
+      "odp:edition": "school year 2016-17",
+      "table:row_count": 119,
+      "odp:content_hash": "v2:1069918375525175313457:119",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 146020,
+      "file:checksum": "12203117e04285dfce2727aa7f77c6a0076d38424790ee4a44b23a267515e2bb464b"
+    },
+    "version-2017-07": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_catchments_ms/versions/2017-07.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Public School Catchment Areas, Middle School, school year 2017-18",
+      "roles": [
+        "archive"
+      ],
+      "version": "2017-07",
+      "created": "2026-12-25T23:39:26Z",
+      "odp:source_updated": null,
+      "odp:edition": "school year 2017-18",
+      "table:row_count": 121,
+      "odp:content_hash": "v2:1083679681833189221684:121",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 147343,
+      "file:checksum": "1220207ab21aa7f5380d86a6a14b8f60d10c1e76c875f4433209058910f56bb66c09"
+    },
+    "version-2018-07": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_catchments_ms/versions/2018-07.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Public School Catchment Areas, Middle School, school year 2018-19",
+      "roles": [
+        "archive"
+      ],
+      "version": "2018-07",
+      "created": "2026-12-25T23:39:26Z",
+      "odp:source_updated": null,
+      "odp:edition": "school year 2018-19",
+      "table:row_count": 123,
+      "odp:content_hash": "v2:1093699439647448876246:123",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 148131,
+      "file:checksum": "1220dfa82e364fcbf077f197c1886b4ff494e72bd450d64bd1b6c1b909b40c686061"
+    },
+    "version-2019-07": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_catchments_ms/versions/2019-07.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Public School Catchment Areas, Middle School, school year 2019-20",
+      "roles": [
+        "archive"
+      ],
+      "version": "2019-07",
+      "created": "2026-12-25T23:39:26Z",
+      "odp:source_updated": null,
+      "odp:edition": "school year 2019-20",
+      "table:row_count": 123,
+      "odp:content_hash": "v2:1094693467495798692080:123",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 148137,
+      "file:checksum": "1220d35873546f0748ddba76c3d62037a21fafa2ff4df95ca7fd7b378930c607c80b"
+    },
+    "version-2020-07": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_catchments_ms/versions/2020-07.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Public School Catchment Areas, Middle School, school year 2020-21",
+      "roles": [
+        "archive"
+      ],
+      "version": "2020-07",
+      "created": "2026-12-25T23:39:26Z",
+      "odp:source_updated": null,
+      "odp:edition": "school year 2020-21",
+      "table:row_count": 123,
+      "odp:content_hash": "v2:1085856781100232097741:123",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 148130,
+      "file:checksum": "122041155b572ada896124cc0798a684777908a2dbbb7211d1c3f1f67cee43bd8a4c"
+    },
+    "version-2021-07": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_catchments_ms/versions/2021-07.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Public School Catchment Areas, Middle School, school year 2021-22",
+      "roles": [
+        "archive"
+      ],
+      "version": "2021-07",
+      "created": "2026-12-25T23:39:26Z",
+      "odp:source_updated": null,
+      "odp:edition": "school year 2021-22",
+      "table:row_count": 123,
+      "odp:content_hash": "v2:1180875388167512801396:123",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 148133,
+      "file:checksum": "12204ea4a14e417305e49dba6fae13d677f72034cdb40454542a2551006f5eafe673"
+    },
+    "version-2022-07": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_catchments_ms/versions/2022-07.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Public School Catchment Areas, Middle School, school year 2022-23",
+      "roles": [
+        "archive"
+      ],
+      "version": "2022-07",
+      "created": "2026-12-25T23:39:26Z",
+      "odp:source_updated": null,
+      "odp:edition": "school year 2022-23",
+      "table:row_count": 126,
+      "odp:content_hash": "v2:1216160277418126540585:126",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 161707,
+      "file:checksum": "1220994dd0d134f7c600da4e0708cb5e7811a8a9d1403ab4485c282bd64aeee43c51"
+    },
+    "version-2023-07": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_catchments_ms/versions/2023-07.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Public School Catchment Areas, Middle School, school year 2023-24",
+      "roles": [
+        "archive"
+      ],
+      "version": "2023-07",
+      "created": "2026-12-25T23:39:26Z",
+      "odp:source_updated": null,
+      "odp:edition": "school year 2023-24",
+      "table:row_count": 126,
+      "odp:content_hash": "v2:1124753322751262714923:126",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 173920,
+      "file:checksum": "12204023209a0e92275b5368e05c0b91d12707cc9da994e9996b0149441f81e0a4c3"
+    },
+    "version-2024-07": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_catchments_ms/versions/2024-07.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Public School Catchment Areas, Middle School, school year 2024-25",
+      "roles": [
+        "archive"
+      ],
+      "version": "2024-07",
+      "created": "2026-12-25T23:39:26Z",
+      "odp:source_updated": null,
+      "odp:edition": "school year 2024-25",
+      "table:row_count": 126,
+      "odp:content_hash": "v2:1124753322751262714923:126",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 173920,
+      "file:checksum": "12204023209a0e92275b5368e05c0b91d12707cc9da994e9996b0149441f81e0a4c3"
+    },
+    "version-2025-07": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_catchments_ms/versions/2025-07.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Public School Catchment Areas, Middle School, school year 2025-26",
+      "roles": [
+        "archive"
+      ],
+      "version": "2025-07",
+      "created": "2026-12-25T23:39:26Z",
+      "odp:source_updated": null,
+      "odp:edition": "school year 2025-26",
+      "table:row_count": 126,
+      "odp:content_hash": "v2:1124753322751262714923:126",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 173920,
+      "file:checksum": "12204023209a0e92275b5368e05c0b91d12707cc9da994e9996b0149441f81e0a4c3"
+    },
+    "thumbnail": {
+      "href": "./sdp_catchments_ms.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 233043,
+      "file:checksum": "1220b448270f30d996347b99cda8fcafad1cf4da00ba9dbcc2121ad771579da190de",
+      "title": "Public School Catchment Areas, Middle School thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "sdp_catchments_ms"
-  ]
+  ],
+  "version": "2026-12-25",
+  "updated": "2026-12-25T23:39:26Z",
+  "odp:source_updated": "2026-11-06T14:15:16Z",
+  "odp:update_frequency": "yearly, for each school year (July to June)",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/sdp-school-catchment-areas/",
+  "table:columns": [
+    {
+      "name": "id",
+      "type": "double"
+    },
+    {
+      "name": "fid",
+      "type": "double"
+    },
+    {
+      "name": "MS_ID",
+      "type": "string"
+    },
+    {
+      "name": "MS_Name",
+      "type": "string"
+    },
+    {
+      "name": "MS_Grade",
+      "type": "string"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ],
+  "table:row_count": 125
 }

@@ -26,7 +26,7 @@ own route. A dataset is counted under its first category.
 | Boundaries | 36 | 23 | 12 | 0 | 0 | 0 | 1 |
 | Budget / Finance | 13 | 10 | 0 | 0 | 3 | 0 | 0 |
 | Economy | 58 | 53 | 1 | 1 | 1 | 0 | 2 |
-| Education | 24 | 7 | 0 | 0 | 14 | 0 | 3 |
+| Education | 24 | 8 | 0 | 0 | 13 | 0 | 3 |
 | Elections / Politics | 17 | 11 | 0 | 0 | 3 | 0 | 3 |
 | Environment | 79 | 64 | 2 | 0 | 3 | 5 | 5 |
 | Food | 3 | 2 | 0 | 0 | 0 | 0 | 1 |
@@ -36,7 +36,7 @@ own route. A dataset is counted under its first category.
 | Public Safety | 45 | 28 | 11 | 0 | 1 | 0 | 5 |
 | Real Estate / Land Records | 13 | 6 | 1 | 0 | 0 | 0 | 6 |
 | Transportation | 62 | 37 | 2 | 1 | 8 | 0 | 14 |
-| **All** | **473** | **338** | **36** | **2** | **33** | **5** | **59** |
+| **All** | **473** | **339** | **36** | **2** | **32** | **5** | **59** |
 
 ## Route: arcgis
 
@@ -95,7 +95,6 @@ own route. A dataset is counted under its first category.
 | Budget / Finance | [Professional Services Contracts](https://opendataphilly.org/datasets/professional-services-contracts/) | City of Philadelphia | CSV | 2026-12-17 |
 | Economy | [COVID Cumulative Historical Snapshots](https://opendataphilly.org/datasets/covid-cumulative-historical-snapshots/) | Ambient Point | CSV | 2026-12-15 |
 | Education | [Philly School Experience Survey (PSES)](https://opendataphilly.org/datasets/sdp-philly-school-experience-survey/) | School District of Philadelphia | ZIP | 2026-12-20 |
-| Education | [Public School Catchment Areas](https://opendataphilly.org/datasets/sdp-school-catchment-areas/) | School District of Philadelphia | SHP | 2026-12-20 |
 | Education | [School Catchment Retention Information](https://opendataphilly.org/datasets/sdp-school-catchment-retention/) | School District of Philadelphia | CSV | 2026-12-20 |
 | Education | [School District Employees](https://opendataphilly.org/datasets/sdp-district-employees/) | School District of Philadelphia | CSV, ZIP | 2026-12-20 |
 | Education | [School District Finances](https://opendataphilly.org/datasets/sdp-district-finances/) | School District of Philadelphia | CSV, ZIP | 2026-12-20 |
