@@ -1,0 +1,17 @@
+{
+ "editions": [
+  {
+   "version": "2012-08",
+   "label": "August 2012",
+   "source": "file",
+   "url": "https://raw.githubusercontent.com/opendataphilly/odp-data-storage/master/philadelphia-zoning/zoning-overlay-philadelphia-2012-08.zip",
+   "rename": {
+    "OVERLAY_NA": "overlay_name",
+    "OVERLAY_SY": "overlay_symbol",
+    "CODE_SECTI": "code_section",
+    "CODE_SEC_1": "code_section_link",
+    "SUNSET_DAT": "sunset_date"
+   }
+  }
+ ]
+}

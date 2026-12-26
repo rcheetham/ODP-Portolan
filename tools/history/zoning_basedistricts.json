@@ -1,0 +1,86 @@
+{
+ "editions": [
+  {
+   "version": "2001-10",
+   "label": "October 2001",
+   "source": "file",
+   "url": "https://raw.githubusercontent.com/opendataphilly/odp-data-storage/master/philadelphia-zoning/zoning-base-philadelphia-2001-10.zip",
+   "crs": "EPSG:2272"
+  },
+  {
+   "version": "2009-12",
+   "label": "December 2009",
+   "source": "file",
+   "url": "https://raw.githubusercontent.com/opendataphilly/odp-data-storage/master/philadelphia-zoning/zoning-base-philadelphia-2009-12.zip"
+  },
+  {
+   "version": "2012-07",
+   "label": "before the zoning code of August 2012",
+   "service": "Zoning_PreAug2012"
+  },
+  {
+   "version": "2012-08",
+   "label": "August 2012",
+   "source": "file",
+   "url": "https://raw.githubusercontent.com/opendataphilly/odp-data-storage/master/philadelphia-zoning/zoning-base-philadelphia-2012-08.zip",
+   "rename": {
+    "ZONINGGROU": "zoninggroup"
+   }
+  },
+  {
+   "version": "2015-03",
+   "label": "March 2015",
+   "service": "Zoning_BaseDistricts_032015"
+  },
+  {
+   "version": "2016-05",
+   "label": "May 2016",
+   "service": "Zoning_BaseDistricts_052016"
+  },
+  {
+   "version": "2017-09",
+   "label": "September 2017",
+   "service": "zoning_basedistricts_092017"
+  },
+  {
+   "version": "2018-07",
+   "label": "July 2018",
+   "service": "zoning_basedistricts_072018"
+  },
+  {
+   "version": "2019-12",
+   "label": "December 2019",
+   "service": "zoning_basedistricts_122019"
+  },
+  {
+   "version": "2020-06",
+   "label": "June 2020",
+   "service": "zoning_basedistricts_062020"
+  },
+  {
+   "version": "2021-12",
+   "label": "December 2021",
+   "service": "zoning_basedistricts_122021"
+  },
+  {
+   "version": "2022-12",
+   "label": "December 2022",
+   "service": "zoning_basedistricts_122022"
+  },
+  {
+   "version": "2023-03",
+   "label": "March 2023",
+   "service": "zoning_basedistricts_032023"
+  },
+  {
+   "version": "2024-12",
+   "label": "December 2024",
+   "service": "zoning_basedistricts_122024"
+  },
+  {
+   "version": "2025-12",
+   "label": "December 2025",
+   "service": "zoning_basedistricts_122025"
+  }
+ ]
+}
