@@ -48,7 +48,7 @@
       "interval": [
         [
           "2026-12-18T12:23:50Z",
-          "2026-12-18T12:23:50Z"
+          "2026-12-25T11:22:32Z"
         ]
       ]
     }
@@ -118,16 +118,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-18",
-      "created": "2026-12-18T21:57:53Z",
-      "odp:source_updated": "2026-12-18T12:23:50Z",
-      "table:row_count": 43,
-      "odp:content_hash": "422552599431710746304:43",
+      "version": "2026-12-26",
+      "created": "2026-12-26T14:00:37Z",
+      "odp:source_updated": "2026-12-25T11:22:32Z",
+      "table:row_count": 42,
+      "odp:content_hash": "v2:365237440713826440290:42",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 0,
       "odp:emptied_geometries": 0,
-      "file:size": 10447,
-      "file:checksum": "1220a8b56ddcf0f6580aec4fc7575d9530bda0a623088286680731cabb9d552f014c"
+      "file:size": 10372,
+      "file:checksum": "122065a8112e73832eee31b9c5bbf9d1bbe508f079c1d0df9b886b67d38d5ede212c"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -145,8 +145,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 37446,
-      "file:checksum": "12200f35988c320f8d8ba79fc28369161ddcc6acb07eb9a5e59e25348ebb32b46291"
+      "file:size": 37074,
+      "file:checksum": "122052e63f4bbaac63317505ba09f8c06553a61aa65af8e9f523912dcc3cb95f69ee"
     },
     "documentation": {
       "href": "./README.md",
@@ -164,15 +164,33 @@
       "file:size": 175834,
       "file:checksum": "12209175ab29c20eb9e904457572f8088c9509eb8acec86bc81108b941584fdf109f",
       "title": "Neighborhood Resources thumbnail"
+    },
+    "version-2026-12-18": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/health_human_services/neighborhood_resources/versions/2026-12-18.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "neighborhood_resources as extracted on 2026-12-18",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-12-18T12:23:50Z",
+      "table:row_count": 43,
+      "odp:content_hash": "422552599431710746304:43",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 10447,
+      "file:checksum": "1220a8b56ddcf0f6580aec4fc7575d9530bda0a623088286680731cabb9d552f014c"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "neighborhood_resources"
   ],
-  "version": "2026-12-18",
-  "updated": "2026-12-18T21:57:53Z",
-  "odp:source_updated": "2026-12-18T12:23:50Z",
+  "version": "2026-12-26",
+  "updated": "2026-12-26T14:00:37Z",
+  "odp:source_updated": "2026-12-25T11:22:32Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/neighborhood-resources/",
   "table:columns": [
@@ -263,5 +281,5 @@
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
     }
   ],
-  "table:row_count": 43
+  "table:row_count": 42
 }

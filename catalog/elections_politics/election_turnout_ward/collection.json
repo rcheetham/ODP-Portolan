@@ -46,7 +46,7 @@
       "interval": [
         [
           "2026-06-23T21:46:20Z",
-          "2026-06-23T21:46:20Z"
+          "2026-12-23T13:22:18Z"
         ]
       ]
     }
@@ -108,6 +108,31 @@
       "roles": [
         "data"
       ],
+      "version": "2026-12-26",
+      "created": "2026-12-26T14:00:37Z",
+      "odp:source_updated": "2026-12-23T13:22:18Z",
+      "table:row_count": 1431,
+      "odp:content_hash": "v2:13459942340733567467708:1431",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 19056,
+      "file:checksum": "12203c7697108f5d11a8d48d98fde4812c3588318a77ee8be82294ad1c22a4bf8cd8"
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    },
+    "version-2026-12-18": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/election_turnout_ward/versions/2026-12-18.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "election_turnout_ward as extracted on 2026-12-18",
+      "roles": [
+        "archive"
+      ],
       "version": "2026-12-18",
       "created": "2026-12-18T20:12:33Z",
       "odp:source_updated": "2026-06-23T21:46:20Z",
@@ -118,18 +143,11 @@
       "odp:emptied_geometries": 0,
       "file:size": 18367,
       "file:checksum": "12209bef58e730ccb4ff34a9b2211ca2af52cc4941bdca44b7cf533a921cfdf620de"
-    },
-    "documentation": {
-      "href": "./README.md",
-      "type": "text/markdown",
-      "roles": [
-        "documentation"
-      ]
     }
   },
-  "version": "2026-12-18",
-  "updated": "2026-12-18T20:12:33Z",
-  "odp:source_updated": "2026-06-23T21:46:20Z",
+  "version": "2026-12-26",
+  "updated": "2026-12-26T14:00:37Z",
+  "odp:source_updated": "2026-12-23T13:22:18Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/voter-turnout/",
   "table:columns": [
@@ -173,5 +191,5 @@
       "type": "int32"
     }
   ],
-  "table:row_count": 1365
+  "table:row_count": 1431
 }

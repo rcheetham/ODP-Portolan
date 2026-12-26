@@ -37,8 +37,8 @@
       "bbox": [
         [
           -75.2547057903,
-          39.9235460572,
-          -74.9735860802,
+          39.9371993468,
+          -74.9785643511,
           40.1231173411
         ]
       ]
@@ -47,7 +47,7 @@
       "interval": [
         [
           "2026-12-18T00:22:38Z",
-          "2026-12-18T00:22:38Z"
+          "2026-12-26T00:22:29Z"
         ]
       ]
     }
@@ -117,16 +117,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-18",
-      "created": "2026-12-18T21:57:53Z",
-      "odp:source_updated": "2026-12-18T00:22:38Z",
-      "table:row_count": 181,
-      "odp:content_hash": "1537976070747340610869:181",
+      "version": "2026-12-26",
+      "created": "2026-12-26T14:00:37Z",
+      "odp:source_updated": "2026-12-26T00:22:29Z",
+      "table:row_count": 170,
+      "odp:content_hash": "v2:1537466555578597685498:170",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 0,
       "odp:emptied_geometries": 0,
-      "file:size": 12143,
-      "file:checksum": "12203732c2eab93cd7689ec521e48c31e5cf6eee4fedc8abf4b4f7461f97d17cbf6b"
+      "file:size": 11214,
+      "file:checksum": "122078f53a06b1e89a343cd4efb0048aadfcee306a80fd5c07ad1f5ecb122b1e7802"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -144,8 +144,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 47245,
-      "file:checksum": "1220a8589582c1c49591189913cbdc0698914670528e49063fca3702bd30dd8f89ba"
+      "file:size": 49907,
+      "file:checksum": "122066999fdb0af8f7c5607aed2ef7023a3d482d4c54dd7455eb06376a8135155589"
     },
     "documentation": {
       "href": "./README.md",
@@ -163,15 +163,33 @@
       "file:size": 194905,
       "file:checksum": "12204ffa69a68d3487462c6dcc9192bd66dfa461b1717ed3be904b6f317a5acff5d6",
       "title": "Street Lane Closure Emergency Utility Network thumbnail"
+    },
+    "version-2026-12-18": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/lane_closures_utility/versions/2026-12-18.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "lane_closures_utility as extracted on 2026-12-18",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-12-18T00:22:38Z",
+      "table:row_count": 181,
+      "odp:content_hash": "1537976070747340610869:181",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 12143,
+      "file:checksum": "12203732c2eab93cd7689ec521e48c31e5cf6eee4fedc8abf4b4f7461f97d17cbf6b"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "lane_closures_utility"
   ],
-  "version": "2026-12-18",
-  "updated": "2026-12-18T21:57:53Z",
-  "odp:source_updated": "2026-12-18T00:22:38Z",
+  "version": "2026-12-26",
+  "updated": "2026-12-26T14:00:37Z",
+  "odp:source_updated": "2026-12-26T00:22:29Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/street-lane-closure-emergency-utility-network/",
   "table:columns": [
@@ -236,5 +254,5 @@
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
     }
   ],
-  "table:row_count": 181
+  "table:row_count": 170
 }

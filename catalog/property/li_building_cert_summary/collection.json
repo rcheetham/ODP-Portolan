@@ -47,7 +47,7 @@
       "interval": [
         [
           "2026-12-18T06:27:23Z",
-          "2026-12-18T06:27:23Z"
+          "2026-12-26T04:13:08Z"
         ]
       ]
     }
@@ -109,6 +109,31 @@
       "roles": [
         "data"
       ],
+      "version": "2026-12-26",
+      "created": "2026-12-26T14:00:37Z",
+      "odp:source_updated": "2026-12-26T04:13:08Z",
+      "table:row_count": 29919,
+      "odp:content_hash": "v2:276226527736325844726018:29919",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 334071,
+      "file:checksum": "12201b9dc75f759efb9e4482707390eba7322214ef91d30056194db85e2144829ddf"
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    },
+    "version-2026-12-18": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/property/li_building_cert_summary/versions/2026-12-18.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_building_cert_summary as extracted on 2026-12-18",
+      "roles": [
+        "archive"
+      ],
       "version": "2026-12-18",
       "created": "2026-12-18T15:45:53Z",
       "odp:source_updated": "2026-12-18T06:27:23Z",
@@ -119,18 +144,11 @@
       "odp:emptied_geometries": 0,
       "file:size": 333455,
       "file:checksum": "1220297ad9cef469b5c84da3e758e5d50ac3ece32993e51920c226ec5c6314ef6a33"
-    },
-    "documentation": {
-      "href": "./README.md",
-      "type": "text/markdown",
-      "roles": [
-        "documentation"
-      ]
     }
   },
-  "version": "2026-12-18",
-  "updated": "2026-12-18T15:45:53Z",
-  "odp:source_updated": "2026-12-18T06:27:23Z",
+  "version": "2026-12-26",
+  "updated": "2026-12-26T14:00:37Z",
+  "odp:source_updated": "2026-12-26T04:13:08Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-building-certifications/",
   "table:columns": [
@@ -257,5 +275,5 @@
       "type": "int32"
     }
   ],
-  "table:row_count": 29849
+  "table:row_count": 29919
 }

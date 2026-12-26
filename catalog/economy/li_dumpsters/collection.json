@@ -48,7 +48,7 @@
       "interval": [
         [
           "2026-12-17T11:38:04Z",
-          "2026-12-17T11:38:04Z"
+          "2026-12-26T07:42:52Z"
         ]
       ]
     }
@@ -110,6 +110,31 @@
       "roles": [
         "data"
       ],
+      "version": "2026-12-26",
+      "created": "2026-12-26T14:00:37Z",
+      "odp:source_updated": "2026-12-26T07:42:52Z",
+      "table:row_count": 35368,
+      "odp:content_hash": "v2:326664636792403070174499:35368",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 678625,
+      "file:checksum": "12200ec10277c77b577881bd846b3cce41b810886a86e3a40a4bacce918090507f83"
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    },
+    "version-2026-12-18": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/li_dumpsters/versions/2026-12-18.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_dumpsters as extracted on 2026-12-18",
+      "roles": [
+        "archive"
+      ],
       "version": "2026-12-18",
       "created": "2026-12-18T15:45:53Z",
       "odp:source_updated": "2026-12-17T11:38:04Z",
@@ -120,18 +145,11 @@
       "odp:emptied_geometries": 0,
       "file:size": 678372,
       "file:checksum": "12200fc2aa0484cb6b7a6dc00385ef405bd0a00847cad5e5c3808eafcfeee3f92f76"
-    },
-    "documentation": {
-      "href": "./README.md",
-      "type": "text/markdown",
-      "roles": [
-        "documentation"
-      ]
     }
   },
-  "version": "2026-12-18",
-  "updated": "2026-12-18T15:45:53Z",
-  "odp:source_updated": "2026-12-17T11:38:04Z",
+  "version": "2026-12-26",
+  "updated": "2026-12-26T14:00:37Z",
+  "odp:source_updated": "2026-12-26T07:42:52Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-dumpsters/",
   "table:columns": [
@@ -176,5 +194,5 @@
       "description": "Refers to the dumpster business license ID that the dumpster is related to. This can be used to join dumpsters to their related business licenses and obtain an approximate location for the dumpsters."
     }
   ],
-  "table:row_count": 35357
+  "table:row_count": 35368
 }

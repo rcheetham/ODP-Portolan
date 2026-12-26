@@ -48,7 +48,7 @@
       "interval": [
         [
           "2026-12-17T19:12:58Z",
-          "2026-12-17T19:12:58Z"
+          "2026-12-26T08:27:45Z"
         ]
       ]
     }
@@ -118,16 +118,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-18",
-      "created": "2026-12-18T15:45:53Z",
-      "odp:source_updated": "2026-12-17T19:12:58Z",
-      "table:row_count": 5824,
-      "odp:content_hash": "53135456260769581720979:5824",
+      "version": "2026-12-26",
+      "created": "2026-12-26T14:00:37Z",
+      "odp:source_updated": "2026-12-26T08:27:45Z",
+      "table:row_count": 5859,
+      "odp:content_hash": "v2:53652015234513446452251:5859",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 159,
       "odp:emptied_geometries": 0,
-      "file:size": 468536,
-      "file:checksum": "1220ef063fd3318802a640c1499e041e0a20b6f09dd0b469377c2c9ec2bbd1b0fef0"
+      "file:size": 471053,
+      "file:checksum": "1220baaadc610445e805ff6778a7ae6aed2d72c3f0fabebbdcee094db608468f74d4"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -145,8 +145,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 4942619,
-      "file:checksum": "12200be11625a0db1751be6a25927f2ad965353b2fe1253004e674c8b2b0178a7322"
+      "file:size": 4971769,
+      "file:checksum": "12201752ff9c256f31bf6fd6837247bfea7727878efbe226d035ee312ea1a8b577c6"
     },
     "documentation": {
       "href": "./README.md",
@@ -164,15 +164,33 @@
       "file:size": 149805,
       "file:checksum": "12201cc2cd5a3f84f13351dc977b3f55bffb8f309094a47c430e8ff51fa9da43be00",
       "title": "Licenses and Inspections BEE Case Investigations thumbnail"
+    },
+    "version-2026-12-18": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/li_bee_investigations/versions/2026-12-18.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_bee_investigations as extracted on 2026-12-18",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2026-12-17T19:12:58Z",
+      "table:row_count": 5824,
+      "odp:content_hash": "53135456260769581720979:5824",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 159,
+      "odp:emptied_geometries": 0,
+      "file:size": 468536,
+      "file:checksum": "1220ef063fd3318802a640c1499e041e0a20b6f09dd0b469377c2c9ec2bbd1b0fef0"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "li_bee_investigations"
   ],
-  "version": "2026-12-18",
-  "updated": "2026-12-18T15:45:53Z",
-  "odp:source_updated": "2026-12-17T19:12:58Z",
+  "version": "2026-12-26",
+  "updated": "2026-12-26T14:00:37Z",
+  "odp:source_updated": "2026-12-26T08:27:45Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-bee-investigations/",
   "table:columns": [
@@ -265,5 +283,5 @@
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
     }
   ],
-  "table:row_count": 5824
+  "table:row_count": 5859
 }

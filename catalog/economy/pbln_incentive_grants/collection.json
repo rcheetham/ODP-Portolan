@@ -37,7 +37,7 @@
     "spatial": {
       "bbox": [
         [
-          -75.2494765414,
+          -75.2528565001,
           39.8927955598,
           -74.9750965135,
           40.1004935422
@@ -48,7 +48,7 @@
       "interval": [
         [
           "2026-09-12T08:21:08Z",
-          "2026-09-12T08:21:08Z"
+          "2026-12-26T12:07:08Z"
         ]
       ]
     }
@@ -118,16 +118,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-18",
-      "created": "2026-12-18T20:12:33Z",
-      "odp:source_updated": "2026-09-12T08:21:08Z",
-      "table:row_count": 149,
-      "odp:content_hash": "1370919733027814453408:149",
+      "version": "2026-12-26",
+      "created": "2026-12-26T14:00:37Z",
+      "odp:source_updated": "2026-12-26T12:07:08Z",
+      "table:row_count": 166,
+      "odp:content_hash": "v2:1614793090950940307654:166",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 0,
       "odp:emptied_geometries": 0,
-      "file:size": 13851,
-      "file:checksum": "1220fb9ed3885f6ded64510ca45232276905510414aa5a96578ca5fff48064df63b3"
+      "file:size": 15087,
+      "file:checksum": "1220d8b1aa1370572448431feea6757dc3f74a4248e062e357479535744f1e77691a"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -145,8 +145,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 71018,
-      "file:checksum": "122000442956b229ed84b60b05adc3672ecb19bdb263f8724a873cf6862b689ef383"
+      "file:size": 77890,
+      "file:checksum": "122053c1d4b45401d89501d6437b07793ec6cfeb1b10e5ed9275061bdb8ba6035d20"
     },
     "documentation": {
       "href": "./README.md",
@@ -164,15 +164,33 @@
       "file:size": 201323,
       "file:checksum": "122016340fc81e60206eea13de83bf483620cd5c55e318b71ac091ec936daac68cc9",
       "title": "Philadelphia Business Lending Network Incentive Grant Program thumbnail"
+    },
+    "version-2026-12-18": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/pbln_incentive_grants/versions/2026-12-18.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "pbln_incentive_grants as extracted on 2026-12-18",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T20:12:33Z",
+      "odp:source_updated": "2026-09-12T08:21:08Z",
+      "table:row_count": 149,
+      "odp:content_hash": "1370919733027814453408:149",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 13851,
+      "file:checksum": "1220fb9ed3885f6ded64510ca45232276905510414aa5a96578ca5fff48064df63b3"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pbln_incentive_grants"
   ],
-  "version": "2026-12-18",
-  "updated": "2026-12-18T20:12:33Z",
-  "odp:source_updated": "2026-09-12T08:21:08Z",
+  "version": "2026-12-26",
+  "updated": "2026-12-26T14:00:37Z",
+  "odp:source_updated": "2026-12-26T12:07:08Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/pbln-program-grants/",
   "table:columns": [
@@ -213,5 +231,5 @@
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
     }
   ],
-  "table:row_count": 149
+  "table:row_count": 166
 }

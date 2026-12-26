@@ -46,7 +46,7 @@
       "interval": [
         [
           "2026-06-23T21:21:55Z",
-          "2026-06-23T21:21:55Z"
+          "2026-12-23T13:22:28Z"
         ]
       ]
     }
@@ -108,6 +108,31 @@
       "roles": [
         "data"
       ],
+      "version": "2026-12-26",
+      "created": "2026-12-26T14:00:37Z",
+      "odp:source_updated": "2026-12-23T13:22:28Z",
+      "table:row_count": 146,
+      "odp:content_hash": "v2:1346593886391334166595:146",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 5259,
+      "file:checksum": "12201762b12e3501e4c2353eac3d058d2c8cc48a9e666ff3e3b40dc98501b5d4c282"
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    },
+    "version-2026-12-18": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/election_turnout_ward_rank_5/versions/2026-12-18.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "election_turnout_ward_rank_5 as extracted on 2026-12-18",
+      "roles": [
+        "archive"
+      ],
       "version": "2026-12-18",
       "created": "2026-12-18T20:12:33Z",
       "odp:source_updated": "2026-06-23T21:21:55Z",
@@ -118,18 +143,11 @@
       "odp:emptied_geometries": 0,
       "file:size": 5276,
       "file:checksum": "1220390adef41e74ccf94277f5725cbd6701594868e61a5b7c63364abd4530f37748"
-    },
-    "documentation": {
-      "href": "./README.md",
-      "type": "text/markdown",
-      "roles": [
-        "documentation"
-      ]
     }
   },
-  "version": "2026-12-18",
-  "updated": "2026-12-18T20:12:33Z",
-  "odp:source_updated": "2026-06-23T21:21:55Z",
+  "version": "2026-12-26",
+  "updated": "2026-12-26T14:00:37Z",
+  "odp:source_updated": "2026-12-23T13:22:28Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/voter-turnout/",
   "table:columns": [
@@ -178,5 +196,5 @@
       "type": "int32"
     }
   ],
-  "table:row_count": 150
+  "table:row_count": 146
 }

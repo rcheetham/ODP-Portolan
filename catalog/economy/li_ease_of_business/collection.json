@@ -47,7 +47,7 @@
       "interval": [
         [
           "2026-12-17T12:16:14Z",
-          "2026-12-17T12:16:14Z"
+          "2026-12-26T08:12:51Z"
         ]
       ]
     }
@@ -109,6 +109,31 @@
       "roles": [
         "data"
       ],
+      "version": "2026-12-26",
+      "created": "2026-12-26T14:00:37Z",
+      "odp:source_updated": "2026-12-26T08:12:51Z",
+      "table:row_count": 43292,
+      "odp:content_hash": "v2:399133183773121034678065:43292",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 1381294,
+      "file:checksum": "1220d87f831f7cda10262aed83e1bbe6c3e59affe41d0a3d89855a7e4f5331e65259"
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    },
+    "version-2026-12-18": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/li_ease_of_business/versions/2026-12-18.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_ease_of_business as extracted on 2026-12-18",
+      "roles": [
+        "archive"
+      ],
       "version": "2026-12-18",
       "created": "2026-12-18T15:45:53Z",
       "odp:source_updated": "2026-12-17T12:16:14Z",
@@ -119,18 +144,11 @@
       "odp:emptied_geometries": 0,
       "file:size": 1377134,
       "file:checksum": "122016c75dc44989bdcc8c8c068ace9910d62b4f54cd24e458a13192a179597c6db3"
-    },
-    "documentation": {
-      "href": "./README.md",
-      "type": "text/markdown",
-      "roles": [
-        "documentation"
-      ]
     }
   },
-  "version": "2026-12-18",
-  "updated": "2026-12-18T15:45:53Z",
-  "odp:source_updated": "2026-12-17T12:16:14Z",
+  "version": "2026-12-26",
+  "updated": "2026-12-26T14:00:37Z",
+  "odp:source_updated": "2026-12-26T08:12:51Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-ease-of-business/",
   "table:columns": [
@@ -223,5 +241,5 @@
       "description": "The type of review the permit receives: Accelerated, Standard, Comply with EZ Standard"
     }
   ],
-  "table:row_count": 43148
+  "table:row_count": 43292
 }

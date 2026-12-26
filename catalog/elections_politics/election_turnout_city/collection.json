@@ -46,7 +46,7 @@
       "interval": [
         [
           "2026-06-23T21:21:13Z",
-          "2026-06-23T21:21:13Z"
+          "2026-12-23T13:23:47Z"
         ]
       ]
     }
@@ -108,6 +108,31 @@
       "roles": [
         "data"
       ],
+      "version": "2026-12-26",
+      "created": "2026-12-26T14:00:37Z",
+      "odp:source_updated": "2026-12-23T13:23:47Z",
+      "table:row_count": 27,
+      "odp:content_hash": "v2:214502695756073406756:27",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 3384,
+      "file:checksum": "1220bf00069265fc77da613ae804606f948d9dc4dea526d5cc1c825562a017ff4f12"
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    },
+    "version-2026-12-18": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/election_turnout_city/versions/2026-12-18.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "election_turnout_city as extracted on 2026-12-18",
+      "roles": [
+        "archive"
+      ],
       "version": "2026-12-18",
       "created": "2026-12-18T20:12:33Z",
       "odp:source_updated": "2026-06-23T21:21:13Z",
@@ -118,18 +143,11 @@
       "odp:emptied_geometries": 0,
       "file:size": 3365,
       "file:checksum": "12207325dc7d2bb553ea0ba5a77c0b85b5ffbcb48b753c6730f7dcc2a8b4ce9add33"
-    },
-    "documentation": {
-      "href": "./README.md",
-      "type": "text/markdown",
-      "roles": [
-        "documentation"
-      ]
     }
   },
-  "version": "2026-12-18",
-  "updated": "2026-12-18T20:12:33Z",
-  "odp:source_updated": "2026-06-23T21:21:13Z",
+  "version": "2026-12-26",
+  "updated": "2026-12-26T14:00:37Z",
+  "odp:source_updated": "2026-12-23T13:23:47Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/voter-turnout/",
   "table:columns": [
@@ -168,5 +186,5 @@
       "description": "The total votes cast in a particular area divided by the number of voters registered there at the time of the election. 1.00 would mean that the number of votes from an area equaled the number of voters, i.e. everyone voted."
     }
   ],
-  "table:row_count": 26
+  "table:row_count": 27
 }

@@ -47,7 +47,7 @@
       "interval": [
         [
           "2026-12-17T11:38:10Z",
-          "2026-12-17T11:38:10Z"
+          "2026-12-26T07:42:33Z"
         ]
       ]
     }
@@ -109,6 +109,31 @@
       "roles": [
         "data"
       ],
+      "version": "2026-12-26",
+      "created": "2026-12-26T14:00:37Z",
+      "odp:source_updated": "2026-12-26T07:42:33Z",
+      "table:row_count": 69362,
+      "odp:content_hash": "v2:638191123051519692445836:69362",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 3787599,
+      "file:checksum": "12207febebdb931f8133c658cfe743e83c0fc02e524a1f878835c13fcc86c7d0f92f"
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    },
+    "version-2026-12-18": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_enforcement_actions/versions/2026-12-18.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_enforcement_actions as extracted on 2026-12-18",
+      "roles": [
+        "archive"
+      ],
       "version": "2026-12-18",
       "created": "2026-12-18T15:45:53Z",
       "odp:source_updated": "2026-12-17T11:38:10Z",
@@ -119,18 +144,11 @@
       "odp:emptied_geometries": 0,
       "file:size": 3774428,
       "file:checksum": "1220a2298a2f0ea2712c5f4eeedd1cee6c4fdf3c8515558a77a787399686a85b2302"
-    },
-    "documentation": {
-      "href": "./README.md",
-      "type": "text/markdown",
-      "roles": [
-        "documentation"
-      ]
     }
   },
-  "version": "2026-12-18",
-  "updated": "2026-12-18T15:45:53Z",
-  "odp:source_updated": "2026-12-17T11:38:10Z",
+  "version": "2026-12-26",
+  "updated": "2026-12-26T14:00:37Z",
+  "odp:source_updated": "2026-12-26T07:42:33Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-enforcement-actions/",
   "table:columns": [
@@ -204,5 +222,5 @@
       "description": "ZIP code of the address of the case file from which the enforcement action was generated. This is also the address where the enforcement action may take place if an action is completed."
     }
   ],
-  "table:row_count": 69053
+  "table:row_count": 69362
 }

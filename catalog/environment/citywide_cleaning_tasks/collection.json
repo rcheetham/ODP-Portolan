@@ -47,7 +47,7 @@
       "interval": [
         [
           "2026-12-18T06:50:23Z",
-          "2026-12-18T06:50:23Z"
+          "2026-12-26T06:49:21Z"
         ]
       ]
     }
@@ -117,16 +117,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-18",
-      "created": "2026-12-18T20:12:33Z",
-      "odp:source_updated": "2026-12-18T06:50:23Z",
-      "table:row_count": 570333,
-      "odp:content_hash": "5260373464601558192105934:570333",
+      "version": "2026-12-26",
+      "created": "2026-12-26T14:00:37Z",
+      "odp:source_updated": "2026-12-26T06:49:21Z",
+      "table:row_count": 576222,
+      "odp:content_hash": "v2:5316571232709138241478468:576222",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 1,
       "odp:emptied_geometries": 0,
-      "file:size": 23985039,
-      "file:checksum": "12207fb1e0a81436d5a73fb3da37c7b97350424eb55752bb759235327be7fc14f12b"
+      "file:size": 24353371,
+      "file:checksum": "1220e8fbb550c2a920d0cfd69da85747e281b4d0b93c46f05e3e4cf7ea176dba7750"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -144,8 +144,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 44936025,
-      "file:checksum": "122066659e5b6343069d39015aab3050cc2a79f9faaf112d602035161a0a1abab8ab"
+      "file:size": 45419622,
+      "file:checksum": "12203eb67bbdf15f1abb38c3e974205ff13b5c3c523736db574964b0a365b77334d4"
     },
     "documentation": {
       "href": "./README.md",
@@ -163,15 +163,33 @@
       "file:size": 342847,
       "file:checksum": "1220fe5da1293dbe2f04159b73a6e76303a8c51731952942eb42f0e5825256188484",
       "title": "Citywide Cleaning Program Tasks thumbnail"
+    },
+    "version-2026-12-18": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/citywide_cleaning_tasks/versions/2026-12-18.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "citywide_cleaning_tasks as extracted on 2026-12-18",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T20:12:33Z",
+      "odp:source_updated": "2026-12-18T06:50:23Z",
+      "table:row_count": 570333,
+      "odp:content_hash": "5260373464601558192105934:570333",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 1,
+      "odp:emptied_geometries": 0,
+      "file:size": 23985039,
+      "file:checksum": "12207fb1e0a81436d5a73fb3da37c7b97350424eb55752bb759235327be7fc14f12b"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "citywide_cleaning_tasks"
   ],
-  "version": "2026-12-18",
-  "updated": "2026-12-18T20:12:33Z",
-  "odp:source_updated": "2026-12-18T06:50:23Z",
+  "version": "2026-12-26",
+  "updated": "2026-12-26T14:00:37Z",
+  "odp:source_updated": "2026-12-26T06:49:21Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/citywide-cleaning-program/",
   "table:columns": [
@@ -201,5 +219,5 @@
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
     }
   ],
-  "table:row_count": 570333
+  "table:row_count": 576222
 }

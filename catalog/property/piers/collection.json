@@ -48,7 +48,7 @@
       "interval": [
         [
           "2026-12-17T23:22:46Z",
-          "2026-12-17T23:22:46Z"
+          "2026-12-25T00:23:04Z"
         ]
       ]
     }
@@ -118,16 +118,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-18",
-      "created": "2026-12-18T20:12:33Z",
-      "odp:source_updated": "2026-12-17T23:22:46Z",
+      "version": "2026-12-26",
+      "created": "2026-12-26T14:00:37Z",
+      "odp:source_updated": "2026-12-25T00:23:04Z",
       "table:row_count": 142,
-      "odp:content_hash": "1279930981187885024551:142",
+      "odp:content_hash": "v2:1401593679806974128264:142",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 0,
       "odp:emptied_geometries": 0,
       "file:size": 40625,
-      "file:checksum": "1220a23925b41ad5faf103d6f6a43ecb394b8bb812350d3d64c15abda7a52ad5aed7"
+      "file:checksum": "1220db92b6517acbdcff821d17e1c6e38d1dbce8b0becbcc8a74b8f247cc96c02313"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -145,8 +145,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 72910,
-      "file:checksum": "1220107e47d12a36cf2851237898cb3172e27431caf2089a792da27c9ddfd6a9286d"
+      "file:size": 72942,
+      "file:checksum": "122038e082160d26b70c2b5e1ae42ba9aef7583befde01bf7370784a07ac0d58155e"
     },
     "documentation": {
       "href": "./README.md",
@@ -164,15 +164,33 @@
       "file:size": 184412,
       "file:checksum": "12209feb21f986c736c7951515b497e5ff3f96dde519796257fd007c267a2fbfcf8b",
       "title": "Piers thumbnail"
+    },
+    "version-2026-12-18": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/property/piers/versions/2026-12-18.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "piers as extracted on 2026-12-18",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T20:12:33Z",
+      "odp:source_updated": "2026-12-17T23:22:46Z",
+      "table:row_count": 142,
+      "odp:content_hash": "1279930981187885024551:142",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 40625,
+      "file:checksum": "1220a23925b41ad5faf103d6f6a43ecb394b8bb812350d3d64c15abda7a52ad5aed7"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "piers"
   ],
-  "version": "2026-12-18",
-  "updated": "2026-12-18T20:12:33Z",
-  "odp:source_updated": "2026-12-17T23:22:46Z",
+  "version": "2026-12-26",
+  "updated": "2026-12-26T14:00:37Z",
+  "odp:source_updated": "2026-12-25T00:23:04Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/piers/",
   "table:columns": [

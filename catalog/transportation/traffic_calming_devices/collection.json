@@ -47,7 +47,7 @@
       "interval": [
         [
           "2026-12-18T03:17:35Z",
-          "2026-12-18T03:17:35Z"
+          "2026-12-26T03:12:36Z"
         ]
       ]
     }
@@ -117,16 +117,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-18",
-      "created": "2026-12-18T21:57:53Z",
-      "odp:source_updated": "2026-12-18T03:17:35Z",
-      "table:row_count": 1886,
-      "odp:content_hash": "17494316284352937240054:1886",
+      "version": "2026-12-26",
+      "created": "2026-12-26T14:00:37Z",
+      "odp:source_updated": "2026-12-26T03:12:36Z",
+      "table:row_count": 1888,
+      "odp:content_hash": "v2:17374333100756691202119:1888",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 0,
       "odp:emptied_geometries": 0,
-      "file:size": 93493,
-      "file:checksum": "12201a536c96139210fa99633821e10b6f7830babd35f29358cea6ee03eb6a26ed46"
+      "file:size": 93535,
+      "file:checksum": "12209f75b8ed550084c322c9ac25d8d0f4118764bc428279355f254e918cedb6b3c0"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -144,8 +144,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 318463,
-      "file:checksum": "12201a98783939f059b7032803742b6922e1b3c815005163a13fc930092a85cd7c69"
+      "file:size": 318733,
+      "file:checksum": "1220fbe7ffeba79b631ef6035f2f7d53740a03f1de076a01f8ba271f5436c06a03b3"
     },
     "documentation": {
       "href": "./README.md",
@@ -163,15 +163,33 @@
       "file:size": 121114,
       "file:checksum": "1220b064580b496938a8a93eb1d95fb1b4a35a11eedf987dd3d956f925aa57c3d20a",
       "title": "Traffic Calming Devices thumbnail"
+    },
+    "version-2026-12-18": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/traffic_calming_devices/versions/2026-12-18.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "traffic_calming_devices as extracted on 2026-12-18",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-12-18T03:17:35Z",
+      "table:row_count": 1886,
+      "odp:content_hash": "17494316284352937240054:1886",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 93493,
+      "file:checksum": "12201a536c96139210fa99633821e10b6f7830babd35f29358cea6ee03eb6a26ed46"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "traffic_calming_devices"
   ],
-  "version": "2026-12-18",
-  "updated": "2026-12-18T21:57:53Z",
-  "odp:source_updated": "2026-12-18T03:17:35Z",
+  "version": "2026-12-26",
+  "updated": "2026-12-26T14:00:37Z",
+  "odp:source_updated": "2026-12-26T03:12:36Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/traffic-calming/",
   "table:columns": [
@@ -202,5 +220,5 @@
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
     }
   ],
-  "table:row_count": 1886
+  "table:row_count": 1888
 }

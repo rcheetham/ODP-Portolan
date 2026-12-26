@@ -49,7 +49,7 @@
       "interval": [
         [
           "2026-12-17T20:52:27Z",
-          "2026-12-17T20:52:27Z"
+          "2026-12-26T08:47:44Z"
         ]
       ]
     }
@@ -119,16 +119,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-18",
-      "created": "2026-12-18T15:45:53Z",
-      "odp:source_updated": "2026-12-17T20:52:27Z",
-      "table:row_count": 16283,
-      "odp:content_hash": "150177930903106144232198:16283",
+      "version": "2026-12-26",
+      "created": "2026-12-26T14:00:37Z",
+      "odp:source_updated": "2026-12-26T08:47:44Z",
+      "table:row_count": 16572,
+      "odp:content_hash": "v2:153186324513622360095714:16572",
       "odp:repaired_geometries": 0,
-      "odp:null_geometries": 133,
+      "odp:null_geometries": 136,
       "odp:emptied_geometries": 0,
-      "file:size": 1927993,
-      "file:checksum": "1220774e42e586662b1eeb3df57c48760247ac05ea0261183b43f33cf9c2622c3e63"
+      "file:size": 1933178,
+      "file:checksum": "122043fe898f5d93f19a085e504f29933ab6bf81da7d9e72a9e00517547915897c06"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -146,8 +146,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 23076121,
-      "file:checksum": "1220ef4f5b34b99b6b18d745f6e6f916a7f01ce89b1eaacd400afa5c49f03547a2b9"
+      "file:size": 23447683,
+      "file:checksum": "1220cd8ad5ebaabccb7a955a43b9227d1a43e1a75fc01d01cd2f8e790a27bd5d2ed8"
     },
     "documentation": {
       "href": "./README.md",
@@ -165,15 +165,33 @@
       "file:size": 214939,
       "file:checksum": "1220a12049302a3ae6b67db4f8a8cafd726b3b76cb2356393b1a41abc082851dbe84",
       "title": "Licenses and Inspections Permit Documents thumbnail"
+    },
+    "version-2026-12-18": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permit_documents/versions/2026-12-18.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_permit_documents as extracted on 2026-12-18",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2026-12-17T20:52:27Z",
+      "table:row_count": 16283,
+      "odp:content_hash": "150177930903106144232198:16283",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 133,
+      "odp:emptied_geometries": 0,
+      "file:size": 1927993,
+      "file:checksum": "1220774e42e586662b1eeb3df57c48760247ac05ea0261183b43f33cf9c2622c3e63"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "li_permit_documents"
   ],
-  "version": "2026-12-18",
-  "updated": "2026-12-18T15:45:53Z",
-  "odp:source_updated": "2026-12-17T20:52:27Z",
+  "version": "2026-12-26",
+  "updated": "2026-12-26T14:00:37Z",
+  "odp:source_updated": "2026-12-26T08:47:44Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-permit-documents/",
   "table:columns": [
@@ -270,5 +288,5 @@
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
     }
   ],
-  "table:row_count": 16283
+  "table:row_count": 16572
 }

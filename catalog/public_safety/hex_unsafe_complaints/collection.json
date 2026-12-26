@@ -48,7 +48,7 @@
       "interval": [
         [
           "2026-12-17T12:32:40Z",
-          "2026-12-17T12:32:40Z"
+          "2026-12-26T08:47:23Z"
         ]
       ]
     }
@@ -112,16 +112,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-18",
-      "created": "2026-12-18T21:57:53Z",
-      "odp:source_updated": "2026-12-17T12:32:40Z",
-      "table:row_count": 1093,
-      "odp:content_hash": "10058906252016989818182:1093",
+      "version": "2026-12-26",
+      "created": "2026-12-26T14:00:37Z",
+      "odp:source_updated": "2026-12-26T08:47:23Z",
+      "table:row_count": 1101,
+      "odp:content_hash": "v2:10216677629682420845914:1101",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 0,
       "odp:emptied_geometries": 0,
-      "file:size": 107559,
-      "file:checksum": "122017145c2799d58d00dbd1dfe85b02a8a769bb2f47b3f48eb472d0cc12351d9467"
+      "file:size": 108315,
+      "file:checksum": "12203f005d7efd8864a45ca48e3113c93e892a8c6a1a7fa2300b409c6868a4c997f5"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -139,8 +139,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 143814,
-      "file:checksum": "122065e64c8564fad1fb44878ba9cfd96821bde71e775f9474a1ee7fe91170f2b356"
+      "file:size": 144675,
+      "file:checksum": "1220dce974b6cd4190a9ecf056ee3af0ad0c77109bee65ef5ca67c47976b199f89c4"
     },
     "documentation": {
       "href": "./README.md",
@@ -158,15 +158,33 @@
       "file:size": 256134,
       "file:checksum": "1220b5f7291459c431afffb72bae57d7022114ad2e7dede9b43cc95c690fb09b8795",
       "title": "Licenses and Inspections Unsafe Property Complaints by Hex Bins thumbnail"
+    },
+    "version-2026-12-18": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/hex_unsafe_complaints/versions/2026-12-18.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "hex_unsafe_complaints as extracted on 2026-12-18",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-12-17T12:32:40Z",
+      "table:row_count": 1093,
+      "odp:content_hash": "10058906252016989818182:1093",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 107559,
+      "file:checksum": "122017145c2799d58d00dbd1dfe85b02a8a769bb2f47b3f48eb472d0cc12351d9467"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "hex_unsafe_complaints"
   ],
-  "version": "2026-12-18",
-  "updated": "2026-12-18T21:57:53Z",
-  "odp:source_updated": "2026-12-17T12:32:40Z",
+  "version": "2026-12-26",
+  "updated": "2026-12-26T14:00:37Z",
+  "odp:source_updated": "2026-12-26T08:47:23Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/unsafe-property-by-hex-bin/",
   "table:columns": [
@@ -203,5 +221,5 @@
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
     }
   ],
-  "table:row_count": 1093
+  "table:row_count": 1101
 }

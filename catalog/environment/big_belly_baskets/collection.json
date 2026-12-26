@@ -47,7 +47,7 @@
       "interval": [
         [
           "2026-12-13T02:22:41Z",
-          "2026-12-13T02:22:41Z"
+          "2026-12-20T02:22:29Z"
         ]
       ]
     }
@@ -117,16 +117,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-18",
-      "created": "2026-12-18T20:12:33Z",
-      "odp:source_updated": "2026-12-13T02:22:41Z",
-      "table:row_count": 1948,
-      "odp:content_hash": "18117939050939935328026:1948",
+      "version": "2026-12-26",
+      "created": "2026-12-26T14:00:37Z",
+      "odp:source_updated": "2026-12-20T02:22:29Z",
+      "table:row_count": 1949,
+      "odp:content_hash": "v2:17995564439902184917956:1949",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 0,
       "odp:emptied_geometries": 0,
-      "file:size": 75431,
-      "file:checksum": "122018db47262964fe1168fd2eb98e2aed4e3a285483f4b1024842b6aa2d0c9cad67"
+      "file:size": 75557,
+      "file:checksum": "122013c332bc98a841bb6f45a6c81e852f5487cf515559e040f56d033caa545d07ce"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -144,8 +144,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 444725,
-      "file:checksum": "12207d0273141271acbe7c6ef5a6b9af11d59599a50b44ec520b79a36013c5449f62"
+      "file:size": 445000,
+      "file:checksum": "1220237445c5627054be91694f7fc1927d56665b3505bd2aa0923b4b58fb446f2efa"
     },
     "documentation": {
       "href": "./README.md",
@@ -163,15 +163,33 @@
       "file:size": 182022,
       "file:checksum": "1220a76c7f9f37ac4552e7f3567f0406858c5692153c33c4810d2d25852845555e6a",
       "title": "Big Belly Waste Baskets (Trash Bins) thumbnail"
+    },
+    "version-2026-12-18": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/big_belly_baskets/versions/2026-12-18.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "big_belly_baskets as extracted on 2026-12-18",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T20:12:33Z",
+      "odp:source_updated": "2026-12-13T02:22:41Z",
+      "table:row_count": 1948,
+      "odp:content_hash": "18117939050939935328026:1948",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 75431,
+      "file:checksum": "122018db47262964fe1168fd2eb98e2aed4e3a285483f4b1024842b6aa2d0c9cad67"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "big_belly_baskets"
   ],
-  "version": "2026-12-18",
-  "updated": "2026-12-18T20:12:33Z",
-  "odp:source_updated": "2026-12-13T02:22:41Z",
+  "version": "2026-12-26",
+  "updated": "2026-12-26T14:00:37Z",
+  "odp:source_updated": "2026-12-20T02:22:29Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/big-belly-waste-baskets-trash-bins/",
   "table:columns": [
@@ -201,5 +219,5 @@
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
     }
   ],
-  "table:row_count": 1948
+  "table:row_count": 1949
 }

@@ -49,7 +49,7 @@
       "interval": [
         [
           "2026-12-18T12:24:03Z",
-          "2026-12-18T12:24:03Z"
+          "2026-12-25T12:23:45Z"
         ]
       ]
     }
@@ -119,16 +119,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-18",
-      "created": "2026-12-18T21:57:53Z",
-      "odp:source_updated": "2026-12-18T12:24:03Z",
-      "table:row_count": 17610,
-      "odp:content_hash": "162455617985207699227598:17610",
+      "version": "2026-12-26",
+      "created": "2026-12-26T14:00:37Z",
+      "odp:source_updated": "2026-12-25T12:23:45Z",
+      "table:row_count": 17614,
+      "odp:content_hash": "v2:162826684135089188169932:17614",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 0,
       "odp:emptied_geometries": 0,
-      "file:size": 7653167,
-      "file:checksum": "122009fbe8b5a5fb03db95f926418d2a89ea7388045b80d88034667b89a52b6eb534"
+      "file:size": 7652883,
+      "file:checksum": "122063f8ff2ce6134a8aeb1dbcb08f605afd32c1782fab4bbfe6d10d3b3d247ca5c0"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -146,8 +146,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 4360933,
-      "file:checksum": "12208e56831738b6ceaba7c0b9c4608d2074db8601f999ec980aceda7d4f9e15d864"
+      "file:size": 4360789,
+      "file:checksum": "1220e295e5097336560a484efc59958fd72459ed0d907ff2e62d5643b1421602e5ca"
     },
     "documentation": {
       "href": "./README.md",
@@ -165,15 +165,33 @@
       "file:size": 217652,
       "file:checksum": "122003e9812feb779917189e03696f4dde7fadf3ebe12f8d839b68bc7a6f8e1c9ccc",
       "title": "Department of Records Easements thumbnail"
+    },
+    "version-2026-12-18": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/property/dor_easements/versions/2026-12-18.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "dor_easements as extracted on 2026-12-18",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-12-18T12:24:03Z",
+      "table:row_count": 17610,
+      "odp:content_hash": "162455617985207699227598:17610",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 7653167,
+      "file:checksum": "122009fbe8b5a5fb03db95f926418d2a89ea7388045b80d88034667b89a52b6eb534"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "dor_easements"
   ],
-  "version": "2026-12-18",
-  "updated": "2026-12-18T21:57:53Z",
-  "odp:source_updated": "2026-12-18T12:24:03Z",
+  "version": "2026-12-26",
+  "updated": "2026-12-26T14:00:37Z",
+  "odp:source_updated": "2026-12-25T12:23:45Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/department-of-records-easement/",
   "table:columns": [
@@ -218,5 +236,5 @@
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
     }
   ],
-  "table:row_count": 17610
+  "table:row_count": 17614
 }
