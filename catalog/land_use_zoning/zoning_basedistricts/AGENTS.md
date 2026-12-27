@@ -79,6 +79,58 @@ WHERE pendingbill IS NOT NULL
 LIMIT 20;
 ```
 
+## Earlier editions
+
+The archive holds 15 earlier editions of the base districts. `collection.json`
+gives each as a `version-<version>` asset, with `odp:edition` as its label.
+
+| Edition | Source | Zoning code |
+|---|---|---|
+| `2001-10`, `2009-12` | the historic zoning files on OpenDataPhilly | before August 2012 |
+| `2012-07` | the City service `Zoning_PreAug2012` | before August 2012 |
+| `2012-08` | the historic zoning file of August 2012 | from August 2012 |
+| `2015-03` to `2025-12` | the City's yearly snapshot services | from August 2012 |
+
+- Each edition has the columns of the current file. A column that an edition
+  does not have is null.
+- The editions before August 2012 have only `code`. The old `CATEGORY` column
+  is dropped. Their codes, such as `R10A` and `C2`, are from the old zoning
+  code. They do not join to
+  [zoning_descriptions](../zoning_descriptions/AGENTS.md).
+- In `2001-10` and `2009-12`, some small polygons have no `code`.
+- In `2025-12`, one polygon has an empty geometry.
+- `2015-03` to `2020-06` have no `sunset_date`, `sunsetbillnum` or
+  `sunsetbilllink`. `2022-12` and `2023-03` also had edit-tracking columns,
+  which are dropped.
+
+The base district of City Hall in each era of the zoning code:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT regexp_extract(filename, '([0-9]{4}-[0-9]{2})', 1) AS edition, code, long_code
+FROM read_parquet([getvariable('base') || '/land_use_zoning/zoning_basedistricts/versions/2001-10.parquet',
+                   getvariable('base') || '/land_use_zoning/zoning_basedistricts/versions/2012-08.parquet',
+                   getvariable('base') || '/land_use_zoning/zoning_basedistricts/versions/2025-12.parquet'],
+                  filename = true)
+WHERE ST_Contains(geometry, ST_Point(-75.1636, 39.9526))
+ORDER BY 1;
+```
+
+The area of each old zoning code in October 2001, in square miles:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT code, round(sum(ST_Area(ST_Transform(geometry, 'OGC:CRS84', 'EPSG:2272', always_xy := true))) / 27878400, 2) AS sq_mi
+FROM read_parquet(getvariable('base') || '/land_use_zoning/zoning_basedistricts/versions/2001-10.parquet')
+GROUP BY 1 ORDER BY 2 DESC;
+```
+
 ## Versions
 
 `zoning_basedistricts.parquet` is always the current extract. Each earlier extract stays at

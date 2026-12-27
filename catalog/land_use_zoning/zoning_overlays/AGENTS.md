@@ -76,6 +76,30 @@ WHERE overlay_symbol <> '[N/A]'
 ORDER BY overlay_symbol;
 ```
 
+## Earlier editions
+
+The archive holds the overlays of August 2012 as the version `2012-08`, from
+the historic zoning file on OpenDataPhilly.
+
+- The edition has the columns of the current file. `overlay_name`,
+  `overlay_symbol`, `code_section`, `code_section_link` and `sunset_date` come
+  from the old columns with the same meaning. The old `REGULATION` column is
+  dropped. `type`, the pending columns and the sunset bill columns are null.
+- Most rows hold a `sunset_date` of 1 January 1970, the start of Unix time.
+  Treat it as no sunset date.
+
+The overlays at City Hall in August 2012:
+
+```sql
+INSTALL spatial; LOAD spatial;
+INSTALL httpfs; LOAD httpfs;
+SET VARIABLE base = 'https://data.source.coop/opendataphilly/odp-portolan';
+
+SELECT overlay_name, overlay_symbol, code_section
+FROM read_parquet(getvariable('base') || '/land_use_zoning/zoning_overlays/versions/2012-08.parquet')
+WHERE ST_Contains(geometry, ST_Point(-75.1636, 39.9526));
+```
+
 ## Versions
 
 `zoning_overlays.parquet` is always the current extract. Each earlier extract stays at
