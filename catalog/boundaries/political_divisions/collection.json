@@ -48,7 +48,7 @@
       "interval": [
         [
           "2026-09-10T18:35:34Z",
-          "2026-09-10T18:35:34Z"
+          "2026-12-27T08:06:34Z"
         ]
       ]
     }
@@ -163,6 +163,215 @@
       ],
       "file:size": 292573,
       "file:checksum": "122008150d317af85619d2556a39851e0a22e502c82d6f85385440d2ec1d4867b5cc"
+    },
+    "version-2005": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/boundaries/political_divisions/versions/2005.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Political Ward Divisions, 2005",
+      "roles": [
+        "archive"
+      ],
+      "version": "2005",
+      "created": "2026-12-27T08:06:34Z",
+      "odp:source_updated": null,
+      "odp:edition": "2005",
+      "table:row_count": 1683,
+      "odp:content_hash": "v2:15582457962639461178924:1683",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 605585,
+      "file:checksum": "122043b811aec8d4e80719fe045e33bb2c60f2c7cfea2809301af51840ad39ee8ae7"
+    },
+    "version-2008-12": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/boundaries/political_divisions/versions/2008-12.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Political Ward Divisions, December 2008",
+      "roles": [
+        "archive"
+      ],
+      "version": "2008-12",
+      "created": "2026-12-27T08:06:34Z",
+      "odp:source_updated": null,
+      "odp:edition": "December 2008",
+      "table:row_count": 1683,
+      "odp:content_hash": "v2:15821343151723539608336:1683",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 484572,
+      "file:checksum": "1220bd583d9ebc34c7da3ec823b3d2b87eb1be3726a03070491ff8df8268fe31e924"
+    },
+    "version-2009": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/boundaries/political_divisions/versions/2009.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Political Ward Divisions, 2009",
+      "roles": [
+        "archive"
+      ],
+      "version": "2009",
+      "created": "2026-12-27T08:06:34Z",
+      "odp:source_updated": null,
+      "odp:edition": "2009",
+      "table:row_count": 1684,
+      "odp:content_hash": "v2:15300202184636899208060:1684",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 486020,
+      "file:checksum": "12200e907fc14709032c7ee55946e8d6ae690b21b36744fd6092fc40bea5b92f109c"
+    },
+    "version-2010": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/boundaries/political_divisions/versions/2010.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Political Ward Divisions, 2010",
+      "roles": [
+        "archive"
+      ],
+      "version": "2010",
+      "created": "2026-12-27T08:06:34Z",
+      "odp:source_updated": null,
+      "odp:edition": "2010",
+      "table:row_count": 1684,
+      "odp:content_hash": "v2:15262500702704963887346:1684",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 485299,
+      "file:checksum": "1220d2d795f3be5a0f57993e80ddddfc4598f389b7b7690004f39f9d4e0fdbbf0f3a"
+    },
+    "version-2011": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/boundaries/political_divisions/versions/2011.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Political Ward Divisions, 2011",
+      "roles": [
+        "archive"
+      ],
+      "version": "2011",
+      "created": "2026-12-27T08:06:34Z",
+      "odp:source_updated": null,
+      "odp:edition": "2011",
+      "table:row_count": 1687,
+      "odp:content_hash": "v2:15569633419887336242803:1687",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 559774,
+      "file:checksum": "12205a61d43feb1344ad7d815aeb050c329fd7a9d33634dbe354420055b9f591dc58"
+    },
+    "version-2012-09": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/boundaries/political_divisions/versions/2012-09.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Political Ward Divisions, September 2012",
+      "roles": [
+        "archive"
+      ],
+      "version": "2012-09",
+      "created": "2026-12-27T08:06:34Z",
+      "odp:source_updated": null,
+      "odp:edition": "September 2012",
+      "table:row_count": 1687,
+      "odp:content_hash": "v2:15814703299484818212286:1687",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 561874,
+      "file:checksum": "122091b1fd16417e6f64496010ec70a1d747a27788e211ad8f2144405f420d50e3e8"
+    },
+    "version-2013-02": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/boundaries/political_divisions/versions/2013-02.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Political Ward Divisions, February 2013",
+      "roles": [
+        "archive"
+      ],
+      "version": "2013-02",
+      "created": "2026-12-27T08:06:34Z",
+      "odp:source_updated": null,
+      "odp:edition": "February 2013",
+      "table:row_count": 1687,
+      "odp:content_hash": "v2:15814703299484818212286:1687",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 561874,
+      "file:checksum": "122091b1fd16417e6f64496010ec70a1d747a27788e211ad8f2144405f420d50e3e8"
+    },
+    "version-2016": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/boundaries/political_divisions/versions/2016.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Political Ward Divisions, 2016",
+      "roles": [
+        "archive"
+      ],
+      "version": "2016",
+      "created": "2026-12-27T08:06:34Z",
+      "odp:source_updated": null,
+      "odp:edition": "2016",
+      "table:row_count": 1686,
+      "odp:content_hash": "v2:15621992664418582116117:1686",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 563653,
+      "file:checksum": "12202a25cb62e0f8ef133ee04fad9d8c89ae5331b616cd49dd5dcf869a704f1b30c2"
+    },
+    "version-2018-01": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/boundaries/political_divisions/versions/2018-01.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Political Ward Divisions, January 2018",
+      "roles": [
+        "archive"
+      ],
+      "version": "2018-01",
+      "created": "2026-12-27T08:06:34Z",
+      "odp:source_updated": null,
+      "odp:edition": "January 2018",
+      "table:row_count": 1688,
+      "odp:content_hash": "v2:16020946066615287197365:1688",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 563676,
+      "file:checksum": "1220051e42880787f5492b4dbbbe7932b2b505225a60e9359e15236a17e2af755246"
+    },
+    "version-2018-08": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/boundaries/political_divisions/versions/2018-08.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Political Ward Divisions, August 2018",
+      "roles": [
+        "archive"
+      ],
+      "version": "2018-08",
+      "created": "2026-12-27T08:06:34Z",
+      "odp:source_updated": null,
+      "odp:edition": "August 2018",
+      "table:row_count": 1692,
+      "odp:content_hash": "v2:15821134479028074967676:1692",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 575520,
+      "file:checksum": "12208998065271c34133fda70f1f4c6f4b0d47fe395817d279b81b4c1a95d791e57c"
+    },
+    "version-2019-09": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/boundaries/political_divisions/versions/2019-09.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Political Ward Divisions, September 2019",
+      "roles": [
+        "archive"
+      ],
+      "version": "2019-09",
+      "created": "2026-12-27T08:06:34Z",
+      "odp:source_updated": null,
+      "odp:edition": "September 2019",
+      "table:row_count": 1703,
+      "odp:content_hash": "v2:16037088356923390685013:1703",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 581543,
+      "file:checksum": "12202f169d5c308a5d8861f1dd05bd0cbdffff235422bd884f2bf667c47ddfc72bac"
     }
   },
   "table:primary_geometry": "geometry",
