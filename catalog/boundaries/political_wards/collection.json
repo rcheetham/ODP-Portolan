@@ -48,7 +48,7 @@
       "interval": [
         [
           "2025-09-12T17:13:53Z",
-          "2025-09-12T17:13:53Z"
+          "2026-12-27T05:45:42Z"
         ]
       ]
     }
@@ -163,6 +163,234 @@
       ],
       "file:size": 234364,
       "file:checksum": "122053b96412bbfcd1e16acea3d4cc43253d68c10ca4a1e858a789ab56fd58e924ca"
+    },
+    "version-2003": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/boundaries/political_wards/versions/2003.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Political Wards, 2003",
+      "roles": [
+        "archive"
+      ],
+      "version": "2003",
+      "created": "2026-12-27T05:45:42Z",
+      "odp:source_updated": null,
+      "odp:edition": "2003",
+      "table:row_count": 66,
+      "odp:content_hash": "v2:629056652777607699092:66",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 135719,
+      "file:checksum": "122083546d1b100d2182c629a5e0a53509dd833b10e64c66f3d468167306eaee9f18"
+    },
+    "version-2005": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/boundaries/political_wards/versions/2005.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Political Wards, 2005",
+      "roles": [
+        "archive"
+      ],
+      "version": "2005",
+      "created": "2026-12-27T05:45:42Z",
+      "odp:source_updated": null,
+      "odp:edition": "2005",
+      "table:row_count": 66,
+      "odp:content_hash": "v2:592026122297046649845:66",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 136770,
+      "file:checksum": "1220d62678609f88b2ace6531df5778553d88e8bbbf7a500ab1694e81d28b02e2104"
+    },
+    "version-2008-12": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/boundaries/political_wards/versions/2008-12.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Political Wards, December 2008",
+      "roles": [
+        "archive"
+      ],
+      "version": "2008-12",
+      "created": "2026-12-27T05:45:42Z",
+      "odp:source_updated": null,
+      "odp:edition": "December 2008",
+      "table:row_count": 66,
+      "odp:content_hash": "v2:627084173937161612430:66",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 112986,
+      "file:checksum": "1220cc4570becdb5ef9995192f1507f442d50be893275e73b0df55e87c2c3f3c44c1"
+    },
+    "version-2009": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/boundaries/political_wards/versions/2009.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Political Wards, 2009",
+      "roles": [
+        "archive"
+      ],
+      "version": "2009",
+      "created": "2026-12-27T05:45:42Z",
+      "odp:source_updated": null,
+      "odp:edition": "2009",
+      "table:row_count": 66,
+      "odp:content_hash": "v2:591248988787521679197:66",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 116137,
+      "file:checksum": "1220cf51b5e6093b782f0b927b333768cef7f218fc818ca883aeffd26aa28df70cd1"
+    },
+    "version-2010": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/boundaries/political_wards/versions/2010.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Political Wards, 2010",
+      "roles": [
+        "archive"
+      ],
+      "version": "2010",
+      "created": "2026-12-27T05:45:42Z",
+      "odp:source_updated": null,
+      "odp:edition": "2010",
+      "table:row_count": 66,
+      "odp:content_hash": "v2:602463239123883218070:66",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 116086,
+      "file:checksum": "122083ccc4b271f0843972ddcc0a25352d9ab6200e8a1da03cd6b34c0c707bb4eece"
+    },
+    "version-2011": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/boundaries/political_wards/versions/2011.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Political Wards, 2011",
+      "roles": [
+        "archive"
+      ],
+      "version": "2011",
+      "created": "2026-12-27T05:45:42Z",
+      "odp:source_updated": null,
+      "odp:edition": "2011",
+      "table:row_count": 66,
+      "odp:content_hash": "v2:581746447713324457753:66",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 206373,
+      "file:checksum": "122094fcb0a45b3a5b68bdf9ae99c4915deb1c652ae0532770536c0923e061d9dfe5"
+    },
+    "version-2012-09": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/boundaries/political_wards/versions/2012-09.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Political Wards, September 2012",
+      "roles": [
+        "archive"
+      ],
+      "version": "2012-09",
+      "created": "2026-12-27T05:45:42Z",
+      "odp:source_updated": null,
+      "odp:edition": "September 2012",
+      "table:row_count": 66,
+      "odp:content_hash": "v2:696393847800832060829:66",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 209811,
+      "file:checksum": "12209a5faa346853b9d214b490be1071aef18813e900bf170ec0e23edec4e1825221"
+    },
+    "version-2013-02": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/boundaries/political_wards/versions/2013-02.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Political Wards, February 2013",
+      "roles": [
+        "archive"
+      ],
+      "version": "2013-02",
+      "created": "2026-12-27T05:45:42Z",
+      "odp:source_updated": null,
+      "odp:edition": "February 2013",
+      "table:row_count": 66,
+      "odp:content_hash": "v2:611139701293121874607:66",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 212259,
+      "file:checksum": "122084feb03850965980d82aafbf57be757a522af135ca7886bb47981d986645858b"
+    },
+    "version-2016": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/boundaries/political_wards/versions/2016.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Political Wards, 2016",
+      "roles": [
+        "archive"
+      ],
+      "version": "2016",
+      "created": "2026-12-27T05:45:42Z",
+      "odp:source_updated": null,
+      "odp:edition": "2016",
+      "table:row_count": 66,
+      "odp:content_hash": "v2:611667391893692573258:66",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 206793,
+      "file:checksum": "12201b1dd8f042f82918e09838e9fe666caf233558c1636a5fc61acecaa189d04ace"
+    },
+    "version-2018-01": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/boundaries/political_wards/versions/2018-01.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Political Wards, January 2018",
+      "roles": [
+        "archive"
+      ],
+      "version": "2018-01",
+      "created": "2026-12-27T05:45:42Z",
+      "odp:source_updated": null,
+      "odp:edition": "January 2018",
+      "table:row_count": 66,
+      "odp:content_hash": "v2:553316548192584755468:66",
+      "odp:repaired_geometries": 1,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 212304,
+      "file:checksum": "1220b8974f08ef86eea8c8bfa82042659c9e10f5912b9fe0a6a6c08f85b01c85bf2b"
+    },
+    "version-2018-08": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/boundaries/political_wards/versions/2018-08.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Political Wards, August 2018",
+      "roles": [
+        "archive"
+      ],
+      "version": "2018-08",
+      "created": "2026-12-27T05:45:42Z",
+      "odp:source_updated": null,
+      "odp:edition": "August 2018",
+      "table:row_count": 66,
+      "odp:content_hash": "v2:618734011394057673657:66",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 220042,
+      "file:checksum": "1220ee2585a311aa68b05cbc25833e7dc0d98e9b5a883295a93087e8adc8aabe052f"
+    },
+    "version-2019-09": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/boundaries/political_wards/versions/2019-09.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Political Wards, September 2019",
+      "roles": [
+        "archive"
+      ],
+      "version": "2019-09",
+      "created": "2026-12-27T05:45:42Z",
+      "odp:source_updated": null,
+      "odp:edition": "September 2019",
+      "table:row_count": 66,
+      "odp:content_hash": "v2:618940402537372139806:66",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 261018,
+      "file:checksum": "12206679764a73bdf8490245865b7a94f76f51164f3a58f8f1cf37466148842c7942"
     }
   },
   "table:primary_geometry": "geometry",
