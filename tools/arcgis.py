@@ -123,8 +123,16 @@ def file_probe(sources: dict, collection: str) -> SourceState:
     """The Last-Modified time of a file. A file reports no row count."""
     url = file_url(sources["collections"][collection])
     request = urllib.request.Request(url, method="HEAD")
-    with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
-        modified = response.headers.get("Last-Modified")
+    # Retry as get_json does: a host that sleeps when idle answers 502 while it wakes.
+    for attempt in range(1, RETRIES + 1):
+        try:
+            with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
+                modified = response.headers.get("Last-Modified")
+            break
+        except OSError:
+            if attempt == RETRIES:
+                raise
+            time.sleep(5 * attempt)
     edited = (datetime.strptime(modified, "%a, %d %b %Y %H:%M:%S GMT").strftime("%Y-%m-%dT%H:%M:%SZ")
               if modified else datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
     return SourceState(collection, url, edited, None)

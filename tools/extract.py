@@ -297,9 +297,17 @@ def fetch(url: str, workdir: Path) -> Path:
 
     suffix = Path(urllib.parse.urlparse(url).path).suffix.lower() or ".geojson"
     src = workdir / f"source{suffix}"
-    with urllib.request.urlopen(url, timeout=600) as response, src.open("wb") as f:
-        shutil.copyfileobj(response, f)
-    return src
+    import time
+
+    for attempt in range(1, 4):  # the retries of arcgis.get_json
+        try:
+            with urllib.request.urlopen(url, timeout=600) as response, src.open("wb") as f:
+                shutil.copyfileobj(response, f)
+            return src
+        except OSError:
+            if attempt == 3:
+                raise
+            time.sleep(5 * attempt)
 
 
 def unzip_shapefile(src: Path, workdir: Path, member: str | None, crs: str | None) -> Path:
