@@ -7,7 +7,8 @@ name: Queue
 # The workflow runs when a Refresh, Publish or Prune archives run ends, and by
 # hand. When a run that a person or the queue started fails, it writes a
 # "# HOLD" line at the top of the list and starts nothing while that line is
-# there. Delete the line to go on. A failed scheduled refresh does not hold it.
+# there. A failed publish holds it too. Delete the line to go on. A failed
+# scheduled refresh does not hold it.
 
 on:
   workflow_run:
@@ -41,6 +42,7 @@ jobs:
           REPO: ${{ github.repository }}
           EVENT: ${{ github.event.workflow_run.event }}
           CONCLUSION: ${{ github.event.workflow_run.conclusion }}
+          NAME: ${{ github.event.workflow_run.name }}
           FINISHED: ${{ github.event.workflow_run.name }} ${{ github.event.workflow_run.html_url }}
         run: |
           list=tools/queue.txt
@@ -51,7 +53,8 @@ jobs:
           if grep -q '^# HOLD' "$list"; then echo "The queue is held:"; grep '^# HOLD' "$list"; exit 0; fi
           line=$(grep -v '^\s*#' "$list" 2>/dev/null | grep -v '^\s*$' | head -1 || true)
           if [ -z "$line" ]; then echo "The queue is empty."; exit 0; fi
-          if [ "$EVENT" = "workflow_dispatch" ] && [ "$CONCLUSION" != "success" ]; then
+          # A failed publish holds too: a queued prune must not outrun the metadata.
+          if [ "$CONCLUSION" != "success" ] && { [ "$EVENT" = "workflow_dispatch" ] || [ "$NAME" = "Publish" ]; }; then
             echo "::warning::The queue holds: $FINISHED ended $CONCLUSION."
             { echo "# HOLD: $FINISHED ended $CONCLUSION. Delete this line to go on."; cat "$list"; } > "$list.new"
             mv "$list.new" "$list"
