@@ -168,7 +168,7 @@
       "interval": [
         [
           "2026-12-09T12:23:57Z",
-          "2026-12-24T11:22:30Z"
+          "2026-12-27T04:17:13Z"
         ]
       ]
     }
@@ -282,6 +282,25 @@
       "odp:null_geometries": 0,
       "file:size": 8468779,
       "file:checksum": "122008fd2a8815baa9e67e953cd25f03433a196f4e86a21c95ba08f82d6893ca23dd"
+    },
+    "version-2012-08": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/zoning_overlays/versions/2012-08.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Zoning Overlays, August 2012",
+      "roles": [
+        "archive"
+      ],
+      "version": "2012-08",
+      "created": "2026-12-27T04:17:13Z",
+      "odp:source_updated": null,
+      "odp:edition": "August 2012",
+      "table:row_count": 76,
+      "odp:content_hash": "v2:646571045416910758812:76",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 813714,
+      "file:checksum": "122065db9942ce6c1573b4ea44731af87850570394328ad09ef3466e4eec6fc919e2"
     }
   },
   "version": "2026-12-24",
