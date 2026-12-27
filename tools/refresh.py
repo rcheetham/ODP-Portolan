@@ -127,7 +127,7 @@ def due_years(probe: arcgis.SourceState, years: dict, known: dict) -> dict[str, 
                    default=None)
         if asset is None:
             due[year] = "new year"
-        elif now["count"] != asset["table:row_count"]:
+        elif now["count"] is not None and now["count"] != asset["table:row_count"]:  # a file has none
             due[year] = f"row count changed from {asset['table:row_count']} to {now['count']}"
         elif now["edited"] and (seen is None or now["edited"] > seen):
             due[year] = f"edited {now['edited']}"

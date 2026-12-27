@@ -506,6 +506,10 @@ below are tables with no geometry and no PMTiles.
 | `sdp_catchments_es` | `education/sdp_catchments_es` | Polygon | Which elementary school serves an address? |
 | `sdp_catchments_ms` | `education/sdp_catchments_ms` | Polygon | Which middle school serves an address? |
 | `sdp_catchments_hs` | `education/sdp_catchments_hs` | Polygon | Which high school serves an address? |
+| `sdp_school_lists` | `education/sdp_school_lists` | None | Which schools operated in a school year, with their codes, grades, governance and address? |
+| `sdp_pre_schools` | `education/sdp_pre_schools` | None | Which sites offered District pre-kindergarten in a school year, and where? |
+| `sdp_enrollment_by_school` | `education/sdp_enrollment_by_school` | None | How many students were enrolled in each school and grade, and what are their demographics? |
+| `sdp_enrollment_by_district` | `education/sdp_enrollment_by_district` | None | How many students were enrolled across the District and each sector, by grade, and what are their demographics? |
 
 A collection's files sit under its path: `<path>/<collection>.parquet`.
 

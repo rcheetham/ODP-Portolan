@@ -1,0 +1,125 @@
+{
+  "type": "Collection",
+  "id": "sdp_pre_schools",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://schemas.portolan-sdi.org/incubating/partition/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/storage/v2.0.0/schema.json"
+  ],
+  "title": "School District Pre-School Information",
+  "description": "Pre-kindergarten programs of the School District of Philadelphia, one list per school year since 2017-2018. Each row is a site, with its school code, name, address, phone number and program. The data does not include charter schools.\n\nSource: [School District Pre-School Information](https://opendataphilly.org/datasets/sdp-pre-school-information/) on OpenDataPhilly.\n\nOne Parquet file per school year. Read every year at once with the glob `s3://opendataphilly/odp-portolan/education/sdp_pre_schools/year=*/sdp_pre_schools.parquet`.",
+  "keywords": [
+    "Education"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "School District of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.philasd.org/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Education"
+    },
+    {
+      "rel": "license",
+      "href": "https://cdn.philasd.org/offices/performance/Open_Data/School-District-Data-Sets-Terms-of-Use.pdf",
+      "title": "School District of Philadelphia Data Terms of Use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Pre_K/PRE_K_Information_2023-2024.xlsx",
+      "type": "text/html",
+      "title": "Source Excel workbook"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/sdp-pre-school-information/",
+      "type": "text/html",
+      "title": "Original source"
+    }
+  ],
+  "assets": {
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "partition:scheme": "hive",
+  "partition:strategy": "temporal",
+  "partition:keys": [
+    {
+      "name": "year",
+      "type": "string",
+      "description": "School year, such as `2025-2026`."
+    }
+  ],
+  "partition:glob": "s3://opendataphilly/odp-portolan/education/sdp_pre_schools/year=*/sdp_pre_schools.parquet",
+  "storage:schemes": {
+    "sourcecoop": {
+      "type": "custom-s3",
+      "platform": "https://data.source.coop",
+      "bucket": "opendataphilly",
+      "region": "us-west-2"
+    }
+  }
+}

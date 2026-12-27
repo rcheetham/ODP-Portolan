@@ -40,6 +40,12 @@ and ``geometry`` ("polygon", "line" or "point") for a layer. Optional keys:
                    shows new rows. Without it the table is due every min_days.
     mode           "yearly" for a large Carto table or ArcGIS table: one file per year of
                    ``date_col``, versioned year by year (docs/refresh.md)
+    files          for a yearly file table, one source file per school year:
+                   {"2025-2026": {"url": ..., "sheet": ..., "lacks": [...], "set": {...}}}.
+                   ``service`` is then the newest URL. See ``download_year`` in tools/extract.py
+    columns        for a yearly file table, {column: DuckDB type}. Every year has these columns
+    rename         for a yearly file table, {source column: column}
+    processing     more sentences for the README Processing Notes
     example_year   for a yearly table, the year the AGENTS.md example reads (default 2025)
     geojson        true for a Carto table without geometry whose types the CSV
                    sample guesses wrong. gpio then reads GeoJSON (tools/extract.py)
@@ -176,10 +182,13 @@ def collection(s: dict, topic_title: str, default_org: str) -> dict:
         del doc["assets"][cid]
         doc["stac_extensions"] += [PARTITION_EXT, STORAGE_EXT]
         kind = "GeoParquet" if s["kind"] == "layer" else "Parquet"
-        doc["description"] += (f"\n\nOne {kind} file per year of `{s['date_col']}`. "
+        per = "school year" if s.get("files") else f"year of `{s['date_col']}`"
+        doc["description"] += (f"\n\nOne {kind} file per {per}. "
                                f"Read every year at once with the glob `{glob}`.")
         doc.update({"partition:scheme": "hive", "partition:strategy": "temporal",
-                    "partition:keys": [{"name": "year", "type": "int32",
+                    "partition:keys": [{"name": "year", "type": "string",
+                                        "description": "School year, such as `2025-2026`."}]
+                    if s.get("files") else [{"name": "year", "type": "int32",
                                         "description": f"Year of `{s['date_col']}`. Null for rows without one, or with one more than a month ahead."}],
                     "partition:glob": glob, "storage:schemes": SCHEMES})
     if s["kind"] == "layer":
@@ -221,6 +230,11 @@ def versions_md(s: dict) -> str:
         return (f"- `{s['id']}.parquet` is the current extract. `collection.json` names its version in `version`.\n"
                 "- Each earlier version stays at `versions/<version>.parquet` and never changes. "
                 "`collection.json` lists every version with its dates and checksum.")
+    if s.get("files"):
+        return (f"- `year=<YYYY-YYYY>/{s['id']}.parquet` holds one school year.\n"
+                "- The refresh reads a school year again only when its source file changed. The outgoing "
+                "file of that year stays at `versions/<YYYY-YYYY>/<version>.parquet` and never changes. "
+                "`collection.json` lists every year and every version with its dates and checksum.")
     return (f"- `year=<YYYY>/{s['id']}.parquet` holds the rows whose `{s['date_col']}` falls in that year. "
             f"Rows without a `{s['date_col']}`, or with one "
             f"more than a month ahead, are in `year=__HIVE_DEFAULT_PARTITION__/`.\n"
@@ -239,6 +253,8 @@ def readme(s: dict) -> str:
               else (f"newest GeoJSON release that the OpenDataPhilly record links. The first was {s['service']}"
                     if s.get("jkan_match") else f"{file_kind(s['service'])} at {s['service']}") if s.get("source") == "file"
               else f"{s['service']} ArcGIS {s.get('server', 'FeatureServer') if s['kind'] == 'layer' else 'table'}")
+    if s.get("files"):
+        origin = f"file that the publisher posts for each school year. The [source page]({s['source_page']}) links them"
     if s["kind"] == "raster":
         origin = f"{file_kind(s['service'], 'raster')} at {s['service']}"
     steps = (" It writes a Cloud Optimized GeoTIFF with 512-pixel tiles, nearest-neighbour overviews, "
@@ -251,6 +267,8 @@ def readme(s: dict) -> str:
                  "Fields that the GTFS reference types as numbers become numbers when every value parses. "
                  "Every other field stays text, so IDs keep their leading zeros. The vector tiles draw one "
                  "line per `shape_id`.")
+    if s.get("processing"):
+        steps += " " + s["processing"]
     return f"""# {s['title']}
 
 {s['description']}
@@ -415,7 +433,62 @@ new version only when the file changed. See "Versions" in the [catalog guide](..
 """
 
 
+def agents_school_years(s: dict) -> str:
+    folder, cid = f"{s['topic']}/{s['id']}", s["id"]
+    newest = max(s["files"])
+    return f"""# AGENTS.md — {s['title']}
+
+Guidance for AI agents and LLMs working with this collection.
+
+## Overview
+
+{s['description']}
+
+## Accessing the data
+
+There is one Parquet file per school year, at `year=<YYYY-YYYY>/{cid}.parquet`.
+Every file has the same columns. Read one year over HTTPS:
+
+```sql
+INSTALL httpfs; LOAD httpfs;
+
+SELECT * FROM read_parquet(
+  '{BASE}/{folder}/year={newest}/{cid}.parquet'
+) LIMIT 5;
+```
+
+Read every year at once through Source Cooperative's S3 endpoint. HTTPS
+cannot list files, so a glob needs S3. No credentials are needed.
+
+```sql
+INSTALL httpfs; LOAD httpfs;
+CREATE SECRET sourcecoop (TYPE s3, ENDPOINT 'data.source.coop', URL_STYLE 'path',
+                          REGION 'us-west-2', KEY_ID '', SECRET '');
+
+SELECT year, count(*) AS n
+FROM read_parquet('{S3_PREFIX}/{folder}/year=*/{cid}.parquet', hive_partitioning = true)
+GROUP BY year ORDER BY year;
+```
+
+`year` is text, such as `{newest}`. It comes from the directory name, not from a
+column in the file. A filter on `year` reads only the files of that year.
+This is a table without geometry.
+
+## Versions
+
+Each school year is versioned on its own. A refresh reads a year again only
+when its source file changed, and keeps the outgoing file of that year at
+`versions/<YYYY-YYYY>/<version>.parquet`. `collection.json` lists each year as an
+asset named `{cid}-<YYYY-YYYY>`, and each earlier file as an `archive` asset.
+The update frequency is {s['update_frequency']} ([source]({s['source_page']})). The catalog
+checks the source daily and records a new version at most every {s['min_days']} days,
+and only when the rows changed. See "Versions" in the [catalog guide](../../AGENTS.md).
+"""
+
+
 def agents_yearly(s: dict) -> str:
+    if s.get("files"):
+        return agents_school_years(s)
     folder, cid = f"{s['topic']}/{s['id']}", s["id"]
     layer = s["kind"] == "layer"
     kind = "GeoParquet" if layer else "Parquet"
@@ -537,7 +610,10 @@ def check(spec: list[dict], sources: dict) -> None:
             missing.append("geometry")
         if s.get("mode") == "gtfs" and (s.get("kind") != "layer" or s.get("geometry") != "line"):
             missing.append("kind layer and geometry line (a GTFS collection tiles its shapes)")
-        if s.get("mode") == "yearly" and not s.get("date_col"):
+        by_file = s.get("mode") == "yearly" and s.get("source") == "file"
+        if by_file:
+            missing += [k for k in ("files", "columns") if not s.get(k)]
+        if s.get("mode") == "yearly" and not by_file and not s.get("date_col"):
             missing.append("date_col (yearly needs a date_col)")
         if s.get("mode") == "yearly" and s.get("source") != "carto" and s.get("kind") != "table":
             missing.append("kind table (an ArcGIS yearly collection must be a table)")
@@ -586,9 +662,11 @@ def main() -> int:
         if s.get("source") == "carto":
             entry.update(source="carto", table=entry.pop("service"))
         if s.get("source") == "file":
-            entry.update(source="file", url=entry.pop("service"))
+            url = entry.pop("service")
+            entry.update(source="file", **({} if s.get("files") else {"url": url}))
         for key in ("edit_col", "mode", "date_col", "layer", "geojson", "jkan_match",
-                    "crs", "member", "sheet", "envelope", "server", "classes", "thumbnail"):
+                    "crs", "member", "sheet", "envelope", "server", "classes", "thumbnail",
+                    "files", "columns", "rename"):
             if key in s:
                 entry[key] = s[key]
         sources["collections"][s["id"]] = entry

@@ -1,0 +1,419 @@
+{
+  "type": "Collection",
+  "id": "sdp_school_lists",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://schemas.portolan-sdi.org/incubating/partition/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/storage/v2.0.0/schema.json"
+  ],
+  "title": "School District School Lists",
+  "description": "The School District of Philadelphia's master list of the District, Charter and Alternative schools in operation, one list per school year since 2017-2018. Each row is a school, with its codes, names, grades, governance, address and leader.\n\nSource: [School District School Lists](https://opendataphilly.org/datasets/sdp-school-lists/) on OpenDataPhilly.\n\nOne Parquet file per school year. Read every year at once with the glob `s3://opendataphilly/odp-portolan/education/sdp_school_lists/year=*/sdp_school_lists.parquet`.",
+  "keywords": [
+    "Education"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "School District of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.philasd.org/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Education"
+    },
+    {
+      "rel": "license",
+      "href": "https://cdn.philasd.org/offices/performance/Open_Data/School-District-Data-Sets-Terms-of-Use.pdf",
+      "title": "School District of Philadelphia Data Terms of Use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_List/2026-2027%20Master%20School%20List%20(20260928).xlsx",
+      "type": "text/html",
+      "title": "Source Excel workbook"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/sdp-school-lists/",
+      "type": "text/html",
+      "title": "Original source"
+    }
+  ],
+  "assets": {
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "partition:scheme": "hive",
+  "partition:strategy": "temporal",
+  "partition:keys": [
+    {
+      "name": "year",
+      "type": "string",
+      "description": "School year, such as `2025-2026`."
+    }
+  ],
+  "partition:glob": "s3://opendataphilly/odp-portolan/education/sdp_school_lists/year=*/sdp_school_lists.parquet",
+  "storage:schemes": {
+    "sourcecoop": {
+      "type": "custom-s3",
+      "platform": "https://data.source.coop",
+      "bucket": "opendataphilly",
+      "region": "us-west-2"
+    }
+  },
+  "table:columns": [
+    {
+      "name": "PA Code",
+      "type": "string",
+      "description": "A unique school identification number assigned by the Pennsylvania Department of Education (PDE)."
+    },
+    {
+      "name": "NSC Code",
+      "type": "string",
+      "description": "A unique school identification number that is used by the College Board, the ACT, and the National Student Clearninghouse."
+    },
+    {
+      "name": "NCES Code",
+      "type": "string",
+      "description": "A unique school identification number assigned by the National Center for Education Statistics."
+    },
+    {
+      "name": "AUN Code",
+      "type": "string",
+      "description": "A unique identification number assigned to the Local Education Agency (LEA) by PDE."
+    },
+    {
+      "name": "ULCS Code",
+      "type": "string",
+      "description": "A unique location identification number assigned in the School District of Philadelphia's Uniform Location Code System (ULCS) system."
+    },
+    {
+      "name": "SRC School ID",
+      "type": "string",
+      "description": "A unique school identification number assigned in the School District of Philadelphia's Student Information System."
+    },
+    {
+      "name": "School Name (ULCS)",
+      "type": "string",
+      "description": "The school name as recorded in the School District of Philadelphia's ULCS system."
+    },
+    {
+      "name": "Publication Name",
+      "type": "string",
+      "description": "A cleaned school name that may be utilized for publication."
+    },
+    {
+      "name": "Publication Name Alpha List",
+      "type": "string",
+      "description": "A cleaned school name that coincides with School Profiles."
+    },
+    {
+      "name": "Abbreviated Name",
+      "type": "string",
+      "description": "A shortened school name that may be utilized for publication."
+    },
+    {
+      "name": "Year Opened",
+      "type": "string",
+      "description": "The year the school opened. (Note: For schools that have undergone substantial transformation, including the assignment of a new school code, this field reflects the year of re-opening.)"
+    },
+    {
+      "name": "School Level",
+      "type": "string",
+      "description": "A description of the grade levels served (a combination of Elementary, Middle, and/or High)."
+    },
+    {
+      "name": "Admission Type",
+      "type": "string",
+      "description": "A description of the school's admissions policy. Possible values include: Neighborhood, Citywide, Special Admit, Citywide with Criteria, and Alternative."
+    },
+    {
+      "name": "Current Grade Span Served",
+      "type": "string",
+      "description": "The actual gradespan served in the current school year."
+    },
+    {
+      "name": "Grade Span at Scale",
+      "type": "string",
+      "description": "The gradespan that the school will serve in the future, or has been approved to serve."
+    },
+    {
+      "name": "Phasing-In",
+      "type": "string",
+      "description": "A flag indicating whether a new or expanding school is phasing in grade levels."
+    },
+    {
+      "name": "GradeSpan_PhasingOut",
+      "type": "string"
+    },
+    {
+      "name": "Governance",
+      "type": "string",
+      "description": "A description of the school's governance. Possible values include: District, Charter, or Contracted."
+    },
+    {
+      "name": "Management Organization",
+      "type": "string",
+      "description": "The name of the charter management organization or contracted operator, if applicable."
+    },
+    {
+      "name": "School Reporting Category",
+      "type": "string",
+      "description": "A general description of school type. Possible values include: SDP K12 Schools, Charter Schools, Alternate Schools, Special Education, or Virtual."
+    },
+    {
+      "name": "Alternate Education Type",
+      "type": "string",
+      "description": "For Alternate Schools only, the type of alternative education provided. Possible values include: Accelerated, AEDY, EOP, Justice, Overage, and/or Transition."
+    },
+    {
+      "name": "Major Intervention",
+      "type": "string"
+    },
+    {
+      "name": "Major Intervention Year",
+      "type": "string",
+      "description": "For schools currently undergoing a turnaround or other transformation, the school year the intervention began."
+    },
+    {
+      "name": "Community School Cohort",
+      "type": "string"
+    },
+    {
+      "name": "CTE Status",
+      "type": "string",
+      "description": "A description of the availability of Career and Technical Education at the school. Possible values include N/A, Programs, and Comprehensive. For Charter Schools, schools are identified as providing CTE programming if they offer certifications. Currently provides 2016-17 CTE status."
+    },
+    {
+      "name": "Title I Designation",
+      "type": "string",
+      "description": "A flag indicating that the school is eligible for Title I (as of 2015-2016)"
+    },
+    {
+      "name": "Federal Accountability Designation",
+      "type": "string",
+      "description": "Title I schools may be designated as Reward: High Achievement, Reward: High Progress, Focus, and Priority based on meeting the federal requirements associated with each designation. Title I schools that do not fit into one of these categories will be reported as Undesignated. For the purposes of federal reporting, non-Title I schools will be reported as Not Applicable. (2015-2016)"
+    },
+    {
+      "name": "City Council District",
+      "type": "string",
+      "description": "The City Council District in which the school building is located, according to the Philadelphia City Council boundaries established in 2016."
+    },
+    {
+      "name": "GPS Location",
+      "type": "string",
+      "description": "GPS location of main school building."
+    },
+    {
+      "name": "Multiple Addresses",
+      "type": "string",
+      "description": "A flag indicating that the school is located at multiple addresses."
+    },
+    {
+      "name": "Street Address",
+      "type": "string",
+      "description": "The street address where the school's primary building is located."
+    },
+    {
+      "name": "City",
+      "type": "string",
+      "description": "The city in which the school's primary building is located."
+    },
+    {
+      "name": "State",
+      "type": "string",
+      "description": "The state in which the school's primary building is located."
+    },
+    {
+      "name": "Zip Code",
+      "type": "string",
+      "description": "The zip code in which the school's primary building is located."
+    },
+    {
+      "name": "Phone Number",
+      "type": "string",
+      "description": "The school's main phone number."
+    },
+    {
+      "name": "Fax Number",
+      "type": "string",
+      "description": "The school's main fax number."
+    },
+    {
+      "name": "Website",
+      "type": "string",
+      "description": "The school's website."
+    },
+    {
+      "name": "School Leader Name",
+      "type": "string",
+      "description": "The name(s) of the current principal(s) or school leader(s)."
+    },
+    {
+      "name": "Learning Network",
+      "type": "string",
+      "description": "The Learning Network to which the school is currently assigned, including Neighborhood Networks, Autonomy, Innovation, Opportunity, and Turnaround."
+    },
+    {
+      "name": "Assistant Superintendent",
+      "type": "string",
+      "description": "The Assistant Superintendent to which the school is assigned, by Learning Network."
+    },
+    {
+      "name": "FACE Liaison Name",
+      "type": "string",
+      "description": "Person assigned to a school representing FACE."
+    },
+    {
+      "name": "FACE Liaison Email",
+      "type": "string",
+      "description": "Email of person assigned to a school representing FACE."
+    },
+    {
+      "name": "FACE Liaison Phone Number",
+      "type": "string",
+      "description": "Phone number of person assigned to a school representing FACE."
+    },
+    {
+      "name": "Grade K",
+      "type": "string",
+      "description": "A flag indicating whether school serves Kindergarten in the current school year."
+    },
+    {
+      "name": "Grade 1",
+      "type": "string",
+      "description": "A flag indicating whether school serves 1st grade in the current school year."
+    },
+    {
+      "name": "Grade 2",
+      "type": "string",
+      "description": "A flag indicating whether school serves 2nd grade in the current school year."
+    },
+    {
+      "name": "Grade 3",
+      "type": "string",
+      "description": "A flag indicating whether school serves 3rd grade in the current school year."
+    },
+    {
+      "name": "Grade 4",
+      "type": "string",
+      "description": "A flag indicating whether school serves 4th grade in the current school year."
+    },
+    {
+      "name": "Grade 5",
+      "type": "string",
+      "description": "A flag indicating whether school serves 5th grade in the current school year."
+    },
+    {
+      "name": "Grade 6",
+      "type": "string",
+      "description": "A flag indicating whether school serves 6th grade in the current school year."
+    },
+    {
+      "name": "Grade 7",
+      "type": "string",
+      "description": "A flag indicating whether school serves 7th grade in the current school year."
+    },
+    {
+      "name": "Grade 8",
+      "type": "string",
+      "description": "A flag indicating whether school serves 8th grade in the current school year."
+    },
+    {
+      "name": "Grade 9",
+      "type": "string",
+      "description": "A flag indicating whether school serves 9th grade in the current school year."
+    },
+    {
+      "name": "Grade 10",
+      "type": "string",
+      "description": "A flag indicating whether school serves 10th grade in the current school year."
+    },
+    {
+      "name": "Grade 11",
+      "type": "string",
+      "description": "A flag indicating whether school serves 11th grade in the current school year."
+    },
+    {
+      "name": "Grade 12",
+      "type": "string",
+      "description": "A flag indicating whether school serves 12th grade in the current school year."
+    },
+    {
+      "name": "Phasing-Out",
+      "type": "string",
+      "description": "A flag indicating whether a closing or truncating schools is phasing out grade levels."
+    },
+    {
+      "name": "Active SAC",
+      "type": "string",
+      "description": "A variable identifying Active School Advisory Councils."
+    },
+    {
+      "name": "Community School",
+      "type": "string",
+      "description": "A variable identifying the year of entry into the Mayor's community schools initiative, if applicable."
+    }
+  ]
+}

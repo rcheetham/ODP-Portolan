@@ -49,6 +49,30 @@
       "href": "./sdp_catchments_hs/collection.json",
       "type": "application/json",
       "title": "Public School Catchment Areas, High School"
+    },
+    {
+      "rel": "child",
+      "href": "./sdp_school_lists/collection.json",
+      "type": "application/json",
+      "title": "School District School Lists"
+    },
+    {
+      "rel": "child",
+      "href": "./sdp_pre_schools/collection.json",
+      "type": "application/json",
+      "title": "School District Pre-School Information"
+    },
+    {
+      "rel": "child",
+      "href": "./sdp_enrollment_by_school/collection.json",
+      "type": "application/json",
+      "title": "School Enrollment and Demographics by School"
+    },
+    {
+      "rel": "child",
+      "href": "./sdp_enrollment_by_district/collection.json",
+      "type": "application/json",
+      "title": "School Enrollment and Demographics by District and Sector"
     }
   ],
   "updated": "2026-12-25T23:39:26Z"

@@ -94,6 +94,20 @@ Portolan formats spec:
   `deletions.txt` in the staged folder. `tools/upload_data.py` deletes the
   current file only after it finds the archive in the bucket.
 
+A table that its publisher posts as one file per school year has
+`"source": "file"` with `"mode": "yearly"`. `files` in the entry names the file
+of each year, and the folder is `year=<YYYY-YYYY>`. `columns` lists the
+columns and types that every year has:
+
+- `rename` maps an earlier column name to its current name.
+- `lacks` names the columns that one file does not have. They are null.
+- `set` corrects a column whose value the file states wrong.
+- `null` names the mark that one file writes for no value, such as `.`.
+- Any other new or missing column stops the collection.
+
+A year is due when its file has a later `Last-Modified` time. To add a school
+year, add its file to `files`.
+
 A row dated more than a month ahead (`FUTURE_DAYS` in `tools/arcgis.py`)
 goes to the no-date year file, with its date unchanged. A typo such as a
 debt dated 2029 then makes no year file of its own. The probe and the

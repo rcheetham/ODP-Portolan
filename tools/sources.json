@@ -3403,6 +3403,467 @@
       "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_Catchment/SDP_Catchment_2627.zip",
       "member": "Catchments_MS_2026.shp"
     },
+    "sdp_enrollment_by_district": {
+      "kind": "table",
+      "update_frequency": "yearly, for each school year (July to June)",
+      "frequency_source": "https://opendataphilly.org/datasets/sdp-school-enrollment-and-demographics/",
+      "min_days": 30,
+      "source": "file",
+      "mode": "yearly",
+      "files": {
+        "2025-2026": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Enrollment_Demographics_District/2025-26%20District%20and%20Sector%20Enrollment%20(District_NS).csv"
+        },
+        "2024-2025": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Enrollment_Demographics_District/2024-25%20District%20and%20Sector%20Enrollment%20(District_NS).csv"
+        },
+        "2023-2024": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Enrollment_Demographics_District/2023-24%20District%20and%20Sector%20Enrollment%20(District_NS).csv"
+        },
+        "2022-2023": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Enrollment_Demographics_District/2022-23%20District%20and%20Sector%20Enrollment%20(District_NS).csv"
+        },
+        "2021-2022": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Enrollment_Demographics_District/2021-22%20District%20and%20Sector%20Enrollment%20(District_NS).csv"
+        },
+        "2020-2021": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Enrollment_Demographics_District/2020-21%20District%20and%20Sector%20Enrollment%20(District_NS).csv"
+        },
+        "2019-2020": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Enrollment_Demographics_District/2019-20%20District%20and%20Sector%20Enrollment%20(District_NS).csv"
+        },
+        "2018-2019": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Enrollment_Demographics_District/2018-19_District_and_Sector_Enrollment_(District_NS).csv"
+        },
+        "2017-2018": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Enrollment_Demographics_District/2017-18_District_and_Sector_Enrollment_(District_NS).csv"
+        },
+        "2016-2017": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Enrollment_Demographics_District/2016-17_District_and_Sector_Enrollment_(District_NS).csv"
+        },
+        "2015-2016": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Enrollment_Demographics_District/2015-16_District_and_Sector_Enrollment_(District_NS).csv"
+        },
+        "2014-2015": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Enrollment_Demographics_District/2014-15_District_and_Sector_Enrollment_(District_NS).csv"
+        }
+      },
+      "columns": {
+        "schoolyear": "VARCHAR",
+        "sector": "VARCHAR",
+        "subsector": "VARCHAR",
+        "gradelevel": "VARCHAR",
+        "allstudents": "BIGINT",
+        "ell": "BIGINT",
+        "ellpct": "DOUBLE",
+        "notell": "BIGINT",
+        "notellpct": "DOUBLE",
+        "iep": "BIGINT",
+        "ieppct": "DOUBLE",
+        "notiep": "BIGINT",
+        "notieppct": "DOUBLE",
+        "female": "BIGINT",
+        "femalepct": "DOUBLE",
+        "male": "BIGINT",
+        "malepct": "DOUBLE",
+        "indian": "BIGINT",
+        "indianpct": "DOUBLE",
+        "asian": "BIGINT",
+        "asianpct": "DOUBLE",
+        "black": "BIGINT",
+        "blackpct": "DOUBLE",
+        "hispanic": "BIGINT",
+        "hispanicpct": "DOUBLE",
+        "mult": "BIGINT",
+        "multpct": "DOUBLE",
+        "hawaiian": "BIGINT",
+        "hawaiianpct": "DOUBLE",
+        "white": "BIGINT",
+        "whitepct": "DOUBLE",
+        "ceppct": "DOUBLE"
+      },
+      "rename": {
+        "StudentEnrollment": "allstudents",
+        "ELCount": "ell",
+        "ELPCT": "ellpct",
+        "NotELCount": "notell",
+        "NotELPCT": "notellpct",
+        "IEPCount": "iep",
+        "NotIEPCount": "notiep",
+        "FemaleCount": "female",
+        "MaleCount": "male",
+        "AmericanIndianCount": "indian",
+        "AmericanIndianPCT": "indianpct",
+        "AsianCount": "asian",
+        "BlackAfricanAmericanCount": "black",
+        "BlackAfricanAmericanPCT": "blackpct",
+        "HispanicCount": "hispanic",
+        "WhiteCount": "white",
+        "MultiRaceCount": "mult",
+        "MultiRacePCT": "multpct",
+        "PacificIslanderCount": "hawaiian",
+        "PacificIslanderPCT": "hawaiianpct",
+        "CEPEconomicallyDisadvantagedRate": "ceppct"
+      }
+    },
+    "sdp_enrollment_by_school": {
+      "kind": "table",
+      "update_frequency": "yearly, for each school year (July to June)",
+      "frequency_source": "https://opendataphilly.org/datasets/sdp-school-enrollment-and-demographics/",
+      "min_days": 30,
+      "source": "file",
+      "mode": "yearly",
+      "files": {
+        "2025-2026": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Enrollment_Demographics_School/2025-2026%20Enrollment%20&%20Demographics.csv",
+          "lacks": [
+            "srcschoolid"
+          ]
+        },
+        "2024-2025": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Enrollment_Demographics_School/2024-2025%20Enrollment%20&%20Demographics.csv",
+          "lacks": [
+            "srcschoolid"
+          ]
+        },
+        "2023-2024": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Enrollment_Demographics_School/2023-2024%20Enrollment%20&%20Demographics.csv",
+          "lacks": [
+            "srcschoolid"
+          ]
+        },
+        "2022-2023": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Enrollment_Demographics_School/2022-2023%20Enrollment%20&%20Demographics.csv",
+          "lacks": [
+            "srcschoolid"
+          ]
+        },
+        "2021-2022": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Enrollment_Demographics_School/2021-2022%20Enrollment%20&%20Demographics.csv",
+          "lacks": [
+            "srcschoolid"
+          ]
+        },
+        "2020-2021": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Enrollment_Demographics_School/2020-2021%20Enrollment%20&%20Demographics.csv",
+          "lacks": [
+            "srcschoolid"
+          ]
+        },
+        "2019-2020": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Enrollment_Demographics_School/2019-2020%20Enrollment%20&%20Demographics.csv",
+          "lacks": [
+            "ulcscode"
+          ],
+          "null": "."
+        },
+        "2018-2019": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Enrollment_Demographics_School/2018-2019_Enrollment_and_Demographics_(School_NS).csv",
+          "lacks": [
+            "srcschoolid"
+          ]
+        },
+        "2017-2018": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Enrollment_Demographics_School/2017-2018_Enrollment_and_Demographics_(School_NS).csv",
+          "lacks": [
+            "srcschoolid"
+          ]
+        },
+        "2016-2017": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Enrollment_Demographics_School/2016-2017_Enrollment_and_Demographics_(School_NS).csv",
+          "lacks": [
+            "srcschoolid"
+          ]
+        },
+        "2015-2016": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Enrollment_Demographics_School/2015-2016_Enrollment_and_Demographics_(School_NS).csv",
+          "lacks": [
+            "srcschoolid"
+          ]
+        },
+        "2014-2015": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Enrollment_Demographics_School/2014-2015_Enrollment_and_Demographics_(School_NS).csv",
+          "lacks": [
+            "srcschoolid"
+          ]
+        }
+      },
+      "columns": {
+        "schoolyear": "VARCHAR",
+        "sector": "VARCHAR",
+        "subsector": "VARCHAR",
+        "ulcscode": "VARCHAR",
+        "schoolname": "VARCHAR",
+        "learningnetwork": "VARCHAR",
+        "gradelevel": "VARCHAR",
+        "allstudents": "BIGINT",
+        "ell": "BIGINT",
+        "ellpct": "DOUBLE",
+        "notell": "BIGINT",
+        "notellpct": "DOUBLE",
+        "iep": "BIGINT",
+        "ieppct": "DOUBLE",
+        "notiep": "BIGINT",
+        "notieppct": "DOUBLE",
+        "female": "BIGINT",
+        "femalepct": "DOUBLE",
+        "male": "BIGINT",
+        "malepct": "DOUBLE",
+        "indian": "BIGINT",
+        "indianpct": "DOUBLE",
+        "asian": "BIGINT",
+        "asianpct": "DOUBLE",
+        "black": "BIGINT",
+        "blackpct": "DOUBLE",
+        "hispanic": "BIGINT",
+        "hispanicpct": "DOUBLE",
+        "mult": "BIGINT",
+        "multpct": "DOUBLE",
+        "hawaiian": "BIGINT",
+        "hawaiianpct": "DOUBLE",
+        "white": "BIGINT",
+        "whitepct": "DOUBLE",
+        "ceppct": "DOUBLE",
+        "srcschoolid": "VARCHAR"
+      },
+      "rename": {
+        "StudentEnrollment": "allstudents",
+        "ELCount": "ell",
+        "ELPCT": "ellpct",
+        "NotELCount": "notell",
+        "NotELPCT": "notellpct",
+        "IEPCount": "iep",
+        "NotIEPCount": "notiep",
+        "FemaleCount": "female",
+        "MaleCount": "male",
+        "AmericanIndianCount": "indian",
+        "AmericanIndianPCT": "indianpct",
+        "AsianCount": "asian",
+        "BlackAfricanAmericanCount": "black",
+        "BlackAfricanAmericanPCT": "blackpct",
+        "HispanicCount": "hispanic",
+        "WhiteCount": "white",
+        "MultiRaceCount": "mult",
+        "MultiRacePCT": "multpct",
+        "PacificIslanderCount": "hawaiian",
+        "PacificIslanderPCT": "hawaiianpct",
+        "CEPEconomicallyDisadvantagedRate": "ceppct"
+      }
+    },
+    "sdp_pre_schools": {
+      "kind": "table",
+      "update_frequency": "yearly, for each school year (July to June)",
+      "frequency_source": "https://opendataphilly.org/datasets/sdp-pre-school-information/",
+      "min_days": 30,
+      "source": "file",
+      "mode": "yearly",
+      "files": {
+        "2023-2024": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Pre_K/PRE_K_Information_2023-2024.xlsx",
+          "sheet": "2023-2024"
+        },
+        "2022-2023": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Pre_K/PRE_K_Information_2022-2023.xlsx"
+        },
+        "2021-2022": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Pre_K/PREK_INFORMATION_2021-2022.csv"
+        },
+        "2020-2021": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Pre_K/PREK_INFORMATION_2020-2021.csv"
+        },
+        "2019-2020": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Pre_K/PREK_INFORMATION_2019-2020.csv"
+        },
+        "2018-2019": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Pre_K/PREK_INFORMATION_2018-2019.csv",
+          "lacks": [
+            "ECE_PROGRAM"
+          ]
+        },
+        "2017-2018": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Pre_K/PREK_INFORMATION_2017_2018.xlsx",
+          "lacks": [
+            "ECE_PROGRAM"
+          ]
+        },
+        "2024-2025": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Pre_K/PRE_K_Information_2023-2024.xlsx",
+          "sheet": "2024-2025",
+          "set": {
+            "SCHOOL_YEAR": "2024-2025"
+          }
+        }
+      },
+      "columns": {
+        "SCHOOL_YEAR": "VARCHAR",
+        "SCHOOL_CODE": "VARCHAR",
+        "SCHOOL_NAME": "VARCHAR",
+        "ADDRESS": "VARCHAR",
+        "ZIP_CODE": "VARCHAR",
+        "CITY": "VARCHAR",
+        "STATE": "VARCHAR",
+        "PHONE_NUMBER": "VARCHAR",
+        "ECE_PROGRAM": "VARCHAR",
+        "GRADE_LEVEL": "VARCHAR",
+        "SCHOOL_LEVEL_DESC": "VARCHAR"
+      }
+    },
+    "sdp_school_lists": {
+      "kind": "table",
+      "update_frequency": "yearly, for each school year (July to June)",
+      "frequency_source": "https://opendataphilly.org/datasets/sdp-school-lists/",
+      "min_days": 30,
+      "source": "file",
+      "mode": "yearly",
+      "files": {
+        "2026-2027": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_List/2026-2027%20Master%20School%20List%20(20260928).xlsx",
+          "lacks": [
+            "School Name (ULCS)",
+            "Grade Span at Scale",
+            "Phasing-In",
+            "GradeSpan_PhasingOut",
+            "Major Intervention",
+            "Major Intervention Year",
+            "Phasing-Out",
+            "Active SAC",
+            "Community School"
+          ]
+        },
+        "2025-2026": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_List/2025-2026%20Master%20School%20List%20(20251001).csv",
+          "lacks": [
+            "Phasing-Out",
+            "Active SAC",
+            "Community School"
+          ]
+        },
+        "2024-2025": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_List/2024-2025%20Master%20School%20List%20(20250401).csv",
+          "lacks": [
+            "Phasing-Out",
+            "Active SAC",
+            "Community School"
+          ]
+        },
+        "2023-2024": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_List/2023-2024%20Master%20School%20List%20(20231003).csv",
+          "lacks": [
+            "GradeSpan_PhasingOut",
+            "Active SAC",
+            "Community School"
+          ]
+        },
+        "2022-2023": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_List/2022-2023%20Master%20School%20List%20(20230110).csv",
+          "lacks": [
+            "GradeSpan_PhasingOut",
+            "Active SAC",
+            "Community School"
+          ]
+        },
+        "2021-2022": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_List/2021-2022%20Master%20School%20List%20(20211105).csv",
+          "lacks": [
+            "GradeSpan_PhasingOut",
+            "Active SAC",
+            "Community School"
+          ]
+        },
+        "2020-2021": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_List/2020-2021%20Master%20School%20List%20(20201201).csv",
+          "lacks": [
+            "GradeSpan_PhasingOut",
+            "Active SAC",
+            "Community School"
+          ]
+        },
+        "2019-2020": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_List/2019-2020%20Master%20School%20List%20(20201123).csv",
+          "lacks": [
+            "GradeSpan_PhasingOut",
+            "Active SAC",
+            "Community School"
+          ]
+        },
+        "2018-2019": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_List/2018-2019%20Master%20School%20List%20(20190510).csv",
+          "lacks": [
+            "GradeSpan_PhasingOut",
+            "Community School"
+          ]
+        },
+        "2017-2018": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_List/2017-2018%20Master%20School%20List%20(20180611).xlsx",
+          "sheet": "Master School List",
+          "lacks": [
+            "GradeSpan_PhasingOut",
+            "Community School Cohort"
+          ]
+        }
+      },
+      "columns": {
+        "PA Code": "VARCHAR",
+        "NSC Code": "VARCHAR",
+        "NCES Code": "VARCHAR",
+        "AUN Code": "VARCHAR",
+        "ULCS Code": "VARCHAR",
+        "SRC School ID": "VARCHAR",
+        "School Name (ULCS)": "VARCHAR",
+        "Publication Name": "VARCHAR",
+        "Publication Name Alpha List": "VARCHAR",
+        "Abbreviated Name": "VARCHAR",
+        "Year Opened": "VARCHAR",
+        "School Level": "VARCHAR",
+        "Admission Type": "VARCHAR",
+        "Current Grade Span Served": "VARCHAR",
+        "Grade Span at Scale": "VARCHAR",
+        "Phasing-In": "VARCHAR",
+        "GradeSpan_PhasingOut": "VARCHAR",
+        "Governance": "VARCHAR",
+        "Management Organization": "VARCHAR",
+        "School Reporting Category": "VARCHAR",
+        "Alternate Education Type": "VARCHAR",
+        "Major Intervention": "VARCHAR",
+        "Major Intervention Year": "VARCHAR",
+        "Community School Cohort": "VARCHAR",
+        "CTE Status": "VARCHAR",
+        "Title I Designation": "VARCHAR",
+        "Federal Accountability Designation": "VARCHAR",
+        "City Council District": "VARCHAR",
+        "GPS Location": "VARCHAR",
+        "Multiple Addresses": "VARCHAR",
+        "Street Address": "VARCHAR",
+        "City": "VARCHAR",
+        "State": "VARCHAR",
+        "Zip Code": "VARCHAR",
+        "Phone Number": "VARCHAR",
+        "Fax Number": "VARCHAR",
+        "Website": "VARCHAR",
+        "School Leader Name": "VARCHAR",
+        "Learning Network": "VARCHAR",
+        "Assistant Superintendent": "VARCHAR",
+        "FACE Liaison Name": "VARCHAR",
+        "FACE Liaison Email": "VARCHAR",
+        "FACE Liaison Phone Number": "VARCHAR",
+        "Grade K": "VARCHAR",
+        "Grade 1": "VARCHAR",
+        "Grade 2": "VARCHAR",
+        "Grade 3": "VARCHAR",
+        "Grade 4": "VARCHAR",
+        "Grade 5": "VARCHAR",
+        "Grade 6": "VARCHAR",
+        "Grade 7": "VARCHAR",
+        "Grade 8": "VARCHAR",
+        "Grade 9": "VARCHAR",
+        "Grade 10": "VARCHAR",
+        "Grade 11": "VARCHAR",
+        "Grade 12": "VARCHAR",
+        "Phasing-Out": "VARCHAR",
+        "Active SAC": "VARCHAR",
+        "Community School": "VARCHAR"
+      }
+    },
     "septa_expenses": {
       "kind": "table",
       "update_frequency": "not stated",

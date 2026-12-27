@@ -120,8 +120,22 @@ def file_url(entry: dict) -> str:
 
 
 def file_probe(sources: dict, collection: str) -> SourceState:
-    """The Last-Modified time of a file. A file reports no row count."""
-    url = file_url(sources["collections"][collection])
+    """The Last-Modified time of a file. A file reports no row count.
+
+    A yearly file entry names one file per year in ``files``. Each year then
+    has the edit time of its own file.
+    """
+    entry = sources["collections"][collection]
+    if entry.get("mode") == "yearly":
+        edits = {url: last_modified(url) for url in {f["url"] for f in entry["files"].values()}}
+        years = {year: {"count": None, "edited": edits[f["url"]]} for year, f in entry["files"].items()}
+        return SourceState(collection, entry["files"][max(years)]["url"], max(edits.values()), None, years)
+    url = file_url(entry)
+    return SourceState(collection, url, last_modified(url), None)
+
+
+def last_modified(url: str) -> str:
+    """The Last-Modified time of ``url``, or the current time when it reports none."""
     request = urllib.request.Request(url, method="HEAD")
     # Retry as get_json does: a host that sleeps when idle answers 502 while it wakes.
     for attempt in range(1, RETRIES + 1):
@@ -133,9 +147,8 @@ def file_probe(sources: dict, collection: str) -> SourceState:
             if attempt == RETRIES:
                 raise
             time.sleep(5 * attempt)
-    edited = (datetime.strptime(modified, "%a, %d %b %Y %H:%M:%S GMT").strftime("%Y-%m-%dT%H:%M:%SZ")
-              if modified else datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
-    return SourceState(collection, url, edited, None)
+    return (datetime.strptime(modified, "%a, %d %b %Y %H:%M:%S GMT").strftime("%Y-%m-%dT%H:%M:%SZ")
+            if modified else datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
 
 
 def iso_from_ms(ms: int) -> str:

@@ -380,6 +380,51 @@ if got.count != 7 or got.data_last_edit != "2026-12-15T10:00:00Z" or \
         got.years[stac.NULL_YEAR] != {"count": 1, "edited": None}:
     errors.append(f"yearly probe: {got}")
 
+# A yearly file table has one source file per year. Each year has the edit
+# time of its own file and no count, so only an edit makes an old year due.
+school = {"source": "file", "kind": "table", "mode": "yearly", "min_days": 1,
+          "columns": {"code": "VARCHAR", "n": "BIGINT", "year_label": "VARCHAR", "src": "VARCHAR"},
+          "rename": {"StudentCount": "n"},
+          "files": {"2023-2024": {"url": "https://s/a.csv", "lacks": ["src"]},
+                    "2024-2025": {"url": "https://s/b.csv", "lacks": ["src"], "null": ".",
+                                  "set": {"year_label": "2024-2025"}}}}
+real_modified = arcgis.last_modified
+arcgis.last_modified = lambda url: {"https://s/a.csv": "2026-01-01T00:00:00Z",
+                                    "https://s/b.csv": "2026-02-01T00:00:00Z"}[url]
+try:
+    got = arcgis.probe({"collections": {"s": school}}, "s")
+finally:
+    arcgis.last_modified = real_modified
+if got.years != {"2023-2024": {"count": None, "edited": "2026-01-01T00:00:00Z"},
+                 "2024-2025": {"count": None, "edited": "2026-02-01T00:00:00Z"}} or \
+        got.data_last_edit != "2026-02-01T00:00:00Z":
+    errors.append(f"yearly file probe: {got}")
+held = {y: {"table:row_count": 2, "odp:source_updated": "2026-01-01T00:00:00Z"} for y in got.years}
+if set(refresh.due_years(got, held, {})) != {"2024-2025"}:
+    errors.append(f"yearly file due years: {refresh.due_years(got, held, {})}")
+
+with tempfile.TemporaryDirectory() as tmp:
+    import extract as year_extract
+    tmp = Path(tmp)
+    # A renamed header, a header that wraps, a leading zero, a wrong label and a blank row.
+    (tmp / "b.csv").write_text('Code,StudentCount,"Year\n_Label"\n0101,5,2023-2024\n0102,.,2024-2025\n,,\n')
+    real_fetch, year_extract.fetch = year_extract.fetch, lambda url, workdir: tmp / "b.csv"
+    try:
+        year_extract.download_year(school, "2024-2025", tmp, tmp / "o.parquet")
+        rows = pq.read_table(tmp / "o.parquet").to_pylist()
+        if rows != [{"code": "0101", "n": 5, "year_label": "2024-2025", "src": None},
+                    {"code": "0102", "n": None, "year_label": "2024-2025", "src": None}]:
+            errors.append(f"yearly file rows: {rows}")
+        for text in ("Code,StudentCount\n1,2\n", "Code,StudentCount,Year_Label,Extra\n1,2,3,4\n"):
+            (tmp / "b.csv").write_text(text)
+            try:
+                year_extract.download_year(school, "2024-2025", tmp, tmp / "o.parquet")
+                errors.append(f"a column change passed silently: {text!r}")
+            except RuntimeError:
+                pass
+    finally:
+        year_extract.fetch = real_fetch
+
 # early_through folds the early years into one year, labelled with its last.
 early_sources = {"collections": {"y": dict(yearly_sources["collections"]["y"], early_through=2025)}}
 arcgis.get_json = lambda url, params: {"fields": {"a": {}}} if params["q"].endswith("LIMIT 0") else {"rows": [

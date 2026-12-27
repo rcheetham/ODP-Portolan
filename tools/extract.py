@@ -362,6 +362,68 @@ def download_table(url: str, workdir: Path, out: Path, sheet: str | None = None)
     con.execute(f"COPY (SELECT * FROM {read}) TO '{out.as_posix()}' (FORMAT parquet, COMPRESSION zstd)")
 
 
+def squash(name: str) -> str:
+    """A column name without case or white space: "Year\nOpened" is "Year Opened"."""
+    return "".join(name.lower().split())
+
+
+def download_year(entry: dict, year: str, workdir: Path, out: Path) -> None:
+    """Write the file of one year as Parquet with exactly the columns of the entry.
+
+    Every year of a collection needs one schema, and a publisher renames, adds
+    and drops columns from one year to the next. ``columns`` maps each column
+    to its DuckDB type. ``rename`` maps a source name to one of them. A file
+    names in ``lacks`` the columns it does not have, which become null, in
+    ``set`` the columns whose value it states wrong, and in ``null`` the mark
+    it writes for no value. Any other difference stops the extract, so a
+    change at the source is never silent.
+    """
+    import duckdb
+
+    spec = entry["files"][year]
+    src = fetch(spec["url"], workdir)
+    con = duckdb.connect()
+    if src.suffix == ".xlsx":
+        con.execute("INSTALL excel; LOAD excel")
+        sheet = f", sheet = '{spec['sheet']}'" if spec.get("sheet") else ""
+        read = f"read_xlsx('{src.as_posix()}', header = true, all_varchar = true{sheet})"
+    else:
+        read = f"read_csv('{src.as_posix()}', header = true, all_varchar = true)"
+    con.execute(f"CREATE TABLE raw AS SELECT * FROM {read}")
+    names = [r[0] for r in con.execute("DESCRIBE raw").fetchall()]
+
+    renames = {squash(old): new for old, new in entry.get("rename", {}).items()}
+    wanted = {squash(c): c for c in entry["columns"]}
+    have: dict[str, str] = {}
+    unknown = []
+    for name in names:
+        column = renames.get(squash(name)) or wanted.get(squash(name))
+        if column is None or column in have:
+            unknown.append(name)
+        else:
+            have[column] = name
+    missing = [c for c in entry["columns"] if c not in have]
+    if unknown or sorted(missing) != sorted(spec.get("lacks", [])):
+        raise RuntimeError(f"{year}: unexpected column(s) {unknown}; missing column(s) {missing}, "
+                           f"and sources.json lists {spec.get('lacks', [])}")
+
+    def quoted(name: str) -> str:
+        return '"' + name.replace('"', '""') + '"'
+
+    def cell(name: str) -> str:
+        value = f"NULLIF(trim({quoted(name)}), '')"
+        return f"NULLIF({value}, '{spec['null']}')" if "null" in spec else value
+
+    fixed = spec.get("set", {})
+    select = []
+    for column, kind in entry["columns"].items():
+        value = f"'{fixed[column]}'" if column in fixed else cell(have[column]) if column in have else "NULL"
+        select.append(f"CAST({value} AS {kind}) AS {quoted(column)}")
+    filled = " OR ".join(f"NULLIF(trim({quoted(n)}), '') IS NOT NULL" for n in names)
+    con.execute(f"COPY (SELECT {', '.join(select)} FROM raw WHERE {filled}) "
+                f"TO '{out.as_posix()}' (FORMAT parquet, COMPRESSION zstd)")
+
+
 def download_file(url: str, workdir: Path, entry: dict | None = None) -> Path:
     """Download one GeoJSON file or zipped shapefile and convert it to GeoParquet."""
     import json
@@ -453,10 +515,15 @@ def extract(collection: str, out: Path, sources: dict | None = None,
             year: str | None = None) -> ExtractResult:
     """Extract, repair, sort and check one collection, writing ``out``.
 
-    With ``year``, extract only that year of a yearly Carto collection.
+    With ``year``, extract only that year of a yearly collection.
     """
     sources = sources or load_sources()
     entry = sources["collections"][collection]
+    if year and entry.get("source") == "file":  # one file per year, so no count to compare
+        out.parent.mkdir(parents=True, exist_ok=True)
+        with tempfile.TemporaryDirectory(prefix=f"extract-{collection}-") as tmp:
+            download_year(entry, year, Path(tmp), out)
+        return ExtractResult(row_count(out), 0, 0, content_hash(out))
     url = layer_url(sources, collection)
     carto = entry.get("source") == "carto"
     where = nonempty(entry["table"]) if carto else None

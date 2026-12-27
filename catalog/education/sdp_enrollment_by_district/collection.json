@@ -1,0 +1,125 @@
+{
+  "type": "Collection",
+  "id": "sdp_enrollment_by_district",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://schemas.portolan-sdi.org/incubating/partition/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/storage/v2.0.0/schema.json"
+  ],
+  "title": "School Enrollment and Demographics by District and Sector",
+  "description": "Students enrolled in Philadelphia's schools by sector and grade, counted on October 1 of each school year. The data starts in 2014-2015. Each row is a sector and grade, with counts and percentages by gender, race and ethnicity, English learner status and special education (IEP) status.\n\nSource: [School Enrollment and Demographics by District and Sector](https://opendataphilly.org/datasets/sdp-school-enrollment-and-demographics/) on OpenDataPhilly.\n\nOne Parquet file per school year. Read every year at once with the glob `s3://opendataphilly/odp-portolan/education/sdp_enrollment_by_district/year=*/sdp_enrollment_by_district.parquet`.",
+  "keywords": [
+    "Education"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "School District of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.philasd.org/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Education"
+    },
+    {
+      "rel": "license",
+      "href": "https://cdn.philasd.org/offices/performance/Open_Data/School-District-Data-Sets-Terms-of-Use.pdf",
+      "title": "School District of Philadelphia Data Terms of Use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Enrollment_Demographics_District/2025-26%20District%20and%20Sector%20Enrollment%20(District_NS).csv",
+      "type": "text/html",
+      "title": "Source CSV file"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/sdp-school-enrollment-and-demographics/",
+      "type": "text/html",
+      "title": "Original source"
+    }
+  ],
+  "assets": {
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "partition:scheme": "hive",
+  "partition:strategy": "temporal",
+  "partition:keys": [
+    {
+      "name": "year",
+      "type": "string",
+      "description": "School year, such as `2025-2026`."
+    }
+  ],
+  "partition:glob": "s3://opendataphilly/odp-portolan/education/sdp_enrollment_by_district/year=*/sdp_enrollment_by_district.parquet",
+  "storage:schemes": {
+    "sourcecoop": {
+      "type": "custom-s3",
+      "platform": "https://data.source.coop",
+      "bucket": "opendataphilly",
+      "region": "us-west-2"
+    }
+  }
+}
