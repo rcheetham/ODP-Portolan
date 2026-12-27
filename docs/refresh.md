@@ -242,6 +242,20 @@ with `only` set to the collection and `backfill` checked.
 - The run skips an edition that the archive holds already. A failed edition
   rolls back the whole backfill of that collection.
 
+## The run queue
+
+`tools/queue.txt` lists runs to start one after another, such as
+`refresh.yml only=zoning_rco backfill=true` or `prune.yml`. The Queue workflow
+runs each time a Refresh, Publish or Prune archives run ends. When no such run
+is active, it starts the first line and removes it from the list.
+
+- Add a line and push to queue a run. Run the Queue workflow by hand to start
+  the first line now.
+- When a run that a person or the queue started fails, the workflow writes a
+  `# HOLD` line at the top of the list. It starts nothing until a person
+  deletes that line.
+- A failed scheduled refresh does not hold the queue.
+
 ## Numbers and dates in the documentation
 
 The READMEs and AGENTS.md files quote no numbers measured from the data. A

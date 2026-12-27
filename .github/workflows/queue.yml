@@ -1,0 +1,72 @@
+name: Queue
+
+# Start the next run listed in tools/queue.txt when the catalog-write group is
+# free. Each line is a workflow file and its inputs, such as
+#   refresh.yml only=zoning_rco backfill=true
+#   prune.yml
+# The workflow runs when a Refresh, Publish or Prune archives run ends, and by
+# hand. When a run that a person or the queue started fails, it writes a
+# "# HOLD" line at the top of the list and starts nothing while that line is
+# there. Delete the line to go on. A failed scheduled refresh does not hold it.
+
+on:
+  workflow_run:
+    workflows: [Refresh, Publish, Prune archives]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# One queue run at a time, so two runs never start the same line.
+concurrency:
+  group: queue
+  cancel-in-progress: false
+
+jobs:
+  next:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Start the next line
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          EVENT: ${{ github.event.workflow_run.event }}
+          CONCLUSION: ${{ github.event.workflow_run.conclusion }}
+          FINISHED: ${{ github.event.workflow_run.name }} ${{ github.event.workflow_run.html_url }}
+        run: |
+          list=tools/queue.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          remote="https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git"
+          save() { git add "$list"; git commit -m "$1" -m "$2"; git pull --rebase "$remote" main; git push "$remote" HEAD:main; }
+          if grep -q '^# HOLD' "$list"; then echo "The queue is held:"; grep '^# HOLD' "$list"; exit 0; fi
+          line=$(grep -v '^\s*#' "$list" 2>/dev/null | grep -v '^\s*$' | head -1 || true)
+          if [ -z "$line" ]; then echo "The queue is empty."; exit 0; fi
+          if [ "$EVENT" = "workflow_dispatch" ] && [ "$CONCLUSION" != "success" ]; then
+            echo "::warning::The queue holds: $FINISHED ended $CONCLUSION."
+            { echo "# HOLD: $FINISHED ended $CONCLUSION. Delete this line to go on."; cat "$list"; } > "$list.new"
+            mv "$list.new" "$list"
+            save "chore: hold the run queue [skip ci]" "$FINISHED ended $CONCLUSION."
+            exit 0
+          fi
+          busy=$(gh run list -R "$REPO" -L 20 --json workflowName,status \
+            --jq '[.[] | select(.status != "completed" and (.workflowName == "Refresh" or .workflowName == "Publish" or .workflowName == "Prune archives"))] | length')
+          if [ "$busy" != "0" ]; then echo "A catalog-write run is active. The next end starts the line."; exit 0; fi
+          read -r workflow inputs <<< "$line"
+          args=()
+          for pair in $inputs; do args+=(-f "$pair"); done
+          gh workflow run "$workflow" -R "$REPO" --ref main "${args[@]}"
+          echo "Started: $line" >> "$GITHUB_STEP_SUMMARY"
+          # Remove the first line that is not a comment or blank.
+          awk -v done=0 '!done && $0 !~ /^[[:space:]]*(#|$)/ {done=1; next} {print}' "$list" > "$list.new"
+          mv "$list.new" "$list"
+          save "chore: start the next queued run [skip ci]" "Started: $line"
