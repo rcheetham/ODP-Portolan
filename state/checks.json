@@ -1,11 +1,45 @@
 {
+  "air_quality_index_days": {
+    "checked": "2026-12-27T14:17:40Z",
+    "source_updated": "2026-12-27T14:17:44Z"
+  },
+  "big_belly_trash_bin_usage": {
+    "checked": "2026-12-27T14:17:40Z",
+    "source_updated": "2026-12-27T14:17:56Z"
+  },
+  "campfin_balances": {
+    "checked": "2026-12-27T14:17:40Z",
+    "source_updated": "2026-12-27T14:18:05Z"
+  },
   "campfin_contributions": {
-    "checked": "2026-12-19T19:59:17Z",
-    "years": {}
+    "checked": "2026-12-27T14:17:40Z",
+    "years": {
+      "2025": "2026-12-27T14:17:40Z",
+      "2026": "2026-12-27T14:17:40Z"
+    }
+  },
+  "campfin_expenditures": {
+    "checked": "2026-12-27T14:17:40Z",
+    "source_updated": "2026-12-27T14:19:40Z"
+  },
+  "campfin_summary": {
+    "checked": "2026-12-27T14:17:40Z",
+    "source_updated": "2026-12-27T14:20:33Z"
   },
   "campfin_transactions": {
-    "checked": "2026-12-19T19:59:17Z",
-    "years": {}
+    "checked": "2026-12-27T14:17:40Z",
+    "years": {
+      "2025": "2026-12-27T14:17:40Z",
+      "2026": "2026-12-27T14:17:40Z"
+    }
+  },
+  "campfin_unpaid_debts": {
+    "checked": "2026-12-27T14:17:40Z",
+    "source_updated": "2026-12-27T14:22:42Z"
+  },
+  "city_employee_earnings": {
+    "checked": "2026-12-27T14:17:40Z",
+    "source_updated": "2026-12-27T14:22:50Z"
   },
   "crime_incidents": {
     "checked": "2026-12-25T14:35:22Z",
@@ -43,13 +77,25 @@
     "checked": "2026-12-26T14:00:37Z",
     "source_updated": "2026-12-25T21:52:08Z"
   },
+  "hex_traffic_calming": {
+    "checked": "2026-12-27T14:17:40Z",
+    "source_updated": "2026-12-27T03:32:19Z"
+  },
+  "li_board_decisions": {
+    "checked": "2026-12-27T14:17:40Z",
+    "source_updated": "2026-12-27T14:26:41Z"
+  },
   "li_case_investigations": {
-    "checked": "2026-12-19T17:48:28Z",
+    "checked": "2026-12-27T14:17:40Z",
     "years": {}
   },
   "li_complaints": {
-    "checked": "2026-12-19T17:48:28Z",
+    "checked": "2026-12-27T14:17:40Z",
     "years": {}
+  },
+  "li_court_appeals": {
+    "checked": "2026-12-27T14:17:40Z",
+    "source_updated": "2026-12-27T14:30:10Z"
   },
   "li_permits": {
     "checked": "2026-12-24T14:42:23Z",
@@ -64,7 +110,7 @@
     "source_updated": "2026-12-24T15:13:57Z"
   },
   "ppd_car_ped_stops": {
-    "checked": "2026-12-19T17:48:28Z",
+    "checked": "2026-12-27T14:17:40Z",
     "years": {}
   },
   "ppd_complainant_demographics": {
@@ -83,6 +129,10 @@
     "checked": "2026-12-24T14:42:23Z",
     "years": {}
   },
+  "residential_parking_permits_by_district": {
+    "checked": "2026-12-27T14:17:40Z",
+    "source_updated": "2026-12-27T14:45:56Z"
+  },
   "service_requests_311": {
     "checked": "2026-12-25T14:35:22Z",
     "years": {
@@ -98,7 +148,7 @@
     "source_updated": "2026-12-26T14:10:57Z"
   },
   "streets_code_violation_notices": {
-    "checked": "2026-12-19T17:48:28Z",
+    "checked": "2026-12-27T14:17:40Z",
     "years": {}
   },
   "zoning_rco": {

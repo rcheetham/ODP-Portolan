@@ -36,10 +36,10 @@
     "spatial": {
       "bbox": [
         [
-          -80.366718,
-          39.825159838,
-          -74.909085,
-          42.13181
+          -80.3667179996,
+          39.8251541066,
+          -74.9090850003,
+          42.1318099997
         ]
       ]
     },
@@ -47,7 +47,7 @@
       "interval": [
         [
           "2026-01-16T18:01:55Z",
-          "2026-01-16T18:01:55Z"
+          "2026-12-18T16:15:40Z"
         ]
       ]
     }
@@ -111,16 +111,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-20",
-      "created": "2026-12-20T04:10:04Z",
-      "odp:source_updated": "2026-01-16T18:01:55Z",
-      "table:row_count": 91,
-      "odp:content_hash": "842572814533060035865:91",
+      "version": "2026-12-27",
+      "created": "2026-12-27T14:17:40Z",
+      "odp:source_updated": "2026-12-18T16:15:40Z",
+      "table:row_count": 88,
+      "odp:content_hash": "v2:813148541837562363105:88",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 0,
       "odp:emptied_geometries": 0,
-      "file:size": 13666,
-      "file:checksum": "12209400026823cf3a8b96f1427be344731905af2047a167fee7671fd846daf0da9a"
+      "file:size": 13304,
+      "file:checksum": "1220304199142e56e49a0e3d424fe27855c209f431ca39d3cd419585c70fd4c94a63"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -138,8 +138,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 46911,
-      "file:checksum": "122090e8504692f2850bb49ff2bb3cad8fe4bc28fcdb1c2f6ce7ef1e68c85d7a2911"
+      "file:size": 45332,
+      "file:checksum": "12205a2e74e5df4785d97957b2f2c01936f6c9d08a78a31d14387f94b8a10602024f"
     },
     "documentation": {
       "href": "./README.md",
@@ -157,24 +157,42 @@
       "file:size": 69463,
       "file:checksum": "1220b61234fb6f603979722ffa082a5cf60f9aa152fa43c95f44274ebb41e86d01d4",
       "title": "PA Physical Speech Therapy Facilities thumbnail"
+    },
+    "version-2026-12-20": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/health_human_services/pa_physical_speech_therapy/versions/2026-12-20.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "pa_physical_speech_therapy as extracted on 2026-12-20",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-01-16T18:01:55Z",
+      "table:row_count": 91,
+      "odp:content_hash": "842572814533060035865:91",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 13666,
+      "file:checksum": "12209400026823cf3a8b96f1427be344731905af2047a167fee7671fd846daf0da9a"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pa_physical_speech_therapy"
   ],
-  "version": "2026-12-20",
-  "updated": "2026-12-20T04:10:04Z",
-  "odp:source_updated": "2026-01-16T18:01:55Z",
+  "version": "2026-12-27",
+  "updated": "2026-12-27T14:17:40Z",
+  "odp:source_updated": "2026-12-18T16:15:40Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/pa-doh-physical-speech-therapy-facilities/",
   "table:columns": [
     {
-      "name": "FID",
+      "name": "OBJECTID",
       "type": "int32"
     },
     {
-      "name": "FACILITY_I",
+      "name": "ID",
       "type": "string"
     },
     {
@@ -186,11 +204,11 @@
       "type": "double"
     },
     {
-      "name": "FACILITY_U",
+      "name": "WEBSITE",
       "type": "string"
     },
     {
-      "name": "GEOCODING_",
+      "name": "CERTAINTY",
       "type": "string"
     },
     {
@@ -198,7 +216,7 @@
       "type": "string"
     },
     {
-      "name": "SYREET",
+      "name": "STREET",
       "type": "string"
     },
     {
@@ -206,15 +224,15 @@
       "type": "string"
     },
     {
-      "name": "ZIP_CODE",
-      "type": "int32"
-    },
-    {
-      "name": "COUNTY",
+      "name": "STATE",
       "type": "string"
     },
     {
-      "name": "STATE",
+      "name": "ZIP_CODE",
+      "type": "string"
+    },
+    {
+      "name": "COUNTY",
       "type": "string"
     },
     {
@@ -230,5 +248,5 @@
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
     }
   ],
-  "table:row_count": 91
+  "table:row_count": 88
 }

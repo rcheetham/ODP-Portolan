@@ -48,7 +48,7 @@
       "interval": [
         [
           "2026-12-19T18:07:47Z",
-          "2026-12-19T18:07:47Z"
+          "2026-12-27T14:28:02Z"
         ]
       ]
     }
@@ -118,16 +118,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-19",
-      "created": "2026-12-19T17:48:28Z",
-      "odp:source_updated": "2026-12-19T18:07:47Z",
-      "table:row_count": 107341,
-      "odp:content_hash": "989500769659435010073595:107341",
+      "version": "2026-12-27",
+      "created": "2026-12-27T14:17:40Z",
+      "odp:source_updated": "2026-12-27T14:28:02Z",
+      "table:row_count": 107354,
+      "odp:content_hash": "v2:989837517433051647199834:107354",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 31,
       "odp:emptied_geometries": 0,
-      "file:size": 7757929,
-      "file:checksum": "122025a4abeeba7332aa0611d00d68f883de0b5c6f48ab793f6ac88f29d00aaa65c9"
+      "file:size": 7758266,
+      "file:checksum": "1220abc6742e2149347678c1d094af21e1d6fa632ac133ff3062020dd1bd4bdf0229"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -145,8 +145,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 17803199,
-      "file:checksum": "12205501f427c8bf59becaf9ef1d53d296222aa4c908685f1d517afbcd7e26ed04ea"
+      "file:size": 17814879,
+      "file:checksum": "122051cc18daa1e8d2a0adf113d3791475c0cf2ff998fcc9d9e6bd61885e5288537b"
     },
     "documentation": {
       "href": "./README.md",
@@ -164,15 +164,33 @@
       "file:size": 259326,
       "file:checksum": "1220ea205d69a8989b3096f03d38a35828e5801860b4648cab169c712eee818d8580",
       "title": "Licenses and Inspections Clean and Seal thumbnail"
+    },
+    "version-2026-12-19": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_clean_seal/versions/2026-12-19.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_clean_seal as extracted on 2026-12-19",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": "2026-12-19T18:07:47Z",
+      "table:row_count": 107341,
+      "odp:content_hash": "989500769659435010073595:107341",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 31,
+      "odp:emptied_geometries": 0,
+      "file:size": 7757929,
+      "file:checksum": "122025a4abeeba7332aa0611d00d68f883de0b5c6f48ab793f6ac88f29d00aaa65c9"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "li_clean_seal"
   ],
-  "version": "2026-12-19",
-  "updated": "2026-12-19T17:48:28Z",
-  "odp:source_updated": "2026-12-19T18:07:47Z",
+  "version": "2026-12-27",
+  "updated": "2026-12-27T14:17:40Z",
+  "odp:source_updated": "2026-12-27T14:28:02Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-clean-and-seal/",
   "table:columns": [
@@ -313,5 +331,5 @@
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
     }
   ],
-  "table:row_count": 107341
+  "table:row_count": 107354
 }

@@ -48,7 +48,7 @@
       "interval": [
         [
           "2026-12-18T09:09:48Z",
-          "2026-12-18T09:09:48Z"
+          "2026-12-25T09:11:45Z"
         ]
       ]
     }
@@ -118,16 +118,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-20",
-      "created": "2026-12-20T04:10:04Z",
-      "odp:source_updated": "2026-12-18T09:09:48Z",
-      "table:row_count": 547428,
-      "odp:content_hash": "5052032064668273430959398:547428",
+      "version": "2026-12-27",
+      "created": "2026-12-27T14:17:40Z",
+      "odp:source_updated": "2026-12-25T09:11:45Z",
+      "table:row_count": 547421,
+      "odp:content_hash": "v2:5051244306306839798761126:547421",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 0,
       "odp:emptied_geometries": 0,
-      "file:size": 68602920,
-      "file:checksum": "12204ecbc3d44949d5d09f2c73e0c97fad86c6e311eaf33f23df88e718de5a7c9339"
+      "file:size": 68609869,
+      "file:checksum": "12203549aa4c3b2cf36805c98019a8d4d71a52a71d988613636554a40ec42d57bf47"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -145,8 +145,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 165106183,
-      "file:checksum": "122044a58a428ace6303362b79c066833d15c17d802c74e6058755d85ed5e49ba121"
+      "file:size": 165102260,
+      "file:checksum": "12203d84eda6d7f63f5e5f270ac00ddca627171a8671f0434d223e6217eb8d22f1e0"
     },
     "documentation": {
       "href": "./README.md",
@@ -164,15 +164,33 @@
       "file:size": 454600,
       "file:checksum": "1220d8ec150b90759d717eca163188df3b68804eef9d3bcf2796bf5b72956695a8d9",
       "title": "PWD Stormwater Billing Parcels thumbnail"
+    },
+    "version-2026-12-20": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/property/pwd_parcels/versions/2026-12-20.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "pwd_parcels as extracted on 2026-12-20",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-12-18T09:09:48Z",
+      "table:row_count": 547428,
+      "odp:content_hash": "5052032064668273430959398:547428",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 68602920,
+      "file:checksum": "12204ecbc3d44949d5d09f2c73e0c97fad86c6e311eaf33f23df88e718de5a7c9339"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pwd_parcels"
   ],
-  "version": "2026-12-20",
-  "updated": "2026-12-20T04:10:04Z",
-  "odp:source_updated": "2026-12-18T09:09:48Z",
+  "version": "2026-12-27",
+  "updated": "2026-12-27T14:17:40Z",
+  "odp:source_updated": "2026-12-25T09:11:45Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/pwd-stormwater-billing-parcels/",
   "table:columns": [
@@ -249,5 +267,5 @@
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
     }
   ],
-  "table:row_count": 547428
+  "table:row_count": 547421
 }

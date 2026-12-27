@@ -48,7 +48,7 @@
       "interval": [
         [
           "2026-12-19T08:27:19Z",
-          "2026-12-19T08:27:19Z"
+          "2026-12-27T08:22:17Z"
         ]
       ]
     }
@@ -118,16 +118,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-20",
-      "created": "2026-12-20T04:10:04Z",
-      "odp:source_updated": "2026-12-19T08:27:19Z",
-      "table:row_count": 696,
-      "odp:content_hash": "6342634279197276437975:696",
+      "version": "2026-12-27",
+      "created": "2026-12-27T14:17:40Z",
+      "odp:source_updated": "2026-12-27T08:22:17Z",
+      "table:row_count": 700,
+      "odp:content_hash": "v2:6199957564940480406564:700",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 0,
       "odp:emptied_geometries": 0,
-      "file:size": 68239,
-      "file:checksum": "1220b95438b38d501d850ce293576cd7c083e6083596a7ce4a2a8d4681428cc47401"
+      "file:size": 68605,
+      "file:checksum": "1220bef2edbca448a4c54fd6e9d62a46e6352d5508dc57ad9522b00b47ab77c6f093"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -145,8 +145,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 90881,
-      "file:checksum": "1220f50ca788b94d9e9f6b4a0c97d0234a0f053b781927a8b92853b0b204ed572982"
+      "file:size": 91323,
+      "file:checksum": "122089320949b28a663aae004ec73e47969336edd446fc284cdcf7dbaa008ad759cf"
     },
     "documentation": {
       "href": "./README.md",
@@ -164,15 +164,33 @@
       "file:size": 231530,
       "file:checksum": "12201a139b9fe04587a2f9a75eeba076f189cc6c9b5b5b6feec0267e1f252bc11f0b",
       "title": "Vacant Lot Cleanups thumbnail"
+    },
+    "version-2026-12-20": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/property/clip_vacant_lot_cleanups/versions/2026-12-20.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "clip_vacant_lot_cleanups as extracted on 2026-12-20",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-12-19T08:27:19Z",
+      "table:row_count": 696,
+      "odp:content_hash": "6342634279197276437975:696",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 68239,
+      "file:checksum": "1220b95438b38d501d850ce293576cd7c083e6083596a7ce4a2a8d4681428cc47401"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "clip_vacant_lot_cleanups"
   ],
-  "version": "2026-12-20",
-  "updated": "2026-12-20T04:10:04Z",
-  "odp:source_updated": "2026-12-19T08:27:19Z",
+  "version": "2026-12-27",
+  "updated": "2026-12-27T14:17:40Z",
+  "odp:source_updated": "2026-12-27T08:22:17Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/vacant-lot-cleanups/",
   "table:columns": [
@@ -207,5 +225,5 @@
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
     }
   ],
-  "table:row_count": 696
+  "table:row_count": 700
 }

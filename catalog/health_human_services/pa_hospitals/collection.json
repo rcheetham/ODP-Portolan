@@ -36,10 +36,10 @@
     "spatial": {
       "bbox": [
         [
-          -80.496215,
-          39.751633,
-          -74.867036,
-          42.134027
+          -80.4962149999,
+          39.7516329996,
+          -74.8670360001,
+          42.1340270003
         ]
       ]
     },
@@ -47,7 +47,7 @@
       "interval": [
         [
           "2025-11-06T17:28:48Z",
-          "2025-11-06T17:28:48Z"
+          "2026-12-18T16:15:40Z"
         ]
       ]
     }
@@ -111,16 +111,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-20",
-      "created": "2026-12-20T04:10:04Z",
-      "odp:source_updated": "2025-11-06T17:28:48Z",
-      "table:row_count": 226,
-      "odp:content_hash": "2086789416602417096697:226",
+      "version": "2026-12-27",
+      "created": "2026-12-27T14:17:40Z",
+      "odp:source_updated": "2026-12-18T16:15:40Z",
+      "table:row_count": 234,
+      "odp:content_hash": "v2:2211287210862478613729:234",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 0,
       "odp:emptied_geometries": 0,
-      "file:size": 30840,
-      "file:checksum": "1220256f2e3604997f386fa82561a4744796b66f14dab4b94deb0a76a68217853fac"
+      "file:size": 30607,
+      "file:checksum": "12208faee23ffae341e2830d9b7f59916714ee5cab82cf7d48bb202cbeecb049f18a"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -138,8 +138,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 178541,
-      "file:checksum": "12200ebc9405571358d3641d6e918cba677f7de514f8d21e76353120ad9089b36865"
+      "file:size": 179509,
+      "file:checksum": "1220f81ef32cbf899699bba45216a56a736db454dd614461c5fb492376ee8d772b4c"
     },
     "documentation": {
       "href": "./README.md",
@@ -157,21 +157,43 @@
       "file:size": 80350,
       "file:checksum": "1220eb6c38dfdc451c30e501fd8b77591ed16d21f7dde04065ab6ba84a4b9d2ffc9a",
       "title": "PA Hospitals thumbnail"
+    },
+    "version-2026-12-20": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/health_human_services/pa_hospitals/versions/2026-12-20.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "pa_hospitals as extracted on 2026-12-20",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2025-11-06T17:28:48Z",
+      "table:row_count": 226,
+      "odp:content_hash": "2086789416602417096697:226",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 30840,
+      "file:checksum": "1220256f2e3604997f386fa82561a4744796b66f14dab4b94deb0a76a68217853fac"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pa_hospitals"
   ],
-  "version": "2026-12-20",
-  "updated": "2026-12-20T04:10:04Z",
-  "odp:source_updated": "2025-11-06T17:28:48Z",
+  "version": "2026-12-27",
+  "updated": "2026-12-27T14:17:40Z",
+  "odp:source_updated": "2026-12-18T16:15:40Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/pa-doh-hospitals/",
   "table:columns": [
     {
-      "name": "FID",
+      "name": "OBJECTID",
       "type": "int32"
+    },
+    {
+      "name": "ID",
+      "type": "string"
     },
     {
       "name": "LONGITUDE",
@@ -180,22 +202,6 @@
     {
       "name": "LATITUDE",
       "type": "double"
-    },
-    {
-      "name": "STREET",
-      "type": "string"
-    },
-    {
-      "name": "ZIP_CODE",
-      "type": "int32"
-    },
-    {
-      "name": "COUNTY",
-      "type": "string"
-    },
-    {
-      "name": "ID_NUMBER",
-      "type": "string"
     },
     {
       "name": "WEBSITE",
@@ -210,7 +216,19 @@
       "type": "string"
     },
     {
+      "name": "STREET",
+      "type": "string"
+    },
+    {
       "name": "CITY",
+      "type": "string"
+    },
+    {
+      "name": "ZIP_CODE",
+      "type": "int32"
+    },
+    {
+      "name": "COUNTY",
       "type": "string"
     },
     {
@@ -234,5 +252,5 @@
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
     }
   ],
-  "table:row_count": 226
+  "table:row_count": 234
 }

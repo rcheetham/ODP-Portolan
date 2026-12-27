@@ -51,7 +51,7 @@
       "interval": [
         [
           "2026-12-19T17:48:28Z",
-          "2026-12-19T17:48:28Z"
+          "2026-12-27T14:17:40Z"
         ]
       ]
     }
@@ -130,8 +130,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 6514387,
-      "file:checksum": "12202a8dfc8f4d14ee71572768a81fc59f9808dd62e708545481241a85f69d795252"
+      "file:size": 6579155,
+      "file:checksum": "122021683f1ea5e8618d82259789efda24bf0ce763e40e975c248179b799f23abd5f"
     },
     "documentation": {
       "href": "./README.md",
@@ -140,77 +140,29 @@
         "documentation"
       ]
     },
-    "li_complaints-2000": {
-      "type": "application/vnd.apache.parquet",
-      "title": "Licenses and Inspections Complaints, 2000",
-      "roles": [
-        "data"
-      ],
-      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_complaints/year=2000/li_complaints.parquet",
-      "version": "2026-12-19",
-      "created": "2026-12-19T17:48:28Z",
-      "odp:source_updated": null,
-      "table:row_count": 1,
-      "odp:bbox": [
-        -75.227833,
-        39.961881,
-        -75.227833,
-        39.961881
-      ],
-      "odp:content_hash": "17511066588448734374:1",
-      "odp:repaired_geometries": 0,
-      "odp:null_geometries": 0,
-      "odp:emptied_geometries": 0,
-      "file:size": 4904,
-      "file:checksum": "122082cf8939b72ef3eeed9a6807c0534790ef715d8d1eec9dc1a6f6d13fd08dbd5c"
-    },
-    "li_complaints-2004": {
-      "type": "application/vnd.apache.parquet",
-      "title": "Licenses and Inspections Complaints, 2004",
-      "roles": [
-        "data"
-      ],
-      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_complaints/year=2004/li_complaints.parquet",
-      "version": "2026-12-19",
-      "created": "2026-12-19T17:48:28Z",
-      "odp:source_updated": null,
-      "table:row_count": 1,
-      "odp:bbox": [
-        -75.155652,
-        40.012765,
-        -75.155652,
-        40.012765
-      ],
-      "odp:content_hash": "10345055541404120997:1",
-      "odp:repaired_geometries": 0,
-      "odp:null_geometries": 0,
-      "odp:emptied_geometries": 0,
-      "file:size": 4800,
-      "file:checksum": "1220b224dc49244cb14f0919a2f5afadf37fda8894bc1edaea0dd18594c0955b6bc5"
-    },
     "li_complaints-2006": {
       "type": "application/vnd.apache.parquet",
-      "title": "Licenses and Inspections Complaints, 2006",
+      "title": "Licenses and Inspections Complaints, 2006 and earlier",
       "roles": [
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_complaints/year=2006/li_complaints.parquet",
-      "version": "2026-12-19",
-      "created": "2026-12-19T17:48:28Z",
+      "version": "2026-12-27",
+      "created": "2026-12-27T14:17:40Z",
       "odp:source_updated": null,
-      "table:row_count": 3,
+      "table:row_count": 5,
       "odp:bbox": [
-        -75.201995,
-        39.983984,
-        -75.161466,
-        40.003784
+        -75.227833,
+        39.961881,
+        -75.155652,
+        40.012765
       ],
-      "odp:content_hash": "33816686447381862007:3",
+      "odp:content_hash": "v2:53625960332706375267:5",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 0,
       "odp:emptied_geometries": 0,
-      "file:size": 5438,
-      "file:checksum": "1220b9f1fb2d889eb2e9f34c5f524c8fdbf8796a77541b2b4457127901fd3344f5e1"
+      "file:size": 5944,
+      "file:checksum": "1220ed1404debce26c93e745c52f6f63359d6a824f8f59931cb9bacd515ef5d0073e"
     },
     "li_complaints-2007": {
       "type": "application/vnd.apache.parquet",
@@ -651,8 +603,8 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_complaints/year=2025/li_complaints.parquet",
-      "version": "2026-12-19",
-      "created": "2026-12-19T17:48:28Z",
+      "version": "2026-12-27",
+      "created": "2026-12-27T14:17:40Z",
       "odp:source_updated": null,
       "table:row_count": 62763,
       "odp:bbox": [
@@ -661,12 +613,12 @@
         -74.959341,
         40.136463
       ],
-      "odp:content_hash": "580039849748188751974496:62763",
+      "odp:content_hash": "v2:577857560106839249571127:62763",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 230,
       "odp:emptied_geometries": 0,
-      "file:size": 5357578,
-      "file:checksum": "122097c777f6433718708cb07e74dee68b001d972f9e479a6cafb32dfdc112a4c01b"
+      "file:size": 5359530,
+      "file:checksum": "12202e4d31877179ef4a7e61cb73afadfdfc93b354d5e8c733efa08955fdc2bc7c8f"
     },
     "li_complaints-2026": {
       "type": "application/vnd.apache.parquet",
@@ -675,22 +627,22 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_complaints/year=2026/li_complaints.parquet",
-      "version": "2026-12-19",
-      "created": "2026-12-19T17:48:28Z",
+      "version": "2026-12-27",
+      "created": "2026-12-27T14:17:40Z",
       "odp:source_updated": null,
-      "table:row_count": 80143,
+      "table:row_count": 80943,
       "odp:bbox": [
         -75.274214,
         39.883871,
         -74.959341,
         40.136592
       ],
-      "odp:content_hash": "742332231816790406673172:80143",
+      "odp:content_hash": "v2:748310434475511726713506:80943",
       "odp:repaired_geometries": 0,
-      "odp:null_geometries": 252,
+      "odp:null_geometries": 255,
       "odp:emptied_geometries": 0,
-      "file:size": 6321767,
-      "file:checksum": "1220b9589de5469ed32832a2ae972afd27ef7b72512c9bc8423a8060dab9f4c57e5f"
+      "file:size": 6388715,
+      "file:checksum": "12204f81dbb6b2da2ef23233000b34d0d461dca74bcbbd73c4d11b950fbdb9bdccbc"
     },
     "thumbnail": {
       "href": "./li_complaints.thumb.jpg",
@@ -701,6 +653,126 @@
       "file:size": 184867,
       "file:checksum": "1220b6aa71693d2fe9401192243b77f6ada778b3d8f7477ac7e56ec45525293a496b",
       "title": "Licenses and Inspections Complaints thumbnail"
+    },
+    "version-2000-2026-12-19": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_complaints/versions/2000/2026-12-19.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_complaints-2000 as extracted on 2026-12-19",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 1,
+      "odp:content_hash": "17511066588448734374:1",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "odp:bbox": [
+        -75.227833,
+        39.961881,
+        -75.227833,
+        39.961881
+      ],
+      "file:size": 4904,
+      "file:checksum": "122082cf8939b72ef3eeed9a6807c0534790ef715d8d1eec9dc1a6f6d13fd08dbd5c"
+    },
+    "version-2004-2026-12-19": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_complaints/versions/2004/2026-12-19.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_complaints-2004 as extracted on 2026-12-19",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 1,
+      "odp:content_hash": "10345055541404120997:1",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "odp:bbox": [
+        -75.155652,
+        40.012765,
+        -75.155652,
+        40.012765
+      ],
+      "file:size": 4800,
+      "file:checksum": "1220b224dc49244cb14f0919a2f5afadf37fda8894bc1edaea0dd18594c0955b6bc5"
+    },
+    "version-2006-2026-12-19": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_complaints/versions/2006/2026-12-19.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_complaints-2006 as extracted on 2026-12-19",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 3,
+      "odp:content_hash": "33816686447381862007:3",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "odp:bbox": [
+        -75.201995,
+        39.983984,
+        -75.161466,
+        40.003784
+      ],
+      "file:size": 5438,
+      "file:checksum": "1220b9f1fb2d889eb2e9f34c5f524c8fdbf8796a77541b2b4457127901fd3344f5e1"
+    },
+    "version-2025-2026-12-19": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_complaints/versions/2025/2026-12-19.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_complaints-2025 as extracted on 2026-12-19",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 62763,
+      "odp:content_hash": "580039849748188751974496:62763",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 230,
+      "odp:emptied_geometries": 0,
+      "odp:bbox": [
+        -75.274275,
+        39.88057,
+        -74.959341,
+        40.136463
+      ],
+      "file:size": 5357578,
+      "file:checksum": "122097c777f6433718708cb07e74dee68b001d972f9e479a6cafb32dfdc112a4c01b"
+    },
+    "version-2026-2026-12-19": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_complaints/versions/2026/2026-12-19.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_complaints-2026 as extracted on 2026-12-19",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 80143,
+      "odp:content_hash": "742332231816790406673172:80143",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 252,
+      "odp:emptied_geometries": 0,
+      "odp:bbox": [
+        -75.274214,
+        39.883871,
+        -74.959341,
+        40.136592
+      ],
+      "file:size": 6321767,
+      "file:checksum": "1220b9589de5469ed32832a2ae972afd27ef7b72512c9bc8423a8060dab9f4c57e5f"
     }
   },
   "partition:scheme": "hive",
@@ -725,8 +797,8 @@
   "pmtiles:layers": [
     "li_complaints"
   ],
-  "version": "2026-12-19",
-  "updated": "2026-12-19T17:48:28Z",
+  "version": "2026-12-27",
+  "updated": "2026-12-27T14:17:40Z",
   "odp:source_updated": null,
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-complaints/",
@@ -873,6 +945,6 @@
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
     }
   ],
-  "partition:file_count": 23,
-  "table:row_count": 1080526
+  "partition:file_count": 21,
+  "table:row_count": 1081326
 }

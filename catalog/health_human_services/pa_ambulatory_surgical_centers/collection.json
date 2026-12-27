@@ -36,10 +36,10 @@
     "spatial": {
       "bbox": [
         [
-          -80.450454883,
-          39.775779,
-          -74.806435,
-          42.132758
+          -80.4504548826,
+          39.7757789997,
+          -74.8064349997,
+          42.1327580003
         ]
       ]
     },
@@ -47,7 +47,7 @@
       "interval": [
         [
           "2025-09-09T20:41:30Z",
-          "2025-09-09T20:41:30Z"
+          "2026-12-18T16:15:39Z"
         ]
       ]
     }
@@ -111,16 +111,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-20",
-      "created": "2026-12-20T04:10:04Z",
-      "odp:source_updated": "2025-09-09T20:41:30Z",
-      "table:row_count": 304,
-      "odp:content_hash": "2715183645284654357072:304",
+      "version": "2026-12-27",
+      "created": "2026-12-27T14:17:40Z",
+      "odp:source_updated": "2026-12-18T16:15:39Z",
+      "table:row_count": 306,
+      "odp:content_hash": "v2:2709786073012462422906:306",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 0,
       "odp:emptied_geometries": 0,
-      "file:size": 34362,
-      "file:checksum": "1220c70677c9763f9925227756e905c412499cb5fbc47c50d97cd879767a64627440"
+      "file:size": 35211,
+      "file:checksum": "12204c55e9c4dd368169d879f1880caa7ca182ae6dddeaccf7e60646e616b2a494db"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -138,8 +138,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 213422,
-      "file:checksum": "1220a29915803a8e50b88bf5e7ee4d42b1acc2e9acbbb0b28c1ba8274108e480f9df"
+      "file:size": 225790,
+      "file:checksum": "1220138235e7757f9de82a91cc93437ff40adf3145b05c7dcade8a0d1bd50cbebf86"
     },
     "documentation": {
       "href": "./README.md",
@@ -157,32 +157,42 @@
       "file:size": 76730,
       "file:checksum": "1220b9e2e85dc9898ce7a0e3977fbe4664f31f861bc41e608d01273f6b624d2ab41e",
       "title": "PA Ambulatory Surgical Centers thumbnail"
+    },
+    "version-2026-12-20": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/health_human_services/pa_ambulatory_surgical_centers/versions/2026-12-20.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "pa_ambulatory_surgical_centers as extracted on 2026-12-20",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2025-09-09T20:41:30Z",
+      "table:row_count": 304,
+      "odp:content_hash": "2715183645284654357072:304",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 34362,
+      "file:checksum": "1220c70677c9763f9925227756e905c412499cb5fbc47c50d97cd879767a64627440"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pa_ambulatory_surgical_centers"
   ],
-  "version": "2026-12-20",
-  "updated": "2026-12-20T04:10:04Z",
-  "odp:source_updated": "2025-09-09T20:41:30Z",
+  "version": "2026-12-27",
+  "updated": "2026-12-27T14:17:40Z",
+  "odp:source_updated": "2026-12-18T16:15:39Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/pa-doh-ambulatory-surgical-centers/",
   "table:columns": [
     {
-      "name": "WEBSITE",
-      "type": "string"
+      "name": "OBJECTID",
+      "type": "int32"
     },
     {
-      "name": "CITY",
-      "type": "string"
-    },
-    {
-      "name": "NAME",
-      "type": "string"
-    },
-    {
-      "name": "CERTAINTY",
+      "name": "ID",
       "type": "string"
     },
     {
@@ -190,11 +200,19 @@
       "type": "double"
     },
     {
-      "name": "COUNTY",
+      "name": "LATITUDE",
+      "type": "double"
+    },
+    {
+      "name": "WEBSITE",
       "type": "string"
     },
     {
-      "name": "PHONE",
+      "name": "CERTAINTY",
+      "type": "string"
+    },
+    {
+      "name": "NAME",
       "type": "string"
     },
     {
@@ -202,15 +220,19 @@
       "type": "string"
     },
     {
-      "name": "LATITUDE",
-      "type": "double"
-    },
-    {
-      "name": "ID",
+      "name": "CITY",
       "type": "string"
     },
     {
       "name": "ZIP_CODE",
+      "type": "string"
+    },
+    {
+      "name": "COUNTY",
+      "type": "string"
+    },
+    {
+      "name": "PHONE",
       "type": "string"
     },
     {
@@ -222,5 +244,5 @@
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
     }
   ],
-  "table:row_count": 304
+  "table:row_count": 306
 }

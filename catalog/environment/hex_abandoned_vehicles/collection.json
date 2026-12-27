@@ -48,7 +48,7 @@
       "interval": [
         [
           "2026-12-19T10:43:26Z",
-          "2026-12-19T10:43:26Z"
+          "2026-12-27T10:42:49Z"
         ]
       ]
     }
@@ -118,16 +118,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-20",
-      "created": "2026-12-20T04:10:04Z",
-      "odp:source_updated": "2026-12-19T10:43:26Z",
-      "table:row_count": 2284,
-      "odp:content_hash": "20595234718299368540173:2284",
+      "version": "2026-12-27",
+      "created": "2026-12-27T14:17:40Z",
+      "odp:source_updated": "2026-12-27T10:42:49Z",
+      "table:row_count": 2278,
+      "odp:content_hash": "v2:20854613902357854858730:2278",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 0,
       "odp:emptied_geometries": 0,
-      "file:size": 198840,
-      "file:checksum": "1220b32f8c7247873fead98e6cc365739270b13ce24a6008b86c460e45405d3942d1"
+      "file:size": 198209,
+      "file:checksum": "12204354fb62a469aca6668fd19eef3a26a1da10cc94788b26e1699aa7cde753af12"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -145,8 +145,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 281130,
-      "file:checksum": "122021eee46d84196f0c543f64ce0c30d19f867383c7ed46dacef48c3af22be20e4b"
+      "file:size": 280540,
+      "file:checksum": "12209a0096f14a2431d541b92b2d15df3d3de0fcaae1516f119b36070ee02dee8767"
     },
     "documentation": {
       "href": "./README.md",
@@ -164,15 +164,33 @@
       "file:size": 278424,
       "file:checksum": "1220364a6529a066a2929de2045f7129a8f2aefc9dff43223050c1439a0755826804",
       "title": "311 Abandoned Vehicles by Hex Bins thumbnail"
+    },
+    "version-2026-12-20": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/hex_abandoned_vehicles/versions/2026-12-20.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "hex_abandoned_vehicles as extracted on 2026-12-20",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-12-19T10:43:26Z",
+      "table:row_count": 2284,
+      "odp:content_hash": "20595234718299368540173:2284",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 198840,
+      "file:checksum": "1220b32f8c7247873fead98e6cc365739270b13ce24a6008b86c460e45405d3942d1"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "hex_abandoned_vehicles"
   ],
-  "version": "2026-12-20",
-  "updated": "2026-12-20T04:10:04Z",
-  "odp:source_updated": "2026-12-19T10:43:26Z",
+  "version": "2026-12-27",
+  "updated": "2026-12-27T14:17:40Z",
+  "odp:source_updated": "2026-12-27T10:42:49Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/311-abandoned-vehicles-by-hex-bin/",
   "table:columns": [
@@ -205,5 +223,5 @@
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
     }
   ],
-  "table:row_count": 2284
+  "table:row_count": 2278
 }

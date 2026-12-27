@@ -47,7 +47,7 @@
       "interval": [
         [
           "2026-12-19T18:08:49Z",
-          "2026-12-19T18:08:49Z"
+          "2026-12-27T14:30:18Z"
         ]
       ]
     }
@@ -109,6 +109,31 @@
       "roles": [
         "data"
       ],
+      "version": "2026-12-27",
+      "created": "2026-12-27T14:17:40Z",
+      "odp:source_updated": "2026-12-27T14:30:18Z",
+      "table:row_count": 50744,
+      "odp:content_hash": "v2:466911885913392858071265:50744",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 2078542,
+      "file:checksum": "12203c54b530aeedd10667cbfb1cb73345eae69d2b7164d8afd31da00ee9a99e4368"
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    },
+    "version-2026-12-19": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_trade_licenses/versions/2026-12-19.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_trade_licenses as extracted on 2026-12-19",
+      "roles": [
+        "archive"
+      ],
       "version": "2026-12-19",
       "created": "2026-12-19T17:48:28Z",
       "odp:source_updated": "2026-12-19T18:08:49Z",
@@ -119,18 +144,11 @@
       "odp:emptied_geometries": 0,
       "file:size": 2076595,
       "file:checksum": "122062867a64fb098b9d1c35248e45193cfb3950729277ae476c2c1bb4bbf8b6b36b"
-    },
-    "documentation": {
-      "href": "./README.md",
-      "type": "text/markdown",
-      "roles": [
-        "documentation"
-      ]
     }
   },
-  "version": "2026-12-19",
-  "updated": "2026-12-19T17:48:28Z",
-  "odp:source_updated": "2026-12-19T18:08:49Z",
+  "version": "2026-12-27",
+  "updated": "2026-12-27T14:17:40Z",
+  "odp:source_updated": "2026-12-27T14:30:18Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-trade-licenses/",
   "table:columns": [
@@ -214,5 +232,5 @@
       "type": "string"
     }
   ],
-  "table:row_count": 50728
+  "table:row_count": 50744
 }

@@ -47,7 +47,7 @@
       "interval": [
         [
           "2026-12-17T20:23:57Z",
-          "2026-12-17T20:23:57Z"
+          "2026-12-23T16:57:58Z"
         ]
       ]
     }
@@ -117,16 +117,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-20",
-      "created": "2026-12-20T04:10:04Z",
-      "odp:source_updated": "2026-12-17T20:23:57Z",
-      "table:row_count": 403,
-      "odp:content_hash": "3803667474933449817279:403",
+      "version": "2026-12-27",
+      "created": "2026-12-27T14:17:40Z",
+      "odp:source_updated": "2026-12-23T16:57:58Z",
+      "table:row_count": 401,
+      "odp:content_hash": "v2:3838108617223610626194:401",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 0,
       "odp:emptied_geometries": 0,
-      "file:size": 60227,
-      "file:checksum": "1220c4389d29a173fde9d0b4d8d1c3840146d6447a19280720598c31f1bbd30a8c70"
+      "file:size": 60112,
+      "file:checksum": "1220262015d7c597be24f2c43bf86d673b6d2ad73b0b16ff93aff2893bd23e11cbe8"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -144,8 +144,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 297378,
-      "file:checksum": "1220009dab666033664fe6d6b2fb649c71f9008b783124880351ecf194ba80a2c66b"
+      "file:size": 297133,
+      "file:checksum": "122062fa7dc3c45ef7e43da9a09fe274b534ae3472c79242f62b52c782ada1dcfde6"
     },
     "documentation": {
       "href": "./README.md",
@@ -163,15 +163,33 @@
       "file:size": 218881,
       "file:checksum": "122010b3b95d835702cafc8324b5562d470338f3926f3f6b47efee21b69675a93df1",
       "title": "Philadelphia Free Food and Meal Sites thumbnail"
+    },
+    "version-2026-12-20": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/health_human_services/free_meal_sites/versions/2026-12-20.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "free_meal_sites as extracted on 2026-12-20",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-12-17T20:23:57Z",
+      "table:row_count": 403,
+      "odp:content_hash": "3803667474933449817279:403",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 60227,
+      "file:checksum": "1220c4389d29a173fde9d0b4d8d1c3840146d6447a19280720598c31f1bbd30a8c70"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "free_meal_sites"
   ],
-  "version": "2026-12-20",
-  "updated": "2026-12-20T04:10:04Z",
-  "odp:source_updated": "2026-12-17T20:23:57Z",
+  "version": "2026-12-27",
+  "updated": "2026-12-27T14:17:40Z",
+  "odp:source_updated": "2026-12-23T16:57:58Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/free-food-and-meal-sites/",
   "table:columns": [
@@ -483,5 +501,5 @@
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
     }
   ],
-  "table:row_count": 403
+  "table:row_count": 401
 }

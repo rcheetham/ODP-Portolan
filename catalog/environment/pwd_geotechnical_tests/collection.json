@@ -49,7 +49,7 @@
       "interval": [
         [
           "2026-11-29T05:22:45Z",
-          "2026-11-29T05:22:45Z"
+          "2026-12-27T05:23:26Z"
         ]
       ]
     }
@@ -119,16 +119,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-18",
-      "created": "2026-12-18T20:12:33Z",
-      "odp:source_updated": "2026-11-29T05:22:45Z",
-      "table:row_count": 6002,
-      "odp:content_hash": "54906795235949148370825:6002",
+      "version": "2026-12-27",
+      "created": "2026-12-27T14:17:40Z",
+      "odp:source_updated": "2026-12-27T05:23:26Z",
+      "table:row_count": 6067,
+      "odp:content_hash": "v2:56162818181497249536916:6067",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 0,
       "odp:emptied_geometries": 0,
-      "file:size": 544663,
-      "file:checksum": "1220d627db019938145c25c50043182e56a4200bb7c7eea113441bd035d935542c0a"
+      "file:size": 549587,
+      "file:checksum": "1220390a12a25953791d7d06289f3afebddb50478e6b375ce5464d29069c7e8e3d6f"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -146,8 +146,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 5812646,
-      "file:checksum": "12200cbfc5986c401c4f2918d2542a13cd4a028bc1c9ebb57930bb6305f0af5ed49c"
+      "file:size": 5862464,
+      "file:checksum": "12207cf6dc434fe20a7e81bbc10e35d2c4481822a6af08a6ec2896f1a2bcd72184e6"
     },
     "documentation": {
       "href": "./README.md",
@@ -165,15 +165,33 @@
       "file:size": 126043,
       "file:checksum": "12201a50e5421662d65af55637ec20d705bc6f093221bed4b4c245b963b3de81ab23",
       "title": "PWD Geotechnical Tests thumbnail"
+    },
+    "version-2026-12-18": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_geotechnical_tests/versions/2026-12-18.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "pwd_geotechnical_tests as extracted on 2026-12-18",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T20:12:33Z",
+      "odp:source_updated": "2026-11-29T05:22:45Z",
+      "table:row_count": 6002,
+      "odp:content_hash": "54906795235949148370825:6002",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 544663,
+      "file:checksum": "1220d627db019938145c25c50043182e56a4200bb7c7eea113441bd035d935542c0a"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pwd_geotechnical_tests"
   ],
-  "version": "2026-12-18",
-  "updated": "2026-12-18T20:12:33Z",
-  "odp:source_updated": "2026-11-29T05:22:45Z",
+  "version": "2026-12-27",
+  "updated": "2026-12-27T14:17:40Z",
+  "odp:source_updated": "2026-12-27T05:23:26Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/pwd-geotechnical-tests/",
   "table:columns": [
@@ -257,5 +275,5 @@
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
     }
   ],
-  "table:row_count": 6002
+  "table:row_count": 6067
 }

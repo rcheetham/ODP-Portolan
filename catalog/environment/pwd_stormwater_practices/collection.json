@@ -36,7 +36,7 @@
     "spatial": {
       "bbox": [
         [
-          -75.2709078697,
+          -75.2731530414,
           39.8733803401,
           -74.9587474138,
           40.1350718946
@@ -47,7 +47,7 @@
       "interval": [
         [
           "2026-12-20T02:52:23Z",
-          "2026-12-20T02:52:23Z"
+          "2026-12-27T02:52:46Z"
         ]
       ]
     }
@@ -117,16 +117,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-20",
-      "created": "2026-12-20T04:10:04Z",
-      "odp:source_updated": "2026-12-20T02:52:23Z",
-      "table:row_count": 9207,
-      "odp:content_hash": "84634676707817659855484:9207",
+      "version": "2026-12-27",
+      "created": "2026-12-27T14:17:40Z",
+      "odp:source_updated": "2026-12-27T02:52:46Z",
+      "table:row_count": 9222,
+      "odp:content_hash": "v2:85483387762972887400336:9222",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 0,
       "odp:emptied_geometries": 0,
-      "file:size": 4708441,
-      "file:checksum": "1220fa247a0ecf7c1fb41f66f791bce89bcbdc0339142000dae9c76a55aab98f3056"
+      "file:size": 4724251,
+      "file:checksum": "12206b9c23387229a46328dcce66d1954e6c0b015581f96727d6bebdbdc82784bcd8"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -144,8 +144,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 6542908,
-      "file:checksum": "1220a0d98574b186a513414edb3c75b95e68724739e433a56e5e26d59c1d0c88a2c6"
+      "file:size": 6553082,
+      "file:checksum": "1220d1affd985ed8bf9553043f9d337127605664b023bcbb037828945f4e4da3e21b"
     },
     "documentation": {
       "href": "./README.md",
@@ -163,15 +163,33 @@
       "file:size": 194360,
       "file:checksum": "122031d24260cde3a4fd958ca25a8644aa512640a089e79e7f37c24a260d2a336a3c",
       "title": "Stormwater Management Practice Polygons thumbnail"
+    },
+    "version-2026-12-20": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_stormwater_practices/versions/2026-12-20.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "pwd_stormwater_practices as extracted on 2026-12-20",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-12-20T02:52:23Z",
+      "table:row_count": 9207,
+      "odp:content_hash": "84634676707817659855484:9207",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 4708441,
+      "file:checksum": "1220fa247a0ecf7c1fb41f66f791bce89bcbdc0339142000dae9c76a55aab98f3056"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pwd_stormwater_practices"
   ],
-  "version": "2026-12-20",
-  "updated": "2026-12-20T04:10:04Z",
-  "odp:source_updated": "2026-12-20T02:52:23Z",
+  "version": "2026-12-27",
+  "updated": "2026-12-27T14:17:40Z",
+  "odp:source_updated": "2026-12-27T02:52:46Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/pwd-stormwater-management-practice-polygons/",
   "table:columns": [
@@ -241,5 +259,5 @@
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
     }
   ],
-  "table:row_count": 9207
+  "table:row_count": 9222
 }

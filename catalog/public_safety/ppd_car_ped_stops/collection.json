@@ -49,7 +49,7 @@
       "interval": [
         [
           "2026-12-19T17:48:28Z",
-          "2026-12-19T17:48:28Z"
+          "2026-12-27T14:17:40Z"
         ]
       ]
     }
@@ -128,8 +128,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 13961278,
-      "file:checksum": "12207bbeed047276dcc148ef5ad0ea501235770787e6d8d0e84046f5a1523c27748f"
+      "file:size": 14517396,
+      "file:checksum": "122046fce94d7930226b291e3ece4782c2966b19aad5c256161a79f3bead7703d0bd"
     },
     "documentation": {
       "href": "./README.md",
@@ -409,8 +409,8 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/ppd_car_ped_stops/year=2025/ppd_car_ped_stops.parquet",
-      "version": "2026-12-19",
-      "created": "2026-12-19T17:48:28Z",
+      "version": "2026-12-27",
+      "created": "2026-12-27T14:17:40Z",
       "odp:source_updated": null,
       "table:row_count": 219538,
       "odp:bbox": [
@@ -419,12 +419,12 @@
         -74.958288,
         42.224328
       ],
-      "odp:content_hash": "2025083768781285799462627:219538",
+      "odp:content_hash": "v2:2028137211862558517439383:219538",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 22776,
       "odp:emptied_geometries": 104,
-      "file:size": 7553851,
-      "file:checksum": "122005f2e7e02921606e2c4e925546e1aeee94e4b895b258df56a34371287319c569"
+      "file:size": 7552863,
+      "file:checksum": "1220b4762d2cf2e4f04f8bcf39475756f0150a0524f916bbecb093be1635860b428d"
     },
     "ppd_car_ped_stops-2026": {
       "type": "application/vnd.apache.parquet",
@@ -433,22 +433,22 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/ppd_car_ped_stops/year=2026/ppd_car_ped_stops.parquet",
-      "version": "2026-12-19",
-      "created": "2026-12-19T17:48:28Z",
+      "version": "2026-12-27",
+      "created": "2026-12-27T14:17:40Z",
       "odp:source_updated": null,
-      "table:row_count": 208454,
+      "table:row_count": 217187,
       "odp:bbox": [
         -80.502368,
         39.878825,
         -74.958259,
         42.224328
       ],
-      "odp:content_hash": "1923146199982163737631876:208454",
+      "odp:content_hash": "v2:2005852338196518190066651:217187",
       "odp:repaired_geometries": 0,
-      "odp:null_geometries": 27157,
-      "odp:emptied_geometries": 95,
-      "file:size": 7312501,
-      "file:checksum": "1220f1e50582930955e8a96e908cde560bf601d57ead53c82afb0a1bcb845073773e"
+      "odp:null_geometries": 28205,
+      "odp:emptied_geometries": 97,
+      "file:size": 7543546,
+      "file:checksum": "12207e9eb88507aec41572fdfc1818d912a3f19c23f7a1cee0d4e7aed3b13489b955"
     },
     "thumbnail": {
       "href": "./ppd_car_ped_stops.thumb.jpg",
@@ -459,6 +459,54 @@
       "file:size": 142520,
       "file:checksum": "122041655a43ddfd9949d1dca1ed7b88d00193bc09e8462a8afd976e21cc69028585",
       "title": "Vehicle & Pedestrian Investigations thumbnail"
+    },
+    "version-2025-2026-12-19": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/ppd_car_ped_stops/versions/2025/2026-12-19.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "ppd_car_ped_stops-2025 as extracted on 2026-12-19",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 219538,
+      "odp:content_hash": "2025083768781285799462627:219538",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 22776,
+      "odp:emptied_geometries": 104,
+      "odp:bbox": [
+        -80.502368,
+        39.875013,
+        -74.958288,
+        42.224328
+      ],
+      "file:size": 7553851,
+      "file:checksum": "122005f2e7e02921606e2c4e925546e1aeee94e4b895b258df56a34371287319c569"
+    },
+    "version-2026-2026-12-19": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/ppd_car_ped_stops/versions/2026/2026-12-19.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "ppd_car_ped_stops-2026 as extracted on 2026-12-19",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": null,
+      "table:row_count": 208454,
+      "odp:content_hash": "1923146199982163737631876:208454",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 27157,
+      "odp:emptied_geometries": 95,
+      "odp:bbox": [
+        -80.502368,
+        39.878825,
+        -74.958259,
+        42.224328
+      ],
+      "file:size": 7312501,
+      "file:checksum": "1220f1e50582930955e8a96e908cde560bf601d57ead53c82afb0a1bcb845073773e"
     }
   },
   "partition:scheme": "hive",
@@ -483,8 +531,8 @@
   "pmtiles:layers": [
     "ppd_car_ped_stops"
   ],
-  "version": "2026-12-19",
-  "updated": "2026-12-19T17:48:28Z",
+  "version": "2026-12-27",
+  "updated": "2026-12-27T14:17:40Z",
   "odp:source_updated": null,
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/vehicle-pedestrian-investigations/",
@@ -661,5 +709,5 @@
     }
   ],
   "partition:file_count": 13,
-  "table:row_count": 3883241
+  "table:row_count": 3891974
 }

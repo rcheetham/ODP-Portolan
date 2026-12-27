@@ -47,7 +47,7 @@
       "interval": [
         [
           "2026-12-03T14:07:27Z",
-          "2026-12-03T14:07:27Z"
+          "2026-12-21T19:07:33Z"
         ]
       ]
     }
@@ -117,16 +117,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-20",
-      "created": "2026-12-20T04:10:04Z",
-      "odp:source_updated": "2026-12-03T14:07:27Z",
-      "table:row_count": 594,
-      "odp:content_hash": "5740515520639139418241:594",
+      "version": "2026-12-27",
+      "created": "2026-12-27T14:17:40Z",
+      "odp:source_updated": "2026-12-21T19:07:33Z",
+      "table:row_count": 593,
+      "odp:content_hash": "v2:5377877663395784074384:593",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 0,
       "odp:emptied_geometries": 0,
-      "file:size": 138209,
-      "file:checksum": "1220cd8423a752d5727efc4cdb465113112b815f16f1986eb033831299d14e31c633"
+      "file:size": 138021,
+      "file:checksum": "1220a4a945a6e04514b7ebf8469f47d7ac5a059fb71fe814f2f478a422072bca2cc1"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -144,8 +144,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 356640,
-      "file:checksum": "122068f1f56bc71802edfea52ebbf57874186aedd3eaf2b0b315ad5307df1fd0bba4"
+      "file:size": 356490,
+      "file:checksum": "1220fc969010309365c46d4e4e3d7be31c3b575e6c0d38f01e1e810677fcbeea064a"
     },
     "documentation": {
       "href": "./README.md",
@@ -163,15 +163,33 @@
       "file:size": 220313,
       "file:checksum": "122002440838ff9fdf707e84f87cc76ba40c692cf16f8d22f55b99d9d8b2a8e264b2",
       "title": "Green Stormwater Infrastructure Public Projects (streets) thumbnail"
+    },
+    "version-2026-12-20": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_gsi_public_streets/versions/2026-12-20.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "pwd_gsi_public_streets as extracted on 2026-12-20",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-12-03T14:07:27Z",
+      "table:row_count": 594,
+      "odp:content_hash": "5740515520639139418241:594",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 138209,
+      "file:checksum": "1220cd8423a752d5727efc4cdb465113112b815f16f1986eb033831299d14e31c633"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pwd_gsi_public_streets"
   ],
-  "version": "2026-12-20",
-  "updated": "2026-12-20T04:10:04Z",
-  "odp:source_updated": "2026-12-03T14:07:27Z",
+  "version": "2026-12-27",
+  "updated": "2026-12-27T14:17:40Z",
+  "odp:source_updated": "2026-12-21T19:07:33Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/pwd-green-stormwater-infrastructure-public-projects/",
   "table:columns": [
@@ -356,5 +374,5 @@
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
     }
   ],
-  "table:row_count": 594
+  "table:row_count": 593
 }

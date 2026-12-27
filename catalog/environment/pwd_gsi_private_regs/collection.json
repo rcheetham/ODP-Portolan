@@ -36,7 +36,7 @@
     "spatial": {
       "bbox": [
         [
-          -75.2702641515,
+          -75.2731352037,
           39.8733940632,
           -74.9629816263,
           40.1348928925
@@ -47,7 +47,7 @@
       "interval": [
         [
           "2026-12-03T14:17:38Z",
-          "2026-12-03T14:17:38Z"
+          "2026-12-21T19:07:56Z"
         ]
       ]
     }
@@ -117,16 +117,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-20",
-      "created": "2026-12-20T04:10:04Z",
-      "odp:source_updated": "2026-12-03T14:17:38Z",
-      "table:row_count": 1609,
-      "odp:content_hash": "14952606083332374971272:1609",
+      "version": "2026-12-27",
+      "created": "2026-12-27T14:17:40Z",
+      "odp:source_updated": "2026-12-21T19:07:56Z",
+      "table:row_count": 1630,
+      "odp:content_hash": "v2:14836583717735384727974:1630",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 0,
       "odp:emptied_geometries": 0,
-      "file:size": 152682,
-      "file:checksum": "1220108777b62428e82d68d67b00ead6feb2962b82225204f2728420d691d3ad3031"
+      "file:size": 154362,
+      "file:checksum": "12204b1d6dce7645db425327ad54215095ae54dc66f47e34d85cd37ac340971d9090"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -144,8 +144,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 744969,
-      "file:checksum": "122056da5282ea2f196eaad3677c7126f3df12063f8220cd2900e6fa612cd0ba151d"
+      "file:size": 761757,
+      "file:checksum": "12204d38a1ec8879ab58b1f2e662a10dbec0b2bd7bf41b007cbe4d25a69b0edc57d4"
     },
     "documentation": {
       "href": "./README.md",
@@ -163,15 +163,33 @@
       "file:size": 132348,
       "file:checksum": "1220730cd8f485fed5f0613d604c160f278248a5dadbbce774097505d3c811fe123d",
       "title": "Green Stormwater Infrastructure Private Projects (regulations) thumbnail"
+    },
+    "version-2026-12-20": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_gsi_private_regs/versions/2026-12-20.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "pwd_gsi_private_regs as extracted on 2026-12-20",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-12-03T14:17:38Z",
+      "table:row_count": 1609,
+      "odp:content_hash": "14952606083332374971272:1609",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 152682,
+      "file:checksum": "1220108777b62428e82d68d67b00ead6feb2962b82225204f2728420d691d3ad3031"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pwd_gsi_private_regs"
   ],
-  "version": "2026-12-20",
-  "updated": "2026-12-20T04:10:04Z",
-  "odp:source_updated": "2026-12-03T14:17:38Z",
+  "version": "2026-12-27",
+  "updated": "2026-12-27T14:17:40Z",
+  "odp:source_updated": "2026-12-21T19:07:56Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/pwd-green-stormwater-infrastructure-private-projects/",
   "table:columns": [
@@ -271,5 +289,5 @@
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
     }
   ],
-  "table:row_count": 1609
+  "table:row_count": 1630
 }

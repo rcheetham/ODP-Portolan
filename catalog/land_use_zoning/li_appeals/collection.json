@@ -49,7 +49,7 @@
       "interval": [
         [
           "2026-12-19T18:08:13Z",
-          "2026-12-19T18:08:13Z"
+          "2026-12-27T14:25:53Z"
         ]
       ]
     }
@@ -119,16 +119,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-19",
-      "created": "2026-12-19T17:48:28Z",
-      "odp:source_updated": "2026-12-19T18:08:13Z",
-      "table:row_count": 45185,
-      "odp:content_hash": "416245987035707826610450:45185",
+      "version": "2026-12-27",
+      "created": "2026-12-27T14:17:40Z",
+      "odp:source_updated": "2026-12-27T14:25:53Z",
+      "table:row_count": 45238,
+      "odp:content_hash": "v2:417660775561644030174330:45238",
       "odp:repaired_geometries": 0,
-      "odp:null_geometries": 1539,
+      "odp:null_geometries": 1544,
       "odp:emptied_geometries": 0,
-      "file:size": 8406394,
-      "file:checksum": "12205be3396afdb3fbf509ed46d9f46d8473d2e9d01fc5b2d32f6fb5c6e966cd941e"
+      "file:size": 8416727,
+      "file:checksum": "12205965077bb37f06398e3ee5956fc931af96a9aabc1e07957d887d0a6d8b1abd2a"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -146,8 +146,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 106655072,
-      "file:checksum": "122043dd880abe39c7373c8f841b157ab38373b376ad918bbef0dc52bce41f292dae"
+      "file:size": 106767599,
+      "file:checksum": "12204d5b986d2b48ef8e7f10f00265451d81f52618bd39c5b96dc5cf343ae3ab1c9f"
     },
     "documentation": {
       "href": "./README.md",
@@ -165,15 +165,33 @@
       "file:size": 273759,
       "file:checksum": "122098eab4606edb8bbe51ee3b5599726cccfa2933d03e8e4d198fc46eaba0ef17c9",
       "title": "L&I Appeals thumbnail"
+    },
+    "version-2026-12-19": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_appeals/versions/2026-12-19.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_appeals as extracted on 2026-12-19",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": "2026-12-19T18:08:13Z",
+      "table:row_count": 45185,
+      "odp:content_hash": "416245987035707826610450:45185",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 1539,
+      "odp:emptied_geometries": 0,
+      "file:size": 8406394,
+      "file:checksum": "12205be3396afdb3fbf509ed46d9f46d8473d2e9d01fc5b2d32f6fb5c6e966cd941e"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "li_appeals"
   ],
-  "version": "2026-12-19",
-  "updated": "2026-12-19T17:48:28Z",
-  "odp:source_updated": "2026-12-19T18:08:13Z",
+  "version": "2026-12-27",
+  "updated": "2026-12-27T14:17:40Z",
+  "odp:source_updated": "2026-12-27T14:25:53Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-appeals-of-code-violations-and-permit-refusals/",
   "table:columns": [
@@ -379,5 +397,5 @@
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
     }
   ],
-  "table:row_count": 45185
+  "table:row_count": 45238
 }

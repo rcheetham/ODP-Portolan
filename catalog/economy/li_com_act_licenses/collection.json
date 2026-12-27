@@ -46,7 +46,7 @@
       "interval": [
         [
           "2026-12-19T18:08:54Z",
-          "2026-12-19T18:08:54Z"
+          "2026-12-27T14:28:38Z"
         ]
       ]
     }
@@ -108,6 +108,31 @@
       "roles": [
         "data"
       ],
+      "version": "2026-12-27",
+      "created": "2026-12-27T14:17:40Z",
+      "odp:source_updated": "2026-12-27T14:28:38Z",
+      "table:row_count": 540472,
+      "odp:content_hash": "v2:4981243395504495476888513:540472",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 22928213,
+      "file:checksum": "1220521eabf939aed62c6b4b9f3f9ec42a221c037deb8bf81b6f2da6474d31dd4dc4"
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    },
+    "version-2026-12-19": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/li_com_act_licenses/versions/2026-12-19.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "li_com_act_licenses as extracted on 2026-12-19",
+      "roles": [
+        "archive"
+      ],
       "version": "2026-12-19",
       "created": "2026-12-19T17:48:28Z",
       "odp:source_updated": "2026-12-19T18:08:54Z",
@@ -118,18 +143,11 @@
       "odp:emptied_geometries": 0,
       "file:size": 22919656,
       "file:checksum": "1220d4c1b997dbcac1470513038c6b8df2ca87624bbeb66e3ea8e91bc42aea2fd3de"
-    },
-    "documentation": {
-      "href": "./README.md",
-      "type": "text/markdown",
-      "roles": [
-        "documentation"
-      ]
     }
   },
-  "version": "2026-12-19",
-  "updated": "2026-12-19T17:48:28Z",
-  "odp:source_updated": "2026-12-19T18:08:54Z",
+  "version": "2026-12-27",
+  "updated": "2026-12-27T14:17:40Z",
+  "odp:source_updated": "2026-12-27T14:28:38Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/licenses-and-inspections-commercial-activity-licenses/",
   "table:columns": [
@@ -244,5 +262,5 @@
       "description": "This is the unique identifier for legal entities. Commercial activity licenses can be joined on this field to Trade Licenses via the \"licenseelegalentityid\" field."
     }
   ],
-  "table:row_count": 540266
+  "table:row_count": 540472
 }

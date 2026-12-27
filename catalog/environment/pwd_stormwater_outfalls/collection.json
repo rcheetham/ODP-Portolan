@@ -47,7 +47,7 @@
       "interval": [
         [
           "2026-11-29T05:23:11Z",
-          "2026-11-29T05:23:11Z"
+          "2026-12-27T05:18:05Z"
         ]
       ]
     }
@@ -117,16 +117,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-20",
-      "created": "2026-12-20T04:10:04Z",
-      "odp:source_updated": "2026-11-29T05:23:11Z",
+      "version": "2026-12-27",
+      "created": "2026-12-27T14:17:40Z",
+      "odp:source_updated": "2026-12-27T05:18:05Z",
       "table:row_count": 1292,
-      "odp:content_hash": "11664700756938443324517:1292",
+      "odp:content_hash": "v2:11850125364435371261009:1292",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 0,
       "odp:emptied_geometries": 0,
-      "file:size": 107515,
-      "file:checksum": "122034795dbc8e32bcd93fb75b52b2f9452af3b606992ae1790bdb4b753032b48fae"
+      "file:size": 107512,
+      "file:checksum": "122003125d25c8e75f5816bb008db4bdd733105ea950ed12b94f80241478d2166919"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -144,8 +144,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 943750,
-      "file:checksum": "122058e0435d807ccc77b9a0969b8999fc62ce54d0960e95950a04690a825a7b1d21"
+      "file:size": 943780,
+      "file:checksum": "122089aea57a0fd778a0f3696053ee73e7ea0eaff03773883edc5a448b4e17122611"
     },
     "documentation": {
       "href": "./README.md",
@@ -163,15 +163,33 @@
       "file:size": 111799,
       "file:checksum": "1220a986c0eeafb1ba2ca59b57db5bab598eae0c5f4ebb6d2de7ed4aa08ae2211598",
       "title": "Stormwater Outfalls thumbnail"
+    },
+    "version-2026-12-20": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_stormwater_outfalls/versions/2026-12-20.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "pwd_stormwater_outfalls as extracted on 2026-12-20",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-20",
+      "created": "2026-12-20T04:10:04Z",
+      "odp:source_updated": "2026-11-29T05:23:11Z",
+      "table:row_count": 1292,
+      "odp:content_hash": "11664700756938443324517:1292",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 107515,
+      "file:checksum": "122034795dbc8e32bcd93fb75b52b2f9452af3b606992ae1790bdb4b753032b48fae"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pwd_stormwater_outfalls"
   ],
-  "version": "2026-12-20",
-  "updated": "2026-12-20T04:10:04Z",
-  "odp:source_updated": "2026-11-29T05:23:11Z",
+  "version": "2026-12-27",
+  "updated": "2026-12-27T14:17:40Z",
+  "odp:source_updated": "2026-12-27T05:18:05Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/pwd-stormwater-outfalls/",
   "table:columns": [

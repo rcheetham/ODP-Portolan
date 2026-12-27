@@ -47,7 +47,7 @@
       "interval": [
         [
           "2026-12-19T18:13:41Z",
-          "2026-12-19T18:13:41Z"
+          "2026-12-27T14:39:47Z"
         ]
       ]
     }
@@ -117,16 +117,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-19",
-      "created": "2026-12-19T17:48:28Z",
-      "odp:source_updated": "2026-12-19T18:13:41Z",
-      "table:row_count": 86902,
-      "odp:content_hash": "801377178619642978849947:86902",
+      "version": "2026-12-27",
+      "created": "2026-12-27T14:17:40Z",
+      "odp:source_updated": "2026-12-27T14:39:47Z",
+      "table:row_count": 86928,
+      "odp:content_hash": "v2:802745823267357870846911:86928",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 0,
       "odp:emptied_geometries": 0,
-      "file:size": 6751182,
-      "file:checksum": "1220e8effa17bc37161518bfdb2c60d3b30a6470775c175cccef31bf1d769a07ec8e"
+      "file:size": 6751520,
+      "file:checksum": "122021fe7b06d604554bddd17258e40728174d1c179cd866c8e25e0e12a5640d92ea"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -144,8 +144,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 10867954,
-      "file:checksum": "1220aaa779fc8216cdcec2e4abc567dc17de335e3d3a28f08f8952344f3cd6856eb5"
+      "file:size": 10886400,
+      "file:checksum": "1220c490813b5377eb73b0d3ec32c2681e864f6064707c8edda6a8e0e35739d5f19f"
     },
     "documentation": {
       "href": "./README.md",
@@ -163,15 +163,33 @@
       "file:size": 211432,
       "file:checksum": "1220fcf2e3434ebdaaad5a1738e23932ae70cdb83a6f88ffa5716615a65eb8d4c368",
       "title": "Water Inlets thumbnail"
+    },
+    "version-2026-12-19": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_inlets/versions/2026-12-19.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "pwd_inlets as extracted on 2026-12-19",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-19",
+      "created": "2026-12-19T17:48:28Z",
+      "odp:source_updated": "2026-12-19T18:13:41Z",
+      "table:row_count": 86902,
+      "odp:content_hash": "801377178619642978849947:86902",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 6751182,
+      "file:checksum": "1220e8effa17bc37161518bfdb2c60d3b30a6470775c175cccef31bf1d769a07ec8e"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "pwd_inlets"
   ],
-  "version": "2026-12-19",
-  "updated": "2026-12-19T17:48:28Z",
-  "odp:source_updated": "2026-12-19T18:13:41Z",
+  "version": "2026-12-27",
+  "updated": "2026-12-27T14:17:40Z",
+  "odp:source_updated": "2026-12-27T14:39:47Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/pwd-water-inlets/",
   "table:columns": [
@@ -257,5 +275,5 @@
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
     }
   ],
-  "table:row_count": 86902
+  "table:row_count": 86928
 }
