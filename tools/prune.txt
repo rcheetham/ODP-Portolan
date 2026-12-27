@@ -1,2 +1,29 @@
 # Bucket keys of archived versions that no collection links any more.
 # The Prune archives workflow deletes them, then this list goes back to empty.
+boundaries/historic_ward_divisions_2005/
+boundaries/historic_ward_divisions_2008_12/
+boundaries/historic_ward_divisions_2009/
+boundaries/historic_ward_divisions_2010/
+boundaries/historic_ward_divisions_2011/
+boundaries/historic_ward_divisions_2012_09/
+boundaries/historic_ward_divisions_2013_02/
+boundaries/historic_ward_divisions_2016/
+boundaries/historic_ward_divisions_2018_01/
+boundaries/historic_ward_divisions_2018_08/
+boundaries/historic_ward_divisions_2019_09/
+boundaries/historic_wards_2003/
+boundaries/historic_wards_2005/
+boundaries/historic_wards_2008_12/
+boundaries/historic_wards_2009/
+boundaries/historic_wards_2010/
+boundaries/historic_wards_2011/
+boundaries/historic_wards_2012_09/
+boundaries/historic_wards_2013_02/
+boundaries/historic_wards_2016/
+boundaries/historic_wards_2018_01/
+boundaries/historic_wards_2018_08/
+boundaries/historic_wards_2019_09/
+land_use_zoning/historic_zoning_base_2001/
+land_use_zoning/historic_zoning_base_2009/
+land_use_zoning/historic_zoning_base_2012/
+land_use_zoning/historic_zoning_overlays_2012/

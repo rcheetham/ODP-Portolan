@@ -412,10 +412,6 @@ below are tables with no geometry and no PMTiles.
 | `pennypack_park_trails` | `environment/pennypack_park_trails` | Line | Where are the trails in Pennypack Park? |
 | `monument_lab_2017` | `arts_culture_history/monument_lab_2017` | Point | What monuments did people propose in the 2017 exhibition, and where? |
 | `monument_lab_2015` | `arts_culture_history/monument_lab_2015` | Point | What monuments did people propose in the 2015 discovery phase, and where? |
-| `historic_zoning_base_2001` | `land_use_zoning/historic_zoning_base_2001` | Polygon | Which zoning district covered a parcel in 2001? |
-| `historic_zoning_base_2009` | `land_use_zoning/historic_zoning_base_2009` | Polygon | Which zoning district covered a parcel in 2009? |
-| `historic_zoning_base_2012` | `land_use_zoning/historic_zoning_base_2012` | Polygon | Which zoning district covered a parcel in 2012, before the new zoning code? |
-| `historic_zoning_overlays_2012` | `land_use_zoning/historic_zoning_overlays_2012` | Polygon | Which zoning overlays covered a place in 2012? |
 | `land_bank_projects` | `property/land_bank_projects` | None | Which projects has the Land Bank approved, and for whom? |
 | `land_bank_properties` | `property/land_bank_properties` | None | Which properties does the Land Bank hold or convey? |
 | `bullet_voting_2015_democratic` | `elections_politics/bullet_voting_2015_democratic` | None | How often did voters bullet-vote in the 2015 Democratic primary? |
@@ -503,29 +499,6 @@ below are tables with no geometry and no PMTiles.
 | `septa_expenses` | `transportation/septa_expenses` | None | How much does each SEPTA department spend? |
 | `osm_businesses_no_website` | `economy/osm_businesses_no_website` | Point | Which Philadelphia businesses have no website listed? |
 | `osm_restaurants` | `economy/osm_restaurants` | Point | Where are the restaurants in Philadelphia? |
-| `historic_ward_divisions_2019_09` | `boundaries/historic_ward_divisions_2019_09` | Polygon | Which ward division was a place in, in September 2019? |
-| `historic_wards_2019_09` | `boundaries/historic_wards_2019_09` | Polygon | Which ward was a place in, in September 2019? |
-| `historic_ward_divisions_2018_08` | `boundaries/historic_ward_divisions_2018_08` | Polygon | Which ward division was a place in, in August 2018? |
-| `historic_wards_2018_08` | `boundaries/historic_wards_2018_08` | Polygon | Which ward was a place in, in August 2018? |
-| `historic_ward_divisions_2018_01` | `boundaries/historic_ward_divisions_2018_01` | Polygon | Which ward division was a place in, in January 2018? |
-| `historic_wards_2018_01` | `boundaries/historic_wards_2018_01` | Polygon | Which ward was a place in, in January 2018? |
-| `historic_ward_divisions_2016` | `boundaries/historic_ward_divisions_2016` | Polygon | Which ward division was a place in, in 2016? |
-| `historic_wards_2016` | `boundaries/historic_wards_2016` | Polygon | Which ward was a place in, in 2016? |
-| `historic_ward_divisions_2013_02` | `boundaries/historic_ward_divisions_2013_02` | Polygon | Which ward division was a place in, in February 2013? |
-| `historic_wards_2013_02` | `boundaries/historic_wards_2013_02` | Polygon | Which ward was a place in, in February 2013? |
-| `historic_ward_divisions_2012_09` | `boundaries/historic_ward_divisions_2012_09` | Polygon | Which ward division was a place in, in September 2012? |
-| `historic_wards_2012_09` | `boundaries/historic_wards_2012_09` | Polygon | Which ward was a place in, in September 2012? |
-| `historic_ward_divisions_2011` | `boundaries/historic_ward_divisions_2011` | Polygon | Which ward division was a place in, in 2011? |
-| `historic_wards_2011` | `boundaries/historic_wards_2011` | Polygon | Which ward was a place in, in 2011? |
-| `historic_ward_divisions_2010` | `boundaries/historic_ward_divisions_2010` | Polygon | Which ward division was a place in, in 2010? |
-| `historic_wards_2010` | `boundaries/historic_wards_2010` | Polygon | Which ward was a place in, in 2010? |
-| `historic_ward_divisions_2009` | `boundaries/historic_ward_divisions_2009` | Polygon | Which ward division was a place in, in 2009? |
-| `historic_wards_2009` | `boundaries/historic_wards_2009` | Polygon | Which ward was a place in, in 2009? |
-| `historic_ward_divisions_2008_12` | `boundaries/historic_ward_divisions_2008_12` | Polygon | Which ward division was a place in, in December 2008? |
-| `historic_wards_2008_12` | `boundaries/historic_wards_2008_12` | Polygon | Which ward was a place in, in December 2008? |
-| `historic_ward_divisions_2005` | `boundaries/historic_ward_divisions_2005` | Polygon | Which ward division was a place in, in 2005? |
-| `historic_wards_2005` | `boundaries/historic_wards_2005` | Polygon | Which ward was a place in, in 2005? |
-| `historic_wards_2003` | `boundaries/historic_wards_2003` | Polygon | Which ward was a place in, in 2003? |
 | `land_cover_2008` | `environment/land_cover_2008` | Raster | What covers the ground at a place: trees, grass, buildings or pavement? |
 | `septa_gtfs_bus` | `transportation/septa_gtfs_bus` | Line | Which SEPTA bus, trolley and Metro routes serve a stop, and when? |
 | `septa_gtfs_rail` | `transportation/septa_gtfs_rail` | Line | Which Regional Rail trains stop at a station, and when? |
