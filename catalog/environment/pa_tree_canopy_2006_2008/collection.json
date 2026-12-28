@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
-    "https://stac-extensions.github.io/classification/v2.0.0/schema.json"
+    "https://stac-extensions.github.io/classification/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Pennsylvania High-Resolution Tree Canopy (2006-2008)",
   "description": "Tree canopy in Pennsylvania at a resolution of 1 meter, mapped to the scale of individual trees. The University of Vermont Spatial Analysis Laboratory mapped it from LiDAR of 2006 to 2008, together with later aerial imagery.\n\nSource: [Pennsylvania High-Resolution Tree Canopy](https://opendataphilly.org/datasets/pa-high-resolution-tree-canopy/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -81.1411814374,
+          38.8280513253,
+          -73.9474811285,
+          43.0992065543
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2021-05-20T19:12:15Z",
+          "2021-05-20T19:12:15Z"
         ]
       ]
     }
@@ -116,7 +117,21 @@
           "title": "Tree canopy",
           "color_hint": "2E7D32"
         }
-      ]
+      ],
+      "version": "2026-12-28",
+      "created": "2026-12-28T20:10:52Z",
+      "odp:source_updated": "2021-05-20T19:12:15Z",
+      "proj:code": "EPSG:5070",
+      "proj:shape": [
+        382193,
+        536973
+      ],
+      "odp:content_hash": "1220e7a6fc45635e95f86c94010f78f51f20c69d52d3dde8b09ec9aa8c115a0ffd4f",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 2974132444,
+      "file:checksum": "1220e7a6fc45635e95f86c94010f78f51f20c69d52d3dde8b09ec9aa8c115a0ffd4f"
     },
     "documentation": {
       "href": "./README.md",
@@ -124,6 +139,21 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pa_tree_canopy_2006_2008.thumb.png",
+      "type": "image/png",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 108866,
+      "file:checksum": "122029f8766e41598f45e8e9a761bbbb96a709140421e631418e003e5147c937b536",
+      "title": "Pennsylvania High-Resolution Tree Canopy (2006-2008) thumbnail"
     }
-  }
+  },
+  "version": "2026-12-28",
+  "updated": "2026-12-28T20:10:52Z",
+  "odp:source_updated": "2021-05-20T19:12:15Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pa-high-resolution-tree-canopy/"
 }
