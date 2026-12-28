@@ -15,7 +15,7 @@ Every file has the same columns. Read one year over HTTPS:
 INSTALL httpfs; LOAD httpfs;
 
 SELECT * FROM read_parquet(
-  'https://data.source.coop/opendataphilly/odp-portolan/education/sdp_enrollment_by_district/year=2025-2026/sdp_enrollment_by_district.parquet'
+  'https://data.source.coop/opendataphilly/odp-portolan/education/sdp_enrollment_by_district/year=2026-2027/sdp_enrollment_by_district.parquet'
 ) LIMIT 5;
 ```
 
@@ -32,7 +32,7 @@ FROM read_parquet('s3://opendataphilly/odp-portolan/education/sdp_enrollment_by_
 GROUP BY year ORDER BY year;
 ```
 
-`year` is text, such as `2025-2026`. It comes from the directory name, not from a
+`year` is text, such as `2026-2027`. It comes from the directory name, not from a
 column in the file. A filter on `year` reads only the files of that year.
 This is a table without geometry.
 
@@ -69,8 +69,9 @@ from its OpenDataPhilly page, from its own column names, and from the data.
 - No row gives the total of every sector. Sum the `All Grades` rows for it.
 - This table has sectors that [sdp_enrollment_by_school](../sdp_enrollment_by_school/AGENTS.md)
   does not have, such as cyber charters. The two totals differ.
-- The source page says that the years before 2019-2020 do not include charter
-  schools. The data disagrees: every year has rows with the sector `Charter`.
+- Every year here has rows with the sector `Charter`. The source page says that
+  the years before 2019-2020 do not include charter schools. The files without
+  them are those for 2009-2010 to 2013-2014, which this collection leaves out.
 
 ## Example queries
 

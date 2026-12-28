@@ -56,20 +56,22 @@ District's 2017-2018 workbook. The other notes are measured.
   2023-2024 the list uses `Catchment` and `Criteria-Based`.
 - `GPS Location` — latitude, then longitude, as one text value.
 - `Community School` is only in 2017-2018, and `Community School Cohort` only after
-  it. `Phasing-Out` ends in 2023-2024, and `GradeSpan_PhasingOut` starts in
-  2024-2025. `Active SAC` ends in 2018-2019.
+  it. `Phasing-In` and `Phasing-Out` are null in 2023-2024. Only 2024-2025 has
+  values in `GradeSpan_PhasingOut`. `Active SAC` ends in 2018-2019.
 
 ## Data quality & usage notes
 
 - Every column is text. An absent value is null in some years and `N/A` in others.
+- The mirror reads the workbook, not the CSV, for 2025-2026 and 2026-2027. Both
+  of those CSV files have the damage that the next note describes.
 - The 2023-2024 file has damage from a spreadsheet program. Grade spans such as
   `09-12` became dates such as `12-Sep`. `NCES Code` became a rounded number such as
   `4.21899E+11`. Use the grade flags, and take `NCES Code` from another year by
   `ULCS Code`.
 - One school is in 2024-2025 twice, with two spellings of its name: ULCS code
   `3388`.
-- The 2026-2027 list drops six columns, such as `Phasing-In` and
-  `Major Intervention`. They are null in that year.
+- The lists from 2025-2026 on lack six columns, such as `Phasing-In` and
+  `Major Intervention`. They are null in those years.
 
 ## Example queries
 

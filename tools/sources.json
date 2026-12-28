@@ -3411,6 +3411,9 @@
       "source": "file",
       "mode": "yearly",
       "files": {
+        "2026-2027": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Enrollment_Demographics_District/2026-27%20District%20and%20Sector%20Enrollment%20(District_NS).csv"
+        },
         "2025-2026": {
           "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Enrollment_Demographics_District/2025-26%20District%20and%20Sector%20Enrollment%20(District_NS).csv"
         },
@@ -3514,6 +3517,12 @@
       "source": "file",
       "mode": "yearly",
       "files": {
+        "2026-2027": {
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Enrollment_Demographics_School/2026-2027%20Enrollment%20&%20Demographics%20(School_NS).csv",
+          "lacks": [
+            "srcschoolid"
+          ]
+        },
         "2025-2026": {
           "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Enrollment_Demographics_School/2025-2026%20Enrollment%20&%20Demographics.csv",
           "lacks": [
@@ -3731,8 +3740,14 @@
           ]
         },
         "2025-2026": {
-          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_List/2025-2026%20Master%20School%20List%20(20251001).csv",
+          "url": "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_List/2025-2026%20Master%20School%20List%20(20260512).xlsx",
           "lacks": [
+            "School Name (ULCS)",
+            "Grade Span at Scale",
+            "Phasing-In",
+            "GradeSpan_PhasingOut",
+            "Major Intervention",
+            "Major Intervention Year",
             "Phasing-Out",
             "Active SAC",
             "Community School"

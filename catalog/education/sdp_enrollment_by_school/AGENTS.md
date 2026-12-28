@@ -15,7 +15,7 @@ Every file has the same columns. Read one year over HTTPS:
 INSTALL httpfs; LOAD httpfs;
 
 SELECT * FROM read_parquet(
-  'https://data.source.coop/opendataphilly/odp-portolan/education/sdp_enrollment_by_school/year=2025-2026/sdp_enrollment_by_school.parquet'
+  'https://data.source.coop/opendataphilly/odp-portolan/education/sdp_enrollment_by_school/year=2026-2027/sdp_enrollment_by_school.parquet'
 ) LIMIT 5;
 ```
 
@@ -32,7 +32,7 @@ FROM read_parquet('s3://opendataphilly/odp-portolan/education/sdp_enrollment_by_
 GROUP BY year ORDER BY year;
 ```
 
-`year` is text, such as `2025-2026`. It comes from the directory name, not from a
+`year` is text, such as `2026-2027`. It comes from the directory name, not from a
 column in the file. A filter on `year` reads only the files of that year.
 This is a table without geometry.
 
@@ -72,8 +72,12 @@ The 2024-2025 list has ULCS code `3388` twice, so remove one of the two rows fir
 ## Data quality & usage notes
 
 - Each school has one row per `gradelevel` in a year.
-- The source page says that the years before 2019-2020 do not include charter
-  schools. The data disagrees: every year has rows with the sector `Charter`.
+- `gradelevel` is `00` to `12`, where `00` is kindergarten. In 2025-2026 the
+  source writes `0` to `9` without the zero in front. Use `lpad(gradelevel, 2, '0')`
+  to compare years, on rows that are not `All Grades`.
+- Every year here has rows with the sector `Charter`. The source page says that
+  the years before 2019-2020 do not include charter schools. The files without
+  them are those for 2009-2010 to 2013-2014, which this collection leaves out.
 
 ## Example queries
 
@@ -96,7 +100,7 @@ The schools with the highest share of English learners in the newest year:
 INSTALL httpfs; LOAD httpfs;
 
 SELECT schoolname, allstudents, ellpct
-FROM read_parquet('https://data.source.coop/opendataphilly/odp-portolan/education/sdp_enrollment_by_school/year=2025-2026/sdp_enrollment_by_school.parquet')
+FROM read_parquet('https://data.source.coop/opendataphilly/odp-portolan/education/sdp_enrollment_by_school/year=2026-2027/sdp_enrollment_by_school.parquet')
 WHERE gradelevel = 'All Grades'
 ORDER BY ellpct DESC LIMIT 10;
 ```
