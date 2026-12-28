@@ -727,6 +727,23 @@ if find_spec("rasterio"):  # the refresh installs it. CI does not.
         assert "table:row_count" not in a and "table:columns" not in doc, doc
         assert -76 < doc["extent"]["spatial"]["bbox"][0][0] < -74, doc["extent"]
 
+    # A 1-bit raster in a ZIP is read in place and becomes 8-bit.
+    with tempfile.TemporaryDirectory() as d:
+        tmp = Path(d)
+        with rasterio.open(tmp / "c.tif", "w", driver="GTiff", width=600, height=600, count=1, dtype="uint8",
+                           NBITS=1, crs="EPSG:5070", transform=from_origin(1700000, 2050000, 1, 1)) as w:
+            w.write(np.tile(np.array([0, 1], dtype="uint8"), (600, 300)), 1)
+        with zipfile.ZipFile(tmp / "c.zip", "w", zipfile.ZIP_DEFLATED) as z:
+            z.write(tmp / "c.tif", "c.tif")
+        extractor.fetch = lambda url, wd: tmp / "c.zip"
+        extractor.make_cog("x", tmp, tmp / "cog.tif", {
+            "stream": "c.tif", "cog_options": {"PREDICTOR": "NO", "LEVEL": 9},
+            "classes": [{"value": 0, "color_hint": "FFFFFF"}, {"value": 1, "color_hint": "2E7D32"}]})
+        with rasterio.open(tmp / "cog.tif") as r:
+            check(r.read(1)[0, :4].tolist() == [0, 1, 0, 1] and r.colormap(1)[1][:3] == (46, 125, 50)
+                  and "NBITS" not in r.tags(1, ns="IMAGE_STRUCTURE"), "a streamed 1-bit raster keeps its pixels")
+        check(not (tmp / "unzipped").exists(), "a streamed raster is not unpacked")
+
     # One raster per year. No average includes a code or nodata, and every pixel keeps its value.
     with tempfile.TemporaryDirectory() as d:
         tmp = Path(d)

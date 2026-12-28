@@ -46,6 +46,8 @@ and ``geometry`` ("polygon", "line" or "point") for a layer. Optional keys:
     columns        for a yearly file table, {column: DuckDB type}. Every year has these columns
     nodata         for a raster of measurements, the value outside the data. Its overviews
                    then average the pixels
+    stream         for a zipped raster too large to unpack, the member to read in place
+    cog_options    for a raster, options of the COG driver that replace the defaults
     overview_skip  for a raster of measurements, [codes] that no average may include
     value_note     for a raster of measurements, the AGENTS.md text on its values
     rename         for a yearly file table, {source column: column}
@@ -736,7 +738,8 @@ def main() -> int:
             entry.update(source="file", **({} if s.get("files") else {"url": url}))
         for key in ("edit_col", "mode", "date_col", "layer", "geojson", "jkan_match",
                     "crs", "member", "sheet", "envelope", "server", "classes", "thumbnail",
-                    "files", "columns", "rename", "nodata", "overview_skip"):
+                    "files", "columns", "rename", "nodata", "overview_skip",
+                    "stream", "cog_options"):
             if key in s:
                 entry[key] = s[key]
         sources["collections"][s["id"]] = entry

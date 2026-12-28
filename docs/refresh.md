@@ -148,6 +148,10 @@ at `year=<YYYY>/<coll>-<YYYY>.json` in `catalog/`, and it holds the version
 records of that year. Each year in `files` also has `start` and `end`, the
 dates of the imagery. The Item and the collection extent use them.
 
+A statewide raster of 1 meter pixels can unpack to more than the disk of the
+runner. `stream` names the member of the ZIP, and the refresh then reads it in
+place. `cog_options` replaces options of the COG driver, such as `LEVEL`.
+
 A raster of measurements, such as percent canopy, sets two more keys:
 
 - `nodata` is the value outside the data. Every overview pixel is then the

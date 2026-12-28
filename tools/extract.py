@@ -466,6 +466,10 @@ def make_cog(url: str, workdir: Path, out: Path, entry: dict) -> None:
     table from the ``classes`` of its sources.json entry. A raster of
     measurements names its ``nodata`` value there, and its overviews average
     the pixels. See ``stage_measurements``.
+
+    ``stream`` names a member of the ZIP to read in place. A statewide raster
+    of 1 meter pixels unpacks to more than the disk of the runner.
+    ``cog_options`` replaces options of the COG driver.
     """
     import zipfile
 
@@ -473,7 +477,9 @@ def make_cog(url: str, workdir: Path, out: Path, entry: dict) -> None:
     from rasterio.shutil import copy as rio_copy
 
     src = fetch(url, workdir)
-    if src.suffix == ".zip":
+    if entry.get("stream"):
+        src = f"/vsizip/{src.as_posix()}/{entry['stream']}"
+    elif src.suffix == ".zip":
         folder = workdir / "unzipped"
         with zipfile.ZipFile(src) as archive:
             archive.extractall(folder)
@@ -489,21 +495,25 @@ def make_cog(url: str, workdir: Path, out: Path, entry: dict) -> None:
     colors = {c["value"]: c["color_hint"] for c in entry.get("classes", []) if c.get("color_hint")}
     with rasterio.open(src) as raster:
         if raster.count != 1 and colors:
-            raise RuntimeError(f"{src.name}: classes need a single-band raster")
+            raise RuntimeError(f"{src}: classes need a single-band raster")
         if colors:
             # A color table needs a writable GTiff, so stage one first.
             staged = workdir / "staged.tif"
+            # NBITS: a source of 1-bit pixels becomes 8-bit, which every reader supports.
+            nbits = {"NBITS": 8} if raster.tags(1, ns="IMAGE_STRUCTURE").get("NBITS") else {}
             rio_copy(raster, staged, driver="GTiff", TILED="YES", COMPRESS="DEFLATE",
-                     BIGTIFF="IF_SAFER", NUM_THREADS="ALL_CPUS")
+                     BIGTIFF="IF_SAFER", NUM_THREADS="ALL_CPUS", **nbits)
             with rasterio.open(staged, "r+") as w:
                 w.write_colormap(1, {v: tuple(int(h[i:i + 2], 16) for i in (0, 2, 4)) + (255,)
                                      for v, h in colors.items()})
             src = staged
     if "nodata" in entry and not colors:
         src = stage_measurements(src, workdir, entry["nodata"], entry.get("overview_skip", []))
-    rio_copy(src, out, driver="COG", BLOCKSIZE=512, COMPRESS="DEFLATE", PREDICTOR=2,
-             OVERVIEW_RESAMPLING="NEAREST" if colors else "AVERAGE",
-             STATISTICS="YES", BIGTIFF="IF_SAFER", NUM_THREADS="ALL_CPUS")
+    options = {"BLOCKSIZE": 512, "COMPRESS": "DEFLATE", "PREDICTOR": 2,
+               "OVERVIEW_RESAMPLING": "NEAREST" if colors else "AVERAGE",
+               "STATISTICS": "YES", "BIGTIFF": "IF_SAFER", "NUM_THREADS": "ALL_CPUS",
+               **entry.get("cog_options", {})}
+    rio_copy(src, out, driver="COG", **options)
 
 
 def stage_measurements(src: Path, workdir: Path, nodata: int, skip: list[int]) -> Path:

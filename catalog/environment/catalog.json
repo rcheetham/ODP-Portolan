@@ -751,6 +751,12 @@
       "href": "./nlcd_tree_canopy/collection.json",
       "type": "application/json",
       "title": "NLCD Tree Canopy Cover in Pennsylvania"
+    },
+    {
+      "rel": "child",
+      "href": "./pa_tree_canopy_2006_2008/collection.json",
+      "type": "application/json",
+      "title": "Pennsylvania High-Resolution Tree Canopy (2006-2008)"
     }
   ],
   "updated": "2026-12-28T19:34:22Z"

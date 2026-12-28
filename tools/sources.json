@@ -2634,6 +2634,33 @@
       "layer": 5,
       "server": "MapServer"
     },
+    "pa_tree_canopy_2006_2008": {
+      "kind": "raster",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pa-high-resolution-tree-canopy/",
+      "min_days": 30,
+      "source": "file",
+      "url": "https://www.pasda.psu.edu/download/uvm_spatialanalysislab/PA_TreeCanopy_HiRes_2006_2008.zip",
+      "classes": [
+        {
+          "value": 0,
+          "name": "other",
+          "title": "Other land cover, or outside Pennsylvania",
+          "color_hint": "FFFFFF"
+        },
+        {
+          "value": 1,
+          "name": "tree_canopy",
+          "title": "Tree canopy",
+          "color_hint": "2E7D32"
+        }
+      ],
+      "stream": "treecanopy_2006_2008_pennsylvania.img",
+      "cog_options": {
+        "PREDICTOR": "NO",
+        "LEVEL": 7
+      }
+    },
     "pac_complaints_2009_2012": {
       "service": "PAC_Complaints_2009_2012",
       "kind": "layer",

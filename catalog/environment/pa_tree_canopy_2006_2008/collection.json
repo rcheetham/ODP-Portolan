@@ -1,0 +1,129 @@
+{
+  "type": "Collection",
+  "id": "pa_tree_canopy_2006_2008",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/classification/v2.0.0/schema.json"
+  ],
+  "title": "Pennsylvania High-Resolution Tree Canopy (2006-2008)",
+  "description": "Tree canopy in Pennsylvania at a resolution of 1 meter, mapped to the scale of individual trees. The University of Vermont Spatial Analysis Laboratory mapped it from LiDAR of 2006 to 2008, together with later aerial imagery.\n\nSource: [Pennsylvania High-Resolution Tree Canopy](https://opendataphilly.org/datasets/pa-high-resolution-tree-canopy/) on OpenDataPhilly.",
+  "keywords": [
+    "Environment",
+    "Parks / Recreation"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "University of Vermont Spatial Analysis Laboratory",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.uvm.edu/rsenr/sal/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Environment"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=treecanopy_2006_2008_pennsylvania_albers.xml",
+      "title": "Use limits in the source metadata"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.pasda.psu.edu/download/uvm_spatialanalysislab/PA_TreeCanopy_HiRes_2006_2008.zip",
+      "type": "text/html",
+      "title": "Source zipped raster"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/pa-high-resolution-tree-canopy/",
+      "type": "text/html",
+      "title": "Original source"
+    }
+  ],
+  "assets": {
+    "pa_tree_canopy_2006_2008": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/pa_tree_canopy_2006_2008/pa_tree_canopy_2006_2008.tif",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "title": "Pennsylvania High-Resolution Tree Canopy (2006-2008)",
+      "roles": [
+        "data"
+      ],
+      "classification:classes": [
+        {
+          "value": 0,
+          "name": "other",
+          "title": "Other land cover, or outside Pennsylvania",
+          "color_hint": "FFFFFF"
+        },
+        {
+          "value": 1,
+          "name": "tree_canopy",
+          "title": "Tree canopy",
+          "color_hint": "2E7D32"
+        }
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  }
+}
