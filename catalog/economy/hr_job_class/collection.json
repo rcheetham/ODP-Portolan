@@ -47,7 +47,7 @@
       "interval": [
         [
           "2026-12-21T03:12:06Z",
-          "2026-12-21T03:12:06Z"
+          "2026-12-28T17:36:49Z"
         ]
       ]
     }
@@ -103,6 +103,31 @@
       "roles": [
         "data"
       ],
+      "version": "2026-12-28",
+      "created": "2026-12-28T17:33:53Z",
+      "odp:source_updated": "2026-12-28T17:36:49Z",
+      "table:row_count": 1004,
+      "odp:content_hash": "v2:9478209449503034296553:1004",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 31956,
+      "file:checksum": "122059c8894e0fd372610a636925d570d923627894b239459b1531f381056f59e722"
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    },
+    "version-2026-12-21": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/hr_job_class/versions/2026-12-21.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "hr_job_class as extracted on 2026-12-21",
+      "roles": [
+        "archive"
+      ],
       "version": "2026-12-21",
       "created": "2026-12-21T03:11:31Z",
       "odp:source_updated": "2026-12-21T03:12:06Z",
@@ -113,18 +138,11 @@
       "odp:emptied_geometries": 0,
       "file:size": 31834,
       "file:checksum": "122070cee902b2b00b20ce87a6d970a257ae3859d0204008227f15f979db4764f969"
-    },
-    "documentation": {
-      "href": "./README.md",
-      "type": "text/markdown",
-      "roles": [
-        "documentation"
-      ]
     }
   },
-  "version": "2026-12-21",
-  "updated": "2026-12-21T03:11:31Z",
-  "odp:source_updated": "2026-12-21T03:12:06Z",
+  "version": "2026-12-28",
+  "updated": "2026-12-28T17:33:53Z",
+  "odp:source_updated": "2026-12-28T17:36:49Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/civil-service-positions-details/",
   "table:columns": [
@@ -177,5 +195,5 @@
       "type": "int32"
     }
   ],
-  "table:row_count": 1000
+  "table:row_count": 1004
 }

@@ -3,9 +3,37 @@
     "checked": "2026-12-27T14:17:40Z",
     "source_updated": "2026-12-27T14:17:44Z"
   },
+  "beverage_tax_registration_data": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:34:07Z"
+  },
   "big_belly_trash_bin_usage": {
     "checked": "2026-12-27T14:17:40Z",
     "source_updated": "2026-12-27T14:17:56Z"
+  },
+  "bike_connector_streets_2012": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:34:11Z"
+  },
+  "bike_network_2012": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:34:17Z"
+  },
+  "bike_regional_connections_2012": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:34:23Z"
+  },
+  "bike_trails_sidepaths_2012": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:34:27Z"
+  },
+  "bullet_voting_2015_democratic": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:34:33Z"
+  },
+  "bullet_voting_2015_republican": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:34:34Z"
   },
   "campfin_balances": {
     "checked": "2026-12-27T14:17:40Z",
@@ -37,9 +65,85 @@
     "checked": "2026-12-27T14:17:40Z",
     "source_updated": "2026-12-27T14:22:42Z"
   },
+  "cha_2017_citywide_over_time": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:34:44Z"
+  },
+  "cha_2017_planning_districts": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:34:45Z"
+  },
+  "cha_2017_racial_disparity": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:34:46Z"
+  },
+  "cha_2017_top_10_cities": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:34:46Z"
+  },
+  "child_blood_lead_levels_by_ct": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:34:47Z"
+  },
+  "child_blood_lead_levels_by_zip": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:34:51Z"
+  },
   "city_employee_earnings": {
     "checked": "2026-12-27T14:17:40Z",
     "source_updated": "2026-12-27T14:22:50Z"
+  },
+  "community_services": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:35:00Z"
+  },
+  "covid_cases_by_age": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:35:04Z"
+  },
+  "covid_cases_by_date": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:35:07Z"
+  },
+  "covid_cases_by_outcome": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:35:10Z"
+  },
+  "covid_cases_by_race": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:35:13Z"
+  },
+  "covid_cases_by_sex": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:35:16Z"
+  },
+  "covid_cases_by_zip": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:35:18Z"
+  },
+  "covid_vaccine_totals": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:35:21Z"
+  },
+  "covid_vaccines_by_age": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:35:24Z"
+  },
+  "covid_vaccines_by_census_tract": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:35:27Z"
+  },
+  "covid_vaccines_by_race": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:35:31Z"
+  },
+  "covid_vaccines_by_sex": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:35:33Z"
+  },
+  "covid_vaccines_by_zip": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:35:36Z"
   },
   "crime_incidents": {
     "checked": "2026-12-25T14:35:22Z",
@@ -69,6 +173,30 @@
     "checked": "2026-12-25T14:35:22Z",
     "years": {}
   },
+  "election_worker_general": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:35:47Z"
+  },
+  "eop_avi_nonpubworks_pubprop_streets_water": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:35:55Z"
+  },
+  "eop_ohcd_pidc": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:35:58Z"
+  },
+  "eop_private_np": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:36:01Z"
+  },
+  "esl_class_locations": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:36:04Z"
+  },
+  "exterior_violation_cleanups": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:36:08Z"
+  },
   "free_wifi_locations": {
     "checked": "2026-12-26T14:00:37Z",
     "source_updated": "2026-12-22T20:30:46Z"
@@ -80,6 +208,34 @@
   "hex_traffic_calming": {
     "checked": "2026-12-27T14:17:40Z",
     "source_updated": "2026-12-27T03:32:19Z"
+  },
+  "historic_sites_philreg": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:36:33Z"
+  },
+  "historicdistricts_local": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:36:41Z"
+  },
+  "homes_saved": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:36:46Z"
+  },
+  "hr_pay_range": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:36:53Z"
+  },
+  "hr_residency_waiver": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:36:55Z"
+  },
+  "land_bank_projects": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:37:00Z"
+  },
+  "land_bank_properties": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:37:01Z"
   },
   "li_board_decisions": {
     "checked": "2026-12-27T14:17:40Z",
@@ -105,6 +261,82 @@
     "checked": "2026-12-26T04:52:49Z",
     "years": {}
   },
+  "monument_lab_2015": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:37:21Z"
+  },
+  "monument_lab_2017": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:37:24Z"
+  },
+  "neighborhood_energy_centers": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:37:28Z"
+  },
+  "oeo_registry": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:37:36Z"
+  },
+  "operating_budget_fy_2015_adopted": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:37:44Z"
+  },
+  "operating_budget_fy_2015_current_estimate": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:37:47Z"
+  },
+  "operating_budget_fy_2016_adopted": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:37:49Z"
+  },
+  "operating_budget_fy_2016_proposed": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:37:52Z"
+  },
+  "operating_budget_fy_2017_proposed": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:37:55Z"
+  },
+  "operating_budget_fy_2018_proposed": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:37:57Z"
+  },
+  "operating_budget_fy_2019_proposed": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:38:00Z"
+  },
+  "parking_meter_and_kiosk_inventory": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:38:21Z"
+  },
+  "pdp_state_releases": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:38:27Z"
+  },
+  "pennypack_park_trails": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:38:31Z"
+  },
+  "percent_for_art_public": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:38:34Z"
+  },
+  "philadelphia_neighborhoods": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:38:38Z"
+  },
+  "police_complaint_complainants_2018_07": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:38:43Z"
+  },
+  "police_complaint_findings_2018_07": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:38:44Z"
+  },
+  "police_complaints_2018_07": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:38:45Z"
+  },
   "polling_places": {
     "checked": "2026-12-24T14:42:23Z",
     "source_updated": "2026-12-24T15:13:57Z"
@@ -125,13 +357,49 @@
     "checked": "2026-12-24T14:42:23Z",
     "source_updated": "2026-12-24T15:14:14Z"
   },
+  "ppr_adult_exercise_equipment": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:38:56Z"
+  },
+  "ppr_tennis_courts": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:39:07Z"
+  },
+  "pwd_customer_service_calls": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:39:13Z"
+  },
   "real_estate_transfers": {
     "checked": "2026-12-24T14:42:23Z",
     "years": {}
   },
+  "recyclebank_participation": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:39:26Z"
+  },
+  "recycling_and_donations": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:39:32Z"
+  },
+  "red_light_camera_locations": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:39:36Z"
+  },
+  "registered_local_businesses": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:39:40Z"
+  },
+  "residential_parking_permit_blocks": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:39:42Z"
+  },
   "residential_parking_permits_by_district": {
     "checked": "2026-12-27T14:17:40Z",
     "source_updated": "2026-12-27T14:45:56Z"
+  },
+  "retrofitted_homes": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:39:46Z"
   },
   "sdp_enrollment_by_district": {
     "checked": "2026-12-28T00:26:46Z",
@@ -163,9 +431,29 @@
     "checked": "2026-12-26T14:00:37Z",
     "source_updated": "2026-12-26T14:10:57Z"
   },
+  "streetcenterline_hin": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:40:25Z"
+  },
   "streets_code_violation_notices": {
     "checked": "2026-12-27T14:17:40Z",
     "years": {}
+  },
+  "usgs_topo_faults": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:40:37Z"
+  },
+  "usgs_topo_fill_areas": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:40:43Z"
+  },
+  "usgs_topo_geology": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:40:49Z"
+  },
+  "valet_parking_locations": {
+    "checked": "2026-12-28T17:33:53Z",
+    "source_updated": "2026-12-28T17:40:56Z"
   },
   "zoning_rco": {
     "checked": "2026-12-26T14:00:37Z",
