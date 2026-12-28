@@ -26,17 +26,17 @@ own route. A dataset is counted under its first category.
 | Boundaries | 36 | 23 | 12 | 0 | 0 | 0 | 1 |
 | Budget / Finance | 13 | 10 | 0 | 0 | 3 | 0 | 0 |
 | Economy | 58 | 53 | 1 | 1 | 1 | 0 | 2 |
-| Education | 24 | 8 | 0 | 0 | 13 | 0 | 3 |
-| Elections / Politics | 17 | 11 | 0 | 0 | 3 | 0 | 3 |
+| Education | 24 | 11 | 0 | 0 | 10 | 0 | 3 |
+| Elections / Politics | 17 | 10 | 0 | 0 | 4 | 0 | 3 |
 | Environment | 79 | 64 | 2 | 0 | 3 | 5 | 5 |
 | Food | 3 | 2 | 0 | 0 | 0 | 0 | 1 |
 | Health / Human Services | 54 | 50 | 0 | 0 | 0 | 0 | 4 |
 | Parks / Recreation | 13 | 10 | 2 | 0 | 0 | 0 | 1 |
-| Planning / Zoning | 37 | 31 | 5 | 0 | 0 | 0 | 1 |
+| Planning / Zoning | 37 | 30 | 5 | 0 | 1 | 0 | 1 |
 | Public Safety | 45 | 28 | 11 | 0 | 1 | 0 | 5 |
 | Real Estate / Land Records | 13 | 6 | 1 | 0 | 0 | 0 | 6 |
 | Transportation | 62 | 37 | 2 | 1 | 8 | 0 | 14 |
-| **All** | **473** | **339** | **36** | **2** | **32** | **5** | **59** |
+| **All** | **473** | **340** | **36** | **2** | **31** | **5** | **59** |
 
 ## Route: arcgis
 
@@ -98,21 +98,20 @@ own route. A dataset is counted under its first category.
 | Education | [School Catchment Retention Information](https://opendataphilly.org/datasets/sdp-school-catchment-retention/) | School District of Philadelphia | CSV | 2026-12-20 |
 | Education | [School District Employees](https://opendataphilly.org/datasets/sdp-district-employees/) | School District of Philadelphia | CSV, ZIP | 2026-12-20 |
 | Education | [School District Finances](https://opendataphilly.org/datasets/sdp-district-finances/) | School District of Philadelphia | CSV, ZIP | 2026-12-20 |
-| Education | [School District Pre-School Information](https://opendataphilly.org/datasets/sdp-pre-school-information/) | School District of Philadelphia | CSV, XLSX, ZIP | 2026-12-20 |
 | Education | [School District PSSA & Keystone Performance](https://opendataphilly.org/datasets/sdp-pssa-keystone-performance/) | School District of Philadelphia | ZIP | 2026-12-20 |
-| Education | [School District School Lists](https://opendataphilly.org/datasets/sdp-school-lists/) | School District of Philadelphia | CSV, XLSX | 2026-12-20 |
 | Education | [School District School Progress Report Data](https://opendataphilly.org/datasets/sdp-school-progress-report-data/) | School District of Philadelphia | CSV, XLSX, ZIP | 2026-12-20 |
-| Education | [School Enrollment and Demographics](https://opendataphilly.org/datasets/sdp-school-enrollment-and-demographics/) | School District of Philadelphia | CSV, XLSX, ZIP | 2026-12-20 |
 | Education | [School Meals and Nutrition](https://opendataphilly.org/datasets/sdp-school-meals-and-nutrition/) | School District of Philadelphia | XLSX | 2026-12-20 |
 | Education | [School Performance](https://opendataphilly.org/datasets/sdp-school-performance/) | School District of Philadelphia | CSV, XLSX, ZIP | 2026-12-20 |
 | Education | [School Selection Information](https://opendataphilly.org/datasets/sdp-school-selection-information/) | School District of Philadelphia | CSV | 2026-12-20 |
 | Education | [Youth Risk Behavior Survey (YRBS)](https://opendataphilly.org/datasets/sdp-youth-risk-behavior-survey/) | School District of Philadelphia | XLSX | 2026-12-20 |
 | Elections / Politics | [Civus: Philadelphia Public Record](https://opendataphilly.org/datasets/civus-philadelphia-public-record/) | Civus | JSON | 2026-12-16 |
+| Elections / Politics | [Historic Political Wards & Divisions](https://opendataphilly.org/datasets/historic-political-wards-divisions/) | OpenDataPhilly | SHP | 2026-12-20 |
 | Elections / Politics | [Open Door Index](https://opendataphilly.org/datasets/open-door-index/) | Philly Civic Data Commons | CSV | 2026-12-22 |
 | Elections / Politics | [Philadelphia Code and Home Rule Charter](https://opendataphilly.org/datasets/philadelphia-code-and-home-rule-charter/) | City of Philadelphia | TXT | 2026-12-13 |
 | Environment | [Digital Elevation Model (DEM)](https://opendataphilly.org/datasets/digital-elevation-model-dem/) | City of Philadelphia | GDB | 2026-12-17 |
 | Environment | [LiDAR-LAS data](https://opendataphilly.org/datasets/lidar-las-data/) | City of Philadelphia | GDB | 2026-12-17 |
 | Environment | [Topographic Contours](https://opendataphilly.org/datasets/topographic-contours/) | City of Philadelphia | SHP | 2026-12-17 |
+| Planning / Zoning | [Historic Zoning Base Maps](https://opendataphilly.org/datasets/historic-philadelphia-zoning/) | OpenDataPhilly | SHP | 2026-12-20 |
 | Public Safety | [2020 Census to Police District Crosswalk](https://opendataphilly.org/datasets/2020-census-police-district-crosswalk/) | Villanova University | CSV | 2026-12-12 |
 | Transportation | [Philadelphia Crash Points](https://opendataphilly.org/datasets/philadelphia-crash-points/) | Azavea | CSV, GEOJSON | 2026-12-17 |
 | Transportation | [SEPTA Alerts](https://opendataphilly.org/datasets/septa-alerts/) | SEPTA | JSON | 2026-12-13 |

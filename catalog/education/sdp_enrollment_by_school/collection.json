@@ -7,7 +7,8 @@
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://schemas.portolan-sdi.org/incubating/partition/v1.0.0/schema.json",
-    "https://stac-extensions.github.io/storage/v2.0.0/schema.json"
+    "https://stac-extensions.github.io/storage/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "School Enrollment and Demographics by School",
   "description": "Students enrolled in each school in Philadelphia by grade, counted on October 1 of each school year. The data starts in 2014-2015. Each row is a school and grade, with counts and percentages by gender, race and ethnicity, English learner status and special education (IEP) status.\n\nSource: [School Enrollment and Demographics by School](https://opendataphilly.org/datasets/sdp-school-enrollment-and-demographics/) on OpenDataPhilly.\n\nOne Parquet file per school year. Read every year at once with the glob `s3://opendataphilly/odp-portolan/education/sdp_enrollment_by_school/year=*/sdp_enrollment_by_school.parquet`.",
@@ -46,8 +47,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-09-14T17:05:37Z",
+          "2026-12-21T21:31:20Z"
         ]
       ]
     }
@@ -102,6 +103,240 @@
       "roles": [
         "documentation"
       ]
+    },
+    "sdp_enrollment_by_school-2014-2015": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "School Enrollment and Demographics by School, 2014-2015",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_enrollment_by_school/year=2014-2015/sdp_enrollment_by_school.parquet",
+      "version": "2026-12-28",
+      "created": "2026-12-28T00:26:46Z",
+      "odp:source_updated": "2026-09-14T17:05:37Z",
+      "table:row_count": 2539,
+      "odp:content_hash": "v2:23631111976717334283388:2539",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 126302,
+      "file:checksum": "122095bb7bf8ab0bdc033cca4191502304741b42b4f4715732a1cf338b072891394c"
+    },
+    "sdp_enrollment_by_school-2015-2016": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "School Enrollment and Demographics by School, 2015-2016",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_enrollment_by_school/year=2015-2016/sdp_enrollment_by_school.parquet",
+      "version": "2026-12-28",
+      "created": "2026-12-28T00:26:46Z",
+      "odp:source_updated": "2026-09-14T17:05:37Z",
+      "table:row_count": 2516,
+      "odp:content_hash": "v2:23505293385760820745224:2516",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 125143,
+      "file:checksum": "1220b69470afa79ed566830c0d0cbfea861e5a1ebf6d6130f078ffe53204b337ba85"
+    },
+    "sdp_enrollment_by_school-2016-2017": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "School Enrollment and Demographics by School, 2016-2017",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_enrollment_by_school/year=2016-2017/sdp_enrollment_by_school.parquet",
+      "version": "2026-12-28",
+      "created": "2026-12-28T00:26:46Z",
+      "odp:source_updated": "2026-09-14T17:05:37Z",
+      "table:row_count": 2509,
+      "odp:content_hash": "v2:23310974288929381348567:2509",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 124949,
+      "file:checksum": "1220e78886c1ac98028b6eea417da58b96dc58a879ac794cf8aaef9c88449d3bb8f6"
+    },
+    "sdp_enrollment_by_school-2017-2018": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "School Enrollment and Demographics by School, 2017-2018",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_enrollment_by_school/year=2017-2018/sdp_enrollment_by_school.parquet",
+      "version": "2026-12-28",
+      "created": "2026-12-28T00:26:46Z",
+      "odp:source_updated": "2026-09-14T17:05:37Z",
+      "table:row_count": 2559,
+      "odp:content_hash": "v2:23062156023331806081776:2559",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 128981,
+      "file:checksum": "1220d599c3f21c46876375c57583f6ac5172d979bbb7df2e87b5f7147852127f2c8e"
+    },
+    "sdp_enrollment_by_school-2018-2019": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "School Enrollment and Demographics by School, 2018-2019",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_enrollment_by_school/year=2018-2019/sdp_enrollment_by_school.parquet",
+      "version": "2026-12-28",
+      "created": "2026-12-28T00:26:46Z",
+      "odp:source_updated": "2026-09-14T17:05:37Z",
+      "table:row_count": 2576,
+      "odp:content_hash": "v2:23589731012127231000853:2576",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 129605,
+      "file:checksum": "122043e3d5da4e64d6cc1f43de19b13bbfbb11cb8ec3d2a7b811a006914ab28e3010"
+    },
+    "sdp_enrollment_by_school-2019-2020": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "School Enrollment and Demographics by School, 2019-2020",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_enrollment_by_school/year=2019-2020/sdp_enrollment_by_school.parquet",
+      "version": "2026-12-28",
+      "created": "2026-12-28T00:26:46Z",
+      "odp:source_updated": "2026-09-14T17:05:37Z",
+      "table:row_count": 2579,
+      "odp:content_hash": "v2:23727001069617930773441:2579",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 127956,
+      "file:checksum": "12203ad5348a914ce5b774e256131bb0c8253d5b7685d33773a64b25c150d085c285"
+    },
+    "sdp_enrollment_by_school-2020-2021": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "School Enrollment and Demographics by School, 2020-2021",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_enrollment_by_school/year=2020-2021/sdp_enrollment_by_school.parquet",
+      "version": "2026-12-28",
+      "created": "2026-12-28T00:26:46Z",
+      "odp:source_updated": "2026-09-14T17:05:38Z",
+      "table:row_count": 2569,
+      "odp:content_hash": "v2:23625396742216812389368:2569",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 127801,
+      "file:checksum": "1220b0e8c61de04db41b9429844ef0d1c70704f04ddd97e53255a46479ee5e7674c2"
+    },
+    "sdp_enrollment_by_school-2021-2022": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "School Enrollment and Demographics by School, 2021-2022",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_enrollment_by_school/year=2021-2022/sdp_enrollment_by_school.parquet",
+      "version": "2026-12-28",
+      "created": "2026-12-28T00:26:46Z",
+      "odp:source_updated": "2026-09-14T17:05:38Z",
+      "table:row_count": 2575,
+      "odp:content_hash": "v2:23597801093709492716790:2575",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 127570,
+      "file:checksum": "1220b0fea6f8c8b29c6f416ec149e4cf7aca086d129958ea15f14c5d5da3c58ef28e"
+    },
+    "sdp_enrollment_by_school-2022-2023": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "School Enrollment and Demographics by School, 2022-2023",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_enrollment_by_school/year=2022-2023/sdp_enrollment_by_school.parquet",
+      "version": "2026-12-28",
+      "created": "2026-12-28T00:26:46Z",
+      "odp:source_updated": "2026-09-14T17:05:38Z",
+      "table:row_count": 2619,
+      "odp:content_hash": "v2:24224119687522915434706:2619",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 131484,
+      "file:checksum": "122019ca29bf2cd892a8adc33a0caf253f18c229789544955f4f966730c1d6933b55"
+    },
+    "sdp_enrollment_by_school-2023-2024": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "School Enrollment and Demographics by School, 2023-2024",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_enrollment_by_school/year=2023-2024/sdp_enrollment_by_school.parquet",
+      "version": "2026-12-28",
+      "created": "2026-12-28T00:26:46Z",
+      "odp:source_updated": "2026-09-14T17:05:38Z",
+      "table:row_count": 2633,
+      "odp:content_hash": "v2:24535017909214366713892:2633",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 130352,
+      "file:checksum": "1220d2b74eba9fc72271286d923467f8ce1fd8ae9807dd37065274b513d2c2941f15"
+    },
+    "sdp_enrollment_by_school-2024-2025": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "School Enrollment and Demographics by School, 2024-2025",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_enrollment_by_school/year=2024-2025/sdp_enrollment_by_school.parquet",
+      "version": "2026-12-28",
+      "created": "2026-12-28T00:26:46Z",
+      "odp:source_updated": "2026-09-14T17:05:38Z",
+      "table:row_count": 2629,
+      "odp:content_hash": "v2:23714760238592448993328:2629",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 130301,
+      "file:checksum": "12204044e1582ccef476901a5827851439bee2f8abe0aa4a778811ab01d23d7a87ca"
+    },
+    "sdp_enrollment_by_school-2025-2026": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "School Enrollment and Demographics by School, 2025-2026",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_enrollment_by_school/year=2025-2026/sdp_enrollment_by_school.parquet",
+      "version": "2026-12-28",
+      "created": "2026-12-28T00:26:46Z",
+      "odp:source_updated": "2026-09-14T17:05:38Z",
+      "table:row_count": 2626,
+      "odp:content_hash": "v2:23973708277066612347845:2626",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 130243,
+      "file:checksum": "1220fce53b48b55f7e0b9dfe2d4b35cefdeb13832685dd113fbe25b9a5f4d1fda332"
+    },
+    "sdp_enrollment_by_school-2026-2027": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "School Enrollment and Demographics by School, 2026-2027",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_enrollment_by_school/year=2026-2027/sdp_enrollment_by_school.parquet",
+      "version": "2026-12-28",
+      "created": "2026-12-28T00:26:46Z",
+      "odp:source_updated": "2026-12-21T21:31:20Z",
+      "table:row_count": 2622,
+      "odp:content_hash": "v2:24060467526773964693522:2622",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 129913,
+      "file:checksum": "12205c2522e9444e512c0b10bbe5a527a880c28c4bf4b64a38bc381dcffa50dde70d"
     }
   },
   "partition:scheme": "hive",
@@ -121,5 +356,158 @@
       "bucket": "opendataphilly",
       "region": "us-west-2"
     }
-  }
+  },
+  "version": "2026-12-28",
+  "updated": "2026-12-28T00:26:46Z",
+  "odp:source_updated": "2026-12-21T21:31:20Z",
+  "odp:update_frequency": "yearly, for each school year (July to June)",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/sdp-school-enrollment-and-demographics/",
+  "table:columns": [
+    {
+      "name": "schoolyear",
+      "type": "string"
+    },
+    {
+      "name": "sector",
+      "type": "string"
+    },
+    {
+      "name": "subsector",
+      "type": "string"
+    },
+    {
+      "name": "ulcscode",
+      "type": "string"
+    },
+    {
+      "name": "schoolname",
+      "type": "string"
+    },
+    {
+      "name": "learningnetwork",
+      "type": "string"
+    },
+    {
+      "name": "gradelevel",
+      "type": "string"
+    },
+    {
+      "name": "allstudents",
+      "type": "int64"
+    },
+    {
+      "name": "ell",
+      "type": "int64"
+    },
+    {
+      "name": "ellpct",
+      "type": "double"
+    },
+    {
+      "name": "notell",
+      "type": "int64"
+    },
+    {
+      "name": "notellpct",
+      "type": "double"
+    },
+    {
+      "name": "iep",
+      "type": "int64"
+    },
+    {
+      "name": "ieppct",
+      "type": "double"
+    },
+    {
+      "name": "notiep",
+      "type": "int64"
+    },
+    {
+      "name": "notieppct",
+      "type": "double"
+    },
+    {
+      "name": "female",
+      "type": "int64"
+    },
+    {
+      "name": "femalepct",
+      "type": "double"
+    },
+    {
+      "name": "male",
+      "type": "int64"
+    },
+    {
+      "name": "malepct",
+      "type": "double"
+    },
+    {
+      "name": "indian",
+      "type": "int64"
+    },
+    {
+      "name": "indianpct",
+      "type": "double"
+    },
+    {
+      "name": "asian",
+      "type": "int64"
+    },
+    {
+      "name": "asianpct",
+      "type": "double"
+    },
+    {
+      "name": "black",
+      "type": "int64"
+    },
+    {
+      "name": "blackpct",
+      "type": "double"
+    },
+    {
+      "name": "hispanic",
+      "type": "int64"
+    },
+    {
+      "name": "hispanicpct",
+      "type": "double"
+    },
+    {
+      "name": "mult",
+      "type": "int64"
+    },
+    {
+      "name": "multpct",
+      "type": "double"
+    },
+    {
+      "name": "hawaiian",
+      "type": "int64"
+    },
+    {
+      "name": "hawaiianpct",
+      "type": "double"
+    },
+    {
+      "name": "white",
+      "type": "int64"
+    },
+    {
+      "name": "whitepct",
+      "type": "double"
+    },
+    {
+      "name": "ceppct",
+      "type": "double"
+    },
+    {
+      "name": "srcschoolid",
+      "type": "string"
+    }
+  ],
+  "partition:file_count": 13,
+  "table:row_count": 33551
 }

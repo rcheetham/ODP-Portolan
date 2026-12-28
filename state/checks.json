@@ -133,6 +133,22 @@
     "checked": "2026-12-27T14:17:40Z",
     "source_updated": "2026-12-27T14:45:56Z"
   },
+  "sdp_enrollment_by_district": {
+    "checked": "2026-12-28T00:26:46Z",
+    "years": {}
+  },
+  "sdp_enrollment_by_school": {
+    "checked": "2026-12-28T00:26:46Z",
+    "years": {}
+  },
+  "sdp_pre_schools": {
+    "checked": "2026-12-28T00:26:46Z",
+    "years": {}
+  },
+  "sdp_school_lists": {
+    "checked": "2026-12-28T00:26:46Z",
+    "years": {}
+  },
   "service_requests_311": {
     "checked": "2026-12-25T14:35:22Z",
     "years": {

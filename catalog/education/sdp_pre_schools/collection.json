@@ -7,7 +7,8 @@
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://schemas.portolan-sdi.org/incubating/partition/v1.0.0/schema.json",
-    "https://stac-extensions.github.io/storage/v2.0.0/schema.json"
+    "https://stac-extensions.github.io/storage/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "School District Pre-School Information",
   "description": "Pre-kindergarten programs of the School District of Philadelphia, one list per school year since 2017-2018. Each row is a site, with its school code, name, address, phone number and program. The data does not include charter schools.\n\nSource: [School District Pre-School Information](https://opendataphilly.org/datasets/sdp-pre-school-information/) on OpenDataPhilly.\n\nOne Parquet file per school year. Read every year at once with the glob `s3://opendataphilly/odp-portolan/education/sdp_pre_schools/year=*/sdp_pre_schools.parquet`.",
@@ -46,8 +47,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-09-14T17:05:39Z",
+          "2026-09-14T17:05:40Z"
         ]
       ]
     }
@@ -102,6 +103,150 @@
       "roles": [
         "documentation"
       ]
+    },
+    "sdp_pre_schools-2017-2018": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "School District Pre-School Information, 2017-2018",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_pre_schools/year=2017-2018/sdp_pre_schools.parquet",
+      "version": "2026-12-28",
+      "created": "2026-12-28T00:26:46Z",
+      "odp:source_updated": "2026-09-14T17:05:39Z",
+      "table:row_count": 160,
+      "odp:content_hash": "v2:1479311331772113355668:160",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 6415,
+      "file:checksum": "1220057bfea3eae5a06532ef1f2f3fd252eeb4d446ea35980e21a8f70f87ba3b9fe9"
+    },
+    "sdp_pre_schools-2018-2019": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "School District Pre-School Information, 2018-2019",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_pre_schools/year=2018-2019/sdp_pre_schools.parquet",
+      "version": "2026-12-28",
+      "created": "2026-12-28T00:26:46Z",
+      "odp:source_updated": "2026-09-14T17:05:39Z",
+      "table:row_count": 156,
+      "odp:content_hash": "v2:1412681866390157344855:156",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 6315,
+      "file:checksum": "12205d03916e618ca2627adfa80945581cf455e00ddf5aab9e57788c4d57f4c43c01"
+    },
+    "sdp_pre_schools-2019-2020": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "School District Pre-School Information, 2019-2020",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_pre_schools/year=2019-2020/sdp_pre_schools.parquet",
+      "version": "2026-12-28",
+      "created": "2026-12-28T00:26:46Z",
+      "odp:source_updated": "2026-09-14T17:05:39Z",
+      "table:row_count": 215,
+      "odp:content_hash": "v2:1991585801660844622452:215",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 7622,
+      "file:checksum": "12205db7ea192da6a5eb750d0d6dde718f0ff3779b14dbacff8e69554c34168fda8a"
+    },
+    "sdp_pre_schools-2020-2021": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "School District Pre-School Information, 2020-2021",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_pre_schools/year=2020-2021/sdp_pre_schools.parquet",
+      "version": "2026-12-28",
+      "created": "2026-12-28T00:26:46Z",
+      "odp:source_updated": "2026-09-14T17:05:39Z",
+      "table:row_count": 217,
+      "odp:content_hash": "v2:1960164964902996958224:217",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 7981,
+      "file:checksum": "122057abc51c1b3d98ff4e78a310960cb8343be0bb0d441b12af7d7ac50c3bf30229"
+    },
+    "sdp_pre_schools-2021-2022": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "School District Pre-School Information, 2021-2022",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_pre_schools/year=2021-2022/sdp_pre_schools.parquet",
+      "version": "2026-12-28",
+      "created": "2026-12-28T00:26:46Z",
+      "odp:source_updated": "2026-09-14T17:05:39Z",
+      "table:row_count": 228,
+      "odp:content_hash": "v2:1993144956036521676159:228",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 8224,
+      "file:checksum": "12209e3cf6534958accf074ca483786fc67837d5d2c02c46a1ccf79c003e0ff8bd9a"
+    },
+    "sdp_pre_schools-2022-2023": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "School District Pre-School Information, 2022-2023",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_pre_schools/year=2022-2023/sdp_pre_schools.parquet",
+      "version": "2026-12-28",
+      "created": "2026-12-28T00:26:46Z",
+      "odp:source_updated": "2026-09-14T17:05:39Z",
+      "table:row_count": 211,
+      "odp:content_hash": "v2:2073026383359039909488:211",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 7593,
+      "file:checksum": "1220a35be2c4af1729437c04e502ed8cbb1757ef89035d71f12c7aa7df23a58b6dad"
+    },
+    "sdp_pre_schools-2023-2024": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "School District Pre-School Information, 2023-2024",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_pre_schools/year=2023-2024/sdp_pre_schools.parquet",
+      "version": "2026-12-28",
+      "created": "2026-12-28T00:26:46Z",
+      "odp:source_updated": "2026-09-14T17:05:40Z",
+      "table:row_count": 212,
+      "odp:content_hash": "v2:1787103689217220336967:212",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 7815,
+      "file:checksum": "1220df6903204c972facb037148e5a9b1d07ea8bdaa2f7e2aabb3e242ffb7b810778"
+    },
+    "sdp_pre_schools-2024-2025": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "School District Pre-School Information, 2024-2025",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_pre_schools/year=2024-2025/sdp_pre_schools.parquet",
+      "version": "2026-12-28",
+      "created": "2026-12-28T00:26:46Z",
+      "odp:source_updated": "2026-09-14T17:05:40Z",
+      "table:row_count": 212,
+      "odp:content_hash": "v2:2025360710935706363735:212",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 7721,
+      "file:checksum": "1220f3f6fff08f9ed0fc555071231c724cd042231570f327657a5771a62deaff5b3d"
     }
   },
   "partition:scheme": "hive",
@@ -121,5 +266,58 @@
       "bucket": "opendataphilly",
       "region": "us-west-2"
     }
-  }
+  },
+  "version": "2026-12-28",
+  "updated": "2026-12-28T00:26:46Z",
+  "odp:source_updated": "2026-09-14T17:05:40Z",
+  "odp:update_frequency": "yearly, for each school year (July to June)",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/sdp-pre-school-information/",
+  "table:columns": [
+    {
+      "name": "SCHOOL_YEAR",
+      "type": "string"
+    },
+    {
+      "name": "SCHOOL_CODE",
+      "type": "string"
+    },
+    {
+      "name": "SCHOOL_NAME",
+      "type": "string"
+    },
+    {
+      "name": "ADDRESS",
+      "type": "string"
+    },
+    {
+      "name": "ZIP_CODE",
+      "type": "string"
+    },
+    {
+      "name": "CITY",
+      "type": "string"
+    },
+    {
+      "name": "STATE",
+      "type": "string"
+    },
+    {
+      "name": "PHONE_NUMBER",
+      "type": "string"
+    },
+    {
+      "name": "ECE_PROGRAM",
+      "type": "string"
+    },
+    {
+      "name": "GRADE_LEVEL",
+      "type": "string"
+    },
+    {
+      "name": "SCHOOL_LEVEL_DESC",
+      "type": "string"
+    }
+  ],
+  "partition:file_count": 8,
+  "table:row_count": 1611
 }

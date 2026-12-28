@@ -7,7 +7,8 @@
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://schemas.portolan-sdi.org/incubating/partition/v1.0.0/schema.json",
-    "https://stac-extensions.github.io/storage/v2.0.0/schema.json"
+    "https://stac-extensions.github.io/storage/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "School District School Lists",
   "description": "The School District of Philadelphia's master list of the District, Charter and Alternative schools in operation, one list per school year since 2017-2018. Each row is a school, with its codes, names, grades, governance, address and leader.\n\nSource: [School District School Lists](https://opendataphilly.org/datasets/sdp-school-lists/) on OpenDataPhilly.\n\nOne Parquet file per school year. Read every year at once with the glob `s3://opendataphilly/odp-portolan/education/sdp_school_lists/year=*/sdp_school_lists.parquet`.",
@@ -46,8 +47,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-06-03T15:49:07Z",
+          "2026-10-02T19:57:08Z"
         ]
       ]
     }
@@ -102,6 +103,186 @@
       "roles": [
         "documentation"
       ]
+    },
+    "sdp_school_lists-2017-2018": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "School District School Lists, 2017-2018",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_school_lists/year=2017-2018/sdp_school_lists.parquet",
+      "version": "2026-12-28",
+      "created": "2026-12-28T00:26:46Z",
+      "odp:source_updated": "2026-06-03T15:49:07Z",
+      "table:row_count": 327,
+      "odp:content_hash": "v2:3001759973794846306154:327",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 50305,
+      "file:checksum": "12201729b6e1418f999904c3a2b8410ba82dd2d69bfc122452772a2aa96b16519575"
+    },
+    "sdp_school_lists-2018-2019": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "School District School Lists, 2018-2019",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_school_lists/year=2018-2019/sdp_school_lists.parquet",
+      "version": "2026-12-28",
+      "created": "2026-12-28T00:26:46Z",
+      "odp:source_updated": "2026-06-03T15:49:07Z",
+      "table:row_count": 329,
+      "odp:content_hash": "v2:2965281537626335949907:329",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 49504,
+      "file:checksum": "1220d05f1d64a295b45d255e6e837b18bb1d68d2c3884a41f3463cea7f3a3ce61e9f"
+    },
+    "sdp_school_lists-2019-2020": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "School District School Lists, 2019-2020",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_school_lists/year=2019-2020/sdp_school_lists.parquet",
+      "version": "2026-12-28",
+      "created": "2026-12-28T00:26:46Z",
+      "odp:source_updated": "2026-06-03T15:49:08Z",
+      "table:row_count": 329,
+      "odp:content_hash": "v2:3015567077154349365254:329",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 50112,
+      "file:checksum": "12207e7ad84fd6f1eb9ba71c1efcea455ba3d1a26d68b93800f4cb95ba5c7e7fa439"
+    },
+    "sdp_school_lists-2020-2021": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "School District School Lists, 2020-2021",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_school_lists/year=2020-2021/sdp_school_lists.parquet",
+      "version": "2026-12-28",
+      "created": "2026-12-28T00:26:46Z",
+      "odp:source_updated": "2026-06-03T15:49:08Z",
+      "table:row_count": 328,
+      "odp:content_hash": "v2:2966284098706945391717:328",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 50026,
+      "file:checksum": "122099386d541fafe109a00daebca1abcfa33cc7395dbd0b5494e9a93f61fbc6a973"
+    },
+    "sdp_school_lists-2021-2022": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "School District School Lists, 2021-2022",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_school_lists/year=2021-2022/sdp_school_lists.parquet",
+      "version": "2026-12-28",
+      "created": "2026-12-28T00:26:46Z",
+      "odp:source_updated": "2026-06-03T15:49:08Z",
+      "table:row_count": 326,
+      "odp:content_hash": "v2:2896184648436168281209:326",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 50612,
+      "file:checksum": "122035fba56fda212d18d32fcb522757d94a2da11c6c1865be516c40a858c5b19c72"
+    },
+    "sdp_school_lists-2022-2023": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "School District School Lists, 2022-2023",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_school_lists/year=2022-2023/sdp_school_lists.parquet",
+      "version": "2026-12-28",
+      "created": "2026-12-28T00:26:46Z",
+      "odp:source_updated": "2026-06-03T15:49:08Z",
+      "table:row_count": 329,
+      "odp:content_hash": "v2:2979816263887926018523:329",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 50139,
+      "file:checksum": "1220b208b981e5607e4a7c9955898f5e86de32060c22b97c8d32fb51e8147b22dc22"
+    },
+    "sdp_school_lists-2023-2024": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "School District School Lists, 2023-2024",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_school_lists/year=2023-2024/sdp_school_lists.parquet",
+      "version": "2026-12-28",
+      "created": "2026-12-28T00:26:46Z",
+      "odp:source_updated": "2026-06-03T15:49:08Z",
+      "table:row_count": 329,
+      "odp:content_hash": "v2:2998211474825680583008:329",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 48907,
+      "file:checksum": "12208178e36ca2a15e60c8b5d3030f9d513678c082c40bcfe72bfd41993985336679"
+    },
+    "sdp_school_lists-2024-2025": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "School District School Lists, 2024-2025",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_school_lists/year=2024-2025/sdp_school_lists.parquet",
+      "version": "2026-12-28",
+      "created": "2026-12-28T00:26:46Z",
+      "odp:source_updated": "2026-06-03T15:49:08Z",
+      "table:row_count": 332,
+      "odp:content_hash": "v2:3131759663526346463038:332",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 50422,
+      "file:checksum": "1220d583a2048196aa66f67f03e2830cb2bd430b1d46af762b215cedafefe2d7a600"
+    },
+    "sdp_school_lists-2025-2026": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "School District School Lists, 2025-2026",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_school_lists/year=2025-2026/sdp_school_lists.parquet",
+      "version": "2026-12-28",
+      "created": "2026-12-28T00:26:46Z",
+      "odp:source_updated": "2026-06-03T15:49:08Z",
+      "table:row_count": 330,
+      "odp:content_hash": "v2:3029462773075979898912:330",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 45055,
+      "file:checksum": "12206b8eb0b31999b80a0eee93538da14130991df19ec81afeca366798293b06759a"
+    },
+    "sdp_school_lists-2026-2027": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "School District School Lists, 2026-2027",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/education/sdp_school_lists/year=2026-2027/sdp_school_lists.parquet",
+      "version": "2026-12-28",
+      "created": "2026-12-28T00:26:46Z",
+      "odp:source_updated": "2026-10-02T19:57:08Z",
+      "table:row_count": 329,
+      "odp:content_hash": "v2:2966792731120603187877:329",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 45378,
+      "file:checksum": "12205bc29b4d591c0bfb49d7a8732a7beee629530ee7294d962011c45de6e70b2822"
     }
   },
   "partition:scheme": "hive",
@@ -415,5 +596,12 @@
       "type": "string",
       "description": "A variable identifying the year of entry into the Mayor's community schools initiative, if applicable."
     }
-  ]
+  ],
+  "version": "2026-12-28",
+  "updated": "2026-12-28T00:26:46Z",
+  "odp:source_updated": "2026-10-02T19:57:08Z",
+  "odp:update_frequency": "yearly, for each school year (July to June)",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/sdp-school-lists/",
+  "partition:file_count": 10,
+  "table:row_count": 3288
 }
