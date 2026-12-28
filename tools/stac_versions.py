@@ -74,7 +74,8 @@ def raster_facts(path: Path) -> dict:
     with rasterio.open(path) as r:
         bbox = [round(v, 10) for v in transform_bounds(r.crs, "EPSG:4326", *r.bounds)]
         return {"bbox": bbox, "proj:code": f"EPSG:{r.crs.to_epsg()}" if r.crs.to_epsg() else None,
-                "proj:shape": [r.height, r.width]}
+                "proj:shape": [r.height, r.width],
+                "nodata": int(r.nodata) if r.nodata is not None and r.nodata == int(r.nodata) else r.nodata}
 
 
 def parquet_facts(path: Path) -> dict:
@@ -112,12 +113,12 @@ def current_href(public_base: str, folder: str, ext: str = ".parquet") -> str:
     return f"{public_base}/{folder}/{folder.rsplit('/', 1)[-1]}{ext}"
 
 
-def year_href(public_base: str, folder: str, year: str) -> str:
-    return f"{public_base}/{folder}/year={year}/{folder.rsplit('/', 1)[-1]}.parquet"
+def year_href(public_base: str, folder: str, year: str, ext: str = ".parquet") -> str:
+    return f"{public_base}/{folder}/year={year}/{folder.rsplit('/', 1)[-1]}{ext}"
 
 
-def year_path(data_dir: Path, folder: str, year: str) -> Path:
-    return data_dir / folder / f"year={year}" / f"{folder.rsplit('/', 1)[-1]}.parquet"
+def year_path(data_dir: Path, folder: str, year: str, ext: str = ".parquet") -> Path:
+    return data_dir / folder / f"year={year}" / f"{folder.rsplit('/', 1)[-1]}{ext}"
 
 
 def archive_href(public_base: str, folder: str, version: str, year: str | None = None,
@@ -136,6 +137,18 @@ def load(catalog: Path, collection: str) -> dict:
     return json.loads((catalog / rel(catalog, collection) / "collection.json").read_text())
 
 
+def item_path(catalog: Path, collection: str, year: str) -> Path:
+    """The STAC Item of one year of a raster collection, beside that year's COG."""
+    return catalog / rel(catalog, collection) / f"year={year}" / f"{collection}-{year}.json"
+
+
+def item_docs(catalog: Path, collection: str) -> dict[str, dict]:
+    """The Item of each year of a raster collection, by year. Other collections have none."""
+    folder = catalog / rel(catalog, collection)
+    return {p.parent.name[len("year="):]: json.loads(p.read_text())
+            for p in sorted(folder.glob(f"year=*/{collection}-*.json"))}
+
+
 def current(catalog: Path, collection: str) -> dict | None:
     """The current version asset, or None before the first version."""
     asset = load(catalog, collection)["assets"].get(collection, {})
@@ -144,6 +157,9 @@ def current(catalog: Path, collection: str) -> dict | None:
 
 def years(catalog: Path, collection: str) -> dict[str, dict]:
     """The current asset of each year of a yearly collection, by year."""
+    items = item_docs(catalog, collection)
+    if items:
+        return {year: doc["assets"]["data"] for year, doc in items.items()}
     return years_of(load(catalog, collection)["assets"], collection)
 
 
@@ -162,8 +178,8 @@ def versions(catalog: Path, collection: str) -> list[str]:
 
     A yearly collection gives one version label to every year a run changed.
     """
-    assets = load(catalog, collection)["assets"]
-    return sorted({a["version"] for a in assets.values() if "version" in a})
+    docs = [load(catalog, collection), *item_docs(catalog, collection).values()]
+    return sorted({a["version"] for d in docs for a in d["assets"].values() if "version" in a})
 
 
 def next_version(catalog: Path, collection: str, day: str) -> str:
@@ -200,6 +216,8 @@ def add_version(
     ``versions/<its version>.parquet``, with its size and checksum unchanged,
     so a reader can prove the archive holds the bytes that were current.
     """
+    if year and parquet.suffix == ".tif":
+        raise ValueError("a year of a raster collection is an Item. Use add_item_version")
     folder = rel(catalog, collection)
     path = catalog / folder / "collection.json"
     doc = json.loads(path.read_text())
@@ -225,7 +243,8 @@ def add_version(
         "version": version,
         "created": created,
         "odp:source_updated": source_updated,
-        **({k: facts[k] for k in ("proj:code", "proj:shape") if facts.get(k)} if raster
+        **({k: facts[k] for k in ("proj:code", "proj:shape", "nodata")
+            if facts.get(k) is not None} if raster
            else {"table:row_count": facts["rows"]}),
         **({"odp:bbox": facts["bbox"]} if year and facts["bbox"] else {}),
         **extra,
@@ -261,6 +280,83 @@ def add_version(
             doc["extent"]["spatial"]["bbox"] = [facts["bbox"]]
     finish(doc)
     write_json(path, doc)
+
+
+def footprint(path: Path) -> dict:
+    """The outline of the valid pixels of a COG, in WGS84, from its smallest overview."""
+    import rasterio
+    from rasterio.features import shapes
+    from rasterio.warp import transform_geom
+    from shapely import unary_union
+    from shapely.geometry import mapping, shape
+
+    with rasterio.open(path) as r:
+        levels = len(r.overviews(1))
+    with rasterio.open(path, **({"OVERVIEW_LEVEL": levels - 1} if levels else {})) as r:
+        valid = r.dataset_mask()
+        parts = [shape(g) for g, v in shapes(valid, mask=valid > 0, transform=r.transform) if v]
+        most = max(p.area for p in parts)  # leave out specks at the edge
+        outline = unary_union([p for p in parts if p.area > most / 1000]).simplify(abs(r.res[0]))
+        geometry = transform_geom(r.crs, "EPSG:4326", mapping(outline), precision=5)
+    return json.loads(json.dumps(geometry))  # tuples become lists
+
+
+def add_item_version(*, catalog: Path, collection: str, year: str, version: str, cog: Path,
+                     public_base: str, source_updated: str | None, created: str, extra: dict,
+                     source: dict, update_frequency: str, frequency_source: str) -> None:
+    """Make ``cog`` the current file of one year of a raster collection.
+
+    Portolan wants one Item per raster (PTL-COL-004). The Item holds the
+    current file as ``data`` and each earlier file as an ``archive`` asset.
+    ``source`` is the year's entry in sources.json, with the dates of the
+    imagery.
+    """
+    folder = rel(catalog, collection)
+    parent = catalog / folder / "collection.json"
+    doc = json.loads(parent.read_text())
+    path = item_path(catalog, collection, year)
+    facts = raster_facts(cog)
+    if path.exists():
+        item = json.loads(path.read_text())
+        archive_asset(item["assets"], "data", public_base, folder, year, ".tif")
+    else:
+        item = {"type": "Feature", "stac_version": "1.1.0", "stac_extensions": [
+                    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+                    "https://stac-extensions.github.io/projection/v2.0.0/schema.json", VERSION_EXT],
+                "id": f"{collection}-{year}", "collection": doc["id"], "geometry": None, "bbox": None,
+                "properties": {}, "assets": {}, "links": [
+                    {"rel": "root", "href": "../../../catalog.json", "type": "application/json"},
+                    {"rel": "parent", "href": "../collection.json", "type": "application/json"},
+                    {"rel": "collection", "href": "../collection.json", "type": "application/json"}]}
+    item["geometry"], item["bbox"] = footprint(cog), facts["bbox"]
+    item["properties"] = {"title": f"{doc['title']}, {year}", "datetime": None,
+                          "start_datetime": source["start"], "end_datetime": source["end"],
+                          "updated": created, "version": version}
+    item["assets"]["data"] = {
+        "href": year_href(public_base, folder, year, ".tif"), "type": COG,
+        "title": f"{doc['title']}, {year}", "roles": ["data"], "version": version,
+        "created": created, "odp:source_updated": source_updated,
+        **{k: facts[k] for k in ("proj:code", "proj:shape", "nodata") if facts.get(k) is not None},
+        **extra, **file_fields(cog)}
+    path.parent.mkdir(parents=True, exist_ok=True)
+    write_json(path, item)
+
+    items = item_docs(catalog, collection)
+    if VERSION_EXT not in doc["stac_extensions"]:
+        doc["stac_extensions"].append(VERSION_EXT)
+    boxes = [i["bbox"] for i in items.values()]
+    doc["extent"] = {
+        "spatial": {"bbox": [[min(b[0] for b in boxes), min(b[1] for b in boxes),
+                              max(b[2] for b in boxes), max(b[3] for b in boxes)]]},
+        "temporal": {"interval": [[min(i["properties"]["start_datetime"] for i in items.values()),
+                                   max(i["properties"]["end_datetime"] for i in items.values())]]}}
+    doc["links"] = [l for l in doc["links"] if l["rel"] != "item"] + [
+        {"rel": "item", "href": f"./year={y}/{collection}-{y}.json", "type": "application/geo+json",
+         "title": i["properties"]["title"]} for y, i in items.items()]
+    doc.update({"version": version, "updated": created, "odp:source_updated": source_updated,
+                "odp:update_frequency": update_frequency,
+                "odp:update_frequency_source": frequency_source})
+    write_json(parent, doc)
 
 
 def add_archive(*, catalog: Path, collection: str, version: str, parquet: Path,
@@ -394,6 +490,9 @@ def note_bbox(*, catalog: Path, collection: str, year: str, parquet: Path) -> No
 def note_hash(*, catalog: Path, collection: str, key: str, digest: str) -> None:
     """Record the current hash form on an unchanged version, with no new version."""
     path = catalog / rel(catalog, collection) / "collection.json"
+    item = item_path(catalog, collection, key[len(collection) + 1:])
+    if item.exists():
+        path, key = item, "data"
     doc = json.loads(path.read_text())
     if doc["assets"][key].get("odp:content_hash") != digest:
         doc["assets"][key]["odp:content_hash"] = digest

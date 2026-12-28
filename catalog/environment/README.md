@@ -123,5 +123,6 @@ Historic streams and the street tree inventory. The datasets are listed under [E
 | [Impervious Surfaces (2015)](impervious_surfaces_2015/README.md) | `impervious_surfaces_2015` | [AGENTS.md](impervious_surfaces_2015/AGENTS.md) |
 | [PA Soil Survey (Statewide)](pa_soils/README.md) | `pa_soils` | [AGENTS.md](pa_soils/AGENTS.md) |
 | [Land Cover Raster (2008)](land_cover_2008/README.md) | `land_cover_2008` | [AGENTS.md](land_cover_2008/AGENTS.md) |
+| [NLCD Tree Canopy Cover in Pennsylvania](nlcd_tree_canopy/README.md) | `nlcd_tree_canopy` | [AGENTS.md](nlcd_tree_canopy/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

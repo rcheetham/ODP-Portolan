@@ -444,6 +444,8 @@ def refresh_years(ctx: Context, collection: str, probe: arcgis.SourceState,
     entry = ctx.sources["collections"][collection]
     assert_in_sync(ctx, collection)
     folder = stac.rel(ctx.catalog, collection)
+    raster = entry["kind"] == "raster"
+    ext = ".tif" if raster else ".parquet"
     years = stac.years(ctx.catalog, collection)
     mine = state.setdefault(collection, {})
     known = mine.setdefault("years", {})
@@ -457,6 +459,8 @@ def refresh_years(ctx: Context, collection: str, probe: arcgis.SourceState,
         raise RuntimeError(f"{collection}: year(s) {', '.join(unlisted)} are gone from the "
                            "source. Decide by hand what the archive does with them. To "
                            "archive and remove them, list them in retire_years.")
+    if gone and raster:
+        raise RuntimeError(f"{collection}: a raster year cannot retire yet. Keep its entry in files")
     retired = []
     for year in gone:
         archive_current(ctx, collection, years[year], year)
@@ -478,34 +482,44 @@ def refresh_years(ctx: Context, collection: str, probe: arcgis.SourceState,
     for year in sorted(due):
         old = years.get(year)
         with tempfile.TemporaryDirectory(prefix=f"refresh-{collection}-{year}-") as tmp:
-            new = Path(tmp) / f"{collection}.parquet"
+            new = Path(tmp) / f"{collection}{ext}"
             result = extractor.extract(collection, new, ctx.sources, year=year)
             if old and extractor.same_rows(new, result.content_hash, old.get("odp:content_hash")):
                 known[year] = probe.years[year]["edited"] or ctx.stamp
                 stac.note_hash(catalog=ctx.catalog, collection=collection,
                                key=f"{collection}-{year}", digest=result.content_hash)
-                if old.get("odp:bbox") != stac.parquet_facts(new)["bbox"]:
+                if not raster and old.get("odp:bbox") != stac.parquet_facts(new)["bbox"]:
                     # Same rows, so no new version. The bbox can still differ:
                     # a year recorded before odp:bbox, or before the geo bbox was fixed.
                     stac.note_bbox(catalog=ctx.catalog, collection=collection, year=year,
                                    parquet=new)
                 continue
-            have = stac.parquet_facts(new)["columns"]
+            have = None if raster else stac.parquet_facts(new)["columns"]
             if columns and have != columns and not accept and only_added(columns, have):
                 raise ColumnsAdded(collection, year, have)  # the source added a field
             if columns and have != columns:
                 raise RuntimeError(f"{collection}: the columns of {year} differ from the "
                                    "other years; every partition needs one schema")
-            if year == newest:
+            if year == newest and not raster:  # a raster has no style
                 href = stac.year_href(ctx.public_base, folder, year) if old else None
                 problems = check_styles.check(collection, str(new), href, ctx.catalog)
                 if problems:
                     raise StyleError(problems)
             if old:
                 archive_current(ctx, collection, old, year)
-            current = stac.year_path(ctx.data, folder, year)
+            current = stac.year_path(ctx.data, folder, year, ext)
             current.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(new, current)
+        if raster:
+            stac.add_item_version(
+                catalog=ctx.catalog, collection=collection, year=year, version=label, cog=current,
+                public_base=ctx.public_base, source_updated=probe.years[year]["edited"],
+                created=ctx.stamp, extra={"odp:content_hash": result.content_hash},
+                source=entry["files"][year], update_frequency=entry["update_frequency"],
+                frequency_source=entry["frequency_source"])
+            known.pop(year, None)
+            changed.append(year)
+            continue
         pmtiles = None
         if year == newest and entry["kind"] == "layer":
             pmtiles = ctx.data / folder / f"{collection}.pmtiles"

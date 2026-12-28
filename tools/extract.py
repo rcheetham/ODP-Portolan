@@ -221,7 +221,7 @@ def same_rows(path: Path, new_hash: str, stored: str | None) -> bool:
     """Whether the rows at ``path`` match a recorded version's hash."""
     if not stored:
         return False
-    if stored.startswith(HASH_FORMAT):
+    if path.suffix == ".tif" or stored.startswith(HASH_FORMAT):  # a raster's hash is its checksum
         return new_hash == stored
     return content_hash(path, legacy=True) == stored
 
@@ -463,7 +463,9 @@ def make_cog(url: str, workdir: Path, out: Path, entry: dict) -> None:
 
     The COG has 512-pixel tiles, nearest-neighbour overviews and statistics
     in its header, as Portolan requires. A classified raster gets a color
-    table from the ``classes`` of its sources.json entry.
+    table from the ``classes`` of its sources.json entry. A raster of
+    measurements names its ``nodata`` value there, and its overviews average
+    the pixels. See ``stage_measurements``.
     """
     import zipfile
 
@@ -476,7 +478,8 @@ def make_cog(url: str, workdir: Path, out: Path, entry: dict) -> None:
         with zipfile.ZipFile(src) as archive:
             archive.extractall(folder)
         # An ArcInfo grid is a folder that holds hdr.adf. A GeoTIFF is one file.
-        found = [p.parent for p in folder.rglob("hdr.adf")] + sorted(folder.rglob("*.tif"))
+        found = [p.parent for p in folder.rglob("hdr.adf")] + sorted(
+            p for p in folder.rglob("*") if p.suffix.lower() in (".tif", ".tiff"))
         if entry.get("member"):
             found = [p for p in found if p.name == entry["member"]]
         if len(found) != 1:
@@ -496,9 +499,55 @@ def make_cog(url: str, workdir: Path, out: Path, entry: dict) -> None:
                 w.write_colormap(1, {v: tuple(int(h[i:i + 2], 16) for i in (0, 2, 4)) + (255,)
                                      for v, h in colors.items()})
             src = staged
+    if "nodata" in entry and not colors:
+        src = stage_measurements(src, workdir, entry["nodata"], entry.get("overview_skip", []))
     rio_copy(src, out, driver="COG", BLOCKSIZE=512, COMPRESS="DEFLATE", PREDICTOR=2,
              OVERVIEW_RESAMPLING="NEAREST" if colors else "AVERAGE",
              STATISTICS="YES", BIGTIFF="IF_SAFER", NUM_THREADS="ALL_CPUS")
+
+
+def stage_measurements(src: Path, workdir: Path, nodata: int, skip: list[int]) -> Path:
+    """A copy of a one-band raster with ``nodata`` set and averaged overviews.
+
+    Each pixel keeps its value. ``skip`` lists codes that are not measurements,
+    such as 254 for an area that the producer did not process. An average must
+    not include them, so the overviews come from a second copy that has nodata
+    in their place. That copy has no color table, because GDAL averages the
+    colors of a band that has one. The COG driver then uses the overviews of
+    the first copy's ``.ovr`` file.
+    """
+    import numpy as np
+    import rasterio
+    from rasterio.enums import Resampling
+
+    staged, masked = workdir / "staged.tif", workdir / "masked.tif"
+    with rasterio.open(src) as raster:
+        if raster.count != 1:
+            raise RuntimeError(f"{src.name}: nodata needs a single-band raster")
+        shape = {"driver": "GTiff", "width": raster.width, "height": raster.height, "count": 1,
+                 "dtype": raster.dtypes[0], "crs": raster.crs, "transform": raster.transform,
+                 "nodata": nodata, "tiled": True, "blockxsize": 512, "blockysize": 512,
+                 "compress": "DEFLATE", "BIGTIFF": "IF_SAFER"}
+        with rasterio.open(staged, "w", **shape) as a, rasterio.open(masked, "w", **shape) as b:
+            try:
+                a.write_colormap(1, raster.colormap(1))
+            except ValueError:
+                pass  # the source has no color table
+            for _, window in a.block_windows(1):
+                pixels = raster.read(1, window=window)
+                a.write(pixels, 1, window=window)
+                b.write(np.where(np.isin(pixels, skip), nodata, pixels).astype(pixels.dtype),
+                        1, window=window)
+        factors, size = [], max(raster.width, raster.height)
+        while size > 512:
+            factors.append(2 ** (len(factors) + 1))
+            size /= 2
+    if factors:
+        with rasterio.Env(TIFF_USE_OVR=True, COMPRESS_OVERVIEW="DEFLATE"), \
+                rasterio.open(masked, "r+") as b:
+            b.build_overviews(factors, Resampling.average)
+        masked.with_name("masked.tif.ovr").rename(staged.with_name("staged.tif.ovr"))
+    return staged
 
 
 def drop_columns(path: Path, names: list[str]) -> None:
@@ -522,6 +571,9 @@ def extract(collection: str, out: Path, sources: dict | None = None,
     if year and entry.get("source") == "file":  # one file per year, so no count to compare
         out.parent.mkdir(parents=True, exist_ok=True)
         with tempfile.TemporaryDirectory(prefix=f"extract-{collection}-") as tmp:
+            if entry["kind"] == "raster":
+                make_cog(entry["files"][year]["url"], Path(tmp), out, entry)
+                return ExtractResult(0, 0, 0, multihash(out))
             download_year(entry, year, Path(tmp), out)
         return ExtractResult(row_count(out), 0, 0, content_hash(out))
     url = layer_url(sources, collection)

@@ -510,6 +510,7 @@ below are tables with no geometry and no PMTiles.
 | `sdp_pre_schools` | `education/sdp_pre_schools` | None | Which sites offered District pre-kindergarten in a school year, and where? |
 | `sdp_enrollment_by_school` | `education/sdp_enrollment_by_school` | None | How many students were enrolled in each school and grade, and what are their demographics? |
 | `sdp_enrollment_by_district` | `education/sdp_enrollment_by_district` | None | How many students were enrolled across the District and each sector, by grade, and what are their demographics? |
+| `nlcd_tree_canopy` | `environment/nlcd_tree_canopy` | Raster | What percent of each 30-meter pixel in Pennsylvania was under tree canopy, by year from 2011 to 2021? |
 
 A collection's files sit under its path: `<path>/<collection>.parquet`.
 

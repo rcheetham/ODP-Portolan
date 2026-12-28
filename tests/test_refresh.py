@@ -727,6 +727,69 @@ if find_spec("rasterio"):  # the refresh installs it. CI does not.
         assert "table:row_count" not in a and "table:columns" not in doc, doc
         assert -76 < doc["extent"]["spatial"]["bbox"][0][0] < -74, doc["extent"]
 
+    # One raster per year. No average includes a code or nodata, and every pixel keeps its value.
+    with tempfile.TemporaryDirectory() as d:
+        tmp = Path(d)
+        src = tmp / "src.tiff"
+        pixels = np.full((1200, 1200), 40, dtype="uint8")
+        pixels[:, 600:] = 255
+        pixels[::2, :600] = 60
+        pixels[1::2, 1:600:2] = 254
+        with rasterio.open(src, "w", driver="GTiff", width=1200, height=1200, count=1, dtype="uint8",
+                           crs="EPSG:5070", transform=from_origin(1700000, 2050000, 30, 30)) as w:
+            w.write(pixels, 1)
+        extractor.fetch = lambda url, wd: src
+        entry = {"kind": "raster", "source": "file", "mode": "yearly", "nodata": 255, "overview_skip": [254],
+                 "files": {y: {"url": "x", "start": f"{y}-06-01T00:00:00Z", "end": f"{y}-09-01T00:00:00Z"}
+                           for y in ("2020", "2021")}}
+        cat = tmp / "catalog" / "environment" / "tc"
+        cat.mkdir(parents=True)
+        (cat / "collection.json").write_text(json.dumps({
+            "id": "tc", "title": "TC", "stac_extensions": [], "links": [], "assets": {},
+            "extent": {"spatial": {"bbox": [[0, 0, 1, 1]]}, "temporal": {"interval": [[None, None]]}}}))
+        ctx = refresh.Context({"public_base": "https://b", "publish_dir": str(tmp / "catalog"),
+                               "data_dir": str(tmp / "data")}, {"collections": {"tc": {
+                                   **entry, "update_frequency": "x", "frequency_source": "x"}}},
+                              datetime(2026, 1, 2, tzinfo=timezone.utc))
+        probe = arcgis.SourceState("tc", "x", "2023-01-01T00:00:00Z", None,
+                                   {y: {"count": None, "edited": "2023-01-01T00:00:00Z"} for y in entry["files"]})
+        in_sync, refresh.assert_in_sync = refresh.assert_in_sync, lambda *a: None
+        detail = refresh.refresh_years(ctx, "tc", probe, {})
+        check(detail == "version 2026-01-02: 2020, 2021", f"both years of a raster are recorded: {detail}")
+        cog = tmp / "data" / "environment" / "tc" / "year=2021" / "tc.tif"
+        with rasterio.open(cog) as r:
+            check((r.read(1) == pixels).all() and r.nodata == 255, "a year's COG keeps every pixel")
+        with rasterio.open(cog, OVERVIEW_LEVEL=0) as r:
+            seen = set(np.unique(r.read(1)).tolist())
+        check(seen == {53, 255}, f"an overview averages 60, 60 and 40, without 254: {seen}")
+        doc = json.loads((cat / "collection.json").read_text())
+        check([l["href"] for l in doc["links"]] == ["./year=2020/tc-2020.json", "./year=2021/tc-2021.json"]
+              and not doc["assets"], f"one Item per raster, and no collection asset: {doc}")
+        check(doc["extent"]["temporal"]["interval"] == [["2020-06-01T00:00:00Z", "2021-09-01T00:00:00Z"]],
+              f"the extent spans the imagery dates: {doc['extent']}")
+        a = json.loads((cat / "year=2021" / "tc-2021.json").read_text())["assets"]["data"]
+        check(a["href"] == "https://b/environment/tc/year=2021/tc.tif" and a["nodata"] == 255
+              and "table:row_count" not in a, f"a raster year asset: {a}")
+        ctx.force = True
+        again = refresh.refresh_years(ctx, "tc", probe, {})
+        check(again == "rows unchanged in 2020, 2021", f"a forced run of the same raster: {again}")
+        ctx.force = False
+        ctx.now, ctx.stamp = datetime(2026, 2, 2, tzinfo=timezone.utc), "2026-02-02T00:00:00Z"
+        pixels[0, 0] = 77
+        with rasterio.open(src, "r+") as w:
+            w.write(pixels, 1)
+        real, refresh.archive_current = refresh.archive_current, lambda *a, **k: None
+        probe.years["2021"]["edited"] = "2026-02-01T00:00:00Z"
+        detail = refresh.refresh_years(ctx, "tc", probe, {})
+        refresh.archive_current = real
+        item = json.loads((cat / "year=2021" / "tc-2021.json").read_text())
+        old = item["assets"].get("version-2021-2026-01-02", {})
+        check(detail == "version 2026-02-02: 2021" and old.get("roles") == ["archive"]
+              and old["href"] == "https://b/environment/tc/versions/2021/2026-01-02.tif",
+              f"a changed raster year archives its outgoing file: {detail} {list(item['assets'])}")
+        check(stac.versions(tmp / "catalog", "tc") == ["2026-01-02", "2026-02-02"], "Items hold the versions")
+        refresh.assert_in_sync = in_sync
+
 # A GTFS release replaces every table at once, and the release before it is archived whole.
 with tempfile.TemporaryDirectory() as d:
     tmp = Path(d)

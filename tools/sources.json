@@ -2025,6 +2025,75 @@
       "frequency_source": "https://opendataphilly.org/datasets/neighborhood-resources/",
       "min_days": 7
     },
+    "nlcd_tree_canopy": {
+      "kind": "raster",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pa-usgs-nlcd-tree-canopy-cover/",
+      "min_days": 30,
+      "source": "file",
+      "mode": "yearly",
+      "files": {
+        "2021": {
+          "url": "https://www.pasda.psu.edu/download/mrlc/TREE_CANOPY_COVER/NLCD_2021_Tree_Canopy_Cover_PA_v2021-4.zip",
+          "start": "2021-06-01T00:00:00Z",
+          "end": "2021-09-01T00:00:00Z"
+        },
+        "2020": {
+          "url": "https://www.pasda.psu.edu/download/mrlc/TREE_CANOPY_COVER/NLCD_2020_Tree_Canopy_Cover_PA_v2021-4.zip",
+          "start": "2020-06-01T00:00:00Z",
+          "end": "2020-09-01T00:00:00Z"
+        },
+        "2019": {
+          "url": "https://www.pasda.psu.edu/download/mrlc/TREE_CANOPY_COVER/NLCD_2019_Tree_Canopy_Cover_PA_v2021-4.zip",
+          "start": "2019-06-01T00:00:00Z",
+          "end": "2019-09-01T00:00:00Z"
+        },
+        "2018": {
+          "url": "https://www.pasda.psu.edu/download/mrlc/TREE_CANOPY_COVER/NLCD_2018_Tree_Canopy_Cover_PA_v2021-4.zip",
+          "start": "2018-06-01T00:00:00Z",
+          "end": "2018-09-01T00:00:00Z"
+        },
+        "2017": {
+          "url": "https://www.pasda.psu.edu/download/mrlc/TREE_CANOPY_COVER/NLCD_2017_Tree_Canopy_Cover_PA_v2021-4.zip",
+          "start": "2017-06-01T00:00:00Z",
+          "end": "2017-09-01T00:00:00Z"
+        },
+        "2016": {
+          "url": "https://www.pasda.psu.edu/download/mrlc/TREE_CANOPY_COVER/NLCD_2016_Tree_Canopy_Cover_PA_v2021-4.zip",
+          "start": "2016-06-01T00:00:00Z",
+          "end": "2016-09-01T00:00:00Z"
+        },
+        "2015": {
+          "url": "https://www.pasda.psu.edu/download/mrlc/TREE_CANOPY_COVER/NLCD_2015_Tree_Canopy_Cover_PA_v2021-4.zip",
+          "start": "2015-06-01T00:00:00Z",
+          "end": "2015-09-01T00:00:00Z"
+        },
+        "2014": {
+          "url": "https://www.pasda.psu.edu/download/mrlc/TREE_CANOPY_COVER/NLCD_2014_Tree_Canopy_Cover_PA_v2021-4.zip",
+          "start": "2014-06-01T00:00:00Z",
+          "end": "2014-09-01T00:00:00Z"
+        },
+        "2013": {
+          "url": "https://www.pasda.psu.edu/download/mrlc/TREE_CANOPY_COVER/NLCD_2013_Tree_Canopy_Cover_PA_v2021-4.zip",
+          "start": "2013-06-01T00:00:00Z",
+          "end": "2013-09-01T00:00:00Z"
+        },
+        "2012": {
+          "url": "https://www.pasda.psu.edu/download/mrlc/TREE_CANOPY_COVER/NLCD_2012_Tree_Canopy_Cover_PA_v2021-4.zip",
+          "start": "2012-06-01T00:00:00Z",
+          "end": "2012-09-01T00:00:00Z"
+        },
+        "2011": {
+          "url": "https://www.pasda.psu.edu/download/mrlc/TREE_CANOPY_COVER/NLCD_2011_Tree_Canopy_Cover_PA_v2021-4.zip",
+          "start": "2011-06-01T00:00:00Z",
+          "end": "2011-09-01T00:00:00Z"
+        }
+      },
+      "nodata": 255,
+      "overview_skip": [
+        254
+      ]
+    },
     "no_thru_trucks": {
       "service": "No_thru_Trucks",
       "kind": "layer",

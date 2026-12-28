@@ -32,7 +32,7 @@ def keys(path: Path = LIST) -> list[str]:
 
 def refusals(wanted: list[str], catalog: Path) -> list[str]:
     """Each key the script must not delete, with the reason."""
-    linked = "\n".join(p.read_text(encoding="utf-8") for p in catalog.glob("**/collection.json"))
+    linked = "\n".join(p.read_text(encoding="utf-8") for p in catalog.glob("**/*.json"))
     folders = [k for k in wanted if k.endswith("/")]
     files = [k for k in wanted if not k.endswith("/")]
     bad = [f"{k}: not under a versions/ folder" for k in files if "/versions/" not in f"/{k}"]

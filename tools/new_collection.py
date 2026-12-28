@@ -44,6 +44,10 @@ and ``geometry`` ("polygon", "line" or "point") for a layer. Optional keys:
                    {"2025-2026": {"url": ..., "sheet": ..., "lacks": [...], "set": {...}}}.
                    ``service`` is then the newest URL. See ``download_year`` in tools/extract.py
     columns        for a yearly file table, {column: DuckDB type}. Every year has these columns
+    nodata         for a raster of measurements, the value outside the data. Its overviews
+                   then average the pixels
+    overview_skip  for a raster of measurements, [codes] that no average may include
+    value_note     for a raster of measurements, the AGENTS.md text on its values
     rename         for a yearly file table, {source column: column}
     processing     more sentences for the README Processing Notes
     example_year   for a yearly table, the year the AGENTS.md example reads (default 2025)
@@ -177,7 +181,7 @@ def collection(s: dict, topic_title: str, default_org: str) -> dict:
         "assets": {cid: {"href": f"{BASE}/{folder}/{cid}.parquet", "type": "application/vnd.apache.parquet",
                          "title": s["title"], "roles": ["data"]}},
     }
-    if s.get("mode") == "yearly":
+    if s.get("mode") == "yearly" and s["kind"] != "raster":
         glob = f"{S3_PREFIX}/{folder}/year=*/{cid}.parquet"
         del doc["assets"][cid]
         doc["stac_extensions"] += [PARTITION_EXT, STORAGE_EXT]
@@ -209,6 +213,14 @@ def collection(s: dict, topic_title: str, default_org: str) -> dict:
                                f"`{BASE}/{folder}/<table>.parquet`. A new release replaces every table at once.")
     if s["kind"] == "raster":
         doc["stac_extensions"] = [e for e in doc["stac_extensions"] if "/table/" not in e] + RASTER_EXT
+        if not s.get("classes"):
+            doc["stac_extensions"] = [e for e in doc["stac_extensions"] if "/classification/" not in e]
+    if s["kind"] == "raster" and s.get("files"):
+        # The first refresh adds one Item per year.
+        del doc["assets"][cid]
+        doc["item_assets"] = {"data": {"type": COG, "title": s["title"], "roles": ["data"], "nodata": s["nodata"]}}
+        doc["description"] += (f"\n\nOne Cloud Optimized GeoTIFF per year, at `{BASE}/{folder}/year=<YYYY>/{cid}.tif`.")
+    elif s["kind"] == "raster":
         doc["assets"][cid] = {"href": f"{BASE}/{folder}/{cid}.tif", "type": COG, "title": s["title"],
                               "roles": ["data"], **({"nodata": s["nodata"]} if "nodata" in s else {}),
                               **({"classification:classes": s["classes"]} if s.get("classes") else {})}
@@ -222,6 +234,11 @@ def versions_md(s: dict) -> str:
                 "`collection.json` names the release in `version`.\n"
                 "- A new release replaces every table at once. The tables and the zip of each earlier release stay "
                 "together at `versions/<version>/` and never change.")
+    if s["kind"] == "raster" and s.get("files"):
+        return (f"- `year=<YYYY>/{s['id']}.tif` holds one year, as a Cloud Optimized GeoTIFF.\n"
+                "- The refresh reads a year again only when its source file changed. The outgoing "
+                "file of that year stays at `versions/<YYYY>/<version>.tif` and never changes. "
+                "The Item of the year lists every version with its dates and checksum.")
     if s["kind"] == "raster":
         return (f"- `{s['id']}.tif` is the current Cloud Optimized GeoTIFF. `collection.json` names its version in `version`.\n"
                 "- Each earlier version stays at `versions/<version>.tif` and never changes. "
@@ -256,10 +273,16 @@ def readme(s: dict) -> str:
     if s.get("files"):
         origin = f"file that the publisher posts for each school year. The [source page]({s['source_page']}) links them"
     if s["kind"] == "raster":
-        origin = f"{file_kind(s['service'], 'raster')} at {s['service']}"
+        origin = (f"{file_kind(s['service'], 'raster')} that the publisher posts for each year. "
+                  f"The [source page]({s['source_page']}) links them" if s.get("files")
+                  else f"{file_kind(s['service'], 'raster')} at {s['service']}")
     steps = (" It writes a Cloud Optimized GeoTIFF with 512-pixel tiles, nearest-neighbour overviews, "
              "embedded statistics and a color table, in the source's own projection.") if s["kind"] == "raster" else (" It reprojects the geometry to longitude and latitude (CRS84), repairs invalid geometries, "
              "sorts the rows along a Hilbert curve, and builds vector tiles.") if s["kind"] == "layer" else ""
+    if s["kind"] == "raster" and "nodata" in s:
+        steps = (" It writes a Cloud Optimized GeoTIFF with 512-pixel tiles and embedded statistics, in "
+                 "the source's own projection. Each pixel keeps its value. An overview pixel is the "
+                 "average of the pixels below it.")
     if s.get("mode") == "gtfs":
         origin = f"GTFS feed at {s['service']}" + (f", inner zip `{s['member']}`" if s.get("member") else "")
         steps = (" It writes each file of the feed to Parquet with every column and row. `stops` and `shapes` "
@@ -279,7 +302,7 @@ Source: [{name}]({s['source_page']}) on OpenDataPhilly. OpenDataPhilly lists it 
 
 {versions_md(s)}
 
-{"`collection.json` lists the classes in `classification:classes`." if s["kind"] == "raster" else "`collection.json` lists the columns of each table in the `table:columns` of its asset." if s.get("mode") == "gtfs" else "`collection.json` lists the columns in `table:columns`."} [AGENTS.md](AGENTS.md) describes them and gives queries.
+{("`collection.json` lists the classes in `classification:classes`." if s.get("classes") else "`collection.json` links one STAC Item per year.") if s["kind"] == "raster" else "`collection.json` lists the columns of each table in the `table:columns` of its asset." if s.get("mode") == "gtfs" else "`collection.json` lists the columns in `table:columns`."} [AGENTS.md](AGENTS.md) describes them and gives queries.
 
 ## Processing Notes
 
@@ -296,12 +319,12 @@ The scheduled refresh extracts each version from the {origin}.{steps}
 
 
 def agents(s: dict) -> str:
+    if s["kind"] == "raster":
+        return agents_raster_years(s) if s.get("files") else agents_raster(s)
     if s.get("mode") == "gtfs":
         return agents_gtfs(s)
     if s.get("mode") == "yearly":
         return agents_yearly(s)
-    if s["kind"] == "raster":
-        return agents_raster(s)
     url = f"{BASE}/{s['topic']}/{s['id']}/{s['id']}.parquet"
     if s["kind"] == "layer":
         load = "INSTALL spatial; LOAD spatial;\n"
@@ -430,6 +453,51 @@ The raster stays in the source's projection. `collection.json` names it in
 `versions/<version>.tif` and never changes. `collection.json` lists every
 version with its checksum. The catalog checks the source daily and records a
 new version only when the file changed. See "Versions" in the [catalog guide](../../AGENTS.md).
+"""
+
+
+def agents_raster_years(s: dict) -> str:
+    folder, cid = f"{s['topic']}/{s['id']}", s["id"]
+    years = sorted(s["files"])
+    return f"""# AGENTS.md — {s['title']}
+
+Guidance for AI agents and LLMs working with this collection.
+
+## Overview
+
+{s['description']}
+
+## Accessing the data
+
+There is one Cloud Optimized GeoTIFF per year, at `year=<YYYY>/{cid}.tif`, for
+{years[0]} to {years[-1]}. GDAL, rasterio and QGIS read it over HTTPS with range
+requests, so a reader fetches only the tiles it needs:
+
+```python
+import rasterio
+
+url = "{BASE}/{folder}/year={years[-1]}/{cid}.tif"
+with rasterio.open(url) as r:
+    print(r.crs, r.res, r.nodata)
+    overview = r.read(1, out_shape=(r.height // 16, r.width // 16), masked=True)
+```
+
+The rasters stay in the source's projection. Each year has a STAC Item beside
+its file, at `year=<YYYY>/{cid}-<YYYY>.json`. The Item gives the dates of the
+imagery, the outline of the data, and the projection in `proj:code`.
+
+## Pixel values
+
+{s['value_note']}
+
+## Versions
+
+Each year is versioned on its own. A refresh reads a year again only when its
+source file changed, and keeps the outgoing file of that year at
+`versions/<YYYY>/<version>.tif`. The Item of the year lists the current file as
+the asset `data`, and each earlier file as an `archive` asset. The catalog
+checks the source daily and records a new version at most every {s['min_days']} days.
+See "Versions" in the [catalog guide](../../AGENTS.md).
 """
 
 
@@ -612,10 +680,12 @@ def check(spec: list[dict], sources: dict) -> None:
             missing.append("kind layer and geometry line (a GTFS collection tiles its shapes)")
         by_file = s.get("mode") == "yearly" and s.get("source") == "file"
         if by_file:
-            missing += [k for k in ("files", "columns") if not s.get(k)]
+            need = ("files", "nodata", "value_note") if s.get("kind") == "raster" else ("files", "columns")
+            missing += [k for k in need if k not in s]
         if s.get("mode") == "yearly" and not by_file and not s.get("date_col"):
             missing.append("date_col (yearly needs a date_col)")
-        if s.get("mode") == "yearly" and s.get("source") != "carto" and s.get("kind") != "table":
+        if s.get("mode") == "yearly" and s.get("source") != "carto" and s.get("kind") != "table" \
+                and not (by_file and s.get("kind") == "raster"):
             missing.append("kind table (an ArcGIS yearly collection must be a table)")
         if missing:
             sys.exit(f"{s.get('id', '?')}: missing {', '.join(missing)}")
@@ -666,7 +736,7 @@ def main() -> int:
             entry.update(source="file", **({} if s.get("files") else {"url": url}))
         for key in ("edit_col", "mode", "date_col", "layer", "geojson", "jkan_match",
                     "crs", "member", "sheet", "envelope", "server", "classes", "thumbnail",
-                    "files", "columns", "rename"):
+                    "files", "columns", "rename", "nodata", "overview_skip"):
             if key in s:
                 entry[key] = s[key]
         sources["collections"][s["id"]] = entry

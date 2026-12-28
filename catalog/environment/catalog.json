@@ -745,6 +745,12 @@
       "href": "./land_cover_2008/collection.json",
       "type": "application/json",
       "title": "Land Cover Raster (2008)"
+    },
+    {
+      "rel": "child",
+      "href": "./nlcd_tree_canopy/collection.json",
+      "type": "application/json",
+      "title": "NLCD Tree Canopy Cover in Pennsylvania"
     }
   ],
   "updated": "2026-12-28T17:33:53Z"

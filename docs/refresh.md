@@ -136,6 +136,27 @@ SELECT year, count(*) FROM read_parquet(
   hive_partitioning = true) GROUP BY year;
 ```
 
+### Yearly rasters
+
+A raster collection can also have one file per year. Its entry has
+`kind: raster`, `mode: yearly` and `files`, as `{year: {"url": ...}}`. Each
+year is one COG at `year=<YYYY>/<coll>.tif`, and its archives are at
+`versions/<YYYY>/<version>.tif`.
+
+Portolan wants one STAC Item per raster (PTL-COL-004). The Item of a year is
+at `year=<YYYY>/<coll>-<YYYY>.json` in `catalog/`, and it holds the version
+records of that year. Each year in `files` also has `start` and `end`, the
+dates of the imagery. The Item and the collection extent use them.
+
+A raster of measurements, such as percent canopy, sets two more keys:
+
+- `nodata` is the value outside the data. Every overview pixel is then the
+  average of the pixels below it.
+- `overview_skip` lists codes that are not measurements. The full resolution
+  keeps them. No average includes them.
+
+To add a year, add its URL and dates to `files`.
+
 ## What a run does
 
 The workflow starts at 07:00 UTC every day. The observed source edits fall

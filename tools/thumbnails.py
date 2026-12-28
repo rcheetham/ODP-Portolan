@@ -43,7 +43,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from stac_versions import file_fields, newest_data, rel, write_json  # noqa: E402
+from stac_versions import file_fields, newest_data, rel, write_json, years  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 CATALOG = ROOT / "catalog"
@@ -268,6 +268,12 @@ def render(collection: str, entry: dict, staged: Path | None, server: str,
     return how
 
 
+def raster_asset(doc: dict, collection: str) -> dict:
+    """The current COG asset, or the newest year's in a collection with one COG per year."""
+    held = years(CATALOG, collection)
+    return held[max(held)] if held else newest_data(doc, collection)
+
+
 def render_raster(collection: str, staged: Path | None) -> str:
     """Draw a COG's color table on white, over a 3:2 frame around the full raster."""
     import numpy as np
@@ -278,8 +284,9 @@ def render_raster(collection: str, staged: Path | None) -> str:
     folder = rel(CATALOG, collection)
     coll_dir = CATALOG / folder
     doc = json.loads((coll_dir / "collection.json").read_text(encoding="utf-8"))
-    local = staged / folder / f"{collection}.tif" if staged else None
-    src = str(local) if local and local.exists() else "/vsicurl/" + doc["assets"][collection]["href"]
+    href = raster_asset(doc, collection)["href"]
+    local = staged / folder / href.split(f"/{folder}/", 1)[1] if staged else None
+    src = str(local) if local and local.exists() else "/vsicurl/" + href
     height = round(SIZE / TARGET_ASPECT)
     with rasterio.open(src) as r:
         w = max(r.width, round(r.height * TARGET_ASPECT))
@@ -291,7 +298,7 @@ def render_raster(collection: str, staged: Path | None) -> str:
         table = r.colormap(1)
     rgb = np.full((3, height, SIZE), 255, dtype=np.uint8)
     for value, color in table.items():
-        if value != fill:
+        if value != fill and color[:3] != (0, 0, 0):  # black marks a code, not a class or measure
             rgb[:, band == value] = np.array(color[:3], dtype=np.uint8)[:, None]
     if (rgb == 255).all():
         raise RuntimeError(f"{collection}: the frame holds no classified pixels")
@@ -313,8 +320,8 @@ def needs_thumbnail(collection: str) -> bool:
     coll_dir = CATALOG / rel(CATALOG, collection)
     doc = json.loads((coll_dir / "collection.json").read_text(encoding="utf-8"))
     asset = doc["assets"].get("thumbnail")
-    has_tiles = any(l["rel"] == "pmtiles" for l in doc["links"]) or doc["assets"].get(collection, {}).get("type", "").startswith("image/tiff")
-    has_data = "version" in newest_data(doc, collection)
+    has_tiles = any(l["rel"] == "pmtiles" for l in doc["links"]) or raster_asset(doc, collection).get("type", "").startswith("image/tiff")
+    has_data = "version" in raster_asset(doc, collection)
     return has_tiles and has_data and (asset is None or not (coll_dir / asset["href"]).exists())
 
 
