@@ -273,6 +273,10 @@
     "checked": "2026-12-28T17:33:53Z",
     "source_updated": "2026-12-28T17:37:28Z"
   },
+  "nlcd_tree_canopy": {
+    "checked": "2026-12-28T19:34:22Z",
+    "years": {}
+  },
   "oeo_registry": {
     "checked": "2026-12-28T17:33:53Z",
     "source_updated": "2026-12-28T17:37:36Z"

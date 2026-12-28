@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "NLCD Tree Canopy Cover in Pennsylvania",
   "description": "Percent tree canopy cover for Pennsylvania from the National Land Cover Database (NLCD), one raster per year from 2011 to 2021 (version v2021-4). Each pixel is 30 meters square and holds the percent of its area under tree canopy. The USDA Forest Service produced the data, and PASDA clipped it to a rectangle around the state, so it also covers parts of the neighboring states.\n\nSource: [NLCD Tree Canopy Cover in Pennsylvania](https://opendataphilly.org/datasets/pa-usgs-nlcd-tree-canopy-cover/) on OpenDataPhilly.\n\nOne Cloud Optimized GeoTIFF per year, at `https://data.source.coop/opendataphilly/odp-portolan/environment/nlcd_tree_canopy/year=<YYYY>/nlcd_tree_canopy.tif`.",
@@ -35,18 +36,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -81.272956947,
+          38.7324105491,
+          -73.6914133244,
+          43.2568867153
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2011-06-01T00:00:00Z",
+          "2021-09-01T00:00:00Z"
         ]
       ]
     }
@@ -92,6 +93,72 @@
       "href": "https://opendataphilly.org/datasets/pa-usgs-nlcd-tree-canopy-cover/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "item",
+      "href": "./year=2011/nlcd_tree_canopy-2011.json",
+      "type": "application/geo+json",
+      "title": "NLCD Tree Canopy Cover in Pennsylvania, 2011"
+    },
+    {
+      "rel": "item",
+      "href": "./year=2012/nlcd_tree_canopy-2012.json",
+      "type": "application/geo+json",
+      "title": "NLCD Tree Canopy Cover in Pennsylvania, 2012"
+    },
+    {
+      "rel": "item",
+      "href": "./year=2013/nlcd_tree_canopy-2013.json",
+      "type": "application/geo+json",
+      "title": "NLCD Tree Canopy Cover in Pennsylvania, 2013"
+    },
+    {
+      "rel": "item",
+      "href": "./year=2014/nlcd_tree_canopy-2014.json",
+      "type": "application/geo+json",
+      "title": "NLCD Tree Canopy Cover in Pennsylvania, 2014"
+    },
+    {
+      "rel": "item",
+      "href": "./year=2015/nlcd_tree_canopy-2015.json",
+      "type": "application/geo+json",
+      "title": "NLCD Tree Canopy Cover in Pennsylvania, 2015"
+    },
+    {
+      "rel": "item",
+      "href": "./year=2016/nlcd_tree_canopy-2016.json",
+      "type": "application/geo+json",
+      "title": "NLCD Tree Canopy Cover in Pennsylvania, 2016"
+    },
+    {
+      "rel": "item",
+      "href": "./year=2017/nlcd_tree_canopy-2017.json",
+      "type": "application/geo+json",
+      "title": "NLCD Tree Canopy Cover in Pennsylvania, 2017"
+    },
+    {
+      "rel": "item",
+      "href": "./year=2018/nlcd_tree_canopy-2018.json",
+      "type": "application/geo+json",
+      "title": "NLCD Tree Canopy Cover in Pennsylvania, 2018"
+    },
+    {
+      "rel": "item",
+      "href": "./year=2019/nlcd_tree_canopy-2019.json",
+      "type": "application/geo+json",
+      "title": "NLCD Tree Canopy Cover in Pennsylvania, 2019"
+    },
+    {
+      "rel": "item",
+      "href": "./year=2020/nlcd_tree_canopy-2020.json",
+      "type": "application/geo+json",
+      "title": "NLCD Tree Canopy Cover in Pennsylvania, 2020"
+    },
+    {
+      "rel": "item",
+      "href": "./year=2021/nlcd_tree_canopy-2021.json",
+      "type": "application/geo+json",
+      "title": "NLCD Tree Canopy Cover in Pennsylvania, 2021"
     }
   ],
   "assets": {
@@ -101,6 +168,16 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./nlcd_tree_canopy.thumb.png",
+      "type": "image/png",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 1462362,
+      "file:checksum": "122021c52f96851dd38ea1a6e9884b760f8a17f9f20a980356f72fe74cd6c66b689b",
+      "title": "NLCD Tree Canopy Cover in Pennsylvania thumbnail"
     }
   },
   "item_assets": {
@@ -112,5 +189,10 @@
       ],
       "nodata": 255
     }
-  }
+  },
+  "version": "2026-12-28",
+  "updated": "2026-12-28T19:34:22Z",
+  "odp:source_updated": "2023-07-21T19:13:38Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pa-usgs-nlcd-tree-canopy-cover/"
 }

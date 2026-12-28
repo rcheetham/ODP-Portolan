@@ -1,0 +1,175 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
+  ],
+  "id": "nlcd_tree_canopy-2019",
+  "collection": "nlcd_tree_canopy",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -79.09861,
+          43.08232
+        ],
+        [
+          -79.0837,
+          43.0456
+        ],
+        [
+          -79.03718,
+          43.03952
+        ],
+        [
+          -79.05392,
+          42.97214
+        ],
+        [
+          -78.92298,
+          42.92015
+        ],
+        [
+          -78.944,
+          42.83597
+        ],
+        [
+          -78.99874,
+          42.8084
+        ],
+        [
+          -79.0451,
+          42.81449
+        ],
+        [
+          -79.10394,
+          42.77005
+        ],
+        [
+          -79.25534,
+          42.73763
+        ],
+        [
+          -79.34123,
+          42.67924
+        ],
+        [
+          -79.49232,
+          42.64655
+        ],
+        [
+          -79.55073,
+          42.60191
+        ],
+        [
+          -79.70156,
+          42.56898
+        ],
+        [
+          -79.78686,
+          42.51032
+        ],
+        [
+          -79.83309,
+          42.51613
+        ],
+        [
+          -80.07245,
+          42.40717
+        ],
+        [
+          -80.71085,
+          42.31129
+        ],
+        [
+          -81.27296,
+          39.6805
+        ],
+        [
+          -75.00317,
+          38.77005
+        ],
+        [
+          -74.90383,
+          38.87527
+        ],
+        [
+          -74.81199,
+          38.87683
+        ],
+        [
+          -74.77055,
+          38.93959
+        ],
+        [
+          -74.72211,
+          38.94865
+        ],
+        [
+          -73.69141,
+          42.25715
+        ],
+        [
+          -79.09861,
+          43.08232
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    -81.272956947,
+    38.7324105491,
+    -73.6914133244,
+    43.2568867153
+  ],
+  "properties": {
+    "title": "NLCD Tree Canopy Cover in Pennsylvania, 2019",
+    "datetime": null,
+    "start_datetime": "2019-06-01T00:00:00Z",
+    "end_datetime": "2019-09-01T00:00:00Z",
+    "updated": "2026-12-28T19:34:22Z",
+    "version": "2026-12-28"
+  },
+  "assets": {
+    "data": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/nlcd_tree_canopy/year=2019/nlcd_tree_canopy.tif",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "title": "NLCD Tree Canopy Cover in Pennsylvania, 2019",
+      "roles": [
+        "data"
+      ],
+      "version": "2026-12-28",
+      "created": "2026-12-28T19:34:22Z",
+      "odp:source_updated": "2023-07-21T19:12:09Z",
+      "proj:code": "EPSG:5070",
+      "proj:shape": [
+        13511,
+        18832
+      ],
+      "nodata": 255,
+      "odp:content_hash": "122087e303bf5cad2340d1ca6db6d9d1d1326dccc1a98a2b5400bf4bb095b3f375e7",
+      "file:size": 199772016,
+      "file:checksum": "122087e303bf5cad2340d1ca6db6d9d1d1326dccc1a98a2b5400bf4bb095b3f375e7"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collection.json",
+      "type": "application/json"
+    }
+  ]
+}
