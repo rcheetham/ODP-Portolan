@@ -33,9 +33,9 @@ jobs:
           npm install --global stac-node-validator@2.0.0
 
       # tests/test_refresh.py reads GeoParquet and runs DuckDB. It needs these
-      # two, not the whole refresh toolchain.
+      # packages, not the whole refresh toolchain.
       - name: Install the refresh test dependencies
-        run: python -m pip install duckdb pyarrow
+        run: python -m pip install duckdb pyarrow inflate64==1.1.1
 
       # tests/test_queries.py runs every SQL block in the AGENTS.md files
       # against the published bucket. It skips itself when duckdb is absent,
