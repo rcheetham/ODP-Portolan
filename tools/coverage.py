@@ -5,7 +5,8 @@ The script reads every ``_datasets/*.md`` record in the jkan repository
 (opendataphilly/opendataphilly-jkan, branch main). It gives each dataset one
 route, the first that applies:
 
-- ``mirrored``: its page, ArcGIS service or Carto table is in tools/sources.json
+- ``mirrored``: its page, ArcGIS service or Carto table is in tools/sources.json,
+  or ``MERGED`` names the collections that hold it
 - ``excluded``: the dataset or its publisher is in ``EXCLUDED`` or
   ``EXCLUDED_PUBLISHERS``, with the reason. It has data, but we do not mirror it now
 - ``arcgis``: a resource is an ArcGIS FeatureServer or MapServer layer, or an
@@ -61,6 +62,18 @@ RASTER_NAME = re.compile(r"\b(?:GRID|raster|imagery)\b", re.I)
 # Datasets routed by a decision, not by their resources: slug -> (route, reason).
 OVERRIDE = {
     "philadelphia-basemaps": ("none", "map tile caches only; no data to mirror"),
+    "septa-alerts": ("none", "live API; no data file to mirror"),
+    "septa-bus-detours": ("none", "live API; no data file to mirror"),
+    "septa-elevator-outages": ("none", "live API; no data file to mirror"),
+    "septa-metro-apis": ("none", "live API; no data file to mirror"),
+    "septa-regional-rail-trainview": ("none", "live API; no data file to mirror"),
+    "septa-transitview": ("none", "live API; no data file to mirror"),
+}
+# Datasets whose files are earlier versions of other collections: slug -> collections.
+# They are mirrored. Do not add a collection for one of these.
+MERGED = {
+    "historic-political-wards-divisions": ("political_wards", "political_divisions"),
+    "historic-philadelphia-zoning": ("zoning_basedistricts", "zoning_overlays"),
 }
 # Datasets that hold data, but that we decided not to mirror now: slug -> reason.
 # A mirrored dataset stays mirrored. Do not add a collection for one of these
@@ -115,6 +128,8 @@ def route(record: dict, pages: set, services: set, tables: set) -> tuple[str, st
     """The dataset's route and its detail (service, table or formats)."""
     if record["slug"] in OVERRIDE:
         return OVERRIDE[record["slug"]]
+    if record["slug"] in MERGED:
+        return "mirrored", ""
     resources = record.get("resources") or []
     urls = [str(r.get("url") or "") for r in resources]
     fmts = {str(r.get("format") or "").strip().upper() for r in resources}
@@ -154,6 +169,9 @@ def cell(text: object) -> str:
 
 def main() -> int:
     collections = json.loads(SOURCES.read_text(encoding="utf-8"))["collections"]
+    for slug, held_in in MERGED.items():
+        if gone := set(held_in) - collections.keys():
+            raise SystemExit(f"MERGED: {slug} names {sorted(gone)}, not in sources.json")
     pages = {c["frequency_source"] for c in collections.values()}
     services = {c["service"] for c in collections.values() if "service" in c}
     tables = {c["table"].lower() for c in collections.values() if "table" in c}
@@ -183,7 +201,7 @@ def main() -> int:
         "",
         "| Route | Meaning | Work to add it |",
         "|---|---|---|",
-        "| mirrored | Its page, ArcGIS service or Carto table is in `sources.json` | None |",
+        "| mirrored | Its page, ArcGIS service or Carto table is in `sources.json`, or `MERGED` in `tools/coverage.py` names the collections that hold it as earlier versions | None |",
         "| excluded | It has data, but a decision holds it back | See the reason in [Excluded data](#excluded-data) |",
         "| arcgis | A resource is an ArcGIS FeatureServer or MapServer layer, or an ArcGIS Hub download of one | A spec for `new_collection.py`. A Hub item on another organisation's Hub also needs its `org_url` |",
         "| carto | A resource is a `phl.carto.com` query | A spec for `new_collection.py` |",

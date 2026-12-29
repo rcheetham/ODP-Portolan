@@ -8,7 +8,7 @@ Each dataset has one route, the first that applies:
 
 | Route | Meaning | Work to add it |
 |---|---|---|
-| mirrored | Its page, ArcGIS service or Carto table is in `sources.json` | None |
+| mirrored | Its page, ArcGIS service or Carto table is in `sources.json`, or `MERGED` in `tools/coverage.py` names the collections that hold it as earlier versions | None |
 | excluded | It has data, but a decision holds it back | See the reason in [Excluded data](#excluded-data) |
 | arcgis | A resource is an ArcGIS FeatureServer or MapServer layer, or an ArcGIS Hub download of one | A spec for `new_collection.py`. A Hub item on another organisation's Hub also needs its `org_url` |
 | carto | A resource is a `phl.carto.com` query | A spec for `new_collection.py` |
@@ -28,16 +28,16 @@ own route. A dataset is counted under its first category.
 | Budget / Finance | 13 | 10 | 0 | 0 | 3 | 0 | 0 | 0 |
 | Economy | 58 | 53 | 0 | 0 | 1 | 0 | 2 | 2 |
 | Education | 24 | 11 | 0 | 0 | 0 | 0 | 10 | 3 |
-| Elections / Politics | 17 | 10 | 0 | 0 | 4 | 0 | 0 | 3 |
+| Elections / Politics | 17 | 11 | 0 | 0 | 3 | 0 | 0 | 3 |
 | Environment | 79 | 68 | 0 | 0 | 3 | 0 | 3 | 5 |
 | Food | 3 | 2 | 0 | 0 | 0 | 0 | 0 | 1 |
 | Health / Human Services | 54 | 50 | 0 | 0 | 0 | 0 | 0 | 4 |
 | Parks / Recreation | 13 | 10 | 0 | 0 | 0 | 0 | 2 | 1 |
-| Planning / Zoning | 37 | 30 | 0 | 0 | 1 | 0 | 5 | 1 |
+| Planning / Zoning | 37 | 31 | 0 | 0 | 0 | 0 | 5 | 1 |
 | Public Safety | 45 | 28 | 0 | 0 | 1 | 0 | 11 | 5 |
 | Real Estate / Land Records | 13 | 6 | 0 | 0 | 0 | 0 | 1 | 6 |
-| Transportation | 63 | 37 | 0 | 0 | 8 | 0 | 3 | 15 |
-| **All** | **474** | **344** | **0** | **0** | **21** | **0** | **49** | **60** |
+| Transportation | 63 | 37 | 0 | 0 | 2 | 0 | 3 | 21 |
+| **All** | **474** | **346** | **0** | **0** | **13** | **0** | **49** | **66** |
 
 ## Excluded data
 
@@ -115,22 +115,14 @@ No dataset has this route now.
 | Budget / Finance | [Professional Services Contracts](https://opendataphilly.org/datasets/professional-services-contracts/) | City of Philadelphia | CSV | 2026-12-17 |
 | Economy | [COVID Cumulative Historical Snapshots](https://opendataphilly.org/datasets/covid-cumulative-historical-snapshots/) | Ambient Point | CSV | 2026-12-15 |
 | Elections / Politics | [Civus: Philadelphia Public Record](https://opendataphilly.org/datasets/civus-philadelphia-public-record/) | Civus | JSON | 2026-12-16 |
-| Elections / Politics | [Historic Political Wards & Divisions](https://opendataphilly.org/datasets/historic-political-wards-divisions/) | OpenDataPhilly | SHP | 2026-12-20 |
 | Elections / Politics | [Open Door Index](https://opendataphilly.org/datasets/open-door-index/) | Philly Civic Data Commons | CSV | 2026-12-22 |
 | Elections / Politics | [Philadelphia Code and Home Rule Charter](https://opendataphilly.org/datasets/philadelphia-code-and-home-rule-charter/) | City of Philadelphia | TXT | 2026-12-13 |
 | Environment | [Digital Elevation Model (DEM)](https://opendataphilly.org/datasets/digital-elevation-model-dem/) | City of Philadelphia | GDB | 2026-12-17 |
 | Environment | [LiDAR-LAS data](https://opendataphilly.org/datasets/lidar-las-data/) | City of Philadelphia | GDB | 2026-12-17 |
 | Environment | [Topographic Contours](https://opendataphilly.org/datasets/topographic-contours/) | City of Philadelphia | SHP | 2026-12-17 |
-| Planning / Zoning | [Historic Zoning Base Maps](https://opendataphilly.org/datasets/historic-philadelphia-zoning/) | OpenDataPhilly | SHP | 2026-12-20 |
 | Public Safety | [2020 Census to Police District Crosswalk](https://opendataphilly.org/datasets/2020-census-police-district-crosswalk/) | Villanova University | CSV | 2026-12-12 |
 | Transportation | [Philadelphia Crash Points](https://opendataphilly.org/datasets/philadelphia-crash-points/) | Azavea | CSV, GEOJSON | 2026-12-17 |
-| Transportation | [SEPTA Alerts](https://opendataphilly.org/datasets/septa-alerts/) | SEPTA | JSON | 2026-12-13 |
-| Transportation | [SEPTA Bus Detours](https://opendataphilly.org/datasets/septa-bus-detours/) | SEPTA | JSON | 2026-12-13 |
 | Transportation | [SEPTA Elevator Outage History](https://opendataphilly.org/datasets/septa-elevator-outage-history/) | Philly Civic Data Commons | CSV | 2026-12-22 |
-| Transportation | [SEPTA Elevator Outages](https://opendataphilly.org/datasets/septa-elevator-outages/) | SEPTA | JSON | 2026-12-13 |
-| Transportation | [SEPTA Metro APIs](https://opendataphilly.org/datasets/septa-metro-apis/) | SEPTA | JSON, KML | 2026-12-15 |
-| Transportation | [SEPTA Regional Rail APIs](https://opendataphilly.org/datasets/septa-regional-rail-trainview/) | SEPTA | JSON | 2026-12-13 |
-| Transportation | [SEPTA TransitView](https://opendataphilly.org/datasets/septa-transitview/) | SEPTA | JSON | 2026-12-13 |
 
 ## Route: raster
 
@@ -191,13 +183,19 @@ No dataset has this route now.
 | Transportation | [DVRPC Traffic Count Viewer](https://opendataphilly.org/datasets/dvrpc-traffic-count-viewer/) | Delaware Valley Regional Planning Commission (DVRPC) | HTML | 2026-12-13 |
 | Transportation | [Parking Locator](https://opendataphilly.org/datasets/parking-locator/) | Philadelphia Parking Authority | HTML | 2026-12-13 |
 | Transportation | [Philly Freight Finder](https://opendataphilly.org/datasets/dvrpc-philly-freight-finder/) | Delaware Valley Regional Planning Commission (DVRPC) | HTML | 2026-12-13 |
+| Transportation | [SEPTA Alerts](https://opendataphilly.org/datasets/septa-alerts/) | SEPTA | live API; no data file to mirror | 2026-12-13 |
+| Transportation | [SEPTA Bus Detours](https://opendataphilly.org/datasets/septa-bus-detours/) | SEPTA | live API; no data file to mirror | 2026-12-13 |
+| Transportation | [SEPTA Elevator Outages](https://opendataphilly.org/datasets/septa-elevator-outages/) | SEPTA | live API; no data file to mirror | 2026-12-13 |
 | Transportation | [SEPTA GTFS Real-time Alerts and Updates](https://opendataphilly.org/datasets/septa-gtfs-alerts-updates/) | SEPTA | GTFS-RT | 2026-12-13 |
 | Transportation | [SEPTA Live Map](https://opendataphilly.org/datasets/septa-live-map/) | Volunteer | HTML, MCP | 2026-12-28 |
+| Transportation | [SEPTA Metro APIs](https://opendataphilly.org/datasets/septa-metro-apis/) | SEPTA | live API; no data file to mirror | 2026-12-15 |
 | Transportation | [SEPTA Performance Dashboards](https://opendataphilly.org/datasets/septa-dashboards/) | SEPTA | HTML | 2026-12-13 |
 | Transportation | [SEPTA Real-time Map](https://opendataphilly.org/datasets/septa-real-time-map/) | SEPTA | HTML | 2026-12-13 |
+| Transportation | [SEPTA Regional Rail APIs](https://opendataphilly.org/datasets/septa-regional-rail-trainview/) | SEPTA | live API; no data file to mirror | 2026-12-13 |
 | Transportation | [SEPTA Regional Rail On-time Performance Reports](https://opendataphilly.org/datasets/phor-septa-train-otp/) | Apps on Phor | HTML | 2026-12-13 |
 | Transportation | [SEPTA Schedules](https://opendataphilly.org/datasets/septa-schedules/) | SEPTA | API | 2026-12-13 |
 | Transportation | [SEPTA SMS Transit](https://opendataphilly.org/datasets/septa-sms-transit/) | SEPTA | API, HTML | 2026-12-13 |
+| Transportation | [SEPTA TransitView](https://opendataphilly.org/datasets/septa-transitview/) | SEPTA | live API; no data file to mirror | 2026-12-13 |
 | Transportation | [SEPTA Trip Planner](https://opendataphilly.org/datasets/septa-trip-planner/) | SEPTA | HTML | 2026-12-13 |
 | Transportation | [Skookul SEPTA Real Time Locator](https://opendataphilly.org/datasets/skookul-septa-real-time-locator/) | Skookul.com | HTML | 2026-12-13 |
 | Transportation | [Street Lane Closures - PGW](https://opendataphilly.org/datasets/street-lane-closures-pgw/) | Philadelphia Gas Works | API | 2026-12-13 |

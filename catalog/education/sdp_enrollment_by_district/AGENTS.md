@@ -69,9 +69,8 @@ from its OpenDataPhilly page, from its own column names, and from the data.
 - No row gives the total of every sector. Sum the `All Grades` rows for it.
 - This table has sectors that [sdp_enrollment_by_school](../sdp_enrollment_by_school/AGENTS.md)
   does not have, such as cyber charters. The two totals differ.
-- Every year here has rows with the sector `Charter`. The source page says that
-  the years before 2019-2020 do not include charter schools. The files without
-  them are those for 2009-2010 to 2013-2014, which this collection leaves out.
+- Every year here has rows with the sector `Charter`. The files for 2009-2010 to
+  2013-2014 do not have charter schools, and this collection leaves them out.
 
 ## Example queries
 

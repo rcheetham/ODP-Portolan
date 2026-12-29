@@ -75,9 +75,8 @@ The 2024-2025 list has ULCS code `3388` twice, so remove one of the two rows fir
 - `gradelevel` is `00` to `12`, where `00` is kindergarten. In 2025-2026 the
   source writes `0` to `9` without the zero in front. Use `lpad(gradelevel, 2, '0')`
   to compare years, on rows that are not `All Grades`.
-- Every year here has rows with the sector `Charter`. The source page says that
-  the years before 2019-2020 do not include charter schools. The files without
-  them are those for 2009-2010 to 2013-2014, which this collection leaves out.
+- Every year here has rows with the sector `Charter`. The files for 2009-2010 to
+  2013-2014 do not have charter schools, and this collection leaves them out.
 
 ## Example queries
 
