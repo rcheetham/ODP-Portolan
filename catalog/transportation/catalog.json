@@ -481,6 +481,18 @@
       "href": "./patco_gtfs/collection.json",
       "type": "application/json",
       "title": "PATCO GTFS"
+    },
+    {
+      "rel": "child",
+      "href": "./septa_elevator_outage_history/collection.json",
+      "type": "application/json",
+      "title": "SEPTA Elevator Outage History"
+    },
+    {
+      "rel": "child",
+      "href": "./septa_elevator_outage_checks/collection.json",
+      "type": "application/json",
+      "title": "SEPTA Elevator Outage History: Logging Check-ins"
     }
   ],
   "updated": "2026-12-28T17:33:53Z"

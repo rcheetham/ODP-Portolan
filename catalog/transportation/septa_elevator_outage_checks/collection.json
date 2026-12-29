@@ -1,0 +1,136 @@
+{
+  "type": "Collection",
+  "id": "septa_elevator_outage_checks",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "title": "SEPTA Elevator Outage History: Logging Check-ins",
+  "description": "The daily check-ins of the logger that records SEPTA elevator outages. Each row is one check, with the number of elevators that SEPTA's feed listed as out. It shows the gaps in the log. This is an independent record, not an official SEPTA dataset.\n\nSource: [SEPTA Elevator Outage History: Logging Check-ins](https://opendataphilly.org/datasets/septa-elevator-outage-history/) on OpenDataPhilly.",
+  "keywords": [
+    "Transportation"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "Philly Civic Data Commons",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://meyeringn.github.io/philly-civic-data/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Transportation"
+    },
+    {
+      "rel": "license",
+      "href": "https://wwww.septa.org/license-agreement/",
+      "title": "SEPTA License Agreement"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://raw.githubusercontent.com/meyeringn/philly-civic-data/main/data/septa-elevator/coverage.csv",
+      "type": "text/html",
+      "title": "Source CSV file"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/septa-elevator-outage-history/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://github.com/meyeringn/philly-civic-data/blob/main/DATA_DICTIONARY.md",
+      "type": "text/html",
+      "title": "Data dictionary"
+    }
+  ],
+  "assets": {
+    "septa_elevator_outage_checks": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_elevator_outage_checks/septa_elevator_outage_checks.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "SEPTA Elevator Outage History: Logging Check-ins",
+      "roles": [
+        "data"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:columns": [
+    {
+      "name": "checked_utc",
+      "type": "timestamp[us, tz=UTC]",
+      "description": "When the logger checked SEPTA's feed (UTC)."
+    },
+    {
+      "name": "elevators_out",
+      "type": "int64",
+      "description": "Elevators listed as out at that check."
+    },
+    {
+      "name": "septa_updated",
+      "type": "timestamp[us]",
+      "description": "The feed's own last-updated time, exactly as SEPTA gives it."
+    }
+  ]
+}

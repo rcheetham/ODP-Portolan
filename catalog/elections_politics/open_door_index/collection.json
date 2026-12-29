@@ -1,0 +1,161 @@
+{
+  "type": "Collection",
+  "id": "open_door_index",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "title": "Open Door Index",
+  "description": "Whether Philadelphia City Council and ten city boards and commissions document nine practices that let Disabled residents take part in public meetings. Each row is one practice for one public body, with the finding, its sources and the date of the check. This is an independent project, not an official City dataset.\n\nSource: [Open Door Index](https://opendataphilly.org/datasets/open-door-index/) on OpenDataPhilly.",
+  "keywords": [
+    "Elections / Politics"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "Philly Civic Data Commons",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://meyeringn.github.io/philly-civic-data/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Elections / Politics"
+    },
+    {
+      "rel": "license",
+      "href": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://raw.githubusercontent.com/meyeringn/philly-civic-data/main/data/open-door-index/findings.csv",
+      "type": "text/html",
+      "title": "Source CSV file"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/open-door-index/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://github.com/meyeringn/philly-civic-data/blob/main/DATA_DICTIONARY.md",
+      "type": "text/html",
+      "title": "Data dictionary"
+    }
+  ],
+  "assets": {
+    "open_door_index": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/elections_politics/open_door_index/open_door_index.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Open Door Index",
+      "roles": [
+        "data"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:columns": [
+    {
+      "name": "body_id",
+      "type": "string",
+      "description": "Short id for the public body."
+    },
+    {
+      "name": "body",
+      "type": "string",
+      "description": "Name of the public body. Official names are kept as published."
+    },
+    {
+      "name": "practice_id",
+      "type": "string",
+      "description": "Short id for the practice."
+    },
+    {
+      "name": "practice",
+      "type": "string",
+      "description": "The meeting-access practice checked."
+    },
+    {
+      "name": "status",
+      "type": "string",
+      "description": "What the body's own published materials show. Only \"Met\" counts toward a score; \"Partial\" is shown but not counted."
+    },
+    {
+      "name": "finding",
+      "type": "string",
+      "description": "What the check found, in plain words."
+    },
+    {
+      "name": "sources",
+      "type": "string",
+      "description": "The pages the finding rests on, separated by spaces."
+    },
+    {
+      "name": "checked",
+      "type": "date32[day]",
+      "description": "Date the finding was last checked."
+    }
+  ]
+}

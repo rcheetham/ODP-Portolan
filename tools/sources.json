@@ -2221,6 +2221,14 @@
       "source": "carto",
       "table": "opa_properties_public"
     },
+    "open_door_index": {
+      "kind": "table",
+      "update_frequency": "when findings are checked again",
+      "frequency_source": "https://opendataphilly.org/datasets/open-door-index/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://raw.githubusercontent.com/meyeringn/philly-civic-data/main/data/open-door-index/findings.csv"
+    },
     "operating_budget_fy_2015_adopted": {
       "kind": "table",
       "update_frequency": "not stated",
@@ -4151,6 +4159,22 @@
         "Active SAC": "VARCHAR",
         "Community School": "VARCHAR"
       }
+    },
+    "septa_elevator_outage_checks": {
+      "kind": "table",
+      "update_frequency": "daily",
+      "frequency_source": "https://opendataphilly.org/datasets/septa-elevator-outage-history/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://raw.githubusercontent.com/meyeringn/philly-civic-data/main/data/septa-elevator/coverage.csv"
+    },
+    "septa_elevator_outage_history": {
+      "kind": "table",
+      "update_frequency": "daily",
+      "frequency_source": "https://opendataphilly.org/datasets/septa-elevator-outage-history/",
+      "min_days": 7,
+      "source": "file",
+      "url": "https://raw.githubusercontent.com/meyeringn/philly-civic-data/main/data/septa-elevator/outages.csv"
     },
     "septa_expenses": {
       "kind": "table",

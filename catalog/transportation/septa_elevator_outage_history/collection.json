@@ -1,0 +1,176 @@
+{
+  "type": "Collection",
+  "id": "septa_elevator_outage_history",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "title": "SEPTA Elevator Outage History",
+  "description": "A history of the elevator outages in SEPTA's public elevator outage feed, which keeps no history of its own. Each row is one outage, with the line, station, elevator, SEPTA's message to riders, and the first and last checks that saw it. This is an independent record, not an official SEPTA dataset.\n\nSource: [SEPTA Elevator Outage History](https://opendataphilly.org/datasets/septa-elevator-outage-history/) on OpenDataPhilly.",
+  "keywords": [
+    "Transportation"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "Philly Civic Data Commons",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://meyeringn.github.io/philly-civic-data/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Transportation"
+    },
+    {
+      "rel": "license",
+      "href": "https://wwww.septa.org/license-agreement/",
+      "title": "SEPTA License Agreement"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://raw.githubusercontent.com/meyeringn/philly-civic-data/main/data/septa-elevator/outages.csv",
+      "type": "text/html",
+      "title": "Source CSV file"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/septa-elevator-outage-history/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://github.com/meyeringn/philly-civic-data/blob/main/DATA_DICTIONARY.md",
+      "type": "text/html",
+      "title": "Data dictionary"
+    }
+  ],
+  "assets": {
+    "septa_elevator_outage_history": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_elevator_outage_history/septa_elevator_outage_history.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "SEPTA Elevator Outage History",
+      "roles": [
+        "data"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:columns": [
+    {
+      "name": "outage_id",
+      "type": "string",
+      "description": "Line, station and elevator, joined with \" | \". The same elevator can have several outages."
+    },
+    {
+      "name": "line",
+      "type": "string",
+      "description": "SEPTA line, as SEPTA names it."
+    },
+    {
+      "name": "station",
+      "type": "string",
+      "description": "Station, as SEPTA names it."
+    },
+    {
+      "name": "elevator",
+      "type": "string",
+      "description": "Which elevator, as SEPTA describes it."
+    },
+    {
+      "name": "message",
+      "type": "string",
+      "description": "SEPTA's access message for riders, as published."
+    },
+    {
+      "name": "alternate_url",
+      "type": "string",
+      "description": "SEPTA's page of alternate routes for this line."
+    },
+    {
+      "name": "first_seen_utc",
+      "type": "timestamp[us, tz=UTC]",
+      "description": "First check that saw this outage. For outages already under way when logging began, the real start is earlier."
+    },
+    {
+      "name": "last_confirmed_out_utc",
+      "type": "timestamp[us, tz=UTC]",
+      "description": "Last check that still saw it out."
+    },
+    {
+      "name": "resolved_seen_utc",
+      "type": "timestamp[us, tz=UTC]",
+      "description": "First check that saw it back in service. Empty while it is still out. The return happened between last_confirmed_out_utc and this time."
+    },
+    {
+      "name": "status",
+      "type": "string",
+      "description": "\"open\" if it was out at the last check, otherwise \"resolved\"."
+    },
+    {
+      "name": "out_before_logging_began",
+      "type": "bool",
+      "description": "True if it was already out at the first check on November 30, 2026."
+    }
+  ]
+}

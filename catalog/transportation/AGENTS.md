@@ -79,3 +79,5 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [SEPTA GTFS (bus, trolley and Metro)](septa_gtfs_bus/README.md) | `septa_gtfs_bus` | [AGENTS.md](septa_gtfs_bus/AGENTS.md) |
 | [SEPTA GTFS (Regional Rail)](septa_gtfs_rail/README.md) | `septa_gtfs_rail` | [AGENTS.md](septa_gtfs_rail/AGENTS.md) |
 | [PATCO GTFS](patco_gtfs/README.md) | `patco_gtfs` | [AGENTS.md](patco_gtfs/AGENTS.md) |
+| [SEPTA Elevator Outage History](septa_elevator_outage_history/README.md) | `septa_elevator_outage_history` | [AGENTS.md](septa_elevator_outage_history/AGENTS.md) |
+| [SEPTA Elevator Outage History: Logging Check-ins](septa_elevator_outage_checks/README.md) | `septa_elevator_outage_checks` | [AGENTS.md](septa_elevator_outage_checks/AGENTS.md) |

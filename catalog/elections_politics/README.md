@@ -22,5 +22,6 @@ Polling places. The datasets are listed under [Elections / Politics](https://ope
 | [Bullet Voting 2015: Democratic Primary](bullet_voting_2015_democratic/README.md) | `bullet_voting_2015_democratic` | [AGENTS.md](bullet_voting_2015_democratic/AGENTS.md) |
 | [Bullet Voting 2015: Republican Primary](bullet_voting_2015_republican/README.md) | `bullet_voting_2015_republican` | [AGENTS.md](bullet_voting_2015_republican/AGENTS.md) |
 | [Election Board Who Worked on Election Day](election_worker_general/README.md) | `election_worker_general` | [AGENTS.md](election_worker_general/AGENTS.md) |
+| [Open Door Index](open_door_index/README.md) | `open_door_index` | [AGENTS.md](open_door_index/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

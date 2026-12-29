@@ -139,6 +139,12 @@
       "href": "./election_worker_general/collection.json",
       "type": "application/json",
       "title": "Election Board Who Worked on Election Day"
+    },
+    {
+      "rel": "child",
+      "href": "./open_door_index/collection.json",
+      "type": "application/json",
+      "title": "Open Door Index"
     }
   ],
   "updated": "2026-12-27T14:17:40Z"
