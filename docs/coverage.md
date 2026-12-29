@@ -29,7 +29,7 @@ own route. A dataset is counted under its first category.
 | Economy | 58 | 53 | 0 | 0 | 1 | 0 | 2 | 2 |
 | Education | 24 | 11 | 0 | 0 | 0 | 0 | 10 | 3 |
 | Elections / Politics | 17 | 10 | 0 | 0 | 4 | 0 | 0 | 3 |
-| Environment | 79 | 67 | 0 | 0 | 3 | 1 | 3 | 5 |
+| Environment | 79 | 68 | 0 | 0 | 3 | 0 | 3 | 5 |
 | Food | 3 | 2 | 0 | 0 | 0 | 0 | 0 | 1 |
 | Health / Human Services | 54 | 50 | 0 | 0 | 0 | 0 | 0 | 4 |
 | Parks / Recreation | 13 | 10 | 0 | 0 | 0 | 0 | 2 | 1 |
@@ -37,7 +37,7 @@ own route. A dataset is counted under its first category.
 | Public Safety | 45 | 28 | 0 | 0 | 1 | 0 | 11 | 5 |
 | Real Estate / Land Records | 13 | 6 | 0 | 0 | 0 | 0 | 1 | 6 |
 | Transportation | 63 | 37 | 0 | 0 | 8 | 0 | 3 | 15 |
-| **All** | **474** | **343** | **0** | **0** | **21** | **1** | **49** | **60** |
+| **All** | **474** | **344** | **0** | **0** | **21** | **0** | **49** | **60** |
 
 ## Excluded data
 
@@ -137,7 +137,6 @@ No dataset has this route now.
 | Category | Dataset | Publisher | Source | Record updated |
 |---|---|---|---|---|
 | Environment | [Aerial Photography (imagery)](https://opendataphilly.org/datasets/aerial-photography/) | City of Philadelphia | aerial imagery; the Tile_Index layers are its vector index | 2026-12-17 |
-| Environment | [Delaware River Basin High-Resolution Land Cover](https://opendataphilly.org/datasets/delaware-river-basin-high-resolution-land-cover/) | University of Vermont Spatial Analysis Lab | IMG, TIFF | 2026-12-17 |
 
 ## Route: none
 

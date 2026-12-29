@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
-    "https://stac-extensions.github.io/classification/v2.0.0/schema.json"
+    "https://stac-extensions.github.io/classification/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Delaware River Basin High-Resolution Land Cover (2013)",
   "description": "Land cover in the Delaware River Basin and the counties around it, in twelve classes at a resolution of 1 meter. It covers Delaware, Maryland and the District of Columbia, and parts of New Jersey, New York and Pennsylvania. The University of Vermont Spatial Analysis Laboratory mapped it from LiDAR and aerial imagery.\n\nSource: [Delaware River Basin High-Resolution Land Cover](https://opendataphilly.org/datasets/delaware-river-basin-high-resolution-land-cover/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -80.0692527813,
+          37.568713271,
+          -72.7807678095,
+          43.5918809342
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2018-06-27T19:28:19Z",
+          "2018-06-27T19:28:19Z"
         ]
       ]
     }
@@ -177,7 +178,21 @@
           "title": "Tree canopy over roads",
           "color_hint": "3F5F43"
         }
-      ]
+      ],
+      "version": "2026-12-29",
+      "created": "2026-12-29T14:32:50Z",
+      "odp:source_updated": "2018-06-27T19:28:19Z",
+      "proj:code": "EPSG:5070",
+      "proj:shape": [
+        584374,
+        503057
+      ],
+      "odp:content_hash": "12203db34c50ad5a6759830f59f1697aa95678700f364a019d946b730b9876631906",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 6460336739,
+      "file:checksum": "12203db34c50ad5a6759830f59f1697aa95678700f364a019d946b730b9876631906"
     },
     "documentation": {
       "href": "./README.md",
@@ -185,6 +200,21 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./drb_land_cover_2013.thumb.png",
+      "type": "image/png",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 102302,
+      "file:checksum": "122046438673d4a76dbb76a93a55f7162fb0ad7beb7d6a6c85905a0c88f4c8ef89b9",
+      "title": "Delaware River Basin High-Resolution Land Cover (2013) thumbnail"
     }
-  }
+  },
+  "version": "2026-12-29",
+  "updated": "2026-12-29T14:32:50Z",
+  "odp:source_updated": "2018-06-27T19:28:19Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/delaware-river-basin-high-resolution-land-cover/"
 }
