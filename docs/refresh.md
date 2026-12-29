@@ -329,7 +329,8 @@ with a stale claim.
 lands on `main`. Fix a README, merge, and the bucket follows. The workflow
 runs the gates, then `tools/check_sync.py`, then `tools/publish.py`. It
 uploads metadata only and never deletes. It shares the `catalog-write`
-concurrency group with the refresh, so the two never run at once.
+concurrency group with the refresh, so the two never run at once. A refresh
+that waits for the group reads the newest commit on `main` when it starts.
 
 ## Why there is no Iceberg table
 
