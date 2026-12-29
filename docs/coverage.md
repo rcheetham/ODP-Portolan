@@ -28,7 +28,7 @@ own route. A dataset is counted under its first category.
 | Budget / Finance | 13 | 10 | 0 | 0 | 3 | 0 | 0 | 0 |
 | Economy | 58 | 53 | 0 | 0 | 1 | 0 | 2 | 2 |
 | Education | 24 | 11 | 0 | 0 | 0 | 0 | 10 | 3 |
-| Elections / Politics | 17 | 11 | 0 | 0 | 3 | 0 | 0 | 3 |
+| Elections / Politics | 17 | 12 | 0 | 0 | 2 | 0 | 0 | 3 |
 | Environment | 79 | 68 | 0 | 0 | 3 | 0 | 3 | 5 |
 | Food | 3 | 2 | 0 | 0 | 0 | 0 | 0 | 1 |
 | Health / Human Services | 54 | 50 | 0 | 0 | 0 | 0 | 0 | 4 |
@@ -36,8 +36,8 @@ own route. A dataset is counted under its first category.
 | Planning / Zoning | 37 | 31 | 0 | 0 | 0 | 0 | 5 | 1 |
 | Public Safety | 45 | 28 | 0 | 0 | 1 | 0 | 11 | 5 |
 | Real Estate / Land Records | 13 | 6 | 0 | 0 | 0 | 0 | 1 | 6 |
-| Transportation | 63 | 37 | 0 | 0 | 2 | 0 | 3 | 21 |
-| **All** | **474** | **346** | **0** | **0** | **13** | **0** | **49** | **66** |
+| Transportation | 63 | 38 | 0 | 0 | 1 | 0 | 3 | 21 |
+| **All** | **474** | **348** | **0** | **0** | **11** | **0** | **49** | **66** |
 
 ## Excluded data
 
@@ -115,14 +115,12 @@ No dataset has this route now.
 | Budget / Finance | [Professional Services Contracts](https://opendataphilly.org/datasets/professional-services-contracts/) | City of Philadelphia | CSV | 2026-12-17 |
 | Economy | [COVID Cumulative Historical Snapshots](https://opendataphilly.org/datasets/covid-cumulative-historical-snapshots/) | Ambient Point | CSV | 2026-12-15 |
 | Elections / Politics | [Civus: Philadelphia Public Record](https://opendataphilly.org/datasets/civus-philadelphia-public-record/) | Civus | JSON | 2026-12-16 |
-| Elections / Politics | [Open Door Index](https://opendataphilly.org/datasets/open-door-index/) | Philly Civic Data Commons | CSV | 2026-12-22 |
 | Elections / Politics | [Philadelphia Code and Home Rule Charter](https://opendataphilly.org/datasets/philadelphia-code-and-home-rule-charter/) | City of Philadelphia | TXT | 2026-12-13 |
 | Environment | [Digital Elevation Model (DEM)](https://opendataphilly.org/datasets/digital-elevation-model-dem/) | City of Philadelphia | GDB | 2026-12-17 |
 | Environment | [LiDAR-LAS data](https://opendataphilly.org/datasets/lidar-las-data/) | City of Philadelphia | GDB | 2026-12-17 |
 | Environment | [Topographic Contours](https://opendataphilly.org/datasets/topographic-contours/) | City of Philadelphia | SHP | 2026-12-17 |
 | Public Safety | [2020 Census to Police District Crosswalk](https://opendataphilly.org/datasets/2020-census-police-district-crosswalk/) | Villanova University | CSV | 2026-12-12 |
 | Transportation | [Philadelphia Crash Points](https://opendataphilly.org/datasets/philadelphia-crash-points/) | Azavea | CSV, GEOJSON | 2026-12-17 |
-| Transportation | [SEPTA Elevator Outage History](https://opendataphilly.org/datasets/septa-elevator-outage-history/) | Philly Civic Data Commons | CSV | 2026-12-22 |
 
 ## Route: raster
 

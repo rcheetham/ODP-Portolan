@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "SEPTA Elevator Outage History",
   "description": "A history of the elevator outages in SEPTA's public elevator outage feed, which keeps no history of its own. Each row is one outage, with the line, station, elevator, SEPTA's message to riders, and the first and last checks that saw it. This is an independent record, not an official SEPTA dataset.\n\nSource: [SEPTA Elevator Outage History](https://opendataphilly.org/datasets/septa-elevator-outage-history/) on OpenDataPhilly.",
@@ -44,8 +45,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-29T20:19:09Z",
+          "2026-12-29T20:19:09Z"
         ]
       ]
     }
@@ -106,7 +107,17 @@
       "title": "SEPTA Elevator Outage History",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-29",
+      "created": "2026-12-29T20:19:07Z",
+      "odp:source_updated": "2026-12-29T20:19:09Z",
+      "table:row_count": 65,
+      "odp:content_hash": "v2:594383111719923985735:65",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 5521,
+      "file:checksum": "122022a55be3d7b4e6455cea7b66d54ffcc8dffb709dfc6787673cc2a340467b50df"
     },
     "documentation": {
       "href": "./README.md",
@@ -172,5 +183,11 @@
       "type": "bool",
       "description": "True if it was already out at the first check on November 30, 2026."
     }
-  ]
+  ],
+  "version": "2026-12-29",
+  "updated": "2026-12-29T20:19:07Z",
+  "odp:source_updated": "2026-12-29T20:19:09Z",
+  "odp:update_frequency": "daily",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/septa-elevator-outage-history/",
+  "table:row_count": 65
 }

@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Open Door Index",
   "description": "Whether Philadelphia City Council and ten city boards and commissions document nine practices that let Disabled residents take part in public meetings. Each row is one practice for one public body, with the finding, its sources and the date of the check. This is an independent project, not an official City dataset.\n\nSource: [Open Door Index](https://opendataphilly.org/datasets/open-door-index/) on OpenDataPhilly.",
@@ -44,8 +45,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-29T20:19:07Z",
+          "2026-12-29T20:19:07Z"
         ]
       ]
     }
@@ -106,7 +107,17 @@
       "title": "Open Door Index",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-29",
+      "created": "2026-12-29T20:19:07Z",
+      "odp:source_updated": "2026-12-29T20:19:07Z",
+      "table:row_count": 99,
+      "odp:content_hash": "v2:937714708243776831191:99",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 6263,
+      "file:checksum": "1220ccff9b61bb50ffb709eb20eec7f50420e0d387e6d6af366a6414b091bbbec0bc"
     },
     "documentation": {
       "href": "./README.md",
@@ -157,5 +168,11 @@
       "type": "date32[day]",
       "description": "Date the finding was last checked."
     }
-  ]
+  ],
+  "version": "2026-12-29",
+  "updated": "2026-12-29T20:19:07Z",
+  "odp:source_updated": "2026-12-29T20:19:07Z",
+  "odp:update_frequency": "when findings are checked again",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/open-door-index/",
+  "table:row_count": 99
 }
