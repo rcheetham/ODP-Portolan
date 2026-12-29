@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
-    "https://stac-extensions.github.io/classification/v2.0.0/schema.json"
+    "https://stac-extensions.github.io/classification/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Pennsylvania High-Resolution Land Cover (2013)",
   "description": "Land cover in Pennsylvania in 2013, in twelve classes at a resolution of 1 meter. The University of Vermont Spatial Analysis Laboratory mapped it from LiDAR of 2006 to 2008 and aerial imagery of 2005 to 2008 and 2013.\n\nSource: [Pennsylvania High-Resolution Land Cover](https://opendataphilly.org/datasets/pa-high-resolution-land-cover-2013/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -81.132748068,
+          38.85547801,
+          -74.0401695291,
+          42.827270226
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2021-06-28T21:46:50Z",
+          "2021-06-28T21:46:50Z"
         ]
       ]
     }
@@ -177,7 +178,21 @@
           "title": "Tree canopy over roads",
           "color_hint": "3F5F43"
         }
-      ]
+      ],
+      "version": "2026-12-29",
+      "created": "2026-12-29T05:23:51Z",
+      "odp:source_updated": "2021-06-28T21:46:50Z",
+      "proj:code": "EPSG:5070",
+      "proj:shape": [
+        348422,
+        536143
+      ],
+      "odp:content_hash": "122041f6bb7ddfe007c94964a75503f2e443787e007d2c9e2577013ec7c9b3cb9eb1",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 4454646014,
+      "file:checksum": "122041f6bb7ddfe007c94964a75503f2e443787e007d2c9e2577013ec7c9b3cb9eb1"
     },
     "documentation": {
       "href": "./README.md",
@@ -185,6 +200,21 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./pa_land_cover_2013.thumb.png",
+      "type": "image/png",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 217993,
+      "file:checksum": "12201252018e3f4d491d4f21d3c9290e8cf32eb1d0726c511679b994599ddddd58a7",
+      "title": "Pennsylvania High-Resolution Land Cover (2013) thumbnail"
     }
-  }
+  },
+  "version": "2026-12-29",
+  "updated": "2026-12-29T05:23:51Z",
+  "odp:source_updated": "2021-06-28T21:46:50Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/pa-high-resolution-land-cover-2013/"
 }

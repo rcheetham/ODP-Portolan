@@ -29,15 +29,15 @@ own route. A dataset is counted under its first category.
 | Economy | 58 | 53 | 0 | 0 | 1 | 0 | 2 | 2 |
 | Education | 24 | 11 | 0 | 0 | 0 | 0 | 10 | 3 |
 | Elections / Politics | 17 | 10 | 0 | 0 | 4 | 0 | 0 | 3 |
-| Environment | 79 | 66 | 0 | 0 | 3 | 2 | 3 | 5 |
+| Environment | 79 | 67 | 0 | 0 | 3 | 1 | 3 | 5 |
 | Food | 3 | 2 | 0 | 0 | 0 | 0 | 0 | 1 |
 | Health / Human Services | 54 | 50 | 0 | 0 | 0 | 0 | 0 | 4 |
 | Parks / Recreation | 13 | 10 | 0 | 0 | 0 | 0 | 2 | 1 |
 | Planning / Zoning | 37 | 30 | 0 | 0 | 1 | 0 | 5 | 1 |
 | Public Safety | 45 | 28 | 0 | 0 | 1 | 0 | 11 | 5 |
 | Real Estate / Land Records | 13 | 6 | 0 | 0 | 0 | 0 | 1 | 6 |
-| Transportation | 62 | 37 | 0 | 0 | 8 | 0 | 3 | 14 |
-| **All** | **473** | **342** | **0** | **0** | **21** | **2** | **49** | **59** |
+| Transportation | 63 | 37 | 0 | 0 | 8 | 0 | 3 | 15 |
+| **All** | **474** | **343** | **0** | **0** | **21** | **1** | **49** | **60** |
 
 ## Excluded data
 
@@ -88,13 +88,13 @@ data file or service to mirror.
 | Transportation | [Parking Violations](https://opendataphilly.org/datasets/parking-violations/) | City of Philadelphia | Broken source. The Carto table fails and its data is missing | 2026-12-17 |
 | Environment | [Flood Hazard Zone Layer](https://opendataphilly.org/datasets/fema-flood-hazard-zone-layer/) | Federal Insurance and Mitigation Administration (FEMA) | Broken source. The statewide PASDA layer returns an error, and the county ZIPs hold about 17 shapefiles each | 2026-12-21 |
 | Education | [Philly School Experience Survey (PSES)](https://opendataphilly.org/datasets/sdp-philly-school-experience-survey/) | School District of Philadelphia | Deferred. Each school year has several tables, one for each group that answers the survey | 2026-12-20 |
-| Education | [School Catchment Retention Information](https://opendataphilly.org/datasets/sdp-school-catchment-retention/) | School District of Philadelphia | Deferred. Each school year has several tables: details, counts by school and counts by catchment | 2026-12-20 |
-| Education | [School District Employees](https://opendataphilly.org/datasets/sdp-district-employees/) | School District of Philadelphia | Deferred. Each school year has several tables, such as employees and teacher attendance | 2026-12-20 |
+| Education | [School Catchment Retention Information](https://opendataphilly.org/datasets/sdp-school-catchment-retention/) | School District of Philadelphia | Deferred. Each school year has several tables: details, counts by school and counts by catchment | 2026-12-27 |
+| Education | [School District Employees](https://opendataphilly.org/datasets/sdp-district-employees/) | School District of Philadelphia | Deferred. Each school year has several tables, such as employees and teacher attendance | 2026-12-27 |
 | Education | [School District Finances](https://opendataphilly.org/datasets/sdp-district-finances/) | School District of Philadelphia | Deferred. Each school year has several tables, such as budget and expenditure | 2026-12-20 |
 | Education | [School District PSSA & Keystone Performance](https://opendataphilly.org/datasets/sdp-pssa-keystone-performance/) | School District of Philadelphia | Deferred. Each school year has several tables, by school and by district | 2026-12-20 |
 | Education | [School District School Progress Report Data](https://opendataphilly.org/datasets/sdp-school-progress-report-data/) | School District of Philadelphia | Deferred. The page holds two report series, SPR and SPREE, in different formats | 2026-12-20 |
-| Education | [School Meals and Nutrition](https://opendataphilly.org/datasets/sdp-school-meals-and-nutrition/) | School District of Philadelphia | Deferred. The food security workbooks hold several data sheets each | 2026-12-20 |
-| Education | [School Performance](https://opendataphilly.org/datasets/sdp-school-performance/) | School District of Philadelphia | Deferred. Each school year has several tables, such as graduates, suspensions and screeners | 2026-12-20 |
+| Education | [School Meals and Nutrition](https://opendataphilly.org/datasets/sdp-school-meals-and-nutrition/) | School District of Philadelphia | Deferred. The food security workbooks hold several data sheets each | 2026-12-27 |
+| Education | [School Performance](https://opendataphilly.org/datasets/sdp-school-performance/) | School District of Philadelphia | Deferred. Each school year has several tables, such as graduates, suspensions and screeners | 2026-12-27 |
 | Education | [School Selection Information](https://opendataphilly.org/datasets/sdp-school-selection-information/) | School District of Philadelphia | Deferred. Each school year has several tables: applications and applicant demographics | 2026-12-20 |
 | Education | [Youth Risk Behavior Survey (YRBS)](https://opendataphilly.org/datasets/sdp-youth-risk-behavior-survey/) | School District of Philadelphia | Deferred. Each survey workbook holds two data sheets | 2026-12-20 |
 
@@ -138,7 +138,6 @@ No dataset has this route now.
 |---|---|---|---|---|
 | Environment | [Aerial Photography (imagery)](https://opendataphilly.org/datasets/aerial-photography/) | City of Philadelphia | aerial imagery; the Tile_Index layers are its vector index | 2026-12-17 |
 | Environment | [Delaware River Basin High-Resolution Land Cover](https://opendataphilly.org/datasets/delaware-river-basin-high-resolution-land-cover/) | University of Vermont Spatial Analysis Lab | IMG, TIFF | 2026-12-17 |
-| Environment | [Pennsylvania Statewide High-Resolution Land Cover 2013](https://opendataphilly.org/datasets/pa-high-resolution-land-cover-2013/) | University of Vermont Spatial Analysis Lab | IMG | 2026-12-15 |
 
 ## Route: none
 
@@ -167,7 +166,7 @@ No dataset has this route now.
 | Elections / Politics | [Elected Committee People](https://opendataphilly.org/datasets/elected-committee-people/) | City of Philadelphia | HTML | 2026-12-13 |
 | Elections / Politics | [Philadelphia Lobbying Information System (App)](https://opendataphilly.org/datasets/philadelphia-lobbying-information-system-app/) | City of Philadelphia | HTML | 2026-12-13 |
 | Environment | [Indego Bike Share Stations](https://opendataphilly.org/datasets/indego-bike-share-stations/) | City of Philadelphia | HTML | 2026-12-13 |
-| Environment | [Indego Bike Share Trips](https://opendataphilly.org/datasets/indego-bike-share-trips/) | City of Philadelphia | HTML | 2026-12-13 |
+| Environment | [Indego Bike Share Trips](https://opendataphilly.org/datasets/indego-bike-share-trips/) | City of Philadelphia | HTML | 2026-12-28 |
 | Environment | [NOWData - NOAA Online Weather Data](https://opendataphilly.org/datasets/nowdata-noaa-online-weather-data/) | NOAA | HTML | 2026-12-13 |
 | Environment | [Walk Score (Phila. only)](https://opendataphilly.org/datasets/walk-score-phila-only/) | Walk Score | API, HTML | 2026-12-13 |
 | Environment | [Water Service Lines](https://opendataphilly.org/datasets/pwd-water-service-lines-app/) | City of Philadelphia | HTML | 2026-04-03 |
@@ -183,7 +182,7 @@ No dataset has this route now.
 | Public Safety | [Parking Jawn](https://opendataphilly.org/datasets/nhand-parking-jawn/) | Volunteer | HTML | 2026-08-07 |
 | Public Safety | [Philadelphia Gun Violence Dashboard](https://opendataphilly.org/datasets/nhand-philadelphia-gun-violence-dashboard/) | Volunteer | HTML | 2026-08-07 |
 | Public Safety | [Philadelphia Public Safety Guide](https://opendataphilly.org/datasets/ppdonline-public-safety-guide/) | Volunteer | HTML | 2026-12-17 |
-| Real Estate / Land Records | [City Owned Properties](https://opendataphilly.org/datasets/city-owned-properties/) | City of Philadelphia | HTML | 2026-12-13 |
+| Real Estate / Land Records | [City Owned Properties](https://opendataphilly.org/datasets/city-owned-properties/) | City of Philadelphia | HTML | 2026-12-28 |
 | Real Estate / Land Records | [Licenses and Inspections Property History](https://opendataphilly.org/datasets/licenses-and-inspections-property-history/) | City of Philadelphia | HTML | 2026-12-13 |
 | Real Estate / Land Records | [Philadelphia Fair Measure](https://opendataphilly.org/datasets/nhand-property-fair-measure/) | Volunteer | HTML | 2026-08-07 |
 | Real Estate / Land Records | [PhilaDox - Property Documents](https://opendataphilly.org/datasets/philadox-property-documents/) | City of Philadelphia | HTML | 2026-12-13 |
@@ -194,6 +193,7 @@ No dataset has this route now.
 | Transportation | [Parking Locator](https://opendataphilly.org/datasets/parking-locator/) | Philadelphia Parking Authority | HTML | 2026-12-13 |
 | Transportation | [Philly Freight Finder](https://opendataphilly.org/datasets/dvrpc-philly-freight-finder/) | Delaware Valley Regional Planning Commission (DVRPC) | HTML | 2026-12-13 |
 | Transportation | [SEPTA GTFS Real-time Alerts and Updates](https://opendataphilly.org/datasets/septa-gtfs-alerts-updates/) | SEPTA | GTFS-RT | 2026-12-13 |
+| Transportation | [SEPTA Live Map](https://opendataphilly.org/datasets/septa-live-map/) | Volunteer | HTML, MCP | 2026-12-28 |
 | Transportation | [SEPTA Performance Dashboards](https://opendataphilly.org/datasets/septa-dashboards/) | SEPTA | HTML | 2026-12-13 |
 | Transportation | [SEPTA Real-time Map](https://opendataphilly.org/datasets/septa-real-time-map/) | SEPTA | HTML | 2026-12-13 |
 | Transportation | [SEPTA Regional Rail On-time Performance Reports](https://opendataphilly.org/datasets/phor-septa-train-otp/) | Apps on Phor | HTML | 2026-12-13 |
