@@ -744,6 +744,27 @@ if find_spec("rasterio"):  # the refresh installs it. CI does not.
                   and "NBITS" not in r.tags(1, ns="IMAGE_STRUCTURE"), "a streamed 1-bit raster keeps its pixels")
         check(not (tmp / "unzipped").exists(), "a streamed raster is not unpacked")
 
+        # Windows compresses a large member with Deflate64. The zipfile module cannot write it.
+        import inflate64
+        import struct
+        import zlib
+        raw = (tmp / "c.tif").read_bytes()
+        deflater = inflate64.Deflater()
+        packed = deflater.deflate(raw) + deflater.flush()
+        fields = struct.pack("<HHHHHIIIHH", 45, 0, 9, 0, 0x21, zlib.crc32(raw), len(packed), len(raw), 5, 0)
+        local = b"PK\x03\x04" + fields + b"c.tif" + packed
+        central = b"PK\x01\x02" + struct.pack("<H", 45) + fields + struct.pack("<HHHII", 0, 0, 0, 0, 0) + b"c.tif"
+        (tmp / "d64.zip").write_bytes(local + central + b"PK\x05\x06" + struct.pack(
+            "<HHHHIIH", 0, 0, 1, 1, len(central), len(local), 0))
+        extractor.fetch = lambda url, wd: tmp / "d64.zip"
+        extractor.make_cog("x", tmp, tmp / "d64.tif", {
+            "stream": "c.tif", "nodata": 0, "classes": [{"value": 1, "color_hint": "2E7D32"}]})
+        with rasterio.open(tmp / "d64.tif") as r:
+            check(r.read(1)[0, :4].tolist() == [0, 1, 0, 1] and r.nodata == 0,
+                  "a Deflate64 raster keeps its pixels and marks its background")
+        check(zipfile.ZipFile(tmp / "repacked.zip").testzip() is None and not (tmp / "d64.zip").exists(),
+              "the repacked ZIP replaces the download")
+
     # One raster per year. No average includes a code or nodata, and every pixel keeps its value.
     with tempfile.TemporaryDirectory() as d:
         tmp = Path(d)

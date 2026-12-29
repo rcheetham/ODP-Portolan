@@ -125,5 +125,6 @@ Historic streams and the street tree inventory. The datasets are listed under [E
 | [Land Cover Raster (2008)](land_cover_2008/README.md) | `land_cover_2008` | [AGENTS.md](land_cover_2008/AGENTS.md) |
 | [NLCD Tree Canopy Cover in Pennsylvania](nlcd_tree_canopy/README.md) | `nlcd_tree_canopy` | [AGENTS.md](nlcd_tree_canopy/AGENTS.md) |
 | [Pennsylvania High-Resolution Tree Canopy (2006-2008)](pa_tree_canopy_2006_2008/README.md) | `pa_tree_canopy_2006_2008` | [AGENTS.md](pa_tree_canopy_2006_2008/AGENTS.md) |
+| [Pennsylvania High-Resolution Land Cover (2013)](pa_land_cover_2013/README.md) | `pa_land_cover_2013` | [AGENTS.md](pa_land_cover_2013/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

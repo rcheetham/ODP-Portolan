@@ -45,7 +45,7 @@ and ``geometry`` ("polygon", "line" or "point") for a layer. Optional keys:
                    ``service`` is then the newest URL. See ``download_year`` in tools/extract.py
     columns        for a yearly file table, {column: DuckDB type}. Every year has these columns
     nodata         for a raster of measurements, the value outside the data. Its overviews
-                   then average the pixels
+                   then average the pixels. With ``classes``, the background value
     stream         for a zipped raster too large to unpack, the member to read in place
     cog_options    for a raster, options of the COG driver that replace the defaults
     overview_skip  for a raster of measurements, [codes] that no average may include
@@ -281,7 +281,7 @@ def readme(s: dict) -> str:
     steps = (" It writes a Cloud Optimized GeoTIFF with 512-pixel tiles, nearest-neighbour overviews, "
              "embedded statistics and a color table, in the source's own projection.") if s["kind"] == "raster" else (" It reprojects the geometry to longitude and latitude (CRS84), repairs invalid geometries, "
              "sorts the rows along a Hilbert curve, and builds vector tiles.") if s["kind"] == "layer" else ""
-    if s["kind"] == "raster" and "nodata" in s:
+    if s["kind"] == "raster" and "nodata" in s and not s.get("classes"):
         steps = (" It writes a Cloud Optimized GeoTIFF with 512-pixel tiles and embedded statistics, in "
                  "the source's own projection. Each pixel keeps its value. An overview pixel is the "
                  "average of the pixels below it.")

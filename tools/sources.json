@@ -2407,6 +2407,94 @@
       "layer": 0,
       "server": "MapServer"
     },
+    "pa_land_cover_2013": {
+      "kind": "raster",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/pa-high-resolution-land-cover-2013/",
+      "min_days": 30,
+      "source": "file",
+      "url": "https://www.pasda.psu.edu/download/uvm_spatialanalysislab/landcover_2013_pennsylvania/landcover_2013_pennsylvania.zip",
+      "classes": [
+        {
+          "value": 1,
+          "name": "water",
+          "title": "Water",
+          "color_hint": "4FA3D9"
+        },
+        {
+          "value": 2,
+          "name": "emergent_wetlands",
+          "title": "Emergent wetlands",
+          "color_hint": "5BB5A2"
+        },
+        {
+          "value": 3,
+          "name": "tree_canopy",
+          "title": "Tree canopy",
+          "color_hint": "2E7D32"
+        },
+        {
+          "value": 4,
+          "name": "scrub_shrub",
+          "title": "Scrub/shrub",
+          "color_hint": "8BA446"
+        },
+        {
+          "value": 5,
+          "name": "low_vegetation",
+          "title": "Low vegetation",
+          "color_hint": "B5D98A"
+        },
+        {
+          "value": 6,
+          "name": "barren",
+          "title": "Barren",
+          "color_hint": "C8A97E"
+        },
+        {
+          "value": 7,
+          "name": "structures",
+          "title": "Structures",
+          "color_hint": "D84315"
+        },
+        {
+          "value": 8,
+          "name": "other_impervious",
+          "title": "Other impervious surfaces",
+          "color_hint": "A0A0A0"
+        },
+        {
+          "value": 9,
+          "name": "roads",
+          "title": "Roads",
+          "color_hint": "424242"
+        },
+        {
+          "value": 10,
+          "name": "canopy_over_structures",
+          "title": "Tree canopy over structures",
+          "color_hint": "8D6E3F"
+        },
+        {
+          "value": 11,
+          "name": "canopy_over_impervious",
+          "title": "Tree canopy over other impervious surfaces",
+          "color_hint": "6E8F6E"
+        },
+        {
+          "value": 12,
+          "name": "canopy_over_roads",
+          "title": "Tree canopy over roads",
+          "color_hint": "3F5F43"
+        }
+      ],
+      "nodata": 0,
+      "stream": "landcover_2013_pennsylvania.img",
+      "cog_options": {
+        "PREDICTOR": "NO",
+        "LEVEL": 7
+      }
+    },
     "pa_local_roads": {
       "kind": "layer",
       "update_frequency": "not stated",

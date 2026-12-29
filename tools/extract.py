@@ -469,7 +469,8 @@ def make_cog(url: str, workdir: Path, out: Path, entry: dict) -> None:
 
     ``stream`` names a member of the ZIP to read in place. A statewide raster
     of 1 meter pixels unpacks to more than the disk of the runner.
-    ``cog_options`` replaces options of the COG driver.
+    ``cog_options`` replaces options of the COG driver. A classified raster
+    also names its background value in ``nodata`` if the source sets none.
     """
     import zipfile
 
@@ -478,7 +479,7 @@ def make_cog(url: str, workdir: Path, out: Path, entry: dict) -> None:
 
     src = fetch(url, workdir)
     if entry.get("stream"):
-        src = f"/vsizip/{src.as_posix()}/{entry['stream']}"
+        src = f"/vsizip/{repack_deflate64(src, workdir, entry['stream']).as_posix()}/{entry['stream']}"
     elif src.suffix == ".zip":
         folder = workdir / "unzipped"
         with zipfile.ZipFile(src) as archive:
@@ -506,6 +507,8 @@ def make_cog(url: str, workdir: Path, out: Path, entry: dict) -> None:
             with rasterio.open(staged, "r+") as w:
                 w.write_colormap(1, {v: tuple(int(h[i:i + 2], 16) for i in (0, 2, 4)) + (255,)
                                      for v, h in colors.items()})
+                if "nodata" in entry:
+                    w.nodata = entry["nodata"]
             src = staged
     if "nodata" in entry and not colors:
         src = stage_measurements(src, workdir, entry["nodata"], entry.get("overview_skip", []))
@@ -514,6 +517,55 @@ def make_cog(url: str, workdir: Path, out: Path, entry: dict) -> None:
                "STATISTICS": "YES", "BIGTIFF": "IF_SAFER", "NUM_THREADS": "ALL_CPUS",
                **entry.get("cog_options", {})}
     rio_copy(src, out, driver="COG", **options)
+
+
+def repack_deflate64(src: Path, workdir: Path, member: str) -> Path:
+    """A ZIP that GDAL can read in place, with ``member`` and its ``.ige``.
+
+    Windows writes a ZIP member of more than 2 GB with Deflate64. GDAL has no
+    seek points in Deflate64, so each jump starts again at the first byte.
+    This streams the members once into a Deflate ZIP and never unpacks them to
+    disk. A ZIP without Deflate64 returns as it is.
+    """
+    import struct
+    import zipfile
+
+    deflate64 = 9
+    stem = member.rsplit(".", 1)[0]
+    with zipfile.ZipFile(src) as archive:
+        # An .ige file holds the pixels of an .img file of more than 2 GB.
+        parts = [i for i in archive.infolist() if i.filename in (member, f"{stem}.ige")]
+    if not any(i.compress_type == deflate64 for i in parts):
+        return src
+    import inflate64
+
+    out = workdir / "repacked.zip"
+    with open(src, "rb") as raw, zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED, compresslevel=1) as target:
+        for part in parts:
+            if part.compress_type != deflate64:
+                with zipfile.ZipFile(src) as archive:
+                    target.writestr(part.filename, archive.read(part))
+                continue
+            # The local header has its own name and extra lengths.
+            raw.seek(part.header_offset)
+            name, extra = struct.unpack("<HH", raw.read(30)[26:30])
+            raw.seek(name + extra, 1)
+            inflater, left = inflate64.Inflater(), part.compress_size
+            info = zipfile.ZipInfo(part.filename, part.date_time)
+            info.compress_type = zipfile.ZIP_DEFLATED
+            with target.open(info, "w", force_zip64=True) as w:
+                while left:
+                    # Empty tiles can expand more than 1000 times, so 1 MB can fill the memory.
+                    chunk = raw.read(min(left, 1 << 14))
+                    if not chunk:
+                        raise RuntimeError(f"{src.name}: {part.filename} is cut short")
+                    left -= len(chunk)
+                    w.write(inflater.inflate(chunk))
+            if (info.file_size, info.CRC) != (part.file_size, part.CRC):
+                raise RuntimeError(f"{src.name}: {part.filename} does not match its checksum")
+    if src.parent == workdir:
+        src.unlink()  # the runner has little disk
+    return out
 
 
 def stage_measurements(src: Path, workdir: Path, nodata: int, skip: list[int]) -> Path:

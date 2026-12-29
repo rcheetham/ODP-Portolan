@@ -757,6 +757,12 @@
       "href": "./pa_tree_canopy_2006_2008/collection.json",
       "type": "application/json",
       "title": "Pennsylvania High-Resolution Tree Canopy (2006-2008)"
+    },
+    {
+      "rel": "child",
+      "href": "./pa_land_cover_2013/collection.json",
+      "type": "application/json",
+      "title": "Pennsylvania High-Resolution Land Cover (2013)"
     }
   ],
   "updated": "2026-12-28T20:10:52Z"

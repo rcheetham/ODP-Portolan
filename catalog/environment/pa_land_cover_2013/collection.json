@@ -1,0 +1,190 @@
+{
+  "type": "Collection",
+  "id": "pa_land_cover_2013",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/classification/v2.0.0/schema.json"
+  ],
+  "title": "Pennsylvania High-Resolution Land Cover (2013)",
+  "description": "Land cover in Pennsylvania in 2013, in twelve classes at a resolution of 1 meter. The University of Vermont Spatial Analysis Laboratory mapped it from LiDAR of 2006 to 2008 and aerial imagery of 2005 to 2008 and 2013.\n\nSource: [Pennsylvania High-Resolution Land Cover](https://opendataphilly.org/datasets/pa-high-resolution-land-cover-2013/) on OpenDataPhilly.",
+  "keywords": [
+    "Environment",
+    "Planning / Zoning"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "University of Vermont Spatial Analysis Laboratory",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.uvm.edu/rsenr/sal/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Environment"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=landcover_2013_pennsylvania.xml",
+      "title": "Use limits in the source metadata"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.pasda.psu.edu/download/uvm_spatialanalysislab/landcover_2013_pennsylvania/landcover_2013_pennsylvania.zip",
+      "type": "text/html",
+      "title": "Source zipped raster"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/pa-high-resolution-land-cover-2013/",
+      "type": "text/html",
+      "title": "Original source"
+    }
+  ],
+  "assets": {
+    "pa_land_cover_2013": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/pa_land_cover_2013/pa_land_cover_2013.tif",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "title": "Pennsylvania High-Resolution Land Cover (2013)",
+      "roles": [
+        "data"
+      ],
+      "nodata": 0,
+      "classification:classes": [
+        {
+          "value": 1,
+          "name": "water",
+          "title": "Water",
+          "color_hint": "4FA3D9"
+        },
+        {
+          "value": 2,
+          "name": "emergent_wetlands",
+          "title": "Emergent wetlands",
+          "color_hint": "5BB5A2"
+        },
+        {
+          "value": 3,
+          "name": "tree_canopy",
+          "title": "Tree canopy",
+          "color_hint": "2E7D32"
+        },
+        {
+          "value": 4,
+          "name": "scrub_shrub",
+          "title": "Scrub/shrub",
+          "color_hint": "8BA446"
+        },
+        {
+          "value": 5,
+          "name": "low_vegetation",
+          "title": "Low vegetation",
+          "color_hint": "B5D98A"
+        },
+        {
+          "value": 6,
+          "name": "barren",
+          "title": "Barren",
+          "color_hint": "C8A97E"
+        },
+        {
+          "value": 7,
+          "name": "structures",
+          "title": "Structures",
+          "color_hint": "D84315"
+        },
+        {
+          "value": 8,
+          "name": "other_impervious",
+          "title": "Other impervious surfaces",
+          "color_hint": "A0A0A0"
+        },
+        {
+          "value": 9,
+          "name": "roads",
+          "title": "Roads",
+          "color_hint": "424242"
+        },
+        {
+          "value": 10,
+          "name": "canopy_over_structures",
+          "title": "Tree canopy over structures",
+          "color_hint": "8D6E3F"
+        },
+        {
+          "value": 11,
+          "name": "canopy_over_impervious",
+          "title": "Tree canopy over other impervious surfaces",
+          "color_hint": "6E8F6E"
+        },
+        {
+          "value": 12,
+          "name": "canopy_over_roads",
+          "title": "Tree canopy over roads",
+          "color_hint": "3F5F43"
+        }
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  }
+}
