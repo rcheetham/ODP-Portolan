@@ -470,7 +470,9 @@ def make_cog(url: str, workdir: Path, out: Path, entry: dict) -> None:
     ``stream`` names a member of the ZIP to read in place. A statewide raster
     of 1 meter pixels unpacks to more than the disk of the runner.
     ``cog_options`` replaces options of the COG driver. A classified raster
-    also names its background value in ``nodata`` if the source sets none.
+    also names its background value in ``nodata`` if the source sets none, and
+    the code of its projection in ``crs`` if the source has the projection
+    without a code.
     """
     import zipfile
 
@@ -509,6 +511,11 @@ def make_cog(url: str, workdir: Path, out: Path, entry: dict) -> None:
                                      for v, h in colors.items()})
                 if "nodata" in entry:
                     w.nodata = entry["nodata"]
+                if entry.get("crs"):
+                    named = rasterio.CRS.from_user_input(entry["crs"])
+                    if w.crs != named:
+                        raise RuntimeError(f"{src}: the projection is not {entry['crs']}")
+                    w.crs = named
             src = staged
     if "nodata" in entry and not colors:
         src = stage_measurements(src, workdir, entry["nodata"], entry.get("overview_skip", []))

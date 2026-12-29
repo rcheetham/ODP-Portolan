@@ -31,7 +31,8 @@ and ``geometry`` ("polygon", "line" or "point") for a layer. Optional keys:
     source         "carto" for a Carto table. ``service`` is then the
                    Carto table name. "file" for one GeoJSON, zipped shapefile,
                    CSV or XLSX file. ``service`` is then its URL. Default "arcgis".
-    crs            for a zipped shapefile without a .prj, its CRS, such as "EPSG:2272"
+    crs            for a zipped shapefile without a .prj, its CRS, such as "EPSG:2272". For a raster, the code of the
+                   projection that the source gives without a code
     member         for a ZIP with several shapefiles, the file name of the one to read
     sheet          for an XLSX file, the sheet to read, when it is not the first
     jkan_match     for a file, a regex for its URL in the jkan record. The

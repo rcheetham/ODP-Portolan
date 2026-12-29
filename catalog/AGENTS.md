@@ -513,6 +513,7 @@ below are tables with no geometry and no PMTiles.
 | `nlcd_tree_canopy` | `environment/nlcd_tree_canopy` | Raster | What percent of each 30-meter pixel in Pennsylvania was under tree canopy, by year from 2011 to 2021? |
 | `pa_tree_canopy_2006_2008` | `environment/pa_tree_canopy_2006_2008` | Raster | Which square meters of Pennsylvania were under tree canopy in 2006 to 2008? |
 | `pa_land_cover_2013` | `environment/pa_land_cover_2013` | Raster | What covered each square meter of Pennsylvania in 2013? |
+| `drb_land_cover_2013` | `environment/drb_land_cover_2013` | Raster | What covered each square meter of the Delaware River Basin and the counties around it in 2013? |
 
 A collection's files sit under its path: `<path>/<collection>.parquet`.
 

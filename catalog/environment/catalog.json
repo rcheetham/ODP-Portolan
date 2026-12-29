@@ -763,6 +763,12 @@
       "href": "./pa_land_cover_2013/collection.json",
       "type": "application/json",
       "title": "Pennsylvania High-Resolution Land Cover (2013)"
+    },
+    {
+      "rel": "child",
+      "href": "./drb_land_cover_2013/collection.json",
+      "type": "application/json",
+      "title": "Delaware River Basin High-Resolution Land Cover (2013)"
     }
   ],
   "updated": "2026-12-29T05:23:51Z"

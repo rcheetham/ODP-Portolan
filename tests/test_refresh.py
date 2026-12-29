@@ -765,6 +765,31 @@ if find_spec("rasterio"):  # the refresh installs it. CI does not.
         check(zipfile.ZipFile(tmp / "repacked.zip").testzip() is None and not (tmp / "d64.zip").exists(),
               "the repacked ZIP replaces the download")
 
+        # A projection without a code gets the code that the entry names. A different one is an error.
+        wkt = rasterio.CRS.from_epsg(5070).to_wkt().replace(',AUTHORITY["EPSG","5070"]', "").replace(
+            "NAD83 / Conus Albers", "Albers of the source")
+        with rasterio.open(tmp / "nocode.tif", "w", driver="GTiff", width=600, height=600, count=1, dtype="uint8",
+                           crs=rasterio.CRS.from_wkt(wkt), transform=from_origin(1700000, 2050000, 1, 1)) as w:
+            w.write(np.tile(np.array([0, 1], dtype="uint8"), (600, 300)), 1)
+        nocode = {"stream": "nocode.tif", "nodata": 0, "crs": "EPSG:5070",
+                  "classes": [{"value": 1, "color_hint": "2E7D32"}]}
+
+        def zipped(url, wd):
+            with zipfile.ZipFile(tmp / "nocode.zip", "w", zipfile.ZIP_DEFLATED) as z:
+                z.write(tmp / "nocode.tif", "nocode.tif")
+            return tmp / "nocode.zip"
+        extractor.fetch = zipped
+        with rasterio.open(tmp / "nocode.tif") as r:
+            check(r.crs.to_epsg() is None, "the source projection has no code")
+        extractor.make_cog("x", tmp, tmp / "named.tif", nocode)
+        with rasterio.open(tmp / "named.tif") as r:
+            check(r.crs.to_epsg() == 5070, "the COG names the code of the projection")
+        try:
+            extractor.make_cog("x", tmp, tmp / "wrong.tif", {**nocode, "crs": "EPSG:2272"})
+            check(False, "a different projection is an error")
+        except RuntimeError as e:
+            check("EPSG:2272" in str(e), "a different projection is an error")
+
     # One raster per year. No average includes a code or nodata, and every pixel keeps its value.
     with tempfile.TemporaryDirectory() as d:
         tmp = Path(d)

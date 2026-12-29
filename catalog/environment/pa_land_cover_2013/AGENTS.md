@@ -63,6 +63,9 @@ the file marks it as nodata.
 - [Pennsylvania High-Resolution Tree Canopy](../pa_tree_canopy_2006_2008/AGENTS.md)
   comes from the same laboratory and the same LiDAR. Do not subtract one from the
   other to measure change.
+- [Delaware River Basin High-Resolution Land Cover](../drb_land_cover_2013/AGENTS.md)
+  has the same classes for New Jersey, Delaware, Maryland and part of New York.
+  Where the two overlap, do not add them together.
 
 ## Example queries
 
