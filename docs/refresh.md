@@ -176,6 +176,16 @@ A raster of measurements, such as percent canopy, sets two more keys:
 - `overview_skip` lists codes that are not measurements. The full resolution
   keeps them. No average includes them.
 
+A year in `files` can set its own raster options, such as `stream` or `crs`:
+
+- A `url` that ends in `/` is a folder with one zipped raster for each map tile.
+  The refresh joins them. A tile that is off the grid stops the refresh.
+- `members` is a pattern of file names in the ZIP. The refresh reads only those
+  files, by byte range. The 2018 elevation raster is a small part of a very large ZIP.
+- `layer` names a raster in a file geodatabase.
+- `crs` is the code of the horizontal projection. A source that also names a
+  vertical datum needs it.
+
 To add a year, add its URL and dates to `files`.
 
 ## What a run does

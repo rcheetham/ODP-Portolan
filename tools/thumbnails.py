@@ -274,8 +274,31 @@ def raster_asset(doc: dict, collection: str) -> dict:
     return held[max(held)] if held else newest_data(doc, collection)
 
 
+def shaded_relief(band, valid, cell: float):
+    """Colors for elevations: a ramp from green to brown to white, shaded from the northwest."""
+    import numpy as np
+
+    low, high = np.percentile(band[valid], [1, 99])
+    level = np.clip((band - low) / (high - low), 0, 1)
+    stops = [0, 0.15, 0.4, 0.7, 1]
+    ramp = [(84, 140, 104), (170, 196, 130), (226, 205, 150), (176, 130, 92), (245, 240, 235)]
+    ground = np.where(valid, band, low)
+    south, east = np.gradient(ground, cell)
+    # 8 makes low hills visible at the scale of a city.
+    slope, aspect = np.arctan(8 * np.hypot(south, east)), np.arctan2(south, -east)
+    sun, zenith = np.radians(135), np.radians(45)
+    shade = np.clip(np.cos(zenith) * np.cos(slope) + np.sin(zenith) * np.sin(slope) * np.cos(sun - aspect), 0, 1)
+    rgb = np.stack([np.interp(level, stops, [c[i] for c in ramp]) for i in range(3)])
+    rgb = np.clip(rgb * (0.45 + 0.75 * shade), 0, 254)
+    return np.where(valid, rgb, 255).astype(np.uint8)
+
+
 def render_raster(collection: str, staged: Path | None) -> str:
-    """Draw a COG's color table on white, over a 3:2 frame around the full raster."""
+    """Draw a COG on white, over a 3:2 frame around the full raster.
+
+    The colors come from its color table. A raster of decimals has none, and
+    gets shaded relief.
+    """
     import numpy as np
     import rasterio
     from rasterio.enums import Resampling
@@ -295,8 +318,12 @@ def render_raster(collection: str, staged: Path | None) -> str:
         band = r.read(1, window=Window((r.width - w) // 2, (r.height - h) // 2, w, h),
                       out_shape=(height, SIZE), boundless=True, fill_value=fill,
                       resampling=Resampling.nearest)
-        table = r.colormap(1)
+        relief = r.dtypes[0].startswith("float")
+        table = {} if relief else r.colormap(1)
+        cell = r.res[0] * w / SIZE
     rgb = np.full((3, height, SIZE), 255, dtype=np.uint8)
+    if relief:
+        rgb = shaded_relief(band, band != fill, cell)
     for value, color in table.items():
         if value != fill and color[:3] != (0, 0, 0):  # black marks a code, not a class or measure
             rgb[:, band == value] = np.array(color[:3], dtype=np.uint8)[:, None]
@@ -313,7 +340,7 @@ def render_raster(collection: str, staged: Path | None) -> str:
     }
     doc["assets"]["thumbnail"].setdefault("title", f"{doc.get('title', collection)} thumbnail")
     write_json(coll_dir / "collection.json", doc)
-    return "A, full raster, color table"
+    return f"A, full raster, {'shaded relief' if relief else 'color table'}"
 
 
 def needs_thumbnail(collection: str) -> bool:

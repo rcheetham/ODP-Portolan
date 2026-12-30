@@ -787,6 +787,12 @@
       "href": "./topographic_contours_2ft/collection.json",
       "type": "application/json",
       "title": "Topographic Contours - 2 ft"
+    },
+    {
+      "rel": "child",
+      "href": "./digital_elevation_model/collection.json",
+      "type": "application/json",
+      "title": "Digital Elevation Model (DEM)"
     }
   ],
   "updated": "2026-12-30T18:20:27Z"

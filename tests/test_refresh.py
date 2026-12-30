@@ -869,6 +869,67 @@ if find_spec("rasterio"):  # the refresh installs it. CI does not.
         except RuntimeError as e:
             check("EPSG:2272" in str(e), "a different projection is an error")
 
+    # Elevations from a folder of tiles. The joined raster keeps each value, and every
+    # empty pixel gets the nodata value of the entry.
+    with tempfile.TemporaryDirectory() as d:
+        tmp = Path(d)
+
+        def tile(name, left, value):
+            pixels = np.full((600, 600), value, dtype="float32")
+            pixels[:100] = -9999
+            with rasterio.open(tmp / f"{name}.tif", "w", driver="GTiff", width=600, height=600, count=1,
+                               dtype="float32", crs="EPSG:2272", transform=from_origin(left, 240000, 3, 3),
+                               nodata=-9999) as w:
+                w.write(pixels, 1)
+            with zipfile.ZipFile(tmp / f"{name}.zip", "w") as z:
+                z.write(tmp / f"{name}.tif", f"{name}.tif")
+        tile("a", 2690000, 10.25)
+        tile("b", 2690000 + 1800, 20.5)
+        real_list, extractor.folder_files = extractor.folder_files, lambda url: {f"{url}{n}.zip": "" for n in "ab"}
+        extractor.fetch = lambda url, wd: tmp / url.rsplit("/", 1)[1]
+        dem = {"nodata": -32767, "crs": "EPSG:2272"}
+        (tmp / "w").mkdir()
+        extractor.make_cog("https://x/tiles/", tmp / "w", tmp / "dem.tif", dem)
+        with rasterio.open(tmp / "dem.tif") as r:
+            row = r.read(1)[:, [0, 599, 600, 1199]]
+            check(row[0].tolist() == [-32767] * 4 and row[100].tolist() == [10.25, 10.25, 20.5, 20.5],
+                  f"joined tiles keep their values: {row[[0, 100]]}")
+            check(r.nodata == -32767 and r.shape == (600, 1200) and r.tags(ns="IMAGE_STRUCTURE")["PREDICTOR"] == "3",
+                  "a raster of decimals has the entry's nodata value and predictor 3")
+        tile("b", 2690000 + 1801, 20.5)
+        (tmp / "w2").mkdir()
+        try:
+            extractor.make_cog("https://x/tiles/", tmp / "w2", tmp / "off.tif", dem)
+            check(False, "a tile off the grid is an error")
+        except RuntimeError as e:
+            check("does not match" in str(e), "a tile off the grid is an error")
+        extractor.folder_files = real_list
+
+        # Only the named files of a remote ZIP are read.
+        import io
+
+        class RangeReply(io.BytesIO):
+            status, headers = 206, {"Content-Length": str((tmp / "a.zip").stat().st_size)}
+
+        def ranged(request, timeout):
+            data = (tmp / "a.zip").read_bytes()
+            if request.get_method() == "HEAD":
+                return RangeReply()
+            start, end = request.headers["Range"].removeprefix("bytes=").split("-")
+            return RangeReply(data[int(start):int(end) + 1])
+        import urllib.request
+        real_open, urllib.request.urlopen = urllib.request.urlopen, ranged
+        try:
+            extractor.fetch_members("https://x/a.zip", r"a\.t", tmp / "some")
+            check((tmp / "some" / "a.tif").read_bytes() == (tmp / "a.tif").read_bytes(), "a file of a remote ZIP is whole")
+            try:
+                extractor.fetch_members("https://x/a.zip", r"nothing", tmp / "none")
+                check(False, "a pattern without a match is an error")
+            except RuntimeError:
+                pass
+        finally:
+            urllib.request.urlopen = real_open
+
     # One raster per year. No average includes a code or nodata, and every pixel keeps its value.
     with tempfile.TemporaryDirectory() as d:
         tmp = Path(d)

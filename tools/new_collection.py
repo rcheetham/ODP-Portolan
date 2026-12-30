@@ -45,6 +45,8 @@ and ``geometry`` ("polygon", "line" or "point") for a layer. Optional keys:
                    {"2025-2026": {"url": ..., "sheet": ..., "lacks": [...], "set": {...}}}.
                    ``service`` is then the newest URL. See ``download_year`` in tools/extract.py
                    A period with several source files lists them in "parts"
+                   For a yearly raster, also "start" and "end", and any raster option below. "members" is a
+                   pattern of the files to fetch from a ZIP, and "layer" is a raster in a geodatabase
     period         for yearly files, what one file covers. Default a school year:
                    {"noun": "fiscal quarter", "pattern": "<YYYY-QN>", "type": "string",
                    "description": ...}. ``type`` "int32" is for plain years

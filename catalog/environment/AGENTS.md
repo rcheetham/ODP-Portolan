@@ -130,3 +130,4 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [Topographic Contours - 10 ft](topographic_contours_10ft/README.md) | `topographic_contours_10ft` | [AGENTS.md](topographic_contours_10ft/AGENTS.md) |
 | [Topographic Contours - 1 ft](topographic_contours_1ft/README.md) | `topographic_contours_1ft` | [AGENTS.md](topographic_contours_1ft/AGENTS.md) |
 | [Topographic Contours - 2 ft](topographic_contours_2ft/README.md) | `topographic_contours_2ft` | [AGENTS.md](topographic_contours_2ft/AGENTS.md) |
+| [Digital Elevation Model (DEM)](digital_elevation_model/README.md) | `digital_elevation_model` | [AGENTS.md](digital_elevation_model/AGENTS.md) |

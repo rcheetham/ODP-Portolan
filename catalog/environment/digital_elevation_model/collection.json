@@ -1,0 +1,115 @@
+{
+  "type": "Collection",
+  "id": "digital_elevation_model",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "title": "Digital Elevation Model (DEM)",
+  "description": "The elevation of the ground in Philadelphia, in feet, from LiDAR. There is one raster for each survey year: 2008, 2010, 2015, 2018, 2022 and 2025. The pixels are 3 to 5 feet square.\n\nSource: [Digital Elevation Model](https://opendataphilly.org/datasets/digital-elevation-model-dem/) on OpenDataPhilly.\n\nOne Cloud Optimized GeoTIFF per year, at `https://data.source.coop/opendataphilly/odp-portolan/environment/digital_elevation_model/year=<YYYY>/digital_elevation_model.tif`.",
+  "keywords": [
+    "Environment"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Environment"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/DEM/tiles/",
+      "type": "text/html",
+      "title": "Source raster file"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/digital-elevation-model-dem/",
+      "type": "text/html",
+      "title": "Original source"
+    }
+  ],
+  "assets": {
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "item_assets": {
+    "data": {
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "title": "Digital Elevation Model (DEM)",
+      "roles": [
+        "data"
+      ],
+      "nodata": -32767
+    }
+  }
+}

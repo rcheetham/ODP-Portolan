@@ -28,7 +28,10 @@ a different order, which is how the refresh skips a no-op version.
 """
 from __future__ import annotations
 
+import contextlib
+import io
 import json
+import re
 import shutil
 import subprocess
 import sys
@@ -313,6 +316,64 @@ def fetch(url: str, workdir: Path) -> Path:
             if attempt == 3:
                 raise
             time.sleep(5 * attempt)
+
+
+class RemoteFile(io.RawIOBase):
+    """A file on a web server, read by byte range. ``zipfile`` can then open a remote ZIP."""
+
+    def __init__(self, url: str) -> None:
+        import urllib.request
+
+        self.url, self.at = url, 0
+        with urllib.request.urlopen(urllib.request.Request(url, method="HEAD"), timeout=60) as response:
+            self.size = int(response.headers["Content-Length"])
+
+    def seekable(self) -> bool:
+        return True
+
+    def readable(self) -> bool:
+        return True
+
+    def seek(self, offset: int, whence: int = 0) -> int:
+        self.at = offset + (0, self.at, self.size)[whence]
+        return self.at
+
+    def tell(self) -> int:
+        return self.at
+
+    def readinto(self, buffer) -> int:
+        import time
+        import urllib.request
+
+        end = min(self.at + len(buffer), self.size)
+        if end <= self.at:
+            return 0
+        request = urllib.request.Request(self.url, headers={"Range": f"bytes={self.at}-{end - 1}"})
+        for attempt in range(1, 4):  # the retries of fetch
+            try:
+                with urllib.request.urlopen(request, timeout=600) as response:
+                    if response.status != 206:
+                        raise RuntimeError(f"{self.url}: the server ignores byte ranges")
+                    data = response.read()
+                break
+            except OSError:
+                if attempt == 3:
+                    raise
+                time.sleep(5 * attempt)
+        buffer[:len(data)] = data
+        self.at += len(data)
+        return len(data)
+
+
+def fetch_members(url: str, pattern: str, folder: Path) -> None:
+    """Unpack the files of a remote ZIP whose name matches ``pattern``. Download nothing else."""
+    import zipfile
+
+    with zipfile.ZipFile(io.BufferedReader(RemoteFile(url), 1 << 24)) as archive:
+        names = [n for n in archive.namelist() if re.match(pattern, n.rsplit("/", 1)[-1])]
+        if not names:
+            raise RuntimeError(f"{url}: no file matches {pattern}")
+        archive.extractall(folder, names)
 
 
 def unzip_shapefile(src: Path, workdir: Path, member: str | None, crs: str | None) -> Path:
@@ -634,21 +695,33 @@ def make_cog(url: str, workdir: Path, out: Path, entry: dict) -> None:
     also names its background value in ``nodata`` if the source sets none, and
     the code of its projection in ``crs`` if the source has the projection
     without a code.
+
+    A ``url`` that ends in ``/`` is a folder of zipped rasters, one for each
+    map tile. ``members`` is a pattern of file names in a ZIP. The refresh
+    then downloads only those files. ``layer`` names a raster in a file
+    geodatabase.
     """
     import zipfile
 
     import rasterio
     from rasterio.shutil import copy as rio_copy
 
-    src = fetch(url, workdir)
+    folder = workdir / "unzipped"
+    if url.endswith("/"):
+        src = join_tiles(url, workdir)
+    elif entry.get("members"):
+        fetch_members(url, entry["members"], folder)
+        src = workdir / "source.zip"  # not on disk; its files are in the folder
+    else:
+        src = fetch(url, workdir)
     if entry.get("stream"):
         src = f"/vsizip/{repack_deflate64(src, workdir, entry['stream']).as_posix()}/{entry['stream']}"
     elif src.suffix == ".zip":
-        folder = workdir / "unzipped"
-        with zipfile.ZipFile(src) as archive:
-            archive.extractall(folder)
-        # An ArcInfo grid is a folder that holds hdr.adf. A GeoTIFF is one file.
-        found = [p.parent for p in folder.rglob("hdr.adf")] + sorted(
+        if not entry.get("members"):
+            with zipfile.ZipFile(src) as archive:
+                archive.extractall(folder)
+        # An ArcInfo grid is a folder that holds hdr.adf. A geodatabase is a folder. A GeoTIFF is one file.
+        found = [p.parent for p in folder.rglob("hdr.adf")] + sorted(folder.rglob("*.gdb")) + sorted(
             p for p in folder.rglob("*") if p.suffix.lower() in (".tif", ".tiff"))
         if entry.get("member"):
             found = [p for p in found if p.name == entry["member"]]
@@ -656,6 +729,8 @@ def make_cog(url: str, workdir: Path, out: Path, entry: dict) -> None:
             raise RuntimeError(f"{src.name}: expected one raster, found {[p.name for p in found]}; "
                                "set member in sources.json")
         src = found[0]
+        if entry.get("layer"):
+            src = f'OpenFileGDB:"{src.as_posix()}":{entry["layer"]}'
     colors = {c["value"]: c["color_hint"] for c in entry.get("classes", []) if c.get("color_hint")}
     with rasterio.open(src) as raster:
         if raster.count != 1 and colors:
@@ -679,12 +754,40 @@ def make_cog(url: str, workdir: Path, out: Path, entry: dict) -> None:
                     w.crs = named
             src = staged
     if "nodata" in entry and not colors:
-        src = stage_measurements(src, workdir, entry["nodata"], entry.get("overview_skip", []))
-    options = {"BLOCKSIZE": 512, "COMPRESS": "DEFLATE", "PREDICTOR": 2,
+        src = stage_measurements(src, workdir, entry["nodata"], entry.get("overview_skip", []), entry.get("crs"))
+    with rasterio.open(src) as raster:
+        predictor = 3 if raster.dtypes[0].startswith("float") else 2
+    options = {"BLOCKSIZE": 512, "COMPRESS": "DEFLATE", "PREDICTOR": predictor,
                "OVERVIEW_RESAMPLING": "NEAREST" if colors else "AVERAGE",
                "STATISTICS": "YES", "BIGTIFF": "IF_SAFER", "NUM_THREADS": "ALL_CPUS",
                **entry.get("cog_options", {})}
     rio_copy(src, out, driver="COG", **options)
+
+
+def join_tiles(url: str, workdir: Path) -> Path:
+    """One GeoTIFF from a folder of zipped rasters that share one grid of pixels."""
+    import rasterio
+    from rasterio.merge import merge
+
+    tiles = []
+    for number, link in enumerate(sorted(folder_files(url))):
+        folder = workdir / "tiles" / str(number)
+        folder.mkdir(parents=True)
+        src = fetch(link, folder)
+        tiles.append(f"/vsizip/{src.as_posix()}/{link.rsplit('/', 1)[1][:-4]}.tif")
+    with rasterio.open(tiles[0]) as first:
+        kind, (width, height), (left, top) = (first.crs, first.dtypes, first.nodata), first.res, first.transform * (0, 0)
+    for tile in tiles:  # merge moves a tile that is off the grid, and says nothing
+        with rasterio.open(tile) as raster:
+            x, y = raster.transform * (0, 0)
+            off = max(abs(v - round(v)) for v in ((x - left) / width, (y - top) / height))
+            if (raster.crs, raster.dtypes, raster.nodata) != kind or raster.res != (width, height) or off > 1e-3:
+                raise RuntimeError(f"{tile}: the tile does not match the first tile")
+    out = workdir / "joined.tif"
+    merge(tiles, dst_path=out, mem_limit=512, dst_kwds={
+        "tiled": True, "blockxsize": 512, "blockysize": 512, "compress": "DEFLATE", "BIGTIFF": "YES"})
+    shutil.rmtree(workdir / "tiles")
+    return out
 
 
 def repack_deflate64(src: Path, workdir: Path, member: str) -> Path:
@@ -736,7 +839,7 @@ def repack_deflate64(src: Path, workdir: Path, member: str) -> Path:
     return out
 
 
-def stage_measurements(src: Path, workdir: Path, nodata: int, skip: list[int]) -> Path:
+def stage_measurements(src: Path, workdir: Path, nodata: int, skip: list[int], crs: str | None = None) -> Path:
     """A copy of a one-band raster with ``nodata`` set and averaged overviews.
 
     Each pixel keeps its value. ``skip`` lists codes that are not measurements,
@@ -744,35 +847,58 @@ def stage_measurements(src: Path, workdir: Path, nodata: int, skip: list[int]) -
     not include them, so the overviews come from a second copy that has nodata
     in their place. That copy has no color table, because GDAL averages the
     colors of a band that has one. The COG driver then uses the overviews of
-    the first copy's ``.ovr`` file.
+    the first copy's ``.ovr`` file. A raster with no codes and no color table
+    needs no second copy. The COG driver then makes the averages.
+
+    A source with another nodata value gets ``nodata`` in those pixels.
+    ``crs`` is the code of the horizontal projection. It replaces a projection
+    without a code, or one that also names a vertical datum.
     """
     import numpy as np
+    import pyproj
     import rasterio
     from rasterio.enums import Resampling
 
     staged, masked = workdir / "staged.tif", workdir / "masked.tif"
     with rasterio.open(src) as raster:
         if raster.count != 1:
-            raise RuntimeError(f"{src.name}: nodata needs a single-band raster")
+            raise RuntimeError(f"{src}: nodata needs a single-band raster")
+        projection = raster.crs
+        if crs:
+            projection = rasterio.CRS.from_user_input(crs)
+            # The text of a projection varies between programs. Its coordinates do not.
+            corner = raster.transform * (0, 0)
+            moved = pyproj.Transformer.from_crs(
+                pyproj.CRS(raster.crs.to_wkt()).to_2d(), crs, always_xy=True).transform(*corner)
+            if max(abs(m - c) for m, c in zip(moved, corner)) > 1e-3:
+                raise RuntimeError(f"{src}: the projection is not {crs}")
+        try:
+            colors = raster.colormap(1)
+        except ValueError:
+            colors = None
+        other = raster.nodata is not None and raster.nodata != nodata
         shape = {"driver": "GTiff", "width": raster.width, "height": raster.height, "count": 1,
-                 "dtype": raster.dtypes[0], "crs": raster.crs, "transform": raster.transform,
+                 "dtype": raster.dtypes[0], "crs": projection, "transform": raster.transform,
                  "nodata": nodata, "tiled": True, "blockxsize": 512, "blockysize": 512,
                  "compress": "DEFLATE", "BIGTIFF": "IF_SAFER"}
-        with rasterio.open(staged, "w", **shape) as a, rasterio.open(masked, "w", **shape) as b:
-            try:
-                a.write_colormap(1, raster.colormap(1))
-            except ValueError:
-                pass  # the source has no color table
+        with contextlib.ExitStack() as files:
+            a = files.enter_context(rasterio.open(staged, "w", **shape))
+            b = files.enter_context(rasterio.open(masked, "w", **shape)) if skip or colors else None
+            if colors:
+                a.write_colormap(1, colors)
             for _, window in a.block_windows(1):
                 pixels = raster.read(1, window=window)
+                if other:
+                    pixels[raster.read_masks(1, window=window) == 0] = nodata
                 a.write(pixels, 1, window=window)
-                b.write(np.where(np.isin(pixels, skip), nodata, pixels).astype(pixels.dtype),
-                        1, window=window)
+                if b:
+                    b.write(np.where(np.isin(pixels, skip), nodata, pixels).astype(pixels.dtype),
+                            1, window=window)
         factors, size = [], max(raster.width, raster.height)
         while size > 512:
             factors.append(2 ** (len(factors) + 1))
             size /= 2
-    if factors:
+    if factors and b:
         with rasterio.Env(TIFF_USE_OVR=True, COMPRESS_OVERVIEW="DEFLATE"), \
                 rasterio.open(masked, "r+") as b:
             b.build_overviews(factors, Resampling.average)
@@ -802,7 +928,7 @@ def extract(collection: str, out: Path, sources: dict | None = None,
         out.parent.mkdir(parents=True, exist_ok=True)
         with tempfile.TemporaryDirectory(prefix=f"extract-{collection}-") as tmp:
             if entry["kind"] == "raster":
-                make_cog(entry["files"][year]["url"], Path(tmp), out, entry)
+                make_cog(entry["files"][year]["url"], Path(tmp), out, {**entry, **entry["files"][year]})
                 return ExtractResult(0, 0, 0, multihash(out))
             if entry["kind"] == "layer":
                 points, raw = Path(tmp) / "points.parquet", Path(tmp) / "raw.parquet"

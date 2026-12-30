@@ -1272,6 +1272,52 @@
       "frequency_source": "https://opendataphilly.org/datasets/dams/",
       "min_days": 7
     },
+    "digital_elevation_model": {
+      "kind": "raster",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/digital-elevation-model-dem/",
+      "min_days": 30,
+      "source": "file",
+      "mode": "yearly",
+      "crs": "EPSG:2272",
+      "files": {
+        "2025": {
+          "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/DEM/tiles/",
+          "start": "2025-04-01T00:00:00Z",
+          "end": "2025-05-01T00:00:00Z"
+        },
+        "2022": {
+          "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2022/Products/Philadelphia_dem_3ft_2022.zip",
+          "stream": "Philadelphia_dem_3ft_2022.tif",
+          "crs": "EPSG:6565",
+          "start": "2022-04-01T00:00:00Z",
+          "end": "2022-05-01T00:00:00Z"
+        },
+        "2018": {
+          "url": "https://www.pasda.psu.edu/download/phillyLiDAR/LAS2018/Philly_DEM_2018.zip",
+          "members": "a0000000[1-8]\\.|a000000(1[d-f]|2[01])\\.|gdb$|timestamps$",
+          "layer": "DEM3ft",
+          "start": "2018-04-01T00:00:00Z",
+          "end": "2018-05-01T00:00:00Z"
+        },
+        "2015": {
+          "url": "https://www.pasda.psu.edu/download/phillyLiDAR/LAS2015/PhillyLiDAR_DEM5ft.zip",
+          "start": "2015-04-01T00:00:00Z",
+          "end": "2015-05-01T00:00:00Z"
+        },
+        "2010": {
+          "url": "https://www.pasda.psu.edu/download/phillyLiDAR/LAS2010/2010DEM5FT.zip",
+          "start": "2010-04-01T00:00:00Z",
+          "end": "2010-05-01T00:00:00Z"
+        },
+        "2008": {
+          "url": "https://www.pasda.psu.edu/download/phillyLiDAR/LAS2008/DEM_2008.zip",
+          "start": "2008-04-01T00:00:00Z",
+          "end": "2008-05-01T00:00:00Z"
+        }
+      },
+      "nodata": -32767
+    },
     "dor_easements": {
       "service": "DOR_Easement",
       "kind": "layer",
