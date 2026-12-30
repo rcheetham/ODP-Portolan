@@ -5618,6 +5618,90 @@
         "zoom": 17
       }
     },
+    "topographic_contours_2ft": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/topographic-contours/",
+      "min_days": 30,
+      "source": "file",
+      "mode": "yearly",
+      "files": {
+        "2018": {
+          "url": "https://www.pasda.psu.edu/download/phillyLiDAR/LAS2018/PhiladelphiaContours2ft2018.zip",
+          "lacks": [
+            "FCODE",
+            "SOURCE",
+            "DATE_UPDAT",
+            "BRIDGE_ID",
+            "LENGTH",
+            "LEN",
+            "FNODE_",
+            "TNODE_",
+            "LPOLY_",
+            "RPOLY_"
+          ],
+          "extra": [
+            "OBJECTID"
+          ]
+        },
+        "2015": {
+          "url": "https://www.pasda.psu.edu/download/philacity/data/PhillyGSC_Contour_2015_1ft.zip",
+          "tiles": true,
+          "where": "CONTOUR % 2 = 0",
+          "lacks": [
+            "FCODE",
+            "SOURCE",
+            "DATE_UPDAT",
+            "BRIDGE_ID",
+            "LENGTH",
+            "LEN",
+            "FNODE_",
+            "TNODE_",
+            "LPOLY_",
+            "RPOLY_"
+          ]
+        },
+        "2004": {
+          "url": "https://www.pasda.psu.edu/download/philacity/data/PhiladelphiaContours2ft200712.zip",
+          "lacks": [
+            "ID",
+            "INDEX10FT",
+            "INDEX20FT",
+            "INDEX50FT",
+            "SHAPE_Length"
+          ]
+        }
+      },
+      "columns": {
+        "ELEVATION": "INTEGER",
+        "ID": "INTEGER",
+        "INDEX10FT": "INTEGER",
+        "INDEX20FT": "INTEGER",
+        "INDEX50FT": "INTEGER",
+        "SHAPE_Length": "DOUBLE",
+        "FCODE": "INTEGER",
+        "SOURCE": "VARCHAR",
+        "DATE_UPDAT": "VARCHAR",
+        "BRIDGE_ID": "VARCHAR",
+        "LENGTH": "DOUBLE",
+        "LEN": "DOUBLE",
+        "FNODE_": "INTEGER",
+        "TNODE_": "INTEGER",
+        "LPOLY_": "INTEGER",
+        "RPOLY_": "INTEGER"
+      },
+      "rename": {
+        "ELEV": "ELEVATION",
+        "CONTOUR": "ELEVATION"
+      },
+      "thumbnail": {
+        "center": [
+          -75.217,
+          40.0495
+        ],
+        "zoom": 16
+      }
+    },
     "traffic_calming_devices": {
       "service": "traffic_calming_devices",
       "kind": "layer",

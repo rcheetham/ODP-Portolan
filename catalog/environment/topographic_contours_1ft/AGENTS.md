@@ -45,7 +45,7 @@ Coordinates are longitude and latitude in CRS84 (WGS 84). DuckDB reads
 Each row is one contour line. The City's [metadata catalog](https://metadata.phila.gov/#home/datasetdetails/5696bec037a762966e837b49/) defines a few of the
 columns, and `table:columns` in `collection.json` repeats those definitions.
 
-The catalog also has contours [10 feet apart](../topographic_contours_10ft/AGENTS.md).
+The catalog also has contours [2 feet apart](../topographic_contours_2ft/AGENTS.md) and [10 feet apart](../topographic_contours_10ft/AGENTS.md).
 
 - `ELEVATION` — the elevation of the line in feet. It has a value in every row.
 - `INDEX10FT`, `INDEX20FT`, `INDEX50FT` — `1` if the elevation is a multiple of 10, 20 or 50 feet. Only in `2015`.

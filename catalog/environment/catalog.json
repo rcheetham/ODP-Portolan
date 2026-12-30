@@ -781,6 +781,12 @@
       "href": "./topographic_contours_1ft/collection.json",
       "type": "application/json",
       "title": "Topographic Contours - 1 ft"
+    },
+    {
+      "rel": "child",
+      "href": "./topographic_contours_2ft/collection.json",
+      "type": "application/json",
+      "title": "Topographic Contours - 2 ft"
     }
   ],
   "updated": "2026-12-30T17:00:28Z"
