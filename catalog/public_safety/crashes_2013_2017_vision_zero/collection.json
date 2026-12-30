@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Vision Zero Crash Data (2013 to 2017)",
   "description": "Crashes in Philadelphia from 2013 to 2017 that were not on an interstate road, from the Pennsylvania Department of Transportation (PennDOT). The City uses the data for policy planning and analysis to support the Vision Zero program.\n\nSource: [Vision Zero Crash Data](https://opendataphilly.org/datasets/vision-zero-crash-data/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2756,
+          39.876426,
+          -74.957789,
+          40.13433
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-30T04:34:17Z",
+          "2026-12-30T04:34:17Z"
         ]
       ]
     }
@@ -116,7 +117,17 @@
       "title": "Vision Zero Crash Data (2013 to 2017)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:34:17Z",
+      "table:row_count": 46863,
+      "odp:content_hash": "v2:431552323183904316180171:46863",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 2030708,
+      "file:checksum": "1220a6eaaebd2ee6ffa9b35e4aa2c75d193d069eb2b9c037394e80db093f21c1effb"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -133,7 +144,9 @@
       "title": "crashes_2013_2017_vision_zero (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 27744501,
+      "file:checksum": "12202fa1fff608a9427d3749c3da714fa2fa0c14b15a1bb7efdddf22702a639427bd"
     },
     "documentation": {
       "href": "./README.md",
@@ -141,6 +154,16 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./crashes_2013_2017_vision_zero.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 170860,
+      "file:checksum": "12207fb2c4fb23f1bcab00963f5c2eeba03906428e41663866e05155e834148192fa",
+      "title": "Vision Zero Crash Data (2013 to 2017) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
@@ -633,5 +656,11 @@
       "name": "bbox",
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
     }
-  ]
+  ],
+  "version": "2026-12-30",
+  "updated": "2026-12-30T04:32:05Z",
+  "odp:source_updated": "2026-12-30T04:34:17Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/vision-zero-crash-data/",
+  "table:row_count": 46863
 }

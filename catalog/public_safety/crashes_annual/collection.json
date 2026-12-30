@@ -8,7 +8,8 @@
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://schemas.portolan-sdi.org/incubating/partition/v1.0.0/schema.json",
     "https://stac-extensions.github.io/storage/v2.0.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Philadelphia Traffic Crashes - Annual",
   "description": "The reportable traffic crashes in Philadelphia, one file per year since 2006, from the Pennsylvania Department of Transportation (PennDOT). OpenDataPhilly joined PennDOT's table of crashes to its table of flags. Each row is one crash, with its time, place, conditions, vehicles, people and injuries. Crashes on interstate highways are included.\n\nSource: [Philadelphia Traffic Crashes - Annual](https://opendataphilly.org/datasets/philadelphia-crashes-annual/) on OpenDataPhilly.\n\nOne GeoParquet file per calendar year. Read every year at once with the glob `s3://opendataphilly/odp-portolan/public_safety/crashes_annual/year=*/crashes_annual.parquet`.",
@@ -45,18 +46,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.282722,
+          39.874694,
+          -74.957548,
+          40.137641
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-30T04:32:18Z",
+          "2026-12-30T04:32:21Z"
         ]
       ]
     }
@@ -134,7 +135,9 @@
       "title": "crashes_annual (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 8372704,
+      "file:checksum": "1220d766c708450ac9381725e177530e780d3b0bcfc34c726df51bbfd8b26d370b2c"
     },
     "documentation": {
       "href": "./README.md",
@@ -142,6 +145,496 @@
       "roles": [
         "documentation"
       ]
+    },
+    "crashes_annual-2006": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Philadelphia Traffic Crashes - Annual, 2006",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_annual/year=2006/crashes_annual.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:20Z",
+      "table:row_count": 11753,
+      "odp:bbox": [
+        -75.27128,
+        39.875833,
+        -74.958886,
+        40.1343
+      ],
+      "odp:content_hash": "v2:108169217008573561369869:11753",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 2514,
+      "odp:emptied_geometries": 0,
+      "file:size": 707708,
+      "file:checksum": "1220cb0dc3ea4707a43830f769304d1d5844ba64f0a97a917c53c3be22e0c2acd546"
+    },
+    "crashes_annual-2007": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Philadelphia Traffic Crashes - Annual, 2007",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_annual/year=2007/crashes_annual.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:19Z",
+      "table:row_count": 11625,
+      "odp:bbox": [
+        -75.269989,
+        39.87597,
+        -74.95772,
+        40.135661
+      ],
+      "odp:content_hash": "v2:106709068711607268243948:11625",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 259,
+      "odp:emptied_geometries": 0,
+      "file:size": 807319,
+      "file:checksum": "12205fa779efcb382972b4162125e243044689dbda2507110746f6fa90b4e2feb162"
+    },
+    "crashes_annual-2008": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Philadelphia Traffic Crashes - Annual, 2008",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_annual/year=2008/crashes_annual.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:20Z",
+      "table:row_count": 10676,
+      "odp:bbox": [
+        -75.272289,
+        39.87625,
+        -74.959091,
+        40.137641
+      ],
+      "odp:content_hash": "v2:99011864732535958382782:10676",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 177,
+      "odp:emptied_geometries": 0,
+      "file:size": 831286,
+      "file:checksum": "1220500868cde56a27b4ee96ce3ae9463a09852c2034389a74ad50f016590a14accf"
+    },
+    "crashes_annual-2009": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Philadelphia Traffic Crashes - Annual, 2009",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_annual/year=2009/crashes_annual.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:20Z",
+      "table:row_count": 10742,
+      "odp:bbox": [
+        -75.269275,
+        39.876163,
+        -74.959597,
+        40.137631
+      ],
+      "odp:content_hash": "v2:99144298173732573155056:10742",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 122,
+      "odp:emptied_geometries": 0,
+      "file:size": 840375,
+      "file:checksum": "122029d9482d30052a5e25be794787cd49300e5444458a02a627c3ca589ae4d0a53e"
+    },
+    "crashes_annual-2010": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Philadelphia Traffic Crashes - Annual, 2010",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_annual/year=2010/crashes_annual.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:19Z",
+      "table:row_count": 11070,
+      "odp:bbox": [
+        -75.275898,
+        39.875446,
+        -74.958728,
+        40.13484
+      ],
+      "odp:content_hash": "v2:102282825388636769620778:11070",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 89,
+      "odp:emptied_geometries": 0,
+      "file:size": 853534,
+      "file:checksum": "12206ea6e80a47dcaecbad1fab3525fd076e716e7800f07227e64aab8129e4378cf3"
+    },
+    "crashes_annual-2011": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Philadelphia Traffic Crashes - Annual, 2011",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_annual/year=2011/crashes_annual.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:19Z",
+      "table:row_count": 10916,
+      "odp:bbox": [
+        -75.27355,
+        39.876647,
+        -74.95905,
+        40.134338
+      ],
+      "odp:content_hash": "v2:100118733579457905338807:10916",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 82,
+      "odp:emptied_geometries": 0,
+      "file:size": 849668,
+      "file:checksum": "1220638e8d768f46425b843421585902c20e48bf8303d73828894bce57c0bd3b5975"
+    },
+    "crashes_annual-2012": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Philadelphia Traffic Crashes - Annual, 2012",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_annual/year=2012/crashes_annual.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:21Z",
+      "table:row_count": 11400,
+      "odp:bbox": [
+        -75.269238,
+        39.876685,
+        -74.957548,
+        40.134338
+      ],
+      "odp:content_hash": "v2:106044200606875773536793:11400",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 158,
+      "odp:emptied_geometries": 0,
+      "file:size": 872273,
+      "file:checksum": "122048167fe55dbf9c9f99dde41133912ab0a80e89031afac6f2ee5e7126c023611d"
+    },
+    "crashes_annual-2013": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Philadelphia Traffic Crashes - Annual, 2013",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_annual/year=2013/crashes_annual.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:21Z",
+      "table:row_count": 11182,
+      "odp:bbox": [
+        -75.269294,
+        39.876736,
+        -74.957791,
+        40.134338
+      ],
+      "odp:content_hash": "v2:103151259314447922835020:11182",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 129,
+      "odp:emptied_geometries": 0,
+      "file:size": 856055,
+      "file:checksum": "122086541b9620f9b0e6bc187eb0a4a875f538536be2e20ad8aeb5b67f6f835616b0"
+    },
+    "crashes_annual-2014": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Philadelphia Traffic Crashes - Annual, 2014",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_annual/year=2014/crashes_annual.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:19Z",
+      "table:row_count": 10648,
+      "odp:bbox": [
+        -75.272879,
+        39.876495,
+        -74.959088,
+        40.134338
+      ],
+      "odp:content_hash": "v2:98279041761784782937362:10648",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 96,
+      "odp:emptied_geometries": 0,
+      "file:size": 830783,
+      "file:checksum": "122003abca1fe49e01846ca44cc9fabe483351e31c190b983e432dbbfae4b0ea5cf4"
+    },
+    "crashes_annual-2015": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Philadelphia Traffic Crashes - Annual, 2015",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_annual/year=2015/crashes_annual.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:19Z",
+      "table:row_count": 11616,
+      "odp:bbox": [
+        -75.271866,
+        39.876401,
+        -74.958748,
+        40.135236
+      ],
+      "odp:content_hash": "v2:108104573973223418392220:11616",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 91,
+      "odp:emptied_geometries": 0,
+      "file:size": 893211,
+      "file:checksum": "1220566b5bbbe066faaaa68e913bae820df56a641f3859ab6bff8cd327a8939183cf"
+    },
+    "crashes_annual-2016": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Philadelphia Traffic Crashes - Annual, 2016",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_annual/year=2016/crashes_annual.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:20Z",
+      "table:row_count": 12221,
+      "odp:bbox": [
+        -75.270728,
+        39.876364,
+        -74.958748,
+        40.134338
+      ],
+      "odp:content_hash": "v2:112626780356743715581484:12221",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 67,
+      "odp:emptied_geometries": 0,
+      "file:size": 934124,
+      "file:checksum": "1220f8ad26cbfd83107c6515545fe2432f17e1b571cfdce4a1d422ed470b62c35021"
+    },
+    "crashes_annual-2017": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Philadelphia Traffic Crashes - Annual, 2017",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_annual/year=2017/crashes_annual.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:21Z",
+      "table:row_count": 11217,
+      "odp:bbox": [
+        -75.275647,
+        39.876319,
+        -74.959408,
+        40.134344
+      ],
+      "odp:content_hash": "v2:103563557496182326444594:11217",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 54,
+      "odp:emptied_geometries": 0,
+      "file:size": 876917,
+      "file:checksum": "1220d973d4cb245139ecb0f54358154a8a1b896b277b5eef9810f041ceb854c52844"
+    },
+    "crashes_annual-2018": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Philadelphia Traffic Crashes - Annual, 2018",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_annual/year=2018/crashes_annual.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:20Z",
+      "table:row_count": 11018,
+      "odp:bbox": [
+        -75.276201,
+        39.876296,
+        -74.957867,
+        40.134344
+      ],
+      "odp:content_hash": "v2:102231136608530298352358:11018",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 32,
+      "odp:emptied_geometries": 0,
+      "file:size": 866066,
+      "file:checksum": "1220d00a7a7091dcf39c2128a674b202e50a62a5d74ea8a54bd73a62667aa2fc3294"
+    },
+    "crashes_annual-2019": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Philadelphia Traffic Crashes - Annual, 2019",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_annual/year=2019/crashes_annual.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:20Z",
+      "table:row_count": 11162,
+      "odp:bbox": [
+        -75.276894,
+        39.875583,
+        -74.957558,
+        40.1349
+      ],
+      "odp:content_hash": "v2:103020230705666989709061:11162",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 70,
+      "odp:emptied_geometries": 0,
+      "file:size": 884038,
+      "file:checksum": "1220adb22ec82dc3b4a65d274183df8753991836eb0dc599c63212938be9460579a9"
+    },
+    "crashes_annual-2020": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Philadelphia Traffic Crashes - Annual, 2020",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_annual/year=2020/crashes_annual.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:20Z",
+      "table:row_count": 10170,
+      "odp:bbox": [
+        -75.275881,
+        39.874694,
+        -74.959342,
+        40.134374
+      ],
+      "odp:content_hash": "v2:93457725010009904938604:10170",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 30,
+      "odp:emptied_geometries": 0,
+      "file:size": 837499,
+      "file:checksum": "12209c45ffd349011792a55776e39e5dc0d4970376f31194d9217736663bf219ecf5"
+    },
+    "crashes_annual-2021": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Philadelphia Traffic Crashes - Annual, 2021",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_annual/year=2021/crashes_annual.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:19Z",
+      "table:row_count": 10552,
+      "odp:bbox": [
+        -75.269272,
+        39.874748,
+        -74.9585,
+        40.137262
+      ],
+      "odp:content_hash": "v2:97607295862158321395976:10552",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 37,
+      "odp:emptied_geometries": 0,
+      "file:size": 854476,
+      "file:checksum": "122081413afbc18d0f34033bc124b4d5e1a0a694b26daf9c755a65b0accbb0a63352"
+    },
+    "crashes_annual-2022": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Philadelphia Traffic Crashes - Annual, 2022",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_annual/year=2022/crashes_annual.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:21Z",
+      "table:row_count": 8797,
+      "odp:bbox": [
+        -75.273591,
+        39.876336,
+        -74.959369,
+        40.134374
+      ],
+      "odp:content_hash": "v2:80520844282973612014509:8797",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 41,
+      "odp:emptied_geometries": 0,
+      "file:size": 742662,
+      "file:checksum": "122016623fa9d974980ddff2432a4a16fcffd9252aa5482ed66b8d635cb40975fa07"
+    },
+    "crashes_annual-2023": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Philadelphia Traffic Crashes - Annual, 2023",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_annual/year=2023/crashes_annual.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:20Z",
+      "table:row_count": 8620,
+      "odp:bbox": [
+        -75.269806,
+        39.875922,
+        -74.959034,
+        40.134374
+      ],
+      "odp:content_hash": "v2:78937893376911282489968:8620",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 52,
+      "odp:emptied_geometries": 0,
+      "file:size": 727872,
+      "file:checksum": "12208feac35e6a3463af819d5fcec7a5e9b0df8f9831f64531c9edd3482c520314ca"
+    },
+    "crashes_annual-2024": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Philadelphia Traffic Crashes - Annual, 2024",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_annual/year=2024/crashes_annual.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:19Z",
+      "table:row_count": 7471,
+      "odp:bbox": [
+        -75.277472,
+        39.876202,
+        -74.958665,
+        40.137262
+      ],
+      "odp:content_hash": "v2:69366691760554417161589:7471",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 28,
+      "odp:emptied_geometries": 0,
+      "file:size": 644472,
+      "file:checksum": "1220584c24309146f93271994099fee9803111be545e1e4dc6b928b33d6818e614f7"
+    },
+    "crashes_annual-2025": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Philadelphia Traffic Crashes - Annual, 2025",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_annual/year=2025/crashes_annual.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:18Z",
+      "table:row_count": 7014,
+      "odp:bbox": [
+        -75.282722,
+        39.876744,
+        -74.959085,
+        40.134374
+      ],
+      "odp:content_hash": "v2:64968299239375034453035:7014",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 39,
+      "odp:emptied_geometries": 0,
+      "file:size": 648690,
+      "file:checksum": "12202fe037e7dfa89ef8fc02e19060c9d928a4f43695e7d2d82609f108fd13c0360b"
+    },
+    "thumbnail": {
+      "href": "./crashes_annual.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 154999,
+      "file:checksum": "122007e347bd84339ace74e55709a1fee22f4b59e9e6117eaaed50a0d61fce5e93be",
+      "title": "Philadelphia Traffic Crashes - Annual thumbnail"
     }
   },
   "partition:scheme": "hive",
@@ -1344,6 +1837,17 @@
       "name": "YOUNG_DRIVER",
       "type": "int32",
       "description": "The crash involved at least 1 driver age 16-20"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
     }
-  ]
+  ],
+  "version": "2026-12-30",
+  "updated": "2026-12-30T04:32:05Z",
+  "odp:source_updated": "2026-12-30T04:32:18Z",
+  "odp:update_frequency": "yearly",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/philadelphia-crashes-annual/",
+  "partition:file_count": 20,
+  "table:row_count": 209870
 }

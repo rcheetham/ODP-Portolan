@@ -7,7 +7,8 @@
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://schemas.portolan-sdi.org/incubating/partition/v1.0.0/schema.json",
-    "https://stac-extensions.github.io/storage/v2.0.0/schema.json"
+    "https://stac-extensions.github.io/storage/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Professional Services Contracts",
   "description": "The City of Philadelphia's professional services contracts, one file per fiscal quarter from the last quarter of fiscal 2013 to the end of fiscal 2020. Each row is a contract term with its vendor, department, subject, dates, amount and the payments to date.\n\nSource: [Professional Services Contracts](https://opendataphilly.org/datasets/professional-services-contracts/) on OpenDataPhilly.\n\nOne Parquet file per fiscal quarter. Read every year at once with the glob `s3://opendataphilly/odp-portolan/economy/professional_services_contracts/year=*/professional_services_contracts.parquet`.",
@@ -47,8 +48,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-30T04:32:08Z",
+          "2026-12-30T04:32:10Z"
         ]
       ]
     }
@@ -109,6 +110,528 @@
       "roles": [
         "documentation"
       ]
+    },
+    "professional_services_contracts-2013-Q4": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Professional Services Contracts, 2013-Q4",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/professional_services_contracts/year=2013-Q4/professional_services_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:09Z",
+      "table:row_count": 1763,
+      "odp:content_hash": "v2:16320174469365602521275:1763",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 73101,
+      "file:checksum": "1220eb4e57f35d2152f7c6bdaf3305e0094cbbbcf5799af32b4b1c82911f89034bc1"
+    },
+    "professional_services_contracts-2014-Q1": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Professional Services Contracts, 2014-Q1",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/professional_services_contracts/year=2014-Q1/professional_services_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:10Z",
+      "table:row_count": 1200,
+      "odp:content_hash": "v2:11268132694872364557606:1200",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 56833,
+      "file:checksum": "1220d47c5219a0c22a91fd6afe0fa215e26f05c56966fe9b9aeda0b0e7a8ba437964"
+    },
+    "professional_services_contracts-2014-Q2": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Professional Services Contracts, 2014-Q2",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/professional_services_contracts/year=2014-Q2/professional_services_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:09Z",
+      "table:row_count": 1531,
+      "odp:content_hash": "v2:13780189061458820318498:1531",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 69769,
+      "file:checksum": "12201a1e951ef5435b79c5c6e7bbf0c874761757e7fffaac9591e4436714c8ebd12a"
+    },
+    "professional_services_contracts-2014-Q3": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Professional Services Contracts, 2014-Q3",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/professional_services_contracts/year=2014-Q3/professional_services_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:10Z",
+      "table:row_count": 1645,
+      "odp:content_hash": "v2:15198922049941991594688:1645",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 74221,
+      "file:checksum": "1220c8b57678676cd15774d2e451e12e89c0a8e03847e022c1ba8491e1d11cc92b3d"
+    },
+    "professional_services_contracts-2014-Q4": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Professional Services Contracts, 2014-Q4",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/professional_services_contracts/year=2014-Q4/professional_services_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:09Z",
+      "table:row_count": 1775,
+      "odp:content_hash": "v2:16147766117514745136584:1775",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 79825,
+      "file:checksum": "12208e098014253d1fcfa638bc54e83c0f0d98ee7ecf9c99cd7ba0629c9af8c96c27"
+    },
+    "professional_services_contracts-2015-Q1": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Professional Services Contracts, 2015-Q1",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/professional_services_contracts/year=2015-Q1/professional_services_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:09Z",
+      "table:row_count": 1197,
+      "odp:content_hash": "v2:10841997246566111745218:1197",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 58539,
+      "file:checksum": "12200911fe11436a6f1b6f1021f41f9dd88dce99a5c4a4c11c0d6b5fae4520d01d18"
+    },
+    "professional_services_contracts-2015-Q2": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Professional Services Contracts, 2015-Q2",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/professional_services_contracts/year=2015-Q2/professional_services_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:09Z",
+      "table:row_count": 1495,
+      "odp:content_hash": "v2:13686461813219529375617:1495",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 69716,
+      "file:checksum": "1220a01ec154d2493e1980096de609446402b44c282ace12de8458b5fe08f7be6e8b"
+    },
+    "professional_services_contracts-2015-Q3": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Professional Services Contracts, 2015-Q3",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/professional_services_contracts/year=2015-Q3/professional_services_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:10Z",
+      "table:row_count": 1652,
+      "odp:content_hash": "v2:15064949660480949983480:1652",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 76326,
+      "file:checksum": "12208aac2f4fae3d1e6f0bdbedbce78e1f2c9cde4ff3522ab364ded358d8a586cebc"
+    },
+    "professional_services_contracts-2015-Q4": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Professional Services Contracts, 2015-Q4",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/professional_services_contracts/year=2015-Q4/professional_services_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:10Z",
+      "table:row_count": 1753,
+      "odp:content_hash": "v2:15973292587000325303037:1753",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 79638,
+      "file:checksum": "1220ff03f5fdb369303ddc95724bbe69565d8f72ac10383849e4625e91839c27ee96"
+    },
+    "professional_services_contracts-2016-Q1": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Professional Services Contracts, 2016-Q1",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/professional_services_contracts/year=2016-Q1/professional_services_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:09Z",
+      "table:row_count": 1073,
+      "odp:content_hash": "v2:10033964380053171023696:1073",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 52834,
+      "file:checksum": "122030485cf1aaee807771c4adb1a1ea3774bf3f307d66b330490d90b327b67902a0"
+    },
+    "professional_services_contracts-2016-Q2": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Professional Services Contracts, 2016-Q2",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/professional_services_contracts/year=2016-Q2/professional_services_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:08Z",
+      "table:row_count": 1440,
+      "odp:content_hash": "v2:13027821672150142664933:1440",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 67854,
+      "file:checksum": "1220c44f5487c185d757e65602b629ccc1238dbb67eb26c4d5fc8d73b19b7d54cff4"
+    },
+    "professional_services_contracts-2016-Q3": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Professional Services Contracts, 2016-Q3",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/professional_services_contracts/year=2016-Q3/professional_services_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:10Z",
+      "table:row_count": 1613,
+      "odp:content_hash": "v2:14779197302151741325307:1613",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 74471,
+      "file:checksum": "12201032044e91d2473e89a8802d08d8686af1246996b9bd6ed8be8295e780e644cc"
+    },
+    "professional_services_contracts-2016-Q4": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Professional Services Contracts, 2016-Q4",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/professional_services_contracts/year=2016-Q4/professional_services_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:09Z",
+      "table:row_count": 1763,
+      "odp:content_hash": "v2:16322784296824569557127:1763",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 79945,
+      "file:checksum": "1220e757a92bf0be4a0084773c02b76aadc003a8420601cf5818320e09e80aa99368"
+    },
+    "professional_services_contracts-2017-Q1": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Professional Services Contracts, 2017-Q1",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/professional_services_contracts/year=2017-Q1/professional_services_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:10Z",
+      "table:row_count": 1234,
+      "odp:content_hash": "v2:11378949571047092377774:1234",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 58677,
+      "file:checksum": "1220a340dda37d2840d93ebb38b63286bed2b2e431fb2dacb80f02055c1d9cc369e1"
+    },
+    "professional_services_contracts-2017-Q2": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Professional Services Contracts, 2017-Q2",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/professional_services_contracts/year=2017-Q2/professional_services_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:10Z",
+      "table:row_count": 1524,
+      "odp:content_hash": "v2:13823964989345528696119:1524",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 70308,
+      "file:checksum": "12209416bd789af723848845e572205812e325efe3448291d242cc7dd97cf2fc1c47"
+    },
+    "professional_services_contracts-2017-Q3": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Professional Services Contracts, 2017-Q3",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/professional_services_contracts/year=2017-Q3/professional_services_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:10Z",
+      "table:row_count": 1671,
+      "odp:content_hash": "v2:15224714715711077933382:1671",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 77174,
+      "file:checksum": "12200dfbef88bfd0d826bef705429c9d1fc45e7e41bd1b9d65370c7753cc74cbdb8b"
+    },
+    "professional_services_contracts-2017-Q4": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Professional Services Contracts, 2017-Q4",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/professional_services_contracts/year=2017-Q4/professional_services_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:10Z",
+      "table:row_count": 1807,
+      "odp:content_hash": "v2:16584997379273607567585:1807",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 81925,
+      "file:checksum": "12208c0f81c00a8373b73345bf7d9d291c8207dfd3ab48385222745584c70593b45d"
+    },
+    "professional_services_contracts-2018-Q1": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Professional Services Contracts, 2018-Q1",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/professional_services_contracts/year=2018-Q1/professional_services_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:09Z",
+      "table:row_count": 1311,
+      "odp:content_hash": "v2:11985793899212054487716:1311",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 61645,
+      "file:checksum": "12206479c45804a419dc20d293b1c4656d9f2df32a19c49894d7194907885a5a704f"
+    },
+    "professional_services_contracts-2018-Q2": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Professional Services Contracts, 2018-Q2",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/professional_services_contracts/year=2018-Q2/professional_services_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:09Z",
+      "table:row_count": 1671,
+      "odp:content_hash": "v2:15387776908891408455372:1671",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 76128,
+      "file:checksum": "12200e92ebd5a9f3c06f6d227291c05a2f1d74711555c00e965abd297ba5093b3301"
+    },
+    "professional_services_contracts-2018-Q3": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Professional Services Contracts, 2018-Q3",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/professional_services_contracts/year=2018-Q3/professional_services_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:10Z",
+      "table:row_count": 1819,
+      "odp:content_hash": "v2:16709811164463580392583:1819",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 82246,
+      "file:checksum": "12206d32bf917b816e6905f50f180c3051f6f122d14e6fe8733451c4777a49b4c732"
+    },
+    "professional_services_contracts-2018-Q4": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Professional Services Contracts, 2018-Q4",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/professional_services_contracts/year=2018-Q4/professional_services_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:10Z",
+      "table:row_count": 1914,
+      "odp:content_hash": "v2:17795160884199744644574:1914",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 85964,
+      "file:checksum": "122002470dc6a30ceb24c4ec9d9656cf7b079254f9e386bf0dc44497de27be43058e"
+    },
+    "professional_services_contracts-2019-Q1": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Professional Services Contracts, 2019-Q1",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/professional_services_contracts/year=2019-Q1/professional_services_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:09Z",
+      "table:row_count": 1328,
+      "odp:content_hash": "v2:12620044264653755081353:1328",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 62238,
+      "file:checksum": "1220dbbc1ad5ed327b6baf978b7ed3007df4c8ca2cc0646f6c3ba03e9fe200214f53"
+    },
+    "professional_services_contracts-2019-Q2": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Professional Services Contracts, 2019-Q2",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/professional_services_contracts/year=2019-Q2/professional_services_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:09Z",
+      "table:row_count": 1687,
+      "odp:content_hash": "v2:15599487798892356426934:1687",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 76580,
+      "file:checksum": "12209a1583dc838c8472b07e32bf089e52dd62c8c86c99e839fcae0611413d3d1057"
+    },
+    "professional_services_contracts-2019-Q3": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Professional Services Contracts, 2019-Q3",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/professional_services_contracts/year=2019-Q3/professional_services_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:10Z",
+      "table:row_count": 1820,
+      "odp:content_hash": "v2:16635252298213324735517:1820",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 81637,
+      "file:checksum": "122088ab3d85d2c6160707d1afc3a5d49ab4162a9b67b4718e2763715b40f0b17349"
+    },
+    "professional_services_contracts-2019-Q4": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Professional Services Contracts, 2019-Q4",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/professional_services_contracts/year=2019-Q4/professional_services_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:10Z",
+      "table:row_count": 1974,
+      "odp:content_hash": "v2:17887379427477202469407:1974",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 87076,
+      "file:checksum": "12203a99423d8e303fc1fb714a6e6937a97364f2a3f8d5c968f38cf6e6319ef9886d"
+    },
+    "professional_services_contracts-2020-Q1": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Professional Services Contracts, 2020-Q1",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/professional_services_contracts/year=2020-Q1/professional_services_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:10Z",
+      "table:row_count": 1494,
+      "odp:content_hash": "v2:13934209969193698119573:1494",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 67717,
+      "file:checksum": "122042f0320117f2231d952fe7abb1903579a357f94e9aedebdc0cf3cd563713c504"
+    },
+    "professional_services_contracts-2020-Q2": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Professional Services Contracts, 2020-Q2",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/professional_services_contracts/year=2020-Q2/professional_services_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:09Z",
+      "table:row_count": 1726,
+      "odp:content_hash": "v2:16332718030711300083340:1726",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 77710,
+      "file:checksum": "1220c17b0111c949dcef3695ae03263bc71ed85173ab309d1476149da97428af8b21"
+    },
+    "professional_services_contracts-2020-Q3": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Professional Services Contracts, 2020-Q3",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/professional_services_contracts/year=2020-Q3/professional_services_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:09Z",
+      "table:row_count": 1872,
+      "odp:content_hash": "v2:17110861919747074800266:1872",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 83198,
+      "file:checksum": "12200e2c040c5324047cf14aa4efe97febee2c3a11b51a3172d84a7e0e4bec46970e"
+    },
+    "professional_services_contracts-2020-Q4": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Professional Services Contracts, 2020-Q4",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/professional_services_contracts/year=2020-Q4/professional_services_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:09Z",
+      "table:row_count": 1975,
+      "odp:content_hash": "v2:18329197900015533982589:1975",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 86818,
+      "file:checksum": "1220f9473cf97b48278461593bd467bf3d0c31a7c2f83a024bbd6bdd2d4839ca8501"
     }
   },
   "partition:scheme": "hive",
@@ -202,5 +725,12 @@
       "name": "profit_status",
       "type": "string"
     }
-  ]
+  ],
+  "version": "2026-12-30",
+  "updated": "2026-12-30T04:32:05Z",
+  "odp:source_updated": "2026-12-30T04:32:09Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/professional-services-contracts/",
+  "partition:file_count": 29,
+  "table:row_count": 46727
 }

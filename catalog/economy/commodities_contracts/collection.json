@@ -7,7 +7,8 @@
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://schemas.portolan-sdi.org/incubating/partition/v1.0.0/schema.json",
-    "https://stac-extensions.github.io/storage/v2.0.0/schema.json"
+    "https://stac-extensions.github.io/storage/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Commodities Contracts",
   "description": "Contracts that the City of Philadelphia's Procurement Department bid and awarded for supplies, equipment, non-professional services and public works, for fiscal 2014 to the first quarter of fiscal 2016. Each file has the contracts that were renewed or received payment in one fiscal quarter.\n\nSource: [Commodities Contracts](https://opendataphilly.org/datasets/commodities-contracts/) on OpenDataPhilly.\n\nOne Parquet file per fiscal quarter. Read every year at once with the glob `s3://opendataphilly/odp-portolan/economy/commodities_contracts/year=*/commodities_contracts.parquet`.",
@@ -46,8 +47,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-30T04:32:05Z",
+          "2026-12-30T04:32:06Z"
         ]
       ]
     }
@@ -108,6 +109,168 @@
       "roles": [
         "documentation"
       ]
+    },
+    "commodities_contracts-2014-Q1": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Commodities Contracts, 2014-Q1",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/commodities_contracts/year=2014-Q1/commodities_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:05Z",
+      "table:row_count": 863,
+      "odp:content_hash": "v2:8034381827234161648587:863",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 41006,
+      "file:checksum": "122049ebd773f2e29b5119d77851b14e48d1a1179616d87fe8bd7d9292b356149b43"
+    },
+    "commodities_contracts-2014-Q2": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Commodities Contracts, 2014-Q2",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/commodities_contracts/year=2014-Q2/commodities_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:06Z",
+      "table:row_count": 885,
+      "odp:content_hash": "v2:8355718080318912578337:885",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 41603,
+      "file:checksum": "12207f8dec79eb51c98520b64bcefa703ee912ec6e573a4c007d123e1d0f70e0068b"
+    },
+    "commodities_contracts-2014-Q3": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Commodities Contracts, 2014-Q3",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/commodities_contracts/year=2014-Q3/commodities_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:05Z",
+      "table:row_count": 868,
+      "odp:content_hash": "v2:8024243263196212402665:868",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 40932,
+      "file:checksum": "1220b40c710027fe0383aa6d66dc48495e05bb1170458b68aab577d6e5aa93e4b5e4"
+    },
+    "commodities_contracts-2014-Q4": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Commodities Contracts, 2014-Q4",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/commodities_contracts/year=2014-Q4/commodities_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:06Z",
+      "table:row_count": 859,
+      "odp:content_hash": "v2:8173022752539784977286:859",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 41273,
+      "file:checksum": "12200eb6a7e0010aab226dbf00e4a91d9c20305c17dd2315100ffb265a35cbdcc03d"
+    },
+    "commodities_contracts-2015-Q1": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Commodities Contracts, 2015-Q1",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/commodities_contracts/year=2015-Q1/commodities_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:05Z",
+      "table:row_count": 893,
+      "odp:content_hash": "v2:8335963316921870989660:893",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 42568,
+      "file:checksum": "12204e737ebdeff5c596ccad637c5ee940dc30ebf52674d5d65b4c9d8825e403f49a"
+    },
+    "commodities_contracts-2015-Q2": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Commodities Contracts, 2015-Q2",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/commodities_contracts/year=2015-Q2/commodities_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:06Z",
+      "table:row_count": 907,
+      "odp:content_hash": "v2:8286782527501283874916:907",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 43818,
+      "file:checksum": "12207608ca54d50b21b5f6f17d668eb98d52f44ef16ea989bb9da44e2b0ece7b72b8"
+    },
+    "commodities_contracts-2015-Q3": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Commodities Contracts, 2015-Q3",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/commodities_contracts/year=2015-Q3/commodities_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:06Z",
+      "table:row_count": 831,
+      "odp:content_hash": "v2:7564081157316890473599:831",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 40686,
+      "file:checksum": "1220f6322ede7b67deb3c0f0c0f3a8a23dcd458f63f37f906e51783d8c39f3448841"
+    },
+    "commodities_contracts-2015-Q4": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Commodities Contracts, 2015-Q4",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/commodities_contracts/year=2015-Q4/commodities_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:06Z",
+      "table:row_count": 822,
+      "odp:content_hash": "v2:7647450774844489491872:822",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 41036,
+      "file:checksum": "1220c3f4f84289bed34acabfafb6885c386f108ce071ddcb35e980d426c2fb9bb624"
+    },
+    "commodities_contracts-2016-Q1": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Commodities Contracts, 2016-Q1",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/commodities_contracts/year=2016-Q1/commodities_contracts.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:06Z",
+      "table:row_count": 840,
+      "odp:content_hash": "v2:8061929571834186536660:840",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 40826,
+      "file:checksum": "122012342a11a3feedd6f958d46f9ebb4d9bf6741841930b4d8e9fc30fe11425c8b1"
     }
   },
   "partition:scheme": "hive",
@@ -189,5 +352,12 @@
       "type": "decimal128(18, 2)",
       "description": "The total amount of all payments initiated during the reported quarter."
     }
-  ]
+  ],
+  "version": "2026-12-30",
+  "updated": "2026-12-30T04:32:05Z",
+  "odp:source_updated": "2026-12-30T04:32:06Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/commodities-contracts/",
+  "partition:file_count": 9,
+  "table:row_count": 7768
 }

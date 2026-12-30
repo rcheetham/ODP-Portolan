@@ -7,7 +7,8 @@
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://schemas.portolan-sdi.org/incubating/partition/v1.0.0/schema.json",
-    "https://stac-extensions.github.io/storage/v2.0.0/schema.json"
+    "https://stac-extensions.github.io/storage/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Philadelphia Budget Data",
   "description": "The City of Philadelphia's budget by fund, department and class, one file per fiscal year since fiscal 2016. A volunteer extracted it from the PDF files of the City's budget in brief. The column `stage` separates the proposed, adopted, estimated and actual amounts.\n\nSource: [Philadelphia Budget Data](https://opendataphilly.org/datasets/acouch-philadelphia-budget-data/) on OpenDataPhilly.\n\nOne Parquet file per fiscal year. Read every year at once with the glob `s3://opendataphilly/odp-portolan/economy/philadelphia_budget/year=*/philadelphia_budget.parquet`.",
@@ -46,8 +47,8 @@
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-12-30T04:32:15Z",
+          "2026-12-30T04:32:16Z"
         ]
       ]
     }
@@ -102,6 +103,222 @@
       "roles": [
         "documentation"
       ]
+    },
+    "philadelphia_budget-2016": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Philadelphia Budget Data, 2016",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/philadelphia_budget/year=2016/philadelphia_budget.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:16Z",
+      "table:row_count": 214,
+      "odp:content_hash": "v2:1974410660725487729700:214",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 4250,
+      "file:checksum": "1220743b385e34eb2e61581a56b7de25b8b2c0fdf7ad7dd830705d7c93b16f66f031"
+    },
+    "philadelphia_budget-2017": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Philadelphia Budget Data, 2017",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/philadelphia_budget/year=2017/philadelphia_budget.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:16Z",
+      "table:row_count": 433,
+      "odp:content_hash": "v2:4248976024875744939596:433",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 5697,
+      "file:checksum": "122069e7decb3f2b3b0170e53128bf04ebfe3ce28e0954264ff024492380b284a408"
+    },
+    "philadelphia_budget-2018": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Philadelphia Budget Data, 2018",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/philadelphia_budget/year=2018/philadelphia_budget.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:16Z",
+      "table:row_count": 803,
+      "odp:content_hash": "v2:7404574116762002039265:803",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 7998,
+      "file:checksum": "122086f1867acf2682fee9de96d1b432324d96dc4df999713b7e7a012d4df49414d3"
+    },
+    "philadelphia_budget-2019": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Philadelphia Budget Data, 2019",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/philadelphia_budget/year=2019/philadelphia_budget.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:16Z",
+      "table:row_count": 802,
+      "odp:content_hash": "v2:7319989892898170644844:802",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 7792,
+      "file:checksum": "1220f9cd452c23f5c6f1db5f9b167454be13e5803eb12109627f80e6c699b7892496"
+    },
+    "philadelphia_budget-2020": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Philadelphia Budget Data, 2020",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/philadelphia_budget/year=2020/philadelphia_budget.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:16Z",
+      "table:row_count": 787,
+      "odp:content_hash": "v2:7244522823132257889046:787",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 7842,
+      "file:checksum": "122025014a5c05e0357633a7715442c58c0032a339c218ef93da77e01924e1dc867a"
+    },
+    "philadelphia_budget-2021": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Philadelphia Budget Data, 2021",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/philadelphia_budget/year=2021/philadelphia_budget.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:15Z",
+      "table:row_count": 780,
+      "odp:content_hash": "v2:7282085369412702414694:780",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 7643,
+      "file:checksum": "12207cef45b22e0fc8e3fd9fe67edead98ad4ea09839087948fd32525439424ade34"
+    },
+    "philadelphia_budget-2022": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Philadelphia Budget Data, 2022",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/philadelphia_budget/year=2022/philadelphia_budget.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:15Z",
+      "table:row_count": 787,
+      "odp:content_hash": "v2:7518094976003813036619:787",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 7935,
+      "file:checksum": "1220a3c9a04fe6b5060aa21cf67c2ff8288d672ea6200ea15395949d2620ac48c5c9"
+    },
+    "philadelphia_budget-2023": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Philadelphia Budget Data, 2023",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/philadelphia_budget/year=2023/philadelphia_budget.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:16Z",
+      "table:row_count": 786,
+      "odp:content_hash": "v2:7485359623051912682165:786",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 8042,
+      "file:checksum": "1220c4c189e1d3b2bf84156f75692974113761a34ad338ef64c601100187720e34b6"
+    },
+    "philadelphia_budget-2024": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Philadelphia Budget Data, 2024",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/philadelphia_budget/year=2024/philadelphia_budget.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:16Z",
+      "table:row_count": 588,
+      "odp:content_hash": "v2:5203473920702498248932:588",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 6950,
+      "file:checksum": "12204a1b6f6fe2dfbe1a9dd7e7681cde39dd8dee8173fdad8ea2687f65b0335f2561"
+    },
+    "philadelphia_budget-2025": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Philadelphia Budget Data, 2025",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/philadelphia_budget/year=2025/philadelphia_budget.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:16Z",
+      "table:row_count": 613,
+      "odp:content_hash": "v2:5743193847854062234234:613",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 7597,
+      "file:checksum": "122035c6496c5e86e7d05cf91cb1e529c850896acefea984071d6ee8cd83d034c00a"
+    },
+    "philadelphia_budget-2026": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Philadelphia Budget Data, 2026",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/philadelphia_budget/year=2026/philadelphia_budget.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:16Z",
+      "table:row_count": 642,
+      "odp:content_hash": "v2:5869483544280537230426:642",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 6935,
+      "file:checksum": "1220b19b7b6c6cb934bae515054f0871f6014fa23ad8565c3345fd53b2d6657bf7cd"
+    },
+    "philadelphia_budget-2027": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Philadelphia Budget Data, 2027",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/philadelphia_budget/year=2027/philadelphia_budget.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-12-30T04:32:16Z",
+      "table:row_count": 822,
+      "odp:content_hash": "v2:7463601212526220822564:822",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 7338,
+      "file:checksum": "1220a57fdcab2504d39ddf2e81a6a5c2d379a4bc1b70ace1ad894b7c3313795f5033"
     }
   },
   "partition:scheme": "hive",
@@ -152,5 +369,12 @@
       "name": "total",
       "type": "decimal128(18, 2)"
     }
-  ]
+  ],
+  "version": "2026-12-30",
+  "updated": "2026-12-30T04:32:05Z",
+  "odp:source_updated": "2026-12-30T04:32:16Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/acouch-philadelphia-budget-data/",
+  "partition:file_count": 12,
+  "table:row_count": 8057
 }

@@ -93,6 +93,10 @@
     "checked": "2026-12-27T14:17:40Z",
     "source_updated": "2026-12-27T14:22:50Z"
   },
+  "commodities_contracts": {
+    "checked": "2026-12-30T04:32:05Z",
+    "years": {}
+  },
   "community_services": {
     "checked": "2026-12-28T17:33:53Z",
     "source_updated": "2026-12-28T17:35:00Z"
@@ -144,6 +148,10 @@
   "covid_vaccines_by_zip": {
     "checked": "2026-12-28T17:33:53Z",
     "source_updated": "2026-12-28T17:35:36Z"
+  },
+  "crashes_annual": {
+    "checked": "2026-12-30T04:32:05Z",
+    "years": {}
   },
   "crime_incidents": {
     "checked": "2026-12-25T14:35:22Z",
@@ -325,6 +333,10 @@
     "checked": "2026-12-28T17:33:53Z",
     "source_updated": "2026-12-28T17:38:34Z"
   },
+  "philadelphia_budget": {
+    "checked": "2026-12-30T04:32:05Z",
+    "years": {}
+  },
   "philadelphia_neighborhoods": {
     "checked": "2026-12-28T17:33:53Z",
     "source_updated": "2026-12-28T17:38:38Z"
@@ -368,6 +380,10 @@
   "ppr_tennis_courts": {
     "checked": "2026-12-28T17:33:53Z",
     "source_updated": "2026-12-28T17:39:07Z"
+  },
+  "professional_services_contracts": {
+    "checked": "2026-12-30T04:32:05Z",
+    "years": {}
   },
   "pwd_customer_service_calls": {
     "checked": "2026-12-28T17:33:53Z",

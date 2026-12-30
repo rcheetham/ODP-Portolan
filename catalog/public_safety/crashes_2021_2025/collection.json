@@ -6,7 +6,8 @@
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/table/v1.2.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Philadelphia Traffic Crashes (2021 to 2025)",
   "description": "This data set contains crash data for the years 2021 to 2025 from the Pennsylvania Department of Transportation (PennDOT). This is a subset of the annual Crash Data compiled and released by PennDOT for the entire state. This collection mirrors the `collision_crash_2021_2025` service of the dataset.\n\nSource: [Philadelphia Traffic Crashes](https://opendataphilly.org/datasets/crashes/) on OpenDataPhilly.",
@@ -36,18 +37,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.2827240302,
+          39.8759302688,
+          -74.958501714,
+          40.1564511601
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2026-10-13T14:40:24Z",
+          "2026-10-13T14:40:24Z"
         ]
       ]
     }
@@ -116,7 +117,17 @@
       "title": "Philadelphia Traffic Crashes (2021 to 2025)",
       "roles": [
         "data"
-      ]
+      ],
+      "version": "2026-12-30",
+      "created": "2026-12-30T04:32:05Z",
+      "odp:source_updated": "2026-10-13T14:40:24Z",
+      "table:row_count": 33835,
+      "odp:content_hash": "v2:312410854298449630163622:33835",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 2763478,
+      "file:checksum": "12201a78792feec0eaadf28d582a9636e791a6c5c8b692d11599e56a20e3eeeb6844"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -133,7 +144,9 @@
       "title": "crashes_2021_2025 (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 48519466,
+      "file:checksum": "1220efdba51a5e8d75aa45368ed8564db5e4faed492813529556c573179468fe4594"
     },
     "documentation": {
       "href": "./README.md",
@@ -141,6 +154,16 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./crashes_2021_2025.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 179903,
+      "file:checksum": "1220d1a5ed42306895785a1b7a5e3782622d0135eda40c52cfbe048f7db4d3fd6da9",
+      "title": "Philadelphia Traffic Crashes (2021 to 2025) thumbnail"
     }
   },
   "table:primary_geometry": "geometry",
@@ -1342,5 +1365,11 @@
       "name": "bbox",
       "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
     }
-  ]
+  ],
+  "version": "2026-12-30",
+  "updated": "2026-12-30T04:32:05Z",
+  "odp:source_updated": "2026-10-13T14:40:24Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/crashes/",
+  "table:row_count": 33835
 }
