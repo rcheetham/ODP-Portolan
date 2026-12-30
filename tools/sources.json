@@ -572,6 +572,85 @@
       "frequency_source": "https://opendataphilly.org/datasets/commercial-corridors-of-philadelphia/",
       "min_days": 7
     },
+    "commodities_contracts": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/commodities-contracts/",
+      "min_days": 30,
+      "source": "file",
+      "mode": "yearly",
+      "files": {
+        "2014-Q1": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/commodities/data/FY2014Q1.csv",
+          "encoding": "mac_roman",
+          "lacks": [
+            "Remaining_Contract_Months"
+          ]
+        },
+        "2014-Q2": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/commodities/data/FY2014Q2.csv",
+          "encoding": "mac_roman",
+          "lacks": [
+            "Remaining_Contract_Months"
+          ]
+        },
+        "2014-Q3": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/commodities/data/FY2014Q3.csv",
+          "encoding": "mac_roman",
+          "lacks": [
+            "Remaining_Contract_Months"
+          ]
+        },
+        "2014-Q4": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/commodities/data/FY2014Q4.csv",
+          "encoding": "mac_roman",
+          "lacks": [
+            "Remaining_Contract_Months"
+          ]
+        },
+        "2015-Q1": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/commodities/data/FY2015Q1.csv",
+          "encoding": "mac_roman",
+          "lacks": [
+            "Remaining_Contract_Months"
+          ]
+        },
+        "2015-Q2": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/commodities/data/FY2015Q2.csv",
+          "encoding": "mac_roman"
+        },
+        "2015-Q3": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/commodities/data/FY2015Q3.csv"
+        },
+        "2015-Q4": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/commodities/data/FY2015Q4.csv"
+        },
+        "2016-Q1": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/commodities/data/FY2016Q1.csv"
+        }
+      },
+      "columns": {
+        "Bid_Number": "VARCHAR",
+        "Contract_Number": "VARCHAR",
+        "Contract_Description": "VARCHAR",
+        "Start_Date": "DATE",
+        "End_Date": "DATE",
+        "Contract_Type": "VARCHAR",
+        "Vendor_Name": "VARCHAR",
+        "Department_Name": "VARCHAR",
+        "Contract_Amount": "DECIMAL(18,2)",
+        "Total_Contract_Months": "INTEGER",
+        "Remaining_Contract_Months": "INTEGER",
+        "Total_Transactions": "DECIMAL(18,2)"
+      },
+      "dates": [
+        "%Y%m%d"
+      ],
+      "money": [
+        "Contract_Amount",
+        "Total_Transactions"
+      ]
+    },
     "community_compost_sites": {
       "service": "Community_Compost_Network_Site",
       "kind": "layer",
@@ -778,6 +857,14 @@
       "table": "covid_vaccines_by_zip",
       "geojson": true
     },
+    "crashes_2013_2017_vision_zero": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/vision-zero-crash-data/",
+      "min_days": 7,
+      "source": "carto",
+      "table": "crash_data_collision_crash_2013_2017_vz"
+    },
     "crashes_2016_2020": {
       "service": "COLLISION_CRASH_2016_2020",
       "kind": "layer",
@@ -806,6 +893,330 @@
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/crashes/",
       "min_days": 7
+    },
+    "crashes_2021_2025": {
+      "service": "collision_crash_2021_2025",
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/crashes/",
+      "min_days": 7
+    },
+    "crashes_annual": {
+      "kind": "layer",
+      "update_frequency": "yearly",
+      "frequency_source": "https://opendataphilly.org/datasets/philadelphia-crashes-annual/",
+      "min_days": 30,
+      "source": "file",
+      "mode": "yearly",
+      "files": {
+        "2006": {
+          "url": "https://raw.githubusercontent.com/opendataphilly/odp-data-storage/main/philadelphia-crashes-annual/all_crashes_2006.csv"
+        },
+        "2007": {
+          "url": "https://raw.githubusercontent.com/opendataphilly/odp-data-storage/main/philadelphia-crashes-annual/all_crashes_2007.csv"
+        },
+        "2008": {
+          "url": "https://raw.githubusercontent.com/opendataphilly/odp-data-storage/main/philadelphia-crashes-annual/all_crashes_2008.csv"
+        },
+        "2009": {
+          "url": "https://raw.githubusercontent.com/opendataphilly/odp-data-storage/main/philadelphia-crashes-annual/all_crashes_2009.csv"
+        },
+        "2010": {
+          "url": "https://raw.githubusercontent.com/opendataphilly/odp-data-storage/main/philadelphia-crashes-annual/all_crashes_2010.csv"
+        },
+        "2011": {
+          "url": "https://raw.githubusercontent.com/opendataphilly/odp-data-storage/main/philadelphia-crashes-annual/all_crashes_2011.csv"
+        },
+        "2012": {
+          "url": "https://raw.githubusercontent.com/opendataphilly/odp-data-storage/main/philadelphia-crashes-annual/all_crashes_2012.csv"
+        },
+        "2013": {
+          "url": "https://raw.githubusercontent.com/opendataphilly/odp-data-storage/main/philadelphia-crashes-annual/all_crashes_2013.csv"
+        },
+        "2014": {
+          "url": "https://raw.githubusercontent.com/opendataphilly/odp-data-storage/main/philadelphia-crashes-annual/all_crashes_2014.csv"
+        },
+        "2015": {
+          "url": "https://raw.githubusercontent.com/opendataphilly/odp-data-storage/main/philadelphia-crashes-annual/all_crashes_2015.csv"
+        },
+        "2016": {
+          "url": "https://raw.githubusercontent.com/opendataphilly/odp-data-storage/main/philadelphia-crashes-annual/all_crashes_2016.csv"
+        },
+        "2017": {
+          "url": "https://raw.githubusercontent.com/opendataphilly/odp-data-storage/main/philadelphia-crashes-annual/all_crashes_2017.csv"
+        },
+        "2018": {
+          "url": "https://raw.githubusercontent.com/opendataphilly/odp-data-storage/main/philadelphia-crashes-annual/all_crashes_2018.csv"
+        },
+        "2019": {
+          "url": "https://raw.githubusercontent.com/opendataphilly/odp-data-storage/main/philadelphia-crashes-annual/all_crashes_2019.csv"
+        },
+        "2020": {
+          "url": "https://raw.githubusercontent.com/opendataphilly/odp-data-storage/main/philadelphia-crashes-annual/all_crashes_2020.csv"
+        },
+        "2021": {
+          "url": "https://raw.githubusercontent.com/opendataphilly/odp-data-storage/main/philadelphia-crashes-annual/all_crashes_2021.csv"
+        },
+        "2022": {
+          "url": "https://raw.githubusercontent.com/opendataphilly/odp-data-storage/main/philadelphia-crashes-annual/all_crashes_2022.csv"
+        },
+        "2023": {
+          "url": "https://raw.githubusercontent.com/opendataphilly/odp-data-storage/main/philadelphia-crashes-annual/all_crashes_2023.csv"
+        },
+        "2024": {
+          "url": "https://raw.githubusercontent.com/opendataphilly/odp-data-storage/main/philadelphia-crashes-annual/all_crashes_2024.csv"
+        },
+        "2025": {
+          "url": "https://raw.githubusercontent.com/opendataphilly/odp-data-storage/main/philadelphia-crashes-annual/all_crashes_2025.csv"
+        }
+      },
+      "columns": {
+        "CRN": "BIGINT",
+        "ARRIVAL_TM": "INTEGER",
+        "AUTOMOBILE_COUNT": "INTEGER",
+        "BELTED_DEATH_COUNT": "INTEGER",
+        "BELTED_SUSP_SERIOUS_INJ_COUNT": "INTEGER",
+        "BICYCLE_COUNT": "INTEGER",
+        "BICYCLE_DEATH_COUNT": "INTEGER",
+        "BICYCLE_SUSP_SERIOUS_INJ_COUNT": "INTEGER",
+        "BUS_COUNT": "INTEGER",
+        "CHLDPAS_DEATH_COUNT": "INTEGER",
+        "CHLDPAS_SUSP_SERIOUS_INJ_COUNT": "INTEGER",
+        "COLLISION_TYPE": "INTEGER",
+        "COMM_VEH_COUNT": "INTEGER",
+        "CONS_ZONE_SPD_LIM": "INTEGER",
+        "COUNTY": "INTEGER",
+        "CRASH_MONTH": "INTEGER",
+        "CRASH_YEAR": "INTEGER",
+        "DAY_OF_WEEK": "INTEGER",
+        "DEC_LATITUDE": "DOUBLE",
+        "DEC_LONGITUDE": "DOUBLE",
+        "DISPATCH_TM": "INTEGER",
+        "DISTRICT": "INTEGER",
+        "DRIVER_COUNT_16YR": "INTEGER",
+        "DRIVER_COUNT_17YR": "INTEGER",
+        "DRIVER_COUNT_18YR": "INTEGER",
+        "DRIVER_COUNT_19YR": "INTEGER",
+        "DRIVER_COUNT_20YR": "INTEGER",
+        "DRIVER_COUNT_50_64YR": "INTEGER",
+        "DRIVER_COUNT_65_74YR": "INTEGER",
+        "DRIVER_COUNT_75PLUS": "INTEGER",
+        "EST_HRS_CLOSED": "INTEGER",
+        "FATAL_COUNT": "INTEGER",
+        "HEAVY_TRUCK_COUNT": "INTEGER",
+        "HORSE_BUGGY_COUNT": "INTEGER",
+        "HOUR_OF_DAY": "INTEGER",
+        "ILLUMINATION": "INTEGER",
+        "INJURY_COUNT": "INTEGER",
+        "INTERSECTION_RELATED": "VARCHAR",
+        "INTERSECT_TYPE": "INTEGER",
+        "LANE_CLOSED": "INTEGER",
+        "LATITUDE": "VARCHAR",
+        "LN_CLOSE_DIR": "INTEGER",
+        "LOCATION_TYPE": "INTEGER",
+        "LONGITUDE": "VARCHAR",
+        "MAX_SEVERITY_LEVEL": "INTEGER",
+        "MCYCLE_DEATH_COUNT": "INTEGER",
+        "MCYCLE_SUSP_SERIOUS_INJ_COUNT": "INTEGER",
+        "MOTORCYCLE_COUNT": "INTEGER",
+        "MUNICIPALITY": "INTEGER",
+        "NONMOTR_COUNT": "INTEGER",
+        "NONMOTR_DEATH_COUNT": "INTEGER",
+        "NONMOTR_SUSP_SERIOUS_INJ_COUNT": "INTEGER",
+        "NTFY_HIWY_MAINT": "VARCHAR",
+        "PED_COUNT": "INTEGER",
+        "PED_DEATH_COUNT": "INTEGER",
+        "PED_SUSP_SERIOUS_INJ_COUNT": "INTEGER",
+        "PERSON_COUNT": "INTEGER",
+        "POLICE_AGCY": "VARCHAR",
+        "POSSIBLE_INJ_COUNT": "INTEGER",
+        "RDWY_SURF_TYPE_CD": "INTEGER",
+        "RELATION_TO_ROAD": "INTEGER",
+        "ROADWAY_CLEARED": "INTEGER",
+        "ROAD_CONDITION": "INTEGER",
+        "SCH_BUS_IND": "VARCHAR",
+        "SCH_ZONE_IND": "VARCHAR",
+        "SECONDARY_CRASH": "VARCHAR",
+        "SMALL_TRUCK_COUNT": "INTEGER",
+        "SPEC_JURIS_CD": "INTEGER",
+        "SUSP_MINOR_INJ_COUNT": "INTEGER",
+        "SUSP_SERIOUS_INJ_COUNT": "INTEGER",
+        "SUV_COUNT": "INTEGER",
+        "TCD_FUNC_CD": "INTEGER",
+        "TCD_TYPE": "INTEGER",
+        "TFC_DETOUR_IND": "VARCHAR",
+        "TIME_OF_DAY": "INTEGER",
+        "TOTAL_UNITS": "INTEGER",
+        "TOT_INJ_COUNT": "INTEGER",
+        "UNBELTED_OCC_COUNT": "INTEGER",
+        "UNB_DEATH_COUNT": "INTEGER",
+        "UNB_SUSP_SERIOUS_INJ_COUNT": "INTEGER",
+        "UNK_INJ_DEG_COUNT": "INTEGER",
+        "UNK_INJ_PER_COUNT": "INTEGER",
+        "URBAN_RURAL": "INTEGER",
+        "VAN_COUNT": "INTEGER",
+        "VEHICLE_COUNT": "INTEGER",
+        "VULNERABLE_ROAD_USER_COUNT": "INTEGER",
+        "VULNERABLE_ROAD_USER_DEATH_COUNT": "INTEGER",
+        "VULNERABLE_ROAD_USER_SER_INJ_COUNT": "INTEGER",
+        "WEATHER1": "INTEGER",
+        "WEATHER2": "INTEGER",
+        "WORKERS_PRES": "VARCHAR",
+        "WORK_ZONE_IND": "VARCHAR",
+        "WORK_ZONE_LOC": "INTEGER",
+        "WORK_ZONE_TYPE": "INTEGER",
+        "WZ_CLOSE_DETOUR": "VARCHAR",
+        "WZ_FLAGGER": "VARCHAR",
+        "WZ_LAW_OFFCR_IND": "VARCHAR",
+        "WZ_LN_CLOSURE": "VARCHAR",
+        "WZ_MOVING": "VARCHAR",
+        "WZ_OTHER": "VARCHAR",
+        "WZ_SHLDER_MDN": "VARCHAR",
+        "WZ_WORKERS_INJ_KILLED": "VARCHAR",
+        "AGGRESSIVE_DRIVING": "INTEGER",
+        "ALCOHOL_RELATED": "INTEGER",
+        "ANGLE_CRASH": "INTEGER",
+        "ATV": "INTEGER",
+        "ATV_ROUTE": "INTEGER",
+        "BACKUP_CONGESTION": "INTEGER",
+        "BACKUP_NONRECURRING": "INTEGER",
+        "BACKUP_PRIOR": "INTEGER",
+        "BICYCLE": "INTEGER",
+        "CELL_PHONE": "INTEGER",
+        "CHILD_PASSENGER": "INTEGER",
+        "COMM_VEHICLE": "INTEGER",
+        "CORE_NETWORK": "INTEGER",
+        "CROSSING_MEDIAN_REPORTED": "INTEGER",
+        "CROSS_MEDIAN": "INTEGER",
+        "CURVED_ROAD": "INTEGER",
+        "CURVE_DVR_ERROR": "INTEGER",
+        "DEER_RELATED": "INTEGER",
+        "DISTRACTED": "INTEGER",
+        "DRINKING_DRIVER": "INTEGER",
+        "DRIVER_16YR": "INTEGER",
+        "DRIVER_17YR": "INTEGER",
+        "DRIVER_18YR": "INTEGER",
+        "DRIVER_19YR": "INTEGER",
+        "DRIVER_20YR": "INTEGER",
+        "DRIVER_50_64YR": "INTEGER",
+        "DRIVER_65_74YR": "INTEGER",
+        "DRIVER_75PLUS": "INTEGER",
+        "DRUGGED_DRIVER": "INTEGER",
+        "DRUG_RELATED": "INTEGER",
+        "EV": "INTEGER",
+        "FATAL": "INTEGER",
+        "FATAL_OR_SUSP_SERIOUS_INJ": "INTEGER",
+        "FATIGUE_ASLEEP": "INTEGER",
+        "FEDERAL_AID_ROUTE": "INTEGER",
+        "FIRE_IN_VEHICLE": "INTEGER",
+        "HAZARDOUS_TRUCK": "INTEGER",
+        "HIT_BARRIER": "INTEGER",
+        "HIT_BRIDGE": "INTEGER",
+        "HIT_BRIDGE_OVERHEAD_STRUCTURE": "INTEGER",
+        "HIT_DEER": "INTEGER",
+        "HIT_EMBANKMENT": "INTEGER",
+        "HIT_FIXED_OBJECT": "INTEGER",
+        "HIT_GDRAIL": "INTEGER",
+        "HIT_GDRAIL_END": "INTEGER",
+        "HIT_PARKED_VEHICLE": "INTEGER",
+        "HIT_POLE": "INTEGER",
+        "HIT_ROADWAY_EQUIPMENT": "INTEGER",
+        "HIT_RUN": "INTEGER",
+        "HIT_TEMP_CONSTRUCTION_BARRIER": "INTEGER",
+        "HIT_TRAFFIC_ISLAND": "INTEGER",
+        "HIT_TREE_SHRUB": "INTEGER",
+        "HIT_UTILITY_POLE": "INTEGER",
+        "HORSE_BUGGY": "INTEGER",
+        "HO_OPPDIR_SDSWP": "INTEGER",
+        "HVY_TRUCK_RELATED": "INTEGER",
+        "ICY_ROAD": "INTEGER",
+        "ILLEGAL_DRUG_RELATED": "INTEGER",
+        "ILLUMINATION_DARK": "INTEGER",
+        "IMPAIRED_DRIVER": "INTEGER",
+        "IMPAIRED_NONMOTORIST": "INTEGER",
+        "INJURY": "INTEGER",
+        "INJURY_OR_FATAL": "INTEGER",
+        "INTERSECTION": "INTEGER",
+        "FLAG_INTERSECTION_RELATED": "INTEGER",
+        "INTERSTATE": "INTEGER",
+        "LANE_DEPARTURE": "INTEGER",
+        "LEFT_TURN": "INTEGER",
+        "LIMIT_65MPH": "INTEGER",
+        "LIMIT_70MPH": "INTEGER",
+        "LOCAL_ROAD": "INTEGER",
+        "LOCAL_ROAD_ONLY": "INTEGER",
+        "MARIJUANA_DRUGGED_DRIVER": "INTEGER",
+        "MARIJUANA_RELATED": "INTEGER",
+        "MATURE_DRIVER": "INTEGER",
+        "MC_DRINKING_DRIVER": "INTEGER",
+        "MOTORCYCLE": "INTEGER",
+        "MULTIPLE_VEHICLE": "INTEGER",
+        "NHTSA_AGG_DRIVING": "INTEGER",
+        "NON_INTERSECTION": "INTEGER",
+        "NO_CLEARANCE": "INTEGER",
+        "OPIOID_RELATED": "INTEGER",
+        "OTHER_FREEWAY_EXPRESSWAY": "INTEGER",
+        "OVERTURNED": "INTEGER",
+        "PEDESTRIAN": "INTEGER",
+        "PHANTOM_VEHICLE": "INTEGER",
+        "POSSIBLE_INJURY": "INTEGER",
+        "PROPERTY_DAMAGE_ONLY": "INTEGER",
+        "PSP_REPORTED": "INTEGER",
+        "RAMP": "INTEGER",
+        "RAMP_SEGMENT": "INTEGER",
+        "RAMP_TERMINAL": "INTEGER",
+        "REAR_END": "INTEGER",
+        "ROUNDABOUT": "INTEGER",
+        "RUNNING_RED_LT": "INTEGER",
+        "RUNNING_STOP_SIGN": "INTEGER",
+        "RURAL": "INTEGER",
+        "SCHOOL_BUS": "INTEGER",
+        "SCHOOL_BUS_RELATED": "INTEGER",
+        "SCHOOL_BUS_UNIT": "INTEGER",
+        "SCHOOL_ZONE": "INTEGER",
+        "SHLDR_RELATED": "INTEGER",
+        "SIGNALIZED_INT": "INTEGER",
+        "SINGLE_VEHICLE": "INTEGER",
+        "SNOWMOBILE": "INTEGER",
+        "SNOW_SLUSH_ROAD": "INTEGER",
+        "SPEEDING": "INTEGER",
+        "SPEEDING_RELATED": "INTEGER",
+        "SPEED_CHANGE_LANE": "INTEGER",
+        "STATE_ROAD": "INTEGER",
+        "STOP_CONTROLLED_INT": "INTEGER",
+        "SUDDEN_DEER": "INTEGER",
+        "SUSPECTED_MINOR_INJURY": "INTEGER",
+        "SUSPECTED_SERIOUS_INJURY": "INTEGER",
+        "SV_RUN_OFF_RD": "INTEGER",
+        "TAILGATING": "INTEGER",
+        "TRAIN": "INTEGER",
+        "TRAIN_TROLLEY": "INTEGER",
+        "TROLLEY": "INTEGER",
+        "TURNPIKE": "INTEGER",
+        "UNBELTED": "INTEGER",
+        "UNDERAGE_DRNK_DRV": "INTEGER",
+        "UNLICENSED": "INTEGER",
+        "UNSIGNALIZED_INT": "INTEGER",
+        "URBAN": "INTEGER",
+        "VEHICLE_FAILURE": "INTEGER",
+        "VEHICLE_TOWED": "INTEGER",
+        "VULNERABLE_ROAD_USER": "INTEGER",
+        "VULNERABLE_ROAD_USER_FATAL": "INTEGER",
+        "WET_ROAD": "INTEGER",
+        "WORK_ZONE": "INTEGER",
+        "WRONG_WAY_EXPRESSWAYS_ONLY": "INTEGER",
+        "YOUNG_DRIVER": "INTEGER"
+      },
+      "point": {
+        "x": "DEC_LONGITUDE",
+        "y": "DEC_LATITUDE",
+        "box": [
+          -75.29,
+          39.86,
+          -74.95,
+          40.14
+        ]
+      }
     },
     "creal_loans": {
       "service": "commercial_real_estate_acquisition_loan_program",
@@ -2927,6 +3338,337 @@
       "source": "carto",
       "table": "percent_for_art_public"
     },
+    "philadelphia_budget": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/acouch-philadelphia-budget-data/",
+      "min_days": 30,
+      "source": "file",
+      "mode": "yearly",
+      "files": {
+        "2016": {
+          "parts": [
+            {
+              "url": "https://raw.githubusercontent.com/acouch/phila-budget-site/refs/heads/main/data/output/FY2016-actual.csv",
+              "lacks": [
+                "stage"
+              ],
+              "set": {
+                "stage": "actual"
+              }
+            }
+          ]
+        },
+        "2017": {
+          "parts": [
+            {
+              "url": "https://raw.githubusercontent.com/acouch/phila-budget-site/refs/heads/main/data/output/FY2017-estimated.csv",
+              "lacks": [
+                "stage"
+              ],
+              "set": {
+                "stage": "estimated"
+              }
+            },
+            {
+              "url": "https://raw.githubusercontent.com/acouch/phila-budget-site/refs/heads/main/data/output/FY2017-actual.csv",
+              "lacks": [
+                "stage"
+              ],
+              "set": {
+                "stage": "actual"
+              }
+            }
+          ]
+        },
+        "2018": {
+          "parts": [
+            {
+              "url": "https://raw.githubusercontent.com/acouch/phila-budget-site/refs/heads/main/data/output/FY2018-adopted.csv",
+              "lacks": [
+                "stage"
+              ],
+              "set": {
+                "stage": "adopted"
+              }
+            },
+            {
+              "url": "https://raw.githubusercontent.com/acouch/phila-budget-site/refs/heads/main/data/output/FY2018-estimated.csv",
+              "lacks": [
+                "stage"
+              ],
+              "set": {
+                "stage": "estimated"
+              }
+            },
+            {
+              "url": "https://raw.githubusercontent.com/acouch/phila-budget-site/refs/heads/main/data/output/FY2018-actual.csv",
+              "lacks": [
+                "stage"
+              ],
+              "set": {
+                "stage": "actual"
+              }
+            }
+          ]
+        },
+        "2019": {
+          "parts": [
+            {
+              "url": "https://raw.githubusercontent.com/acouch/phila-budget-site/refs/heads/main/data/output/FY2019-adopted.csv",
+              "lacks": [
+                "stage"
+              ],
+              "set": {
+                "stage": "adopted"
+              }
+            },
+            {
+              "url": "https://raw.githubusercontent.com/acouch/phila-budget-site/refs/heads/main/data/output/FY2019-estimated.csv",
+              "lacks": [
+                "stage"
+              ],
+              "set": {
+                "stage": "estimated"
+              }
+            },
+            {
+              "url": "https://raw.githubusercontent.com/acouch/phila-budget-site/refs/heads/main/data/output/FY2019-actual.csv",
+              "lacks": [
+                "stage"
+              ],
+              "set": {
+                "stage": "actual"
+              }
+            }
+          ]
+        },
+        "2020": {
+          "parts": [
+            {
+              "url": "https://raw.githubusercontent.com/acouch/phila-budget-site/refs/heads/main/data/output/FY2020-adopted.csv",
+              "lacks": [
+                "stage"
+              ],
+              "set": {
+                "stage": "adopted"
+              }
+            },
+            {
+              "url": "https://raw.githubusercontent.com/acouch/phila-budget-site/refs/heads/main/data/output/FY2020-estimated.csv",
+              "lacks": [
+                "stage"
+              ],
+              "set": {
+                "stage": "estimated"
+              }
+            },
+            {
+              "url": "https://raw.githubusercontent.com/acouch/phila-budget-site/refs/heads/main/data/output/FY2020-actual.csv",
+              "lacks": [
+                "stage"
+              ],
+              "set": {
+                "stage": "actual"
+              }
+            }
+          ]
+        },
+        "2021": {
+          "parts": [
+            {
+              "url": "https://raw.githubusercontent.com/acouch/phila-budget-site/refs/heads/main/data/output/FY2021-adopted.csv",
+              "lacks": [
+                "stage"
+              ],
+              "set": {
+                "stage": "adopted"
+              }
+            },
+            {
+              "url": "https://raw.githubusercontent.com/acouch/phila-budget-site/refs/heads/main/data/output/FY2021-estimated.csv",
+              "lacks": [
+                "stage"
+              ],
+              "set": {
+                "stage": "estimated"
+              }
+            },
+            {
+              "url": "https://raw.githubusercontent.com/acouch/phila-budget-site/refs/heads/main/data/output/FY2021-actual.csv",
+              "lacks": [
+                "stage"
+              ],
+              "set": {
+                "stage": "actual"
+              }
+            }
+          ]
+        },
+        "2022": {
+          "parts": [
+            {
+              "url": "https://raw.githubusercontent.com/acouch/phila-budget-site/refs/heads/main/data/output/FY2022-adopted.csv",
+              "lacks": [
+                "stage"
+              ],
+              "set": {
+                "stage": "adopted"
+              }
+            },
+            {
+              "url": "https://raw.githubusercontent.com/acouch/phila-budget-site/refs/heads/main/data/output/FY2022-estimated.csv",
+              "lacks": [
+                "stage"
+              ],
+              "set": {
+                "stage": "estimated"
+              }
+            },
+            {
+              "url": "https://raw.githubusercontent.com/acouch/phila-budget-site/refs/heads/main/data/output/FY2022-actual.csv",
+              "lacks": [
+                "stage"
+              ],
+              "set": {
+                "stage": "actual"
+              }
+            }
+          ]
+        },
+        "2023": {
+          "parts": [
+            {
+              "url": "https://raw.githubusercontent.com/acouch/phila-budget-site/refs/heads/main/data/output/FY2023-adopted.csv",
+              "lacks": [
+                "stage"
+              ],
+              "set": {
+                "stage": "adopted"
+              }
+            },
+            {
+              "url": "https://raw.githubusercontent.com/acouch/phila-budget-site/refs/heads/main/data/output/FY2023-estimated.csv",
+              "lacks": [
+                "stage"
+              ],
+              "set": {
+                "stage": "estimated"
+              }
+            },
+            {
+              "url": "https://raw.githubusercontent.com/acouch/phila-budget-site/refs/heads/main/data/output/FY2023-actual.csv",
+              "lacks": [
+                "stage"
+              ],
+              "set": {
+                "stage": "actual"
+              }
+            }
+          ]
+        },
+        "2024": {
+          "parts": [
+            {
+              "url": "https://raw.githubusercontent.com/acouch/phila-budget-site/refs/heads/main/data/output/FY2024-adopted.csv",
+              "lacks": [
+                "stage"
+              ],
+              "set": {
+                "stage": "adopted"
+              }
+            },
+            {
+              "url": "https://raw.githubusercontent.com/acouch/phila-budget-site/refs/heads/main/data/output/FY2024-estimated.csv",
+              "lacks": [
+                "stage"
+              ],
+              "set": {
+                "stage": "estimated"
+              }
+            }
+          ]
+        },
+        "2025": {
+          "parts": [
+            {
+              "url": "https://raw.githubusercontent.com/acouch/phila-budget-site/refs/heads/main/data/output/FY2025-adopted.csv",
+              "lacks": [
+                "stage"
+              ],
+              "set": {
+                "stage": "adopted"
+              }
+            },
+            {
+              "url": "https://raw.githubusercontent.com/acouch/phila-budget-site/refs/heads/main/data/output/FY2025-actual.csv",
+              "lacks": [
+                "stage"
+              ],
+              "set": {
+                "stage": "actual"
+              }
+            }
+          ]
+        },
+        "2026": {
+          "parts": [
+            {
+              "url": "https://raw.githubusercontent.com/acouch/phila-budget-site/refs/heads/main/data/output/FY2026-adopted.csv",
+              "lacks": [
+                "stage"
+              ],
+              "set": {
+                "stage": "adopted"
+              }
+            },
+            {
+              "url": "https://raw.githubusercontent.com/acouch/phila-budget-site/refs/heads/main/data/output/FY2026-estimated.csv",
+              "lacks": [
+                "stage"
+              ],
+              "set": {
+                "stage": "estimated"
+              }
+            }
+          ]
+        },
+        "2027": {
+          "parts": [
+            {
+              "url": "https://raw.githubusercontent.com/acouch/phila-budget-site/refs/heads/main/data/output/FY2027-proposed.csv",
+              "lacks": [
+                "stage"
+              ],
+              "set": {
+                "stage": "proposed"
+              }
+            },
+            {
+              "url": "https://raw.githubusercontent.com/acouch/phila-budget-site/refs/heads/main/data/output/FY2027-adopted.csv",
+              "lacks": [
+                "stage"
+              ],
+              "set": {
+                "stage": "adopted"
+              }
+            }
+          ]
+        }
+      },
+      "columns": {
+        "fiscal_year": "INTEGER",
+        "stage": "VARCHAR",
+        "fund": "VARCHAR",
+        "department": "VARCHAR",
+        "tag_peoples_budget": "VARCHAR",
+        "class": "VARCHAR",
+        "total": "DECIMAL(18,2)"
+      },
+      "money": [
+        "total"
+      ]
+    },
     "philadelphia_neighborhoods": {
       "kind": "layer",
       "update_frequency": "not stated",
@@ -3280,6 +4022,226 @@
       "update_frequency": "not stated",
       "frequency_source": "https://opendataphilly.org/datasets/prep-providers/",
       "min_days": 7
+    },
+    "professional_services_contracts": {
+      "kind": "table",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/professional-services-contracts/",
+      "min_days": 30,
+      "source": "file",
+      "mode": "yearly",
+      "files": {
+        "2013-Q4": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/professional-services/data/FY-2013-Q4.csv",
+          "lacks": [
+            "exempt_status",
+            "adv_or_exempt",
+            "profit_status"
+          ],
+          "fix": [
+            {
+              "match": {
+                "current_item_id": "1320198"
+              },
+              "set": {
+                "end_dt": null
+              }
+            },
+            {
+              "match": {
+                "current_item_id": "92067505"
+              },
+              "set": {
+                "end_dt": null
+              }
+            },
+            {
+              "match": {
+                "current_item_id": "112030102"
+              },
+              "set": {
+                "end_dt": null
+              }
+            },
+            {
+              "match": {
+                "current_item_id": "122046101"
+              },
+              "set": {
+                "end_dt": null
+              }
+            }
+          ]
+        },
+        "2014-Q1": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/professional-services/data/FY-2014-Q1.csv",
+          "lacks": [
+            "exempt_status",
+            "adv_or_exempt",
+            "profit_status"
+          ]
+        },
+        "2014-Q2": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/professional-services/data/FY-2014-Q2.csv",
+          "lacks": [
+            "exempt_status",
+            "adv_or_exempt",
+            "profit_status"
+          ]
+        },
+        "2014-Q3": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/professional-services/data/FY-2014-Q3.csv",
+          "lacks": [
+            "exempt_status",
+            "adv_or_exempt",
+            "profit_status"
+          ]
+        },
+        "2014-Q4": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/professional-services/data/FY-2014-Q4.csv",
+          "lacks": [
+            "exempt_status",
+            "adv_or_exempt",
+            "profit_status"
+          ]
+        },
+        "2015-Q1": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/professional-services/data/FY-2015-Q1.csv"
+        },
+        "2015-Q2": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/professional-services/data/FY-2015-Q2.csv"
+        },
+        "2015-Q3": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/professional-services/data/FY-2015-Q3.csv",
+          "encoding": "utf-8-sig"
+        },
+        "2015-Q4": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/professional-services/data/FY-2015-Q4.csv"
+        },
+        "2016-Q1": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/professional-services/data/FY-2016-Q1.csv"
+        },
+        "2016-Q2": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/professional-services/data/FY-2016-Q2.csv"
+        },
+        "2016-Q3": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/professional-services/data/FY-2016-Q3.csv"
+        },
+        "2016-Q4": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/professional-services/data/FY-2016-Q4.csv",
+          "extra": [
+            "column15"
+          ],
+          "fix": [
+            {
+              "match": {
+                "current_item_id": "132029309"
+              },
+              "set": {
+                "short_desc": "Placement Services",
+                "start_dt": "7/1/2015",
+                "end_dt": "6/30/2016",
+                "days_remaining": "0",
+                "amt": "641255",
+                "tot_payments": "567387.74",
+                "orig_vendor": "Northern Children's Services",
+                "exempt_status": "9",
+                "adv_or_exempt": "EXEMPT",
+                "profit_status": "Non Profit"
+              }
+            }
+          ]
+        },
+        "2017-Q1": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/professional-services/data/FY-2017-Q1.csv"
+        },
+        "2017-Q2": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/professional-services/data/FY-2017-Q2.csv"
+        },
+        "2017-Q3": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/professional-services/data/FY-2017-Q3.csv"
+        },
+        "2017-Q4": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/professional-services/data/FY-2017-Q4.csv"
+        },
+        "2018-Q1": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/professional-services/data/FY-2018-Q1.csv"
+        },
+        "2018-Q2": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/professional-services/data/FY-2018-Q2.csv"
+        },
+        "2018-Q3": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/professional-services/data/FY-2018-Q3.csv"
+        },
+        "2018-Q4": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/professional-services/data/FY-2018-Q4.csv",
+          "fix": [
+            {
+              "match": {
+                "current_item_id": "162024702"
+              },
+              "set": {
+                "amt": "-548726.77"
+              }
+            }
+          ]
+        },
+        "2019-Q1": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/professional-services/data/FY-2019-Q1.csv"
+        },
+        "2019-Q2": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/professional-services/data/FY-2019-Q2.csv"
+        },
+        "2019-Q3": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/professional-services/data/FY-2019-Q3.csv"
+        },
+        "2019-Q4": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/professional-services/data/FY-2019-Q4.csv"
+        },
+        "2020-Q1": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/professional-services/data/FY-2020-Q1.csv"
+        },
+        "2020-Q2": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/professional-services/data/FY-2020-Q2.csv"
+        },
+        "2020-Q3": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/professional-services/data/FY-2020-Q3.csv"
+        },
+        "2020-Q4": {
+          "url": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/professional-services/data/FY-2020-Q4.csv"
+        }
+      },
+      "columns": {
+        "original_contract_id": "VARCHAR",
+        "current_item_id": "VARCHAR",
+        "department_name": "VARCHAR",
+        "vendor": "VARCHAR",
+        "contract_structure_type": "VARCHAR",
+        "short_desc": "VARCHAR",
+        "start_dt": "DATE",
+        "end_dt": "DATE",
+        "days_remaining": "INTEGER",
+        "amt": "DECIMAL(18,2)",
+        "tot_payments": "DECIMAL(18,2)",
+        "orig_vendor": "VARCHAR",
+        "exempt_status": "VARCHAR",
+        "adv_or_exempt": "VARCHAR",
+        "profit_status": "VARCHAR"
+      },
+      "rename": {
+        "short desc": "short_desc",
+        "contract_amount": "amt"
+      },
+      "dates": [
+        "%Y-%m-%dT%H:%M:%SZ",
+        "%Y-%m-%d",
+        "%m/%d/%y",
+        "%m/%d/%Y"
+      ],
+      "money": [
+        "amt",
+        "tot_payments"
+      ]
     },
     "pwd_customer_service_calls": {
       "kind": "table",

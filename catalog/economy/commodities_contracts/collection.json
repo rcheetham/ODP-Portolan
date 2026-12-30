@@ -1,0 +1,193 @@
+{
+  "type": "Collection",
+  "id": "commodities_contracts",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://schemas.portolan-sdi.org/incubating/partition/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/storage/v2.0.0/schema.json"
+  ],
+  "title": "Commodities Contracts",
+  "description": "Contracts that the City of Philadelphia's Procurement Department bid and awarded for supplies, equipment, non-professional services and public works, for fiscal 2014 to the first quarter of fiscal 2016. Each file has the contracts that were renewed or received payment in one fiscal quarter.\n\nSource: [Commodities Contracts](https://opendataphilly.org/datasets/commodities-contracts/) on OpenDataPhilly.\n\nOne Parquet file per fiscal quarter. Read every year at once with the glob `s3://opendataphilly/odp-portolan/economy/commodities_contracts/year=*/commodities_contracts.parquet`.",
+  "keywords": [
+    "Budget / Finance"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Economy"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/commodities/data/FY2016Q1.csv",
+      "type": "text/html",
+      "title": "Source CSV file"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/commodities-contracts/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://github.com/CityOfPhiladelphia/contracts/blob/gh-pages/commodities/data/README.md",
+      "type": "text/html",
+      "title": "Field descriptions"
+    }
+  ],
+  "assets": {
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "partition:scheme": "hive",
+  "partition:strategy": "temporal",
+  "partition:keys": [
+    {
+      "name": "year",
+      "type": "string",
+      "description": "City fiscal year and quarter, such as `2015-Q1`."
+    }
+  ],
+  "partition:glob": "s3://opendataphilly/odp-portolan/economy/commodities_contracts/year=*/commodities_contracts.parquet",
+  "storage:schemes": {
+    "sourcecoop": {
+      "type": "custom-s3",
+      "platform": "https://data.source.coop",
+      "bucket": "opendataphilly",
+      "region": "us-west-2"
+    }
+  },
+  "table:columns": [
+    {
+      "name": "Bid_Number",
+      "type": "string",
+      "description": "The original bid number under which the current contract was obtained."
+    },
+    {
+      "name": "Contract_Number",
+      "type": "string",
+      "description": "The current contract number."
+    },
+    {
+      "name": "Contract_Description",
+      "type": "string",
+      "description": "The general category of contracted services."
+    },
+    {
+      "name": "Start_Date",
+      "type": "date32[day]",
+      "description": "The start date of the current term of the contract."
+    },
+    {
+      "name": "End_Date",
+      "type": "date32[day]",
+      "description": "The end date of the current term of the contract."
+    },
+    {
+      "name": "Contract_Type",
+      "type": "string",
+      "description": "The type of contract - whether it is a Public Works contract or SS&E (supplies, equipment, and non-professional services)."
+    },
+    {
+      "name": "Vendor_Name",
+      "type": "string",
+      "description": "The name of the vendor currently holding the contract."
+    },
+    {
+      "name": "Department_Name",
+      "type": "string",
+      "description": "The name of the contracting department. Only available for public works contracts."
+    },
+    {
+      "name": "Contract_Amount",
+      "type": "decimal128(18, 2)",
+      "description": "The maximum possible value of the contract."
+    },
+    {
+      "name": "Total_Contract_Months",
+      "type": "int32",
+      "description": "The number of months allowed on the current contract."
+    },
+    {
+      "name": "Remaining_Contract_Months",
+      "type": "int32",
+      "description": "The number of months remaining on the current term of the contract. If the months remaining is zero, this means the end date expired during the time period reported."
+    },
+    {
+      "name": "Total_Transactions",
+      "type": "decimal128(18, 2)",
+      "description": "The total amount of all payments initiated during the reported quarter."
+    }
+  ]
+}

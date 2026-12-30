@@ -198,25 +198,25 @@
       "rel": "child",
       "href": "./crashes_2020_2024/collection.json",
       "type": "application/json",
-      "title": "Crashes data (2020 to 2024)"
+      "title": "Philadelphia Traffic Crashes (2020 to 2024)"
     },
     {
       "rel": "child",
       "href": "./crashes_2019_2023/collection.json",
       "type": "application/json",
-      "title": "Crashes data (2019 to 2023)"
+      "title": "Philadelphia Traffic Crashes (2019 to 2023)"
     },
     {
       "rel": "child",
       "href": "./crashes_2018_2022/collection.json",
       "type": "application/json",
-      "title": "Crashes data (2018 to 2022)"
+      "title": "Philadelphia Traffic Crashes (2018 to 2022)"
     },
     {
       "rel": "child",
       "href": "./crashes_2016_2020/collection.json",
       "type": "application/json",
-      "title": "Crashes data (2016 to 2020)"
+      "title": "Philadelphia Traffic Crashes (2016 to 2020)"
     },
     {
       "rel": "child",
@@ -253,6 +253,24 @@
       "href": "./red_light_camera_locations/collection.json",
       "type": "application/json",
       "title": "Red Light Cameras"
+    },
+    {
+      "rel": "child",
+      "href": "./crashes_annual/collection.json",
+      "type": "application/json",
+      "title": "Philadelphia Traffic Crashes - Annual"
+    },
+    {
+      "rel": "child",
+      "href": "./crashes_2021_2025/collection.json",
+      "type": "application/json",
+      "title": "Philadelphia Traffic Crashes (2021 to 2025)"
+    },
+    {
+      "rel": "child",
+      "href": "./crashes_2013_2017_vision_zero/collection.json",
+      "type": "application/json",
+      "title": "Vision Zero Crash Data (2013 to 2017)"
     }
   ],
   "updated": "2026-12-27T14:17:40Z"

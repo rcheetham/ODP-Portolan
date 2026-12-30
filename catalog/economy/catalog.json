@@ -361,6 +361,24 @@
       "href": "./osm_restaurants/collection.json",
       "type": "application/json",
       "title": "OpenStreetMap Restaurants"
+    },
+    {
+      "rel": "child",
+      "href": "./commodities_contracts/collection.json",
+      "type": "application/json",
+      "title": "Commodities Contracts"
+    },
+    {
+      "rel": "child",
+      "href": "./professional_services_contracts/collection.json",
+      "type": "application/json",
+      "title": "Professional Services Contracts"
+    },
+    {
+      "rel": "child",
+      "href": "./philadelphia_budget/collection.json",
+      "type": "application/json",
+      "title": "Philadelphia Budget Data"
     }
   ],
   "updated": "2026-12-28T17:33:53Z"

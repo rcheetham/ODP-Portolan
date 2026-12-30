@@ -1,0 +1,637 @@
+{
+  "type": "Collection",
+  "id": "crashes_2013_2017_vision_zero",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "Vision Zero Crash Data (2013 to 2017)",
+  "description": "Crashes in Philadelphia from 2013 to 2017 that were not on an interstate road, from the Pennsylvania Department of Transportation (PennDOT). The City uses the data for policy planning and analysis to support the Vision Zero program.\n\nSource: [Vision Zero Crash Data](https://opendataphilly.org/datasets/vision-zero-crash-data/) on OpenDataPhilly.",
+  "keywords": [
+    "Public Safety",
+    "Transportation"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Public Safety"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://phl.carto.com/api/v2/sql?q=SELECT%20*%20FROM%20crash_data_collision_crash_2013_2017_vz",
+      "type": "text/html",
+      "title": "Source Carto table: crash_data_collision_crash_2013_2017_vz"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/vision-zero-crash-data/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_2013_2017_vision_zero/crashes_2013_2017_vision_zero.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "crashes_2013_2017_vision_zero"
+      ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://gis.penndot.pa.gov/gishub/crashZip/Crash_Data_Dictionary_2026.pdf",
+      "type": "application/pdf",
+      "title": "PennDOT crash data dictionary"
+    }
+  ],
+  "assets": {
+    "crashes_2013_2017_vision_zero": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_2013_2017_vision_zero/crashes_2013_2017_vision_zero.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Vision Zero Crash Data (2013 to 2017)",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "crashes_2013_2017_vision_zero-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_2013_2017_vision_zero/crashes_2013_2017_vision_zero.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "crashes_2013_2017_vision_zero (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "crashes_2013_2017_vision_zero"
+  ],
+  "table:columns": [
+    {
+      "name": "cartodb_id",
+      "type": "int32"
+    },
+    {
+      "name": "objectid",
+      "type": "int32"
+    },
+    {
+      "name": "crn",
+      "type": "int32",
+      "description": "Crash Record Number"
+    },
+    {
+      "name": "district",
+      "type": "int32",
+      "description": "District Number where crash occurred (Based on County)"
+    },
+    {
+      "name": "county",
+      "type": "int32",
+      "description": "County Code Number where crash occurred"
+    },
+    {
+      "name": "crash_year",
+      "type": "int32",
+      "description": "Year when the crash occurred"
+    },
+    {
+      "name": "crash_month",
+      "type": "int32",
+      "description": "Month when the crash occurred"
+    },
+    {
+      "name": "day_of_week",
+      "type": "int32",
+      "description": "Day of the Week code when crash occurred"
+    },
+    {
+      "name": "time_of_day",
+      "type": "int32",
+      "description": "The Time of Day When the Crash Occurred"
+    },
+    {
+      "name": "hour_of_day",
+      "type": "int32",
+      "description": "The hour of Day when the crash occurred"
+    },
+    {
+      "name": "illumination",
+      "type": "int32",
+      "description": "Code that defines lighting at crash scene"
+    },
+    {
+      "name": "weather",
+      "type": "int32"
+    },
+    {
+      "name": "road_condition",
+      "type": "int32",
+      "description": "Roadway Surface Condition Code"
+    },
+    {
+      "name": "collision_type",
+      "type": "int32",
+      "description": "Collision category that defines the crash"
+    },
+    {
+      "name": "intersect_type",
+      "type": "int32",
+      "description": "Code that defines the Intersection Type"
+    },
+    {
+      "name": "tcd_type",
+      "type": "int32",
+      "description": "Code that defines the Traffic Control Device"
+    },
+    {
+      "name": "location_type",
+      "type": "int32",
+      "description": "Code that defines the crash location"
+    },
+    {
+      "name": "fatal_count",
+      "type": "int32",
+      "description": "Total number of fatalities involved"
+    },
+    {
+      "name": "injury_count",
+      "type": "int32",
+      "description": "Total count of all injuries sustained"
+    },
+    {
+      "name": "person_count",
+      "type": "int32",
+      "description": "Total People involved"
+    },
+    {
+      "name": "latitude",
+      "type": "string",
+      "description": "GPS Latitude determined by PennDOT"
+    },
+    {
+      "name": "longitude",
+      "type": "string",
+      "description": "GPS Longitude determined by PennDOT (in negative degrees)"
+    },
+    {
+      "name": "bicycle_count",
+      "type": "int32",
+      "description": "Total number of Bicycles involved"
+    },
+    {
+      "name": "maj_inj_count",
+      "type": "int32"
+    },
+    {
+      "name": "mod_inj_count",
+      "type": "int32"
+    },
+    {
+      "name": "min_inj_count",
+      "type": "int32"
+    },
+    {
+      "name": "tot_inj_count",
+      "type": "int32",
+      "description": "Count of total injuries sustained by persons involved in this crash. Does not include fatal injuries."
+    },
+    {
+      "name": "ped_count",
+      "type": "int32",
+      "description": "Total Pedestrians involved"
+    },
+    {
+      "name": "ped_death_count",
+      "type": "int32",
+      "description": "Total Pedestrian fatalities"
+    },
+    {
+      "name": "ped_maj_inj_count",
+      "type": "int32"
+    },
+    {
+      "name": "max_severity_level",
+      "type": "int32",
+      "description": "Injury severity level of the crash"
+    },
+    {
+      "name": "injury_or_fatal",
+      "type": "int32",
+      "description": "At least one Person was Injured or Killed in the Crash"
+    },
+    {
+      "name": "fatal_or_maj_inj",
+      "type": "int32"
+    },
+    {
+      "name": "injury",
+      "type": "int32",
+      "description": "At least one Person Was Injured in the Crash"
+    },
+    {
+      "name": "fatal",
+      "type": "int32",
+      "description": "At Least one Fatality"
+    },
+    {
+      "name": "sch_bus_ind",
+      "type": "string",
+      "description": "Did the crash involve a School Bus? (Y/N)"
+    },
+    {
+      "name": "automobile_count",
+      "type": "int32",
+      "description": "Total number of Automobiles Involved"
+    },
+    {
+      "name": "motorcycle_count",
+      "type": "int32",
+      "description": "Total number of Motorcycles Involved"
+    },
+    {
+      "name": "bus_count",
+      "type": "int32",
+      "description": "Total number of Buses involved"
+    },
+    {
+      "name": "small_truck_count",
+      "type": "int32",
+      "description": "Total number of small trucks involved"
+    },
+    {
+      "name": "heavy_truck_count",
+      "type": "int32",
+      "description": "Total number of Heavy Trucks involved"
+    },
+    {
+      "name": "suv_count",
+      "type": "int32",
+      "description": "Total count of sport utility vehicles involved"
+    },
+    {
+      "name": "van_count",
+      "type": "int32",
+      "description": "Total number of vans involved"
+    },
+    {
+      "name": "comm_veh_count",
+      "type": "int32",
+      "description": "Total Commercial vehicles involved"
+    },
+    {
+      "name": "rdwy_surf_type_cd",
+      "type": "string",
+      "description": "Code for the Roadway surface type –only for fatal crashes"
+    },
+    {
+      "name": "intersection",
+      "type": "int32",
+      "description": "Crash took place at an Intersection"
+    },
+    {
+      "name": "state_road",
+      "type": "int32",
+      "description": "The crash involved at least one State Owned Road"
+    },
+    {
+      "name": "signalized_int",
+      "type": "int32",
+      "description": "The crash took place at a Signalized Intersection"
+    },
+    {
+      "name": "stop_controlled_int",
+      "type": "int32",
+      "description": "The crash took place at a Stop Controlled Intersection"
+    },
+    {
+      "name": "hit_deer",
+      "type": "int32",
+      "description": "At Least one Unit Hit a Deer"
+    },
+    {
+      "name": "hit_tree_shrub",
+      "type": "int32",
+      "description": "At Least one Unit Hit a Tree or Shrub"
+    },
+    {
+      "name": "hit_embankment",
+      "type": "int32",
+      "description": "At Least one Unit Hit an Embankment"
+    },
+    {
+      "name": "hit_pole",
+      "type": "int32",
+      "description": "At Least one Unit Hit a Pole"
+    },
+    {
+      "name": "hit_gdrail",
+      "type": "int32",
+      "description": "At Least one Unit Hit a Guide Rail"
+    },
+    {
+      "name": "hit_gdrail_end",
+      "type": "int32",
+      "description": "At Least one Unit Hit a Guide Rail End"
+    },
+    {
+      "name": "hit_barrier",
+      "type": "int32",
+      "description": "At Least one Unit Hit a Barrier"
+    },
+    {
+      "name": "hit_bridge",
+      "type": "int32",
+      "description": "At Least one Unit Hit a Bridge"
+    },
+    {
+      "name": "overturned",
+      "type": "int32",
+      "description": "The crash involved at least one Overturned Vehicle"
+    },
+    {
+      "name": "alcohol_related",
+      "type": "int32",
+      "description": "At Least one Driver or Non-Motorist with reported or suspected Alcohol Use"
+    },
+    {
+      "name": "drinking_driver",
+      "type": "int32",
+      "description": "At least one Drinking Driver"
+    },
+    {
+      "name": "underage_drnk_drv",
+      "type": "int32",
+      "description": "The crash involved at least one Under Age Drinking Driver"
+    },
+    {
+      "name": "distracted",
+      "type": "int32",
+      "description": "At Least one Driver Action Indicating a Distraction"
+    },
+    {
+      "name": "cell_phone",
+      "type": "int32",
+      "description": "Driver Using Cell Phone (Hand Held or Hands Free)"
+    },
+    {
+      "name": "running_red_lt",
+      "type": "int32",
+      "description": "At least one Driver Ran a Red Light"
+    },
+    {
+      "name": "tailgating",
+      "type": "int32",
+      "description": "At least one Driver was Tailgating or Following too closely"
+    },
+    {
+      "name": "cross_median",
+      "type": "int32",
+      "description": "At least one unit Crossed a Median"
+    },
+    {
+      "name": "curved_road",
+      "type": "int32",
+      "description": "Curve in Road"
+    },
+    {
+      "name": "curve_dvr_error",
+      "type": "int32",
+      "description": "At Least one Driver Action Involving Curve Negotiation"
+    },
+    {
+      "name": "limit_65mph",
+      "type": "int32",
+      "description": "The Crash took place on a roadway that had a posted Speed limit of 65 Miles Per Hour"
+    },
+    {
+      "name": "speeding",
+      "type": "int32",
+      "description": "At least one vehicle was Speeding"
+    },
+    {
+      "name": "speeding_related",
+      "type": "int32",
+      "description": "At least one vehicle was Speeding, Racing or was Driving too fast for conditions"
+    },
+    {
+      "name": "aggressive_driving",
+      "type": "int32",
+      "description": "At Least one Aggressive Driver Action"
+    },
+    {
+      "name": "fatigue_asleep",
+      "type": "int32",
+      "description": "At Least one Driver with a Condition listed Fatigued or Asleep"
+    },
+    {
+      "name": "driver_count_16yr",
+      "type": "int32",
+      "description": "Total number of 16-year-old drivers"
+    },
+    {
+      "name": "driver_count_17yr",
+      "type": "int32",
+      "description": "Total number of 17-year-old drivers"
+    },
+    {
+      "name": "driver_count_18yr",
+      "type": "int32",
+      "description": "Total number of 18-year-old drivers"
+    },
+    {
+      "name": "driver_count_19yr",
+      "type": "int32",
+      "description": "Total number of 19-year-old drivers"
+    },
+    {
+      "name": "driver_count_20yr",
+      "type": "int32",
+      "description": "Total number of 20-year-old drivers"
+    },
+    {
+      "name": "driver_count_50_64yr",
+      "type": "int32",
+      "description": "Total number of 50 to 64-year-old drivers"
+    },
+    {
+      "name": "driver_count_65_74yr",
+      "type": "int32",
+      "description": "Total number of 65 to 74-year-old drivers"
+    },
+    {
+      "name": "driver_count_75plus",
+      "type": "int32",
+      "description": "Total number of drivers ages 75 and up"
+    },
+    {
+      "name": "unbelted_occ_count",
+      "type": "int32",
+      "description": "Total count of all unbelted occupants"
+    },
+    {
+      "name": "pedestrian",
+      "type": "int32",
+      "description": "The crash involved at least one Pedestrian (definition changed 10-25)"
+    },
+    {
+      "name": "comm_vehicle",
+      "type": "int32",
+      "description": "Crash has at least one involved Commercial Vehicle"
+    },
+    {
+      "name": "psp_reported",
+      "type": "int32",
+      "description": "Crash Investigated by the Pennsylvania State Police"
+    },
+    {
+      "name": "nhtsa_agg_driving",
+      "type": "int32",
+      "description": "The Crash meets the NHTSA definition of Aggressive Driving"
+    },
+    {
+      "name": "deer_related",
+      "type": "int32",
+      "description": "Deer Struck or Deer in Roadway"
+    },
+    {
+      "name": "illumination_dark",
+      "type": "int32",
+      "description": "Illumination Indicates that the Crash Scene Lighting was Dark"
+    },
+    {
+      "name": "running_stop_sign",
+      "type": "int32",
+      "description": "At least one Driver Ran a Stop Sign"
+    },
+    {
+      "name": "train",
+      "type": "int32",
+      "description": "The crash involved a Train"
+    },
+    {
+      "name": "trolley",
+      "type": "int32",
+      "description": "The crash involved a Trolley"
+    },
+    {
+      "name": "hit_parked_vehicle",
+      "type": "int32",
+      "description": "At least one Legally or Illegally Parked Vehicle was struck"
+    },
+    {
+      "name": "mc_drinking_driver",
+      "type": "int32",
+      "description": "At least one Motorcycle driver has reported or suspected Alcohol Use"
+    },
+    {
+      "name": "drug_related",
+      "type": "int32",
+      "description": "Indicates either a motor vehicle driver or non-motorist had a condition of drug use or was suspected of drug use by police or had a positive drug test result indicating presence of a controlled substance. (Definition changed May 2022)"
+    },
+    {
+      "name": "illegal_drug_related",
+      "type": "int32",
+      "description": "At Least one Driver or Non-Motorist had reported or suspected Illegal Drug Use"
+    },
+    {
+      "name": "drugged_driver",
+      "type": "int32",
+      "description": "Indicates any motor vehicle driver had a condition of drug use or was suspected of drug use by police or had a positive drug test result indicating presence of a controlled substance. (Definition changed May 2022)"
+    },
+    {
+      "name": "impaired_driver",
+      "type": "int32",
+      "description": "At least one Driver was Impaired by Drugs or Alcohol"
+    },
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ]
+}

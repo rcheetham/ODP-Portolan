@@ -1,4 +1,4 @@
-# AGENTS.md — Crashes data (2019 to 2023)
+# AGENTS.md — Philadelphia Traffic Crashes (2019 to 2023)
 
 Guidance for AI agents and LLMs working with this collection.
 

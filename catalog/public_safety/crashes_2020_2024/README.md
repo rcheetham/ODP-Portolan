@@ -1,8 +1,8 @@
-# Crashes data (2020 to 2024)
+# Philadelphia Traffic Crashes (2020 to 2024)
 
 This data set contains crash data for many years from the Pennsylvania Department of Transportation (Penn DOT). This is a subset of the annual Crash Data compiled and released by Penn DOT for the entire state. This collection mirrors the `collision_crash_2020_2024` service of the dataset.
 
-Source: [Crashes data](https://opendataphilly.org/datasets/crashes/) on OpenDataPhilly. OpenDataPhilly lists it under: Public Safety, Transportation.
+Source: [Philadelphia Traffic Crashes](https://opendataphilly.org/datasets/crashes/) on OpenDataPhilly. OpenDataPhilly lists it under: Public Safety, Transportation.
 
 ## Versions
 
@@ -21,4 +21,4 @@ City of Philadelphia publishes this data under its [terms](https://metadata.phil
 
 ## Citation
 
-City of Philadelphia. Crashes data (2020 to 2024). Retrieved from [OpenDataPhilly](https://opendataphilly.org/datasets/crashes/). Mirrored on Source Cooperative at [opendataphilly/odp-portolan](https://source.coop/opendataphilly/odp-portolan).
+City of Philadelphia. Philadelphia Traffic Crashes (2020 to 2024). Retrieved from [OpenDataPhilly](https://opendataphilly.org/datasets/crashes/). Mirrored on Source Cooperative at [opendataphilly/odp-portolan](https://source.coop/opendataphilly/odp-portolan).

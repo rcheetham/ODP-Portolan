@@ -367,6 +367,17 @@ def squash(name: str) -> str:
     return "".join(name.lower().split())
 
 
+def year_parts(spec: dict) -> list[dict]:
+    """The source files of one year. Most years have one. ``parts`` lists several."""
+    return spec.get("parts") or [spec]
+
+
+def read_text(src: Path, encoding: str) -> None:
+    """Rewrite a CSV as UTF-8 with LF line ends, which DuckDB reads without a guess."""
+    text = src.read_bytes().decode(encoding)
+    src.write_bytes(text.replace("\r\n", "\n").replace("\r", "\n").encode("utf-8"))
+
+
 def download_year(entry: dict, year: str, workdir: Path, out: Path) -> None:
     """Write the file of one year as Parquet with exactly the columns of the entry.
 
@@ -377,20 +388,54 @@ def download_year(entry: dict, year: str, workdir: Path, out: Path) -> None:
     ``set`` the columns whose value it states wrong, and in ``null`` the mark
     it writes for no value. Any other difference stops the extract, so a
     change at the source is never silent.
+
+    A file can also name its ``encoding`` if it is not UTF-8, in ``extra`` the
+    columns to leave out, and in ``fix`` the rows with a known error. Each fix
+    has a ``match`` and a ``set``, both by output column, and must match one row.
+
+    ``dates`` lists the strptime formats of the DATE columns. ``money`` lists
+    the columns that hold "$1,234.50", "(5.00)" for -5, or "-" for zero. ``point`` names the
+    longitude and latitude columns, and its ``box`` is where a point can be.
+    A row outside it keeps its attributes and gets no geometry.
     """
     import duckdb
 
-    spec = entry["files"][year]
-    src = fetch(spec["url"], workdir)
     con = duckdb.connect()
+    parts = year_parts(entry["files"][year])
+    for number, spec in enumerate(parts):
+        folder = workdir / f"part{number}"
+        folder.mkdir(exist_ok=True)
+        select, where = year_select(con, entry, year, spec, folder)
+        verb = f"INSERT INTO rows {select}" if number else f"CREATE TABLE rows AS {select}"
+        con.execute(f"{verb} FROM raw WHERE {where}")
+    shape = ""
+    if entry.get("point"):
+        con.execute("INSTALL spatial; LOAD spatial")
+        x, y = (quoted(entry["point"][k]) for k in ("x", "y"))
+        west, south, east, north = entry["point"]["box"]
+        shape = (f"CASE WHEN {x} BETWEEN {west} AND {east} AND {y} BETWEEN {south} AND {north} "
+                 f"THEN ST_Point({x}, {y}) END AS geometry, ")
+    con.execute(f"COPY (SELECT {shape}* FROM rows) TO '{out.as_posix()}' (FORMAT parquet, COMPRESSION zstd)")
+
+
+def quoted(name: str) -> str:
+    return '"' + name.replace('"', '""') + '"'
+
+
+def year_select(con, entry: dict, year: str, spec: dict, workdir: Path) -> tuple[str, str]:
+    """Load one source file as the table ``raw``. Returns its SELECT list and row filter."""
+    src = fetch(spec["url"], workdir)
     if src.suffix == ".xlsx":
         con.execute("INSTALL excel; LOAD excel")
         sheet = f", sheet = '{spec['sheet']}'" if spec.get("sheet") else ""
         read = f"read_xlsx('{src.as_posix()}', header = true, all_varchar = true{sheet})"
     else:
+        if spec.get("encoding"):
+            read_text(src, spec["encoding"])
         read = f"read_csv('{src.as_posix()}', header = true, all_varchar = true)"
-    con.execute(f"CREATE TABLE raw AS SELECT * FROM {read}")
+    con.execute(f"CREATE OR REPLACE TABLE raw AS SELECT * FROM {read}")
     names = [r[0] for r in con.execute("DESCRIBE raw").fetchall()]
+    names = [n for n in names if n not in spec.get("extra", [])]
 
     renames = {squash(old): new for old, new in entry.get("rename", {}).items()}
     wanted = {squash(c): c for c in entry["columns"]}
@@ -407,21 +452,33 @@ def download_year(entry: dict, year: str, workdir: Path, out: Path) -> None:
         raise RuntimeError(f"{year}: unexpected column(s) {unknown}; missing column(s) {missing}, "
                            f"and sources.json lists {spec.get('lacks', [])}")
 
-    def quoted(name: str) -> str:
-        return '"' + name.replace('"', '""') + '"'
+    for fix in spec.get("fix", []):
+        match = " AND ".join(f"trim({quoted(have[c])}) = ?" for c in fix["match"])
+        found = con.execute(f"SELECT count(*) FROM raw WHERE {match}", list(fix["match"].values())).fetchone()[0]
+        if found != 1:
+            raise RuntimeError(f"{year}: the fix for {fix['match']} matches {found} rows, not 1")
+        changes = ", ".join(f"{quoted(have[c])} = ?" for c in fix["set"])
+        con.execute(f"UPDATE raw SET {changes} WHERE {match}",
+                    [*fix["set"].values(), *fix["match"].values()])
 
     def cell(name: str) -> str:
         value = f"NULLIF(trim({quoted(name)}), '')"
         return f"NULLIF({value}, '{spec['null']}')" if "null" in spec else value
 
+    def typed(column: str, kind: str, value: str) -> str:
+        if kind == "DATE" and entry.get("dates"):
+            value = f"strptime({value}, {entry['dates']})"  # a value in no format stops the extract
+        elif column in entry.get("money", []):
+            plain = f"replace(replace({value}, '$', ''), ',', '')"
+            value = f"CASE {value} WHEN '-' THEN '0' ELSE regexp_replace({plain}, '^\\((.*)\\)$', '-\\1') END"
+        return f"CAST({value} AS {kind}) AS {quoted(column)}"
+
     fixed = spec.get("set", {})
-    select = []
-    for column, kind in entry["columns"].items():
-        value = f"'{fixed[column]}'" if column in fixed else cell(have[column]) if column in have else "NULL"
-        select.append(f"CAST({value} AS {kind}) AS {quoted(column)}")
+    select = [typed(column, kind, f"'{fixed[column]}'" if column in fixed
+                    else cell(have[column]) if column in have else "NULL")
+              for column, kind in entry["columns"].items()]
     filled = " OR ".join(f"NULLIF(trim({quoted(n)}), '') IS NOT NULL" for n in names)
-    con.execute(f"COPY (SELECT {', '.join(select)} FROM raw WHERE {filled}) "
-                f"TO '{out.as_posix()}' (FORMAT parquet, COMPRESSION zstd)")
+    return f"SELECT {', '.join(select)}", filled
 
 
 def download_file(url: str, workdir: Path, entry: dict | None = None) -> Path:
@@ -643,6 +700,12 @@ def extract(collection: str, out: Path, sources: dict | None = None,
             if entry["kind"] == "raster":
                 make_cog(entry["files"][year]["url"], Path(tmp), out, entry)
                 return ExtractResult(0, 0, 0, multihash(out))
+            if entry["kind"] == "layer":
+                raw = Path(tmp) / "raw.parquet"
+                download_year(entry, year, Path(tmp), raw)
+                repaired, nulls, emptied = repair_geometries(raw, entry.get("envelope"))
+                hilbert_sort(raw, out)
+                return ExtractResult(row_count(out), repaired, nulls, content_hash(out), emptied)
             download_year(entry, year, Path(tmp), out)
         return ExtractResult(row_count(out), 0, 0, content_hash(out))
     url = layer_url(sources, collection)

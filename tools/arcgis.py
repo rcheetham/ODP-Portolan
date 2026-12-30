@@ -123,13 +123,14 @@ def file_probe(sources: dict, collection: str) -> SourceState:
     """The Last-Modified time of a file. A file reports no row count.
 
     A yearly file entry names one file per year in ``files``. Each year then
-    has the edit time of its own file.
+    has the edit time of its own file, or the newest of its ``parts``.
     """
     entry = sources["collections"][collection]
     if entry.get("mode") == "yearly":
-        edits = {url: last_modified(url) for url in {f["url"] for f in entry["files"].values()}}
-        years = {year: {"count": None, "edited": edits[f["url"]]} for year, f in entry["files"].items()}
-        return SourceState(collection, entry["files"][max(years)]["url"], max(edits.values()), None, years)
+        urls = {year: [p["url"] for p in f.get("parts") or [f]] for year, f in entry["files"].items()}
+        edits = {url: last_modified(url) for url in {u for of_year in urls.values() for u in of_year}}
+        years = {year: {"count": None, "edited": max(edits[u] for u in of_year)} for year, of_year in urls.items()}
+        return SourceState(collection, urls[max(years)][0], max(edits.values()), None, years)
     url = file_url(entry)
     return SourceState(collection, url, last_modified(url), None)
 

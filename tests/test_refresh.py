@@ -425,6 +425,41 @@ with tempfile.TemporaryDirectory() as tmp:
     finally:
         year_extract.fetch = real_fetch
 
+# Several files of one year, a known bad row, amounts, dates and a point.
+with tempfile.TemporaryDirectory() as tmp:
+    tmp = Path(tmp)
+    mixed = {"columns": {"id": "VARCHAR", "day": "DATE", "paid": "DECIMAL(18,2)", "x": "DOUBLE", "y": "DOUBLE",
+                         "stage": "VARCHAR"},
+             "dates": ["%Y-%m-%d", "%m/%d/%Y"], "money": ["paid"],
+             "point": {"x": "x", "y": "y", "box": [-76, 39, -74, 41]},
+             "files": {"2020": {"parts": [
+                 {"url": "a", "set": {"stage": "actual"}, "lacks": ["stage"], "encoding": "cp1252", "extra": ["junk"]},
+                 {"url": "b", "set": {"stage": "adopted"}, "lacks": ["stage"],
+                  "fix": [{"match": {"id": "3"}, "set": {"paid": "(1,007.00)"}}]}]}}}
+    (tmp / "a.csv").write_bytes("id,day,paid,x,y,junk\rcaf\u00e9,2020-01-02,\"$1,234.50\",-75,40,\r2,1/3/2020, -   ,-99,40,\r"
+                                .encode("cp1252"))
+    (tmp / "b.csv").write_text("id,day,paid,x,y\n3,,0.00.5,,\n")
+    def local_fetch(url, workdir):
+        target = workdir / f"{url}.csv"
+        target.write_bytes((tmp / f"{url}.csv").read_bytes())
+        return target
+    real_fetch, year_extract.fetch = year_extract.fetch, local_fetch
+    try:
+        year_extract.download_year(mixed, "2020", tmp / "", tmp / "o.parquet")
+        rows = [(r["id"], str(r["day"]), str(r["paid"]), r["stage"], r["geometry"] is not None)
+                for r in pq.read_table(tmp / "o.parquet").to_pylist()]
+        if rows != [("caf\u00e9", "2020-01-02", "1234.50", "actual", True), ("2", "2020-01-03", "0.00", "actual", False),
+                    ("3", "None", "-1007.00", "adopted", False)]:
+            errors.append(f"mixed year rows: {rows}")
+        (tmp / "b.csv").write_text("id,day,paid,x,y\n4,,1,,\n")
+        try:
+            year_extract.download_year(mixed, "2020", tmp, tmp / "o.parquet")
+            errors.append("a fix that matches no row passed silently")
+        except RuntimeError:
+            pass
+    finally:
+        year_extract.fetch = real_fetch
+
 # early_through folds the early years into one year, labelled with its last.
 early_sources = {"collections": {"y": dict(yearly_sources["collections"]["y"], early_through=2025)}}
 arcgis.get_json = lambda url, params: {"fields": {"a": {}}} if params["q"].endswith("LIMIT 0") else {"rows": [

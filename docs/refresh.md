@@ -104,6 +104,15 @@ columns and types that every year has:
 - `set` corrects a column whose value the file states wrong.
 - `null` names the mark that one file writes for no value, such as `.`.
 - Any other new or missing column stops the collection.
+- `parts` lists the source files of a year that has more than one.
+- `encoding` names the text encoding of a file that is not UTF-8.
+- `extra` names the columns to leave out.
+- `fix` corrects a row with a known error. Each fix must match one row, or the extract stops.
+
+The entry can also have `dates` (the date formats), `money` (the columns with
+dollar signs, commas or a dash for zero) and `point` (the coordinate columns of
+a point layer). The key `year` can hold another period, such as the fiscal
+quarter `2015-Q1`. `period` in the spec of `tools/new_collection.py` names it.
 
 A year is due when its file has a later `Last-Modified` time. To add a school
 year, add its file to `files`.

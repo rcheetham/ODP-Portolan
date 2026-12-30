@@ -1,0 +1,1346 @@
+{
+  "type": "Collection",
+  "id": "crashes_2021_2025",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "Philadelphia Traffic Crashes (2021 to 2025)",
+  "description": "This data set contains crash data for the years 2021 to 2025 from the Pennsylvania Department of Transportation (PennDOT). This is a subset of the annual Crash Data compiled and released by PennDOT for the entire state. This collection mirrors the `collision_crash_2021_2025` service of the dataset.\n\nSource: [Philadelphia Traffic Crashes](https://opendataphilly.org/datasets/crashes/) on OpenDataPhilly.",
+  "keywords": [
+    "Public Safety",
+    "Transportation"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Public Safety"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/collision_crash_2021_2025/FeatureServer/0",
+      "type": "text/html",
+      "title": "Source ArcGIS layer: collision_crash_2021_2025"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/crashes/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_2021_2025/crashes_2021_2025.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "crashes_2021_2025"
+      ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://gis.penndot.pa.gov/gishub/crashZip/Crash_Data_Dictionary_2026.pdf",
+      "type": "application/pdf",
+      "title": "PennDOT crash data dictionary"
+    }
+  ],
+  "assets": {
+    "crashes_2021_2025": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_2021_2025/crashes_2021_2025.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Philadelphia Traffic Crashes (2021 to 2025)",
+      "roles": [
+        "data"
+      ]
+    },
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "crashes_2021_2025-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_2021_2025/crashes_2021_2025.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "crashes_2021_2025 (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "crashes_2021_2025"
+  ],
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "objectid",
+      "type": "int64"
+    },
+    {
+      "name": "crn",
+      "type": "double",
+      "description": "Crash Record Number"
+    },
+    {
+      "name": "arrival_tm",
+      "type": "string",
+      "description": "Time police arrived at the scene"
+    },
+    {
+      "name": "automobile_count",
+      "type": "double",
+      "description": "Total number of Automobiles Involved"
+    },
+    {
+      "name": "belted_death_count",
+      "type": "double",
+      "description": "Total Deaths of belted occupants"
+    },
+    {
+      "name": "belted_susp_serious_inj_count",
+      "type": "double",
+      "description": "Total Suspected Serious Injuries of belted occupants"
+    },
+    {
+      "name": "bicycle_count",
+      "type": "double",
+      "description": "Total number of Bicycles involved"
+    },
+    {
+      "name": "bicycle_death_count",
+      "type": "double",
+      "description": "Total number of Bicyclist Fatalities"
+    },
+    {
+      "name": "bicycle_susp_serious_inj_count",
+      "type": "double",
+      "description": "Total number of Bicyclist Suspected Serious Injuries"
+    },
+    {
+      "name": "bus_count",
+      "type": "double",
+      "description": "Total number of Buses involved"
+    },
+    {
+      "name": "chldpas_death_count",
+      "type": "double",
+      "description": "Total child passengers under the age of 8 killed in the crash"
+    },
+    {
+      "name": "chldpas_susp_serious_inj_count",
+      "type": "double",
+      "description": "Total child passengers under the age of 8 with suspected serious injuries"
+    },
+    {
+      "name": "collision_type",
+      "type": "double",
+      "description": "Collision category that defines the crash"
+    },
+    {
+      "name": "comm_veh_count",
+      "type": "double",
+      "description": "Total Commercial vehicles involved"
+    },
+    {
+      "name": "cons_zone_spd_lim",
+      "type": "double",
+      "description": "Speed limit for the Construction Zone"
+    },
+    {
+      "name": "county",
+      "type": "double",
+      "description": "County Code Number where crash occurred"
+    },
+    {
+      "name": "crash_month",
+      "type": "double",
+      "description": "Month when the crash occurred"
+    },
+    {
+      "name": "crash_year",
+      "type": "double",
+      "description": "Year when the crash occurred"
+    },
+    {
+      "name": "day_of_week",
+      "type": "double",
+      "description": "Day of the Week code when crash occurred"
+    },
+    {
+      "name": "dec_latitude",
+      "type": "double",
+      "description": "Decimal format of the Latitude"
+    },
+    {
+      "name": "dec_longitude",
+      "type": "double",
+      "description": "Decimal format of the Longitude"
+    },
+    {
+      "name": "dispatch_tm",
+      "type": "string",
+      "description": "Time police were dispatched to the scene"
+    },
+    {
+      "name": "district",
+      "type": "double",
+      "description": "District Number where crash occurred (Based on County)"
+    },
+    {
+      "name": "driver_count_16yr",
+      "type": "double",
+      "description": "Total number of 16-year-old drivers"
+    },
+    {
+      "name": "driver_count_17yr",
+      "type": "double",
+      "description": "Total number of 17-year-old drivers"
+    },
+    {
+      "name": "driver_count_18yr",
+      "type": "double",
+      "description": "Total number of 18-year-old drivers"
+    },
+    {
+      "name": "driver_count_19yr",
+      "type": "double",
+      "description": "Total number of 19-year-old drivers"
+    },
+    {
+      "name": "driver_count_20yr",
+      "type": "double",
+      "description": "Total number of 20-year-old drivers"
+    },
+    {
+      "name": "driver_count_50_64yr",
+      "type": "double",
+      "description": "Total number of 50 to 64-year-old drivers"
+    },
+    {
+      "name": "driver_count_65_74yr",
+      "type": "double",
+      "description": "Total number of 65 to 74-year-old drivers"
+    },
+    {
+      "name": "driver_count_75plus",
+      "type": "double",
+      "description": "Total number of drivers ages 75 and up"
+    },
+    {
+      "name": "est_hrs_closed",
+      "type": "string",
+      "description": "Estimated hours roadway was closed"
+    },
+    {
+      "name": "fatal_count",
+      "type": "double",
+      "description": "Total number of fatalities involved"
+    },
+    {
+      "name": "heavy_truck_count",
+      "type": "double",
+      "description": "Total number of Heavy Trucks involved"
+    },
+    {
+      "name": "horse_buggy_count",
+      "type": "double",
+      "description": "Total Number of Horse and Buggy Units involved in the Crash"
+    },
+    {
+      "name": "hour_of_day",
+      "type": "string",
+      "description": "The hour of Day when the crash occurred"
+    },
+    {
+      "name": "illumination",
+      "type": "double",
+      "description": "Code that defines lighting at crash scene"
+    },
+    {
+      "name": "injury_count",
+      "type": "double",
+      "description": "Total count of all injuries sustained"
+    },
+    {
+      "name": "intersection_related_x",
+      "type": "string",
+      "description": "Was this midblock crash related to a nearby intersection?"
+    },
+    {
+      "name": "intersect_type",
+      "type": "double",
+      "description": "Code that defines the Intersection Type"
+    },
+    {
+      "name": "lane_closed",
+      "type": "double",
+      "description": "Was there a lane closure? (Y/N)"
+    },
+    {
+      "name": "latitude",
+      "type": "string",
+      "description": "GPS Latitude determined by PennDOT"
+    },
+    {
+      "name": "ln_close_dir",
+      "type": "double",
+      "description": "Direction of traffic in closed lane (s)"
+    },
+    {
+      "name": "location_type",
+      "type": "double",
+      "description": "Code that defines the crash location"
+    },
+    {
+      "name": "longitude",
+      "type": "string",
+      "description": "GPS Longitude determined by PennDOT (in negative degrees)"
+    },
+    {
+      "name": "max_severity_level",
+      "type": "double",
+      "description": "Injury severity level of the crash"
+    },
+    {
+      "name": "mcycle_death_count",
+      "type": "double",
+      "description": "Total number of Motorcyclist fatalities"
+    },
+    {
+      "name": "mcycle_susp_serious_inj_count",
+      "type": "double",
+      "description": "Total number of Motorcyclist Suspected Serious Injuries"
+    },
+    {
+      "name": "motorcycle_count",
+      "type": "double",
+      "description": "Total number of Motorcycles Involved"
+    },
+    {
+      "name": "municipality",
+      "type": "double",
+      "description": "Municipality Code"
+    },
+    {
+      "name": "nonmotr_count",
+      "type": "double",
+      "description": "Total number of Non-motorists involved in the crash"
+    },
+    {
+      "name": "nonmotr_death_count",
+      "type": "double",
+      "description": "Total number of Non-motorists killed in the crash"
+    },
+    {
+      "name": "nonmotr_susp_serious_inj_count",
+      "type": "double",
+      "description": "Total number of Non-motorists with suspected serious injuries in the crash"
+    },
+    {
+      "name": "ntfy_hiwy_maint",
+      "type": "string",
+      "description": "PENNDOT highway maintenance notified?"
+    },
+    {
+      "name": "ped_count",
+      "type": "double",
+      "description": "Total Pedestrians involved"
+    },
+    {
+      "name": "ped_death_count",
+      "type": "double",
+      "description": "Total Pedestrian fatalities"
+    },
+    {
+      "name": "ped_susp_serious_inj_count",
+      "type": "double",
+      "description": "Total Pedestrians with an Injury Severity of “Suspected Serious Injury”"
+    },
+    {
+      "name": "person_count",
+      "type": "double",
+      "description": "Total People involved"
+    },
+    {
+      "name": "police_agcy",
+      "type": "string",
+      "description": "Code of the Reporting Police Agency"
+    },
+    {
+      "name": "possible_inj_count",
+      "type": "double",
+      "description": "Total number of People with an injury severity of “Possible Injury”"
+    },
+    {
+      "name": "rdwy_surf_type_cd",
+      "type": "double",
+      "description": "Code for the Roadway surface type –only for fatal crashes"
+    },
+    {
+      "name": "relation_to_road",
+      "type": "double",
+      "description": "Code for the crash’s relativity to the road"
+    },
+    {
+      "name": "roadway_cleared",
+      "type": "string",
+      "description": "Time the roadway was opened to traffic"
+    },
+    {
+      "name": "road_condition",
+      "type": "double",
+      "description": "Roadway Surface Condition Code"
+    },
+    {
+      "name": "sch_bus_ind",
+      "type": "string",
+      "description": "Did the crash involve a School Bus? (Y/N)"
+    },
+    {
+      "name": "sch_zone_ind",
+      "type": "string",
+      "description": "Did the crash occur in a School Zone? (Y/N)"
+    },
+    {
+      "name": "secondary_crash",
+      "type": "string",
+      "description": "Was this crash caused at least in part to a prior crash?"
+    },
+    {
+      "name": "small_truck_count",
+      "type": "double",
+      "description": "Total number of small trucks involved"
+    },
+    {
+      "name": "spec_juris_cd",
+      "type": "double",
+      "description": "Code that defines any special jurisdiction – only for fatal crashes"
+    },
+    {
+      "name": "susp_minor_inj_count",
+      "type": "double",
+      "description": "Total number of people with an injury severity of Suspected Minor Injury"
+    },
+    {
+      "name": "susp_serious_inj_count",
+      "type": "double",
+      "description": "Total number of People with an injury severity of Suspected Serious Injury"
+    },
+    {
+      "name": "suv_count",
+      "type": "double",
+      "description": "Total count of sport utility vehicles involved"
+    },
+    {
+      "name": "tcd_func_cd",
+      "type": "double",
+      "description": "Code for Traffic Control Device state"
+    },
+    {
+      "name": "tcd_type",
+      "type": "double",
+      "description": "Code that defines the Traffic Control Device"
+    },
+    {
+      "name": "tfc_detour_ind",
+      "type": "string",
+      "description": "Was Traffic Detoured? (Y/N)"
+    },
+    {
+      "name": "time_of_day",
+      "type": "string",
+      "description": "The Time of Day When the Crash Occurred"
+    },
+    {
+      "name": "total_units",
+      "type": "double",
+      "description": "Total count of all Vehicles and Non-Motorists"
+    },
+    {
+      "name": "tot_inj_count",
+      "type": "double",
+      "description": "Count of total injuries sustained by persons involved in this crash. Does not include fatal injuries."
+    },
+    {
+      "name": "unbelted_occ_count",
+      "type": "double",
+      "description": "Total count of all unbelted occupants"
+    },
+    {
+      "name": "unb_death_count",
+      "type": "double",
+      "description": "No. of people killed not wearing a seatbelt"
+    },
+    {
+      "name": "unb_susp_serious_inj_count",
+      "type": "double",
+      "description": "Total # of unbelted sustaining Suspected Serious Injuries"
+    },
+    {
+      "name": "unk_inj_deg_count",
+      "type": "double",
+      "description": "Number of injuries with unknown severity"
+    },
+    {
+      "name": "unk_inj_per_count",
+      "type": "double",
+      "description": "Number of people that are unknown if injured"
+    },
+    {
+      "name": "urban_rural",
+      "type": "double",
+      "description": "Code to classify crash as Urban or Rural"
+    },
+    {
+      "name": "van_count",
+      "type": "double",
+      "description": "Total number of vans involved"
+    },
+    {
+      "name": "vehicle_count",
+      "type": "double",
+      "description": "Total number of all motor vehicles involved in the crash"
+    },
+    {
+      "name": "vulnerable_road_user_count",
+      "type": "double",
+      "description": "Total number of vulnerable road user(s) involved in the crash"
+    },
+    {
+      "name": "vulnerable_road_user_death_coun",
+      "type": "double",
+      "description": "Total number of death of vulnerable road user(s) involved in the crash"
+    },
+    {
+      "name": "vulnerable_road_user_ser_inj_co",
+      "type": "double",
+      "description": "Total number of serious injuries of vulnerable road user(s) involved in the crash"
+    },
+    {
+      "name": "weather1",
+      "type": "string",
+      "description": "Code for the first weather condition at time of crash"
+    },
+    {
+      "name": "weather2",
+      "type": "string",
+      "description": "Code for the second weather condition at time of crash"
+    },
+    {
+      "name": "workers_pres",
+      "type": "string",
+      "description": "Were construction personnel present?"
+    },
+    {
+      "name": "work_zone_ind",
+      "type": "string",
+      "description": "Did the crash occur in a work zone"
+    },
+    {
+      "name": "work_zone_loc",
+      "type": "double",
+      "description": "The Work Zone Location Code"
+    },
+    {
+      "name": "work_zone_type",
+      "type": "double",
+      "description": "Code to define the type of Work Zone"
+    },
+    {
+      "name": "wz_close_detour",
+      "type": "string",
+      "description": "Was traffic rerouted due to work zone?"
+    },
+    {
+      "name": "wz_flagger",
+      "type": "string",
+      "description": "Did Work zone have a flagman?"
+    },
+    {
+      "name": "wz_law_offcr_ind",
+      "type": "string",
+      "description": "Did Work zone have a patrolman?"
+    },
+    {
+      "name": "wz_ln_closure",
+      "type": "string",
+      "description": "Did Work zone have a lane closure?"
+    },
+    {
+      "name": "wz_moving",
+      "type": "string",
+      "description": "Was there moving work in the zone?"
+    },
+    {
+      "name": "wz_other",
+      "type": "string",
+      "description": "Was this a special type of work zone?"
+    },
+    {
+      "name": "wz_shlder_mdn",
+      "type": "string",
+      "description": "Was a median/shoulder in the zone?"
+    },
+    {
+      "name": "wz_workers_inj_killed",
+      "type": "string",
+      "description": "Were any Work Zone workers injured or killed as a result of this crash?"
+    },
+    {
+      "name": "aggressive_driving",
+      "type": "double",
+      "description": "At Least one Aggressive Driver Action"
+    },
+    {
+      "name": "alcohol_related",
+      "type": "double",
+      "description": "At Least one Driver or Non-Motorist with reported or suspected Alcohol Use"
+    },
+    {
+      "name": "angle_crash",
+      "type": "double",
+      "description": "First Harmful Event involved a vehicle striking another at an angle"
+    },
+    {
+      "name": "atv",
+      "type": "double",
+      "description": "Crash involved at least one All-Terrain-Vehicle (ATV)."
+    },
+    {
+      "name": "atv_route",
+      "type": "double",
+      "description": "Crash involved an ATV and at least 1 roadway where ATVs are permitted."
+    },
+    {
+      "name": "backup_congestion",
+      "type": "double",
+      "description": "Indicates that traffic was backed up due to normal congestion"
+    },
+    {
+      "name": "backup_nonrecurring",
+      "type": "double",
+      "description": "Indicates that traffic was backed up due to a Nonrecurring special event"
+    },
+    {
+      "name": "backup_prior",
+      "type": "double",
+      "description": "Indicates that traffic was backed up due to a prior crash"
+    },
+    {
+      "name": "bicycle",
+      "type": "double",
+      "description": "A Bicycle was involved"
+    },
+    {
+      "name": "cell_phone",
+      "type": "double",
+      "description": "Driver Using Cell Phone (Hand Held or Hands Free)"
+    },
+    {
+      "name": "child_passenger",
+      "type": "double",
+      "description": "The Crash involved at least one vehicle passenger under the age of 12."
+    },
+    {
+      "name": "comm_vehicle",
+      "type": "double",
+      "description": "Crash has at least one involved Commercial Vehicle"
+    },
+    {
+      "name": "core_network",
+      "type": "double",
+      "description": "Crash took place on a Core Network Roadway."
+    },
+    {
+      "name": "crossing_median_reported",
+      "type": "double"
+    },
+    {
+      "name": "cross_median",
+      "type": "double",
+      "description": "At least one unit Crossed a Median"
+    },
+    {
+      "name": "curved_road",
+      "type": "double",
+      "description": "Curve in Road"
+    },
+    {
+      "name": "curve_dvr_error",
+      "type": "double",
+      "description": "At Least one Driver Action Involving Curve Negotiation"
+    },
+    {
+      "name": "deer_related",
+      "type": "double",
+      "description": "Deer Struck or Deer in Roadway"
+    },
+    {
+      "name": "distracted",
+      "type": "double",
+      "description": "At Least one Driver Action Indicating a Distraction"
+    },
+    {
+      "name": "drinking_driver",
+      "type": "double",
+      "description": "At least one Drinking Driver"
+    },
+    {
+      "name": "driver_16yr",
+      "type": "double",
+      "description": "At Least one Driver 16 Years of Age"
+    },
+    {
+      "name": "driver_17yr",
+      "type": "double",
+      "description": "At Least one Driver 17 Years of Age"
+    },
+    {
+      "name": "driver_18yr",
+      "type": "double",
+      "description": "At Least one Driver 18 Years of Age"
+    },
+    {
+      "name": "driver_19yr",
+      "type": "double",
+      "description": "At Least one Driver 19 Years of Age"
+    },
+    {
+      "name": "driver_20yr",
+      "type": "double",
+      "description": "At Least one Driver 20 Years of Age"
+    },
+    {
+      "name": "driver_50_64yr",
+      "type": "double",
+      "description": "At Least one Driver 50-64 Years of Age"
+    },
+    {
+      "name": "driver_65_74yr",
+      "type": "double",
+      "description": "At Least one Driver 65-74 Years of Age"
+    },
+    {
+      "name": "driver_75plus",
+      "type": "double",
+      "description": "At Least one Driver 75 plus Years of Age"
+    },
+    {
+      "name": "drugged_driver",
+      "type": "double",
+      "description": "Indicates any motor vehicle driver had a condition of drug use or was suspected of drug use by police or had a positive drug test result indicating presence of a controlled substance. (Definition changed May 2022)"
+    },
+    {
+      "name": "drug_related",
+      "type": "double",
+      "description": "Indicates either a motor vehicle driver or non-motorist had a condition of drug use or was suspected of drug use by police or had a positive drug test result indicating presence of a controlled substance. (Definition changed May 2022)"
+    },
+    {
+      "name": "ev",
+      "type": "double",
+      "description": "Was there at least 1 Electric Vehicle involved in this crash? EVs do not include hybrid vehicles."
+    },
+    {
+      "name": "fatal",
+      "type": "double",
+      "description": "At Least one Fatality"
+    },
+    {
+      "name": "fatal_or_susp_serious_inj",
+      "type": "double",
+      "description": "The crash has at least one person who was killed or sustained a Suspected Serious Injury"
+    },
+    {
+      "name": "fatigue_asleep",
+      "type": "double",
+      "description": "At Least one Driver with a Condition listed Fatigued or Asleep"
+    },
+    {
+      "name": "federal_aid_route",
+      "type": "double",
+      "description": "At least 1 roadway classified as a federal aid route."
+    },
+    {
+      "name": "fire_in_vehicle",
+      "type": "double",
+      "description": "At least one Vehicle with Fire Damage"
+    },
+    {
+      "name": "hazardous_truck",
+      "type": "double",
+      "description": "At least one Heavy Truck carrying Hazardous Material"
+    },
+    {
+      "name": "hit_barrier",
+      "type": "double",
+      "description": "At Least one Unit Hit a Barrier"
+    },
+    {
+      "name": "hit_bridge",
+      "type": "double",
+      "description": "At Least one Unit Hit a Bridge"
+    },
+    {
+      "name": "hit_bridge_overhead_structure",
+      "type": "double",
+      "description": "At Least one Unit Hit a Bridge Overhead Structure"
+    },
+    {
+      "name": "hit_deer",
+      "type": "double",
+      "description": "At Least one Unit Hit a Deer"
+    },
+    {
+      "name": "hit_embankment",
+      "type": "double",
+      "description": "At Least one Unit Hit an Embankment"
+    },
+    {
+      "name": "hit_fixed_object",
+      "type": "double",
+      "description": "Crash Description of Hit Fixed Object"
+    },
+    {
+      "name": "hit_gdrail",
+      "type": "double",
+      "description": "At Least one Unit Hit a Guide Rail"
+    },
+    {
+      "name": "hit_gdrail_end",
+      "type": "double",
+      "description": "At Least one Unit Hit a Guide Rail End"
+    },
+    {
+      "name": "hit_parked_vehicle",
+      "type": "double",
+      "description": "At least one Legally or Illegally Parked Vehicle was struck"
+    },
+    {
+      "name": "hit_pole",
+      "type": "double",
+      "description": "At Least one Unit Hit a Pole"
+    },
+    {
+      "name": "hit_roadway_equipment",
+      "type": "double",
+      "description": "At least 1 unit hit roadway equipment"
+    },
+    {
+      "name": "hit_run",
+      "type": "double",
+      "description": "At least 1 Hit and Run unit"
+    },
+    {
+      "name": "hit_temp_construction_barrier",
+      "type": "double",
+      "description": "At least 1 unit hit a temporary construction barrier"
+    },
+    {
+      "name": "hit_traffic_island",
+      "type": "double",
+      "description": "At least 1 unit hit a traffic island"
+    },
+    {
+      "name": "hit_tree_shrub",
+      "type": "double",
+      "description": "At Least one Unit Hit a Tree or Shrub"
+    },
+    {
+      "name": "hit_utility_pole",
+      "type": "double",
+      "description": "At Least one Unit Hit a Utility Pole"
+    },
+    {
+      "name": "horse_buggy",
+      "type": "double",
+      "description": "At least one Horse and Buggy Unit involved"
+    },
+    {
+      "name": "ho_oppdir_sdswp",
+      "type": "double",
+      "description": "Crash Description of Head-on or Opposite Direction Sideswipe"
+    },
+    {
+      "name": "hvy_truck_related",
+      "type": "double",
+      "description": "At Least one Heavy Truck was involved"
+    },
+    {
+      "name": "icy_road",
+      "type": "double",
+      "description": "Icy Road Indicator"
+    },
+    {
+      "name": "illegal_drug_related",
+      "type": "double",
+      "description": "At Least one Driver or Non-Motorist had reported or suspected Illegal Drug Use"
+    },
+    {
+      "name": "illumination_dark",
+      "type": "double",
+      "description": "Illumination Indicates that the Crash Scene Lighting was Dark"
+    },
+    {
+      "name": "impaired_driver",
+      "type": "double",
+      "description": "At least one Driver was Impaired by Drugs or Alcohol"
+    },
+    {
+      "name": "impaired_nonmotorist",
+      "type": "double",
+      "description": "Crash involved at least 1 non-motorist impaired by drugs or alcohol"
+    },
+    {
+      "name": "injury",
+      "type": "double",
+      "description": "At least one Person Was Injured in the Crash"
+    },
+    {
+      "name": "injury_or_fatal",
+      "type": "double",
+      "description": "At least one Person was Injured or Killed in the Crash"
+    },
+    {
+      "name": "intersection",
+      "type": "double",
+      "description": "Crash took place at an Intersection"
+    },
+    {
+      "name": "intersection_related_y",
+      "type": "double",
+      "description": "Crash occurred in relation to the intersection"
+    },
+    {
+      "name": "interstate",
+      "type": "double",
+      "description": "Crash took place on a Non-Turnpike Interstate"
+    },
+    {
+      "name": "lane_departure",
+      "type": "double",
+      "description": "The crash had an indication that at least one vehicle departed their lane of travel during the crash events"
+    },
+    {
+      "name": "left_turn",
+      "type": "double",
+      "description": "The crash had at least 1 unit that performed a left turn movement."
+    },
+    {
+      "name": "limit_65mph",
+      "type": "double",
+      "description": "The Crash took place on a roadway that had a posted Speed limit of 65 Miles Per Hour"
+    },
+    {
+      "name": "limit_70mph",
+      "type": "double",
+      "description": "The Crash took place on a roadway that had a posted Speed limit of 70 Miles Per Hour"
+    },
+    {
+      "name": "local_road",
+      "type": "double",
+      "description": "The crash involved at least one Local Road"
+    },
+    {
+      "name": "local_road_only",
+      "type": "double",
+      "description": "The crash involved only Local Roadway"
+    },
+    {
+      "name": "marijuana_drugged_driver",
+      "type": "double",
+      "description": "The crash involved at least 1 driver who tested positive for the presence of marijuana"
+    },
+    {
+      "name": "marijuana_related",
+      "type": "double",
+      "description": "The crash involved at least 1 driver, or non-motorist who tested positive for the presence of marijuana"
+    },
+    {
+      "name": "mature_driver",
+      "type": "double",
+      "description": "The crash involved at least 1 driver over the age of 65"
+    },
+    {
+      "name": "mc_drinking_driver",
+      "type": "double",
+      "description": "At least one Motorcycle driver has reported or suspected Alcohol Use"
+    },
+    {
+      "name": "motorcycle",
+      "type": "double",
+      "description": "The crash involved at least one Motorcycle"
+    },
+    {
+      "name": "multiple_vehicle",
+      "type": "double",
+      "description": "Crash involved at least 2 vehicles"
+    },
+    {
+      "name": "nhtsa_agg_driving",
+      "type": "double",
+      "description": "The Crash meets the NHTSA definition of Aggressive Driving"
+    },
+    {
+      "name": "non_intersection",
+      "type": "double",
+      "description": "The crash did not take place at an Intersection"
+    },
+    {
+      "name": "no_clearance",
+      "type": "double",
+      "description": "At least one unit proceeded without clearance after a stop."
+    },
+    {
+      "name": "opioid_related",
+      "type": "double",
+      "description": "At least one Driver or Non-Motorist was suspected of drug use and tested positive for opioids"
+    },
+    {
+      "name": "other_freeway_expressway",
+      "type": "double",
+      "description": "Indicates that the crash took place on a non-turnpike/non-interstate freeway"
+    },
+    {
+      "name": "overturned",
+      "type": "double",
+      "description": "The crash involved at least one Overturned Vehicle"
+    },
+    {
+      "name": "pedestrian",
+      "type": "double",
+      "description": "The crash involved at least one Pedestrian (definition changed 10-25)"
+    },
+    {
+      "name": "phantom_vehicle",
+      "type": "double",
+      "description": "The crash involved at least one Unit that contributed to the crash but did not have any harmful events."
+    },
+    {
+      "name": "possible_injury",
+      "type": "double",
+      "description": "The crash has at least one person who sustained a Possible Injury"
+    },
+    {
+      "name": "property_damage_only",
+      "type": "double",
+      "description": "The crash did not have any injuries or fatalities"
+    },
+    {
+      "name": "psp_reported",
+      "type": "double",
+      "description": "Crash Investigated by the Pennsylvania State Police"
+    },
+    {
+      "name": "ramp",
+      "type": "double",
+      "description": "The crash involved an interchange ramp"
+    },
+    {
+      "name": "ramp_segment",
+      "type": "double",
+      "description": "The crash took place on an interchange ramp, between the ramp begin and the ramp end"
+    },
+    {
+      "name": "ramp_terminal",
+      "type": "double",
+      "description": "The crash took place where an interchange ramp from a limited access highway meets a non-limited access roadway"
+    },
+    {
+      "name": "rear_end",
+      "type": "double",
+      "description": "Crash Description of Rear End"
+    },
+    {
+      "name": "roundabout",
+      "type": "double",
+      "description": "The crash took place at a modern roundabout intersection."
+    },
+    {
+      "name": "running_red_lt",
+      "type": "double",
+      "description": "At least one Driver Ran a Red Light"
+    },
+    {
+      "name": "running_stop_sign",
+      "type": "double",
+      "description": "At least one Driver Ran a Stop Sign"
+    },
+    {
+      "name": "rural",
+      "type": "double",
+      "description": "Crash took place in a rural municipality"
+    },
+    {
+      "name": "school_bus",
+      "type": "double",
+      "description": "The crash involved at least one School Bus"
+    },
+    {
+      "name": "school_bus_related",
+      "type": "double",
+      "description": "The crash involved at least one School Bus Unit with or without a harmful event"
+    },
+    {
+      "name": "school_bus_unit",
+      "type": "double",
+      "description": "The crash involved at least one School Bus Unit with a harmful event"
+    },
+    {
+      "name": "school_zone",
+      "type": "double",
+      "description": "The crash took place in a School Zone"
+    },
+    {
+      "name": "shldr_related",
+      "type": "double",
+      "description": "Shoulder Related Indicator"
+    },
+    {
+      "name": "signalized_int",
+      "type": "double",
+      "description": "The crash took place at a Signalized Intersection"
+    },
+    {
+      "name": "single_vehicle",
+      "type": "double",
+      "description": "The crash involved a single vehicle"
+    },
+    {
+      "name": "snowmobile",
+      "type": "double",
+      "description": "Crash involved at least one Snowmobile Unit"
+    },
+    {
+      "name": "snow_slush_road",
+      "type": "double",
+      "description": "The crash involved a Snow or Slush covered Road"
+    },
+    {
+      "name": "speeding",
+      "type": "double",
+      "description": "At least one vehicle was Speeding"
+    },
+    {
+      "name": "speeding_related",
+      "type": "double",
+      "description": "At least one vehicle was Speeding, Racing or was Driving too fast for conditions"
+    },
+    {
+      "name": "speed_change_lane",
+      "type": "double",
+      "description": "The crash occurred where an acceleration or deceleration lane was present on a limited access highway"
+    },
+    {
+      "name": "state_road",
+      "type": "double",
+      "description": "The crash involved at least one State Owned Road"
+    },
+    {
+      "name": "stop_controlled_int",
+      "type": "double",
+      "description": "The crash took place at a Stop Controlled Intersection"
+    },
+    {
+      "name": "sudden_deer",
+      "type": "double",
+      "description": "The crash involved a Deer in the Roadway"
+    },
+    {
+      "name": "suspected_minor_injury",
+      "type": "double",
+      "description": "The crash has at least one person who sustained a Suspected Minor Injury"
+    },
+    {
+      "name": "suspected_serious_injury",
+      "type": "double",
+      "description": "The crash has at least one person who sustained a Suspected Serious Injury"
+    },
+    {
+      "name": "sv_run_off_rd",
+      "type": "double",
+      "description": "Single Vehicle Run Off Road"
+    },
+    {
+      "name": "tailgating",
+      "type": "double",
+      "description": "At least one Driver was Tailgating or Following too closely"
+    },
+    {
+      "name": "train",
+      "type": "double",
+      "description": "The crash involved a Train"
+    },
+    {
+      "name": "train_trolley",
+      "type": "double",
+      "description": "The crash involved a Train or Trolley"
+    },
+    {
+      "name": "trolley",
+      "type": "double",
+      "description": "The crash involved a Trolley"
+    },
+    {
+      "name": "turnpike",
+      "type": "double",
+      "description": "The crash took place on the Turnpike or a Turnpike Spur"
+    },
+    {
+      "name": "unbelted",
+      "type": "double",
+      "description": "Anyone in crash unbelted? (applicable vehicles only)"
+    },
+    {
+      "name": "underage_drnk_drv",
+      "type": "double",
+      "description": "The crash involved at least one Under Age Drinking Driver"
+    },
+    {
+      "name": "unlicensed",
+      "type": "double",
+      "description": "The crash involved at least one Unlicensed Driver"
+    },
+    {
+      "name": "unsignalized_int",
+      "type": "double",
+      "description": "The crash took place at an Unsignalized Intersection"
+    },
+    {
+      "name": "urban",
+      "type": "double",
+      "description": "The crash took place in an Urban municipality"
+    },
+    {
+      "name": "vehicle_failure",
+      "type": "double",
+      "description": "The crash involved at least one Vehicle Failure that contributed to the crash"
+    },
+    {
+      "name": "vehicle_towed",
+      "type": "double",
+      "description": "At least one Vehicle was towed from the scene"
+    },
+    {
+      "name": "vulnerable_road_user",
+      "type": "double",
+      "description": "The crash involved at least 1 vulnerable roadway user (see Vulnerable Roadway User definotion)"
+    },
+    {
+      "name": "vulnerable_road_user_fatal",
+      "type": "double",
+      "description": "The crash involved at least 1 fatality to a vulnerable roadway user"
+    },
+    {
+      "name": "wet_road",
+      "type": "double",
+      "description": "Wet Road Indicator"
+    },
+    {
+      "name": "work_zone",
+      "type": "double",
+      "description": "Work Zone Indicator"
+    },
+    {
+      "name": "wrong_way_expressways_only",
+      "type": "double",
+      "description": "Wrong way involved crash only in Freeway or Expressway"
+    },
+    {
+      "name": "young_driver",
+      "type": "double",
+      "description": "The crash involved at least 1 driver age 16-20"
+    },
+    {
+      "name": "lat_dd",
+      "type": "double"
+    },
+    {
+      "name": "lon_dd",
+      "type": "double"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+    }
+  ]
+}

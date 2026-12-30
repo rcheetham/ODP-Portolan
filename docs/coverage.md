@@ -25,7 +25,7 @@ own route. A dataset is counted under its first category.
 |---|---|---|---|---|---|---|---|---|
 | Arts / Culture / History | 19 | 6 | 0 | 0 | 0 | 0 | 0 | 13 |
 | Boundaries | 36 | 23 | 0 | 0 | 0 | 0 | 12 | 1 |
-| Budget / Finance | 13 | 10 | 0 | 0 | 3 | 0 | 0 | 0 |
+| Budget / Finance | 13 | 13 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Economy | 58 | 53 | 0 | 0 | 1 | 0 | 2 | 2 |
 | Education | 24 | 11 | 0 | 0 | 0 | 0 | 10 | 3 |
 | Elections / Politics | 17 | 12 | 0 | 0 | 2 | 0 | 0 | 3 |
@@ -37,7 +37,7 @@ own route. A dataset is counted under its first category.
 | Public Safety | 45 | 28 | 0 | 0 | 1 | 0 | 11 | 5 |
 | Real Estate / Land Records | 13 | 6 | 0 | 0 | 0 | 0 | 1 | 6 |
 | Transportation | 63 | 38 | 0 | 0 | 1 | 0 | 3 | 21 |
-| **All** | **474** | **348** | **0** | **0** | **11** | **0** | **49** | **66** |
+| **All** | **474** | **351** | **0** | **0** | **8** | **0** | **49** | **66** |
 
 ## Excluded data
 
@@ -110,9 +110,6 @@ No dataset has this route now.
 
 | Category | Dataset | Publisher | Source | Record updated |
 |---|---|---|---|---|
-| Budget / Finance | [Commodities Contracts](https://opendataphilly.org/datasets/commodities-contracts/) | City of Philadelphia | CSV | 2026-12-17 |
-| Budget / Finance | [Philadelphia Budget Data](https://opendataphilly.org/datasets/acouch-philadelphia-budget-data/) | Volunteer | CSV | 2026-12-17 |
-| Budget / Finance | [Professional Services Contracts](https://opendataphilly.org/datasets/professional-services-contracts/) | City of Philadelphia | CSV | 2026-12-17 |
 | Economy | [COVID Cumulative Historical Snapshots](https://opendataphilly.org/datasets/covid-cumulative-historical-snapshots/) | Ambient Point | CSV | 2026-12-15 |
 | Elections / Politics | [Civus: Philadelphia Public Record](https://opendataphilly.org/datasets/civus-philadelphia-public-record/) | Civus | JSON | 2026-12-16 |
 | Elections / Politics | [Philadelphia Code and Home Rule Charter](https://opendataphilly.org/datasets/philadelphia-code-and-home-rule-charter/) | City of Philadelphia | TXT | 2026-12-13 |

@@ -59,5 +59,8 @@ Building demolitions and business licenses. The datasets are listed under [Econo
 | [Philadelphia Enterprise Zones](enterprise_zones_2012/README.md) | `enterprise_zones_2012` | [AGENTS.md](enterprise_zones_2012/AGENTS.md) |
 | [OpenStreetMap Businesses with No Website](osm_businesses_no_website/README.md) | `osm_businesses_no_website` | [AGENTS.md](osm_businesses_no_website/AGENTS.md) |
 | [OpenStreetMap Restaurants](osm_restaurants/README.md) | `osm_restaurants` | [AGENTS.md](osm_restaurants/AGENTS.md) |
+| [Commodities Contracts](commodities_contracts/README.md) | `commodities_contracts` | [AGENTS.md](commodities_contracts/AGENTS.md) |
+| [Professional Services Contracts](professional_services_contracts/README.md) | `professional_services_contracts` | [AGENTS.md](professional_services_contracts/AGENTS.md) |
+| [Philadelphia Budget Data](philadelphia_budget/README.md) | `philadelphia_budget` | [AGENTS.md](philadelphia_budget/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

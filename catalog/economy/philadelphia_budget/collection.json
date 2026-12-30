@@ -1,0 +1,156 @@
+{
+  "type": "Collection",
+  "id": "philadelphia_budget",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://schemas.portolan-sdi.org/incubating/partition/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/storage/v2.0.0/schema.json"
+  ],
+  "title": "Philadelphia Budget Data",
+  "description": "The City of Philadelphia's budget by fund, department and class, one file per fiscal year since fiscal 2016. A volunteer extracted it from the PDF files of the City's budget in brief. The column `stage` separates the proposed, adopted, estimated and actual amounts.\n\nSource: [Philadelphia Budget Data](https://opendataphilly.org/datasets/acouch-philadelphia-budget-data/) on OpenDataPhilly.\n\nOne Parquet file per fiscal year. Read every year at once with the glob `s3://opendataphilly/odp-portolan/economy/philadelphia_budget/year=*/philadelphia_budget.parquet`.",
+  "keywords": [
+    "Budget / Finance"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "Aaron Couch",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://github.com/acouch"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Economy"
+    },
+    {
+      "rel": "license",
+      "href": "https://opendataphilly.org/datasets/acouch-philadelphia-budget-data/",
+      "title": "No license stated. Listed on OpenDataPhilly"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://raw.githubusercontent.com/acouch/phila-budget-site/refs/heads/main/data/output/FY2027-proposed.csv",
+      "type": "text/html",
+      "title": "Source CSV file"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/acouch-philadelphia-budget-data/",
+      "type": "text/html",
+      "title": "Original source"
+    }
+  ],
+  "assets": {
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "partition:scheme": "hive",
+  "partition:strategy": "temporal",
+  "partition:keys": [
+    {
+      "name": "year",
+      "type": "int32",
+      "description": "City fiscal year, July to June. Fiscal 2026 ends in June 2026."
+    }
+  ],
+  "partition:glob": "s3://opendataphilly/odp-portolan/economy/philadelphia_budget/year=*/philadelphia_budget.parquet",
+  "storage:schemes": {
+    "sourcecoop": {
+      "type": "custom-s3",
+      "platform": "https://data.source.coop",
+      "bucket": "opendataphilly",
+      "region": "us-west-2"
+    }
+  },
+  "table:columns": [
+    {
+      "name": "fiscal_year",
+      "type": "int32"
+    },
+    {
+      "name": "stage",
+      "type": "string",
+      "description": "proposed, adopted, estimated or actual. The refresh adds it from the name of the source file."
+    },
+    {
+      "name": "fund",
+      "type": "string"
+    },
+    {
+      "name": "department",
+      "type": "string"
+    },
+    {
+      "name": "tag_peoples_budget",
+      "type": "string"
+    },
+    {
+      "name": "class",
+      "type": "string"
+    },
+    {
+      "name": "total",
+      "type": "decimal128(18, 2)"
+    }
+  ]
+}

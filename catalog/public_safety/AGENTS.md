@@ -31,13 +31,16 @@ This subcatalog groups the collections below. Each collection's `AGENTS.md` give
 | [World Meeting of Families Secure Vehicle Perimeter](wmof_secure_vehicle_perimeter/README.md) | `wmof_secure_vehicle_perimeter` | [AGENTS.md](wmof_secure_vehicle_perimeter/AGENTS.md) |
 | [World Meeting of Families Traffic Box](wmof_traffic_box/README.md) | `wmof_traffic_box` | [AGENTS.md](wmof_traffic_box/AGENTS.md) |
 | [Vehicle & Pedestrian Investigations](ppd_car_ped_stops/README.md) | `ppd_car_ped_stops` | [AGENTS.md](ppd_car_ped_stops/AGENTS.md) |
-| [Crashes data (2020 to 2024)](crashes_2020_2024/README.md) | `crashes_2020_2024` | [AGENTS.md](crashes_2020_2024/AGENTS.md) |
-| [Crashes data (2019 to 2023)](crashes_2019_2023/README.md) | `crashes_2019_2023` | [AGENTS.md](crashes_2019_2023/AGENTS.md) |
-| [Crashes data (2018 to 2022)](crashes_2018_2022/README.md) | `crashes_2018_2022` | [AGENTS.md](crashes_2018_2022/AGENTS.md) |
-| [Crashes data (2016 to 2020)](crashes_2016_2020/README.md) | `crashes_2016_2020` | [AGENTS.md](crashes_2016_2020/AGENTS.md) |
+| [Philadelphia Traffic Crashes (2020 to 2024)](crashes_2020_2024/README.md) | `crashes_2020_2024` | [AGENTS.md](crashes_2020_2024/AGENTS.md) |
+| [Philadelphia Traffic Crashes (2019 to 2023)](crashes_2019_2023/README.md) | `crashes_2019_2023` | [AGENTS.md](crashes_2019_2023/AGENTS.md) |
+| [Philadelphia Traffic Crashes (2018 to 2022)](crashes_2018_2022/README.md) | `crashes_2018_2022` | [AGENTS.md](crashes_2018_2022/AGENTS.md) |
+| [Philadelphia Traffic Crashes (2016 to 2020)](crashes_2016_2020/README.md) | `crashes_2016_2020` | [AGENTS.md](crashes_2016_2020/AGENTS.md) |
 | [OPS Anti Violence and Overdose Prevention Grants (awards)](ops_grant_awards/README.md) | `ops_grant_awards` | [AGENTS.md](ops_grant_awards/AGENTS.md) |
 | [OPS Anti Violence and Overdose Prevention Grants (service areas)](ops_grant_service_areas/README.md) | `ops_grant_service_areas` | [AGENTS.md](ops_grant_service_areas/AGENTS.md) |
 | [Philadelphia Police Complaint Archive: Complaints (July 2018)](police_complaints_2018_07/README.md) | `police_complaints_2018_07` | [AGENTS.md](police_complaints_2018_07/AGENTS.md) |
 | [Philadelphia Police Complaint Archive: Findings (July 2018)](police_complaint_findings_2018_07/README.md) | `police_complaint_findings_2018_07` | [AGENTS.md](police_complaint_findings_2018_07/AGENTS.md) |
 | [Philadelphia Police Complaint Archive: Complainants (July 2018)](police_complaint_complainants_2018_07/README.md) | `police_complaint_complainants_2018_07` | [AGENTS.md](police_complaint_complainants_2018_07/AGENTS.md) |
 | [Red Light Cameras](red_light_camera_locations/README.md) | `red_light_camera_locations` | [AGENTS.md](red_light_camera_locations/AGENTS.md) |
+| [Philadelphia Traffic Crashes - Annual](crashes_annual/README.md) | `crashes_annual` | [AGENTS.md](crashes_annual/AGENTS.md) |
+| [Philadelphia Traffic Crashes (2021 to 2025)](crashes_2021_2025/README.md) | `crashes_2021_2025` | [AGENTS.md](crashes_2021_2025/AGENTS.md) |
+| [Vision Zero Crash Data (2013 to 2017)](crashes_2013_2017_vision_zero/README.md) | `crashes_2013_2017_vision_zero` | [AGENTS.md](crashes_2013_2017_vision_zero/AGENTS.md) |

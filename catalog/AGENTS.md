@@ -517,6 +517,12 @@ below are tables with no geometry and no PMTiles.
 | `open_door_index` | `elections_politics/open_door_index` | None | Which Philadelphia public bodies document practices that let Disabled residents take part in their meetings? |
 | `septa_elevator_outage_history` | `transportation/septa_elevator_outage_history` | None | Which SEPTA elevators were out of service, and from when to when? |
 | `septa_elevator_outage_checks` | `transportation/septa_elevator_outage_checks` | None | On which days did the logger of SEPTA elevator outages check in, and how many elevators were out? |
+| `commodities_contracts` | `economy/commodities_contracts` | None | Which supply, equipment and public works contracts did the City pay in a fiscal quarter? |
+| `professional_services_contracts` | `economy/professional_services_contracts` | None | Which professional services contracts did the City have in a fiscal quarter, with whom and for how much? |
+| `philadelphia_budget` | `economy/philadelphia_budget` | None | How much did the City budget and spend by fund, department and class in a fiscal year? |
+| `crashes_annual` | `public_safety/crashes_annual` | Point | Where and when did traffic crashes happen in each year since 2006, interstates included? |
+| `crashes_2021_2025` | `public_safety/crashes_2021_2025` | Point | Where did traffic crashes happen from 2021 to 2025? |
+| `crashes_2013_2017_vision_zero` | `public_safety/crashes_2013_2017_vision_zero` | Point | Where did traffic crashes off the interstates happen from 2013 to 2017, for Vision Zero? |
 
 A collection's files sit under its path: `<path>/<collection>.parquet`.
 

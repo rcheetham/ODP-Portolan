@@ -1,0 +1,206 @@
+{
+  "type": "Collection",
+  "id": "professional_services_contracts",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://schemas.portolan-sdi.org/incubating/partition/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/storage/v2.0.0/schema.json"
+  ],
+  "title": "Professional Services Contracts",
+  "description": "The City of Philadelphia's professional services contracts, one file per fiscal quarter from the last quarter of fiscal 2013 to the end of fiscal 2020. Each row is a contract term with its vendor, department, subject, dates, amount and the payments to date.\n\nSource: [Professional Services Contracts](https://opendataphilly.org/datasets/professional-services-contracts/) on OpenDataPhilly.\n\nOne Parquet file per fiscal quarter. Read every year at once with the glob `s3://opendataphilly/odp-portolan/economy/professional_services_contracts/year=*/professional_services_contracts.parquet`.",
+  "keywords": [
+    "Budget / Finance",
+    "Economy"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Economy"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/professional-services/data/FY-2020-Q4.csv",
+      "type": "text/html",
+      "title": "Source CSV file"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/professional-services-contracts/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "describedby",
+      "href": "https://github.com/CityOfPhiladelphia/contracts/blob/gh-pages/professional-services/data/README.md",
+      "type": "text/html",
+      "title": "Field descriptions"
+    }
+  ],
+  "assets": {
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "partition:scheme": "hive",
+  "partition:strategy": "temporal",
+  "partition:keys": [
+    {
+      "name": "year",
+      "type": "string",
+      "description": "City fiscal year and quarter, such as `2015-Q1`."
+    }
+  ],
+  "partition:glob": "s3://opendataphilly/odp-portolan/economy/professional_services_contracts/year=*/professional_services_contracts.parquet",
+  "storage:schemes": {
+    "sourcecoop": {
+      "type": "custom-s3",
+      "platform": "https://data.source.coop",
+      "bucket": "opendataphilly",
+      "region": "us-west-2"
+    }
+  },
+  "table:columns": [
+    {
+      "name": "original_contract_id",
+      "type": "string",
+      "description": "The original contract number assigned at the time of contract initiation."
+    },
+    {
+      "name": "current_item_id",
+      "type": "string",
+      "description": "The current contract number, which is comprised of the original contract number plus an additional identifier indicating the number of total renewals or amendments on the contract."
+    },
+    {
+      "name": "department_name",
+      "type": "string",
+      "description": "The name of the contracting department."
+    },
+    {
+      "name": "vendor",
+      "type": "string",
+      "description": "The name of the vendor currently holding the contract."
+    },
+    {
+      "name": "contract_structure_type",
+      "type": "string",
+      "description": "The general category of contracted services."
+    },
+    {
+      "name": "short_desc",
+      "type": "string",
+      "description": "A brief description of the contracted services."
+    },
+    {
+      "name": "start_dt",
+      "type": "date32[day]",
+      "description": "The start date of the current term of the contract."
+    },
+    {
+      "name": "end_dt",
+      "type": "date32[day]",
+      "description": "The end date of the current term of the contract."
+    },
+    {
+      "name": "days_remaining",
+      "type": "int32",
+      "description": "The number of days remaining on the current term of the contract. If the days remaining is zero (0), this means the end date expired during the time period reported."
+    },
+    {
+      "name": "amt",
+      "type": "decimal128(18, 2)",
+      "description": "The amount of the current contract item. This does not represent the total contract amount (original contract amount + amounts of all renewals and amendments)."
+    },
+    {
+      "name": "tot_payments",
+      "type": "decimal128(18, 2)",
+      "description": "The total amount of all payments initiated to date for the reportable contract term."
+    },
+    {
+      "name": "orig_vendor",
+      "type": "string",
+      "description": "The original vendor on the contract at the time of initiation."
+    },
+    {
+      "name": "exempt_status",
+      "type": "string"
+    },
+    {
+      "name": "adv_or_exempt",
+      "type": "string"
+    },
+    {
+      "name": "profit_status",
+      "type": "string"
+    }
+  ]
+}
