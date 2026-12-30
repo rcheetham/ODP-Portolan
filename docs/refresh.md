@@ -420,7 +420,7 @@ the same endpoint.
 ```bash
 python3 -m venv .venv
 .venv/bin/pip install -r tools/requirements-refresh.txt
-sudo apt-get install -y tippecanoe
+sudo apt-get install -y tippecanoe gdal-bin
 export PUBLISH_DATA_DIR=../refresh-staging
 .venv/bin/python3 tools/refresh.py --dry-run
 .venv/bin/python3 tools/refresh.py --only dor_parcel

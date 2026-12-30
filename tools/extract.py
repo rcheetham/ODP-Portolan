@@ -731,6 +731,8 @@ def make_cog(url: str, workdir: Path, out: Path, entry: dict) -> None:
         src = found[0]
         if entry.get("layer"):
             src = f'OpenFileGDB:"{src.as_posix()}":{entry["layer"]}'
+        if ".gdb" in str(src):
+            src = open_geodatabase(src, workdir)
     colors = {c["value"]: c["color_hint"] for c in entry.get("classes", []) if c.get("color_hint")}
     with rasterio.open(src) as raster:
         if raster.count != 1 and colors:
@@ -762,6 +764,24 @@ def make_cog(url: str, workdir: Path, out: Path, entry: dict) -> None:
                "STATISTICS": "YES", "BIGTIFF": "IF_SAFER", "NUM_THREADS": "ALL_CPUS",
                **entry.get("cog_options", {})}
     rio_copy(src, out, driver="COG", **options)
+
+
+def open_geodatabase(src: Path | str, workdir: Path) -> Path | str:
+    """A source that rasterio can open, from a raster in a file geodatabase.
+
+    The Linux wheel of rasterio has no OpenFileGDB driver. The Windows wheel
+    has it. Without the driver, ``gdal_translate`` from the system package
+    makes a GeoTIFF with the same pixels.
+    """
+    import rasterio
+
+    with rasterio.Env() as env:
+        if "OpenFileGDB" in env.drivers():
+            return src
+    out = workdir / "geodatabase.tif"
+    subprocess.run(["gdal_translate", "-q", "-of", "GTiff", "-co", "TILED=YES", "-co", "COMPRESS=DEFLATE",
+                    "-co", "BIGTIFF=YES", "-co", "NUM_THREADS=ALL_CPUS", str(src), str(out)], check=True)
+    return out
 
 
 def join_tiles(url: str, workdir: Path) -> Path:

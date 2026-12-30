@@ -11,10 +11,12 @@
 #   accepts rashid 0.5, which the conformance gate needs.
 # - geoparquet-io sorts the rows and builds PMTiles. The PMTiles step needs
 #   tippecanoe on PATH, which this file cannot install. On Ubuntu:
-#   sudo apt-get install -y tippecanoe
+#   sudo apt-get install -y tippecanoe gdal-bin
 #
 # - rasterio writes the raster COGs. Its wheel carries GDAL 3.12, whose COG
 #   driver writes the statistics Portolan requires.
+#   The Linux wheel cannot read a file geodatabase. gdal_translate on PATH does
+#   that step. The Ubuntu package gdal-bin has it.
 # - inflate64 reads a ZIP member that Windows compressed with Deflate64.
 #
 # duckdb and pyarrow come in through portolan-cli, which bounds duckdb.

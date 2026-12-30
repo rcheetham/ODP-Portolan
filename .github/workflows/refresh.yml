@@ -93,7 +93,7 @@ jobs:
       - name: Install the refresh tools
         run: |
           sudo apt-get update -q
-          sudo apt-get install -y -q tippecanoe
+          sudo apt-get install -y -q tippecanoe gdal-bin
           python -m pip install -r tools/requirements-refresh.txt \
             'rashid>=0.5.2,<0.6.0'
           npm install --global stac-node-validator@2.0.0
