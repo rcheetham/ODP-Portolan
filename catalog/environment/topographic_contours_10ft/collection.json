@@ -8,7 +8,8 @@
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
     "https://schemas.portolan-sdi.org/incubating/partition/v1.0.0/schema.json",
     "https://stac-extensions.github.io/storage/v2.0.0/schema.json",
-    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Topographic Contours - 10 ft",
   "description": "Lines of equal ground elevation in Philadelphia, 10 feet apart, one file per survey year: 1996, 2004, 2015 and 2018. The 1996 and 2004 lines come from aerial photographs, and the 2015 and 2018 lines come from LiDAR. Most of the lines inside the city in the 2004 file date from 1996.\n\nSource: [Topographic Contours - 10 ft](https://opendataphilly.org/datasets/topographic-contours/) on OpenDataPhilly.\n\nOne GeoParquet file per survey year. Read every year at once with the glob `s3://opendataphilly/odp-portolan/environment/topographic_contours_10ft/year=*/topographic_contours_10ft.parquet`.",
@@ -37,18 +38,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.3383479016,
+          39.7969339477,
+          -74.9099250639,
+          40.2480674133
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2003-10-09T18:59:16Z",
+          "2019-01-29T14:44:53Z"
         ]
       ]
     }
@@ -126,7 +127,9 @@
       "title": "topographic_contours_10ft (vector tiles)",
       "roles": [
         "visual"
-      ]
+      ],
+      "file:size": 97868476,
+      "file:checksum": "122027aee772da4202f5f8cb17dd68434436d17fb88a6cce09ac06e7baf1d952c1c9"
     },
     "documentation": {
       "href": "./README.md",
@@ -134,6 +137,112 @@
       "roles": [
         "documentation"
       ]
+    },
+    "topographic_contours_10ft-1996": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Topographic Contours - 10 ft, 1996",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/topographic_contours_10ft/year=1996/topographic_contours_10ft.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T16:22:15Z",
+      "odp:source_updated": "2003-10-09T18:59:16Z",
+      "table:row_count": 220959,
+      "odp:bbox": [
+        -75.2812822286,
+        39.8714473546,
+        -74.9550314123,
+        40.1387800273
+      ],
+      "odp:content_hash": "v2:2038297893899826068138847:220959",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 73023927,
+      "file:checksum": "122018019e805b7c3a721fa95912f96692c42257998333279ec25ec63df8e95856e6"
+    },
+    "topographic_contours_10ft-2004": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Topographic Contours - 10 ft, 2004",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/topographic_contours_10ft/year=2004/topographic_contours_10ft.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T16:22:15Z",
+      "odp:source_updated": "2007-12-20T16:53:08Z",
+      "table:row_count": 412975,
+      "odp:bbox": [
+        -75.3363652669,
+        39.7969339477,
+        -74.9099250639,
+        40.2480674133
+      ],
+      "odp:content_hash": "v2:3804132808469991087064239:412975",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 146593672,
+      "file:checksum": "1220f7f322fc8ba4697a5305c6c149559023cbb64cfa5b9fb7d521164fe38623a33c"
+    },
+    "topographic_contours_10ft-2015": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Topographic Contours - 10 ft, 2015",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/topographic_contours_10ft/year=2015/topographic_contours_10ft.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T16:22:15Z",
+      "odp:source_updated": "2018-08-23T13:35:16Z",
+      "table:row_count": 53432,
+      "odp:bbox": [
+        -75.3221998177,
+        39.8231650179,
+        -74.9515944503,
+        40.1409955563
+      ],
+      "odp:content_hash": "v2:490791340668624420578134:53432",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 353391508,
+      "file:checksum": "122058f24fa6cbb080cbdaaf75f97089470188fe754df0faa139bc82a9aedc15bede"
+    },
+    "topographic_contours_10ft-2018": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Topographic Contours - 10 ft, 2018",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/topographic_contours_10ft/year=2018/topographic_contours_10ft.parquet",
+      "version": "2026-12-30",
+      "created": "2026-12-30T16:22:15Z",
+      "odp:source_updated": "2019-01-29T14:44:53Z",
+      "table:row_count": 69527,
+      "odp:bbox": [
+        -75.3383479016,
+        39.8186323103,
+        -74.9427851847,
+        40.1462864503
+      ],
+      "odp:content_hash": "v2:642339699813498821054742:69527",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 442338915,
+      "file:checksum": "12206b968c7aee45c8f5586ff3e98595fccb977fa2d83a2eddf9e655b5293c57b4ad"
+    },
+    "thumbnail": {
+      "href": "./topographic_contours_10ft.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 376659,
+      "file:checksum": "122080f6947b237b3cf8ae35ca5c77f6edb2571f82dcfa004e9f7453c1dd07330ad6",
+      "title": "Topographic Contours - 10 ft thumbnail"
     }
   },
   "partition:scheme": "hive",
@@ -239,6 +348,17 @@
     {
       "name": "CONTOURS_I",
       "type": "int32"
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
     }
-  ]
+  ],
+  "version": "2026-12-30",
+  "updated": "2026-12-30T16:22:15Z",
+  "odp:source_updated": "2019-01-29T14:44:53Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/topographic-contours/",
+  "partition:file_count": 4,
+  "table:row_count": 756893
 }
