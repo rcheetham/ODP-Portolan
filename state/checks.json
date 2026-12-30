@@ -185,6 +185,10 @@
     "checked": "2026-12-28T17:33:53Z",
     "source_updated": "2026-12-28T17:35:47Z"
   },
+  "enterprise_zones_2012": {
+    "checked": "2026-12-30T14:56:05Z",
+    "source_updated": "2026-12-30T14:57:05Z"
+  },
   "eop_avi_nonpubworks_pubprop_streets_water": {
     "checked": "2026-12-28T17:33:53Z",
     "source_updated": "2026-12-28T17:35:55Z"
@@ -317,6 +321,54 @@
     "checked": "2026-12-28T17:33:53Z",
     "source_updated": "2026-12-28T17:38:00Z"
   },
+  "pa_at_grade_intersections": {
+    "checked": "2026-12-30T14:56:05Z",
+    "source_updated": "2026-12-30T14:57:57Z"
+  },
+  "pa_bridges": {
+    "checked": "2026-12-30T14:56:05Z",
+    "source_updated": "2026-12-30T15:01:12Z"
+  },
+  "pa_interstate_mile_markers": {
+    "checked": "2026-12-30T14:56:05Z",
+    "source_updated": "2026-12-30T15:01:56Z"
+  },
+  "pa_rail_lines": {
+    "checked": "2026-12-30T14:56:05Z",
+    "source_updated": "2026-12-30T15:02:03Z"
+  },
+  "pa_railroad_crossings": {
+    "checked": "2026-12-30T14:56:05Z",
+    "source_updated": "2026-12-30T15:02:12Z"
+  },
+  "pa_school_districts": {
+    "checked": "2026-12-30T14:56:05Z",
+    "source_updated": "2026-12-30T15:02:17Z"
+  },
+  "pa_state_roads": {
+    "checked": "2026-12-30T14:56:05Z",
+    "source_updated": "2026-12-30T15:02:30Z"
+  },
+  "pa_state_roads_administrative": {
+    "checked": "2026-12-30T14:56:05Z",
+    "source_updated": "2026-12-30T15:05:38Z"
+  },
+  "pa_tip_lines": {
+    "checked": "2026-12-30T14:56:05Z",
+    "source_updated": "2026-12-30T15:11:44Z"
+  },
+  "pa_tip_points": {
+    "checked": "2026-12-30T14:56:05Z",
+    "source_updated": "2026-12-30T15:22:32Z"
+  },
+  "pa_tornadoes_1950_2004": {
+    "checked": "2026-12-30T14:56:05Z",
+    "source_updated": "2026-12-30T15:28:30Z"
+  },
+  "pa_traffic_counts": {
+    "checked": "2026-12-30T14:56:05Z",
+    "source_updated": "2026-12-30T15:28:35Z"
+  },
   "parking_meter_and_kiosk_inventory": {
     "checked": "2026-12-28T17:33:53Z",
     "source_updated": "2026-12-28T17:38:21Z"
@@ -420,6 +472,14 @@
   "retrofitted_homes": {
     "checked": "2026-12-28T17:33:53Z",
     "source_updated": "2026-12-28T17:39:46Z"
+  },
+  "riparian_buffer_assessment_2012": {
+    "checked": "2026-12-30T14:56:05Z",
+    "source_updated": "2026-12-30T15:35:45Z"
+  },
+  "riparian_buffers_se_pa_2000": {
+    "checked": "2026-12-30T14:56:05Z",
+    "source_updated": "2026-12-30T15:35:58Z"
   },
   "sdp_enrollment_by_district": {
     "checked": "2026-12-28T00:26:46Z",

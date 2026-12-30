@@ -48,7 +48,7 @@
       "interval": [
         [
           "2026-12-15T21:23:39Z",
-          "2026-12-15T21:23:39Z"
+          "2026-12-29T20:52:51Z"
         ]
       ]
     }
@@ -118,16 +118,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-18",
-      "created": "2026-12-18T21:57:53Z",
-      "odp:source_updated": "2026-12-15T21:23:39Z",
+      "version": "2026-12-30",
+      "created": "2026-12-30T14:56:05Z",
+      "odp:source_updated": "2026-12-29T20:52:51Z",
       "table:row_count": 22616,
-      "odp:content_hash": "208872478881376296941987:22616",
+      "odp:content_hash": "v2:208138525965755450791498:22616",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 199,
       "odp:emptied_geometries": 0,
-      "file:size": 3030615,
-      "file:checksum": "12200e9f15071eed3599f9a8b22b07cebfab31cf1ce661a9cb28fd06042d1f01f805"
+      "file:size": 3031195,
+      "file:checksum": "12207dca5709184af30579b3e9806caf2267d493901fa3004e5a610945ad267419f2"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -145,8 +145,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 3794009,
-      "file:checksum": "1220354af8fb37ab8cc8e5b9557b19a6fc3c26c0bf258f29259583f6bda2772584a4"
+      "file:size": 3793884,
+      "file:checksum": "1220d12247fedc7fc865f037b2aa8f8ec1e40c0fc9e8c19deebd328d0eb5cc8bf7ab"
     },
     "documentation": {
       "href": "./README.md",
@@ -164,15 +164,33 @@
       "file:size": 340727,
       "file:checksum": "12200da009961479bc4fe2f00b2fe9e2b9aae0dbab4c428bc78bb8e26e1083082337",
       "title": "Vacant Property Indicators Percentage by Block (buildings) thumbnail"
+    },
+    "version-2026-12-18": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/property/vacant_block_percent_building/versions/2026-12-18.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "vacant_block_percent_building as extracted on 2026-12-18",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T21:57:53Z",
+      "odp:source_updated": "2026-12-15T21:23:39Z",
+      "table:row_count": 22616,
+      "odp:content_hash": "208872478881376296941987:22616",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 199,
+      "odp:emptied_geometries": 0,
+      "file:size": 3030615,
+      "file:checksum": "12200e9f15071eed3599f9a8b22b07cebfab31cf1ce661a9cb28fd06042d1f01f805"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "vacant_block_percent_building"
   ],
-  "version": "2026-12-18",
-  "updated": "2026-12-18T21:57:53Z",
-  "odp:source_updated": "2026-12-15T21:23:39Z",
+  "version": "2026-12-30",
+  "updated": "2026-12-30T14:56:05Z",
+  "odp:source_updated": "2026-12-29T20:52:51Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/vacant-property-indicators-percentage-by-block/",
   "table:columns": [
