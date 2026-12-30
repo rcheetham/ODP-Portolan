@@ -33,6 +33,7 @@ import urllib.parse
 import urllib.request
 from dataclasses import dataclass, replace
 from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 
 from stac_versions import NULL_YEAR
 from pathlib import Path
@@ -123,7 +124,8 @@ def file_probe(sources: dict, collection: str) -> SourceState:
     """The Last-Modified time of a file. A file reports no row count.
 
     A yearly file entry names one file per year in ``files``. Each year then
-    has the edit time of its own file, or the newest of its ``parts``.
+    has the edit time of its own file, or the newest of its ``parts`` or of its
+    folder.
     """
     entry = sources["collections"][collection]
     if entry.get("mode") == "yearly":
@@ -135,8 +137,26 @@ def file_probe(sources: dict, collection: str) -> SourceState:
     return SourceState(collection, url, last_modified(url), None)
 
 
+def folder_files(url: str) -> dict[str, str]:
+    """The ZIP files in an IIS folder listing, such as PASDA's: {url: edit time}.
+
+    The listing gives each time in the server's own zone, which is Eastern time.
+    """
+    with urllib.request.urlopen(url, timeout=60) as response:
+        page = response.read().decode("utf-8", "replace")
+    rows = re.findall(r'(\d+/\d+/\d{4})\s+(\d+:\d\d [AP]M)\s+\d+ <a href="([^"]+\.zip)"', page, re.I)
+    if not rows:
+        raise RuntimeError(f"no ZIP files in the folder listing at {url}")
+    zone = ZoneInfo("America/New_York")
+    return {urllib.parse.urljoin(url, href): datetime.strptime(f"{day} {hour}", "%m/%d/%Y %I:%M %p")
+            .replace(tzinfo=zone).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            for day, hour, href in rows}
+
+
 def last_modified(url: str) -> str:
     """The Last-Modified time of ``url``, or the current time when it reports none."""
+    if url.endswith("/"):  # a folder of files changes when one of its files does
+        return max(folder_files(url).values())
     request = urllib.request.Request(url, method="HEAD")
     # Retry as get_json does: a host that sleeps when idle answers 502 while it wakes.
     for attempt in range(1, RETRIES + 1):

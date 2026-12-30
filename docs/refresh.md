@@ -114,6 +114,13 @@ dollar signs, commas or a dash for zero) and `point` (the coordinate columns of
 a point layer). The key `year` can hold another period, such as the fiscal
 quarter `2015-Q1`. `period` in the spec of `tools/new_collection.py` names it.
 
+A yearly layer without `point` reads a zipped shapefile or file geodatabase for
+each year. Its years take `lacks` and `extra`, and also `member` (the layer to
+read), `tiles` (read every layer, when each layer is one map tile), `where` (an
+OGR SQL condition that selects rows) and `crs` (for a shapefile without a .prj).
+A `url` that ends in `/` is a folder with one zipped shapefile for each map
+tile. That year is due when a file in it changes. `rename` applies to every year.
+
 A year is due when its file has a later `Last-Modified` time. To add a school
 year, add its file to `files`.
 

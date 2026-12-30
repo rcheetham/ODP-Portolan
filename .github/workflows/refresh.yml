@@ -113,6 +113,7 @@ jobs:
           BACKFILL: ${{ inputs.backfill }}
         run: |
           mkdir -p "$PUBLISH_DATA_DIR"
+          df -h "$PUBLISH_DATA_DIR" /tmp  # a large year needs many gigabytes
           args=(--report refresh-report.json)
           [ -n "$ONLY" ] && args+=(--only "$ONLY")
           [ "$FORCE" = "true" ] && args+=(--force)

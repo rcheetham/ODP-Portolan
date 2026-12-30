@@ -769,6 +769,12 @@
       "href": "./drb_land_cover_2013/collection.json",
       "type": "application/json",
       "title": "Delaware River Basin High-Resolution Land Cover (2013)"
+    },
+    {
+      "rel": "child",
+      "href": "./topographic_contours_10ft/collection.json",
+      "type": "application/json",
+      "title": "Topographic Contours - 10 ft"
     }
   ],
   "updated": "2026-12-30T14:56:05Z"

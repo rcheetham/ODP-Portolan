@@ -38,7 +38,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from arcgis import CARTO_SQL, fetch_table, future_cutoff, get_json, layer_url, load_sources, nonempty, probe  # noqa: E402
+from arcgis import CARTO_SQL, fetch_table, folder_files, future_cutoff, get_json, layer_url, load_sources, nonempty, probe  # noqa: E402
 from stac_versions import NULL_YEAR, multihash  # noqa: E402
 
 
@@ -171,8 +171,13 @@ def repair_geometries(path: Path, envelope: list[float] | None = None) -> tuple[
     return count, nulls, emptied
 
 
-def hilbert_sort(src: Path, dst: Path) -> None:
-    run([tool("gpio"), "sort", "hilbert", str(src), str(dst)])
+def hilbert_sort(src: Path, dst: Path, *options: str) -> None:
+    run([tool("gpio"), "sort", "hilbert", str(src), str(dst), *options])
+
+
+# The GeoParquet name of each shapely type id.
+GEOMETRY_TYPES = ["Point", "LineString", "LinearRing", "Polygon", "MultiPoint", "MultiLineString",
+                  "MultiPolygon", "GeometryCollection"]
 
 
 # Row ids that the publisher renumbers when it reloads a table. They stay in
@@ -422,6 +427,118 @@ def quoted(name: str) -> str:
     return '"' + name.replace('"', '""') + '"'
 
 
+def match_columns(names: list[str], entry: dict, year: str, spec: dict) -> dict[str, str]:
+    """The source name of each column of the entry that one file has.
+
+    A name that the entry does not know, or a missing column that the file
+    does not list in ``lacks``, stops the extract.
+    """
+    renames = {squash(old): new for old, new in entry.get("rename", {}).items()}
+    wanted = {squash(c): c for c in entry["columns"]}
+    have: dict[str, str] = {}
+    unknown = []
+    for name in names:
+        column = renames.get(squash(name)) or wanted.get(squash(name))
+        if column is None or column in have:
+            unknown.append(name)
+        else:
+            have[column] = name
+    missing = [c for c in entry["columns"] if c not in have]
+    if unknown or sorted(missing) != sorted(spec.get("lacks", [])):
+        raise RuntimeError(f"{year}: unexpected column(s) {unknown}; missing column(s) {missing}, "
+                           f"and sources.json lists {spec.get('lacks', [])}")
+    return have
+
+
+def shape_sources(spec: dict, workdir: Path) -> list[tuple[Path, list[str]]]:
+    """Each shapefile or geodatabase of one year, with the layers to read from it."""
+    import pyogrio
+
+    if spec["url"].endswith("/"):
+        found = []
+        for number, url in enumerate(sorted(folder_files(spec["url"]))):
+            tile = workdir / "tiles" / str(number)
+            tile.mkdir(parents=True)
+            src = unzip_shapefile(fetch(url, tile), tile, None, spec.get("crs"))
+            found.append((src, [src.stem]))
+        return found
+    src = unzip_shapefile(fetch(spec["url"], workdir), workdir, spec.get("member"), spec.get("crs"))
+    layers = [name for name, _ in pyogrio.list_layers(src)]
+    if spec.get("member") in layers:
+        layers = [spec["member"]]
+    if len(layers) != 1 and not spec.get("tiles"):
+        raise RuntimeError(f"{src.name} has {len(layers)} layers; set member or tiles in sources.json")
+    return [(src, layers)]
+
+
+def download_year_shapes(entry: dict, year: str, workdir: Path, out: Path) -> tuple[int, int]:
+    """Write one year of a zipped shapefile or file geodatabase as GeoParquet.
+
+    Each year gets exactly the columns of the entry, by the same ``rename``
+    and ``lacks`` rules as ``download_year``. A year can name the ``member``
+    to read and the ``crs`` of a shapefile without a .prj. ``tiles`` reads
+    every layer of a geodatabase that has one layer for each map tile. A
+    ``url`` that ends in ``/`` is a folder of zipped shapefiles, one for each
+    map tile. ``where`` is an OGR SQL condition that selects rows by a source
+    column.
+
+    One year can hold gigabytes of vertices, so this function reads, projects
+    and repairs one batch of rows at a time. Returns (repaired, nulls).
+    """
+    import numpy as np
+    import pyarrow as pa
+    import pyarrow.parquet as pq
+    import pyogrio
+    import pyogrio.raw
+    import pyproj
+    import shapely
+
+    spec = entry["files"][year]
+    sources = shape_sources(spec, workdir)
+    kinds = {"INTEGER": pa.int32(), "BIGINT": pa.int64(), "DOUBLE": pa.float64(), "VARCHAR": pa.string()}
+    box = pa.struct([(side, pa.float64()) for side in ("xmin", "ymin", "xmax", "ymax")])
+    fields = [("geometry", pa.binary()), *((c, kinds[k]) for c, k in entry["columns"].items()), ("bbox", box)]
+    repaired = nulls = 0
+    only = f" WHERE {spec['where']}" if spec.get("where") else ""
+    seen: set[str] = set()
+    extent = np.array([np.inf, np.inf, -np.inf, -np.inf])
+    with pq.ParquetWriter(out, pa.schema(fields), compression="zstd") as writer:
+        for src, layers in sources:
+            # One statement for every layer. To open the geodatabase again for each one takes hours.
+            sql = " UNION ALL ".join(f'SELECT * FROM "{name}"{only}' for name in layers)
+            with pyogrio.raw.open_arrow(src, sql=sql, sql_dialect="OGRSQL", batch_size=10_000,
+                                        use_pyarrow=True) as (meta, reader):
+                project = pyproj.Transformer.from_crs(pyproj.CRS(meta["crs"]).to_2d(), 4326, always_xy=True)
+                shape = meta["geometry_name"] or "wkb_geometry"
+                extra = (shape, meta["fid_column"] or "OGC_FID", *spec.get("extra", []))
+                have = match_columns([n for n in reader.schema.names if n not in extra], entry, year, spec)
+                for batch in reader:
+                    if not batch.num_rows:
+                        continue
+                    geoms = shapely.force_2d(shapely.from_wkb(batch.column(shape).to_numpy(zero_copy_only=False)))
+                    geoms = shapely.transform(geoms, lambda xy: np.column_stack(project.transform(xy[:, 0], xy[:, 1])))
+                    missing = shapely.is_missing(geoms)
+                    invalid = ~missing & ~shapely.is_valid(geoms)
+                    geoms[invalid] = shapely.make_valid(geoms[invalid])
+                    repaired, nulls = repaired + int(invalid.sum()), nulls + int(missing.sum())
+                    seen |= {GEOMETRY_TYPES[i] for i in np.unique(shapely.get_type_id(geoms[~missing]))}
+                    bounds = shapely.bounds(geoms)
+                    if not missing.all():
+                        extent[:2] = np.minimum(extent[:2], bounds[~missing, :2].min(axis=0))
+                        extent[2:] = np.maximum(extent[2:], bounds[~missing, 2:].max(axis=0))
+                    columns = [batch.column(have[c]).cast(kinds[k]) if c in have else pa.nulls(batch.num_rows, kinds[k])
+                               for c, k in entry["columns"].items()]
+                    boxes = pa.StructArray.from_arrays([pa.array(side) for side in bounds.T], fields=list(box),
+                                                       mask=pa.array(missing))
+                    wkb = pa.array(shapely.to_wkb(geoms, flavor="iso"), pa.binary())
+                    writer.write_table(pa.Table.from_arrays([wkb, *columns, boxes], schema=pa.schema(fields)))
+        geo = {"version": "1.1.0", "primary_column": "geometry", "columns": {"geometry": {
+            "encoding": "WKB", "geometry_types": sorted(seen), "bbox": extent.tolist(),
+            "covering": {"bbox": {side: ["bbox", side] for side in ("xmin", "ymin", "xmax", "ymax")}}}}}
+        writer.add_key_value_metadata({"geo": json.dumps(geo)})
+    return repaired, nulls
+
+
 def year_select(con, entry: dict, year: str, spec: dict, workdir: Path) -> tuple[str, str]:
     """Load one source file as the table ``raw``. Returns its SELECT list and row filter."""
     src = fetch(spec["url"], workdir)
@@ -437,20 +554,7 @@ def year_select(con, entry: dict, year: str, spec: dict, workdir: Path) -> tuple
     names = [r[0] for r in con.execute("DESCRIBE raw").fetchall()]
     names = [n for n in names if n not in spec.get("extra", [])]
 
-    renames = {squash(old): new for old, new in entry.get("rename", {}).items()}
-    wanted = {squash(c): c for c in entry["columns"]}
-    have: dict[str, str] = {}
-    unknown = []
-    for name in names:
-        column = renames.get(squash(name)) or wanted.get(squash(name))
-        if column is None or column in have:
-            unknown.append(name)
-        else:
-            have[column] = name
-    missing = [c for c in entry["columns"] if c not in have]
-    if unknown or sorted(missing) != sorted(spec.get("lacks", [])):
-        raise RuntimeError(f"{year}: unexpected column(s) {unknown}; missing column(s) {missing}, "
-                           f"and sources.json lists {spec.get('lacks', [])}")
+    have = match_columns(names, entry, year, spec)
 
     for fix in spec.get("fix", []):
         match = " AND ".join(f"trim({quoted(have[c])}) = ?" for c in fix["match"])
@@ -702,6 +806,16 @@ def extract(collection: str, out: Path, sources: dict | None = None,
                 return ExtractResult(0, 0, 0, multihash(out))
             if entry["kind"] == "layer":
                 points, raw = Path(tmp) / "points.parquet", Path(tmp) / "raw.parquet"
+                if not entry.get("point"):
+                    repaired, nulls = download_year_shapes(entry, year, Path(tmp), raw)
+                    for part in Path(tmp).iterdir():  # the sort needs the disk
+                        if part.is_dir():
+                            shutil.rmtree(part, ignore_errors=True)
+                        elif part != raw:
+                            part.unlink()
+                    # Long lines fill a row group fast. Small groups let a reader fetch one area.
+                    hilbert_sort(raw, out, "--write-memory", "4GB", "--row-group-size-mb", "64MB")
+                    return ExtractResult(row_count(out), repaired, nulls, content_hash(out), 0)
                 download_year(entry, year, Path(tmp), points)
                 run([tool("gpio"), "add", "bbox", str(points), str(raw)])  # as every other layer has
                 repaired, nulls, emptied = repair_geometries(raw, entry.get("envelope"))

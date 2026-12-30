@@ -41,7 +41,7 @@ and ``geometry`` ("polygon", "line" or "point") for a layer. Optional keys:
                    shows new rows. Without it the table is due every min_days.
     mode           "yearly" for a large Carto table or ArcGIS table: one file per year of
                    ``date_col``, versioned year by year (docs/refresh.md)
-    files          for a yearly file table or point layer, one source file per period:
+    files          for a yearly file table or layer, one source file per period:
                    {"2025-2026": {"url": ..., "sheet": ..., "lacks": [...], "set": {...}}}.
                    ``service`` is then the newest URL. See ``download_year`` in tools/extract.py
                    A period with several source files lists them in "parts"
@@ -704,7 +704,7 @@ def check(spec: list[dict], sources: dict) -> None:
             missing.append("kind layer and geometry line (a GTFS collection tiles its shapes)")
         by_file = s.get("mode") == "yearly" and s.get("source") == "file"
         if by_file:
-            need = ("files", "nodata", "value_note") if s.get("kind") == "raster" else ("files", "columns", *(["point"] if s.get("kind") == "layer" else []))
+            need = ("files", "nodata", "value_note") if s.get("kind") == "raster" else ("files", "columns", *(["point"] if s.get("geometry") == "point" else []))
             missing += [k for k in need if k not in s]
         if s.get("mode") == "yearly" and not by_file and not s.get("date_col"):
             missing.append("date_col (yearly needs a date_col)")

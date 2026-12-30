@@ -127,5 +127,6 @@ Historic streams and the street tree inventory. The datasets are listed under [E
 | [Pennsylvania High-Resolution Tree Canopy (2006-2008)](pa_tree_canopy_2006_2008/README.md) | `pa_tree_canopy_2006_2008` | [AGENTS.md](pa_tree_canopy_2006_2008/AGENTS.md) |
 | [Pennsylvania High-Resolution Land Cover (2013)](pa_land_cover_2013/README.md) | `pa_land_cover_2013` | [AGENTS.md](pa_land_cover_2013/AGENTS.md) |
 | [Delaware River Basin High-Resolution Land Cover (2013)](drb_land_cover_2013/README.md) | `drb_land_cover_2013` | [AGENTS.md](drb_land_cover_2013/AGENTS.md) |
+| [Topographic Contours - 10 ft](topographic_contours_10ft/README.md) | `topographic_contours_10ft` | [AGENTS.md](topographic_contours_10ft/AGENTS.md) |
 
 Each collection's README gives its source, license, and a query. The [catalog README](../README.md) covers the catalog as a whole.

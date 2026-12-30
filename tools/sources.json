@@ -5452,6 +5452,111 @@
       "frequency_source": "https://opendataphilly.org/datasets/tobacco-retailer-permits/",
       "min_days": 7
     },
+    "topographic_contours_10ft": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/topographic-contours/",
+      "min_days": 30,
+      "source": "file",
+      "mode": "yearly",
+      "files": {
+        "2018": {
+          "url": "https://www.pasda.psu.edu/download/phillyLiDAR/LAS2018/PhiladelphiaContours10ft2018.zip",
+          "lacks": [
+            "FNODE_",
+            "TNODE_",
+            "LPOLY_",
+            "RPOLY_",
+            "LENGTH",
+            "CONTOURS_",
+            "CONTOURS_I",
+            "FCODE",
+            "BRIDGE_ID",
+            "SOURCE",
+            "DATE_UPDAT",
+            "LEN"
+          ],
+          "extra": [
+            "OBJECTID"
+          ]
+        },
+        "2015": {
+          "url": "https://www.pasda.psu.edu/download/philacity/data/PhillyGSC_Contour_2015_10ft.zip",
+          "lacks": [
+            "FNODE_",
+            "TNODE_",
+            "LPOLY_",
+            "RPOLY_",
+            "LENGTH",
+            "CONTOURS_",
+            "CONTOURS_I",
+            "FCODE",
+            "BRIDGE_ID",
+            "SOURCE",
+            "DATE_UPDAT",
+            "LEN"
+          ]
+        },
+        "2004": {
+          "url": "https://www.pasda.psu.edu/download/philacity/data/PhiladelphiaContours10ft200712.zip",
+          "lacks": [
+            "ID",
+            "INDEX10FT",
+            "INDEX20FT",
+            "INDEX50FT",
+            "SHAPE_Length",
+            "CONTOURS_",
+            "CONTOURS_I"
+          ]
+        },
+        "1996": {
+          "url": "https://www.pasda.psu.edu/download/philacity/data/phila-topocontours_shp.zip",
+          "lacks": [
+            "ID",
+            "INDEX10FT",
+            "INDEX20FT",
+            "INDEX50FT",
+            "SHAPE_Length",
+            "BRIDGE_ID",
+            "SOURCE",
+            "DATE_UPDAT",
+            "LEN"
+          ]
+        }
+      },
+      "columns": {
+        "ELEVATION": "INTEGER",
+        "ID": "INTEGER",
+        "INDEX10FT": "INTEGER",
+        "INDEX20FT": "INTEGER",
+        "INDEX50FT": "INTEGER",
+        "SHAPE_Length": "DOUBLE",
+        "FCODE": "INTEGER",
+        "SOURCE": "VARCHAR",
+        "DATE_UPDAT": "VARCHAR",
+        "BRIDGE_ID": "VARCHAR",
+        "LENGTH": "DOUBLE",
+        "LEN": "DOUBLE",
+        "FNODE_": "INTEGER",
+        "TNODE_": "INTEGER",
+        "LPOLY_": "INTEGER",
+        "RPOLY_": "INTEGER",
+        "CONTOURS_": "INTEGER",
+        "CONTOURS_I": "INTEGER"
+      },
+      "rename": {
+        "ELEV": "ELEVATION",
+        "CONTOUR": "ELEVATION",
+        "SHAPE_Leng": "SHAPE_Length"
+      },
+      "thumbnail": {
+        "center": [
+          -75.217,
+          40.0495
+        ],
+        "zoom": 15
+      }
+    },
     "traffic_calming_devices": {
       "service": "traffic_calming_devices",
       "kind": "layer",

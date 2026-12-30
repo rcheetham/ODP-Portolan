@@ -1,0 +1,40 @@
+{
+  "version": 8,
+  "name": "Simple Style",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../topographic_contours_10ft.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 14
+    }
+  },
+  "layers": [
+    {
+      "id": "topographic_contours_10ft-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "topographic_contours_10ft",
+      "paint": {
+        "line-color": "#8c6d46",
+        "line-width": [
+          "case",
+          [
+            "==",
+            [
+              "%",
+              [
+                "get",
+                "ELEVATION"
+              ],
+              50
+            ],
+            0
+          ],
+          1.6,
+          0.6
+        ]
+      }
+    }
+  ]
+}

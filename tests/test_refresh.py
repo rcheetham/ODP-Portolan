@@ -460,6 +460,50 @@ with tempfile.TemporaryDirectory() as tmp:
     finally:
         year_extract.fetch = real_fetch
 
+# A year of a zipped shapefile gets the columns of the entry. Another column stops it.
+# CI's light install has no geometry packages, so the check runs with the refresh tools only.
+import importlib.util  # noqa: E402
+if importlib.util.find_spec("geopandas"):
+    with tempfile.TemporaryDirectory() as tmp:
+        import shutil
+
+        import geopandas
+        from shapely.geometry import LineString
+        tmp = Path(tmp)
+        lines = {"columns": {"ELEVATION": "INTEGER", "FCODE": "INTEGER"}, "rename": {"ELEV": "ELEVATION"},
+                 "files": {"1996": {"url": "a", "lacks": ["FCODE"]}}}
+
+        def zipped_line(**columns):
+            """A zipped shapefile of one line at City Hall, in the source's projection."""
+            folder = Path(tempfile.mkdtemp(dir=tmp))
+            shape = LineString([(2692000, 235000), (2693000, 235000)])
+            geopandas.GeoDataFrame({k: [v] for k, v in columns.items()}, geometry=[shape], crs=2272).to_file(folder / "a.shp")
+            return Path(shutil.make_archive(str(tmp / folder.name), "zip", folder))
+        real_fetch = year_extract.fetch
+        try:
+            year_extract.fetch = lambda url, workdir: zipped_line(ELEV=90.0)
+            got = year_extract.download_year_shapes(lines, "1996", Path(tempfile.mkdtemp(dir=tmp)), tmp / "o.parquet")
+            table = pq.read_table(tmp / "o.parquet")
+            if got != (0, 0) or table.column_names != ["geometry", "ELEVATION", "FCODE", "bbox"] or \
+                    table.select(["ELEVATION", "FCODE"]).to_pylist() != [{"ELEVATION": 90, "FCODE": None}]:
+                errors.append(f"yearly shapefile rows: {got} {table}")
+            west, south, east, north = json.loads(
+                pq.ParquetFile(tmp / "o.parquet").metadata.metadata[b"geo"])["columns"]["geometry"]["bbox"]
+            if not (-75.3 < west < east < -74.9 and 39.8 < south <= north < 40.2):
+                errors.append(f"yearly shapefile extent: {west} {south} {east} {north}")
+            lines["files"]["1996"]["where"] = "ELEV % 20 = 0"
+            year_extract.download_year_shapes(lines, "1996", Path(tempfile.mkdtemp(dir=tmp)), tmp / "o.parquet")
+            if pq.read_table(tmp / "o.parquet").num_rows:
+                errors.append("where kept a row that it must leave out")
+            year_extract.fetch = lambda url, workdir: zipped_line(ELEV=90.0, other=1)
+            try:
+                year_extract.download_year_shapes(lines, "1996", Path(tempfile.mkdtemp(dir=tmp)), tmp / "o.parquet")
+                errors.append("a new shapefile column passed silently")
+            except RuntimeError:
+                pass
+        finally:
+            year_extract.fetch = real_fetch
+
 # early_through folds the early years into one year, labelled with its last.
 early_sources = {"collections": {"y": dict(yearly_sources["collections"]["y"], early_through=2025)}}
 arcgis.get_json = lambda url, params: {"fields": {"a": {}}} if params["q"].endswith("LIMIT 0") else {"rows": [
