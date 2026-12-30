@@ -524,6 +524,7 @@ below are tables with no geometry and no PMTiles.
 | `crashes_2021_2025` | `public_safety/crashes_2021_2025` | Point | Where did traffic crashes happen from 2021 to 2025? |
 | `crashes_2013_2017_vision_zero` | `public_safety/crashes_2013_2017_vision_zero` | Point | Where did traffic crashes off the interstates happen from 2013 to 2017, for Vision Zero? |
 | `topographic_contours_10ft` | `environment/topographic_contours_10ft` | Line | Where do the 10-foot contour lines of ground elevation run in Philadelphia, in 1996, 2004, 2015 or 2018? |
+| `topographic_contours_1ft` | `environment/topographic_contours_1ft` | Line | Where do the 1-foot contour lines of ground elevation run in Philadelphia, in 2015, 2022 or 2025? |
 
 A collection's files sit under its path: `<path>/<collection>.parquet`.
 

@@ -1,0 +1,200 @@
+{
+  "type": "Collection",
+  "id": "topographic_contours_1ft",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://schemas.portolan-sdi.org/incubating/partition/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/storage/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "title": "Topographic Contours - 1 ft",
+  "description": "Lines of equal ground elevation in Philadelphia, 1 foot apart, one file per survey year: 2015, 2022 and 2025. The lines come from LiDAR.\n\nSource: [Topographic Contours - 1 ft](https://opendataphilly.org/datasets/topographic-contours/) on OpenDataPhilly.\n\nOne GeoParquet file per survey year. Read every year at once with the glob `s3://opendataphilly/odp-portolan/environment/topographic_contours_1ft/year=*/topographic_contours_1ft.parquet`.",
+  "keywords": [
+    "Environment"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.2803,
+          39.867,
+          -74.9558,
+          40.138
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Environment"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/Contours/contours/",
+      "type": "text/html",
+      "title": "Source GeoJSON file"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/topographic-contours/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/topographic_contours_1ft/topographic_contours_1ft.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "topographic_contours_1ft"
+      ]
+    },
+    {
+      "rel": "describedby",
+      "href": "https://metadata.phila.gov/#home/datasetdetails/5696bec037a762966e837b49/",
+      "type": "text/html",
+      "title": "City of Philadelphia metadata catalog"
+    }
+  ],
+  "assets": {
+    "styles/default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Simple Style",
+      "roles": [
+        "style",
+        "default"
+      ]
+    },
+    "topographic_contours_1ft-tiles": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/topographic_contours_1ft/topographic_contours_1ft.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "topographic_contours_1ft (vector tiles)",
+      "roles": [
+        "visual"
+      ]
+    },
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    }
+  },
+  "partition:scheme": "hive",
+  "partition:strategy": "temporal",
+  "partition:keys": [
+    {
+      "name": "year",
+      "type": "int32",
+      "description": "Year of the contour data, as the City names it."
+    }
+  ],
+  "partition:glob": "s3://opendataphilly/odp-portolan/environment/topographic_contours_1ft/year=*/topographic_contours_1ft.parquet",
+  "storage:schemes": {
+    "sourcecoop": {
+      "type": "custom-s3",
+      "platform": "https://data.source.coop",
+      "bucket": "opendataphilly",
+      "region": "us-west-2"
+    }
+  },
+  "table:primary_geometry": "geometry",
+  "pmtiles:layers": [
+    "topographic_contours_1ft"
+  ],
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "binary"
+    },
+    {
+      "name": "ELEVATION",
+      "type": "int32",
+      "description": "Elevation of the contour line"
+    },
+    {
+      "name": "ID",
+      "type": "int32"
+    },
+    {
+      "name": "INDEX10FT",
+      "type": "int32"
+    },
+    {
+      "name": "INDEX20FT",
+      "type": "int32"
+    },
+    {
+      "name": "INDEX50FT",
+      "type": "int32"
+    },
+    {
+      "name": "Ftype",
+      "type": "string"
+    },
+    {
+      "name": "LAYER",
+      "type": "string"
+    },
+    {
+      "name": "SHAPE_Length",
+      "type": "double"
+    }
+  ]
+}

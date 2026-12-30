@@ -5557,6 +5557,67 @@
         "zoom": 15
       }
     },
+    "topographic_contours_1ft": {
+      "kind": "layer",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/topographic-contours/",
+      "min_days": 30,
+      "source": "file",
+      "mode": "yearly",
+      "files": {
+        "2015": {
+          "url": "https://www.pasda.psu.edu/download/philacity/data/PhillyGSC_Contour_2015_1ft.zip",
+          "tiles": true,
+          "lacks": [
+            "Ftype",
+            "LAYER"
+          ]
+        },
+        "2022": {
+          "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2022/Products/Philadelphia_Contours_Hydro_Breaklines2022.zip",
+          "member": "Contours_1ft",
+          "lacks": [
+            "ID",
+            "INDEX10FT",
+            "INDEX20FT",
+            "INDEX50FT",
+            "LAYER"
+          ]
+        },
+        "2025": {
+          "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/Contours/contours/",
+          "lacks": [
+            "ID",
+            "INDEX10FT",
+            "INDEX20FT",
+            "INDEX50FT",
+            "Ftype",
+            "SHAPE_Length"
+          ]
+        }
+      },
+      "columns": {
+        "ELEVATION": "INTEGER",
+        "ID": "INTEGER",
+        "INDEX10FT": "INTEGER",
+        "INDEX20FT": "INTEGER",
+        "INDEX50FT": "INTEGER",
+        "Ftype": "VARCHAR",
+        "LAYER": "VARCHAR",
+        "SHAPE_Length": "DOUBLE"
+      },
+      "rename": {
+        "CONTOUR": "ELEVATION",
+        "Elev": "ELEVATION"
+      },
+      "thumbnail": {
+        "center": [
+          -75.217,
+          40.0495
+        ],
+        "zoom": 17
+      }
+    },
     "traffic_calming_devices": {
       "service": "traffic_calming_devices",
       "kind": "layer",

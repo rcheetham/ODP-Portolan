@@ -775,6 +775,12 @@
       "href": "./topographic_contours_10ft/collection.json",
       "type": "application/json",
       "title": "Topographic Contours - 10 ft"
+    },
+    {
+      "rel": "child",
+      "href": "./topographic_contours_1ft/collection.json",
+      "type": "application/json",
+      "title": "Topographic Contours - 1 ft"
     }
   ],
   "updated": "2026-12-30T16:22:15Z"
