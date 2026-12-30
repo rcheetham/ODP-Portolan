@@ -5,7 +5,8 @@
   "stac_extensions": [
     "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
   ],
   "title": "Digital Elevation Model (DEM)",
   "description": "The elevation of the ground in Philadelphia, in feet, from LiDAR. There is one raster for each survey year: 2008, 2010, 2015, 2018, 2022 and 2025. The pixels are 3 to 5 feet square.\n\nSource: [Digital Elevation Model](https://opendataphilly.org/datasets/digital-elevation-model-dem/) on OpenDataPhilly.\n\nOne Cloud Optimized GeoTIFF per year, at `https://data.source.coop/opendataphilly/odp-portolan/environment/digital_elevation_model/year=<YYYY>/digital_elevation_model.tif`.",
@@ -34,18 +35,18 @@
     "spatial": {
       "bbox": [
         [
-          -75.2803,
-          39.867,
-          -74.9558,
-          40.138
+          -75.340487825,
+          39.808698686,
+          -74.9395674915,
+          40.1587851569
         ]
       ]
     },
     "temporal": {
       "interval": [
         [
-          null,
-          null
+          "2008-04-01T00:00:00Z",
+          "2025-05-01T00:00:00Z"
         ]
       ]
     }
@@ -91,6 +92,42 @@
       "href": "https://opendataphilly.org/datasets/digital-elevation-model-dem/",
       "type": "text/html",
       "title": "Original source"
+    },
+    {
+      "rel": "item",
+      "href": "./year=2008/digital_elevation_model-2008.json",
+      "type": "application/geo+json",
+      "title": "Digital Elevation Model (DEM), 2008"
+    },
+    {
+      "rel": "item",
+      "href": "./year=2010/digital_elevation_model-2010.json",
+      "type": "application/geo+json",
+      "title": "Digital Elevation Model (DEM), 2010"
+    },
+    {
+      "rel": "item",
+      "href": "./year=2015/digital_elevation_model-2015.json",
+      "type": "application/geo+json",
+      "title": "Digital Elevation Model (DEM), 2015"
+    },
+    {
+      "rel": "item",
+      "href": "./year=2018/digital_elevation_model-2018.json",
+      "type": "application/geo+json",
+      "title": "Digital Elevation Model (DEM), 2018"
+    },
+    {
+      "rel": "item",
+      "href": "./year=2022/digital_elevation_model-2022.json",
+      "type": "application/geo+json",
+      "title": "Digital Elevation Model (DEM), 2022"
+    },
+    {
+      "rel": "item",
+      "href": "./year=2025/digital_elevation_model-2025.json",
+      "type": "application/geo+json",
+      "title": "Digital Elevation Model (DEM), 2025"
     }
   ],
   "assets": {
@@ -100,6 +137,16 @@
       "roles": [
         "documentation"
       ]
+    },
+    "thumbnail": {
+      "href": "./digital_elevation_model.thumb.png",
+      "type": "image/png",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 345043,
+      "file:checksum": "1220b2637bfe59663cb639c99b85c26d9b8218e3ce22e17030af21dcad9605edcd26",
+      "title": "Digital Elevation Model (DEM) thumbnail"
     }
   },
   "item_assets": {
@@ -111,5 +158,10 @@
       ],
       "nodata": -32767
     }
-  }
+  },
+  "version": "2026-12-30",
+  "updated": "2026-12-30T22:44:16Z",
+  "odp:source_updated": "2026-10-29T16:04:00Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/digital-elevation-model-dem/"
 }
