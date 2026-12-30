@@ -701,8 +701,9 @@ def extract(collection: str, out: Path, sources: dict | None = None,
                 make_cog(entry["files"][year]["url"], Path(tmp), out, entry)
                 return ExtractResult(0, 0, 0, multihash(out))
             if entry["kind"] == "layer":
-                raw = Path(tmp) / "raw.parquet"
-                download_year(entry, year, Path(tmp), raw)
+                points, raw = Path(tmp) / "points.parquet", Path(tmp) / "raw.parquet"
+                download_year(entry, year, Path(tmp), points)
+                run([tool("gpio"), "add", "bbox", str(points), str(raw)])  # as every other layer has
                 repaired, nulls, emptied = repair_geometries(raw, entry.get("envelope"))
                 hilbert_sort(raw, out)
                 return ExtractResult(row_count(out), repaired, nulls, content_hash(out), emptied)

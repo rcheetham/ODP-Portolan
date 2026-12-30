@@ -82,6 +82,8 @@ _SDP = "Deferred. Each school year has several tables"
 EXCLUDED = {
     "business-technical-support-resources": "Broken source. The Carto table fails and its data is missing",
     "parking-violations": "Broken source. The Carto table fails and its data is missing",
+    "covid-cumulative-historical-snapshots": "No clear demand, and the publisher no longer updates it. It has "
+                                             "more than 1,000 daily snapshots for each of 15 datasets",
     "fema-flood-hazard-zone-layer": "Broken source. The statewide PASDA layer returns an error, and "
                                     "the county ZIPs hold about 17 shapefiles each",
     "historic-maps": "No source files. The maps are tile services with export off, and no original scan "

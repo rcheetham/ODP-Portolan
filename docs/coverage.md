@@ -26,7 +26,7 @@ own route. A dataset is counted under its first category.
 | Arts / Culture / History | 19 | 6 | 0 | 0 | 0 | 0 | 0 | 13 |
 | Boundaries | 36 | 23 | 0 | 0 | 0 | 0 | 12 | 1 |
 | Budget / Finance | 13 | 13 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Economy | 58 | 53 | 0 | 0 | 1 | 0 | 2 | 2 |
+| Economy | 58 | 53 | 0 | 0 | 0 | 0 | 3 | 2 |
 | Education | 24 | 11 | 0 | 0 | 0 | 0 | 10 | 3 |
 | Elections / Politics | 17 | 12 | 0 | 0 | 2 | 0 | 0 | 3 |
 | Environment | 79 | 68 | 0 | 0 | 3 | 0 | 3 | 5 |
@@ -37,7 +37,7 @@ own route. A dataset is counted under its first category.
 | Public Safety | 45 | 28 | 0 | 0 | 1 | 0 | 11 | 5 |
 | Real Estate / Land Records | 13 | 6 | 0 | 0 | 0 | 0 | 1 | 6 |
 | Transportation | 63 | 38 | 0 | 0 | 1 | 0 | 3 | 21 |
-| **All** | **474** | **351** | **0** | **0** | **8** | **0** | **49** | **66** |
+| **All** | **474** | **351** | **0** | **0** | **7** | **0** | **50** | **66** |
 
 ## Excluded data
 
@@ -48,6 +48,7 @@ data file or service to mirror.
 
 | Category | Dataset | Publisher | Reason | Record updated |
 |---|---|---|---|---|
+| Economy | [COVID Cumulative Historical Snapshots](https://opendataphilly.org/datasets/covid-cumulative-historical-snapshots/) | Ambient Point | No clear demand, and the publisher no longer updates it. It has more than 1,000 daily snapshots for each of 15 datasets | 2026-12-15 |
 | Boundaries | [Chester County Building Footprints 2015](https://opendataphilly.org/datasets/chester-cty-buildingfootprints2015/) | Chester County GIS | On hold until we contact the publisher about the mirror | 2026-12-22 |
 | Boundaries | [Chester County County Boundary](https://opendataphilly.org/datasets/chester-cty-county-boundary/) | Chester County GIS | On hold until we contact the publisher about the mirror | 2026-12-22 |
 | Boundaries | [Chester County District Court Locations](https://opendataphilly.org/datasets/chester-cty-district-court-locations/) | Chester County GIS | On hold until we contact the publisher about the mirror | 2026-12-22 |
@@ -110,7 +111,6 @@ No dataset has this route now.
 
 | Category | Dataset | Publisher | Source | Record updated |
 |---|---|---|---|---|
-| Economy | [COVID Cumulative Historical Snapshots](https://opendataphilly.org/datasets/covid-cumulative-historical-snapshots/) | Ambient Point | CSV | 2026-12-15 |
 | Elections / Politics | [Civus: Philadelphia Public Record](https://opendataphilly.org/datasets/civus-philadelphia-public-record/) | Civus | JSON | 2026-12-16 |
 | Elections / Politics | [Philadelphia Code and Home Rule Charter](https://opendataphilly.org/datasets/philadelphia-code-and-home-rule-charter/) | City of Philadelphia | TXT | 2026-12-13 |
 | Environment | [Digital Elevation Model (DEM)](https://opendataphilly.org/datasets/digital-elevation-model-dem/) | City of Philadelphia | GDB | 2026-12-17 |
