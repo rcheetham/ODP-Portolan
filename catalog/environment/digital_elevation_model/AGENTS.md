@@ -48,7 +48,8 @@ nodata.
 
 - The heights of `2008` to `2022` are above the North American Vertical Datum of 1988 (NAVD88), by the source
   files or their metadata. The source of `2025` does not name a datum. Its heights agree with the other years.
-- The City collected the LiDAR of every year in April. The Items give the whole month as the date.
+- The LiDAR of `2022` was collected on March 29, 2022, by the surveyor's report. The LiDAR of the other years was
+  collected in April. Their Items give the whole month as the date.
 - Parts of the Delaware River and of other water are exactly `0` in `2008`. Later years have the height of the water
   surface there. The lowest places of `2008` are also higher than in the other years. Do not use `2008` for
   a change on water or in a deep pit.

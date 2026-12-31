@@ -1290,8 +1290,8 @@
           "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2022/Products/Philadelphia_dem_3ft_2022.zip",
           "stream": "Philadelphia_dem_3ft_2022.tif",
           "crs": "EPSG:6565",
-          "start": "2022-04-01T00:00:00Z",
-          "end": "2022-05-01T00:00:00Z"
+          "start": "2022-03-29T04:00:00Z",
+          "end": "2022-03-30T04:00:00Z"
         },
         "2018": {
           "url": "https://www.pasda.psu.edu/download/phillyLiDAR/LAS2018/Philly_DEM_2018.zip",
