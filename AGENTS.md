@@ -18,8 +18,8 @@ The refresh workflow is the only tool that writes data to the bucket. See
 [docs/refresh.md](docs/refresh.md).
 
 There is one exception, the collection `lidar_point_cloud`. A PC converts the
-LAS files once and uploads the result with `tools/upload_data.py`, because the files are
-too large for the workflow. Its entry in `tools/sources.json` has
+LAS files once and uploads the result with `tools/lidar/upload.py`, because the
+files are too large for the workflow. Its entry in `tools/sources.json` has
 `"mode": "once"`, so the refresh skips it. See
 [docs/refresh.md](docs/refresh.md#the-lidar-collection).
 

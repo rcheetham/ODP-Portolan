@@ -274,9 +274,9 @@ survey does not change. The scripts in `tools/lidar/` run on a PC:
 
 1. Build the image from `tools/lidar/Dockerfile`.
 2. Run `queue.sh` in a container with the years. For each year, `convert.py` writes one COPC file per map tile and compares every point with the source. `merge.py` joins the tiles into one COPC file and reads it again. Then the script deletes the tiles.
-3. Run `collection.py` on the PC. It writes the STAC Item of the year and stages the file.
-4. Sign in with `source-coop auth login`. Run `tools/upload_data.py --confirm` with `PUBLISH_DATA_DIR` set to the staging folder.
-5. Run `verify_upload.py`. It compares the checksum of the bucket with the local file. Do this before you delete the local file.
+3. Compare each class with the ground height near it. If a class holds false returns, run `clean.py` in the container. It moves these points to the lower levels, so they do not hide the city in a view from far away.
+4. Run `collection.py` on the PC. It writes the STAC Item of the year and stages the file.
+5. Sign in with `source-coop auth login`. Run `tools/lidar/upload.py` with the staging folder. It continues an upload that stopped. It prints `VERIFIED` when the checksum of the bucket equals the local file. Do not delete the local file before that.
 6. Commit the collection and push. The publish workflow uploads the metadata.
 
 ## Dates in the metadata

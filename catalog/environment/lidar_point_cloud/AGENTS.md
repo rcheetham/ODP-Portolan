@@ -60,6 +60,15 @@ the survey, the outline of the points, the projection in `proj:code`, and the nu
 - `gps_time` is the second of the GPS week, not a date. It is `0` for the points near City Hall.
 - A few points have a damaged class. Use only the classes that are named here.
 
+### 2010
+
+- Class `1` is not classified. It holds the buildings and the trees. Class `7` is noise.
+- Class `10` is a bridge deck or an elevated road, such as the deck of the Benjamin Franklin Bridge. In 2008 the same
+  number means false returns.
+- Class `13` is mostly false returns far above the city. Leave them out.
+- `gps_time` is the second of the GPS week, not a date. The source does not name the days of the flights.
+- One map tile has a few points in class `6`. Do not use this class to find buildings.
+
 ### 2015
 
 - Class `1` is not classified and `7` is noise. No class stands for buildings or plants.

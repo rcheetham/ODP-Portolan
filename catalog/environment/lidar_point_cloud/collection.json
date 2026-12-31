@@ -37,8 +37,8 @@
         [
           -75.3230389,
           39.8159456,
-          -74.9499014,
-          40.1479787
+          -74.9413704,
+          40.1544572
         ]
       ]
     },
@@ -101,6 +101,12 @@
     },
     {
       "rel": "item",
+      "href": "./year=2010/lidar_point_cloud-2010.json",
+      "type": "application/geo+json",
+      "title": "LiDAR Point Cloud, 2010"
+    },
+    {
+      "rel": "item",
       "href": "./year=2015/lidar_point_cloud-2015.json",
       "type": "application/geo+json",
       "title": "LiDAR Point Cloud, 2015"
@@ -135,7 +141,7 @@
     }
   },
   "version": "2026-12-31",
-  "updated": "2026-12-31T07:43:29Z",
+  "updated": "2026-12-31T11:57:17Z",
   "odp:source_updated": "2016-05-06T17:18:13Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/lidar-las-data/"

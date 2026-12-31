@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import hashlib
 import sys
+import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -76,19 +77,18 @@ def send(s3, path: Path, bucket: str, key: str, replace: bool) -> None:
         if not replace:
             raise SystemExit(f"{key} is in the bucket and is different. It is not replaced")
 
+    # Source Cooperative cannot list the parts of an upload, so a local note keeps them.
+    # The first line is the upload. Each other line is a part that the server confirmed.
     done: dict[int, str] = {}
-    if note.exists():
-        ident = note.read_text().strip()
-        try:
-            for page in s3.get_paginator("list_parts").paginate(Bucket=bucket, Key=key, UploadId=ident):
-                done.update({p["PartNumber"]: p["ETag"].strip('"') for p in page.get("Parts", [])})
-        except Exception as exc:  # noqa: BLE001 - the server forgot the upload, so start again
-            print(f"  cannot continue the upload: {str(exc)[-120:]}", flush=True)
-            note.unlink()
-    if not note.exists():
+    lines = note.read_text().splitlines() if note.exists() else []
+    if lines:
+        ident = lines[0]
+        done = {int(n): value for n, value in (x.split() for x in lines[1:] if len(x.split()) == 2)}
+    else:
         ident = patient(lambda: s3.create_multipart_upload(
             Bucket=bucket, Key=key, ContentType=content_type_for(path)), "start")["UploadId"]
-        note.write_text(ident)
+        note.write_text(ident + "\n")
+    lock = threading.Lock()
     print(f"{key}: {size / 1e9:.1f} GB, {count} parts, {len(done)} already there", flush=True)
     start, sent = time.time(), [0]
 
@@ -104,13 +104,20 @@ def send(s3, path: Path, bucket: str, key: str, replace: bool) -> None:
                 raise OSError("the server has other bytes")
 
         patient(put, f"part {n}")
+        with lock, note.open("a") as f:
+            f.write(f"{n} {want}\n")
         sent[0] += len(data)
         if n % 50 == 0:
             print(f"  part {n}/{count}, {sent[0] * 8 / 1e6 / (time.time() - start):.0f} Mbps", flush=True)
         return want
 
-    with ThreadPoolExecutor(WORKERS) as pool:
-        sums = list(pool.map(one, range(1, count + 1)))
+    try:
+        with ThreadPoolExecutor(WORKERS) as pool:
+            sums = list(pool.map(one, range(1, count + 1)))
+    except s3.exceptions.ClientError as exc:
+        if exc.response["Error"]["Code"] == "NoSuchUpload":
+            note.unlink()  # the server forgot the upload, so the next run starts again
+        raise
     parts = {"Parts": [{"PartNumber": n, "ETag": f'"{s}"'} for n, s in enumerate(sums, 1)]}
     for attempt in range(TRIES):
         try:
