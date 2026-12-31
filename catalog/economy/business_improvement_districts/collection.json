@@ -37,10 +37,10 @@
     "spatial": {
       "bbox": [
         [
-          -75.2527106561,
+          -75.2527106556,
           39.8980249144,
           -75.0332683841,
-          40.0815216587
+          40.0815216586
         ]
       ]
     },
@@ -48,7 +48,7 @@
       "interval": [
         [
           "2025-10-14T19:55:57Z",
-          "2025-10-14T19:55:57Z"
+          "2026-12-30T23:36:58Z"
         ]
       ]
     }
@@ -118,16 +118,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-18",
-      "created": "2026-12-18T15:45:53Z",
-      "odp:source_updated": "2025-10-14T19:55:57Z",
+      "version": "2026-12-31",
+      "created": "2026-12-31T15:30:23Z",
+      "odp:source_updated": "2026-12-30T23:36:58Z",
       "table:row_count": 17,
-      "odp:content_hash": "186442903609277123826:17",
+      "odp:content_hash": "v2:165323511083502329927:17",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 0,
       "odp:emptied_geometries": 0,
-      "file:size": 152312,
-      "file:checksum": "1220bb649be6bab3c732140fc98de85d9ea30e31f5a94cf46747f44af8b940d9697e"
+      "file:size": 153916,
+      "file:checksum": "1220aefca4fbad7fafc93a70ee96b660d9e7af91cc20d778df34e9145e50ad0841b7"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -145,8 +145,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 102335,
-      "file:checksum": "122040f10e580305488e4327ba397aca4e0091978765018ddb8ca05fb1103b81e78a"
+      "file:size": 103433,
+      "file:checksum": "1220c6fdac900852c1266c96750a5d829421ddb7fa423fe91b89e60f659bad706db8"
     },
     "documentation": {
       "href": "./README.md",
@@ -164,15 +164,33 @@
       "file:size": 192016,
       "file:checksum": "122073c55de58d56f56290974b43f8bdf2228f0c2d68c01cc1e9b419dec0b5c9c590",
       "title": "Business Improvement Districts (BID) thumbnail"
+    },
+    "version-2026-12-18": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/economy/business_improvement_districts/versions/2026-12-18.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "business_improvement_districts as extracted on 2026-12-18",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-18",
+      "created": "2026-12-18T15:45:53Z",
+      "odp:source_updated": "2025-10-14T19:55:57Z",
+      "table:row_count": 17,
+      "odp:content_hash": "186442903609277123826:17",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 152312,
+      "file:checksum": "1220bb649be6bab3c732140fc98de85d9ea30e31f5a94cf46747f44af8b940d9697e"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "business_improvement_districts"
   ],
-  "version": "2026-12-18",
-  "updated": "2026-12-18T15:45:53Z",
-  "odp:source_updated": "2025-10-14T19:55:57Z",
+  "version": "2026-12-31",
+  "updated": "2026-12-31T15:30:23Z",
+  "odp:source_updated": "2026-12-30T23:36:58Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/business-improvement-districts/",
   "table:columns": [

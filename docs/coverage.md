@@ -29,7 +29,7 @@ own route. A dataset is counted under its first category.
 | Economy | 58 | 53 | 0 | 0 | 0 | 0 | 3 | 2 |
 | Education | 24 | 11 | 0 | 0 | 0 | 0 | 10 | 3 |
 | Elections / Politics | 17 | 12 | 0 | 0 | 2 | 0 | 0 | 3 |
-| Environment | 79 | 70 | 0 | 0 | 1 | 0 | 3 | 5 |
+| Environment | 79 | 71 | 0 | 0 | 0 | 0 | 3 | 5 |
 | Food | 3 | 2 | 0 | 0 | 0 | 0 | 0 | 1 |
 | Health / Human Services | 54 | 50 | 0 | 0 | 0 | 0 | 0 | 4 |
 | Parks / Recreation | 13 | 10 | 0 | 0 | 0 | 0 | 2 | 1 |
@@ -37,13 +37,13 @@ own route. A dataset is counted under its first category.
 | Public Safety | 45 | 28 | 0 | 0 | 1 | 0 | 11 | 5 |
 | Real Estate / Land Records | 13 | 6 | 0 | 0 | 0 | 0 | 1 | 6 |
 | Transportation | 63 | 38 | 0 | 0 | 1 | 0 | 3 | 21 |
-| **All** | **474** | **353** | **0** | **0** | **5** | **0** | **50** | **66** |
+| **All** | **474** | **354** | **0** | **0** | **4** | **0** | **50** | **66** |
 
 ## Excluded data
 
 These datasets have data, but the mirror does not hold them now. A decision excludes
-each one, for the reason given. `EXCLUDED` and `EXCLUDED_PUBLISHERS` in
-`tools/coverage.py` hold the list. The `none` route is different. Its datasets have no
+each one, for the reason given. `EXCLUDED`, `EXCLUDED_PUBLISHERS` and `EXCLUDED_PREFIXES`
+in `tools/coverage.py` hold the list. The `none` route is different. Its datasets have no
 data file or service to mirror.
 
 | Category | Dataset | Publisher | Reason | Record updated |
@@ -113,7 +113,6 @@ No dataset has this route now.
 |---|---|---|---|---|
 | Elections / Politics | [Civus: Philadelphia Public Record](https://opendataphilly.org/datasets/civus-philadelphia-public-record/) | Civus | JSON | 2026-12-16 |
 | Elections / Politics | [Philadelphia Code and Home Rule Charter](https://opendataphilly.org/datasets/philadelphia-code-and-home-rule-charter/) | City of Philadelphia | TXT | 2026-12-13 |
-| Environment | [LiDAR-LAS data](https://opendataphilly.org/datasets/lidar-las-data/) | City of Philadelphia | GDB | 2026-12-17 |
 | Public Safety | [2020 Census to Police District Crosswalk](https://opendataphilly.org/datasets/2020-census-police-district-crosswalk/) | Villanova University | CSV | 2026-12-12 |
 | Transportation | [Philadelphia Crash Points](https://opendataphilly.org/datasets/philadelphia-crash-points/) | Azavea | CSV, GEOJSON | 2026-12-17 |
 

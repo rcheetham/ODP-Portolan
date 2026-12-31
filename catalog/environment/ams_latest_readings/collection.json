@@ -53,7 +53,7 @@
       "interval": [
         [
           "2026-12-18T15:37:38Z",
-          "2026-12-30T14:32:27Z"
+          "2026-12-31T14:42:57Z"
         ]
       ]
     }
@@ -123,16 +123,16 @@
       "roles": [
         "data"
       ],
-      "version": "2026-12-30",
-      "created": "2026-12-30T14:56:05Z",
-      "odp:source_updated": "2026-12-30T14:32:27Z",
+      "version": "2026-12-31",
+      "created": "2026-12-31T15:30:23Z",
+      "odp:source_updated": "2026-12-31T14:42:57Z",
       "table:row_count": 8,
-      "odp:content_hash": "v2:77709540810082488624:8",
+      "odp:content_hash": "v2:71752651208548566080:8",
       "odp:repaired_geometries": 0,
       "odp:null_geometries": 0,
       "odp:emptied_geometries": 0,
-      "file:size": 4265,
-      "file:checksum": "12204e3b38df105a5752d5b2ff0cdfbec90a458226a52eb3aba414f779b332293ae8"
+      "file:size": 4269,
+      "file:checksum": "12203c3c5d9e352d48e7165158d4a5c97c8dc522ea8580acbc6422a7f7ce109c1b24"
     },
     "styles/default": {
       "href": "./styles/default.json",
@@ -150,8 +150,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 4554,
-      "file:checksum": "1220da6976137e47226efd47fe940697328f99e286afda30d85f9cd3e40a4c107cfd"
+      "file:size": 4578,
+      "file:checksum": "12204a6b99e6fad394c38b9f02cfcc0b4a811bea9ad4c72596fbb7ac82930877b0e9"
     },
     "documentation": {
       "href": "./README.md",
@@ -277,15 +277,33 @@
       "odp:emptied_geometries": 0,
       "file:size": 4166,
       "file:checksum": "122037e4602ddd8941bd9a28de02749b54a728e4754451068e45d54bb1b0a603c560"
+    },
+    "version-2026-12-30": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/environment/ams_latest_readings/versions/2026-12-30.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "ams_latest_readings as extracted on 2026-12-30",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-30",
+      "created": "2026-12-30T14:56:05Z",
+      "odp:source_updated": "2026-12-30T14:32:27Z",
+      "table:row_count": 8,
+      "odp:content_hash": "v2:77709540810082488624:8",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 0,
+      "odp:emptied_geometries": 0,
+      "file:size": 4265,
+      "file:checksum": "12204e3b38df105a5752d5b2ff0cdfbec90a458226a52eb3aba414f779b332293ae8"
     }
   },
   "table:primary_geometry": "geometry",
   "pmtiles:layers": [
     "ams_latest_readings"
   ],
-  "version": "2026-12-30",
-  "updated": "2026-12-30T14:56:05Z",
-  "odp:source_updated": "2026-12-30T14:32:27Z",
+  "version": "2026-12-31",
+  "updated": "2026-12-31T15:30:23Z",
+  "odp:source_updated": "2026-12-31T14:42:57Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/ams-latest-air-quality-sensor-readings/",
   "table:columns": [

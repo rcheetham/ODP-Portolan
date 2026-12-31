@@ -270,7 +270,7 @@
     "source_updated": "2026-12-27T14:30:10Z"
   },
   "li_permits": {
-    "checked": "2026-12-24T14:42:23Z",
+    "checked": "2026-12-31T15:30:23Z",
     "years": {}
   },
   "li_violations": {
@@ -325,6 +325,14 @@
     "checked": "2026-12-28T17:33:53Z",
     "source_updated": "2026-12-28T17:38:00Z"
   },
+  "osm_businesses_no_website": {
+    "checked": "2026-12-31T15:30:23Z",
+    "source_updated": "2026-12-31T07:11:09Z"
+  },
+  "osm_restaurants": {
+    "checked": "2026-12-31T15:30:23Z",
+    "source_updated": "2026-12-31T07:09:42Z"
+  },
   "pa_at_grade_intersections": {
     "checked": "2026-12-30T14:56:05Z",
     "source_updated": "2026-12-30T14:57:57Z"
@@ -332,6 +340,10 @@
   "pa_bridges": {
     "checked": "2026-12-30T14:56:05Z",
     "source_updated": "2026-12-30T15:01:12Z"
+  },
+  "pa_drain_pipes": {
+    "checked": "2026-12-31T15:30:23Z",
+    "source_updated": "2026-12-31T15:54:55Z"
   },
   "pa_interstate_mile_markers": {
     "checked": "2026-12-30T14:56:05Z",
@@ -410,24 +422,24 @@
     "source_updated": "2026-12-28T17:38:45Z"
   },
   "polling_places": {
-    "checked": "2026-12-24T14:42:23Z",
-    "source_updated": "2026-12-24T15:13:57Z"
+    "checked": "2026-12-31T15:30:23Z",
+    "source_updated": "2026-12-31T16:10:21Z"
   },
   "ppd_car_ped_stops": {
     "checked": "2026-12-27T14:17:40Z",
     "years": {}
   },
   "ppd_complainant_demographics": {
-    "checked": "2026-12-24T14:42:23Z",
-    "source_updated": "2026-12-24T15:14:08Z"
+    "checked": "2026-12-31T15:30:23Z",
+    "source_updated": "2026-12-31T16:10:28Z"
   },
   "ppd_complaint_disciplines": {
-    "checked": "2026-12-24T14:42:23Z",
-    "source_updated": "2026-12-24T15:14:10Z"
+    "checked": "2026-12-31T15:30:23Z",
+    "source_updated": "2026-12-31T16:10:30Z"
   },
   "ppd_complaints_history": {
-    "checked": "2026-12-24T14:42:23Z",
-    "source_updated": "2026-12-24T15:14:14Z"
+    "checked": "2026-12-31T15:30:23Z",
+    "source_updated": "2026-12-31T16:10:33Z"
   },
   "ppr_adult_exercise_equipment": {
     "checked": "2026-12-28T17:33:53Z",
@@ -446,8 +458,11 @@
     "source_updated": "2026-12-28T17:39:13Z"
   },
   "real_estate_transfers": {
-    "checked": "2026-12-24T14:42:23Z",
-    "years": {}
+    "checked": "2026-12-31T15:30:23Z",
+    "years": {
+      "2025": "2026-12-31T15:30:23Z",
+      "2026": "2026-12-31T15:30:23Z"
+    }
   },
   "recyclebank_participation": {
     "checked": "2026-12-28T17:33:53Z",
@@ -550,6 +565,14 @@
   "valet_parking_locations": {
     "checked": "2026-12-28T17:33:53Z",
     "source_updated": "2026-12-28T17:40:56Z"
+  },
+  "zoning_basedistricts": {
+    "checked": "2026-12-31T15:30:23Z",
+    "source_updated": "2026-12-31T11:22:59Z"
+  },
+  "zoning_overlays": {
+    "checked": "2026-12-31T15:30:23Z",
+    "source_updated": "2026-12-31T11:22:33Z"
   },
   "zoning_rco": {
     "checked": "2026-12-26T14:00:37Z",
