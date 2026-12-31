@@ -7,8 +7,8 @@ route, the first that applies:
 
 - ``mirrored``: its page, ArcGIS service or Carto table is in tools/sources.json,
   or ``MERGED`` names the collections that hold it
-- ``excluded``: the dataset or its publisher is in ``EXCLUDED`` or
-  ``EXCLUDED_PUBLISHERS``, with the reason. It has data, but we do not mirror it now
+- ``excluded``: the dataset, its publisher or its prefix is in ``EXCLUDED``,
+  ``EXCLUDED_PUBLISHERS`` or ``EXCLUDED_PREFIXES``, with the reason. It has data, but we do not mirror it now
 - ``arcgis``: a resource is an ArcGIS FeatureServer or MapServer layer, or an
   ArcGIS Hub download of one
 - ``carto``: a resource is a phl.carto.com SQL query
@@ -105,6 +105,10 @@ EXCLUDED = {
 EXCLUDED_PUBLISHERS = {
     "Chester County GIS": "On hold until we contact the publisher about the mirror",
 }
+# The same, for each dataset whose slug starts with a prefix: prefix -> reason.
+EXCLUDED_PREFIXES = {
+    "montco-": "On hold until Montgomery County answers us about the mirror",
+}
 # Datasets that hold a second kind of data: slug -> (route, what). The dataset
 # keeps its own route and is also listed under this one.
 ALSO = {"aerial-photography": ("raster", "aerial imagery; the Tile_Index layers are its vector index")}
@@ -151,7 +155,8 @@ def route(record: dict, pages: set, services: set, tables: set) -> tuple[str, st
     if (PAGE.format(record["slug"]) in pages or services & set(arcgis)
             or tables & set(carto)):
         return "mirrored", ""
-    reason = EXCLUDED.get(record["slug"]) or EXCLUDED_PUBLISHERS.get(str(record.get("organization")).strip())
+    reason = (EXCLUDED.get(record["slug"]) or EXCLUDED_PUBLISHERS.get(str(record.get("organization")).strip())
+              or next((why for p, why in EXCLUDED_PREFIXES.items() if record["slug"].startswith(p)), None))
     if reason:
         return "excluded", reason
     if arcgis or hub:
@@ -237,8 +242,8 @@ def main() -> int:
 
     lines += ["", "## Excluded data", "",
               "These datasets have data, but the mirror does not hold them now. A decision excludes",
-              "each one, for the reason given. `EXCLUDED` and `EXCLUDED_PUBLISHERS` in",
-              "`tools/coverage.py` hold the list. The `none` route is different. Its datasets have no",
+              "each one, for the reason given. `EXCLUDED`, `EXCLUDED_PUBLISHERS` and `EXCLUDED_PREFIXES`",
+              "in `tools/coverage.py` hold the list. The `none` route is different. Its datasets have no",
               "data file or service to mirror.", "",
               "| Category | Dataset | Publisher | Reason | Record updated |", "|---|---|---|---|---|"]
     lines += [f"| {r['category']} | [{r['title']}]({PAGE.format(r['slug'])}) | {r['org']} "
