@@ -633,7 +633,8 @@ def main() -> int:
     sources = arcgis.load_sources()
     ctx = Context(config, sources, datetime.now(timezone.utc))
     ctx.force = args.force
-    names = sorted(sources["collections"])
+    # A "once" collection was built by hand from a source that does not change.
+    names = sorted(n for n, e in sources["collections"].items() if e.get("mode") != "once")
     if args.only:
         names = [n.strip() for n in args.only.split(",")]
         unknown = set(names) - set(sources["collections"])

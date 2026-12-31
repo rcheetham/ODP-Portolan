@@ -793,7 +793,13 @@
       "href": "./digital_elevation_model/collection.json",
       "type": "application/json",
       "title": "Digital Elevation Model (DEM)"
+    },
+    {
+      "rel": "child",
+      "href": "./lidar_point_cloud/collection.json",
+      "type": "application/json",
+      "title": "LiDAR Point Cloud"
     }
   ],
-  "updated": "2026-12-30T22:44:16Z"
+  "updated": "2026-12-31T07:43:29Z"
 }

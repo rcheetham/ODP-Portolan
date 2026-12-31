@@ -76,7 +76,7 @@ CONTENT_TYPES = {
     ".svg": "image/svg+xml",
     ".tif": "image/tiff; application=geotiff",
     ".tiff": "image/tiff; application=geotiff",
-    ".laz": "application/vnd.laszip",
+    ".laz": "application/vnd.laszip+copc",  # every .laz file in this catalog is COPC
     ".zip": "application/zip",
     ".xml": "application/xml",
     ".yaml": "application/yaml",

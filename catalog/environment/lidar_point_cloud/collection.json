@@ -1,0 +1,142 @@
+{
+  "type": "Collection",
+  "id": "lidar_point_cloud",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
+  ],
+  "title": "LiDAR Point Cloud",
+  "description": "LiDAR points of Philadelphia, as one Cloud Optimized Point Cloud (COPC) file per survey year. Each point has a position, a height in feet, and a class such as ground. The survey years are 2008, 2010, 2015, 2018, 2022 and 2025. They are added one at a time.\n\nSource: [LiDAR Point Cloud](https://opendataphilly.org/datasets/lidar-las-data/) on OpenDataPhilly.\n\nOne file per year, at `https://data.source.coop/opendataphilly/odp-portolan/environment/lidar_point_cloud/year=<YYYY>/lidar_point_cloud.copc.laz`.",
+  "keywords": [
+    "Environment"
+  ],
+  "license": "other",
+  "providers": [
+    {
+      "name": "City of Philadelphia",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.phila.gov/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -75.3230389,
+          39.8159456,
+          -74.9499014,
+          40.1479787
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2008-04-01T00:00:00Z",
+          "2015-04-26T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "OpenDataPhilly in Portolan"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Environment"
+    },
+    {
+      "rel": "license",
+      "href": "https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/",
+      "title": "City of Philadelphia terms of use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent/LLM usage guide"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.pasda.psu.edu/download/phillyLiDAR/",
+      "type": "text/html",
+      "title": "Source LAS files"
+    },
+    {
+      "rel": "via",
+      "href": "https://opendataphilly.org/datasets/lidar-las-data/",
+      "type": "text/html",
+      "title": "Original source"
+    },
+    {
+      "rel": "item",
+      "href": "./year=2008/lidar_point_cloud-2008.json",
+      "type": "application/geo+json",
+      "title": "LiDAR Point Cloud, 2008"
+    },
+    {
+      "rel": "item",
+      "href": "./year=2015/lidar_point_cloud-2015.json",
+      "type": "application/geo+json",
+      "title": "LiDAR Point Cloud, 2015"
+    }
+  ],
+  "assets": {
+    "documentation": {
+      "href": "./README.md",
+      "type": "text/markdown",
+      "roles": [
+        "documentation"
+      ]
+    },
+    "thumbnail": {
+      "href": "./lidar_point_cloud.thumb.png",
+      "type": "image/png",
+      "roles": [
+        "thumbnail"
+      ],
+      "title": "LiDAR Point Cloud thumbnail",
+      "file:size": 1675777,
+      "file:checksum": "1220436cdcbe8bbbcff699263a704578e75ebde4f644419f358926c8f45098450bad"
+    }
+  },
+  "item_assets": {
+    "data": {
+      "type": "application/vnd.laszip+copc",
+      "title": "LiDAR Point Cloud",
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "version": "2026-12-31",
+  "updated": "2026-12-31T07:43:29Z",
+  "odp:source_updated": "2016-05-06T17:18:13Z",
+  "odp:update_frequency": "not stated",
+  "odp:update_frequency_source": "https://opendataphilly.org/datasets/lidar-las-data/"
+}

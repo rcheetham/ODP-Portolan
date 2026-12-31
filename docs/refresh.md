@@ -266,6 +266,19 @@ Several pages state no cadence. The version history records the
 real cadence over time. Change a value in `tools/sources.json` when the
 history shows a better one.
 
+## The LiDAR collection
+
+The refresh skips a collection with `"mode": "once"`. `lidar_point_cloud` is the
+only one. The LAS files on PASDA are too large for the workflow, and a finished
+survey does not change. The scripts in `tools/lidar/` run on a PC:
+
+1. Build the image from `tools/lidar/Dockerfile`.
+2. Run `queue.sh` in a container with the years. For each year, `convert.py` writes one COPC file per map tile and compares every point with the source. `merge.py` joins the tiles into one COPC file and reads it again. Then the script deletes the tiles.
+3. Run `collection.py` on the PC. It writes the STAC Item of the year and stages the file.
+4. Sign in with `source-coop auth login`. Run `tools/upload_data.py --confirm` with `PUBLISH_DATA_DIR` set to the staging folder.
+5. Run `verify_upload.py`. It compares the checksum of the bucket with the local file. Do this before you delete the local file.
+6. Commit the collection and push. The publish workflow uploads the metadata.
+
 ## Dates in the metadata
 
 | Field | Where | Meaning |

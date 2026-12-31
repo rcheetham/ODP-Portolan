@@ -2462,6 +2462,53 @@
       "mode": "yearly",
       "date_col": "violationdate"
     },
+    "lidar_point_cloud": {
+      "kind": "pointcloud",
+      "update_frequency": "not stated",
+      "frequency_source": "https://opendataphilly.org/datasets/lidar-las-data/",
+      "min_days": 30,
+      "source": "file",
+      "mode": "once",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/",
+      "files": {
+        "2025": {
+          "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/",
+          "crs": "EPSG:6565",
+          "start": "2025-04-01T00:00:00Z",
+          "end": "2025-05-01T00:00:00Z"
+        },
+        "2022": {
+          "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2022/LAS/Classified_LAS/",
+          "crs": "EPSG:6565",
+          "start": "2022-03-29T04:00:00Z",
+          "end": "2022-03-30T04:00:00Z"
+        },
+        "2018": {
+          "url": "https://www.pasda.psu.edu/download/phillyLiDAR/LAS2018/",
+          "crs": "EPSG:2272",
+          "start": "2018-04-01T00:00:00Z",
+          "end": "2018-05-01T00:00:00Z"
+        },
+        "2015": {
+          "url": "https://www.pasda.psu.edu/download/phillyLiDAR/LAS2015/",
+          "crs": "EPSG:2272",
+          "start": "2015-04-18T00:00:00Z",
+          "end": "2015-04-26T00:00:00Z"
+        },
+        "2010": {
+          "url": "https://www.pasda.psu.edu/download/phillyLiDAR/LAS2010/",
+          "crs": "EPSG:2272",
+          "start": "2010-04-01T00:00:00Z",
+          "end": "2010-05-01T00:00:00Z"
+        },
+        "2008": {
+          "url": "https://www.pasda.psu.edu/download/phillyLiDAR/LAS2008/",
+          "crs": "EPSG:2272",
+          "start": "2008-04-01T00:00:00Z",
+          "end": "2008-05-01T00:00:00Z"
+        }
+      }
+    },
     "litter_index_2007_2014": {
       "service": "Litter_Index_before_2015",
       "kind": "layer",
