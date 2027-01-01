@@ -18,6 +18,8 @@ The scheduled refresh does not touch this collection. The surveys are finished, 
 
 The points come from the LAS files at https://www.pasda.psu.edu/download/phillyLiDAR/. PDAL converted each map tile to COPC, and a check compared every point with its source file. Then the tiles of a year were joined into one COPC file, and a second check compared every point again. The points keep their coordinates in state plane feet. Points far outside the city or its heights were left out, and the Item of the year lists them.
 
+Two years have gaps, because of faults in the source files. In 2008 one map tile is missing. In 2025 eight map tiles are not complete. [AGENTS.md](AGENTS.md) gives their places.
+
 ## License
 
 City of Philadelphia publishes this data under its [terms](https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/).

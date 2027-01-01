@@ -19,6 +19,7 @@ import argparse
 import hashlib
 import json
 import shutil
+import struct
 import subprocess
 import tempfile
 import threading
@@ -102,7 +103,22 @@ def fetch(url: str, out: Path, size: int) -> None:
     raise RuntimeError(f"{url}: no complete download")
 
 
-def convert(year: str, tile: dict, out: Path) -> dict:
+def salvage(las: Path) -> int:
+    """Set the point count of a LAS 1.4 file to the points that a cut file still has. Returns the count."""
+    with las.open("r+b") as f:
+        head = f.read(375)
+        start, record = struct.unpack("<I", head[96:100])[0], struct.unpack("<H", head[105:107])[0]
+        if head[24:26] != b"\x01\x04":
+            raise RuntimeError("only LAS 1.4 can be salvaged")
+        count = (las.stat().st_size - start) // record
+        f.truncate(start + count * record)
+        f.seek(235)
+        f.write(struct.pack("<QI", 0, 0))  # the extra records were after the points, so they are lost
+        f.write(struct.pack("<Q", count))
+    return count
+
+
+def convert(year: str, tile: dict, out: Path, short: bool = False) -> dict:
     global used
     name = Path(tile["n"]).stem
     final, facts = out / f"{name}.copc.laz", out / f"{name}.json"
@@ -119,6 +135,9 @@ def convert(year: str, tile: dict, out: Path) -> dict:
             with zipfile.ZipFile(source) as z, z.open(tile["member"]) as i, las.open("wb") as o:
                 shutil.copyfileobj(i, o, 1 << 20)  # the read checks the CRC of the ZIP
             source.unlink()
+        want = tile["pts"]
+        if short and las.stat().st_size < tile["off"] + want * tile["rec"]:
+            want = salvage(las)
         made = work / f"{name}.copc.laz"
         with room:
             room.wait_for(lambda: used + need <= BUDGET)
@@ -133,8 +152,8 @@ def convert(year: str, tile: dict, out: Path) -> dict:
                 used -= need
                 room.notify_all()
         a, b = scan(las), scan(made)
-        if (a["points"], a["digest"]) != (b["points"], b["digest"]) or a["points"] != tile["pts"]:
-            raise RuntimeError(f"the points differ: {a['points']} and {b['points']} of {tile['pts']}")
+        if (a["points"], a["digest"]) != (b["points"], b["digest"]) or a["points"] != want:
+            raise RuntimeError(f"the points differ: {a['points']} and {b['points']} of {want}")
         b["classes"] = a["classes"]
         digest = hashlib.sha256(made.read_bytes()).hexdigest()
         partial = final.with_suffix(".part")
@@ -143,6 +162,8 @@ def convert(year: str, tile: dict, out: Path) -> dict:
         b.update(tile=name, year=year, source=HOST + tile["u"], source_size=tile["size"],
                  size=final.stat().st_size, sha256=digest, crs=CRS[year],
                  seconds=[round(got - start), round(time.time() - got)])
+        if want != tile["pts"]:
+            b["missing"] = tile["pts"] - want  # the source file ends too early
         facts.write_text(json.dumps(b))
     return b
 
@@ -154,6 +175,8 @@ def main() -> int:
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--jobs", type=int, default=3)
     parser.add_argument("--only", nargs="*")
+    parser.add_argument("--salvage", action="store_true",
+                        help="keep the points of a source file that ends too early. Use it only for a known fault")
     args = parser.parse_args()
     out = args.out / f"year={args.year}"
     out.mkdir(parents=True, exist_ok=True)
@@ -164,7 +187,7 @@ def main() -> int:
     print(f"{args.year}: {len(tiles)} tiles, {len(todo)} to do", flush=True)
     failed, start = [], time.time()
     with ThreadPoolExecutor(args.jobs) as pool:
-        jobs = {pool.submit(convert, args.year, t, out): t for t in todo}
+        jobs = {pool.submit(convert, args.year, t, out, args.salvage): t for t in todo}
         for done, job in enumerate(as_completed(jobs), 1):
             name = jobs[job]["n"]
             try:

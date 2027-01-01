@@ -2474,8 +2474,8 @@
         "2025": {
           "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/",
           "crs": "EPSG:6565",
-          "start": "2025-04-01T00:00:00Z",
-          "end": "2025-05-01T00:00:00Z"
+          "start": "2025-04-18T00:00:00Z",
+          "end": "2025-04-19T00:00:00Z"
         },
         "2022": {
           "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2022/LAS/Classified_LAS/",

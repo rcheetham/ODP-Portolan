@@ -89,6 +89,8 @@ def main() -> int:
         tiles = [t for t in tiles if "digest" in t]
         if sum(t["points"] for t in tiles) != facts["points"] + len(facts["outside"]):
             raise SystemExit(f"{year}: the merged file does not have the points of its tiles")
+        # Source files that end too early, with the number of points that are lost.
+        short = [[t["source"].rsplit("/", 1)[1], t["missing"]] for t in tiles if t.get("missing")]
         doc = json.loads(parent.read_text(encoding="utf-8"))
         path = stac.item_path(ctx.catalog, NAME, year)
         if path.exists():
@@ -108,6 +110,7 @@ def main() -> int:
                     "roles": ["data"], "version": ctx.stamp[:10], "created": ctx.stamp,
                     "odp:source_updated": updated, "proj:code": source["crs"],
                     "odp:points_left_out": facts["outside"],
+                    **({"odp:points_missing": short} if short else {}),
                     **stac.file_fields(merged)}},
                 "links": [{"rel": "root", "href": "../../../catalog.json", "type": "application/json"},
                           {"rel": "parent", "href": "../collection.json", "type": "application/json"},

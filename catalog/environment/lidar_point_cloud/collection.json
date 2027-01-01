@@ -35,8 +35,8 @@
     "spatial": {
       "bbox": [
         [
-          -75.3230389,
-          39.8159456,
+          -75.3386513,
+          39.8123004,
           -74.9413704,
           40.1544572
         ]
@@ -46,7 +46,7 @@
       "interval": [
         [
           "2008-04-01T00:00:00Z",
-          "2015-04-26T00:00:00Z"
+          "2025-04-19T00:00:00Z"
         ]
       ]
     }
@@ -110,6 +110,12 @@
       "href": "./year=2015/lidar_point_cloud-2015.json",
       "type": "application/geo+json",
       "title": "LiDAR Point Cloud, 2015"
+    },
+    {
+      "rel": "item",
+      "href": "./year=2025/lidar_point_cloud-2025.json",
+      "type": "application/geo+json",
+      "title": "LiDAR Point Cloud, 2025"
     }
   ],
   "assets": {
@@ -140,9 +146,9 @@
       ]
     }
   },
-  "version": "2026-12-31",
-  "updated": "2026-12-31T11:57:17Z",
-  "odp:source_updated": "2016-05-06T17:18:13Z",
+  "version": "2027-01-01",
+  "updated": "2027-01-01T05:47:40Z",
+  "odp:source_updated": "2026-01-15T14:16:42Z",
   "odp:update_frequency": "not stated",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/lidar-las-data/"
 }

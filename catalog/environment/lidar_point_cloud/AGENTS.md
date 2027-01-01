@@ -78,10 +78,38 @@ the survey, the outline of the points, the projection in `proj:code`, and the nu
   and 25, 2015, in UTC.
 - A few points have a damaged class. Use only the classes that are named here.
 
+### 2025
+
+- Eight map tiles of one half mile each are not complete. The files at the source end too early, so points at the end of
+  each file are lost. The other tiles are complete. In the areas below, one part of the tile is empty or has fewer points,
+  so do not use 2025 there to measure a change:
+
+  | Source file | Center (latitude, longitude) | Points that are lost |
+  |---|---|---|
+  | `26822E227832N.las` | `39.934, -75.200` | Less than half |
+  | `26848E238392N.las` | `39.963, -75.190` | About a third |
+  | `26954E227832N.las` | `39.933, -75.153` | Few |
+  | `27086E256872N.las` | `40.012, -75.103` | More than half |
+  | `27086E259512N.las` | `40.019, -75.102` | About half |
+  | `27086E262152N.las` | `40.026, -75.102` | About half |
+  | `27086E264792N.las` | `40.033, -75.102` | More than half |
+  | `27086E267432N.las` | `40.041, -75.101` | About half |
+
+  The Item gives the number of lost points for each file in `odp:points_missing`.
+- Class `6` is a building, `9` is water and `17` is a bridge deck. Classes `3`, `4` and `5` are plants, from low to high.
+  Class `5` also has some points on buildings. Class `1` is not classified.
+- Class `7` is noise. It also has many points on the tops of the tallest buildings in Center City. For the height of a
+  tower, look at this class too.
+- Class `20` is ground at the edge of water. A few points have class `0` or `18`, and four map
+  tiles have points in class `8`. The source does not explain these classes.
+- `gps_time` is a date. Add `1e9` to get the seconds since January 6, 1980. All flights were on April 18, 2025, in UTC.
+  A few points have a damaged time.
+
 ## Data quality & usage notes
 
 - Each file holds every point of the source, with all its values, except the points that are far outside the city or
   its heights. The Item lists each point that was left out in `odp:points_left_out`, as the source tile, `x`, `y` and `z`.
+- Two years have gaps, because source files are missing or not complete. See 2008 and 2025 above.
 - Noise is in the lower levels of the tree only. So a thinned copy has almost no noise, and the full detail has all of it.
 - Some points are still far above or below the ground, and few of them are marked as noise. Filter on height.
 - The dates in the Item of a year are the month of the survey when the source does not name the days.
