@@ -49,7 +49,7 @@
       "interval": [
         [
           "2026-12-17T14:00:59Z",
-          "2026-12-25T14:35:22Z"
+          "2027-01-01T15:40:37Z"
         ]
       ]
     }
@@ -128,8 +128,8 @@
       "roles": [
         "visual"
       ],
-      "file:size": 13453385,
-      "file:checksum": "1220cc61536db2f3ae94debf0248d27cce9ede1d402d46181ab680a0c880d8584390"
+      "file:size": 35581,
+      "file:checksum": "1220d068312b09c26bc8ee88a774045ef38a20ca0c1f8843031e03d00cda6d7dc8bc"
     },
     "documentation": {
       "href": "./README.md",
@@ -625,22 +625,22 @@
         "data"
       ],
       "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/year=2026/crime_incidents.parquet",
-      "version": "2026-12-25",
-      "created": "2026-12-25T14:35:22Z",
+      "version": "2027-01-01",
+      "created": "2027-01-01T15:40:37Z",
       "odp:source_updated": null,
-      "table:row_count": 150300,
+      "table:row_count": 152946,
       "odp:bbox": [
         -75.274312,
         39.875384,
         -74.957585,
         40.136341
       ],
-      "odp:content_hash": "v2:1386699018286311587341385:150300",
+      "odp:content_hash": "v2:1410866080031110689230864:152946",
       "odp:repaired_geometries": 0,
-      "odp:null_geometries": 240,
+      "odp:null_geometries": 280,
       "odp:emptied_geometries": 9,
-      "file:size": 7025158,
-      "file:checksum": "12201f638d3a457a96d9729e180c72ae3c70787a7aa6a5f10b628afa46a9f0d2941a"
+      "file:size": 7135000,
+      "file:checksum": "1220b1aba90030176899a25c5d6170e55dec1beba21f17f36caaee456bf34aac678c"
     },
     "thumbnail": {
       "href": "./crime_incidents.thumb.jpg",
@@ -685,6 +685,54 @@
       "odp:null_geometries": 225,
       "file:size": 7186672,
       "file:checksum": "12205f3de7cf068f3decaa0473041660da97d4a284b1c66b04195bc902568f4ed3a2"
+    },
+    "version-2026-2026-12-25": {
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/versions/2026/2026-12-25.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "crime_incidents-2026 as extracted on 2026-12-25",
+      "roles": [
+        "archive"
+      ],
+      "version": "2026-12-25",
+      "created": "2026-12-25T14:35:22Z",
+      "odp:source_updated": null,
+      "table:row_count": 150300,
+      "odp:content_hash": "v2:1386699018286311587341385:150300",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 240,
+      "odp:emptied_geometries": 9,
+      "odp:bbox": [
+        -75.274312,
+        39.875384,
+        -74.957585,
+        40.136341
+      ],
+      "file:size": 7025158,
+      "file:checksum": "12201f638d3a457a96d9729e180c72ae3c70787a7aa6a5f10b628afa46a9f0d2941a"
+    },
+    "crime_incidents-2027": {
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Crime Incidents, 2027",
+      "href": "https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/year=2027/crime_incidents.parquet",
+      "version": "2027-01-01",
+      "created": "2027-01-01T15:40:37Z",
+      "odp:source_updated": null,
+      "table:row_count": 56,
+      "odp:bbox": [
+        -75.245031,
+        39.900033,
+        -75.010861,
+        40.131435
+      ],
+      "odp:content_hash": "v2:500206802470819005905:56",
+      "odp:repaired_geometries": 0,
+      "odp:null_geometries": 2,
+      "odp:emptied_geometries": 0,
+      "file:size": 9355,
+      "file:checksum": "1220c2c8205ec299a0fbb13d211a567e6db5d3eba053e82f6a6c3955c38ead9022fa"
     }
   },
   "partition:scheme": "hive",
@@ -709,13 +757,13 @@
   "pmtiles:layers": [
     "crime_incidents"
   ],
-  "version": "2026-12-25",
-  "updated": "2026-12-25T14:35:22Z",
+  "version": "2027-01-01",
+  "updated": "2027-01-01T15:40:37Z",
   "odp:source_updated": null,
   "odp:update_frequency": "daily",
   "odp:update_frequency_source": "https://opendataphilly.org/datasets/crime-incidents/",
-  "partition:file_count": 21,
-  "table:row_count": 3639051,
+  "partition:file_count": 22,
+  "table:row_count": 3641753,
   "table:columns": [
     {
       "name": "cartodb_id",
