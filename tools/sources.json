@@ -2486,8 +2486,8 @@
         "2018": {
           "url": "https://www.pasda.psu.edu/download/phillyLiDAR/LAS2018/",
           "crs": "EPSG:2272",
-          "start": "2018-04-01T00:00:00Z",
-          "end": "2018-05-01T00:00:00Z"
+          "start": "2018-04-11T00:00:00Z",
+          "end": "2018-07-19T00:00:00Z"
         },
         "2015": {
           "url": "https://www.pasda.psu.edu/download/phillyLiDAR/LAS2015/",

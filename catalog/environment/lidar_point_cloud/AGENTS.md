@@ -78,6 +78,19 @@ the survey, the outline of the points, the projection in `proj:code`, and the nu
   and 25, 2015, in UTC.
 - A few points have a damaged class. Use only the classes that are named here.
 
+### 2018
+
+- Class `12` is the overlap of two flight lines. It includes ground, buildings, bridges and trees, and some tops of
+  towers. The `overlap` flag is not set. For all points of a place, use this class too. For an even density, leave it out.
+- Class `12` also has false returns far above and below the city. Filter on height.
+- Class `6` is a building, `9` is water and `17` is a bridge deck. Classes `3`, `4` and `5` are plants, from low to high.
+  Class `1` is not classified and `7` is noise.
+- Class `10` is ground at the edge of water. In 2010 the same number means a bridge deck, and in 2008 a false return.
+- `gps_time` is a date. Add `1e9` to get the seconds since January 6, 1980. The flights were on April 11, 13, 14, 19
+  and 22, 2018, in UTC. One area near `40.053, -75.273` also has points of July 18, 2018.
+- A small area near `40.140, -75.024` also has points of April 22, 2015, from the survey of that year.
+- Near `39.962, -75.139` some points have no time. Their `gps_time` is not a number.
+
 ### 2025
 
 - Eight map tiles of one half mile each are not complete. The files at the source end too early, so points at the end of
